@@ -7,3 +7,5 @@
 | 1/10 | 1740/2026 tr.36 | đơn vị 'log10 IU/mL' (qHBsAg) chưa đổi được; lớp chữ mất số mũ ('10 7' = 10^7); '2000 - 20000' bị xóa '2000' vì tưởng là năm | tr.36 không tạo được mẩu |
 | 1/10 | 5904/2019 tr.54 | đơn vị/cụm chưa đọc: 'nang', 'ngày N viên/ống', 'chia N lần', 'N liều' | 15 dòng unit_gap |
 | 1/10 | 5904/2019 tr.50 | tên thuốc viết sai 'amoxillin'; nhóm 'kháng betalactamase' | drug_table_gap |
+| 1/10 | 5904/2019 tr.23, 31 | **ƯU TIÊN CAO** — liều/ngày chia N lần ('2000mg/ngày chia làm 2 lần') bị đọc thành 2000 mg mỗi liều | không tạo được mẩu; câu trả lời đúng dạng này bị chấm sai ở mọi văn bản |
+| 1/10 | TT51/2017 tr.10–20 | OCR mất chữ số ('Smg', '1- -Smg', 'Img/kg') | đã skipped; bước phân loại bản cũ có ocr_fix |
