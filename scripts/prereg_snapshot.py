@@ -32,6 +32,8 @@ FILES = [
     "src/vnsoc/qgen/build.py", "src/vnsoc/qgen/render.py", "src/vnsoc/qgen/passages.py", "src/vnsoc/run/prompts.py",
     "configs/drug_display.yaml",
     "src/vnsoc/extract/corpus_priority.py", "src/vnsoc/analysis/extractor_check.py", "src/vnsoc/schemas.py",
+    "src/vnsoc/match/candidates.py", "src/vnsoc/match/superseded.py", "src/vnsoc/match/review.py",
+    "configs/foreign_groups.yaml", "tests/test_match_candidates.py", "tests/test_match_review.py",
     "configs/project.yaml", "configs/conditions.yaml", "configs/grading.yaml", "configs/models.yaml",
     "tests/test_prereg_code.py", "tests/test_atom_flags.py", "tests/test_grade_review.py",
     "prereg/analysis_plan/simulate_operating_characteristics.py", "prereg/analysis_plan/operating_characteristics.json",

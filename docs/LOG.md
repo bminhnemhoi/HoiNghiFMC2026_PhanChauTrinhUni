@@ -73,3 +73,4 @@
 - 2026-09-27T21:28:17+07:00 · nén ngữ cảnh (auto); đang làm: T2.6
 - 2026-09-27T21:35:45+07:00 · TẠM DỪNG (state/PAUSE)
 - 2026-09-27T23:55:00+07:00 · BÀN GIAO (người dùng tạm nghỉ; autopilot tạm dừng) · abstract FMC 250 từ theo mẫu → Nop_Final_PhanChauTrinh_HT2026/ (chờ HG1.9, hạn 30/9); trích mẩu 45/62 phần, 10.903 mẩu thô, chưa kiểm toán; kho nước ngoài 10/12 nhóm, chưa kiểm; workflow chạy tiếp được lưu ở scripts/workflows/ (resume_args.py); xem docs/HANDOFF.md
+- 2026-10-01T01:36:10+07:00 · CHẠY TIẾP (bỏ state/PAUSE)
