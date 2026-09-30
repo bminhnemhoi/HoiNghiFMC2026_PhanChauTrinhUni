@@ -53,3 +53,10 @@ def test_attach_foreign_and_reject_same_superseded(monkeypatch):
     assert m["conflict_status"] == "conflict" and m["superseded"] == []
     assert n["foreign_attached"] == 1 and len(rejects) == 2
     assert any("không phải lệch phiên bản" in r["problem"] for r in rejects)
+
+
+def test_ocr_fix_only_numeric_contexts():
+    assert S.ocr_fix("truyền I0ml/kg/giờ, Omeprazole Img/kg, Sml, 1O mg, O,5 mg") == \
+        "truyền 10ml/kg/giờ, Omeprazole 1mg/kg, 5ml, 10 mg, 0,5 mg"
+    assert S.ocr_fix("IgM dương tính, Insulin, Olanzapine, Sốc, lOp") == "IgM dương tính, Insulin, Olanzapine, Sốc, lOp"
+    assert S.ocr_fix("Ceftriaxon Ig/ngày") == "Ceftriaxon 1g/ngày"                      # a lone 'Ig' dose is 1 g

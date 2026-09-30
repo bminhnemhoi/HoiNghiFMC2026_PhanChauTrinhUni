@@ -12,7 +12,7 @@ old span is verbatim on the stated page of the predecessor PDF, and every value 
 project's value reader. "same" and "absent" attach nothing (drift = an older MoH value outside the current set, as
 registered). tolerance and conflict_status are then recomputed by vnsoc.match.decoys.finalize.
 
-  $PY -m vnsoc.match.review batches foreign --size 300
+  $PY -m vnsoc.match.review batches foreign --size 150 --docs 2760/2023,1857/2022
   $PY -m vnsoc.match.review batches superseded --status changed --size 60
   $PY -m vnsoc.match.review attach          # -> data/interim/atoms_matched_parts.jsonl + rejects + summary
   $PY -m vnsoc.match.review check <file>    # agent self-check of a superseded_parts or match_parts file
@@ -44,28 +44,33 @@ def _pop(a: dict) -> str:
     return "; ".join(f"{k}: {v}" for k, v in (a.get("population") or {}).items())
 
 
-def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int) -> dict[str, str]:
-    """{batch label: markdown table} — pairs grouped by disease group, `size` pairs per batch."""
+def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int, docs: set | None = None) -> dict[str, str]:
+    """{batch label: markdown} — one block per atom (MoH side once, then its candidate records), `size` atoms per
+    batch, batches per disease group; `docs` restricts to atoms of those guidelines (documents whose audit is done)."""
     by_group: dict[str, list] = defaultdict(list)
     for c in cands:
-        for x in c["candidates"]:
-            by_group[c["group"]].append((c["atom_id"], x["record_id"], x["score"]))
+        if c["atom_id"] in atoms and (not docs or atoms[c["atom_id"]]["guideline"] in docs):
+            by_group[c["group"]].append(c)
     out = {}
-    for g, pairs in sorted(by_group.items()):
-        pairs.sort(key=lambda p: (atoms[p[0]]["guideline"], p[0]))
-        for k in range(0, len(pairs), size):
-            rows = ["| # | atom_id | MoH: slot · câu hỏi · quần thể · giá trị | record_id | Nước ngoài: chủ đề · giá trị · nguồn |",
-                    "|---|---|---|---|---|"]
-            for i, (aid, rid, s) in enumerate(pairs[k:k + size], 1):
-                a, r = atoms[aid], records[rid]
-                moh = f"{a['slot_type']}/{a['value_kind']} · {a.get('intervention', '')} · {a.get('condition', '')} · {_pop(a)} · {_vals(a['vn'])}"
-                fr = f"{r['topic']} · {_vals(r['values'])} · {r['source']} ({r['version_date']}; {r.get('population_match', 'full')})"
-                rows.append(f"| {i} | {aid} | {moh.replace('|', '/')} | {rid} | {fr.replace('|', '/')} |")
-            out[f"foreign__{g}__{k // size + 1:02d}"] = "\n".join(rows) + "\n"
+    for g, rows in sorted(by_group.items()):
+        rows.sort(key=lambda c: (atoms[c["atom_id"]]["guideline"], c["atom_id"]))
+        for k in range(0, len(rows), size):
+            lines = []
+            for c in rows[k:k + size]:
+                a = atoms[c["atom_id"]]
+                lines.append(f"### {a['atom_id']} ({a['guideline']} tr.{a['page']})")
+                lines.append(f"MoH: {a['slot_type']}/{a['value_kind']} · {a.get('intervention', '')} · {a.get('condition', '')}"
+                             f" · quần thể: {_pop(a) or '—'} · giá trị: {_vals(a['vn'])}")
+                for x in c["candidates"]:
+                    r = records[x["record_id"]]
+                    lines.append(f"- {x['record_id']}: {r['topic']} · {_vals(r['values'])} · {r['source']}"
+                                 f" ({r['version_date']}; {r.get('population_match', 'full')})")
+                lines.append("")
+            out[f"foreign__{g}__{k // size + 1:02d}"] = "\n".join(lines)
     return out
 
 
-def superseded_batches(rows: list[dict], atoms: dict, size: int) -> dict[str, str]:
+def superseded_batches(rows: list[dict], atoms: dict, size: int, tag: str = "") -> dict[str, str]:
     rows = sorted(rows, key=lambda r: (r["guideline"], r["atom_id"]))
     out = {}
     for k in range(0, len(rows), size):
@@ -79,7 +84,7 @@ def superseded_batches(rows: list[dict], atoms: dict, size: int) -> dict[str, st
                 "old_doc": r["old_doc"], "old_page_guess": r.get("old_page"), "old_passage_guess": r.get("old_passage"),
                 "code_status": r["status"]}, ensure_ascii=False))
         g = rows[k]["guideline"].replace("/", "_")
-        out[f"superseded__{g}__{k // size + 1:03d}"] = "\n".join(lines) + "\n"
+        out[f"superseded__{tag + '_' if tag else ''}{g}__{k // size + 1:03d}"] = "\n".join(lines) + "\n"
     return out
 
 
@@ -139,6 +144,9 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
         n[f"superseded_{d}"] += 1
         if d != "different":
             continue
+        if s.get("ocr_unreadable"):                     # seen on the page image, unreadable in the OCR text: counted only
+            n["superseded_ocr_unverified"] += 1
+            continue
         probs = check_superseded(a, s, root, syn, combos)
         if not probs and not drifted(a, s["values"]):   # same definition as conflict_status (grade._gap)
             probs.append("giá trị cũ nằm trong tập giá trị hiện hành (không phải lệch phiên bản)")
@@ -182,6 +190,15 @@ def check_file(f: Path, atoms: dict, records: dict) -> int:
             d = r.get("decision")
             if d not in ("same", "different", "absent"):
                 probs.append("decision phải là same|different|absent")
+            elif d == "different" and r.get("ocr_unreadable"):
+                from vnsoc.extract.verify_span import ocr_pages, pdf_path
+
+                if not r.get("values") or not r.get("old_page"):
+                    probs.append("ocr_unreadable cần values và old_page")
+                elif int(r["old_page"]) not in ocr_pages(pdf_path(r.get("old_doc") or "")):
+                    probs.append("ocr_unreadable chỉ dùng cho trang OCR")
+                elif not drifted(a, r["values"]):
+                    probs.append("giá trị cũ nằm trong tập hiện hành -> dùng decision same")
             elif d == "different":
                 probs += check_superseded(a, r, None, syn, combos)
                 if not probs and not drifted(a, r["values"]):
@@ -201,6 +218,8 @@ def main(argv=None) -> int:
     b.add_argument("--size", type=int, default=300)
     b.add_argument("--status", default="changed", help="superseded: changed | not_found")
     b.add_argument("--sample", type=int, default=0, help="superseded: random sample of this many rows (seed 20261001)")
+    b.add_argument("--tag", default="", help="superseded: round tag in batch labels (e.g. r2)")
+    b.add_argument("--docs", default="", help="foreign: comma-separated guidelines to include (audited documents)")
     sub.add_parser("attach")
     c = sub.add_parser("check")
     c.add_argument("file")
@@ -216,13 +235,17 @@ def main(argv=None) -> int:
         out = P.root / "logs" / "wf" / "review"
         out.mkdir(parents=True, exist_ok=True)
         if args.kind == "foreign":
-            files = foreign_batches(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"), by_id, records, args.size)
+            docs = set(args.docs.split(",")) if args.docs else None
+            files = foreign_batches(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"), by_id, records,
+                                    args.size, docs)
         else:
+            done = {x["atom_id"] for f in (P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")
+                    for x in _jsonl(f)}
             rows = [r for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")
-                    if r["status"] == args.status and r["atom_id"] in by_id]
+                    if r["status"] == args.status and r["atom_id"] in by_id and r["atom_id"] not in done]
             if args.sample:
                 rows = random.Random(20261001).sample(rows, min(args.sample, len(rows)))
-            files = superseded_batches(rows, by_id, args.size)
+            files = superseded_batches(rows, by_id, args.size, args.tag)
         for label, text in files.items():
             (out / f"{label}.{'md' if args.kind == 'foreign' else 'jsonl'}").write_text(text, encoding="utf-8")
         print(f"{len(files)} lô -> {out}")

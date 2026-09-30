@@ -24,8 +24,8 @@ import yaml
 
 from vnsoc.paths import paths
 
-K = 3
-MIN_SCORE = 0.35
+K = 8
+MIN_SCORE = 0.25
 STOP = set("và hoặc của cho có không là với trong theo các những một người bệnh nhân mỗi lần ngày liều khi từ đến "
            "the of and or for in with to a an per dose patients patient adults adult".split())
 
@@ -134,7 +134,8 @@ def main(argv=None) -> int:
     atoms = load_parts(P.root / "data" / "interim" / "atoms_parts")
     recs: dict[str, list[dict]] = {}
     for f in sorted((P.root / "data" / "interim" / "foreign_parts").glob("*.jsonl")):
-        recs[f.stem] = [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()]
+        g = f.stem.split("__", 1)[1] if f.stem.startswith("pilot__") else f.stem   # pilot__<group>: pilot import
+        recs.setdefault(g, []).extend(json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip())
     rows = candidates(atoms, recs, group_of())
     out = P.root / "data" / "interim" / "match_candidates.jsonl"
     out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")

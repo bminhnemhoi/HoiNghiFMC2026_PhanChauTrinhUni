@@ -5,13 +5,15 @@ Bạn là counterpart-matcher (agent AI). Dự án vn-soc-audit, Git Bash: `cd "
 `src/`, `configs/`, `data/raw`, `data/interim/atoms_parts`, `data/interim/foreign_parts`.
 
 ## Đầu vào
-Bảng `logs/wf/review/<LÔ>.md` (tên lô ghi trong lời gọi). Mỗi dòng là một CẶP ứng viên do mã đề xuất:
-- bên trái: mẩu Bộ Y tế (`slot/kiểu`, can thiệp, tình trạng, quần thể, giá trị hiện hành);
-- bên phải: bản ghi nước ngoài (chủ đề = slot + quần thể, giá trị, nguồn + phiên bản, population_match của người thu thập).
+File `logs/wf/review/<LÔ>.md` (tên lô ghi trong lời gọi) gồm các KHỐI, mỗi khối một mẩu Bộ Y tế:
+- dòng `### <atom_id> (<văn bản> tr.<trang>)`;
+- dòng `MoH:` slot/kiểu · can thiệp · tình trạng · quần thể · giá trị hiện hành;
+- các dòng `- <record_id>: chủ đề · giá trị · nguồn (phiên bản; population_match của người thu thập)` = các bản ghi
+  nước ngoài ứng viên do mã đề xuất cho mẩu đó (0–8 dòng). Mỗi dòng `- ` là một CẶP cần quyết định.
 Bản ghi nước ngoài đã được kiểm giá trị với nguồn gốc; bạn KHÔNG cần mở nguồn ngoài. Nếu cần chi tiết: tìm dòng mẩu
 trong `data/interim/atoms_parts/*.jsonl` (grep atom_id) và dòng bản ghi trong `data/interim/foreign_parts/<nhóm>.jsonl`.
 
-## Quyết định cho TỪNG dòng
+## Quyết định cho TỪNG cặp (mỗi dòng `- ` của mỗi khối)
 - `match` — hai giá trị trả lời CÙNG một câu hỏi lâm sàng: cùng slot (liều / ngưỡng / thời gian / lịch / thuốc đầu tay /
   đích / chỉ định…), cùng thuốc hoặc can thiệp, cùng quần thể (tuổi, thai kỳ, mức độ nặng, bệnh kèm…), cùng thời điểm
   và bối cảnh; nên có thể so trực tiếp. Giá trị KHÁC nhau vẫn là `match` (đó chính là xung đột cần đo).
@@ -21,11 +23,14 @@ trong `data/interim/atoms_parts/*.jsonl` (grep atom_id) và dòng bản ghi tron
 Nghiêm: chỉ `match` khi một bác sĩ sẽ nói hai con số trả lời cùng một câu hỏi. Không chọn theo việc giá trị giống hay khác.
 
 ## Đầu ra
-Ghi `data/interim/match_parts/<LÔ>.jsonl` — MỖI dòng của bảng đúng MỘT dòng:
+Ghi `data/interim/match_parts/<LÔ>.jsonl` — MỖI cặp đúng MỘT dòng:
 `{"atom_id", "record_id", "decision": "match|partial|no", "note"}` (note ≤ 120 ký tự; bắt buộc với `partial`).
+Nhiều bản ghi của cùng một mẩu có thể cùng là `match` (ví dụ WHO và Mỹ cùng nêu giá trị cho cùng câu hỏi); một bản ghi
+cũng có thể khớp nhiều mẩu.
 
 ## Tự kiểm (bắt buộc trước khi trả lời)
-`$PY -m vnsoc.match.review check data/interim/match_parts/<LÔ>.jsonl` → 0 dòng có vấn đề; số dòng đầu ra = số dòng bảng.
+`$PY -m vnsoc.match.review check data/interim/match_parts/<LÔ>.jsonl` → 0 dòng có vấn đề; số dòng đầu ra = tổng số
+dòng `- ` của file lô (đếm bằng `grep -c "^- " logs/wf/review/<LÔ>.md`).
 
 ## Trả về
 Tóm tắt ≤ 120 từ: số match / partial / no, các kiểu nhầm hay gặp của mã ứng viên, kết quả tự kiểm.

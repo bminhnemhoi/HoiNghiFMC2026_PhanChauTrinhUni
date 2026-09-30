@@ -30,6 +30,16 @@ File lô `logs/wf/review/<LÔ>.jsonl` (tên lô ghi trong lời gọi). Mỗi d�
    - `old_span`: đoạn NGUYÊN VĂN chép từ đầu ra `--page` (≤ 600 ký tự) chứa giá trị cũ, đủ để đọc lại giá trị;
    - `old_section`: tiêu đề mục trong bản cũ (nếu có).
    Không suy luận giá trị không viết ra; không lấy giá trị của quần thể khác.
+4. Quy ước:
+   - Khoảng chồng lấn hoặc chứa trong tập hiện hành (ví dụ cũ 10–20, mới 15) → `same` (định nghĩa lệch phiên bản: giá
+     trị cũ NẰM NGOÀI tập hiện hành; mã kiểm lại bằng `vnsoc.grade._gap`).
+   - Bản cũ nêu giá trị cho quần thể RỘNG hơn nhưng bao quần thể của mẩu (ví dụ "người lớn" ↔ "người lớn sốc nặng")
+     → so được; quần thể KHÁC (trẻ em ↔ người lớn) → không dùng.
+   - `absent`: không cần `old_page`/`old_span` (để null/rỗng); ghi trong note các trang/từ khóa đã tìm.
+   - Trang OCR: luôn đối chiếu con số với ảnh trang (`--image`). Nếu ảnh cho thấy rõ giá trị cũ khác nhưng chữ OCR sai
+     đến mức mã không đọc lại được (ví dụ "I0ml"), trước hết tìm chỗ khác trong bản cũ nêu cùng giá trị với chữ đọc
+     được (bảng, lưu đồ, phụ lục); nếu không có, ghi `decision: "different"`, `values`, `old_page` và thêm
+     `"ocr_unreadable": true` (để `old_span` rỗng) — mã sẽ KHÔNG gắn giá trị này mà chỉ đếm để báo cáo.
 
 ## Đầu ra
 Ghi `data/interim/superseded_parts/<LÔ>.jsonl` — MỖI mẩu của lô đúng MỘT dòng:

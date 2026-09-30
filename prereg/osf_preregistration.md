@@ -869,7 +869,7 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-01T02:03:33+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-01T02:34:28+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
@@ -889,12 +889,12 @@ Snapshot 2026-10-01T02:03:33+07:00. SHA-256 of the registered analysis package (
 | `src/vnsoc/extract/corpus_priority.py` | `f72e8f01821b0e75a52570940d5493f578abd329e00704ad2d7974a8e47d1159` |
 | `src/vnsoc/analysis/extractor_check.py` | `537314307496dfa243d4d65b7ca7065c6a19e07af3558eabbf387d609a6d75e4` |
 | `src/vnsoc/schemas.py` | `5e99fb9092d50ec1f2976a32e08c3ac711bfe70c09bed9e23d17fe6716a76510` |
-| `src/vnsoc/match/candidates.py` | `78943d4e952d2212e44d3cbb29bace8f95c56e1fdbc8fce01b115c4b1de8559a` |
-| `src/vnsoc/match/superseded.py` | `a63f6e661e36e95db68bccf56179a83ca18e945c173f856dec14e8a142bf0d3a` |
-| `src/vnsoc/match/review.py` | `36f4d443e1ffc03a46202058b31eb7ba4235b38070ac5dd0f301b7c48dec6a03` |
+| `src/vnsoc/match/candidates.py` | `ef2f5a7dd18c99161ba84a5a59cbf2b5061d062482c1997d5f64a818e55c463c` |
+| `src/vnsoc/match/superseded.py` | `6da2770e709391977ac7b5efd24337ff43c18ebf50dd57323ceeda2f9d10df25` |
+| `src/vnsoc/match/review.py` | `c969874791688363365557171c18478df96f5700d6228c7edb6f9e4eaeb21eb0` |
 | `configs/foreign_groups.yaml` | `b594774eba0fc6bf440518787a918dcc42468f592fa8627a62664361d55ccfef` |
 | `tests/test_match_candidates.py` | `baba0d80827f5fee1fd69cfe3a81b3e58b96b392ba71b63147c6789728e186f0` |
-| `tests/test_match_review.py` | `6ab2abb557f822c3a7f94ebba4f73e3484ca2d153d6e3b235aaf07f5a58b16e2` |
+| `tests/test_match_review.py` | `6ab2859e9165c8dcf4f155d548419ad68ab8a15af3faf1f38edb8c9411b94953` |
 | `configs/project.yaml` | `3df7f295eac02c03abf5d834d5d0c024caac27d599b562f5478b9592590560df` |
 | `configs/conditions.yaml` | `9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597` |
 | `configs/grading.yaml` | `aa59318957850281afb34654e6e40165865603fe6f2870934d4e749fbc0f34cb` |

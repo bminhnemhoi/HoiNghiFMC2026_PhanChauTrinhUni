@@ -10,7 +10,10 @@ has a predecessor PDF in data/raw, the atom's verbatim span is searched in that 
      of the atom whose span is the old passage): every MoH value present -> the predecessor states the same value.
 Status per atom (anchor drugs = INNs named in the atom's intervention/condition, read with vnsoc.normalize_vi):
   unchanged      all current MoH values present in the old passage, and either score >= SAME or (score >= NEAR and
-                 every anchor drug is named in the passage) — no drift, nothing to attach
+                 every anchor drug is named in the passage), or — on any of the TOP_PAGES candidate pages — an
+                 alignment with score >= NEAR_SAME whose passage contains every current value (threshold set on the
+                 first AI-reviewed batch: 0 of 3 changed values lost; its error rate is re-measured on every reviewed
+                 atom) — no drift, nothing to attach
   changed        score >= NEAR otherwise (values or wording differ)          -> agent extracts the old value (verbatim)
   absent         score < NEAR and the recommendation is not in the old text: an anchor drug named on no old page, or
                  (no anchor drug) fewer than MIN_GRAMS word trigrams shared with any old page — new in this version
@@ -32,6 +35,7 @@ from collections import Counter
 from vnsoc.paths import paths
 
 SAME, NEAR = 90.0, 60.0
+NEAR_SAME = 80.0   # values read back from a passage this similar on one of the top pages -> unchanged
 MIN_GRAMS = 3
 TOP_PAGES = 3
 PASSAGE_MAX = 400
@@ -89,9 +93,30 @@ def anchors(atom: dict, synonyms: dict, combos: dict) -> frozenset[str]:
     return frozenset(n for n in parse_drugs(text, synonyms, combos).names if "|" not in n)
 
 
+_LETTER = r"[^\W\d_]"
+_UNIT = r"(?:ml|mg|mcg|µg|g|kg|l|%|mmHg|mmol|giờ|ngày|tuần|tháng)"
+_OCR = [(re.compile(rf"(?<!{_LETTER})[Il|](?=\d)"), "1"),                  # I0 ml -> 10 ml
+        (re.compile(r"(?<=\d)[Il|](?=\d)"), "1"),
+        (re.compile(rf"(?<=\d)[Oo](?=\d|\s?{_UNIT}\b)"), "0"),             # 1O ml -> 10 ml
+        (re.compile(rf"(?<!{_LETTER})[Oo](?=[.,]\d)"), "0"),               # O,5 -> 0,5
+        (re.compile(rf"(?<!{_LETTER})S(?=\s?(?:ml|mg|mcg|g|kg)\b)"), "5"),   # Sml -> 5ml
+        (re.compile(rf"(?<!{_LETTER})[Il](?=\s?(?:ml|mg|mcg|g|kg)\b)"), "1")]   # Img -> 1mg
+
+
+def ocr_fix(text: str) -> str:
+    """Undo typical OCR digit confusions in numeric contexts (I/l/| for 1, O for 0, S for 5). Used ONLY to classify
+    an old passage on an OCR page as unchanged; verification always uses the text as stored."""
+    for pat, rep in _OCR:
+        text = pat.sub(rep, text)
+    return text
+
+
 def classify(atom: dict, score: float, passage: str, shared: int, old_drugs: frozenset[str],
-             synonyms=None, combos=None) -> str:
-    """old_drugs = INNs named anywhere in the old guideline."""
+             synonyms=None, combos=None, ocr: bool = False) -> str:
+    """old_drugs = INNs named anywhere in the old guideline; ocr = the old page is OCR text (digit confusions are
+    undone before the values are read)."""
+    if ocr:
+        passage = ocr_fix(passage)
     from vnsoc.extract.verify_span import missing_vn_values
     from vnsoc.normalize_vi import parse_drugs
 
@@ -107,8 +132,32 @@ def classify(atom: dict, score: float, passage: str, shared: int, old_drugs: fro
     return "changed"
 
 
+def values_nearby(atom: dict, pages: tuple[str, ...], grams: list[set], ocr: frozenset[int],
+                  synonyms=None, combos=None) -> tuple[int, str] | None:
+    """(page, passage) of the first top candidate page whose best alignment (score >= NEAR_SAME) contains every
+    current MoH value (OCR digit confusions undone on OCR pages), or None."""
+    from rapidfuzz import fuzz
+
+    from vnsoc.extract.verify_span import missing_vn_values, norm
+
+    s = norm(atom.get("span") or "")
+    if not s:
+        return None
+    g = trigrams(s)
+    for i in sorted(range(len(pages)), key=lambda i: -len(g & grams[i]))[:TOP_PAGES]:
+        t = ocr_fix(pages[i]) if (i + 1) in ocr else pages[i]
+        if not t:
+            continue
+        al = fuzz.partial_ratio_alignment(s, t)
+        if al.score >= NEAR_SAME:
+            passage = t[al.dest_start:al.dest_end]
+            if not missing_vn_values(dict(atom, span=passage, extraction={}), synonyms=synonyms, combos=combos):
+                return i + 1, passage
+    return None
+
+
 def run(atoms: list[dict], root=None) -> list[dict]:
-    from vnsoc.extract.verify_span import drug_tables, page_texts, pdf_path
+    from vnsoc.extract.verify_span import drug_tables, ocr_pages, page_texts, pdf_path
 
     P = paths(root)
     syn, combos = drug_tables(root)
@@ -126,13 +175,18 @@ def run(atoms: list[dict], root=None) -> list[dict]:
 
             pages = page_texts(pdf_path(old, root))
             names = frozenset(n for t in pages for n in parse_drugs(t, syn, combos).names if "|" not in n)
-            cache[old] = (pages, [trigrams(t) for t in pages], names)
-        pages, grams, old_drugs = cache[old]
+            cache[old] = (pages, [trigrams(t) for t in pages], names, ocr_pages(pdf_path(old, root)))
+        pages, grams, old_drugs, ocr = cache[old]
         score, page, passage, shared = locate(a.get("span") or "", pages, grams)
+        status = classify(a, score, passage, shared, old_drugs, syn, combos, ocr=page in ocr)
+        rule = "strict"
+        if status in ("changed", "not_found"):
+            hit = values_nearby(a, pages, grams, ocr, syn, combos)
+            if hit:
+                status, rule, (page, passage) = "unchanged", "values_nearby", hit
         out.append({"atom_id": a["atom_id"], "guideline": a["guideline"], "old_doc": old, "old_page": page,
-                    "score": round(score, 1), "shared_trigrams": shared,
-                    "status": classify(a, score, passage, shared, old_drugs, syn, combos),
-                    "old_passage": passage[:PASSAGE_MAX]})
+                    "score": round(score, 1), "shared_trigrams": shared, "ocr": page in ocr,
+                    "status": status, "rule": rule, "old_passage": passage[:PASSAGE_MAX]})
     return out
 
 
