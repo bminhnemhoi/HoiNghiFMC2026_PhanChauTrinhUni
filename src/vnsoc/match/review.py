@@ -1,0 +1,245 @@
+"""Agent review of counterparts (T3.3, step 2) and code-checked attachment (step 3).
+
+Step 2 — batches for the matching agents (files under logs/wf/review/, not committed):
+  foreign    pairs from data/interim/match_candidates.jsonl, one table per disease group and batch; the agent writes
+             data/interim/match_parts/<batch>.jsonl rows {atom_id, record_id, decision: match|partial|no, note}
+  superseded atoms with status "changed" (or a chosen sample of "not_found") in data/interim/superseded_candidates.jsonl;
+             the agent writes data/interim/superseded_parts/<batch>.jsonl rows {atom_id, old_doc, decision:
+             same|different|absent, old_page, old_span, values: [ValueItem...], note}
+Step 3 — attach (never trusting the agent): a foreign pair is attached only if the record exists in the store and is
+compatible with the atom (vnsoc.match.candidates.compatible); a superseded value only if decision == "different", the
+old span is verbatim on the stated page of the predecessor PDF, and every value is read back from that span by the
+project's value reader. "same" and "absent" attach nothing (drift = an older MoH value outside the current set, as
+registered). tolerance and conflict_status are then recomputed by vnsoc.match.decoys.finalize.
+
+  $PY -m vnsoc.match.review batches foreign --size 300
+  $PY -m vnsoc.match.review batches superseded --status changed --size 60
+  $PY -m vnsoc.match.review attach          # -> data/interim/atoms_matched_parts.jsonl + rejects + summary
+  $PY -m vnsoc.match.review check <file>    # agent self-check of a superseded_parts or match_parts file
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import random
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+from vnsoc.paths import paths
+
+FOREIGN_FIELDS = ("system", "source", "version_date", "url", "locator", "fetched_at", "page_sha256", "values",
+                  "first_version_date", "record_id")
+
+
+def _jsonl(f: Path) -> list[dict]:
+    return [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()] if f.exists() else []
+
+
+def _vals(items) -> str:
+    return "; ".join(str(it.get("text") or {k: v for k, v in it.items() if v is not None}) for it in items or [])
+
+
+def _pop(a: dict) -> str:
+    return "; ".join(f"{k}: {v}" for k, v in (a.get("population") or {}).items())
+
+
+def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int) -> dict[str, str]:
+    """{batch label: markdown table} — pairs grouped by disease group, `size` pairs per batch."""
+    by_group: dict[str, list] = defaultdict(list)
+    for c in cands:
+        for x in c["candidates"]:
+            by_group[c["group"]].append((c["atom_id"], x["record_id"], x["score"]))
+    out = {}
+    for g, pairs in sorted(by_group.items()):
+        pairs.sort(key=lambda p: (atoms[p[0]]["guideline"], p[0]))
+        for k in range(0, len(pairs), size):
+            rows = ["| # | atom_id | MoH: slot · câu hỏi · quần thể · giá trị | record_id | Nước ngoài: chủ đề · giá trị · nguồn |",
+                    "|---|---|---|---|---|"]
+            for i, (aid, rid, s) in enumerate(pairs[k:k + size], 1):
+                a, r = atoms[aid], records[rid]
+                moh = f"{a['slot_type']}/{a['value_kind']} · {a.get('intervention', '')} · {a.get('condition', '')} · {_pop(a)} · {_vals(a['vn'])}"
+                fr = f"{r['topic']} · {_vals(r['values'])} · {r['source']} ({r['version_date']}; {r.get('population_match', 'full')})"
+                rows.append(f"| {i} | {aid} | {moh.replace('|', '/')} | {rid} | {fr.replace('|', '/')} |")
+            out[f"foreign__{g}__{k // size + 1:02d}"] = "\n".join(rows) + "\n"
+    return out
+
+
+def superseded_batches(rows: list[dict], atoms: dict, size: int) -> dict[str, str]:
+    rows = sorted(rows, key=lambda r: (r["guideline"], r["atom_id"]))
+    out = {}
+    for k in range(0, len(rows), size):
+        lines = []
+        for r in rows[k:k + size]:
+            a = atoms[r["atom_id"]]
+            lines.append(json.dumps({
+                "atom_id": a["atom_id"], "guideline": a["guideline"], "page": a["page"], "section": a["section"],
+                "slot": f"{a['slot_type']}/{a['value_kind']}", "unit": a.get("unit"), "intervention": a.get("intervention"),
+                "condition": a.get("condition"), "population": a.get("population"), "vn": a["vn"], "span": a["span"],
+                "old_doc": r["old_doc"], "old_page_guess": r.get("old_page"), "old_passage_guess": r.get("old_passage"),
+                "code_status": r["status"]}, ensure_ascii=False))
+        g = rows[k]["guideline"].replace("/", "_")
+        out[f"superseded__{g}__{k // size + 1:03d}"] = "\n".join(lines) + "\n"
+    return out
+
+
+def check_superseded(atom: dict, row: dict, root=None, synonyms=None, combos=None) -> list[str]:
+    """Problems with an agent's 'different' superseded value (empty = attachable)."""
+    from vnsoc.extract.verify_span import missing_vn_values, pdf_path, span_on_page
+    from vnsoc.schemas import SupersededValue
+
+    probs = []
+    try:
+        SupersededValue.model_validate({"guideline": row.get("old_doc"), "page": row.get("old_page"),
+                                        "values": row.get("values") or []})
+    except Exception as e:  # noqa: BLE001
+        return [f"schema: {str(e)[:160]}"]
+    if not row.get("values"):
+        return ["không có giá trị cũ"]
+    pdf = pdf_path(row["old_doc"], root)
+    if not pdf.exists():
+        return [f"thiếu PDF {pdf.name}"]
+    if not span_on_page(pdf, int(row["old_page"]), row.get("old_span") or ""):
+        probs.append(f"old_span không có nguyên văn ở trang {row['old_page']} của {row['old_doc']}")
+    probe = dict(atom, span=row.get("old_span") or "", vn=row["values"], extraction={})
+    if missing_vn_values(probe, synonyms=synonyms, combos=combos):
+        probs.append("không đọc lại được giá trị cũ từ old_span")
+    return probs
+
+
+def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict], root=None) -> tuple[list, list, Counter]:
+    """(atoms with counterparts attached and finalized, rejected rows, counts)."""
+    from vnsoc.extract.verify_span import drug_tables
+    from vnsoc.match.candidates import compatible
+    from vnsoc.match.decoys import finalize
+
+    syn, combos = drug_tables(root)
+    by_id = {a["atom_id"]: dict(a) for a in atoms}
+    rejects, n = [], Counter()
+    for p in pairs:
+        a, r = by_id.get(p.get("atom_id")), records.get(p.get("record_id"))
+        if p.get("decision") not in ("match", "partial"):
+            n["foreign_no"] += 1
+            continue
+        if a is None or r is None or not compatible(a, r):
+            rejects.append({**p, "problem": "không có mẩu/bản ghi hoặc không tương thích kiểu/đơn vị"})
+            continue
+        if any(f.get("record_id") == r["record_id"] for f in a.get("foreign") or []):
+            continue
+        a.setdefault("foreign", [])
+        a["foreign"] = list(a["foreign"]) + [dict({k: r.get(k) for k in FOREIGN_FIELDS if r.get(k) is not None},
+                                                   verified_by="auto")]
+        n["foreign_attached"] += 1
+    for s in sup:
+        a = by_id.get(s.get("atom_id"))
+        d = s.get("decision")
+        if a is None:
+            rejects.append({**s, "problem": "không có mẩu"})
+            continue
+        n[f"superseded_{d}"] += 1
+        if d != "different":
+            continue
+        probs = check_superseded(a, s, root, syn, combos)
+        if not probs and not drifted(a, s["values"]):   # same definition as conflict_status (grade._gap)
+            probs.append("giá trị cũ nằm trong tập giá trị hiện hành (không phải lệch phiên bản)")
+        if probs:
+            rejects.append({"atom_id": a["atom_id"], "old_doc": s.get("old_doc"), "problem": "; ".join(probs)})
+            continue
+        a["superseded"] = list(a.get("superseded") or []) + [{"guideline": s["old_doc"], "page": int(s["old_page"]),
+                                                              "section": s.get("old_section"), "values": s["values"]}]
+        n["superseded_attached"] += 1
+    return [finalize(a) for a in by_id.values()], rejects, n
+
+
+def drifted(atom: dict, old_items: list[dict]) -> bool:
+    """An older MoH value is drift when at least one of its items lies outside the current MoH value set, with the
+    definition vnsoc.grade.conflict_status uses for foreign values (gap > 0 to every current item)."""
+    from vnsoc.grade import _gap
+
+    vn = atom.get("vn") or []
+    return any(all(_gap(v, o, atom) > 0 for v in vn) for o in old_items)
+
+
+def check_file(f: Path, atoms: dict, records: dict) -> int:
+    """Print the problems of an agent output file (superseded_parts or match_parts); exit 1 if any."""
+    from vnsoc.extract.verify_span import drug_tables
+    from vnsoc.match.candidates import compatible
+
+    syn, combos = drug_tables()
+    rows, bad = _jsonl(f), 0
+    for i, r in enumerate(rows, 1):
+        a = atoms.get(r.get("atom_id"))
+        probs = [] if a else ["atom_id không có"]
+        if a and "record_id" in r:                                   # foreign pair decision
+            if r.get("decision") not in ("match", "partial", "no"):
+                probs.append("decision phải là match|partial|no")
+            rec = records.get(r["record_id"])
+            if rec is None:
+                probs.append("record_id không có trong kho")
+            elif r.get("decision") in ("match", "partial") and not compatible(a, rec):
+                probs.append("không tương thích kiểu/đơn vị/thuốc")
+        elif a:                                                      # superseded decision
+            d = r.get("decision")
+            if d not in ("same", "different", "absent"):
+                probs.append("decision phải là same|different|absent")
+            elif d == "different":
+                probs += check_superseded(a, r, None, syn, combos)
+                if not probs and not drifted(a, r["values"]):
+                    probs.append("giá trị cũ nằm trong tập hiện hành -> dùng decision same")
+        if probs:
+            bad += 1
+            print(f"dòng {i} {r.get('atom_id')}: {'; '.join(probs)}")
+    print(f"{f.name}: {len(rows)} dòng, {bad} dòng có vấn đề")
+    return 1 if bad else 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(prog="python -m vnsoc.match.review")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    b = sub.add_parser("batches")
+    b.add_argument("kind", choices=["foreign", "superseded"])
+    b.add_argument("--size", type=int, default=300)
+    b.add_argument("--status", default="changed", help="superseded: changed | not_found")
+    b.add_argument("--sample", type=int, default=0, help="superseded: random sample of this many rows (seed 20261001)")
+    sub.add_parser("attach")
+    c = sub.add_parser("check")
+    c.add_argument("file")
+    args = ap.parse_args(argv)
+    P = paths()
+    from vnsoc.extract.atoms_merge import load_parts
+
+    atoms = load_parts(P.root / "data" / "interim" / "atoms_parts")
+    by_id = {a["atom_id"]: a for a in atoms}
+    records = {r["record_id"]: r for f in sorted((P.root / "data" / "interim" / "foreign_parts").glob("*.jsonl"))
+               for r in _jsonl(f)}
+    if args.cmd == "batches":
+        out = P.root / "logs" / "wf" / "review"
+        out.mkdir(parents=True, exist_ok=True)
+        if args.kind == "foreign":
+            files = foreign_batches(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"), by_id, records, args.size)
+        else:
+            rows = [r for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")
+                    if r["status"] == args.status and r["atom_id"] in by_id]
+            if args.sample:
+                rows = random.Random(20261001).sample(rows, min(args.sample, len(rows)))
+            files = superseded_batches(rows, by_id, args.size)
+        for label, text in files.items():
+            (out / f"{label}.{'md' if args.kind == 'foreign' else 'jsonl'}").write_text(text, encoding="utf-8")
+        print(f"{len(files)} lô -> {out}")
+        return 0
+    if args.cmd == "check":
+        return check_file(Path(args.file), by_id, records)
+    pairs = [r for f in sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl")) for r in _jsonl(f)]
+    sup = [r for f in sorted((P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")) for r in _jsonl(f)]
+    matched, rejects, n = attach(atoms, records, pairs, sup)
+    out = P.root / "data" / "interim" / "atoms_matched_parts.jsonl"
+    out.write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in matched), encoding="utf-8")
+    (out.with_name("atoms_matched_rejects.jsonl")).write_text(
+        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rejects), encoding="utf-8")
+    st = Counter(a.get("conflict_status") for a in matched)
+    print(f"{dict(n)}; trạng thái: {dict(st)}; loại {len(rejects)} -> {out}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

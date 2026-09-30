@@ -29,3 +29,10 @@ def test_drug_records_do_not_need_a_shared_drug():
     a = _atom(value_kind="drugs", unit=None, intervention="thuốc đầu tay sốt rét", vn=[{"key_drugs": ["dihydroartemisinin-piperaquine"]}])
     r = _rec("F-9", "thuốc đầu tay sốt rét", [{"key_drugs": ["artemether-lumefantrine"]}])
     assert c.compatible(a, r) and c.score(a, r) > 0.5
+
+
+def test_different_named_drugs_are_not_counterparts():
+    a = _atom(intervention="liều N-acetylcystein duy trì", unit="mg/kg", vn=[{"lo": 50, "hi": 50, "unit": "mg/kg"}])
+    assert not c.compatible(a, _rec("F-1", "Liều paracetamol mỗi lần – trẻ em", [{"lo": 10, "hi": 15, "unit": "mg/kg"}]))
+    assert c.compatible(a, _rec("F-2", "Liều acetylcysteine duy trì – suy gan", [{"lo": 50, "hi": 50, "unit": "mg/kg"}]))
+    assert c.compatible(a, _rec("F-3", "Liều duy trì – suy gan cấp", [{"lo": 50, "hi": 50, "unit": "mg/kg"}]))   # record names no drug

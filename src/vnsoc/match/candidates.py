@@ -2,7 +2,9 @@
 
 For every atom, the ForeignRecords of the same disease group (configs/foreign_groups.yaml) are scored:
   * hard filters: same value kind; for num the record's unit converts to the atom's unit (atom context, e.g. weight);
-    for drugs at least one shared INN; for cat at least one label of the atom's cat_options;
+    for cat at least one label of the atom's cat_options; outside first-line (value kind drugs), when both the atom
+    (intervention + condition) and the record topic name specific drugs, the two sets must share one (a paracetamol
+    dose is not the counterpart of an N-acetylcysteine dose);
   * score: word overlap between the atom's condition/intervention/population text and the record's topic (Vietnamese
     folded, stop words removed), plus a bonus for shared drugs.
 The top candidates (score >= MIN_SCORE, at most K per atom) are written for the matching agents to accept or reject;
@@ -12,6 +14,7 @@ nothing is attached to an atom here. Matching sensitivity is measured afterwards
 """
 from __future__ import annotations
 
+import functools
 import json
 import re
 import sys
@@ -21,8 +24,8 @@ import yaml
 
 from vnsoc.paths import paths
 
-K = 5
-MIN_SCORE = 0.15
+K = 3
+MIN_SCORE = 0.35
 STOP = set("và hoặc của cho có không là với trong theo các những một người bệnh nhân mỗi lần ngày liều khi từ đến "
            "the of and or for in with to a an per dose patients patient adults adult".split())
 
@@ -42,10 +45,35 @@ def atom_text(a: dict) -> str:
     return " ".join([a.get("condition") or "", a.get("intervention") or "", a.get("disease") or "", pop])
 
 
+_DRUG_TABLES: list = []
+
+
+@functools.lru_cache(maxsize=None)
+def named_drugs(text: str) -> frozenset[str]:
+    """Specific INNs named in a free text (class tokens such as 'tenofovir' excluded); cached per text."""
+    from vnsoc.normalize_vi import parse_drugs
+
+    if not _DRUG_TABLES:
+        from vnsoc.extract.verify_span import drug_tables
+
+        _DRUG_TABLES.extend(drug_tables())
+    syn, combos = _DRUG_TABLES
+    return frozenset(n for n in parse_drugs(text or "", syn, combos).names if "|" not in n)
+
+
+def same_drug_context(atom: dict, rec: dict) -> bool:
+    """False when atom and record both name specific drugs and none is shared (value kind drugs excepted)."""
+    if atom.get("value_kind") == "drugs":
+        return True
+    mine = named_drugs(f"{atom.get('intervention') or ''} {atom.get('condition') or ''}")
+    theirs = named_drugs(rec.get("topic") or "")
+    return not (mine and theirs) or bool(mine & theirs)
+
+
 def compatible(atom: dict, rec: dict) -> bool:
     kind = atom.get("value_kind")
     items = rec.get("values") or []
-    if not items:
+    if not items or not same_drug_context(atom, rec):
         return False
     if kind == "num":
         from vnsoc import normalize_vi as nv

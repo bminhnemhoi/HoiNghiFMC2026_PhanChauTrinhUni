@@ -1,0 +1,55 @@
+"""Superseded-value locator (code step) and agent-review attachment (code checks, drift definition)."""
+from vnsoc.match import review, superseded as S
+
+
+def _atom(**kw):
+    a = {"atom_id": "A-2760_2023-001", "guideline": "2760/2023", "section": "s", "page": 3,
+         "span": "Người lớn: truyền Ringer lactat 5 ml/kg/giờ trong 1 giờ đầu", "disease": "Dengue",
+         "condition": "sốc sốt xuất huyết Dengue", "intervention": "tốc độ truyền dịch giờ đầu",
+         "population": {"age": "người lớn"}, "slot_type": "dose", "value_kind": "num", "unit": "ml/kg/h",
+         "vn": [{"lo": 5, "hi": 5, "unit": "ml/kg/h"}], "foreign": [], "superseded": [], "decoy": []}
+    a.update(kw)
+    return a
+
+
+def test_locate_finds_the_passage_page():
+    pages = ("Điều 1. Ban hành kèm theo quyết định này.",
+             "Sốc SXHD người lớn: truyền Ringer lactat 5 ml/kg/giờ trong 1 giờ đầu, sau đó đánh giá lại.",
+             "Trẻ em: truyền 10 ml/kg/giờ.")
+    grams = [S.trigrams(t.lower()) for t in pages]
+    score, page, passage, shared = S.locate(_atom()["span"], pages, grams)
+    assert page == 2 and score >= S.SAME and "5 ml/kg/giờ" in passage and shared > 0
+
+
+def test_classify_unchanged_changed_absent():
+    a = _atom()
+    assert S.classify(a, 95.0, "Người lớn: truyền Ringer lactat 5 ml/kg/giờ trong 1 giờ đầu", 5, frozenset()) == "unchanged"
+    assert S.classify(a, 80.0, "Người lớn: truyền Ringer lactat 10 ml/kg/giờ trong 1 giờ đầu", 5, frozenset()) == "changed"
+    assert S.classify(a, 30.0, "", 0, frozenset()) == "absent"          # no drug anchor, nothing shared
+    assert S.classify(a, 30.0, "", 8, frozenset()) == "not_found"       # restructured: agent searches
+
+
+def test_drift_uses_the_conflict_definition():
+    a = _atom()
+    assert review.drifted(a, [{"lo": 10, "hi": 10, "unit": "ml/kg/h"}])
+    assert not review.drifted(a, [{"lo": 5, "hi": 5, "unit": "ml/kg/h"}])
+
+
+def test_attach_foreign_and_reject_same_superseded(monkeypatch):
+    a = _atom()
+    rec = {"record_id": "F-dengue_hfmd-001", "topic": "tốc độ truyền dịch giờ đầu, sốc dengue, người lớn",
+           "system": "WHO_global", "source": "WHO 2025 arboviral", "version_date": "2025-07", "url": "https://who.int/x",
+           "locator": "Table 4", "fetched_at": "2026-09-27", "page_sha256": "ab" * 32,
+           "values": [{"lo": 10, "hi": 20, "unit": "ml/kg/h"}]}
+    pairs = [{"atom_id": a["atom_id"], "record_id": rec["record_id"], "decision": "match"},
+             {"atom_id": a["atom_id"], "record_id": "F-missing", "decision": "match"},
+             {"atom_id": a["atom_id"], "record_id": rec["record_id"], "decision": "no"}]
+    monkeypatch.setattr(review, "check_superseded", lambda *x, **k: [])
+    sup = [{"atom_id": a["atom_id"], "old_doc": "3705/2019", "decision": "different", "old_page": 7,
+            "old_span": "x", "values": [{"lo": 5, "hi": 5, "unit": "ml/kg/h"}]}]      # equal to the current value
+    out, rejects, n = review.attach([a], {rec["record_id"]: rec}, pairs, sup)
+    m = out[0]
+    assert m["foreign"][0]["record_id"] == rec["record_id"] and m["foreign"][0]["verified_by"] == "auto"
+    assert m["conflict_status"] == "conflict" and m["superseded"] == []
+    assert n["foreign_attached"] == 1 and len(rejects) == 2
+    assert any("không phải lệch phiên bản" in r["problem"] for r in rejects)
