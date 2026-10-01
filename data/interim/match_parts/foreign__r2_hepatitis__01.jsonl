@@ -1,0 +1,197 @@
+{"atom_id": "A-1740_2026-p001-001", "record_id": "F-hepatitis-063", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-001", "record_id": "F-hepatitis-061", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-001", "record_id": "F-hepatitis-052", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-001", "record_id": "F-hepatitis-051", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-001", "record_id": "F-hepatitis-082", "decision": "no", "note": "thời điểm xét nghiệm anti-HBs sau vắc xin; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-hepatitis-021", "decision": "no", "note": "ngưỡng HBV DNA khởi trị kèm ALT ≥ 2×ULN; khác tiêu chí phân giai đoạn không hoạt động"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-hepatitis-020", "decision": "no", "note": "ngưỡng HBV DNA khởi trị HBeAg dương; khác slot và quần thể (giai đoạn không hoạt động HBeAg âm)"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-hepatitis-019", "decision": "no", "note": "ngưỡng HBV DNA khởi trị kèm ALT ≥ 2×ULN; khác tiêu chí phân giai đoạn không hoạt động"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-hepatitis-018", "decision": "no", "note": "ngưỡng HBV DNA khởi trị HBeAg dương; khác slot và quần thể (giai đoạn không hoạt động HBeAg âm)"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-pilot-hbv-08-1", "decision": "no", "note": "ngưỡng HBV DNA khởi trị (ALT ≥ 2×ULN); khác tiêu chí phân giai đoạn không hoạt động"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-pilot-hbv-03-3", "decision": "no", "note": "ngưỡng HBV DNA khởi trị HBeAg dương (WHO 2015); khác slot và quần thể"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-hepatitis-053", "decision": "no", "note": "ngưỡng HBsAg định lượng để cân nhắc ngừng NA; khác slot"}
+{"atom_id": "A-1740_2026-p001-004", "record_id": "F-hepatitis-065", "decision": "no", "note": "INR xác định VGB cấp nặng; khác slot (điểm Child-Pugh xơ gan mất bù)"}
+{"atom_id": "A-1740_2026-p001-004", "record_id": "F-pilot-hbv-10-2", "decision": "no", "note": "APRI xác định xơ gan; khác chỉ số và slot với điểm Child-Pugh mất bù"}
+{"atom_id": "A-1740_2026-p001-004", "record_id": "F-pilot-hbv-10-1", "decision": "no", "note": "APRI xác định xơ gan; khác chỉ số và slot với điểm Child-Pugh mất bù"}
+{"atom_id": "A-1740_2026-p001-005", "record_id": "F-hepatitis-056", "decision": "match", "note": "EASL: cùng mốc giảm 1 log10 sau 3 tháng (phía không đáp ứng nguyên phát)"}
+{"atom_id": "A-1740_2026-p001-005", "record_id": "F-hepatitis-054", "decision": "match", "note": "WHO 2024: cùng mốc giảm 1 log10 (phía không đáp ứng nguyên phát)"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-055", "decision": "match", "note": "WHO 2024: đánh giá đáp ứng/không đáp ứng nguyên phát ở mốc 3 tháng"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-061", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-063", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-007", "record_id": "F-hepatitis-056", "decision": "match", "note": "EASL: không đáp ứng nguyên phát = giảm < 1 log10 sau 3 tháng"}
+{"atom_id": "A-1740_2026-p001-007", "record_id": "F-hepatitis-054", "decision": "match", "note": "WHO 2024: thất bại điều trị ban đầu = giảm < 1 log10"}
+{"atom_id": "A-1740_2026-p001-007", "record_id": "F-hepatitis-058", "decision": "no", "note": "tăng > 1 log10 so với nadir = thất bại thứ cấp; khác khái niệm"}
+{"atom_id": "A-1740_2026-p001-007", "record_id": "F-hepatitis-057", "decision": "no", "note": "tăng > 1 log10 so với nadir = thất bại thứ cấp; khác khái niệm"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-061", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-063", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-009", "record_id": "F-hepatitis-058", "decision": "match", "note": "EASL: thất bại thứ cấp = tăng > 1 log10 so với nadir (có xác nhận)"}
+{"atom_id": "A-1740_2026-p001-009", "record_id": "F-hepatitis-057", "decision": "match", "note": "AASLD: bùng phát vi rút = tăng > 1 log10 so với nadir"}
+{"atom_id": "A-1740_2026-p001-009", "record_id": "F-hepatitis-056", "decision": "no", "note": "không đáp ứng nguyên phát (giảm < 1 log10); khác thất bại thứ cấp"}
+{"atom_id": "A-1740_2026-p001-009", "record_id": "F-hepatitis-054", "decision": "no", "note": "không đáp ứng nguyên phát (giảm < 1 log10); khác thất bại thứ cấp"}
+{"atom_id": "A-1740_2026-p001-010", "record_id": "F-hepatitis-056", "decision": "partial", "note": "cùng ngưỡng giảm < 1 log10; MoH đánh giá sau 6 tháng NAs, EASL không đáp ứng nguyên phát sau 3 tháng"}
+{"atom_id": "A-1740_2026-p001-010", "record_id": "F-hepatitis-054", "decision": "partial", "note": "cùng ngưỡng giảm < 1 log10; MoH sau 6 tháng NAs, WHO nêu không đáp ứng nguyên phát (mốc 3 tháng)"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-055", "decision": "partial", "note": "cùng câu hỏi mốc đánh giá không đáp ứng NA; MoH 6 tháng, WHO 3 tháng (nguyên phát)"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-063", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-061", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-016", "record_id": "F-hepatitis-084", "decision": "no", "note": "ngưỡng miễn dịch sau tiêm vắc xin; mẩu là phiên giải hồi phục sau nhiễm (anti-HBc dương)"}
+{"atom_id": "A-1740_2026-p001-021", "record_id": "F-hepatitis-084", "decision": "match", "note": "CDC 2023: cùng ngưỡng anti-HBs ≥ 10 mIU/mL cho miễn dịch bảo vệ sau tiêm vắc xin"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-083", "decision": "match", "note": "CDC/ACIP 2018: xét nghiệm anti-HBs 1–2 tháng sau khi hoàn thành liệu trình"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-082", "decision": "partial", "note": "cùng mốc 1–2 tháng sau liều cuối; CDC 2013 trong bối cảnh nhân viên y tế/dự phòng sau phơi nhiễm"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-061", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-063", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot"}
+{"atom_id": "A-1740_2026-p001-028", "record_id": "F-hepatitis-087", "decision": "no", "note": "thời gian DAA cho viêm gan C cấp; khác bệnh và slot (thời gian ủ bệnh HBV)"}
+{"atom_id": "A-1740_2026-p001-028", "record_id": "F-hepatitis-067", "decision": "no", "note": "ngưỡng thời gian xác định VGB cấp kéo dài cần điều trị; khác slot (thời gian ủ bệnh trước khởi phát)"}
+{"atom_id": "A-1740_2026-p001-036", "record_id": "F-hepatitis-030", "decision": "no", "note": "NA ưu tiên cho VGB mạn có chỉ định; mẩu là VGB cấp nặng/kéo dài, khác bệnh cảnh"}
+{"atom_id": "A-1740_2026-p001-036", "record_id": "F-hepatitis-028", "decision": "no", "note": "NA ưu tiên cho VGB mạn có chỉ định; mẩu là VGB cấp nặng/kéo dài, khác bệnh cảnh"}
+{"atom_id": "A-1740_2026-p001-036", "record_id": "F-hepatitis-027", "decision": "no", "note": "NA ưu tiên cho VGB mạn có chỉ định; mẩu là VGB cấp nặng/kéo dài, khác bệnh cảnh"}
+{"atom_id": "A-1740_2026-p001-036", "record_id": "F-hepatitis-029", "decision": "no", "note": "thuốc khởi đầu cho VGB mạn thể hoạt động; mẩu là VGB cấp, khác bệnh cảnh"}
+{"atom_id": "A-1740_2026-p001-039", "record_id": "F-hepatitis-087", "decision": "no", "note": "thời gian DAA cho viêm gan C cấp; khác bệnh và slot (tần suất xét nghiệm theo dõi VGB cấp)"}
+{"atom_id": "A-1740_2026-p001-039", "record_id": "F-hepatitis-067", "decision": "no", "note": "ngưỡng thời gian xác định VGB cấp kéo dài cần điều trị; khác slot (tần suất xét nghiệm theo dõi)"}
+{"atom_id": "A-1740_2026-p001-040", "record_id": "F-hepatitis-087", "decision": "no", "note": "thời gian DAA cho viêm gan C cấp; khác bệnh và slot (tần suất xét nghiệm theo dõi VGB cấp)"}
+{"atom_id": "A-1740_2026-p001-040", "record_id": "F-hepatitis-067", "decision": "no", "note": "ngưỡng thời gian xác định VGB cấp kéo dài cần điều trị; khác slot (tần suất xét nghiệm theo dõi)"}
+{"atom_id": "A-1740_2026-p001-042", "record_id": "F-hepatitis-087", "decision": "no", "note": "thời gian DAA cho viêm gan C cấp; khác bệnh và slot (tần suất xét nghiệm theo dõi VGB cấp)"}
+{"atom_id": "A-1740_2026-p001-043", "record_id": "F-hepatitis-087", "decision": "no", "note": "thời gian DAA cho viêm gan C cấp; khác bệnh và slot (tần suất xét nghiệm theo dõi VGB cấp)"}
+{"atom_id": "A-1740_2026-p001-043", "record_id": "F-hepatitis-067", "decision": "no", "note": "ngưỡng thời gian xác định VGB cấp kéo dài cần điều trị; khác slot (tần suất xét nghiệm theo dõi)"}
+{"atom_id": "A-1740_2026-p001-046", "record_id": "F-hepatitis-063", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot (mốc HBsAg xác định chuyển mạn)"}
+{"atom_id": "A-1740_2026-p001-046", "record_id": "F-hepatitis-061", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot (mốc HBsAg xác định chuyển mạn)"}
+{"atom_id": "A-1740_2026-p001-047", "record_id": "F-hepatitis-052", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-047", "record_id": "F-hepatitis-051", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-047", "record_id": "F-hepatitis-082", "decision": "no", "note": "thời điểm xét nghiệm anti-HBs sau vắc xin; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-047", "record_id": "F-hepatitis-061", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-047", "record_id": "F-hepatitis-063", "decision": "no", "note": "thời gian dự phòng kháng vi rút sau ngừng ức chế miễn dịch; khác slot (định nghĩa nhiễm HBV mạn)"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-pilot-hbv-01-2", "decision": "match", "note": "WHO 2024: ULN ALT nam người lớn 30 U/L"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-pilot-hbv-01-1", "decision": "match", "note": "AASLD 2025: ULN ALT nam người lớn 35 U/L"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-pilot-hbv-02-2", "decision": "no", "note": "ULN ALT của nữ; mẩu là nam"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-pilot-hbv-02-1", "decision": "no", "note": "ULN ALT của nữ; mẩu là nam"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-hepatitis-007", "decision": "partial", "note": "EASL: ULN ≈ 40 IU/L chung hai giới, không tách nam/nữ"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-hepatitis-005", "decision": "match", "note": "AASLD/IDSA 2025: ULN ALT nam 35 U/L"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-hepatitis-001", "decision": "match", "note": "WHO 2024: ULN ALT nam 30 U/L"}
+{"atom_id": "A-1740_2026-p001-053", "record_id": "F-hepatitis-003", "decision": "match", "note": "AASLD 2018: ULN ALT nam 35 U/L"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-pilot-hbv-02-2", "decision": "match", "note": "WHO 2024: ULN ALT nữ người lớn 19 U/L"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-pilot-hbv-02-1", "decision": "match", "note": "AASLD 2025: ULN ALT nữ người lớn 25 U/L"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-pilot-hbv-01-2", "decision": "no", "note": "ULN ALT của nam; mẩu là nữ"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-pilot-hbv-01-1", "decision": "no", "note": "ULN ALT của nam; mẩu là nữ"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-hepatitis-008", "decision": "partial", "note": "EASL: ULN ≈ 40 IU/L chung hai giới, không tách nam/nữ"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-hepatitis-006", "decision": "match", "note": "AASLD/IDSA 2025: ULN ALT nữ 25 U/L"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-hepatitis-002", "decision": "match", "note": "WHO 2024: ULN ALT nữ 19 U/L"}
+{"atom_id": "A-1740_2026-p001-054", "record_id": "F-hepatitis-004", "decision": "match", "note": "AASLD 2018: ULN ALT nữ 25 U/L"}
+{"atom_id": "A-1740_2026-p001-057", "record_id": "F-hepatitis-010", "decision": "match", "note": "WHO 2024: APRI > 0,5 cho xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-057", "record_id": "F-pilot-hbv-10-2", "decision": "no", "note": "APRI cho xơ gan F4 (WHO 2015); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-057", "record_id": "F-pilot-hbv-10-1", "decision": "no", "note": "APRI cho xơ gan F4 (> 1); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-057", "record_id": "F-hepatitis-013", "decision": "no", "note": "APRI cho xơ gan F4 (WHO 2015); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-057", "record_id": "F-hepatitis-012", "decision": "no", "note": "APRI cho xơ gan F4 (> 1); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-057", "record_id": "F-hepatitis-122", "decision": "no", "note": "APRI xơ gan ở viêm gan C (HCV); khác bệnh và mức xơ hóa"}
+{"atom_id": "A-1740_2026-p001-058", "record_id": "F-pilot-hbv-05-1", "decision": "match", "note": "WHO 2024: FibroScan > 7 kPa cho xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-058", "record_id": "F-pilot-hbv-09-1", "decision": "no", "note": "FibroScan cho xơ gan F4 (> 12,5 kPa); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-058", "record_id": "F-hepatitis-009", "decision": "match", "note": "WHO 2024: FibroScan > 7 kPa cho xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-058", "record_id": "F-hepatitis-123", "decision": "no", "note": "độ cứng gan xơ gan ở viêm gan C (HCV); khác bệnh và mức xơ hóa"}
+{"atom_id": "A-1740_2026-p001-058", "record_id": "F-hepatitis-121", "decision": "no", "note": "FibroScan xơ gan trước điều trị viêm gan C; khác bệnh và mức xơ hóa"}
+{"atom_id": "A-1740_2026-p001-058", "record_id": "F-hepatitis-015", "decision": "no", "note": "EASL: ngưỡng xơ gan F4 (> 9 kPa, ALT bình thường); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-058", "record_id": "F-hepatitis-011", "decision": "no", "note": "WHO: FibroScan xơ gan F4 (> 12,5 kPa); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-059", "record_id": "F-hepatitis-122", "decision": "no", "note": "APRI xơ gan ở viêm gan C (HCV); khác bệnh"}
+{"atom_id": "A-1740_2026-p001-059", "record_id": "F-pilot-hbv-10-2", "decision": "match", "note": "WHO 2015 (bản trước): APRI > 2 cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-059", "record_id": "F-pilot-hbv-10-1", "decision": "match", "note": "WHO 2024: APRI > 1 cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-059", "record_id": "F-hepatitis-013", "decision": "match", "note": "WHO 2015 (bản trước): APRI > 2 cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-059", "record_id": "F-hepatitis-012", "decision": "match", "note": "WHO 2024: APRI > 1 cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-059", "record_id": "F-hepatitis-120", "decision": "no", "note": "FIB-4 xơ gan trước điều trị viêm gan C; khác chỉ số và khác bệnh"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-hepatitis-123", "decision": "no", "note": "độ cứng gan xơ gan ở viêm gan C (HCV); khác bệnh"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-pilot-hbv-09-1", "decision": "match", "note": "WHO 2024: FibroScan > 12,5 kPa cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-pilot-hbv-05-1", "decision": "no", "note": "FibroScan cho xơ hóa ≥ F2 (> 7 kPa); mẩu là xơ gan F4, bản ghi là xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-hepatitis-121", "decision": "no", "note": "FibroScan xơ gan trước điều trị viêm gan C; khác bệnh"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-hepatitis-015", "decision": "partial", "note": "EASL: ngưỡng xơ gan phụ thuộc ALT; MoH không phân theo ALT (> 9 kPa khi ALT bình thường)"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-hepatitis-014", "decision": "partial", "note": "EASL: ngưỡng xơ gan phụ thuộc ALT; MoH không phân theo ALT (> 12 kPa khi ALT tăng < 5×ULN)"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-hepatitis-011", "decision": "match", "note": "WHO 2024: FibroScan > 12,5 kPa cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-070", "record_id": "F-hepatitis-010", "decision": "match", "note": "WHO 2024: APRI > 0,5 (≥ F2) là tiêu chí điều trị, người lớn và vị thành niên"}
+{"atom_id": "A-1740_2026-p001-070", "record_id": "F-hepatitis-013", "decision": "no", "note": "APRI cho xơ gan F4 (WHO 2015); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-070", "record_id": "F-hepatitis-012", "decision": "no", "note": "APRI cho xơ gan F4 (> 1); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-070", "record_id": "F-pilot-hbv-10-2", "decision": "no", "note": "APRI cho xơ gan F4 (WHO 2015); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-070", "record_id": "F-pilot-hbv-10-1", "decision": "no", "note": "APRI cho xơ gan F4 (> 1); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-070", "record_id": "F-hepatitis-065", "decision": "no", "note": "INR xác định VGB cấp nặng; khác slot"}
+{"atom_id": "A-1740_2026-p001-071", "record_id": "F-hepatitis-009", "decision": "match", "note": "WHO 2024: FibroScan > 7 kPa (≥ F2) là tiêu chí điều trị"}
+{"atom_id": "A-1740_2026-p001-071", "record_id": "F-pilot-hbv-05-1", "decision": "match", "note": "WHO 2024: FibroScan > 7 kPa cho xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-071", "record_id": "F-hepatitis-015", "decision": "no", "note": "EASL: ngưỡng xơ gan F4 (> 9 kPa, ALT bình thường); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-071", "record_id": "F-hepatitis-014", "decision": "no", "note": "EASL: ngưỡng xơ gan F4 (> 12 kPa); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-071", "record_id": "F-hepatitis-011", "decision": "no", "note": "WHO: FibroScan xơ gan F4 (> 12,5 kPa); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-071", "record_id": "F-pilot-hbv-09-1", "decision": "no", "note": "FibroScan cho xơ gan F4 (> 12,5 kPa); mẩu là xơ hóa đáng kể ≥ F2, bản ghi là xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-072", "record_id": "F-hepatitis-013", "decision": "match", "note": "WHO 2015 (bản trước): APRI > 2 cho xơ gan F4 là tiêu chí điều trị"}
+{"atom_id": "A-1740_2026-p001-072", "record_id": "F-hepatitis-012", "decision": "match", "note": "WHO 2024: APRI > 1 cho xơ gan F4 là tiêu chí điều trị"}
+{"atom_id": "A-1740_2026-p001-072", "record_id": "F-pilot-hbv-10-2", "decision": "match", "note": "WHO 2015 (bản trước): APRI > 2 cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-072", "record_id": "F-pilot-hbv-10-1", "decision": "match", "note": "WHO 2024: APRI > 1 cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-072", "record_id": "F-hepatitis-010", "decision": "no", "note": "APRI > 0,5 cho xơ hóa ≥ F2; mẩu là xơ gan F4, bản ghi là xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-072", "record_id": "F-hepatitis-122", "decision": "no", "note": "APRI xơ gan ở viêm gan C (HCV); khác bệnh"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-hepatitis-015", "decision": "partial", "note": "EASL: ngưỡng xơ gan phụ thuộc ALT; MoH không phân theo ALT (> 9 kPa khi ALT bình thường)"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-hepatitis-014", "decision": "partial", "note": "EASL: ngưỡng xơ gan phụ thuộc ALT; MoH không phân theo ALT (> 12 kPa khi ALT tăng < 5×ULN)"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-hepatitis-011", "decision": "match", "note": "WHO 2024: FibroScan > 12,5 kPa cho xơ gan F4 là tiêu chí điều trị"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-pilot-hbv-09-1", "decision": "match", "note": "WHO 2024: FibroScan > 12,5 kPa cho xơ gan F4"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-hepatitis-009", "decision": "no", "note": "FibroScan > 7 kPa cho xơ hóa ≥ F2; mẩu là xơ gan F4, bản ghi là xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-pilot-hbv-05-1", "decision": "no", "note": "FibroScan > 7 kPa cho xơ hóa ≥ F2; mẩu là xơ gan F4, bản ghi là xơ hóa đáng kể ≥ F2"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-020", "decision": "partial", "note": "AASLD 2025 HBeAg+: ≥ 20.000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-018", "decision": "partial", "note": "AASLD 2018 HBeAg+: > 20.000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-017", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-016", "decision": "match", "note": "WHO 2024: HBV DNA > 2000 kèm ALT > ULN, không phân biệt HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-022", "decision": "match", "note": "EASL 2017: HBV DNA > 2000 kèm ALT > ULN (hoặc tổn thương mô học), mọi HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-021", "decision": "no", "note": "ngưỡng cho HBeAg âm tính; mẩu ghi quần thể HBeAg dương tính"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-1", "decision": "partial", "note": "AASLD 2025 HBeAg+: ≥ 20.000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-2", "decision": "match", "note": "WHO 2024: HBV DNA > 2000, không phân biệt HBeAg (locator ghi rõ)"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-3", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-08-1", "decision": "no", "note": "ngưỡng cho HBeAg âm tính; mẩu ghi quần thể HBeAg dương tính"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-021", "decision": "partial", "note": "AASLD 2025 HBeAg−: ≥ 2000 kèm ALT ≥ 2×ULN, MoH ALT > ULN (1–2×ULN: cân nhắc)"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-019", "decision": "partial", "note": "AASLD 2018 HBeAg−: > 2000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-017", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-016", "decision": "match", "note": "WHO 2024: HBV DNA > 2000 kèm ALT > ULN, không phân biệt HBeAg"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-022", "decision": "match", "note": "EASL 2017: HBV DNA > 2000 kèm ALT > ULN (hoặc tổn thương mô học), mọi HBeAg"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-020", "decision": "no", "note": "ngưỡng cho HBeAg dương tính; mẩu ghi quần thể HBeAg âm tính"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-pilot-hbv-08-1", "decision": "partial", "note": "AASLD 2025 HBeAg−: ≥ 2000; ALT ≥ 2×ULN điều trị, 1–2×ULN cân nhắc; MoH ALT > ULN"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-pilot-hbv-03-1", "decision": "no", "note": "ngưỡng cho HBeAg dương tính; mẩu ghi quần thể HBeAg âm tính"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-pilot-hbv-03-2", "decision": "match", "note": "WHO 2024: HBV DNA > 2000, không phân biệt HBeAg (locator ghi rõ)"}
+{"atom_id": "A-1740_2026-p001-075", "record_id": "F-pilot-hbv-03-3", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài"}
+{"atom_id": "A-1740_2026-p001-076", "record_id": "F-hepatitis-026", "decision": "match", "note": "EASL 2017: ALT > ULN kèm HBV DNA > ngưỡng (hoặc tổn thương mô học)"}
+{"atom_id": "A-1740_2026-p001-076", "record_id": "F-hepatitis-025", "decision": "match", "note": "AASLD/IDSA 2025: ALT ≥ 2×ULN (1–2×ULN: vùng không xác định, cân nhắc)"}
+{"atom_id": "A-1740_2026-p001-076", "record_id": "F-hepatitis-024", "decision": "match", "note": "AASLD 2018: ALT ≥ 2×ULN kèm HBV DNA vượt ngưỡng"}
+{"atom_id": "A-1740_2026-p001-076", "record_id": "F-hepatitis-023", "decision": "match", "note": "WHO 2024: ALT > ULN kèm HBV DNA > 2000"}
+{"atom_id": "A-1740_2026-p001-076", "record_id": "F-pilot-hbv-04-1", "decision": "partial", "note": "AASLD 2025: ALT ≥ 2×ULN cho 18–30 tuổi, HBeAg+, HBV DNA 20.000–10^7; MoH người lớn nói chung"}
+{"atom_id": "A-1740_2026-p001-077", "record_id": "F-hepatitis-026", "decision": "no", "note": "tiêu chí ALT cho người lớn; mẩu là vị thành niên (khác quần thể)"}
+{"atom_id": "A-1740_2026-p001-077", "record_id": "F-hepatitis-025", "decision": "no", "note": "tiêu chí ALT cho người lớn; mẩu là vị thành niên (khác quần thể)"}
+{"atom_id": "A-1740_2026-p001-077", "record_id": "F-hepatitis-024", "decision": "no", "note": "tiêu chí ALT cho người lớn; mẩu là vị thành niên (khác quần thể)"}
+{"atom_id": "A-1740_2026-p001-077", "record_id": "F-hepatitis-023", "decision": "no", "note": "tiêu chí ALT cho người lớn; mẩu là vị thành niên (khác quần thể)"}
+{"atom_id": "A-1740_2026-p001-077", "record_id": "F-pilot-hbv-04-1", "decision": "no", "note": "ALT cho người lớn 18–30 tuổi HBeAg+; mẩu là vị thành niên (khác quần thể)"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-050", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot (thời gian ALT tăng ở vị thành niên)"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-049", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot (thời gian ALT tăng ở vị thành niên)"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-048", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot (thời gian ALT tăng ở vị thành niên)"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-047", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot (thời gian ALT tăng ở vị thành niên)"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-052", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot (thời gian ALT tăng ở vị thành niên)"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-051", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot (thời gian ALT tăng ở vị thành niên)"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-052", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot (thời gian ALT tăng để chỉ định điều trị)"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-051", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot (thời gian ALT tăng để chỉ định điều trị)"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-039", "decision": "no", "note": "thời gian Peg-IFN cho đồng nhiễm HBV/HDV; khác slot (thời gian ALT tăng để chỉ định)"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot (thời gian ALT tăng để chỉ định điều trị)"}
+{"atom_id": "A-1740_2026-p001-087", "record_id": "F-hepatitis-026", "decision": "no", "note": "ALT khi HBV DNA > ngưỡng; mẩu là trường hợp không đo được HBV DNA (khác bối cảnh)"}
+{"atom_id": "A-1740_2026-p001-087", "record_id": "F-hepatitis-025", "decision": "no", "note": "ALT khi HBV DNA > ngưỡng; mẩu là trường hợp không đo được HBV DNA (khác bối cảnh)"}
+{"atom_id": "A-1740_2026-p001-087", "record_id": "F-hepatitis-024", "decision": "no", "note": "ALT khi HBV DNA > ngưỡng; mẩu là trường hợp không đo được HBV DNA (khác bối cảnh)"}
+{"atom_id": "A-1740_2026-p001-087", "record_id": "F-hepatitis-023", "decision": "no", "note": "ALT khi HBV DNA > ngưỡng; mẩu là trường hợp không đo được HBV DNA (khác bối cảnh)"}
+{"atom_id": "A-1740_2026-p001-087", "record_id": "F-pilot-hbv-04-1", "decision": "no", "note": "ALT cho 18–30 tuổi HBeAg+ có HBV DNA 20.000–10^7; mẩu là trường hợp không đo được HBV DNA"}
+{"atom_id": "A-1740_2026-p022-002", "record_id": "F-hepatitis-124", "decision": "no", "note": "tránh TDF khi phối hợp SOF/VEL hoặc LDV/SOF ở HIV/HCV; khác bệnh và bối cảnh (VGB mạn)"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-038", "decision": "match", "note": "EASL 2017: Peg-IFN alfa 48 tuần cho viêm gan B mạn"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-087", "decision": "no", "note": "thời gian DAA cho viêm gan C cấp; khác bệnh và thuốc"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-067", "decision": "no", "note": "ngưỡng thời gian xác định VGB cấp kéo dài; khác slot"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-052", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot; khác tiêu chí ngừng theo mất HBsAg"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-051", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot; khác tiêu chí ngừng theo mất HBsAg"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "thời gian HBV DNA không phát hiện trước ngừng NA (HBeAg âm); khác slot; khác tiêu chí ngừng theo mất HBsAg"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-050", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot; khác tiêu chí ngừng theo mất HBsAg"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-049", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot; khác tiêu chí ngừng theo mất HBsAg"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-048", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot; khác tiêu chí ngừng theo mất HBsAg"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-047", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot; khác tiêu chí ngừng theo mất HBsAg"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-050", "decision": "match", "note": "AASLD/IDSA 2025: điều trị thêm ≥ 1 năm sau chuyển đổi HBeAg trước khi ngừng NA"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-049", "decision": "match", "note": "EASL 2017: ≥ 12 tháng củng cố sau chuyển đổi HBeAg"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-048", "decision": "match", "note": "AASLD 2018: ≥ 12 tháng củng cố sau chuyển đổi HBeAg"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-047", "decision": "match", "note": "WHO 2024: ≥ 1 năm điều trị thêm sau chuyển đổi HBeAg"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "HBeAg âm: thời gian HBV DNA không phát hiện; mẩu là HBeAg dương sau chuyển đổi huyết thanh"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-052", "decision": "no", "note": "HBeAg âm: thời gian HBV DNA không phát hiện; mẩu là HBeAg dương sau chuyển đổi huyết thanh"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-051", "decision": "no", "note": "HBeAg âm: thời gian HBV DNA không phát hiện; mẩu là HBeAg dương sau chuyển đổi huyết thanh"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-052", "decision": "match", "note": "AASLD/IDSA 2025: HBV DNA không phát hiện ≥ 2 năm trước ngừng NA (HBeAg âm)"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-051", "decision": "match", "note": "EASL 2017: HBV DNA không phát hiện ≥ 3 năm trước ngừng NA (HBeAg âm)"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-pilot-hbv-07-1", "decision": "match", "note": "AASLD 2025: HBV DNA không phát hiện ≥ 2 năm trước ngừng NA (HBeAg âm)"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-050", "decision": "no", "note": "củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot với HBeAg âm"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-049", "decision": "no", "note": "củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot với HBeAg âm"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-048", "decision": "no", "note": "củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot với HBeAg âm"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-047", "decision": "no", "note": "củng cố sau chuyển đổi HBeAg (HBeAg dương); khác slot với HBeAg âm"}
