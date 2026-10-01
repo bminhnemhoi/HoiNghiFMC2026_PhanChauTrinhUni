@@ -40,3 +40,23 @@ def test_store_rows_valid_and_short():
         assert r["url"] and r["page_sha256"] and r["fetched_at"]
         assert foreign_store.long_text_fields(r) == [], r["record_id"]
     assert len({r["record_id"] for r in rows}) == len(rows)
+
+
+def test_repair_index_restores_lost_entries_from_file_hashes(tmp_path):
+    import hashlib
+    import json as _json
+
+    from vnsoc.match import sources
+
+    d = tmp_path / "data" / "cache" / "foreign"
+    d.mkdir(parents=True)
+    data = b"%PDF-1.4 fake"
+    sha = hashlib.sha256(data).hexdigest()
+    (d / (sha[:20] + ".pdf")).write_bytes(data)
+    (d / "index.json").write_text("{}", encoding="utf-8")
+    recs = [{"url": "https://who.int/x.pdf", "page_sha256": sha, "fetched_at": "2026-09-26"},
+            {"url": "https://who.int/y.pdf", "page_sha256": "0" * 64}]
+    assert sources.repair_index(recs, root=tmp_path) == (1, 1)
+    idx = _json.loads((d / "index.json").read_text(encoding="utf-8"))
+    assert idx["https://who.int/x.pdf"]["sha256"] == sha and not (d / "index.lock").exists()
+    assert sources.repair_index(recs, root=tmp_path) == (0, 1)          # idempotent

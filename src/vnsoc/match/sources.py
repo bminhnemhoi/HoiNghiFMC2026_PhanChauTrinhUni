@@ -14,6 +14,8 @@ import argparse
 import functools
 import datetime as dt
 import hashlib
+import os
+import time
 import html
 import json
 import re
@@ -129,9 +131,67 @@ def fetch(url: str, refresh: bool = False, timeout: int = 60, root=None) -> Fetc
     name = sha[:20] + ext
     (cache_dir(root) / name).write_bytes(data)
     fetched_at = dt.date.today().isoformat()
-    idx[url] = {"file": name, "sha256": sha, "fetched_at": fetched_at, "content_type": ctype, "final_url": r.url}
-    idx_file.write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_index_entry(url, {"file": name, "sha256": sha, "fetched_at": fetched_at, "content_type": ctype,
+                            "final_url": r.url}, root)
     return Fetched(url, cache_dir(root) / name, sha, fetched_at, ctype, _to_text(data, ctype))
+
+
+def write_index_entry(url: str, meta: dict, root=None) -> None:
+    """Add one entry to index.json under a lock file, re-reading the index first: several agents fetch in parallel and
+    a plain read-modify-write lost 226 entries (files kept, index lines overwritten; store audits of 2/10/2026)."""
+    lock = cache_dir(root) / "index.lock"
+    for _ in range(400):
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            break
+        except FileExistsError:
+            try:
+                if time.time() - lock.stat().st_mtime > 60:          # stale lock of a killed process
+                    lock.unlink(missing_ok=True)
+                    continue
+            except FileNotFoundError:
+                continue
+            time.sleep(0.05)
+    else:
+        raise TimeoutError(f"không lấy được {lock}")
+    try:
+        idx_file, idx = _index(root)
+        idx[url] = meta
+        tmp = idx_file.with_name("index.json.tmp")
+        tmp.write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
+        os.replace(tmp, idx_file)
+    finally:
+        os.close(fd)
+        lock.unlink(missing_ok=True)
+
+
+def repair_index(records: list[dict], root=None) -> tuple[int, int]:
+    """Restore index entries lost by concurrent writes: for every recorded page_sha256 absent from the index whose cached
+    file (named by its first 20 hex digits) still exists and hashes to exactly that value, add one entry keyed by the
+    record's URL (one entry per hash, so block_hashes is unaffected). Returns (restored, still missing)."""
+    d = cache_dir(root)
+    _, idx = _index(root)
+    have = {m["sha256"] for m in idx.values()}
+    todo: dict[str, dict] = {}
+    for r in records:
+        sha = r.get("page_sha256") or ""
+        if len(sha) == 64 and sha not in have:
+            todo.setdefault(sha, r)
+    restored = missing = 0
+    for sha, r in sorted(todo.items()):
+        f = next((f for f in sorted(d.glob(sha[:20] + ".*"))
+                  if f.suffix in (".pdf", ".html") and hashlib.sha256(f.read_bytes()).hexdigest() == sha), None)
+        if f is None:
+            missing += 1
+            continue
+        url = r.get("url") or f"sha256:{sha}"
+        key = url if url not in idx else f"{url}#restored-{sha[:12]}"
+        write_index_entry(key, {"file": f.name, "sha256": sha, "fetched_at": r.get("fetched_at"),
+                                "content_type": "application/pdf" if f.suffix == ".pdf" else "text/html",
+                                "final_url": url, "restored": "index entry rebuilt from the file hash"}, root)
+        idx[key] = {"sha256": sha}
+        restored += 1
+    return restored, missing
 
 
 def block_hashes(root=None) -> set[str]:
@@ -196,9 +256,17 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="sources")
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("fetch"); s.add_argument("url"); s.add_argument("--refresh", action="store_true")
+    sub.add_parser("repair-index", help="restore index entries lost by concurrent writes (from the cached files' hashes)")
     s = sub.add_parser("grep", help="search a cached source by URL or by its SHA-256 (full or a prefix of >= 12 hex)")
     s.add_argument("url"); s.add_argument("needle"); s.add_argument("--width", type=int, default=90)
     a = ap.parse_args(argv)
+    if a.cmd == "repair-index":
+        parts = paths().root / "data" / "interim" / "foreign_parts"
+        recs = [json.loads(x) for f in sorted(parts.glob("*.jsonl")) for x in f.read_text(encoding="utf-8").splitlines()
+                if x.strip()]
+        restored, missing = repair_index(recs)
+        print(f"khôi phục {restored} mục chỉ mục; {missing} mã băm vẫn không có tệp")
+        return 0
     if a.cmd == "grep" and re.fullmatch(r"[0-9a-f]{12,64}", a.url):
         _, idx = _index()
         shas = sorted({m["sha256"] for m in idx.values() if m["sha256"].startswith(a.url)})

@@ -7,6 +7,7 @@ found in that cached text (the same evidence check as the pilot, vnsoc.extract.p
 passage text is stored: every string field is at most 200 characters (legal rule: values + citation + locator only).
 
   $PY -m vnsoc.match.foreign_store            # merge + check -> foreign_values.jsonl, foreign_rejects.jsonl
+  $PY -m vnsoc.match.foreign_store --only ckd # check one group's parts only, write nothing (safe while agents run)
 """
 from __future__ import annotations
 
@@ -53,12 +54,29 @@ def load_parts(d: Path) -> list[dict]:
 
 
 def main(argv=None) -> int:
+    import argparse
+
     from vnsoc.match.sources import block_hashes
 
+    ap = argparse.ArgumentParser(prog="python -m vnsoc.match.foreign_store")
+    ap.add_argument("--only", help="check the parts of this group (<group>.jsonl, pilot__<group>.jsonl); write nothing")
+    args = ap.parse_args(argv)
     P = paths()
     parts = P.root / "data" / "interim" / "foreign_parts"
     rows = load_parts(parts)
     blocks = block_hashes()
+    if args.only:
+        mine = [json.loads(x) for f in (parts / f"{args.only}.jsonl", parts / f"pilot__{args.only}.jsonl") if f.exists()
+                for x in f.read_text(encoding="utf-8").splitlines() if x.strip()]
+        ids = [r.get("record_id") for r in rows]
+        bad = 0
+        for r in mine:
+            probs = check_record(r, blocks) + (["record_id trùng"] if ids.count(r.get("record_id")) > 1 else [])
+            if probs:
+                bad += 1
+                print(f"  LOẠI {r.get('record_id')}: {'; '.join(probs)[:300]}")
+        print(f"{args.only}: {len(mine)} bản ghi, {bad} bị loại (không ghi tệp)")
+        return 1 if bad else 0
     keep, bad, seen = [], [], set()
     for r in rows:
         probs = check_record(r, blocks)
