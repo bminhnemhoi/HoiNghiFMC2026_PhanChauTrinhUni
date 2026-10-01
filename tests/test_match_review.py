@@ -105,3 +105,13 @@ def test_foreign_batches_by_pairs_keep_atoms_whole():
     assert [b.count("\n- ") + b.startswith("- ") for b in out.values()] == [3, 3, 3]   # 3 pairs/atom, 5 max -> 1 atom each
     out = foreign_batches(cands, atoms, records, 99, max_pairs=6, tag="r1")
     assert list(out) == ["foreign__r1_g__01", "foreign__r1_g__02"]
+
+
+def test_batched_pairs_reads_existing_batch_files(tmp_path):
+    from vnsoc.match.review import batched_pairs
+
+    (tmp_path / "foreign__r2_g__01.md").write_text(
+        "### A-1 (2760/2023 tr.5)\nMoH: dose/num · x · y · quần thể: — · giá trị: 1\n- F-1: t · 2 · S (2020; full)\n"
+        "- F-2: t · 3 · S (2020; full)\n\n### A-2 (2760/2023 tr.6)\nMoH: …\n- F-1: t · 2 · S (2020; full)\n", encoding="utf-8")
+    (tmp_path / "superseded__r2_x__001.jsonl").write_text("{}\n", encoding="utf-8")
+    assert batched_pairs(tmp_path) == {("A-1", "F-1"), ("A-1", "F-2"), ("A-2", "F-1")}

@@ -86,6 +86,20 @@ def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int, do
     return out
 
 
+def batched_pairs(review_dir: Path) -> set[tuple[str, str]]:
+    """(atom_id, record_id) of every pair already written into a foreign batch file (logs/wf/review/foreign__*.md):
+    a later round never batches them again, even while their batch is still being reviewed."""
+    out = set()
+    for f in sorted(review_dir.glob("foreign__*.md")):
+        atom = None
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.startswith("### "):
+                atom = line[4:].split(" ", 1)[0]
+            elif line.startswith("- ") and atom:
+                out.add((atom, line[2:].split(":", 1)[0].strip()))
+    return out
+
+
 def superseded_batches(rows: list[dict], atoms: dict, size: int, tag: str = "") -> dict[str, str]:
     rows = sorted(rows, key=lambda r: (r["guideline"], r["atom_id"]))
     out = {}
@@ -257,7 +271,7 @@ def main(argv=None) -> int:
         if args.kind == "foreign":
             docs = set(args.docs.split(",")) if args.docs else None
             parts = sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl"))
-            done = {(x["atom_id"], x["record_id"]) for f in parts for x in _jsonl(f)}
+            done = {(x["atom_id"], x["record_id"]) for f in parts for x in _jsonl(f)} | batched_pairs(out)
             files = foreign_batches(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"), by_id, records,
                                     args.size, docs, done, args.tag, args.pairs)
             clash = sorted({f.stem for f in parts} & set(files))
