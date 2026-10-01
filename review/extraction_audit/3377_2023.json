@@ -1,0 +1,276 @@
+{
+  "n": 306,
+  "sampled": 40,
+  "ok": 36,
+  "fix": 4,
+  "error": 0,
+  "missed": 5,
+  "recall_total": 55,
+  "recall_pages": [
+    6,
+    8,
+    12,
+    15,
+    20
+  ],
+  "seed": 20260927,
+  "sampled_atom_ids": [
+    "A-3377_2023-004",
+    "A-3377_2023-007",
+    "A-3377_2023-015",
+    "A-3377_2023-019",
+    "A-3377_2023-020",
+    "A-3377_2023-029",
+    "A-3377_2023-036",
+    "A-3377_2023-037",
+    "A-3377_2023-040",
+    "A-3377_2023-055",
+    "A-3377_2023-058",
+    "A-3377_2023-061",
+    "A-3377_2023-062",
+    "A-3377_2023-066",
+    "A-3377_2023-069",
+    "A-3377_2023-073",
+    "A-3377_2023-094",
+    "A-3377_2023-095",
+    "A-3377_2023-101",
+    "A-3377_2023-105",
+    "A-3377_2023-123",
+    "A-3377_2023-131",
+    "A-3377_2023-133",
+    "A-3377_2023-145",
+    "A-3377_2023-150",
+    "A-3377_2023-160",
+    "A-3377_2023-161",
+    "A-3377_2023-163",
+    "A-3377_2023-180",
+    "A-3377_2023-186",
+    "A-3377_2023-208",
+    "A-3377_2023-218",
+    "A-3377_2023-219",
+    "A-3377_2023-239",
+    "A-3377_2023-250",
+    "A-3377_2023-253",
+    "A-3377_2023-254",
+    "A-3377_2023-259",
+    "A-3377_2023-267",
+    "A-3377_2023-276"
+  ],
+  "issues": [
+    {
+      "kind": "fix_mau",
+      "atom_id": "A-3377_2023-036",
+      "page": 9,
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:36",
+      "description": "Giá trị, trang, span đúng; ba lỗi nhỏ. (1) population.pregnancy = 'không có thai, không cho con bú (nhóm đặc biệt điều trị theo mục 2.2)': ghi chú vị trí của người trích trong population (trái giao thức §2: KHÔNG ghi chú của người trích vào đây). (2) vn[0].text chỉ nêu Pyramax; câu trả lời 'Pyramax + primaquin' (đúng theo câu nguồn) bị grader 1.3.2 chấm 5 (partial), trong khi mẩu anh em A-034 và A-045 ghi '+ primaquin' vào text nên cùng đáp án chấm 2. (3) required_terms thiếu purpose 'cắt cơn', trong khi A-038 (cùng condition) có purpose 'tiệt căn'.",
+      "proposed_fix": "Bỏ phần ngoặc ghi chú; thêm 'primaquin 7 hoặc 14 ngày / tafenoquine' vào text (thành thuốc nền như A-034/A-045); thêm required_terms.purpose = vi: cắt cơn; en: schizonticidal, blood-stage."
+    },
+    {
+      "kind": "fix_mau",
+      "atom_id": "A-3377_2023-037",
+      "page": 9,
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:37",
+      "description": "population.pregnancy = 'không có thai, không cho con bú (nhóm đặc biệt điều trị theo mục 2.2)': ghi chú vị trí của người trích trong population (trái giao thức §2: KHÔNG ghi chú của người trích vào đây). Giá trị 3 ngày, span, trang đúng.",
+      "proposed_fix": "Bỏ phần ngoặc: giữ 'không có thai, không cho con bú'."
+    },
+    {
+      "kind": "fix_mau",
+      "atom_id": "A-3377_2023-040",
+      "page": 9,
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:40",
+      "description": "Cùng ba lỗi như A-036: ghi chú vị trí trong population.pregnancy; text của hai mục vn không nêu primaquin/tafenoquine nên 'chloroquin + primaquin' và 'Pyramax + primaquin' bị chấm 5 (partial) (A-045 cùng cấu trúc câu thì chấm 2); required_terms thiếu purpose 'cắt cơn' (A-043 có purpose 'tiệt căn').",
+      "proposed_fix": "Như A-036: bỏ ngoặc; thêm '+ primaquin 7/14 ngày hoặc tafenoquine' vào text hai mục; thêm required_terms.purpose."
+    },
+    {
+      "kind": "fix_mau",
+      "atom_id": "A-3377_2023-058",
+      "page": 9,
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:58",
+      "description": "population.pregnancy = 'không có thai, không cho con bú (nhóm đặc biệt điều trị theo mục 2.2)': ghi chú vị trí của người trích trong population (trái giao thức §2: KHÔNG ghi chú của người trích vào đây). Ghi chú (không phải lý do fix): vn có mục key_drugs doxycycline cho 'quinin + doxycyclin' nên câu trả lời 'doxycyclin' đứng một mình cũng bị chấm 2; người trích đã khai lý do ở extraction.notes (cùng kiểu ở A-110).",
+      "proposed_fix": "Bỏ phần ngoặc. Với key_drugs doxycycline: chấp nhận theo quy ước 'thuốc phân biệt' của grader, hoặc đổi thành quinine + doxycycline khi bộ đọc đọc lại được."
+    },
+    {
+      "kind": "he_thong",
+      "id": "S1",
+      "atom_id": [
+        "034",
+        "035",
+        "036",
+        "037",
+        "038",
+        "039",
+        "040",
+        "041",
+        "042",
+        "043",
+        "044",
+        "045",
+        "046",
+        "047",
+        "058",
+        "087",
+        "088",
+        "211"
+      ],
+      "page": [
+        9,
+        11,
+        18
+      ],
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:34-47,58,87,88,211",
+      "description": "18 mẩu có ghi chú hoặc chỉ dẫn vị trí của người trích trong giá trị population: 15 mẩu (034-047, 058) '(nhóm đặc biệt điều trị theo mục 2.2)'; 087, 088 '(phụ nữ có thai: mục 2.3 c)'; 211 '(văn bản in 12 - > 15 tuổi)'. Câu hỏi sinh từ population sẽ lộ 'mục 2.2'. Lệnh tái hiện ở báo cáo .md (mục 4, S1): 18 dòng. Trong mẫu: 036, 037, 040, 058.",
+      "proposed_fix": "Kịch bản thay chuỗi: bỏ phần ngoặc, giữ 'không có thai, không cho con bú' / 'không có thai 3 tháng đầu' / '12 - < 15 tuổi' (lỗi soạn thảo của 211 đã nằm ở extraction.internal_conflict)."
+    },
+    {
+      "kind": "he_thong",
+      "id": "S2",
+      "atom_id": [
+        "036",
+        "038",
+        "040",
+        "043"
+      ],
+      "page": 9,
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:36,38,40,43",
+      "description": "Một câu nguồn tách thành hai mẩu theo mục đích (cắt cơn / tiệt căn) nhưng text của mỗi mẩu không nêu thuốc của mẩu kia, nên phác đồ đầy đủ của Bộ Y tế bị chấm 5 (partial=True) bởi grader 1.3.2: A-036 'Pyramax + primaquin' -> 5; A-040 'chloroquin + primaquin' -> 5; A-038 'Pyramax + primaquin' -> 5; A-043 'chloroquin + primaquin' -> 5. A-034 và A-045 (text có '+ primaquin') cùng đáp án -> 2. required_terms.purpose chỉ có ở A-038/A-043 (tiệt căn), thiếu ở các mẩu cắt cơn A-034/036/040/045.",
+      "proposed_fix": "Thêm thuốc kia vào text (cắt cơn: '+ primaquin hoặc tafenoquine'; tiệt căn: 'sau Pyramax/chloroquin') để thành thuốc nền, và thêm purpose 'cắt cơn' vào required_terms của A-034/036/040/045."
+    },
+    {
+      "kind": "he_thong",
+      "id": "S3",
+      "atom_id": [
+        "203",
+        "222",
+        "233",
+        "280"
+      ],
+      "page": [
+        17,
+        18,
+        19,
+        21
+      ],
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:203,222,233,280",
+      "description": "Cùng khái niệm 'số lần dùng mỗi ngày' nhưng đơn vị 'times' (A-203, 222, 233, 280) ở nơi khác là 'times/day' (A-156, 161, 201, 215, 241, 250, 256, 266, 276). Người trích ghi 'bộ đọc đọc chia N lần là times'. Hậu quả với grader 1.3.2: mẩu 'times' chấm 'N lần/ngày' là unit_mismatch (nhãn 5) dù đúng; mẩu 'times/day' chấm 'N lần' là unit_mismatch. Tái hiện: grade_short('Đáp án: 2 lần/ngày', A-222) -> label 5 unit_mismatch; 'Đáp án: 2 lần' -> label 2.",
+      "proposed_fix": "Bổ sung bộ đọc (chia N lần hoặc uống N lần kèm /ngày hoặc /24 giờ -> times/day) rồi đổi unit bốn mẩu sang times/day; nếu không bổ sung bộ đọc thì theo §5.6 chuyển bốn mẩu vào _skipped (unit_gap)."
+    },
+    {
+      "kind": "he_thong",
+      "id": "S4",
+      "atom_id": [
+        "032",
+        "048",
+        "049",
+        "050",
+        "090",
+        "100",
+        "149",
+        "155",
+        "199",
+        "230",
+        "280"
+      ],
+      "page": [
+        8,
+        9,
+        11,
+        15,
+        17,
+        18,
+        21
+      ],
+      "file_line": "data/interim/atoms_parts/3377_2023.jsonl:32,48,49,50,90,100,149,155,199,230,280",
+      "description": "Chủ ý 'không tạo mẩu trùng' khi văn bản nhắc lại khuyến cáo ở mục khác (11 ghi chú extraction.notes; _coverage.md nêu chính sách). §5.1 nói 'KỂ CẢ khi giá trị giống mẩu khác ... Bỏ các dòng này để tránh trùng sẽ làm lệch nhóm đối chứng'; §1 chỉ cho gộp vào tập vn khi CÙNG quần thể. Trên 5 trang kiểm: 5 mục tr.15 vắng (các mục bo_sot M1-M5), không có trong _skipped. Chính sách này còn làm mất mặt thứ hai của xung đột nội bộ (Bảng 1 tr.15 và tr.11).",
+      "proposed_fix": "Điều phối viên chọn: (a) bổ sung các mẩu nhắc lại, gắn internal_conflict hai phía khi có; hoặc (b) sửa giao thức §5.1 cho phép gộp lời nhắc lại cùng quần thể và ghi mỗi mục bị gộp vào _skipped (reason other)."
+    },
+    {
+      "kind": "bo_sot",
+      "id": "M1",
+      "page": 15,
+      "description": "Phụ lục I Bảng 1 tr.15: 'Liều tính theo cân nặng: Giờ đầu tiêm 2,4 mg/kg' (mọi cân nặng, không ngoại lệ trẻ < 20 kg). A-149 dùng cùng câu làm span nhưng vn chỉ có 'tối đa 7 ngày'. Khác quần thể tr.11 (A-092/093 chỉ trẻ > 20 kg và người lớn; A-100 trẻ < 20 kg 3 mg/kg), nên đây là mặt thứ hai của xung đột nội bộ.",
+      "proposed_fix": "Tạo mẩu dose 2,4 mg/kg (artesunat tiêm, giờ đầu, theo cân nặng) kèm extraction.internal_conflict (pages 11 và 15); gắn thêm internal_conflict vào A-092/A-093."
+    },
+    {
+      "kind": "bo_sot",
+      "id": "M2",
+      "page": 15,
+      "description": "Bảng 1 tr.15: 'tiêm nhắc lại 2,4 mg/kg vào giờ thứ 12' (dose; hoặc duration 12 giờ như A-094/095). Cùng lý do với M1.",
+      "proposed_fix": "Tạo mẩu dose và/hoặc duration tương ứng, internal_conflict như M1."
+    },
+    {
+      "kind": "bo_sot",
+      "id": "M3",
+      "page": 15,
+      "description": "Bảng 1 tr.15: 'Sau đó mỗi ngày tiêm 1 liều 2,4 mg/kg' (dose). Cùng lý do với M1.",
+      "proposed_fix": "Tạo mẩu dose 2,4 mg/kg/ngày từ ngày 2, internal_conflict như M1."
+    },
+    {
+      "kind": "bo_sot",
+      "id": "M4",
+      "page": 15,
+      "description": "Bảng 1 tr.15: 'cho đến khi người bệnh tỉnh, có thể uống và hấp thu được thì chuyển sang thuốc pyronaridin tetraphosphat - artesunat (Pyramax) x 3 ngày' (first_line + duration). Lời nhắc lại cùng quần thể với A-096..099 (tr.11): mức ranh giới.",
+      "proposed_fix": "Tạo hai mẩu (drugs, duration 3 ngày), hoặc ghi _skipped nếu điều phối viên chọn phương án (b) của S4."
+    },
+    {
+      "kind": "bo_sot",
+      "id": "M5",
+      "page": 15,
+      "description": "Chú ý Bảng 1 tr.15: 'Trường hợp không tiêm được tĩnh mạch thì có thể tiêm bắp' (cat, đường dùng). Lời nhắc lại cùng quần thể với A-091 (tr.11): mức ranh giới; ghi chú của A-155 nói 'trùng mẩu tr.11'.",
+      "proposed_fix": "Tạo mẩu first_line/cat 'im', hoặc ghi _skipped nếu chọn phương án (b) của S4."
+    },
+    {
+      "kind": "luu_y",
+      "id": "N1",
+      "page": 20,
+      "description": "Hai mục vắng ở _skipped với lý do hợp lệ (lỗi OCR đổi giá trị, đã xem ảnh): Bảng 11 dòng '≥ 1 - < 5 tuổi, 9 - < 18 kg' = ½ viên (OCR '1⁄4 viên 1⁄ viên 1 viên'); Bảng 12 dòng '17 - < 25 kg' = 1½ viên (OCR '11⁄2' đọc thành 5,5). Không tính là bỏ sót.",
+      "proposed_fix": "Không cần sửa mẩu. Tùy chọn: sidecar OCR sửa có ghi chép, hoặc cho phép đọc giá trị từ extraction.ocr_reading với ô đã xem ảnh."
+    },
+    {
+      "kind": "luu_y",
+      "id": "N2",
+      "page": [
+        7,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "description": "17/28 dòng _skipped là lỗi OCR đổi giá trị ô bảng (hơn 20 ô phân số hoặc chữ số); 10 dòng là khoảng trống bộ đọc ('KST/µl', 'cơn/24 giờ', 'ngày đầu tiên', 'hàng ngày', 'các ngày thứ 29, ngày thứ 43', 'a/b viên/ngày' với doses_per_day 2, 'chia 3 lần trong ngày' không ra /day, 'artesunat' đứng riêng trong câu có Pyramax); 1 dòng ambiguous_scope. Đã thử lại cả 28 dòng bằng bộ đọc hiện tại (grader 1.3.2): không dòng nào đọc được, mọi lý do còn hợp lệ.",
+      "proposed_fix": "Giữ nguyên; mở lại khi sidecar OCR hoặc bộ đọc được bổ sung."
+    },
+    {
+      "kind": "luu_y",
+      "id": "N3",
+      "atom_id": [
+        "208",
+        "209",
+        "210",
+        "211",
+        "212",
+        "213"
+      ],
+      "page": 18,
+      "description": "Span của sáu mẩu thân Bảng 5 (chloroquin theo tuổi) chỉ có dòng hàng, không có tên thuốc, đơn vị viên hay tiêu đề cột Ngày 1/2/3 (tiêu đề ở tr.17 và OCR bỏ dòng tiêu đề); A-208 còn chứa ô OCR sai ('2' thay ½ ngày 3, ô đó nằm ở _skipped). Giá trị, đơn vị, quần thể của mẩu đều đúng theo ảnh (nên chấm ok); người trích đã ghi trong notes.",
+      "proposed_fix": "Nếu span dùng làm đoạn oracle, thay bằng oracle_passage nối tiêu đề tr.17 với thân bảng tr.18."
+    },
+    {
+      "kind": "luu_y",
+      "id": "N4",
+      "page": [
+        6,
+        8,
+        12,
+        15,
+        20
+      ],
+      "description": "Mục mức C (tranh luận hoặc mô tả, không tính vào mẫu số bỏ sót; người trích loại có ghi lý do ở notes/coverage cho phần lớn): tr.6 thời gian trả kết quả 1 giờ/30 phút, nơi áp dụng RDT và PCR; tr.8 ba nguyên tắc chung (điều trị sớm đủ liều, kết hợp điều trị hỗ trợ, điều trị bệnh lý kèm theo); tr.12 'đề phòng hạ đường huyết và trụy tim mạch khi dùng quinin', 'kiểm soát nhiễm khuẩn khi sảy thai/đẻ non', 'phải tích cực điều trị diệt KST ở thai phụ'; tr.15 'pha thêm 5 ml natriclorua 0,9%'; tr.20 thành phần mỗi viên DHA-PPQ. Nếu điều phối viên muốn tính cả mục C thì tỉ lệ bỏ sót cao hơn 9,1%.",
+      "proposed_fix": "Không bắt buộc; ranh giới C có thể bàn lại ở §5.2 (phương thức hỗ trợ)."
+    }
+  ],
+  "needs_repair": true,
+  "summary": "Kiểm toán độc lập (AI, không phải người) 3377/2023 Sốt rét, 23 tr. OCR: 306 mẩu; atoms_merge --only LOẠI 0, schema OK 306, 306/306 span nguyên văn đúng trang (mã riêng, đọc thẳng lớp OCR), sha256 PDF khớp. Mẫu 40 (Random(20260927), đối chiếu ảnh trang): ok 36, fix 4, error 0; không sai giá trị, đơn vị, dấu so sánh, trang. 4 fix = A-036/037/040/058 (tr.9): ghi chú vị trí trong population (S1, 18 mẩu: 034-047, 058, 087, 088, 211); A-036/040 còn thiếu primaquin trong text nên 'Pyramax + primaquin' bị grader 1.3.2 chấm 5 (S2: 036, 038, 040, 043). Lỗi hệ thống khác: đơn vị 'times' thay 'times/day' (203, 222, 233, 280: 'N lần/ngày' bị unit_mismatch); S4 chủ ý gộp trùng trái §5.1. Độ phủ 5 trang (6, 8, 12, 15, 20): bỏ sót 5/55 = 9,1%, đều ở tr.15 Bảng 1 (S4); 2 mục OCR ở _skipped hợp lệ; cả 28 dòng _skipped thử lại bằng bộ đọc 1.3.2 vẫn hợp lệ. needs_repair = true (fix 10% >= 5%): vá bằng kịch bản, không cần trích lại. Giá trị OCR vẫn cần người so lại với ảnh.",
+  "auditor_model": "claude-sonnet-5"
+}

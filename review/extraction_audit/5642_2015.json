@@ -1,0 +1,121 @@
+{
+ "n": 739,
+ "sampled": 40,
+ "ok": 37,
+ "fix": 3,
+ "error": 0,
+ "missed": 0,
+ "recall_total": 48,
+ "recall_pages": [
+  18,
+  21,
+  40,
+  45,
+  46,
+  57,
+  81,
+  82
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-5642_2015-p030-092",
+  "A-5642_2015-p059-106",
+  "A-5642_2015-p030-168",
+  "A-5642_2015-p001-124",
+  "A-5642_2015-p001-074",
+  "A-5642_2015-p001-080",
+  "A-5642_2015-p059-114",
+  "A-5642_2015-p059-022",
+  "A-5642_2015-p030-218",
+  "A-5642_2015-p059-305",
+  "A-5642_2015-p001-110",
+  "A-5642_2015-p030-166",
+  "A-5642_2015-p001-073",
+  "A-5642_2015-p030-037",
+  "A-5642_2015-p059-288",
+  "A-5642_2015-p059-084",
+  "A-5642_2015-p030-147",
+  "A-5642_2015-p030-108",
+  "A-5642_2015-p001-008",
+  "A-5642_2015-p001-137",
+  "A-5642_2015-p030-207",
+  "A-5642_2015-p059-159",
+  "A-5642_2015-p059-250",
+  "A-5642_2015-p059-237",
+  "A-5642_2015-p030-048",
+  "A-5642_2015-p059-260",
+  "A-5642_2015-p001-013",
+  "A-5642_2015-p059-124",
+  "A-5642_2015-p001-146",
+  "A-5642_2015-p059-141",
+  "A-5642_2015-p001-072",
+  "A-5642_2015-p030-137",
+  "A-5642_2015-p030-057",
+  "A-5642_2015-p059-243",
+  "A-5642_2015-p059-045",
+  "A-5642_2015-p001-116",
+  "A-5642_2015-p059-042",
+  "A-5642_2015-p001-121",
+  "A-5642_2015-p001-057",
+  "A-5642_2015-p059-234"
+ ],
+ "issues": [
+  {
+   "atom_id": "A-5642_2015-p001-008",
+   "page": 14,
+   "description": "[fix] (data/interim/atoms_parts/5642_2015__p001-029.jsonl dòng 8; cùng lỗi ở -007, dòng 7) (c) required_terms chỉ có amount (250/500 mg); thiếu chiều ngưỡng “tối thiểu” (giao thức §5.5, “chiều ngưỡng”) trong khi vn.cmp = >= và intervention là “Thể tích dung môi tối thiểu…”. Đây là lỗi hệ thống S1 (7 mẩu, xem các mục dưới). Tái hiện: chạy C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/audit__5642_2015/audit_checks.py, mục 3.",
+   "proposed_fix": "Thêm required_terms {\"bound\": {\"vi\": [\"tối thiểu\", \"ít nhất\"], \"en\": [\"at least\", \"minimum\"]}} cho -007 và -008."
+  },
+  {
+   "atom_id": "A-5642_2015-p001-013",
+   "page": 15,
+   "description": "[fix] (data/interim/atoms_parts/5642_2015__p001-029.jsonl dòng 13; cùng lỗi ở -014, dòng 14) (c) “có thể kéo dài đến 21 ngày” là mức trần nhưng required_terms chỉ có severity (-013) / immune (-014); thiếu “kéo dài đến/tối đa” (§5.5, pha liều tối đa), trong khi cùng phần các mẩu “tối đa” khác có khóa phase/bound (-053 dòng 53, -122 dòng 122). Câu hỏi không nêu “tối đa” sẽ nhận đáp án 10–14 ngày (mức thường) là sai so với vn = 21. Lỗi S1.",
+   "proposed_fix": "Thêm required_terms {\"limit\": {\"vi\": [\"kéo dài đến\", \"tối đa\"], \"en\": [\"up to\", \"maximum\"]}} cho -013 và -014."
+  },
+  {
+   "atom_id": "A-5642_2015-p059-124",
+   "page": 71,
+   "description": "[fix] (data/interim/atoms_parts/5642_2015__p059-086.jsonl dòng 124; cùng lỗi ở -125 dòng 125 và p059-220 dòng 220, tr.80) (c)(e) intervention là “liều tối đa… khi có viêm màng não” (chú thích b: “có thể lên tới 100 mg/kg/ngày”), vn = 100 (<=), nhưng required_terms chỉ có age + complication, thiếu “tối đa”. Cùng người lớn dịch hạch có viêm màng não vẫn thuộc mức 50 mg/kg/ngày của Bảng 1 (tr.71), nên câu hỏi không nêu “tối đa” sẽ chấm sai đáp án 50. Các mẩu “tối đa” khác ở tr.30, 41 (p030-011, -100, -102) có khóa phase/limit. p059-220: thiếu “ít nhất/tối thiểu” cho “thời gian tối thiểu của thiểu niệu”. Ranh giới thêm: p001-042 (dòng 42, tr.19; required_terms rỗng, intervention nêu “mức liều thấp”, §5.5 pha liều thấp). Lỗi S1.",
+   "proposed_fix": "Thêm required_terms {\"limit\": {\"vi\": [\"tối đa\", \"lên tới\"], \"en\": [\"maximum\", \"up to\"]}} cho p059-124, -125; {\"bound\": {\"vi\": [\"ít nhất\", \"tối thiểu\"], \"en\": [\"at least\", \"minimum\"]}} cho p059-220."
+  },
+  {
+   "atom_id": "A-5642_2015-p001-130",
+   "page": 28,
+   "description": "[error, ngoài mẫu] (data/interim/atoms_parts/5642_2015__p001-029.jsonl dòng 130) mẩu không phải khuyến cáo: span “d. Uốn ván sơ sinh: điển hình xảy ra ở trẻ 3 - 28 ngày tuổi (trung bình 8 ngày)” là mô tả thể bệnh; extraction.notes tự ghi “mô tả thể bệnh”. Giao thức §1: “Không lấy câu mô tả, dịch tễ học”; cùng phần người trích bỏ các mô tả tương tự (EEG tr.14, DNT viêm não HSV tr.13, các thời kỳ uốn ván tr.26–27). Tái hiện: C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/audit__5642_2015/audit_checks.py, mục 5.",
+   "proposed_fix": "Xóa mẩu (hoặc gắn extraction.descriptive = true để bước câu hỏi loại khỏi tập xác nhận)."
+  },
+  {
+   "atom_id": "A-5642_2015-p059-040",
+   "page": 66,
+   "description": "[lỗi hệ thống S3, ranh giới; cùng loại: p059-229 (tr.81, dòng 229), p001-025/-026 (tr.18, dòng 25–26)] (data/interim/atoms_parts/5642_2015__p059-086.jsonl dòng 40) “số lượng bạch cầu máu ngoại vi thường tăng cao (> 12 G/l)”: extraction.ambiguity tự ghi “mức thường gặp… không ghi là ngưỡng hành động”; p059-229 (CRP “thường > 150 mg/l”) tự ghi “không ghi là ngưỡng chẩn đoán”. Giao thức §1 loại mô tả và giá trị xét nghiệm không phải ngưỡng hành động. p001-025/-026 (DNT “thường” > 1 g/l, < 0,5) có lý do dẫn chiếu mục 3.3 nên giữ được nhưng vẫn mang chữ “thường”. Tái hiện: C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/audit__5642_2015/audit_checks.py, mục 5.",
+   "proposed_fix": "Người điều phối quyết định: xóa p059-040 và p059-229, hoặc gắn extraction.descriptive = true và loại khỏi tập xác nhận ở bước câu hỏi; giữ p001-025/-026 kèm ghi chú."
+  },
+  {
+   "atom_id": "A-5642_2015-p001-008",
+   "page": null,
+   "description": "[lỗi hệ thống S2, 153 mẩu của data/interim/atoms_parts/5642_2015__p001-029.jsonl] section mở đầu bằng “Bài 1./2./3./4.” (24 + 72 + 30 + 27 mẩu) — nhãn không có trong PDF (verify_span --find 5642/2015 \"Bài 1\" → []); giao thức §2 yêu cầu đề mục “đúng như văn bản”. Hai phần còn lại dùng tiêu đề in (BỆNH …), nên chương Uốn ván bị tách thành “Bài 4. Bệnh uốn ván” (27 mẩu) và “BỆNH UỐN VÁN” (48 mẩu). Tái hiện: C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/audit__5642_2015/audit_checks.py, mục 4 (153).",
+   "proposed_fix": "Thay tiền tố bằng tiêu đề in: “Bài 1. Bệnh viêm não do virus Herpes simplex” → “BỆNH VIÊM NÃO DO VIRUS HERPES SIMPLEX”; “Bài 2. …” → “BỆNH VIÊM MÀNG NÃO NHIỄM KHUẨN”; “Bài 3. …” → “BỆNH THỦY ĐẬU”; “Bài 4. …” → “BỆNH UỐN VÁN” (thay chuỗi cơ học, không đụng trường khác)."
+  },
+  {
+   "atom_id": null,
+   "page": 19,
+   "description": "[bỏ sót có thể phục hồi, lỗi hệ thống S4, 13 dòng] Đọc lại 62 dòng _skipped bằng bộ đọc 1.3.2: 13 dòng nay đọc được và qua missing_vn_values: data/interim/atoms_parts/5642_2015__p001-029_skipped.jsonl dòng 5–13 (9 liều bảng tr.19 “Tổng liều/kg/ngày”: amikacin 20–30, gentamicin 5, ampicillin 150–300, cefotaxim 100–200, ceftazidim 60–150, ceftriazon 80–100, rifampin 10–20, vancomycin 20–60 mg/kg/ngày — dùng unit mg/kg/day + context.doses_per_day = 1 như Bảng 1 tr.71, A-p059-106; penicillin G 150.000–250.000 đv/kg dùng unit IU/kg), dòng 21 (diazepam ≤ 240 mg/ngày, tr.29), dòng 22 (midazolam khoảng 5–15 mg/giờ, tr.29); data/interim/atoms_parts/5642_2015__p030-058_skipped.jsonl dòng 1 (thiopental > 4 g/ngày, tr.30), dòng 17 (ivermectin 200 µg/kg/ngày, unit ug/kg, tr.58). Các dòng này hợp lệ lúc trích (bộ đọc cũ) nhưng nay không còn lý do. Tái hiện: C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/audit__5642_2015/audit_checks.py, mục 6 (13/13).",
+   "proposed_fix": "Trích lại 13 mẩu (đánh số tiếp -154…, -241…), chạy atoms_merge --only; 49 dòng còn lại vẫn hợp lệ."
+  },
+  {
+   "atom_id": null,
+   "page": null,
+   "description": "[thông tin, không tính vào missed] 5 mục của 8 trang kiểm độ phủ + 5 phần mục nằm trong _skipped với lý do còn đúng với bộ đọc 1.3.2: tr.21 Hib “2 liều” và “1 liều” (đơn vị liều), tr.81 “≥ 02 mẫu máu” (đơn vị mẫu), tr.40 Widal “hiệu giá > 1:160” (hiệu giá dạng 1:N), tr.81 “ngay trong giờ đầu” (không có chữ số; có thể làm mẩu cat), tr.46 dịch truyền mặn ngọt/Ringer lactat/acetat, tr.81 nền cefoperazol…, tr.82 hai dòng nền lớp carbapenem và ngưỡng bạch cầu hạt (trang in “< 0,5 x 109/.”).",
+   "proposed_fix": "Cần mở rộng bộ đọc: đơn vị đếm (liều, mũi, cơn, mẫu), hiệu giá 1:N, thuốc lactate ringer/cefoperazone, lớp carbapenem/cephalosporin 3–4/aminoglycoside; sau đó trích lại các dòng này."
+  },
+  {
+   "atom_id": "A-5642_2015-p001-013",
+   "page": 15,
+   "description": "[nit, không tính fix] cmp của “có thể đến/kéo dài đến” không nhất quán: None ở p001-013, -014, p030-024; <= ở p030-011, -014, -100, -102 và p059-124, -125. grade.matches chỉ dùng cmp cho kiểm tra biên mở nên không đổi kết quả chấm. Thêm: p030-168 (nhãn not_indicated cho “có thể không cần xét nghiệm”) và p001-110 (đọc “suy giảm miễn dịch nặng, thủy đậu biến chứng viêm não” là hai quần thể) chưa ghi extraction.ambiguity; bộ đọc đọc “penicillin” trơn và “penicillin phổ rộng” thành benzylpenicillin (p030-045, p059-084, p059-329).",
+   "proposed_fix": "Thống nhất cmp = <= cho mức trần; thêm extraction.ambiguity cho hai mẩu trên; lưu ý khi mở rộng bảng thuốc."
+  }
+ ],
+ "needs_repair": true,
+ "summary": "KHÔNG ĐẠT (needs_repair = true), chỉ cần vá cục bộ. Kiểm toán độc lập (AI, không phải bác sĩ) 739 mẩu 5642/2015 (3 phần, tr.13–86, grader 1.3.2): atoms_merge giữ 739, LOẠI 0; schema OK; mã riêng (PyMuPDF) xác nhận span nguyên văn đúng trang 739/739 và số trong vn có trong span; băm giao thức khớp. Mẫu 40 (seed 20260927): 37 ok, 3 fix (7,5% ≥ 5%), 0 error. Fix: A-p001-008, p001-013, p059-124 — required_terms thiếu “tối thiểu/kéo dài đến/tối đa” (§5.5); lỗi hệ thống S1 gồm 7 mẩu (thêm p001-007, -014, p059-125, -220). Độ phủ 8 trang (18, 21, 40, 45, 46, 57, 81, 82): 48 mục tự lập, bỏ sót thật 0; 5 mục và 5 phần mục nằm trong _skipped với lý do còn hợp lệ. Lỗi khác: 153 mẩu p001-029 có nhãn section “Bài N.” không có trong PDF; A-p001-130 là câu mô tả (error ngoài mẫu; p059-040, -229 tự ghi “không phải ngưỡng”); 13 dòng _skipped nay đọc được (9 liều bảng tr.19…).",
+ "auditor_model": "claude-sonnet-5"
+}

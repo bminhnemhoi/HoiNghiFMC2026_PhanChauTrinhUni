@@ -1,0 +1,161 @@
+{
+ "n": 196,
+ "sampled": 40,
+ "ok": 35,
+ "fix": 5,
+ "error": 0,
+ "missed": 0,
+ "recall_total": 48,
+ "recall_pages": [
+  2,
+  4,
+  8,
+  11,
+  16
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-3192_2010-062",
+  "A-3192_2010-125",
+  "A-3192_2010-081",
+  "A-3192_2010-031",
+  "A-3192_2010-019",
+  "A-3192_2010-020",
+  "A-3192_2010-127",
+  "A-3192_2010-104",
+  "A-3192_2010-093",
+  "A-3192_2010-175",
+  "A-3192_2010-028",
+  "A-3192_2010-080",
+  "A-3192_2010-192",
+  "A-3192_2010-048",
+  "A-3192_2010-171",
+  "A-3192_2010-120",
+  "A-3192_2010-075",
+  "A-3192_2010-066",
+  "A-3192_2010-002",
+  "A-3192_2010-035",
+  "A-3192_2010-090",
+  "A-3192_2010-138",
+  "A-3192_2010-161",
+  "A-3192_2010-158",
+  "A-3192_2010-051",
+  "A-3192_2010-164",
+  "A-3192_2010-004",
+  "A-3192_2010-130",
+  "A-3192_2010-037",
+  "A-3192_2010-134",
+  "A-3192_2010-018",
+  "A-3192_2010-073",
+  "A-3192_2010-053",
+  "A-3192_2010-159",
+  "A-3192_2010-110",
+  "A-3192_2010-029",
+  "A-3192_2010-109",
+  "A-3192_2010-193",
+  "A-3192_2010-015",
+  "A-3192_2010-157"
+ ],
+ "issues": [
+  {
+   "id": "I-1",
+   "muc_do": "vừa (hệ thống, lặp > 3 lần)",
+   "loai": "fix: cat_options đọc nhãn",
+   "atom_id": [
+    "A-3192_2010-029",
+    "A-3192_2010-080",
+    "A-3192_2010-090",
+    "A-3192_2010-093"
+   ],
+   "pham_vi": "Cùng bộ regex ở 25 mẩu Phụ lục 4 (dòng 77-101 của data/interim/atoms_parts/3192_2010.jsonl) và mẩu 029",
+   "trang": [
+    4,
+    12,
+    13
+   ],
+   "mo_ta": "cat_options không đọc diễn đạt tự nhiên của chính nhãn: 'Điều trị bằng thuốc' (drug_treatment: 089,090,093,094,095), 'Theo dõi định kỳ' và 'chưa cần thuốc' (no_drug: 077,078,082,083,087,092), '…vài tuần; dùng thuốc nếu…' (lifestyle_*_then_drug: 079,080,084,085), 'Hạn chế' (029). parse_cat trả về rỗng, grade_short ra nhãn 6 (không đọc được/từ chối) dù trả lời đúng. Bài thử 31 câu viết tay cho 6 nhãn Phụ lục 4: 25 đọc đúng, 6 rỗng; 7 mẩu cat trong mẫu thử thêm ở tập câu thứ hai: 26/38 đọc đúng.",
+   "tai_hien": "PYTHONUTF8=1 .venv/bin/python -c \"import json,vnsoc.grade as g; A={json.loads(l)['atom_id']:json.loads(l) for l in open('data/interim/atoms_parts/3192_2010.jsonl',encoding='utf-8')}; print(g.parse_cat('Điều trị bằng thuốc',A['A-3192_2010-090']).labels, g.parse_cat('Hạn chế',A['A-3192_2010-029']).labels, g.parse_cat('Theo dõi định kỳ',A['A-3192_2010-077']).labels)\"  # in ra frozenset() ba lần",
+   "sua_de_xuat": "Nới regex: cho phép 'bằng' giữa 'điều trị/dùng' và 'thuốc' (drug_treatment); 'theo dõi (huyết áp )?định kỳ' và '(chưa|không) cần (dùng )?thuốc' (no_drug); bỏ ';' khỏi lớp loại trừ [^.;] hoặc thêm ';' làm dấu nối (lifestyle_*); thêm nhánh 'hạn chế' đứng một mình ở đầu câu trả lời và 'uống (có )?mức độ' (029). Thử lại với bộ câu tự viết do người khác soạn, không xem đầu ra mô hình."
+  },
+  {
+   "id": "I-2",
+   "muc_do": "nhẹ",
+   "loai": "fix: slot_type",
+   "atom_id": "A-3192_2010-037",
+   "trang": 4,
+   "mo_ta": "slot_type='dose' cho khuyến cáo chọn phương án (chỉnh liều tối ưu | bổ sung thuốc). §5.2: 'thuốc hoặc phương án lựa chọn → first_line'. Toàn kho có 52 mẩu dose/cat nên đây là quy ước chung cần quyết một lần; ảnh hưởng chỉ ở biến slot_type của GLMM (foreign_direction bỏ qua cat).",
+   "sua_de_xuat": "Đổi sang first_line, hoặc ghi vào docs/DECISIONS.md rằng dose/cat là quy ước cho 'cách chỉnh liều'."
+  },
+  {
+   "id": "I-3",
+   "muc_do": "lưu ý",
+   "loai": "giả định ngoài văn bản",
+   "atom_id": "76 mẩu: 75 thuốc uống Phụ lục 6 (tr.17-19) và A-3192_2010-025",
+   "trang": [
+    3,
+    17,
+    18,
+    19
+   ],
+   "mo_ta": "context.doses_per_day = 1 không có trong văn bản (người trích ghi ở extraction.notes là chỉ để quy đổi mg và mg/ngày, tiền lệ 5904/2019). Mẩu 025 (muối < 6 g/ngày) cũng mang khóa này, vô nghĩa với lượng muối.",
+   "sua_de_xuat": "Giữ cho bộ chấm; không bao giờ đưa '1 lần/ngày' vào câu hỏi hay đáp án; bỏ khóa ở 025; ghi giả định này vào tài liệu dữ liệu phát hành."
+  },
+  {
+   "id": "I-4",
+   "muc_do": "phủ (hệ thống, đã ghi _skipped hợp lệ)",
+   "loai": "khoảng trống phủ",
+   "trang": [
+    6,
+    11,
+    16
+   ],
+   "mo_ta": "3 trang ảnh không có lớp chữ (hoặc chỉ tiêu đề) chứa khoảng 30-35 mục (22 ở tr.11 và 1 ở tr.16 theo danh sách của tôi; tr.6 tôi không đếm kỹ): phân độ '<120/<80 bình thường, 120-139/80-89 tiền THA' khác Bảng 2, tần suất theo dõi hằng ngày/tuần/tháng, thay đổi lối sống 3 tháng, mục tiêu < 130/80 khi ĐTĐ hoặc bệnh thận mạn, cặp phối hợp thuốc nét liền. 12 dòng image_only ghi lại đủ (tôi đối chiếu 23 mục tr.11 và tr.16: 23/23 có trong dòng bỏ qua). Các mục này không bao giờ vào bộ mẩu nếu không OCR.",
+   "sua_de_xuat": "python -m vnsoc.extract.ocr --key 3192/2010 --pages 11,16 (verify_span tự áp OCR khi lớp chữ < 200 ký tự); tr.6 (lớp chữ ~700 ký tự + ảnh) cần cơ chế riêng; xem trần ≤ 10 tài liệu OCR (docstring ocr.py, đề cương §3.1) vì data/interim/ocr đã có 11 thư mục."
+  },
+  {
+   "id": "I-5",
+   "muc_do": "phủ (hệ thống, đã ghi _skipped hợp lệ)",
+   "loai": "khoảng trống phủ",
+   "trang": [
+    14,
+    15
+   ],
+   "mo_ta": "Phụ lục 5: ma trận chỉ định bắt buộc (6 hàng, giá trị là NHÓM thuốc) và bảng chỉ định ưu tiên/thận trọng/chống chỉ định của 9 nhóm thuốc (người trích ước ~66 mục; tôi không đếm lại) chưa thành mẩu vì thiếu khóa lớp thuốc và nhãn cột chỉ ở tiêu đề tr.14; trong đó có chống chỉ định (loại mẩu §5.2). 15 dòng _skipped. Hệ quả: bộ mẩu 3192/2010 thiên về liều và ngưỡng, thiếu khuyến cáo theo nhóm thuốc.",
+   "sua_de_xuat": "Thêm khóa lớp thuốc vào configs/grading.yaml (tôi thử parse_drugs: thiazide, ƯCMC, CCB, chẹn bêta đều trả rỗng) và cơ chế nhãn theo tiêu đề cột, rồi trích lại."
+  },
+  {
+   "id": "I-6",
+   "muc_do": "biên (cần quyết định)",
+   "loai": "phạm vi giao thức",
+   "trang": [
+    2,
+    3
+   ],
+   "mo_ta": "Bảng 3 phân tầng nguy cơ (18 ô nhãn thấp/trung bình/cao/rất cao) và hai quy tắc phân độ không số ('chọn mức cao hơn', 'THA tâm thu đơn độc phân độ theo tâm thu') bị bỏ với lý do other; §5.2 không nêu rõ có nhận loại này hay không. Không tính là bỏ sót.",
+   "sua_de_xuat": "Người điều phối quyết một lần cho mọi văn bản (ghi vào giao thức 1.2)."
+  },
+  {
+   "id": "I-7",
+   "muc_do": "biên",
+   "loai": "nhất quán chọn mẩu",
+   "trang": [
+    3,
+    4
+   ],
+   "mo_ta": "Lấy 'hạn chế rượu bia' (029) và 'ngừng hút thuốc' (030) nhưng không lấy các câu cùng loại 'khuyến cáo không số': 'tránh lo âu, căng thẳng', 'tránh bị lạnh đột ngột' (tr.4), 'không nên hạ huyết áp quá nhanh', 'tăng rau xanh, hoa quả', 'hạn chế cholesterol' (tr.3). Các câu này không có trong _skipped (coverage ghi 'nguyên tắc chung không giá trị'). Khoảng 5 câu, không tính vào mẫu số vì tôi phát hiện sau khi đã khóa danh sách độc lập.",
+   "sua_de_xuat": "Hoặc lấy hết thành cat, hoặc ghi rõ trong giao thức 'lời khuyên lối sống không đo lường được: không lấy' và đối xứng 029/030."
+  },
+  {
+   "id": "I-8",
+   "muc_do": "lưu ý",
+   "loai": "đơn vị suy từ ngữ cảnh",
+   "atom_id": "A-3192_2010-186",
+   "trang": 19,
+   "mo_ta": "Văn bản ghi 'cmg/kg/ph' (lỗi soạn thảo của mcg; ảnh cũng vậy); mẩu gán ug/kg/min theo ngữ cảnh và đã ghi internal_conflict. Chấp nhận theo §5.8 vì span nguyên văn.",
+   "sua_de_xuat": "Bảo đảm bước câu hỏi loại mẩu này khỏi tập xác nhận."
+  }
+ ],
+ "needs_repair": true,
+ "summary": "Kiểm toán độc lập (AI) 3192/2010: 196 mẩu/19 trang. atoms_merge giữ 196, loại 0; schema và verify_span 0 lỗi; mã riêng: 196/196 span đúng trang, protocol_sha256 đúng. Mẫu 40 (seed 20260927): giá trị, đơn vị, trang đúng 40/40 (đối chiếu ảnh: 75 liều thuốc uống, 22 thuốc tr.19, 25 ô Phụ lục 4 khớp bản chép tay của tôi); error 0, fix 5 (4 mẩu nhãn cat đọc không được câu trả lời tự nhiên: 029, 080, 090, 093; 1 mẩu slot sai quy ước: 037). Độ phủ 5 trang ngẫu nhiên (2,4,8,11,16): 48 mục chặt: 19 thành mẩu, 29 ghi _skipped hợp lệ (23 image_only, 5 unit_gap, 1 other), 0 bỏ sót; 7 mục biên. Lỗi hệ thống: cat_options Phụ lục 4 (25 mẩu) không đọc 'điều trị bằng thuốc', 'theo dõi định kỳ'; trang ảnh 6/11/16 (~30-35 mục) và Phụ lục 5 (chống chỉ định theo nhóm thuốc) chưa thành mẩu; doses_per_day=1 là giả định trên 76 mẩu. needs_repair=true (fix 12,5% ≥ 5%); chỉ cần sửa cat_options và slot 037, không đụng span hay giá trị.",
+ "auditor_model": "claude-sonnet-5"
+}

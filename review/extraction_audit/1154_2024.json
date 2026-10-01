@@ -1,0 +1,224 @@
+{
+  "n": 450,
+  "sampled": 40,
+  "ok": 34,
+  "fix": 6,
+  "error": 0,
+  "missed": 1,
+  "recall_total": 75,
+  "recall_pages": [
+    8,
+    9,
+    13,
+    16,
+    21
+  ],
+  "seed": 20260927,
+  "sampled_atom_ids": [
+    "A-1154_2024-004",
+    "A-1154_2024-007",
+    "A-1154_2024-036",
+    "A-1154_2024-037",
+    "A-1154_2024-040",
+    "A-1154_2024-055",
+    "A-1154_2024-058",
+    "A-1154_2024-062",
+    "A-1154_2024-069",
+    "A-1154_2024-073",
+    "A-1154_2024-095",
+    "A-1154_2024-101",
+    "A-1154_2024-105",
+    "A-1154_2024-123",
+    "A-1154_2024-131",
+    "A-1154_2024-145",
+    "A-1154_2024-150",
+    "A-1154_2024-160",
+    "A-1154_2024-161",
+    "A-1154_2024-180",
+    "A-1154_2024-186",
+    "A-1154_2024-208",
+    "A-1154_2024-219",
+    "A-1154_2024-239",
+    "A-1154_2024-250",
+    "A-1154_2024-254",
+    "A-1154_2024-259",
+    "A-1154_2024-267",
+    "A-1154_2024-276",
+    "A-1154_2024-315",
+    "A-1154_2024-318",
+    "A-1154_2024-322",
+    "A-1154_2024-327",
+    "A-1154_2024-341",
+    "A-1154_2024-349",
+    "A-1154_2024-389",
+    "A-1154_2024-396",
+    "A-1154_2024-403",
+    "A-1154_2024-424",
+    "A-1154_2024-449"
+  ],
+  "issues": [
+    {
+      "atom_id": [
+        "A-1154_2024-050",
+        "A-1154_2024-160",
+        "A-1154_2024-315",
+        "A-1154_2024-352",
+        "A-1154_2024-353",
+        "A-1154_2024-372"
+      ],
+      "page": [
+        10,
+        13,
+        20,
+        23,
+        23,
+        25
+      ],
+      "severity": "fix (hệ thống, 6 mẩu)",
+      "issue": "Giá trị 'X tuần Y ngày' (Y≠0) bị cắt ngày: vn ghi 34 cho '≤ 34 tuần 6 ngày' (160), 11–13 cho '11–13 tuần 6 ngày' (050, 315, 372), 20–36 cho '20–36 tuần 6 ngày' (352, 353). extraction.notes và coverage.md có ghi nhưng giá trị so khớp mất 6 ngày. Tái hiện (grade.parse_values, mẩu 160): '< 34 tuần' khớp vàng; 'dưới 35 tuần' không khớp; mẩu 315: '11 - 14 tuần' không khớp. Hệ quả ở bước ghép/chấm: lệch 6 ngày với nguồn nước ngoài không thấy được (ví dụ ngưỡng '<34 tuần' bị coi trùng '≤34 tuần 6 ngày').",
+      "suggested_fix": "Giao thức §5.6 (bộ đọc không hỗ trợ thì không tạo mẩu): hoặc chuyển 6 mẩu sang _skipped (reason other, 'weeks_days'), hoặc người điều phối mở rộng bộ đọc gộp tuần+ngày (34w6d = 34,857 tuần) rồi cập nhật vn; tạm thời loại 6 mẩu khỏi tập xác nhận."
+    },
+    {
+      "atom_id": [
+        "A-1154_2024-154",
+        "A-1154_2024-155",
+        "A-1154_2024-156",
+        "A-1154_2024-447",
+        "A-1154_2024-448",
+        "A-1154_2024-450"
+      ],
+      "page": [
+        13,
+        13,
+        13,
+        31,
+        31,
+        31
+      ],
+      "severity": "fix (hệ thống, 6 mẩu)",
+      "issue": "Cùng quần thể (thai kỳ) và cùng nhóm thuốc (ức chế men chuyển, chẹn thụ thể angiotensin II, lợi tiểu kháng aldosterone/mineralocorticoid) nhưng nhãn vàng khác nhau: tr.13 'thường được tránh trong thai kỳ' → not_indicated (154–156); Phụ lục 6 tr.31 'Chống chỉ định' → contraindicated (447, 448, 450). Chưa gắn extraction.internal_conflict (chỉ có ghi chú), trong khi 444/445 (cùng kiểu) đã gắn. Tái hiện: grade.parse_values('Chống chỉ định') trên 154 → contraindicated, không khớp vàng not_indicated; trên 447 khớp; 'nên tránh' thì ngược lại.",
+      "suggested_fix": "Gắn extraction.internal_conflict (pages [13, 31]) cho cả 6 mẩu để bước câu hỏi loại khỏi tập xác nhận, hoặc thống nhất một nhãn / cho vn của nhóm 154–156 chứa cả not_indicated và contraindicated."
+    },
+    {
+      "atom_id": [
+        "A-1154_2024-038",
+        "A-1154_2024-039",
+        "A-1154_2024-040",
+        "A-1154_2024-043",
+        "A-1154_2024-239",
+        "A-1154_2024-240"
+      ],
+      "page": [
+        8,
+        8,
+        8,
+        9,
+        17,
+        17
+      ],
+      "severity": "fix (hệ thống, 6 mẩu)",
+      "issue": "Span không chứa mệnh đề điều kiện xác định quần thể, dù mệnh đề nằm cùng gạch cha trên cùng trang và còn chỗ trong 600 ký tự: 038–040 thiếu 'Nếu protein niệu (-), xuất hiện ít nhất một trong các triệu chứng sau'; 043 thiếu 'Tăng HA mạn kèm protein niệu trước 20 tuần thai kỳ và xuất hiện ít nhất 1 trong các dấu hiệu sau'; 239–240 thiếu 'Nếu không đáp ứng, vẫn co giật sau 20 phút tấn công lại bằng Magie sulphat hoặc nếu tái phát hơn 2 lần…'. Giao thức §2: span 'chứa đủ giá trị và quần thể'; population/required_terms của các mẩu này có đúng điều kiện nên đáp án không sai, nhưng oracle passage thiếu điều kiện.",
+      "suggested_fix": "Mở rộng span tới đầu gạch cha (đã kiểm: 038 = 291, 039/040 = 454, 043 = 473, 239/240 = 286 ký tự; đều nguyên văn trên trang); chạy lại atoms_merge."
+    },
+    {
+      "atom_id": [
+        "A-1154_2024-403",
+        "A-1154_2024-404",
+        "A-1154_2024-405",
+        "A-1154_2024-406",
+        "A-1154_2024-407",
+        "A-1154_2024-408",
+        "A-1154_2024-409",
+        "A-1154_2024-410",
+        "A-1154_2024-411",
+        "A-1154_2024-412",
+        "A-1154_2024-413",
+        "A-1154_2024-414"
+      ],
+      "page": 30,
+      "severity": "fix (hệ thống, 12 mẩu)",
+      "issue": "Phụ lục 4 (phân độ HA đo tại phòng khám, 6 phân độ × HATT/HATTr) là bảng chung, văn bản không nói riêng thai kỳ; population.pregnancy = 'phụ nữ mang thai (phạm vi hướng dẫn)' là suy luận của người trích (khác 415–427 cùng trang ghi 'bệnh nhân tăng huyết áp'). Ngưỡng 'THA độ 2 (nặng): ≥160 và/hoặc ≥100' (409–410) mâu thuẫn với 3.1.3 tr.9 'Tăng HA nặng: HATT ≥160 hoặc HATTr ≥110' (044) nhưng chỉ ghi ambiguity, không có internal_conflict.",
+      "suggested_fix": "Hoặc đổi population thành 'người lớn tăng huyết áp (bảng chung)' / bỏ khóa pregnancy cho 403–414, hoặc loại Phụ lục 4–5 khỏi tập xác nhận ở bước kiểm ngữ cảnh; gắn internal_conflict (pages [30, 9]) cho 410 (và 409)."
+    },
+    {
+      "atom_id": "A-1154_2024-036",
+      "page": 8,
+      "severity": "fix (nhẹ)",
+      "issue": "'≥ 2 (+) với que thử nước tiểu' ghi unit 'index' (thang bán định lượng, không phải đơn vị); extraction.unit_note thừa nhận kiểu trả lời '++' không được bộ đọc hiểu là 2. Giao thức §5.6 cấm thay đơn vị để qua kiểm.",
+      "suggested_fix": "Chuyển thành mẩu cat (nhãn 1+, 2+, ≥3+) hoặc ghi _skipped (unit_gap: thang dấu cộng)."
+    },
+    {
+      "atom_id": "A-1154_2024-043",
+      "page": 9,
+      "severity": "fix + bỏ sót (nhẹ)",
+      "issue": "Span có 'creatinin huyết thanh > 1,1 mg/dl HOẶC nồng độ creatinin tăng gấp đôi' nhưng vn chỉ có >1,1 mg/dL: thiếu giá trị thay thế cùng quần thể (tiêu chí (e)). 'Gấp đôi' chỉ được ghi 'không chữ số' trong coverage.md, trang 9 không có dòng nào trong _skipped (giao thức §5.6 yêu cầu).",
+      "suggested_fix": "Thêm dòng _skipped (reason other: 'gấp đôi' không có chữ số) hoặc thêm vn cat/num (gấp 2 lần nền) nếu bộ đọc hỗ trợ; ghi chú ở 043."
+    },
+    {
+      "atom_id": "A-1154_2024-254",
+      "page": 17,
+      "severity": "fix (nhẹ)",
+      "issue": "Câu 'Nếu thai nhi không có khả năng sống, kết thúc thai kỳ càng sớm càng tốt…' thuộc gạch 'Tuổi thai 28-34 tuần, sử dụng liệu pháp trưởng thành phổi…' (cùng đoạn); population không có gestational_age 28–34 và không gắn ambiguity; quần thể rộng hơn nguồn có thể cho phép.",
+      "suggested_fix": "Thêm gestational_age '28-34 tuần' vào population (quần thể hẹp nhất, §5.7) hoặc gắn extraction.ambiguity."
+    },
+    {
+      "atom_id": [
+        "A-1154_2024-138",
+        "A-1154_2024-144"
+      ],
+      "page": [
+        12,
+        13
+      ],
+      "severity": "fix (nhẹ)",
+      "issue": "Cùng quần thể (TSG có dấu hiệu nặng, tuyến chuyên sâu, mục Kiểm soát huyết áp) có hai 'ngưỡng điều trị' khác nhau trong văn bản: tr.12 'Ngưỡng điều trị: nếu HA ≥ 140/90' (138) và tr.13 'Ngưỡng HA điều trị: HA ≥ 160/110' cho nhóm thuốc tác dụng nhanh (144). 144 có drug_group 'tác dụng nhanh' trong required_terms còn 138 chỉ có condition; chưa gắn internal_conflict hay ambiguity.",
+      "suggested_fix": "Gắn extraction.ambiguity hoặc internal_conflict (pages [12, 13]) cho cả hai; thêm required_terms phân biệt (điều trị nói chung / thuốc tác dụng nhanh) cho 138."
+    },
+    {
+      "atom_id": [
+        "A-1154_2024-440",
+        "A-1154_2024-441"
+      ],
+      "page": 31,
+      "severity": "fix (nhẹ)",
+      "issue": "cat_options của nhãn indicated không khớp văn bản vàng ngắn 'Mổ lấy thai cấp cứu' (chỉ khớp khi có cả cụm 'khi có …' của span; 'nên mổ lấy thai cấp cứu' cũng không khớp). Tái hiện: grade.parse_values('Mổ lấy thai cấp cứu') trên 440 trả về danh sách rỗng.",
+      "suggested_fix": "Thêm mẫu 'mo lay thai' vào indicated (như 'dat noi khi quan' ở 131 và 239)."
+    },
+    {
+      "atom_id": "A-1154_2024-139",
+      "page": 12,
+      "severity": "fix (nhẹ)",
+      "issue": "Văn bản vàng 'có thể kiểm soát ngay mà không cần đợi đủ thời gian 2 lần đo chẩn đoán' khớp cả treat_immediately và wait_confirm (mẫu 'doi du thoi gian 2 lan do' không loại phủ định 'khong can').",
+      "suggested_fix": "Thêm lookbehind phủ định 'khong can' vào mẫu của nhãn wait_confirm."
+    },
+    {
+      "atom_id": "A-1154_2024-079",
+      "page": 11,
+      "severity": "fix (nhẹ, đã ghi ambiguity)",
+      "issue": "'Siêu âm thai ít nhất 1 tuần/lần' nghĩa là khoảng cách tối đa 1 tuần nhưng vn là 1 tuần không có cmp (người trích chọn vậy vì bộ đọc đọc 'ít nhất' thành dấu lớn hơn hoặc bằng): đáp án '2 lần/tuần' bị chấm sai dù nằm trong khuyến cáo. Mẩu 082 cùng kiểu câu được viết thành tần suất tối thiểu 1 lần/tuần là đúng.",
+      "suggested_fix": "Viết lại dạng tần suất (schedule, times/week, cmp lớn hơn hoặc bằng) như 082, hoặc dùng cmp nhỏ hơn hoặc bằng khi bộ đọc hỗ trợ khoảng cách."
+    },
+    {
+      "atom_id": [
+        "A-1154_2024-161",
+        "A-1154_2024-180"
+      ],
+      "page": [
+        13,
+        14
+      ],
+      "severity": "thông tin (không tính vào fix)",
+      "issue": "Cùng quần thể TSG nặng, tuyến chuyên sâu: tr.13 'Chấm dứt thai kỳ khi tuổi thai ≥ 34 tuần' (161), tr.14 mục 34–36w6d 'khuyến cáo … nếu TSG nặng, khống chế được HA, sau corticoid' và 'cân nhắc …' (180), và 'thai trên 37 tuần: khuyến cáo kết thúc' — có thể bị coi là không nhất quán.",
+      "suggested_fix": "Cân nhắc gắn ambiguity cho 161; không cần sửa giá trị."
+    },
+    {
+      "page": 9,
+      "severity": "bỏ sót (1/75)",
+      "issue": "Mục 'nồng độ creatinin tăng gấp đôi' (tiêu chuẩn TSG trên nền THA mạn) không có mẩu và không có dòng _skipped; xem 043.",
+      "suggested_fix": "Như 043."
+    }
+  ],
+  "needs_repair": true,
+  "summary": "1154/2024: 450 mẩu; atoms_merge giữ 450, loại 0; schema và verify_span 0 lỗi; mã riêng (PyMuPDF) xác nhận 450/450 span nguyên văn đúng trang. Mẫu 40 (seed 20260927): ok 34, fix 6, error 0 (không sai giá trị/đơn vị/trang). Độ phủ 5 trang (8,9,13,16,21): bỏ sót 1/75 (creatinin tăng gấp đôi, tr.9, chỉ ghi ở coverage.md) và 1 mục bỏ qua hợp lệ (khoảng HA mục tiêu tr.13). needs_repair=true vì fix 15% (≥5%). Lỗi hệ thống: (1) 6 mẩu 'X tuần 6 ngày' mất phần ngày (050,160,315,352,353,372): '<34 tuần' bị chấm đúng cho ≤34w6d; (2) ƯCMC/chẹn thụ thể AT II/lợi tiểu kháng aldosterone: not_indicated tr.13 (154–156) ngược contraindicated tr.31 (447,448,450), chưa gắn internal_conflict; (3) span thiếu mệnh đề điều kiện của gạch cha dù còn chỗ (038–040,043,239,240); (4) 12 mẩu Phụ lục 4 (403–414) gán 'phụ nữ mang thai' cho bảng HA chung. Sửa nhắm khoảng 38 mẩu, không cần trích lại.",
+  "auditor_model": "claude-sonnet-5"
+}

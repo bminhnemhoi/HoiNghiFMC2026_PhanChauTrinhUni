@@ -1,0 +1,148 @@
+{
+ "n": 65,
+ "sampled": 40,
+ "ok": 36,
+ "fix": 4,
+ "error": 0,
+ "missed": 2,
+ "recall_total": 58,
+ "recall_pages": [
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-6101_2019-031",
+  "A-6101_2019-063",
+  "A-6101_2019-021",
+  "A-6101_2019-008",
+  "A-6101_2019-005",
+  "A-6101_2019-061",
+  "A-6101_2019-032",
+  "A-6101_2019-026",
+  "A-6101_2019-024",
+  "A-6101_2019-044",
+  "A-6101_2019-007",
+  "A-6101_2019-020",
+  "A-6101_2019-060",
+  "A-6101_2019-012",
+  "A-6101_2019-051",
+  "A-6101_2019-043",
+  "A-6101_2019-030",
+  "A-6101_2019-019",
+  "A-6101_2019-017",
+  "A-6101_2019-001",
+  "A-6101_2019-009",
+  "A-6101_2019-023",
+  "A-6101_2019-035",
+  "A-6101_2019-041",
+  "A-6101_2019-040",
+  "A-6101_2019-013",
+  "A-6101_2019-046",
+  "A-6101_2019-033",
+  "A-6101_2019-010",
+  "A-6101_2019-034",
+  "A-6101_2019-053",
+  "A-6101_2019-048",
+  "A-6101_2019-014",
+  "A-6101_2019-028",
+  "A-6101_2019-004",
+  "A-6101_2019-038",
+  "A-6101_2019-065",
+  "A-6101_2019-002",
+  "A-6101_2019-054",
+  "A-6101_2019-059"
+ ],
+ "issues": [
+  {
+   "atom_id": "A-6101_2019-005; A-6101_2019-008",
+   "page": 4,
+   "severity": "fix (trung bình)",
+   "description": "[fix] (d) data/interim/atoms_parts/6101_2019.jsonl dòng 5 và 8 (cả hai thuộc mẫu): mẩu 'đường dùng kháng sinh' (005 tĩnh mạch ban đầu, 008 uống duy trì) có cat_options đọc CẢ HAI nhãn iv và oral từ chính câu Bộ Y tế, vì span chung của 005–008 nêu cả 'kháng sinh tĩnh mạch ít nhất hai tuần, sau đó … đường uống': parse_values(span) = {iv, oral} trong khi vn chỉ có một nhãn. Tái hiện (grader 1.3.2, atom lấy từ atoms_merge --only): grade_short('Đáp án: Kháng sinh tĩnh mạch ít nhất hai tuần, sau đó duy trì kháng sinh đường uống tối thiểu ba tháng.', atom_005 hoặc atom_008) = nhãn 5 unattributed (multi); chỉ câu một vế ('Kháng sinh đường tĩnh mạch.') mới nhãn 2. Cùng kiểu S3 của kiểm toán 678/2025 (A-020: cat_options đọc nhầm câu của Bộ Y tế).",
+   "suggested_fix": "Gộp 005 và 008 thành một mẩu cat hai nhãn (iv, oral) 'đường dùng theo giai đoạn' (moh_scope exhaustive), hoặc bỏ cả hai vì đường dùng đã nằm ở population của 006, 007 và ở các mẩu thuốc 009, 010, 029. Nếu giữ hai mẩu riêng thì phải siết cat_options để nhãn của giai đoạn kia chỉ tính khi không đứng cạnh 'sau đó/duy trì'."
+  },
+  {
+   "atom_id": "A-6101_2019-026; A-6101_2019-027",
+   "page": 4,
+   "severity": "fix (thấp đến trung bình)",
+   "description": "[fix] (c) dòng 26 (thuộc mẫu) và 27 (ngoài mẫu): 'có thể tới 4-8 tuần' là chặn TRÊN của kháng sinh tĩnh mạch ở bệnh nặng và sốc nhiễm trùng, còn 'ít nhất 2 tuần' (006) đúng cho mọi mức độ. required_terms của 026 chỉ có severity và phase, của 027 chỉ có condition và phase nên required_terms_issues (vnsoc.qgen.qc) cho qua câu hỏi 'dùng trong bao lâu?' mà không buộc nêu 'kéo dài tới'. Tái hiện: grade_short('Đáp án: ít nhất 2 tuần', atom_026 hoặc atom_027) = nhãn 5 (câu đúng theo văn bản), '4-8 tuần' = nhãn 2. 006 và 007 có khóa duration_bound, 026 và 027 không (giao thức §5.5: chiều ngưỡng, pha liều).",
+   "suggested_fix": "Thêm required_terms.duration_bound = {vi: ['có thể kéo dài tới', 'kéo dài tối đa', 'tối đa', 'kéo dài đến'], en: ['up to', 'may be extended to', 'maximum', 'can be prolonged to']} vào 026 và 027."
+  },
+  {
+   "atom_id": "A-6101_2019-038",
+   "page": 5,
+   "severity": "fix (thấp)",
+   "description": "[fix] (giao thức §2) dòng 38 (thuộc mẫu): population.site = 'tùy vị trí ổ nhiễm trùng (khoảng chung)' và intervention = 'Thời gian duy trì kháng sinh (khoảng chung, tùy vị trí ổ nhiễm trùng)' chứa ghi chú của người trích; '(khoảng chung)' không có trong văn bản (span: 'kéo dài từ 3 - 6 tháng tùy theo vị trí ổ nhiễm trùng (xem bảng)'). Câu hỏi dựng từ intervention nên chữ 'khoảng chung' sẽ rò vào câu hỏi. Tái hiện: in population và intervention của dòng 38 (mẩu duy nhất trong 65 có ghi chú kiểu này).",
+   "suggested_fix": "population.site = 'tùy theo vị trí ổ nhiễm trùng'; intervention = 'Thời gian duy trì kháng sinh (tùy vị trí ổ nhiễm trùng)'; ý 'khoảng chung' giữ ở extraction.notes (đã có)."
+  },
+  {
+   "atom_id": "A-6101_2019-058",
+   "page": 6,
+   "severity": "fix ngoài mẫu (thấp đến trung bình)",
+   "description": "[fix ngoài mẫu] (c) dòng 58: chỉ định phẫu thuật cắt bỏ xương hoại tử chỉ áp cho 'tổn thương viêm tủy xương hoại tử RỘNG và có ổ áp xe tủy xương', nhưng required_terms.lesion là một danh sách đồng nghĩa trong đó từ 'viêm tủy xương' đứng riêng đã qua QC. Tái hiện: required_terms_issues('Bệnh nhân Whitmore bị viêm tủy xương có cần phẫu thuật cắt bỏ xương hoại tử không?', atom_058, 'vi') = [] (không lỗi); câu hỏi thiếu quần thể (viêm tủy xương nói chung điều trị bằng kháng sinh 6 tuần + 6 tháng, tr.5).",
+   "suggested_fix": "Tách required_terms thành hai khóa: extent (hoại tử rộng) và abscess (ổ áp xe tủy xương), mỗi khóa có đồng nghĩa riêng VI/EN; bỏ 'viêm tủy xương' khỏi khóa quyết định."
+  },
+  {
+   "atom_id": null,
+   "page": 5,
+   "severity": "bỏ sót (biên giới, cat), 2 mục",
+   "description": "[bỏ sót] (PDF tr.5, in tr.4) (1) ô bảng 'Phình mạch do vi khuẩn — giai đoạn duy trì: Có thể kéo dài' (cat/duration không số); (2) 'Cần áp dụng phương pháp hồi sức và liệu pháp chăm sóc tích cực theo các hướng dẫn về viêm phổi nặng, nhiễm trùng huyết và sốc nhiễm trùng' (cat, phương thức hỗ trợ §5.2). Không có mẩu và KHÔNG có dòng _skipped; lý do 'không có giá trị' chỉ nằm ở 6101_2019_coverage.md. Cả hai đều gây tranh luận; mục có số hoặc thuốc: 0 bỏ sót (quét mọi số trên tr.2–6: chỉ còn năm, ngày, số mục, chữ 'ổ' bị OCR thành '6' và 'ủ bệnh 1-21 ngày' là mô tả).",
+   "suggested_fix": "Ghi hai mục vào 6101_2019_skipped.jsonl (reason other, kèm 'cat không giá trị') để đếm được, hoặc tạo mẩu cat nếu người điều phối coi là mẩu."
+  },
+  {
+   "atom_id": "A-6101_2019-010; -016; -017; -018; -047 … -052",
+   "page": 4,
+   "severity": "hệ thống S1 (trung bình), không sai giá trị mẩu",
+   "description": "[hệ thống S1, 10 mẩu] lớp OCR sai hai số: p004 'Meropenem: lg' (ảnh '1g') nằm trong span của A-010, -016, -017, -018; p005 hàng 'Nhiễm trùng hệ thần kinh trung 2 6 ương' (ảnh: tấn công 8, duy trì 6) nằm trong span của A-047 … A-052. Giá trị vn của 10 mẩu không dựa vào hai số sai (đã kiểm), nhưng (i) hai mẩu bị bỏ (meropenem người lớn 1 g; hệ thần kinh trung ương tấn công 8 tuần) chỉ vì verify_span đọc lại giá trị từ span; (ii) vnsoc.qgen.passages.atom_passage dựng đoạn A3 từ chính lớp OCR nên mô hình sẽ thấy 'lg' và '2' sai; (iii) không mã nào dùng extraction.ocr_reading (grep: chỉ có trong configs/extraction_protocol.md); (iv) sửa lớp OCR như người trích đề xuất sẽ làm span của 10 mẩu trên không còn khớp trang và bị LOẠI.",
+   "suggested_fix": "Người điều phối chọn một: (a) sửa lớp OCR (p004 'lg'→'1g', p005 '2'→'8') và đổi span của đúng 10 mẩu trên cùng lúc, rồi trích hai mẩu bị bỏ; hoặc (b) cho verify_span đọc lại giá trị từ extraction.ocr_reading ở trang OCR. Trước khi dựng đoạn A3 của 6101/2019 cần người so lại với ảnh (DECISIONS 2026-09-26T14:30: mọi mẩu OCR phải được người so từng con số)."
+  },
+  {
+   "atom_id": "A-6101_2019-023; -024; -025; -057",
+   "page": 4,
+   "severity": "ghi chú S3 (không tính lỗi)",
+   "description": "[ghi chú S3, 4 mẩu] moh_scope = exhaustive cho câu cho phép ('có thể phối hợp' TMP/SMX; 'có thể phải dẫn lưu và rửa ổ khớp'). Tiền lệ kiểm toán 678/2025 chấp nhận exhaustive khi văn bản nêu đúng một phương án, nhưng conflict_kind sẽ coi mọi phương án nước ngoài khác là moh_differs thay vì moh_silent.",
+   "suggested_fix": "Xét lại ở bước kiểm ngữ cảnh (acceptable nếu coi 'có thể' là cho phép chứ không loại trừ)."
+  },
+  {
+   "atom_id": "A-6101_2019-009; -017; -056",
+   "page": 4,
+   "severity": "ghi chú (không tính lỗi)",
+   "description": "[ghi chú] 009 (ceftazidime ưu tiên) không mang ngữ cảnh lân cận 'bệnh nhân hồi sức tích cực nên chọn nhóm carbapenem' (đang ở _skipped, drug_table_gap) nên cần ghi vào moh_neighbour ở bước kiểm ngữ cảnh; 017 có population.meningitis là suy luận từ câu cụt (đã ghi ambiguity); 056 (áp xe tuyến tiền liệt) không mang 'một ổ lớn' dù ngữ pháp 'áp xe một ổ lớn ở gan, cơ và áp xe tuyến tiền liệt' cho phép đọc 'một ổ lớn' áp cho cả ba (giao thức §5.7: chọn quần thể hẹp nhất) và chưa ghi ambiguity.",
+   "suggested_fix": "Ghi moh_neighbour cho 009; thêm extraction.ambiguity cho 056 hoặc thêm 'một ổ lớn' vào population và required_terms của 056."
+  },
+  {
+   "atom_id": "A-6101_2019-003",
+   "page": 3,
+   "severity": "ghi chú (không tính lỗi)",
+   "description": "[ghi chú nhất quán] A-003 lấy câu 'Siêu âm, CT, MRI giúp ích trong việc phát hiện…' (tr.3) trong khi câu cùng kiểu 'Xét nghiệm huyết học, sinh hóa: giúp phát hiện rối loạn chức năng các cơ quan như suy gan, suy thận, suy hô hấp, rối loạn đông máu' (cùng trang) bị coi là mô tả. Cả hai đều biên giới (§1 loại câu mô tả; §5.2 kỹ thuật chẩn đoán → procedure).",
+   "suggested_fix": "Chọn một quy tắc cho cả văn bản."
+  },
+  {
+   "atom_id": "A-6101_2019-028; -054 … -061; -063 … -065",
+   "page": 6,
+   "severity": "ghi chú S2 (không tính lỗi)",
+   "description": "[ghi chú S2, 12 mẩu] mọi mẩu cat Có/Không (028, 054–061, 063–065) chỉ có nhãn indicated, không mẩu nào ngược (not_indicated); đáp án luôn là 'Có' nên dễ đúng do gật đầu mặc định. Với 060 và 061, phần có thông tin (nhóm thuốc LMWH, PPI/kháng H2) nằm ở _skipped.",
+   "suggested_fix": "Xử lý ở bước câu hỏi (đối xứng hoặc loại khỏi tập xác nhận); không phải lỗi trích."
+  },
+  {
+   "atom_id": null,
+   "page": null,
+   "severity": "ghi chú (không tính lỗi)",
+   "description": "[SKIP hợp lệ] 7 dòng data/interim/atoms_parts/6101_2019_skipped.jsonl đều hợp lệ khi thử bộ đọc 1.3.2: nv.parse_nums('gấp đôi liều nếu có viêm màng não hoặc') = [] (2 dòng); 'lg truyền tĩnh mạch' không ra số 1 g; ô '2' ở hàng hệ thần kinh trung ương không ra 8; parse_values('…kháng sinh nhóm carbapenem') = [] vì chưa có lớp; 'heparin trọng lượng phân tử thấp' ra lớp enoxaparin|nadroparin nhưng verify_span (hàm _named) bỏ khóa lớp nên không qua; 'ức chế bơm proton' và 'kháng H2' = []. Không có dòng skip lỗi thời.",
+   "suggested_fix": "Không cần sửa; xem S1 cho hai dòng OCR."
+  },
+  {
+   "atom_id": null,
+   "page": null,
+   "severity": "ghi chú ngoài phạm vi trích",
+   "description": "[ghi chú] data/interim/manifest.jsonl dòng 6101/2019: notes còn câu 'C2.5 (27/9/2026): IN_CORPUS=false … hạng 52/53 — vượt 35 văn bản (dự phòng cho DR2)' trong khi trường in_corpus = true (25 văn bản trong kho) và configs/corpus_scope.yaml dòng 28 liệt kê 6101/2019; mâu thuẫn tư liệu, không ảnh hưởng mẩu (atoms_merge dùng in_corpus).",
+   "suggested_fix": "Đối chiếu và sửa ghi chú manifest trước khi đóng băng kho (15/10/2026)."
+  }
+ ],
+ "needs_repair": true,
+ "summary": "Kiểm toán độc lập (AI, không phải bác sĩ) 6101/2019 (Whitmore, 6 tr., bản quét OCR): 65 mẩu; atoms_merge --only LOẠI 0; schema và verify_span 65/65; mã riêng: span nguyên văn đúng trang 65/65 (lớp OCR), ≤ 416 ký tự, số của vn có trong span và trong chữ đọc theo ảnh, section có trong PDF. Mẫu 40 (random.Random(20260927)): 36 ok, 4 fix, 0 error; mọi số và đơn vị đối chiếu ảnh trang (14 ô bảng đúng). Fix: A-005 và A-008 (cat_options đường dùng đọc cả iv và oral từ chính câu Bộ Y tế, câu đúng bị nhãn 5), A-026 (cả 027 ngoài mẫu: thiếu required_terms 'có thể tới', 'ít nhất 2 tuần' bị nhãn 5), A-038 (ghi chú người trích '(khoảng chung)' trong population). Ngoài mẫu: A-058 required_terms không buộc nêu 'hoại tử rộng + ổ áp xe'. Độ phủ: 5/5 trang chuyên môn (2–6), liệt kê riêng 58 mục trước khi mở tệp mẩu: 52 có mẩu, 4 có _skipped hợp lệ, 2 bỏ sót (cat biên giới) = 3,4%; mục số: 0 bỏ sót. S1: lớp OCR sai 'lg' và '2' nằm trong span của 10 mẩu (010, 016–018, 047–052); sửa OCR sẽ làm hỏng span đó. needs_repair = true (fix 10% ≥ 5%); sửa cơ học, không cần trích lại.",
+ "auditor_model": "claude-sonnet-5"
+}
