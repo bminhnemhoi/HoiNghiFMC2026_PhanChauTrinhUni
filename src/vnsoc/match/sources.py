@@ -196,8 +196,24 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="sources")
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("fetch"); s.add_argument("url"); s.add_argument("--refresh", action="store_true")
-    s = sub.add_parser("grep"); s.add_argument("url"); s.add_argument("needle"); s.add_argument("--width", type=int, default=90)
+    s = sub.add_parser("grep", help="search a cached source by URL or by its SHA-256 (full or a prefix of >= 12 hex)")
+    s.add_argument("url"); s.add_argument("needle"); s.add_argument("--width", type=int, default=90)
     a = ap.parse_args(argv)
+    if a.cmd == "grep" and re.fullmatch(r"[0-9a-f]{12,64}", a.url):
+        _, idx = _index()
+        shas = sorted({m["sha256"] for m in idx.values() if m["sha256"].startswith(a.url)})
+        if len(shas) != 1:
+            print(f"{len(shas)} bản đệm có sha256 bắt đầu bằng {a.url}")
+            return 1
+        text = cached_text(shas[0])
+        if text is None:
+            print(f"không đọc được bản đệm {shas[0][:16]}")
+            return 1
+        hits = grep(text, a.needle, a.width)
+        for page, ctx in hits:
+            print(f"[p.{page}] …{ctx}…" if page else f"…{ctx}…")
+        print(f"{len(hits)} kết quả · sha256={shas[0][:16]}")
+        return 0 if hits else 1
     f = fetch(a.url, refresh=getattr(a, "refresh", False))
     if a.cmd == "fetch":
         pages = f.text.count("[[page ")
