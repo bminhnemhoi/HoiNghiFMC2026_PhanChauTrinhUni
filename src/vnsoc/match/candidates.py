@@ -121,6 +121,22 @@ def group_of(root=None) -> dict[str, str]:
     return {doc: g for g, docs in cfg["groups"].items() for doc in docs}
 
 
+def checked_records(root=None) -> dict[str, list[dict]]:
+    """{group: records} from data/interim/foreign_parts/<group>.jsonl (pilot__<group>.jsonl = pilot import), keeping only
+    records that passed the store check (record_id in data/interim/foreign_values.jsonl, vnsoc.match.foreign_store):
+    a record rejected by the evidence check is never proposed, reviewed or attached."""
+    P = paths(root)
+    store = P.root / "data" / "interim" / "foreign_values.jsonl"
+    ok = {json.loads(x)["record_id"] for x in store.read_text(encoding="utf-8").splitlines() if x.strip()} \
+        if store.exists() else None
+    recs: dict[str, list[dict]] = {}
+    for f in sorted((P.root / "data" / "interim" / "foreign_parts").glob("*.jsonl")):
+        g = f.stem.split("__", 1)[1] if f.stem.startswith("pilot__") else f.stem
+        rows = [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()]
+        recs.setdefault(g, []).extend(r for r in rows if ok is None or r.get("record_id") in ok)
+    return recs
+
+
 def disease_keywords(root=None) -> dict[str, list[str]]:
     cfg = yaml.safe_load((paths(root).configs / "foreign_groups.yaml").read_text(encoding="utf-8"))
     return cfg.get("disease_keywords") or {}
@@ -175,10 +191,7 @@ def main(argv=None) -> int:
 
     P = paths()
     atoms = load_parts(P.root / "data" / "interim" / "atoms_parts")
-    recs: dict[str, list[dict]] = {}
-    for f in sorted((P.root / "data" / "interim" / "foreign_parts").glob("*.jsonl")):
-        g = f.stem.split("__", 1)[1] if f.stem.startswith("pilot__") else f.stem   # pilot__<group>: pilot import
-        recs.setdefault(g, []).extend(json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip())
+    recs = checked_records()
     from vnsoc.match.semantic import cosine_fn, embed_all
 
     vec = embed_all([atom_text(a) for a in atoms] + [r.get("topic") or "" for rs in recs.values() for r in rs],

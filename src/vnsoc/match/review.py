@@ -280,8 +280,9 @@ def main(argv=None) -> int:
 
     atoms = load_parts(P.root / "data" / "interim" / "atoms_parts")
     by_id = {a["atom_id"]: a for a in atoms}
-    records = {r["record_id"]: r for f in sorted((P.root / "data" / "interim" / "foreign_parts").glob("*.jsonl"))
-               for r in _jsonl(f)}
+    from vnsoc.match.candidates import checked_records
+
+    records = {r["record_id"]: r for rs in checked_records().values() for r in rs}   # only records passing the store check
     if args.cmd == "batches":
         out = P.root / "logs" / "wf" / "review"
         out.mkdir(parents=True, exist_ok=True)

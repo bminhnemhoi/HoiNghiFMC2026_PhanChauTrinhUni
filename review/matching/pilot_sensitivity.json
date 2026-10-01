@@ -343,14 +343,14 @@
  },
  "attached": {
   "pilot_atoms_with_foreign": 47,
-  "atoms_with_any_recovered": 3,
+  "atoms_with_any_recovered": 4,
   "items": 124,
-  "items_recovered": 3,
-  "item_recall": 0.024193548387096774,
+  "items_recovered": 6,
+  "item_recall": 0.04838709677419355,
   "items_other_kind": 35,
   "items_store_gap": 13,
   "items_reachable": 76,
-  "recall_reachable": 0.039473684210526314,
+  "recall_reachable": 0.07894736842105263,
   "rows": [
    {
     "pilot": "P-anaphylaxis-03",
@@ -495,7 +495,7 @@
    {
     "pilot": "P-dengue-10",
     "main": "A-2760_2023-p001-003",
-    "recovered": 0,
+    "recovered": 3,
     "items": 3,
     "reachable": 3
    },

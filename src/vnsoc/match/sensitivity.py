@@ -86,8 +86,9 @@ def main(argv=None) -> int:
     pilots = _jsonl(root / "data" / "interim" / "pilot_atoms.jsonl")
     ref = json.loads((root / "review" / "extraction_audit" / "pilot_refind.json").read_text(encoding="utf-8"))
     mains = {a["atom_id"]: a for a in load_parts(root / "data" / "interim" / "atoms_parts")}
-    records = {r["record_id"]: r for f in sorted((root / "data" / "interim" / "foreign_parts").glob("*.jsonl"))
-               for r in _jsonl(f)}
+    from vnsoc.match.candidates import checked_records
+
+    records = {r["record_id"]: r for rs in checked_records(root).values() for r in rs}
     cand = {}
     for c in _jsonl(root / "data" / "interim" / "match_candidates.jsonl"):
         cand[c["atom_id"]] = [(records[x["record_id"]]["system"], it) for x in c["candidates"]
@@ -97,9 +98,7 @@ def main(argv=None) -> int:
     from vnsoc.match.candidates import compatible, disease_keywords, group_of, groups_for
 
     groups, matches = group_of(root), ref.get("matches", {})
-    pools: dict[str, list[dict]] = {}
-    for f in sorted((root / "data" / "interim" / "foreign_parts").glob("*.jsonl")):   # pilot__<group>: pilot import
-        pools.setdefault(f.stem.split("__", 1)[1] if f.stem.startswith("pilot__") else f.stem, []).extend(_jsonl(f))
+    pools = checked_records(root)
     kw = disease_keywords(root)
     reach = {mid: [(r["system"], it) for g in groups_for(mains[mid], groups, kw) for r in pools.get(g, [])
                    if compatible(mains[mid], r) for it in r["values"]] for mid in set(matches.values()) & set(mains)}
