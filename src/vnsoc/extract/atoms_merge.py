@@ -118,6 +118,7 @@ def main(argv=None) -> int:
         seen.add(a["atom_id"])
         (bad if probs else keep).append((a, probs))
     for a, _ in keep:
+        a["span_verified"] = True          # set by code: check() passed verify_atom (verbatim span on page + values)
         if verify_atom(a, None, syn, combos).get("ocr"):
             a["extraction"] = dict(a.get("extraction") or {}, ocr=True)
     out = Path(args.out) if args.out else P.root / "data" / "interim" / "atoms.jsonl"

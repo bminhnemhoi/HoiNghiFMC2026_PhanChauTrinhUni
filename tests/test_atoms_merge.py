@@ -37,5 +37,6 @@ def test_merge_writes_atoms_and_rejects(tmp_path):
     kept = [json.loads(x) for x in out.read_text(encoding="utf-8").splitlines() if x.strip()]
     rej = [json.loads(x) for x in (tmp_path / "atoms_rejects.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
     assert [k["atom_id"] for k in kept] == ["A-2760_2023-001"] and rej[0]["atom_id"] == "A-x"
+    assert kept[0]["span_verified"] is True          # set by the code check, whatever the extractor wrote
     row = atoms_merge.audit_rows(kept, {})[0]
     assert row["page"] == a["page"] and row["span"] == a["span"] and "a_verbatim" not in row   # verdicts left empty
