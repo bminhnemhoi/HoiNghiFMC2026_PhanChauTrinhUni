@@ -1,0 +1,198 @@
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài lao đa kháng; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-202", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian linezolid phác đồ dài; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-017", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ BPaLM; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-079", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 3HR; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-078", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 4R; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-077", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 1HP; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ Hr-TB; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-042", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ BPaL; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-023", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian thuốc tiêm phác đồ dài; mẩu=thời gian tối đa trên phác đồ D để chuyển phác đồ C"}
+{"atom_id": "A-162_2024-p037-236", "record_id": "F-tb-204", "decision": "match", "note": "cùng ngưỡng QTcF > 500 ms với bedaquiline (WHO: ngừng thuốc khi QT > 500 ms; Bộ Y tế: chống chỉ định)"}
+{"atom_id": "A-162_2024-p037-237", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=bilirubin chống chỉ định bedaquiline"}
+{"atom_id": "A-162_2024-p037-238", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=men gan chống chỉ định bedaquiline"}
+{"atom_id": "A-162_2024-p037-238", "record_id": "F-tb-206", "decision": "no", "note": "khác quyết định: bản ghi=ALT để dùng lại thuốc sau nhiễm độc gan; mẩu=chống chỉ định bedaquiline"}
+{"atom_id": "A-162_2024-p037-238", "record_id": "F-tb-103", "decision": "no", "note": "khác quyết định: bản ghi=ngừng thuốc lao nhạy thuốc khi ALT ≥ 5×ULN; mẩu=chống chỉ định bedaquiline"}
+{"atom_id": "A-162_2024-p037-239", "record_id": "F-tb-142", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian ho nghi lao phổi; mẩu=thời gian men gan cao chống chỉ định bedaquiline"}
+{"atom_id": "A-162_2024-p037-239", "record_id": "F-tb-204", "decision": "no", "note": "khác câu hỏi: bản ghi=QTcF ngừng bedaquiline; mẩu=thời gian men gan cao chống chỉ định bedaquiline"}
+{"atom_id": "A-162_2024-p037-247", "record_id": "F-tb-201", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian bedaquiline phác đồ 9 tháng; mẩu=tuổi > 65 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-247", "record_id": "F-tb-118", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu phác đồ 4 tháng HPMZ (Mỹ); mẩu=tuổi > 65 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-247", "record_id": "F-tb-012", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=tổng thời gian 6HRZEto lao màng não trẻ em; mẩu=tuổi > 65 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-247", "record_id": "F-tb-008", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu phác đồ 4 tháng HPMZ (WHO); mẩu=tuổi > 65 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-247", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=tấn công 2HRZ(E) trẻ em lao nhẹ; mẩu=tuổi > 65 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-247", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì 2HR trẻ em lao nhẹ; mẩu=tuổi > 65 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-248", "record_id": "F-tb-201", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian bedaquiline phác đồ 9 tháng; mẩu=tuổi < 6 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-248", "record_id": "F-tb-118", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu phác đồ 4 tháng HPMZ (Mỹ); mẩu=tuổi < 6 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-248", "record_id": "F-tb-012", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=tổng thời gian 6HRZEto lao màng não trẻ em; mẩu=tuổi < 6 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-248", "record_id": "F-tb-008", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu phác đồ 4 tháng HPMZ (WHO); mẩu=tuổi < 6 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-248", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=tấn công 2HRZ(E) trẻ em lao nhẹ; mẩu=tuổi < 6 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-248", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì 2HR trẻ em lao nhẹ; mẩu=tuổi < 6 cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-249", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT < 2×ULN dùng lại thuốc sau nhiễm độc gan; mẩu=men gan 2×ULN cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-249", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=men gan 2×ULN cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-249", "record_id": "F-tb-103", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 5×ULN ngừng thuốc; mẩu=men gan 2×ULN cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-249", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 3×ULN kèm triệu chứng ngừng thuốc; mẩu=men gan 2×ULN cẩn trọng bedaquiline"}
+{"atom_id": "A-162_2024-p037-251", "record_id": "F-tb-115", "decision": "match", "note": "cùng liều pyridoxine bổ sung ở thai phụ dùng INH (Mỹ 25–50 mg/ngày; Bộ Y tế 25 mg/ngày)"}
+{"atom_id": "A-162_2024-p037-263", "record_id": "F-tb-084", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=khoảng cách giữa hai liều 3HP; mẩu=khoảng cách xét nghiệm men gan ở bệnh gan mạn"}
+{"atom_id": "A-162_2024-p037-263", "record_id": "F-tb-208", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian dùng lại INH sau RIF; mẩu=khoảng cách xét nghiệm men gan ở bệnh gan mạn"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-031", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan loại trừ BPaLM (tiêu chí thử nghiệm); mẩu=ngưỡng men gan bắt đầu điều trị (gan mạn)"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-148", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=ngưỡng men gan bắt đầu điều trị (gan mạn)"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-147", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=ngưỡng men gan bắt đầu điều trị (gan mạn)"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-091", "decision": "no", "note": "khác quần thể: bản ghi=men gan trước điều trị lao tiềm ẩn; mẩu=bắt đầu điều trị lao hoạt động ở gan mạn"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-103", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 5×ULN ngừng thuốc; mẩu=ngưỡng men gan bắt đầu điều trị (gan mạn)"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT < 2×ULN dùng lại thuốc sau nhiễm độc gan; mẩu=ngưỡng men gan bắt đầu điều trị (gan mạn)"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 3×ULN kèm triệu chứng ngừng thuốc; mẩu=ngưỡng men gan bắt đầu điều trị (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-031", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan loại trừ BPaLM (tiêu chí thử nghiệm); mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-148", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-147", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-131", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 3HP (Mỹ); mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-081", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 1HP; mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-080", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 3HP (WHO); mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-103", "decision": "no", "note": "nấc > 2×ULN (ngừng, quản lý nội trú) khác nấc dừng ngay ≥ 5×ULN của bản ghi; ghép tạo xung đột giả"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT < 2×ULN dùng lại thuốc sau nhiễm độc gan; mẩu=ngưỡng men gan 2×ULN ngừng/nội trú (gan mạn)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-102", "decision": "no", "note": "nấc > 2×ULN (ngừng, quản lý nội trú) khác nấc ≥ 3×ULN kèm triệu chứng của bản ghi; ghép tạo xung đột giả"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-103", "decision": "partial", "note": "cùng ngưỡng ALT ≥ 5×ULN dừng ngay; Mỹ nêu chung nhiễm độc gan do thuốc lao, Bộ Y tế đặt trong bệnh gan mạn"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-031", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan loại trừ BPaLM (tiêu chí thử nghiệm); mẩu=men gan ≥ 5×ULN dừng ngay (gan mạn)"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-148", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=men gan ≥ 5×ULN dừng ngay (gan mạn)"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-147", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=men gan ≥ 5×ULN dừng ngay (gan mạn)"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-102", "decision": "no", "note": "nấc ≥ 3×ULN kèm triệu chứng khác nấc ≥ 5×ULN bất kể triệu chứng của mẩu"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT < 2×ULN dùng lại thuốc sau nhiễm độc gan; mẩu=men gan ≥ 5×ULN dừng ngay (gan mạn)"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=men gan ≥ 5×ULN dừng ngay (gan mạn)"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-031", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan loại trừ BPaLM (tiêu chí thử nghiệm); mẩu=men gan ≥ 3×ULN + triệu chứng (gan mạn)"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-102", "decision": "partial", "note": "cùng ngưỡng ALT ≥ 3×ULN kèm triệu chứng dừng ngay; Mỹ nêu chung, Bộ Y tế đặt trong bệnh gan mạn"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-103", "decision": "no", "note": "nấc ≥ 5×ULN bất kể triệu chứng khác nấc ≥ 3×ULN kèm triệu chứng/vàng da của mẩu"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-147", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=men gan ≥ 3×ULN + triệu chứng (gan mạn)"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT < 2×ULN dùng lại thuốc sau nhiễm độc gan; mẩu=men gan ≥ 3×ULN + triệu chứng (gan mạn)"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-148", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=men gan ≥ 3×ULN + triệu chứng (gan mạn)"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=men gan ≥ 3×ULN + triệu chứng (gan mạn)"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-089", "decision": "no", "note": "khác bệnh: bản ghi=ngừng thuốc ≥ 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=men gan ≥ 3×ULN + triệu chứng (gan mạn)"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-206", "decision": "match", "note": "cùng ngưỡng men gan phải về dưới 2×ULN trước khi dùng lại thuốc lao sau nhiễm độc gan (Mỹ 2016)"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-031", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan loại trừ BPaLM (tiêu chí thử nghiệm); mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-131", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 3HP (Mỹ); mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-081", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 1HP; mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-080", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 3HP (WHO); mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-103", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 5×ULN ngừng thuốc; mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 3×ULN kèm triệu chứng ngừng thuốc; mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-147", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-148", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=men gan < 2×ULN mới tái điều trị"}
+{"atom_id": "A-162_2024-p037-270", "record_id": "F-tb-207", "decision": "match", "note": "cùng thuốc dùng lại đầu tiên sau nhiễm độc gan: Mỹ rifampicin; Bộ Y tế rifampicin cùng ethambutol"}
+{"atom_id": "A-162_2024-p037-271", "record_id": "F-tb-208", "decision": "match", "note": "cùng khoảng thời gian trước khi dùng lại isoniazid sau rifampicin (Mỹ khoảng 1 tuần; Bộ Y tế 3–7 ngày)"}
+{"atom_id": "A-162_2024-p037-271", "record_id": "F-tb-108", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm ARV theo CD4 (Mỹ); mẩu=thời gian trước khi dùng lại isoniazid"}
+{"atom_id": "A-162_2024-p037-271", "record_id": "F-tb-107", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian giảm liều corticosteroid lao màng não; mẩu=thời gian trước khi dùng lại isoniazid"}
+{"atom_id": "A-162_2024-p037-271", "record_id": "F-tb-086", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=hoàn thành 1HP khi quên liều; mẩu=thời gian trước khi dùng lại isoniazid"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-106", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian lao xương khớp người lớn (Mỹ); mẩu=tổng thời gian khi bỏ pyrazinamide"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài lao đa kháng; mẩu=tổng thời gian khi bỏ pyrazinamide"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-079", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 3HR; mẩu=tổng thời gian khi bỏ pyrazinamide"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-078", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 4R; mẩu=tổng thời gian khi bỏ pyrazinamide"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ Hr-TB; mẩu=tổng thời gian khi bỏ pyrazinamide"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-067", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian lao xương khớp người lớn (2010); mẩu=tổng thời gian khi bỏ pyrazinamide"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-069", "decision": "no", "note": "phác đồ RZE khi không dùng INH; mẩu: bỏ PZA, giữ HR"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-070", "decision": "match", "note": "cùng tổng thời gian khi bỏ pyrazinamide vì độc gan, giữ HR: kéo dài tới 9 tháng (WHO 2010)"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-066", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian lao màng não người lớn (2010); mẩu=tổng thời gian khi bỏ pyrazinamide"}
+{"atom_id": "A-162_2024-p037-283", "record_id": "F-tb-207", "decision": "no", "note": "khác câu hỏi: bản ghi=thuốc dùng lại đầu tiên sau nhiễm độc gan; mẩu=phác đồ dung nạp ở gan mạn ổn định CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-283", "record_id": "F-tb-127", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ BPaL kháng R và FQ (Mỹ); mẩu=phác đồ dung nạp ở gan mạn ổn định CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-283", "record_id": "F-tb-018", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ BPaL/BPaLC lao tiền siêu kháng; mẩu=phác đồ dung nạp ở gan mạn ổn định CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-283", "record_id": "F-tb-223", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ BPaL lao tiền siêu kháng (WHO 2025); mẩu=phác đồ dung nạp ở gan mạn ổn định CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-141", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 6H/9H (Mỹ); mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-074", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 6H/9H (WHO); mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-003", "decision": "no", "note": "khác câu hỏi: bản ghi=tấn công 2 tháng HRZE; mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-002", "decision": "no", "note": "duy trì 4 tháng sau HRZE chung; mẩu: gan mạn CTP ≤ 7, tấn công 3 thuốc không Z, duy trì kéo dài 7 tháng"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-059", "decision": "no", "note": "khác câu hỏi: bản ghi=duy trì 2HPM; mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-058", "decision": "no", "note": "khác câu hỏi: bản ghi=tấn công 2HPMZ; mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu 4–6 tháng phác đồ 9 tháng toàn uống; mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ Hr-TB; mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-071", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian S-E-FQ khi không dùng INH/RMP (2010); mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì 2HR trẻ em lao nhẹ; mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-069", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian RZE khi không dùng INH (2010); mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-284", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài lao đa kháng; mẩu=duy trì HR 7 tháng ở gan mạn CTP ≤ 7"}
+{"atom_id": "A-162_2024-p037-286", "record_id": "F-tb-207", "decision": "no", "note": "khác câu hỏi: bản ghi=thuốc dùng lại đầu tiên sau nhiễm độc gan; mẩu=thuốc độc gan duy nhất ở CTP 8–10"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-148", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-147", "decision": "no", "note": "khác bệnh: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-091", "decision": "no", "note": "khác bệnh: bản ghi=men gan trước điều trị (lao tiềm ẩn); mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-131", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 3HP (Mỹ); mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-081", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 1HP; mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-080", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tổng số liều 3HP (WHO); mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-103", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 5×ULN ngừng thuốc; mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT < 2×ULN dùng lại thuốc sau nhiễm độc gan; mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-289", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 3×ULN kèm triệu chứng ngừng thuốc; mẩu=men gan 3× mức ban đầu: viêm gan không ổn định"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-079", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 3HR; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-078", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 4R; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-077", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 1HP; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-076", "decision": "no", "note": "khác bệnh: bản ghi=lao tiềm ẩn 6L; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-201", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian bedaquiline phác đồ 9 tháng; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-071", "decision": "partial", "note": "cùng phác đồ S-E-FQ không độc gan 18–24 tháng; WHO 2010: viêm gan do thuốc lao, Bộ Y tế: viêm gan cấp/không ổn định"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-069", "decision": "no", "note": "phác đồ RZE khi không dùng INH, khác phác đồ SE-FQ không độc gan của mẩu"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu 4–6 tháng phác đồ 9 tháng toàn uống; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-pilot-tbhiv-07-1", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ Hr-TB 6 tháng; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-200", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian linezolid phác đồ 9 tháng; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-293", "record_id": "F-tb-042", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ BPaL; mẩu=thời gian phác đồ SE-FQ khi viêm gan cấp"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-pilot-tbhiv-03-4", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng (4HR); bản ghi người lớn lao phổi chung, mẩu Bộ Y tế riêng cho suy thận (2RHZ/4RH)"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-pilot-tbhiv-03-3", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng (4HR); bản ghi người lớn lao phổi chung, mẩu Bộ Y tế riêng cho suy thận (2RHZ/4RH)"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-pilot-tbhiv-03-2", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng (4HR); bản ghi người lớn lao phổi chung, mẩu Bộ Y tế riêng cho suy thận (2RHZ/4RH)"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-pilot-tbhiv-03-1", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng (4HR); bản ghi người lớn lao phổi chung, mẩu Bộ Y tế riêng cho suy thận (2RHZ/4RH)"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-tb-105", "decision": "no", "note": "khác thể bệnh: bản ghi là lao màng não người lớn; mẩu là lao nhạy thuốc ở suy thận"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-pilot-tbhiv-04-2", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì 4HR trẻ em (Mỹ 2025); mẩu=thuốc duy trì 4 tháng ở suy thận"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-tb-004", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì HR 4 tháng ở trẻ em; mẩu=thuốc duy trì 4 tháng ở suy thận"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-tb-001", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng (4HR); bản ghi người lớn lao phổi chung, mẩu Bộ Y tế riêng cho suy thận (2RHZ/4RH)"}
+{"atom_id": "A-162_2024-p037-295", "record_id": "F-tb-049", "decision": "match", "note": "cùng ngưỡng ClCr < 30 ml/phút phải chỉnh liều/tần suất thuốc lao ở suy thận (WHO 2025)"}
+{"atom_id": "A-162_2024-p037-297", "record_id": "F-tb-110", "decision": "match", "note": "cùng liều pyrazinamide mỗi lần ở suy thận/chạy thận (Mỹ 25–35 mg/kg, 3 lần/tuần)"}
+{"atom_id": "A-162_2024-p037-297", "record_id": "F-tb-043", "decision": "match", "note": "cùng liều pyrazinamide mỗi lần ở suy thận/chạy thận (WHO 25–35 mg/kg, 3 lần/tuần sau lọc máu)"}
+{"atom_id": "A-162_2024-p037-297", "record_id": "F-tb-062", "decision": "no", "note": "liều Z hằng ngày thể trạng thường; mẩu: liều điều chỉnh suy thận 3 lần/tuần"}
+{"atom_id": "A-162_2024-p037-297", "record_id": "F-tb-035", "decision": "no", "note": "liều Z hằng ngày thể trạng thường; mẩu: liều điều chỉnh suy thận 3 lần/tuần"}
+{"atom_id": "A-162_2024-p037-298", "record_id": "F-tb-045", "decision": "match", "note": "cùng tần suất pyrazinamide 3 lần/tuần ở suy thận/chạy thận (WHO 2025)"}
+{"atom_id": "A-162_2024-p037-298", "record_id": "F-tb-114", "decision": "match", "note": "cùng tần suất pyrazinamide 3 lần/tuần ở suy thận/chạy thận (Mỹ 2016)"}
+{"atom_id": "A-162_2024-p037-299", "record_id": "F-tb-111", "decision": "match", "note": "cùng liều ethambutol mỗi lần ở suy thận/chạy thận (Mỹ 20–25 mg/kg, 3 lần/tuần)"}
+{"atom_id": "A-162_2024-p037-299", "record_id": "F-tb-044", "decision": "match", "note": "cùng liều ethambutol mỗi lần ở suy thận/chạy thận (WHO 15–25 mg/kg, 3 lần/tuần sau lọc máu)"}
+{"atom_id": "A-162_2024-p037-299", "record_id": "F-tb-170", "decision": "no", "note": "khác bệnh: bản ghi là bệnh phổi NTM (MAC); mẩu là lao ở suy thận"}
+{"atom_id": "A-162_2024-p037-299", "record_id": "F-tb-155", "decision": "no", "note": "khác bệnh: bản ghi là bệnh phổi NTM (MAC); mẩu là lao ở suy thận"}
+{"atom_id": "A-162_2024-p037-299", "record_id": "F-tb-151", "decision": "no", "note": "khác bệnh: bản ghi là bệnh phổi NTM (MAC); mẩu là lao ở suy thận"}
+{"atom_id": "A-162_2024-p037-299", "record_id": "F-tb-063", "decision": "no", "note": "liều E hằng ngày thể trạng thường; mẩu: liều điều chỉnh suy thận 3 lần/tuần"}
+{"atom_id": "A-162_2024-p037-299", "record_id": "F-tb-034", "decision": "no", "note": "liều E hằng ngày thể trạng thường; mẩu: liều điều chỉnh suy thận 3 lần/tuần"}
+{"atom_id": "A-162_2024-p037-300", "record_id": "F-tb-114", "decision": "match", "note": "cùng tần suất ethambutol 3 lần/tuần ở suy thận/chạy thận (Mỹ 2016)"}
+{"atom_id": "A-162_2024-p037-300", "record_id": "F-tb-045", "decision": "match", "note": "cùng tần suất ethambutol 3 lần/tuần ở suy thận/chạy thận (WHO 2025)"}
+{"atom_id": "A-162_2024-p037-301", "record_id": "F-tb-047", "decision": "match", "note": "cùng liều amikacin ở suy thận/chạy thận (WHO 12–15 mg/kg sau lọc máu, 2–3 lần/tuần)"}
+{"atom_id": "A-162_2024-p037-303", "record_id": "F-tb-113", "decision": "match", "note": "cùng liều streptomycin mỗi lần ở suy thận/chạy thận (Mỹ 15 mg/kg, 2–3 lần/tuần)"}
+{"atom_id": "A-162_2024-p037-303", "record_id": "F-tb-048", "decision": "match", "note": "cùng liều streptomycin mỗi lần ở suy thận/chạy thận (WHO 12–15 mg/kg, 2–3 lần/tuần)"}
+{"atom_id": "A-162_2024-p037-303", "record_id": "F-tb-096", "decision": "no", "note": "liều S hằng ngày thể trạng thường; mẩu: liều điều chỉnh suy thận 2–3 lần/tuần"}
+{"atom_id": "A-162_2024-p037-303", "record_id": "F-tb-064", "decision": "no", "note": "liều S hằng ngày thể trạng thường; mẩu: liều điều chỉnh suy thận 2–3 lần/tuần"}
+{"atom_id": "A-162_2024-p037-308", "record_id": "F-tb-116", "decision": "match", "note": "cùng liều pyridoxine cho người đái tháo đường dùng INH (Mỹ 25–50 mg/ngày; Bộ Y tế 10–25 mg/ngày)"}
+{"atom_id": "A-162_2024-p037-308", "record_id": "F-tb-072", "decision": "match", "note": "cùng liều pyridoxine cho nhóm nguy cơ có đái tháo đường (WHO 2010: 10 mg/ngày; bản cũ)"}
+{"atom_id": "A-162_2024-p037-309", "record_id": "F-tb-207", "decision": "no", "note": "khác câu hỏi: bản ghi=thuốc dùng lại đầu tiên sau nhiễm độc gan; mẩu=thuốc hạ đường huyết đầu điều trị lao"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-pilot-tbhiv-03-4", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng phác đồ chuẩn (4HR); bản ghi người lớn lao phổi, không tách HIV; mẩu: người nhiễm HIV"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-pilot-tbhiv-03-3", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng phác đồ chuẩn (4HR); bản ghi người lớn lao phổi, không tách HIV; mẩu: người nhiễm HIV"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-pilot-tbhiv-03-2", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng phác đồ chuẩn (4HR); bản ghi người lớn lao phổi, không tách HIV; mẩu: người nhiễm HIV"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-pilot-tbhiv-03-1", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng phác đồ chuẩn (4HR); bản ghi người lớn lao phổi, không tách HIV; mẩu: người nhiễm HIV"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-tb-105", "decision": "no", "note": "khác thể bệnh: bản ghi là lao màng não người lớn; mẩu là lao nhạy thuốc chuẩn"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-tb-001", "decision": "partial", "note": "cùng thuốc duy trì 4 tháng phác đồ chuẩn (4HR); bản ghi người lớn lao phổi, không tách HIV; mẩu: người nhiễm HIV"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-tb-004", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì HR 4 tháng ở trẻ em; mẩu=thuốc duy trì 4 tháng ở người nhiễm HIV"}
+{"atom_id": "A-162_2024-p037-311", "record_id": "F-pilot-tbhiv-04-1", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì 4HR trẻ em (WHO 2026); mẩu=thuốc duy trì 4 tháng ở người nhiễm HIV"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-tb-105", "decision": "no", "note": "khác thể bệnh: bản ghi là lao màng não người lớn; mẩu là lao phổi"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-tb-001", "decision": "match", "note": "cùng thuốc duy trì 4 tháng lao phổi nhạy thuốc; Bộ Y tế nêu người nhiễm HIV dùng như người không nhiễm (4HR)"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-pilot-tbhiv-03-4", "decision": "match", "note": "cùng thuốc duy trì 4 tháng lao phổi nhạy thuốc; Bộ Y tế nêu người nhiễm HIV dùng như người không nhiễm (4HR)"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-pilot-tbhiv-03-3", "decision": "match", "note": "cùng thuốc duy trì 4 tháng lao phổi nhạy thuốc; Bộ Y tế nêu người nhiễm HIV dùng như người không nhiễm (4HR)"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-pilot-tbhiv-03-2", "decision": "match", "note": "cùng thuốc duy trì 4 tháng lao phổi nhạy thuốc; Bộ Y tế nêu người nhiễm HIV dùng như người không nhiễm (4HR)"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-pilot-tbhiv-03-1", "decision": "match", "note": "cùng thuốc duy trì 4 tháng lao phổi nhạy thuốc; Bộ Y tế nêu người nhiễm HIV dùng như người không nhiễm (4HR)"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-tb-004", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì HR 4 tháng ở trẻ em; mẩu=duy trì 4HR lao phổi nhiễm HIV chưa ARV"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-pilot-tbhiv-04-1", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì 4HR trẻ em (WHO 2026); mẩu=duy trì 4HR lao phổi nhiễm HIV chưa ARV"}
+{"atom_id": "A-162_2024-p037-313", "record_id": "F-tb-016", "decision": "match", "note": "cùng thời điểm bắt đầu ARV sau điều trị lao ở người nhiễm HIV bất kể CD4 (WHO 2026: trong 2 tuần)"}
+{"atom_id": "A-162_2024-p037-313", "record_id": "F-tb-108", "decision": "partial", "note": "cùng thời điểm ARV ở HIV lao nhạy thuốc; Mỹ phân theo CD4 (< 50: 2 tuần; ≥ 50: 8–12 tuần), mẩu bất kể CD4"}
+{"atom_id": "A-162_2024-p037-313", "record_id": "F-tb-109", "decision": "no", "note": "bản ghi là lao màng não; mẩu là lao phổi nhạy thuốc"}
+{"atom_id": "A-162_2024-p037-313", "record_id": "F-tb-027", "decision": "no", "note": "lao kháng thuốc dùng thuốc hàng hai; mẩu là lao phổi nhạy thuốc"}
+{"atom_id": "A-162_2024-p037-313", "record_id": "F-tb-142", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian ho nghi lao phổi; mẩu=thời điểm ARV sau điều trị lao phổi (HIV)"}
+{"atom_id": "A-162_2024-p037-314", "record_id": "F-tb-109", "decision": "match", "note": "cùng thời điểm bắt đầu ARV ở lao màng não có HIV (Mỹ: không trong 8 tuần đầu; Bộ Y tế: sau 2 tuần, có thể 4–8 tuần)"}
+{"atom_id": "A-162_2024-p037-314", "record_id": "F-tb-016", "decision": "no", "note": "bản ghi cho lao nhạy thuốc nói chung (2 tuần); mẩu: lao màng não, có thể trì hoãn"}
+{"atom_id": "A-162_2024-p037-314", "record_id": "F-tb-108", "decision": "no", "note": "bản ghi cho lao nhạy thuốc nói chung theo CD4; mẩu: lao màng não"}
+{"atom_id": "A-162_2024-p037-314", "record_id": "F-tb-027", "decision": "no", "note": "lao kháng thuốc dùng thuốc hàng hai; mẩu là lao màng não"}
+{"atom_id": "A-162_2024-p037-314", "record_id": "F-tb-208", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian dùng lại INH sau RIF; mẩu=thời điểm ARV ở lao màng não (HIV)"}
+{"atom_id": "A-162_2024-p037-314", "record_id": "F-tb-107", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian giảm liều corticosteroid lao màng não; mẩu=thời điểm ARV ở lao màng não (HIV)"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-118", "decision": "match", "note": "cùng tuổi tối thiểu ≥ 12 của phác đồ 4 tháng 2HPMZ/2HPM (Mỹ 2025)"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-008", "decision": "match", "note": "cùng tuổi tối thiểu ≥ 12 của phác đồ 4 tháng 2HPMZ/2HPM (WHO 2026)"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-028", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu BPaLM/BPaL; mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-125", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu BPaLM (Mỹ); mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-179", "decision": "no", "note": "khác bệnh (lao tiềm ẩn): bản ghi=tuổi tối thiểu 3HP (WHO 2020); mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-128", "decision": "no", "note": "khác bệnh: bản ghi=tuổi tối thiểu 3HP lao tiềm ẩn (Mỹ); mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=duy trì 2HR trẻ em lao nhẹ; mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi (trẻ em): bản ghi=tấn công 2HRZ(E) trẻ em lao nhẹ; mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-pilot-tbhiv-07-1", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ Hr-TB 6 tháng; mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-315", "record_id": "F-tb-082", "decision": "no", "note": "khác bệnh: bản ghi=tuổi tối thiểu 1HP lao tiềm ẩn; mẩu=tuổi tối thiểu phác đồ 4 tháng HPMZ ở HIV"}
+{"atom_id": "A-162_2024-p037-316", "record_id": "F-tb-056", "decision": "match", "note": "cùng cân nặng tối thiểu 40 kg của phác đồ 4 tháng 2HPMZ/2HPM (WHO 2022; ghi ở hai phía mốc)"}
