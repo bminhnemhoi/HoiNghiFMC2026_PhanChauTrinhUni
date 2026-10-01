@@ -83,6 +83,8 @@ class ForeignValue(Strict):
     verified_by: Literal["auto", "student", "clinician"] | None = None
     first_version_date: str | None = None     # earliest edition of this source containing the value (R1.4), if known
     record_id: str | None = None              # row of data/interim/foreign_values.jsonl the value came from
+    population_match: Literal["full", "partial"] | None = None   # T3.3 pair decision: partial = population/setting
+    #                                                              differs in part (prereg §3.1 item 3, "recorded as such")
 
 
 class ForeignRecord(Strict):

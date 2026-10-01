@@ -157,3 +157,17 @@ def test_batched_superseded_reads_batch_rows(tmp_path):
         '{"atom_id": "A-1", "old_doc": "1314/2020"}\n{"atom_id": "A-2", "old_doc": "2760/2021"}\n', encoding="utf-8")
     (tmp_path / "foreign__r2_g__01.md").write_text("### A-9 (x)\n- F-1: t\n", encoding="utf-8")
     assert batched_superseded(tmp_path) == {("A-1", "1314/2020"), ("A-2", "2760/2021")}
+
+
+def test_partial_pair_decision_is_recorded_on_the_attached_value():
+    from vnsoc.match.review import attach
+    from vnsoc.schemas import ForeignValue
+
+    atom = {"atom_id": "A-1", "guideline": "2760/2023", "value_kind": "num", "unit": "ml/kg/h", "context": {},
+            "vn": [{"lo": 15, "hi": 15, "unit": "ml/kg/h"}], "foreign": [], "superseded": []}
+    rec = {"record_id": "F-1", "system": "WHO_global", "source": "WHO 2012", "version_date": "2012", "url": "u",
+           "locator": "p.1", "fetched_at": "2026-09-26", "page_sha256": "x", "values": [{"lo": 5, "hi": 7, "unit": "ml/kg/h"}]}
+    out, _, _ = attach([atom], {"F-1": rec}, [{"atom_id": "A-1", "record_id": "F-1", "decision": "partial"}], [])
+    f = out[0]["foreign"][0]
+    assert f["population_match"] == "partial"
+    ForeignValue.model_validate(f)

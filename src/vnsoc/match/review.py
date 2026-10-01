@@ -172,8 +172,9 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
             n["foreign_duplicate"] += 1
             continue
         a.setdefault("foreign", [])
+        partial = p["decision"] == "partial" or r.get("population_match") == "partial"
         a["foreign"] = list(a["foreign"]) + [dict({k: r.get(k) for k in FOREIGN_FIELDS if r.get(k) is not None},
-                                                   verified_by="auto")]
+                                                   verified_by="auto", population_match="partial" if partial else "full")]
         n["foreign_attached"] += 1
     for s in sup:
         a = by_id.get(s.get("atom_id"))
