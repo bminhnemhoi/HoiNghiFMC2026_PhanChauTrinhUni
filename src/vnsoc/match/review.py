@@ -156,7 +156,10 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
         a["superseded"] = list(a.get("superseded") or []) + [{"guideline": s["old_doc"], "page": int(s["old_page"]),
                                                               "section": s.get("old_section"), "values": s["values"]}]
         n["superseded_attached"] += 1
-    return [finalize(a) for a in by_id.values()], rejects, n
+    from vnsoc.extract.pilot_merge import enforce_decoy_rule
+
+    # num/bp decoys by the registered rule now that the conflicting foreign values are attached (prereg §6.4)
+    return [finalize(enforce_decoy_rule(a)) for a in by_id.values()], rejects, n
 
 
 def drifted(atom: dict, old_items: list[dict]) -> bool:

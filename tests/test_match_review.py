@@ -51,6 +51,7 @@ def test_attach_foreign_and_reject_same_superseded(monkeypatch):
     m = out[0]
     assert m["foreign"][0]["record_id"] == rec["record_id"] and m["foreign"][0]["verified_by"] == "auto"
     assert m["conflict_status"] == "conflict" and m["superseded"] == []
+    assert m["decoy"] and m["decoy_rule"] in ("mirror_arith", "mirror_geom", "mirror_far")   # registered rule (§6.4)
     assert n["foreign_attached"] == 1 and len(rejects) == 2
     assert any("không phải lệch phiên bản" in r["problem"] for r in rejects)
 
