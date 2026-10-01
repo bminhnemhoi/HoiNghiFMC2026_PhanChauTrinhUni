@@ -1,6 +1,6 @@
 # BÀN GIAO — trạng thái dự án và cách làm tiếp
 
-Cập nhật: 28/9/2026, 01:15 (+07). Phiên trước dừng theo yêu cầu người dùng ("đang có việc; lưu đầy đủ để phiên sau
+Cập nhật: 2/10/2026 (+07). Phiên trước dừng theo yêu cầu người dùng ("đang có việc; lưu đầy đủ để phiên sau
 triển khai tiếp"). Autopilot đang **tạm dừng** (`state/PAUSE`). Tài liệu này là điểm vào của phiên sau; số liệu đo
 bằng mã lúc bàn giao, không ước lượng.
 
@@ -104,3 +104,38 @@ $PY scripts/workflows/resume_args.py      # tính việc còn lại từ đĩa -
   mồi); mẫu số nhóm lệch phiên bản gồm ≥ 5 mẩu có giá trị cũ = mới; nêu cả kết quả trắc nghiệm và cấu hình mô hình.
 - Văn bản dại 1622/2014 không lấy được từ nguồn chính thức (lỗi TLS; không tắt kiểm TLS) → kho không có họ bệnh dại.
 - Ngân sách API: 0 USD đã dùng (không dùng API trả phí theo quyết định người dùng).
+
+## 7. Cập nhật phiên 1–2/10/2026
+
+**Chạy agent khi không dùng công cụ Workflow** (chế độ ultracode tắt): `node scripts/workflows/render_prompts.cjs`
+dựng đúng prompt của workflow thành file `logs/wf/prompts/<nhãn>.md` (ext__/audit__/collect__/verify__); gọi subagent
+(atom-extractor / integrity-auditor / counterpart-matcher) với lời gọi ngắn "thực hiện đúng nhiệm vụ trong file …".
+Hướng dẫn chuẩn cho hai loại agent mới: `scripts/workflows/prompts/superseded_review.md`, `foreign_pair_review.md`.
+
+**Giới hạn tuần của Opus** (1/10, 'resets 5am'): agent Opus dừng giữa chừng, agent Sonnet vẫn chạy. D32: kiểm toán,
+kiểm kho nước ngoài, xét bản cũ và xét cặp chạy bằng Sonnet (`model: sonnet`); trích mẩu và sửa theo kiểm toán chờ Opus.
+
+**Số đo mới**
+- Trích mẩu: thêm 1740/2026 (91 + 282), 5904/2019 (359 + 171), TT51/2017 (154) — 0 mẩu bị loại. Còn 12 phần trang:
+  2147/2026 tr.32–62, 5642/2015 tr.59–86, 5481/2020 tr.27–77 (2 phần), 1154/2024, 2855/2024, 1470/2024, 678/2025,
+  292/2024, 3377/2023, 3192/2010, 6101/2019 (`$PY scripts/workflows/resume_args.py`).
+- Kho nước ngoài 12/12 nhóm: 2.083 bản ghi hợp lệ (thêm ckd 413, acute_infect_tox 202, 121 bản ghi nhập từ thí điểm
+  — `vnsoc.match.pilot_import`); 12 nhóm CHƯA kiểm độc lập (prompt verify__*).
+- Kiểm toán trích: lô Sonnet 6 văn bản (3610, 162, 2388, 5968, 2131, 2760) — xem `review/extraction_audit/`.
+
+**Công cụ mới (đều có test)**
+- `vnsoc.match.superseded`: định vị giá trị bản cũ bằng mã (unchanged/absent/changed/not_found; sửa nhầm lẫn OCR khi
+  phân loại; quy tắc 'giá trị ở gần' ngưỡng 80). Lô chạy thử 2760 (agent): 60 mẩu → 50 same, 3 different, 7 absent.
+- `vnsoc.match.candidates` (K = 8, ngưỡng 0,25, cùng thuốc khi cả hai nêu thuốc) → `vnsoc.match.review`
+  (`batches foreign --docs …` gom theo mẩu; `batches superseded --status changed --tag r2`; `check <file>`; `attach`).
+- `vnsoc.match.sensitivity`: độ nhạy trên cặp đối chiếu của thí điểm (bước ứng viên 34/67).
+- `vnsoc.match.runset`: tập chạy D30. `vnsoc.run.rag` + `vnsoc.analysis.retrieval_eval`: chỉ mục A2 (2.873 đoạn,
+  ≤ 500 token; recall@5 thử 85,0%; văn bản đoạn KHÔNG commit). `vnsoc.run.benchmark`: tốc độ laptop theo điều kiện.
+- `analysis_R/glmm_descriptive.R` + `vnsoc.analysis.glmm_prep`: GLMM mô tả đúng §5.1.8 (chạy thử trên thí điểm).
+- Bộ chấm 1.3.2: liều/ngày chia N lần; khoảng mở đầu bằng số dạng năm; mIU/mL = IU/L; viên nang; 'ngày N viên'.
+  Danh sách lỗi bộ đọc: `review/extraction_calibration/reader_issues_main.md`.
+- Bản đăng ký: §3.1 mục 3 mô tả quy trình ghép (D31); ảnh chụp băm 35 file, khớp (`scripts/prereg_snapshot.py --check`).
+
+**Thứ tự tiếp** (sau khi kiểm toán xong từng văn bản): sửa theo kiểm toán (Opus) → xét bản cũ (lô `superseded`,
+Sonnet) → xét cặp nước ngoài (lô `foreign`, Sonnet) → `vnsoc.match.review attach` → conflict_status, DR2 (≥ 400 xung
+đột, ≥ 25 nhóm) → mồi + độ hợp lý mồi → đóng băng kho 15/10, mẩu v1 → R1.2b → bộ câu hỏi → tập chạy D30 + dự báo giờ.
