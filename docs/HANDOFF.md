@@ -173,3 +173,15 @@ quyết định ghép còn hiệu lực; bản ghi mới → vòng xét cặp sa
 
 **Opus (sau 5:00):** 12 phần trích còn lại (`logs/wf/prompts/ext__*.md`, danh sách trong §7) + 11 lô sửa ở trên.
 Sau mỗi lô sửa: `atoms_merge --only` 0 loại → chạy lại candidates/superseded → vòng xét mới cho cặp mới.
+
+**Cập nhật 02:10 — máy trạng thái và việc đang chạy.** T2.6 xong (kho 2.200 bản ghi, loại 0), T3.1 xong
+(`configs/prompts_extract.yaml`), T2.6b mới (cập nhật kho theo kiểm độc lập + thu thập có mục tiêu D37; chặn T3.3),
+T3.2 đang làm. Đóng T3.2 khi trích xong mọi phần: `$PY -m vnsoc.extract.atoms_merge --out data/interim/atoms_raw.jsonl`
+rồi `scripts/vs done T3.2` (lệnh kiểm đọc atoms_raw.jsonl). Đang chạy (02:10): trích Opus 3377/2023, 678/2025,
+2855/2024, 292/2024, 2147/2026 tr.32–62, 5642/2015 tr.59–86, 5481/2020 tr.27–52 và 53–77; còn 1154/2024, 1470/2024,
+3192/2010, 6101/2019. Cập nhật kho ckd (Opus); thu thập có mục tiêu hiv_pmtct, acute_infect_tox (Sonnet,
+`logs/wf/collect/<nhóm>_targets.md`). Hàng đợi lô xét: `$PY scripts/workflows/review_queue.py`.
+Sửa quy trình 2/10: chỉ mục bộ đệm nguồn ghi có khóa + `sources repair-index`; ghép chỉ dùng bản ghi đã qua kiểm kho;
+D36 (văn bản sửa một phần là bản liền trước); ghi `population_match` cho cặp partial; lô bản cũ/cặp không trùng lô
+đang chạy. DR2: gắn thử ≈ 4% mẩu xung đột → theo dõi; dự phòng DR2 theo thứ tự đăng ký: 2989/2026, 1768/2026,
+493/2026, 3510/2025, 2323/2025 (670 tr.), 3651/2024, … (`$PY -m vnsoc.extract.corpus_priority results/tables/corpus_triage.csv`).
