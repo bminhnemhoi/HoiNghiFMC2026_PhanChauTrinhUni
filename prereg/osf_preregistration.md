@@ -869,7 +869,7 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-02T01:04:13+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-02T01:07:18+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
@@ -880,7 +880,7 @@ Snapshot 2026-10-02T01:04:13+07:00. SHA-256 of the registered analysis package (
 | `src/vnsoc/match/decoys.py` | `6f10c554bc1dd8212c11de6ca4951ba1d6357ab16c777a28baa550be631c3bd8` |
 | `src/vnsoc/match/atom_flags.py` | `3122128e8cc7b0e2f3ad56d0b75ddbb0fa4167f25750460e4e53b13891d56d1d` |
 | `src/vnsoc/qgen/mcq.py` | `21e2dfc6a01c59564a9a6c32c67649f66ba247f17099d7379e9a79c815787af9` |
-| `src/vnsoc/qgen/qc.py` | `f4a6c94c848e8b137e3a3a957d2a7ef890907a86a85cf43fc3ece1451977ca51` |
+| `src/vnsoc/qgen/qc.py` | `6ae696af28a3317924ac02ec3359e85d26d2e13067c3ea6d12faa8bddc19ad23` |
 | `src/vnsoc/qgen/build.py` | `cbb0257909f82a0d263dc69c3c0c61ed288a3cc659885df3c67295291ff9a475` |
 | `src/vnsoc/qgen/render.py` | `5290819ac4a0a877fef32056b45f7eb983d7b2034658ad1092ed5f99a04e8f11` |
 | `src/vnsoc/qgen/passages.py` | `01ff1a2da9e29b24d838a152cfa014ea79d465b577f8912aa00068f75e2c0439` |

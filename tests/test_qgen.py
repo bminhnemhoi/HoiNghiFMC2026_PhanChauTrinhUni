@@ -145,6 +145,9 @@ def test_qc_checks():
     assert leak_issues("Truyền 15 ml/kg/giờ có đúng không?", DENGUE, "vi") == ["lộ giá trị Bộ Y tế"]
     assert leak_issues("Người lớn ≥ 16 tuổi bị sốc SXHD: tốc độ dịch ban đầu (ml/kg/giờ)?", DENGUE, "vi") == []
     assert population_issues("Người lớn bị sốc SXHD?", DENGUE, "vi") == ["thiếu số của quần thể [16.0]"]
+    renal = {"value_kind": "num", "vn": [{"lo": 300, "hi": 300}], "population": {"egfr": "MLCT 30–49 ml/phút"}}
+    assert population_issues("Liều allopurinol tối đa ở bệnh thận mạn?", renal, "vi") == ["thiếu số của quần thể [30.0, 49.0]"]
+    assert population_issues("Liều allopurinol tối đa khi MLCT 30–49 ml/phút?", renal, "vi") == []
     assert numbers("0,5 mg và 5.000 IU", "vi") == numbers("0.5 mg and 5,000 IU", "en") == [0.5, 5000.0]
     assert translation_issues("Trẻ 10 kg không sốc", "A 10 kg child without shock") == []
     assert translation_issues("Trẻ 10 kg", "A 12 kg child") and translation_issues("Trẻ không sốc", "A child in shock")

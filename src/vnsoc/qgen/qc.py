@@ -50,8 +50,11 @@ def leak_issues(text: str, atom: dict, lang: str, synonyms=None, combos=None) ->
     return sorted(set(out))
 
 
+# Renal function (creatinine clearance / eGFR ranges and CKD stage) decides doses as age and weight do; its numbers are
+# demanded like theirs (extraction audit of 2388/2024: 41 atoms carried the range in population but not in required_terms).
 POP_NUMERIC_KEYS = re.compile(r"^(?:age|tuoi|tuổi|weight|weight_kg|can_nang|cân_nặng|gestational_age|gestation|trimester|"
-                              r"pregnancy_week|age_months|age_years)$", re.I)
+                              r"pregnancy_week|age_months|age_years|"
+                              r"clcr|crcl|egfr|gfr|mlct|renal|renal_function|ckd_stage)$", re.I)
 
 
 def _value_numbers(atom: dict) -> set[float]:
@@ -69,7 +72,8 @@ def _value_numbers(atom: dict) -> set[float]:
 
 
 def population_issues(text: str, atom: dict, lang: str, pop_lang: str = "vi") -> list[str]:
-    """Numbers of the QUANTITATIVE population keys (age, weight, gestational age...) must appear in the question.
+    """Numbers of the QUANTITATIVE population keys (age, weight, gestational age, renal function...) must appear in the
+    question.
     Descriptive keys (severity, setting, history...) often quote incidental numbers or even the answer, so they are
     checked by `required_terms` and by the reviewer, not here; numbers equal to a recorded value are never demanded."""
     want = set()

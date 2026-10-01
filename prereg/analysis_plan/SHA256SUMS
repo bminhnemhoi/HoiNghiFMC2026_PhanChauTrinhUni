@@ -1,4 +1,4 @@
-# prereg snapshot 2026-10-02T01:04:13+07:00
+# prereg snapshot 2026-10-02T01:07:18+07:00
 143b878523885d301dede96e837b74b5d6d7e8e36a079cbe03944fa9c0d45b32  src/vnsoc/analysis/confirmatory.py
 53ba2d23021ad1c13f043881a94da806414711770eabb4437eefb880dadee38c  src/vnsoc/ltt.py
 8dcf8f1c97dda5d9e9aa047054a3d5b5a61f55911964a493783e33aeef434a6e  src/vnsoc/grade.py
@@ -6,7 +6,7 @@ ce9b6d044e6271e2e79c40914464bc13fe2d7f70dda02da213a3a913e0503082  src/vnsoc/norm
 6f10c554bc1dd8212c11de6ca4951ba1d6357ab16c777a28baa550be631c3bd8  src/vnsoc/match/decoys.py
 3122128e8cc7b0e2f3ad56d0b75ddbb0fa4167f25750460e4e53b13891d56d1d  src/vnsoc/match/atom_flags.py
 21e2dfc6a01c59564a9a6c32c67649f66ba247f17099d7379e9a79c815787af9  src/vnsoc/qgen/mcq.py
-f4a6c94c848e8b137e3a3a957d2a7ef890907a86a85cf43fc3ece1451977ca51  src/vnsoc/qgen/qc.py
+6ae696af28a3317924ac02ec3359e85d26d2e13067c3ea6d12faa8bddc19ad23  src/vnsoc/qgen/qc.py
 cbb0257909f82a0d263dc69c3c0c61ed288a3cc659885df3c67295291ff9a475  src/vnsoc/qgen/build.py
 5290819ac4a0a877fef32056b45f7eb983d7b2034658ad1092ed5f99a04e8f11  src/vnsoc/qgen/render.py
 01ff1a2da9e29b24d838a152cfa014ea79d465b577f8912aa00068f75e2c0439  src/vnsoc/qgen/passages.py
@@ -35,4 +35,4 @@ aca7eb16791bbbe0748703f24e38b2a744b4fa4bde41c666ce99d45dc01400bd  prereg/analysi
 75bb30435bf6849185ec4cb4b3276881c481e7bfbfafac9e4b61688c7cbc4fad  prereg/analysis_plan/README.md
 b52ac48e64b0f2f05952b35ca2a9bcfce2f34d9a4944006df761d783adab2961  results/tables/corpus_triage.csv
 455db5474853f34105148f810d76af0c95b33c4f0e2709a4a2add2e0355b70cc  data/seed/seed_conflicts.yaml
-2ca5f0c4aeb3ab5009b8759889ab38462fc13ee354af52730209c0197269e15c  prereg/osf_preregistration.md
+74554d2a55b2ee14e3fdc4222f43fdf9e07d43950c0fb01c0b081f04d87825a2  prereg/osf_preregistration.md
