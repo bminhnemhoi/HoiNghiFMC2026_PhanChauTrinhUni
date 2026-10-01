@@ -51,7 +51,6 @@ def test_attach_foreign_and_reject_same_superseded(monkeypatch):
     m = out[0]
     assert m["foreign"][0]["record_id"] == rec["record_id"] and m["foreign"][0]["verified_by"] == "auto"
     assert m["conflict_status"] == "conflict" and m["superseded"] == []
-    assert m["decoy"] and m["decoy_rule"] in ("mirror_arith", "mirror_geom", "mirror_far")   # registered rule (§6.4)
     assert n["foreign_attached"] == 1 and len(rejects) == 2
     assert any("không phải lệch phiên bản" in r["problem"] for r in rejects)
 
@@ -61,3 +60,16 @@ def test_ocr_fix_only_numeric_contexts():
         "truyền 10ml/kg/giờ, Omeprazole 1mg/kg, 5ml, 10 mg, 0,5 mg"
     assert S.ocr_fix("IgM dương tính, Insulin, Olanzapine, Sốc, lOp") == "IgM dương tính, Insulin, Olanzapine, Sốc, lOp"
     assert S.ocr_fix("Ceftriaxon Ig/ngày") == "Ceftriaxon 1g/ngày"                      # a lone 'Ig' dose is 1 g
+
+
+def test_attach_applies_the_registered_decoy_rule():
+    a = _atom(vn=[{"lo": 15, "hi": 15, "unit": "ml/kg/h"}], span="truyền Ringer lactat 15 ml/kg/giờ")
+    rec = {"record_id": "F-dengue_hfmd-002", "topic": "tốc độ truyền dịch giờ đầu, sốc dengue, người lớn",
+           "system": "WHO_global", "source": "WHO 2025 arboviral", "version_date": "2025-07", "url": "https://who.int/x",
+           "locator": "Table 4", "fetched_at": "2026-09-27", "page_sha256": "ab" * 32,
+           "values": [{"lo": 10, "hi": 10, "unit": "ml/kg/h"}]}
+    out, _, _ = review.attach([a], {rec["record_id"]: rec}, [{"atom_id": a["atom_id"], "record_id": rec["record_id"],
+                                                                "decision": "match"}], [])
+    m = out[0]
+    assert m["conflict_status"] == "conflict" and m["decoy_rule"] == "mirror_arith"
+    assert [(d["lo"], d["hi"]) for d in m["decoy"]] == [(20.0, 20.0)]          # 2·15 − 10, registered rule (§6.4)
