@@ -1,0 +1,200 @@
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc và slot: thời gian kháng sinh ngoại trú"}
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-069", "decision": "no", "note": "WHO PEN 2013: khoảng cách liều đầu (20 phút); mẩu: giai đoạn sau, mỗi 6–8 giờ"}
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-063", "decision": "no", "note": "WHO PEN 2020: khoảng cách liều đầu (20 phút); mẩu: giai đoạn sau, mỗi 6–8 giờ"}
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-029", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: baloxavir (kháng vi rút cúm); mẩu: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-030", "record_id": "F-copd-087", "decision": "match", "note": "cùng liều corticosteroid uống mỗi ngày trong đợt cấp (VA/DoD 30–40 mg prednisone-tương đương)"}
+{"atom_id": "A-2131_2026-p034-030", "record_id": "F-copd-027", "decision": "match", "note": "cùng liều corticosteroid toàn thân mỗi ngày trong đợt cấp (GOLD 40 mg prednisone-tương đương)"}
+{"atom_id": "A-2131_2026-p034-030", "record_id": "F-copd-067", "decision": "partial", "note": "WHO PEN 2013: prednisolone 30–40 mg, đợt cấp nặng tuyến ban đầu; mẩu: đợt cấp ngoại trú nói chung"}
+{"atom_id": "A-2131_2026-p034-030", "record_id": "F-copd-061", "decision": "partial", "note": "WHO PEN 2020: prednisolone 30–40 mg, đợt cấp nặng tuyến ban đầu; mẩu: đợt cấp ngoại trú nói chung"}
+{"atom_id": "A-2131_2026-p034-031", "record_id": "F-copd-088", "decision": "match", "note": "cùng thời gian corticosteroid uống trong đợt cấp (VA/DoD 5–7 ngày)"}
+{"atom_id": "A-2131_2026-p034-031", "record_id": "F-pilot-controls-03-1", "decision": "match", "note": "cùng thời gian corticosteroid uống 5 ngày cho đợt cấp ngoại trú (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-031", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: thời gian kháng sinh; mẩu: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-031", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-031", "record_id": "F-copd-068", "decision": "partial", "note": "WHO PEN 2013: prednisolone khoảng 7 ngày, đợt cấp nặng tuyến ban đầu; mẩu: đợt cấp ngoại trú nói chung"}
+{"atom_id": "A-2131_2026-p034-031", "record_id": "F-copd-062", "decision": "partial", "note": "WHO PEN 2020: prednisolone khoảng 7 ngày, đợt cấp nặng tuyến ban đầu; mẩu: đợt cấp ngoại trú nói chung"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: baloxavir (cúm); mẩu: budesonide khí dung thay corticosteroid toàn thân"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: oseltamivir (cúm nặng); mẩu: budesonide khí dung thay corticosteroid"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: oseltamivir (cúm nặng); mẩu: budesonide khí dung thay corticosteroid"}
+{"atom_id": "A-2131_2026-p034-035", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: thời gian kháng sinh; mẩu: budesonide phun khí dung"}
+{"atom_id": "A-2131_2026-p034-035", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-035", "record_id": "F-copd-088", "decision": "no", "note": "VA/DoD: corticosteroid uống; mẩu: budesonide phun khí dung (khác thuốc)"}
+{"atom_id": "A-2131_2026-p034-046", "record_id": "F-copd-029", "decision": "no", "note": "GOLD: thời gian kháng sinh chung; mẩu: riêng azithromycin 500 mg x 3 ngày, ghép tạo xung đột giả"}
+{"atom_id": "A-2131_2026-p034-046", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-046", "record_id": "F-copd-030", "decision": "no", "note": "GOLD: kháng sinh chung đợt cấp nặng; mẩu: riêng azithromycin ngoại trú x 3 ngày"}
+{"atom_id": "A-2131_2026-p034-046", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-065", "record_id": "F-copd-072", "decision": "no", "note": "WHO PEN 2013: salbutamol MDI khi cần, BPTNMT ổn định; mẩu: đợt cấp nội trú chia 3–4 lần/ngày"}
+{"atom_id": "A-2131_2026-p034-065", "record_id": "F-copd-066", "decision": "no", "note": "WHO PEN 2020: salbutamol MDI khi cần, BPTNMT ổn định; mẩu: đợt cấp nội trú chia 3–4 lần/ngày"}
+{"atom_id": "A-2131_2026-p034-068", "record_id": "F-copd-072", "decision": "no", "note": "WHO PEN 2013: MDI khi cần, BPTNMT ổn định; mẩu: salbutamol khí dung, đợt cấp nội trú"}
+{"atom_id": "A-2131_2026-p034-068", "record_id": "F-copd-066", "decision": "no", "note": "WHO PEN 2020: MDI khi cần, BPTNMT ổn định; mẩu: salbutamol khí dung, đợt cấp nội trú"}
+{"atom_id": "A-2131_2026-p034-072", "record_id": "F-copd-072", "decision": "no", "note": "WHO PEN 2013: salbutamol MDI khi cần, ổn định; mẩu: SABA/SAMA khí dung, đợt cấp nội trú"}
+{"atom_id": "A-2131_2026-p034-072", "record_id": "F-copd-066", "decision": "no", "note": "WHO PEN 2020: salbutamol MDI khi cần, ổn định; mẩu: SABA/SAMA khí dung, đợt cấp nội trú"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-055", "decision": "no", "note": "FEV1 < 25% chuyển ghép phổi; mẩu: yếu tố nguy cơ kết cục xấu khi chọn kháng sinh"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-002", "decision": "no", "note": "phân độ GOLD 1 (FEV1 ≥ 80%); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-004", "decision": "no", "note": "phân độ GOLD 3; mẩu: yếu tố nguy cơ kết cục xấu khi chọn kháng sinh, khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-005", "decision": "no", "note": "phân độ GOLD 4; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-003", "decision": "no", "note": "phân độ GOLD 2; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-013", "decision": "no", "note": "FEV1 < 50% để thêm roflumilast; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-079", "record_id": "F-copd-094", "decision": "partial", "note": "VA/DoD: kháng sinh khởi đầu chung, không tách nguy cơ; mẩu: ngoại trú không có yếu tố nguy cơ xấu"}
+{"atom_id": "A-2131_2026-p034-079", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-079", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-079", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-080", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD không xét nguy cơ Pseudomonas; mẩu: nhóm Pseudomonas thường trú, ciprofloxacin kèm cấy đờm"}
+{"atom_id": "A-2131_2026-p034-080", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-080", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-080", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD không xét nguy cơ Pseudomonas; mẩu: nhóm có yếu tố nguy cơ Pseudomonas khác (quinolon)"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-082", "record_id": "F-copd-094", "decision": "partial", "note": "VA/DoD: kháng sinh khởi đầu chung, không tách nguy cơ; mẩu: ngoại trú có yếu tố nguy cơ xấu, không nguy cơ Pseudomonas"}
+{"atom_id": "A-2131_2026-p034-082", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-082", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-082", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-055", "decision": "no", "note": "FEV1 < 25% chuyển ghép phổi; mẩu: yếu tố nguy cơ nhiễm Pseudomonas, khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-002", "decision": "no", "note": "phân độ GOLD 1; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-004", "decision": "no", "note": "phân độ GOLD 3; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-005", "decision": "no", "note": "phân độ GOLD 4 (FEV1 < 30%): trùng mốc nhưng khác câu hỏi (yếu tố nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-003", "decision": "no", "note": "phân độ GOLD 2; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-013", "decision": "no", "note": "FEV1 < 50% để thêm roflumilast; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-084", "record_id": "F-copd-015", "decision": "no", "note": "tuổi ≥ 55 tăng nguy cơ viêm phổi do ICS; mẩu: kháng sinh phổ rộng trong 3 tháng trước"}
+{"atom_id": "A-2131_2026-p034-085", "record_id": "F-copd-029", "decision": "no", "note": "GOLD: tổng thời gian kháng sinh; mẩu: thời điểm đánh giá đáp ứng sau 3–5 ngày, khác slot"}
+{"atom_id": "A-2131_2026-p034-085", "record_id": "F-copd-023", "decision": "no", "note": "đánh giá lại khí máu sau bắt đầu LTOT (60–90 ngày); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-085", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-085", "record_id": "F-copd-030", "decision": "no", "note": "GOLD: tổng thời gian kháng sinh; mẩu: thời điểm đánh giá đáp ứng, khác slot"}
+{"atom_id": "A-2131_2026-p034-085", "record_id": "F-copd-048", "decision": "no", "note": "tái khám sớm sau xuất viện; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-086", "record_id": "F-copd-029", "decision": "match", "note": "cùng thời gian kháng sinh cho đợt cấp ngoại trú (GOLD ≤ 5 ngày ngoại trú, 5–7 ngày chung)"}
+{"atom_id": "A-2131_2026-p034-086", "record_id": "F-pilot-controls-03-1", "decision": "no", "note": "khác thuốc: corticosteroid uống 5 ngày; mẩu: kháng sinh"}
+{"atom_id": "A-2131_2026-p034-086", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-086", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống 5–7 ngày; mẩu: kháng sinh"}
+{"atom_id": "A-2131_2026-p034-086", "record_id": "F-copd-030", "decision": "partial", "note": "GOLD: kháng sinh đợt cấp nặng/nhập viện, tổng 5 ngày, không tách nội/ngoại trú; mẩu: ngoại trú đáp ứng tốt"}
+{"atom_id": "A-2131_2026-p034-092", "record_id": "F-copd-088", "decision": "partial", "note": "VA/DoD: corticosteroid uống 5–7 ngày, không tách nội/ngoại trú; mẩu: methylprednisolone TM rồi uống, nội trú"}
+{"atom_id": "A-2131_2026-p034-092", "record_id": "F-pilot-controls-03-1", "decision": "partial", "note": "GOLD: corticosteroid uống 5 ngày, bản ghi nêu ngoại trú; mẩu: nội trú, methylprednisolone TM rồi uống"}
+{"atom_id": "A-2131_2026-p034-092", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: thời gian kháng sinh"}
+{"atom_id": "A-2131_2026-p034-092", "record_id": "F-copd-028", "decision": "match", "note": "cùng thời gian corticosteroid toàn thân trong đợt cấp trung bình/nặng (GOLD 5 ngày)"}
+{"atom_id": "A-2131_2026-p034-092", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-094", "record_id": "F-copd-014", "decision": "no", "note": "BCAT ≥ 300 cho ngừng ICS giai đoạn ổn định; mẩu: hưởng lợi corticosteroid toàn thân khi đợt cấp"}
+{"atom_id": "A-2131_2026-p034-094", "record_id": "F-copd-011", "decision": "no", "note": "BCAT ≥ 300 khởi trị ICS nhóm E giai đoạn ổn định; mẩu: corticosteroid toàn thân khi đợt cấp"}
+{"atom_id": "A-2131_2026-p034-094", "record_id": "F-copd-012", "decision": "no", "note": "BCAT ≥ 100 nâng bậc ICS giai đoạn ổn định; mẩu: corticosteroid toàn thân khi đợt cấp"}
+{"atom_id": "A-2131_2026-p034-094", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "BCAT ≥ 300 thêm ICS giai đoạn ổn định; mẩu: corticosteroid toàn thân khi đợt cấp"}
+{"atom_id": "A-2131_2026-p034-094", "record_id": "F-copd-080", "decision": "no", "note": "BCAT ≥ 150 định nghĩa tăng BCAT khi thêm ICS (ATS); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: budesonide khí dung thay corticosteroid toàn thân"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: budesonide khí dung thay corticosteroid toàn thân"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: budesonide khí dung thay corticosteroid toàn thân"}
+{"atom_id": "A-2131_2026-p034-098", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: thời gian kháng sinh; mẩu: budesonide phun khí dung"}
+{"atom_id": "A-2131_2026-p034-098", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-098", "record_id": "F-copd-088", "decision": "no", "note": "VA/DoD: corticosteroid uống; mẩu: budesonide phun khí dung (khác thuốc)"}
+{"atom_id": "A-2131_2026-p034-102", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-102", "record_id": "F-copd-094", "decision": "partial", "note": "VA/DoD: kháng sinh khởi đầu chung, không tách nội/ngoại trú; mẩu: nội trú nặng, không nguy cơ Pseudomonas"}
+{"atom_id": "A-2131_2026-p034-102", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-102", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh theo kinh nghiệm"}
+{"atom_id": "A-2131_2026-p034-118", "record_id": "F-copd-029", "decision": "no", "note": "GOLD: tổng số ngày kháng sinh; mẩu: khoảng cách giữa các liều piperacillin-tazobactam"}
+{"atom_id": "A-2131_2026-p034-118", "record_id": "F-copd-030", "decision": "no", "note": "GOLD: tổng số ngày kháng sinh; mẩu: khoảng cách giữa các liều piperacillin-tazobactam"}
+{"atom_id": "A-2131_2026-p034-118", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-120", "record_id": "F-copd-029", "decision": "no", "note": "GOLD: tổng số ngày kháng sinh; mẩu: khoảng cách giữa các liều imipenem"}
+{"atom_id": "A-2131_2026-p034-120", "record_id": "F-copd-030", "decision": "no", "note": "GOLD: tổng số ngày kháng sinh; mẩu: khoảng cách giữa các liều imipenem"}
+{"atom_id": "A-2131_2026-p034-120", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-120", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-122", "record_id": "F-copd-029", "decision": "no", "note": "GOLD: tổng số ngày kháng sinh; mẩu: khoảng cách giữa các liều meropenem"}
+{"atom_id": "A-2131_2026-p034-122", "record_id": "F-copd-030", "decision": "no", "note": "GOLD: tổng số ngày kháng sinh; mẩu: khoảng cách giữa các liều meropenem"}
+{"atom_id": "A-2131_2026-p034-122", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-122", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-123", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD không xét P. aeruginosa đa kháng; mẩu: phối hợp amikacin/tobramycin/colistin"}
+{"atom_id": "A-2131_2026-p034-123", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh phối hợp"}
+{"atom_id": "A-2131_2026-p034-123", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh phối hợp"}
+{"atom_id": "A-2131_2026-p034-123", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh phối hợp"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp (nặng lên ≤ 14 ngày); mẩu: cửa sổ ≤ 3 ngày từ khởi phát để điều trị cúm"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: thời gian kháng sinh"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-copd-076", "decision": "no", "note": "WHO: oseltamivir 5 ngày (thời gian điều trị); mẩu: cửa sổ ≤ 3 ngày từ khởi phát để chỉ định"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-copd-077", "decision": "partial", "note": "WHO 2022: oseltamivir cho cúm nặng nhập viện; mẩu: đợt cấp nghi cúm (mục nội trú), chưa nêu mức nặng"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-copd-074", "decision": "partial", "note": "WHO 2024: oseltamivir cho cúm nặng nhập viện; mẩu: đợt cấp nghi cúm (mục nội trú), chưa nêu mức nặng"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-copd-094", "decision": "no", "note": "khác thuốc: kháng sinh; mẩu: thuốc kháng vi rút cúm"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-copd-073", "decision": "no", "note": "WHO: baloxavir cho cúm không nặng nguy cơ cao; mẩu thuộc mục điều trị nội trú"}
+{"atom_id": "A-2131_2026-p034-129", "record_id": "F-copd-095", "decision": "match", "note": "cùng liều oseltamivir mỗi lần ở người lớn (IDSA 75 mg x 2 lần/ngày)"}
+{"atom_id": "A-2131_2026-p034-129", "record_id": "F-copd-075", "decision": "match", "note": "cùng liều oseltamivir mỗi lần ở người lớn (WHO 2024, 75 mg x 2 lần/ngày, > 40 kg)"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống 5–7 ngày; mẩu: oseltamivir"}
+{"atom_id": "A-2131_2026-p034-132", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD không có phổ trên P. aeruginosa; mẩu: nội trú nặng có nguy cơ P. aeruginosa"}
+{"atom_id": "A-2131_2026-p034-132", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh phổ trên P. aeruginosa"}
+{"atom_id": "A-2131_2026-p034-132", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh phổ trên P. aeruginosa"}
+{"atom_id": "A-2131_2026-p034-132", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: kháng vi rút cúm; mẩu: kháng sinh phổ trên P. aeruginosa"}
+{"atom_id": "A-2131_2026-p034-145", "record_id": "F-copd-029", "decision": "no", "note": "GOLD: tổng thời gian kháng sinh; mẩu: thời điểm đánh giá đáp ứng sau 48–72 giờ, khác slot"}
+{"atom_id": "A-2131_2026-p034-145", "record_id": "F-copd-030", "decision": "no", "note": "GOLD: tổng thời gian kháng sinh; mẩu: thời điểm đánh giá đáp ứng sau 48–72 giờ, khác slot"}
+{"atom_id": "A-2131_2026-p034-145", "record_id": "F-copd-023", "decision": "no", "note": "đánh giá lại khí máu sau bắt đầu LTOT (60–90 ngày); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-145", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-145", "record_id": "F-copd-049", "decision": "no", "note": "tái khám muộn sau xuất viện; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-145", "record_id": "F-copd-048", "decision": "no", "note": "tái khám sớm sau xuất viện; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-146", "record_id": "F-copd-029", "decision": "partial", "note": "GOLD: ≤ 5 ngày ngoại trú, 5–7 ngày chung; mẩu: đợt cấp nặng nhập viện, 7–10 ngày"}
+{"atom_id": "A-2131_2026-p034-146", "record_id": "F-copd-030", "decision": "match", "note": "cùng thời gian kháng sinh cho đợt cấp nặng/nhập viện (GOLD tổng 5 ngày)"}
+{"atom_id": "A-2131_2026-p034-146", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-146", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-148", "record_id": "F-copd-102", "decision": "match", "note": "cùng mục tiêu SpO2 88–92% khi thở oxy có kiểm soát trong đợt cấp, nguy cơ tăng CO2 (BTS)"}
+{"atom_id": "A-2131_2026-p034-149", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp; mẩu: đích PaO2 khi thở oxy có kiểm soát"}
+{"atom_id": "A-2131_2026-p034-149", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp; mẩu: đích PaO2 khi thở oxy có kiểm soát"}
+{"atom_id": "A-2131_2026-p034-149", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 chỉ định NIV; mẩu: đích PaO2 khi thở oxy có kiểm soát"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-103", "decision": "match", "note": "cùng thời điểm kiểm tra lại khí máu 30–60 phút sau bắt đầu/chỉnh oxy ở người nguy cơ tăng CO2 (BTS)"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-029", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-030", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-049", "decision": "no", "note": "tái khám muộn sau xuất viện; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-048", "decision": "no", "note": "tái khám sớm sau xuất viện; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-023", "decision": "no", "note": "đánh giá lại khí máu sau LTOT 60–90 ngày (ổn định); mẩu: 30–60 phút sau bắt đầu oxy trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-152", "record_id": "F-copd-047", "decision": "match", "note": "cùng ngưỡng pH ≤ 7,35 chỉ định NIV trong đợt cấp (GOLD)"}
+{"atom_id": "A-2131_2026-p034-152", "record_id": "F-copd-045", "decision": "no", "note": "pH ≤ 7,25 là tiêu chí phân loại suy hô hấp đe dọa tính mạng; khác ngưỡng chỉ định NIV"}
+{"atom_id": "A-2131_2026-p034-152", "record_id": "F-copd-104", "decision": "match", "note": "cùng ngưỡng pH 7,35 chỉ định NIV trong đợt cấp (BTS/ICS ghi < 7,35, mẩu ghi ≤ 7,35)"}
+{"atom_id": "A-2131_2026-p034-152", "record_id": "F-copd-037", "decision": "no", "note": "pH < 7,35 phân loại Rome đợt cấp nặng; khác câu hỏi (chỉ định NIV)"}
+{"atom_id": "A-2131_2026-p034-152", "record_id": "F-copd-107", "decision": "no", "note": "pH < 7,25 cân nhắc thở máy xâm nhập; khác ngưỡng chỉ định NIV"}
+{"atom_id": "A-2131_2026-p034-153", "record_id": "F-copd-046", "decision": "match", "note": "cùng ngưỡng PaCO2 45 mmHg (6,0 kPa) chỉ định NIV trong đợt cấp (GOLD)"}
+{"atom_id": "A-2131_2026-p034-153", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp không đe dọa tính mạng; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-153", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp đe dọa tính mạng; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-153", "record_id": "F-copd-081", "decision": "no", "note": "ATS: NIV dài hạn tại nhà ở tăng CO2 mạn ổn định; mẩu: NIV trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-154", "record_id": "F-copd-029", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh"}
+{"atom_id": "A-2131_2026-p034-154", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-154", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 chỉ định NIV; mẩu: PaO2 chỉ định thở máy xâm nhập"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-083", "decision": "no", "note": "PaO2 ≤ 55 chỉ định LTOT giai đoạn ổn định; khác câu hỏi (thở máy xâm nhập)"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-090", "decision": "no", "note": "PaO2 < 55 chỉ định LTOT giai đoạn ổn định; khác câu hỏi (thở máy xâm nhập)"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 phân loại suy hô hấp; mẩu: PaO2 chỉ định thở máy xâm nhập"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-092", "decision": "no", "note": "PaO2 56–59 chỉ định LTOT; khác câu hỏi (thở máy xâm nhập)"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 phân loại suy hô hấp; mẩu: PaO2 chỉ định thở máy xâm nhập"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-081", "decision": "no", "note": "PaCO2 chỉ định NIV dài hạn; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-017", "decision": "no", "note": "PaO2 ≤ 55 chỉ định LTOT giai đoạn ổn định; khác câu hỏi (thở máy xâm nhập)"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-019", "decision": "no", "note": "PaO2 55–60 chỉ định LTOT khi kèm tăng áp phổi; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-162", "record_id": "F-copd-047", "decision": "no", "note": "pH ≤ 7,35 chỉ định NIV; khác ngưỡng chỉ định thở máy xâm nhập"}
+{"atom_id": "A-2131_2026-p034-162", "record_id": "F-copd-104", "decision": "no", "note": "pH < 7,35 chỉ định NIV (BTS/ICS); khác câu hỏi (thở máy xâm nhập)"}
+{"atom_id": "A-2131_2026-p034-162", "record_id": "F-copd-037", "decision": "no", "note": "pH < 7,35 phân loại Rome; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-162", "record_id": "F-copd-045", "decision": "no", "note": "GOLD: pH ≤ 7,25 là tiêu chí phân loại suy hô hấp đe dọa tính mạng, không phải chỉ định thở máy xâm nhập"}
+{"atom_id": "A-2131_2026-p034-163", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 ≥ 45 chỉ định NIV; khác ngưỡng chỉ định thở máy xâm nhập"}
+{"atom_id": "A-2131_2026-p034-163", "record_id": "F-copd-044", "decision": "no", "note": "GOLD: PaCO2 > 60 là tiêu chí phân loại suy hô hấp đe dọa tính mạng, không phải chỉ định thở máy xâm nhập"}
+{"atom_id": "A-2131_2026-p034-163", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp không đe dọa tính mạng; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-163", "record_id": "F-copd-081", "decision": "no", "note": "PaCO2 > 45 chỉ định NIV dài hạn tại nhà; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-167", "record_id": "F-copd-048", "decision": "match", "note": "cùng thời hạn tái khám sớm sau xuất viện vì đợt cấp (GOLD < 4 tuần; 1–4 tuần)"}
+{"atom_id": "A-2131_2026-p034-167", "record_id": "F-copd-049", "decision": "no", "note": "tái khám muộn (> 12 tuần), khác lần tái khám"}
+{"atom_id": "A-2131_2026-p034-167", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-167", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-168", "record_id": "F-copd-049", "decision": "match", "note": "cùng thời hạn tái khám muộn sau xuất viện vì đợt cấp (GOLD 12–16 tuần; mẩu muộn nhất < 12 tuần)"}
+{"atom_id": "A-2131_2026-p034-168", "record_id": "F-copd-048", "decision": "no", "note": "tái khám sớm (< 4 tuần), khác lần tái khám"}
+{"atom_id": "A-2131_2026-p034-168", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống"}
+{"atom_id": "A-2131_2026-p034-168", "record_id": "F-copd-026", "decision": "no", "note": "khác câu hỏi: định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p034-169", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng FEV1/FVC chẩn đoán BPTNMT; mẩu: ngưỡng SCORE2 xác định nguy cơ tim mạch"}
+{"atom_id": "A-2131_2026-p034-170", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng FEV1/FVC chẩn đoán BPTNMT; mẩu: ngưỡng SCORE2 xác định nguy cơ tim mạch"}
+{"atom_id": "A-2131_2026-p034-171", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng FEV1/FVC chẩn đoán BPTNMT; mẩu: ngưỡng SCORE2-OP xác định nguy cơ tim mạch"}
+{"atom_id": "A-2131_2026-p034-172", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp (nặng lên ≤ 14 ngày); mẩu: đau ngực > 20 phút gợi ý hội chứng mạch vành cấp"}
+{"atom_id": "A-2131_2026-p034-187", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng FEV1/FVC chẩn đoán; mẩu: cường độ tập luyện trong phục hồi chức năng hô hấp"}
+{"atom_id": "A-2131_2026-p034-194", "record_id": "F-copd-095", "decision": "no", "note": "khác thuốc: oseltamivir; mẩu: SABA khí dung ở người bệnh tim mạch"}
+{"atom_id": "A-2131_2026-p034-195", "record_id": "F-copd-087", "decision": "no", "note": "khác thuốc: corticosteroid uống; mẩu: tổng liều SABA khí dung ở người bệnh tim mạch"}
+{"atom_id": "A-2131_2026-p034-208", "record_id": "F-copd-057", "decision": "match", "note": "cùng ngưỡng mPAP > 20 mmHg định nghĩa tăng áp phổi (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-208", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "PaO2/SaO2 chỉ định LTOT; khác câu hỏi (định nghĩa tăng áp phổi)"}
+{"atom_id": "A-2131_2026-p034-208", "record_id": "F-copd-081", "decision": "no", "note": "PaCO2 chỉ định NIV dài hạn; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-208", "record_id": "F-copd-019", "decision": "no", "note": "PaO2 chỉ định LTOT khi kèm tăng áp phổi; khác câu hỏi (ngưỡng mPAP)"}
+{"atom_id": "A-2131_2026-p034-213", "record_id": "F-copd-100", "decision": "match", "note": "cùng khoảng tuổi tầm soát ung thư phổi bằng CT liều thấp (USPSTF 2013 55–80, đã bị thay 2021)"}
+{"atom_id": "A-2131_2026-p034-213", "record_id": "F-copd-097", "decision": "match", "note": "cùng khoảng tuổi tầm soát ung thư phổi bằng CT liều thấp (USPSTF 2021 50–80)"}
+{"atom_id": "A-2131_2026-p034-213", "record_id": "F-copd-099", "decision": "no", "note": "thời gian đã bỏ thuốc ≤ 15 năm; mẩu: khoảng tuổi, khác tiêu chí"}
+{"atom_id": "A-2131_2026-p034-214", "record_id": "F-copd-099", "decision": "match", "note": "cùng tiêu chí bỏ thuốc trong vòng 15 năm để đủ điều kiện tầm soát (USPSTF 2021)"}
+{"atom_id": "A-2131_2026-p034-214", "record_id": "F-copd-100", "decision": "no", "note": "khoảng tuổi 55–80 (2013); mẩu: thời gian bỏ thuốc, khác tiêu chí"}
+{"atom_id": "A-2131_2026-p034-214", "record_id": "F-copd-097", "decision": "no", "note": "khoảng tuổi 50–80; mẩu: thời gian bỏ thuốc, khác tiêu chí"}
+{"atom_id": "A-2131_2026-p034-234", "record_id": "F-copd-050", "decision": "match", "note": "cùng thời gian chương trình phục hồi chức năng hô hấp (GOLD 6–8 tuần)"}
+{"atom_id": "A-2131_2026-p034-234", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp; khác câu hỏi (thời gian chương trình phục hồi chức năng)"}

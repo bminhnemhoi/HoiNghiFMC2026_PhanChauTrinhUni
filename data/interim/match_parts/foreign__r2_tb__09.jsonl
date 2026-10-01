@@ -1,0 +1,196 @@
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-102", "decision": "no", "note": "nấc ≥ 3×ULN kèm triệu chứng ngừng thuốc độc gan khác nấc > 10×ULN ngừng toàn bộ; ghép tạo xung đột giả"}
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-103", "decision": "no", "note": "nấc ≥ 5×ULN ngừng thuốc độc gan khác nấc > 10×ULN ngừng toàn bộ thuốc lao; ghép tạo xung đột giả"}
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-031", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan ≥ 3×ULN loại khỏi BPaLM (thử nghiệm); mẩu=men gan > 10×ULN ngừng toàn bộ thuốc lao"}
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-147", "decision": "no", "note": "khác câu hỏi: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=men gan > 10×ULN ngừng toàn bộ thuốc lao"}
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT < 2×ULN để dùng lại thuốc sau nhiễm độc gan; mẩu=men gan > 10×ULN ngừng toàn bộ thuốc lao"}
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-148", "decision": "no", "note": "khác câu hỏi: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=men gan > 10×ULN ngừng toàn bộ thuốc lao"}
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-091", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan > 3×ULN trước điều trị lao tiềm ẩn; mẩu=men gan > 10×ULN ngừng toàn bộ thuốc lao"}
+{"atom_id": "A-162_2024-p073-107", "record_id": "F-tb-206", "decision": "match", "note": "cùng ngưỡng ALT < 2×ULN trước khi dùng lại thuốc lao sau tổn thương gan (Mỹ 2016)"}
+{"atom_id": "A-162_2024-p073-107", "record_id": "F-tb-103", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 5×ULN ngừng thuốc độc gan; mẩu=ALT < 2×ULN dùng lại thuốc nghi ngờ"}
+{"atom_id": "A-162_2024-p073-107", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥ 3×ULN kèm triệu chứng ngừng thuốc độc gan; mẩu=ALT < 2×ULN dùng lại thuốc nghi ngờ"}
+{"atom_id": "A-162_2024-p073-107", "record_id": "F-tb-031", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan ≥ 3×ULN loại khỏi BPaLM (thử nghiệm); mẩu=ALT < 2×ULN dùng lại thuốc nghi ngờ"}
+{"atom_id": "A-162_2024-p073-107", "record_id": "F-tb-091", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan > 3×ULN trước điều trị lao tiềm ẩn; mẩu=ALT < 2×ULN dùng lại thuốc nghi ngờ"}
+{"atom_id": "A-162_2024-p073-107", "record_id": "F-tb-148", "decision": "no", "note": "khác câu hỏi: bản ghi=ngừng INH > 5×ULN không triệu chứng (lao tiềm ẩn); mẩu=ALT < 2×ULN dùng lại thuốc nghi ngờ"}
+{"atom_id": "A-162_2024-p073-107", "record_id": "F-tb-147", "decision": "no", "note": "khác câu hỏi: bản ghi=ngừng INH > 3×ULN có triệu chứng (lao tiềm ẩn); mẩu=ALT < 2×ULN dùng lại thuốc nghi ngờ"}
+{"atom_id": "A-162_2024-p073-109", "record_id": "F-tb-208", "decision": "partial", "note": "cùng khoảng cách thêm lại thuốc; Mỹ chỉ bước INH sau RIF (~1 tuần), mẩu áp cho từng thuốc (3–7 ngày)"}
+{"atom_id": "A-162_2024-p073-109", "record_id": "F-tb-084", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng cách tối thiểu hai liều 3HP (≥ 4 ngày); mẩu=khoảng cách thêm lại từng thuốc 3–7 ngày"}
+{"atom_id": "A-162_2024-p073-110", "record_id": "F-tb-068", "decision": "match", "note": "cùng phác đồ thay thế khi viêm gan, không dùng được RIF, lao không đa kháng (WHO 2010: 2HES/10HE)"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn lao đa kháng; mẩu=tổng RZE 9 tháng khi không dùng INH"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 3HR lao tiềm ẩn; mẩu=tổng RZE 9 tháng khi không dùng INH"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 4R lao tiềm ẩn; mẩu=tổng RZE 9 tháng khi không dùng INH"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-077", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 1HP lao tiềm ẩn; mẩu=tổng RZE 9 tháng khi không dùng INH"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-069", "decision": "match", "note": "cùng tổng thời gian phác đồ RZE khi không dùng được INH (WHO 2010: 6–9 tháng)"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-201", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian bedaquiline phác đồ 9 tháng (6 tháng); mẩu=tổng RZE 9 tháng khi không dùng INH"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-071", "decision": "no", "note": "khác tình huống: bản ghi=không dùng cả INH và RMP (18–24 tháng); mẩu=chỉ không dùng INH (RZE 9 tháng)"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu phác đồ 9 tháng lao đa kháng; mẩu=tổng RZE 9 tháng khi không dùng INH"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-200", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian linezolid phác đồ 9 tháng (2 tháng đầu); mẩu=tổng RZE 9 tháng khi không dùng INH"}
+{"atom_id": "A-162_2024-p073-111", "record_id": "F-tb-070", "decision": "no", "note": "khác tình huống: bản ghi=ngừng PZA sớm (HR tới 9 tháng); mẩu=không dùng INH (RZE 9 tháng)"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn lao đa kháng; mẩu=HR kéo dài 9 tháng khi ngừng PZA sớm"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 3HR lao tiềm ẩn; mẩu=HR kéo dài 9 tháng khi ngừng PZA sớm"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 4R lao tiềm ẩn; mẩu=HR kéo dài 9 tháng khi ngừng PZA sớm"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-077", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 1HP lao tiềm ẩn; mẩu=HR kéo dài 9 tháng khi ngừng PZA sớm"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-070", "decision": "match", "note": "cùng tổng thời gian HR khi phải ngừng PZA trước hết giai đoạn tấn công (WHO 2010: tới 9 tháng)"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-058", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HPMZ; mẩu=HR kéo dài 9 tháng khi ngừng PZA sớm"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-069", "decision": "no", "note": "khác tình huống: bản ghi=không dùng INH (RZE 6–9 tháng); mẩu=ngừng PZA sớm (HR tới 9 tháng)"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-071", "decision": "no", "note": "khác tình huống: bản ghi=không dùng cả INH và RMP (18–24 tháng); mẩu=ngừng PZA sớm (HR tới 9 tháng)"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu phác đồ 9 tháng lao đa kháng; mẩu=HR kéo dài 9 tháng khi ngừng PZA sớm"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-200", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian linezolid phác đồ 9 tháng (2 tháng đầu); mẩu=HR kéo dài 9 tháng khi ngừng PZA sớm"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-071", "decision": "match", "note": "cùng tổng thời gian phác đồ không độc gan khi không dùng lại được INH và RMP (WHO 2010: 18–24 tháng)"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-069", "decision": "no", "note": "khác tình huống: bản ghi=không dùng INH (RZE 6–9 tháng); mẩu=không dùng cả INH và RMP (18–24 tháng)"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-021", "decision": "no", "note": "khác bệnh: bản ghi=lao đa kháng phác đồ dài hạn 18–20 tháng; mẩu=viêm gan do thuốc ở lao không kháng thuốc"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 3HR lao tiềm ẩn; mẩu=tổng 18–24 tháng khi không dùng INH và RMP"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 4R lao tiềm ẩn; mẩu=tổng 18–24 tháng khi không dùng INH và RMP"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-077", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 1HP lao tiềm ẩn; mẩu=tổng 18–24 tháng khi không dùng INH và RMP"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-070", "decision": "no", "note": "khác tình huống: bản ghi=ngừng PZA sớm (HR tới 9 tháng); mẩu=không dùng cả INH và RMP (18–24 tháng)"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H (Hr-TB); mẩu=tổng 18–24 tháng khi không dùng INH và RMP"}
+{"atom_id": "A-162_2024-p073-113", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu phác đồ 9 tháng lao đa kháng; mẩu=tổng 18–24 tháng khi không dùng INH và RMP"}
+{"atom_id": "A-162_2024-p073-139", "record_id": "F-tb-013", "decision": "no", "note": "khác câu hỏi: bản ghi=thuốc thứ tư lao màng não trẻ em (ethionamide); mẩu=thuốc ưu tiên lao đa kháng có suy thận"}
+{"atom_id": "A-162_2024-p073-139", "record_id": "F-pilot-tbhiv-02-2", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ ngắn hạn có thuốc tiêm lao đa kháng (2019); mẩu=thuốc ưu tiên lao đa kháng có suy thận"}
+{"atom_id": "A-162_2024-p073-139", "record_id": "F-pilot-tbhiv-02-1", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ 9 tháng toàn uống lao đa kháng (WHO 2026); mẩu=thuốc ưu tiên lao đa kháng có suy thận"}
+{"atom_id": "A-162_2024-p073-139", "record_id": "F-tb-223", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ lao tiền siêu kháng BPaL; mẩu=thuốc ưu tiên lao đa kháng có suy thận"}
+{"atom_id": "A-162_2024-p073-139", "record_id": "F-tb-018", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ lao tiền siêu kháng BPaL/BPaLC; mẩu=thuốc ưu tiên lao đa kháng có suy thận"}
+{"atom_id": "A-162_2024-p073-142", "record_id": "F-tb-207", "decision": "no", "note": "khác câu hỏi: bản ghi=thuốc dùng lại đầu tiên sau nhiễm độc gan (RIF); mẩu=thuốc đầu tay đợt gout cấp (colchicin)"}
+{"atom_id": "A-162_2024-p073-142", "record_id": "F-tb-223", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ lao tiền siêu kháng BPaL; mẩu=thuốc đầu tay đợt gout cấp (colchicin)"}
+{"atom_id": "A-162_2024-p073-142", "record_id": "F-tb-018", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ lao tiền siêu kháng BPaL/BPaLC; mẩu=thuốc đầu tay đợt gout cấp (colchicin)"}
+{"atom_id": "A-162_2024-p073-146", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần ở 3HR/4R/6H: tiếp tục và bù liều; mẩu=chuyển liều duy trì colchicin sau 12 giờ"}
+{"atom_id": "A-162_2024-p073-147", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 3HR lao tiềm ẩn; mẩu=thời gian colchicin duy trì 3–6 tháng"}
+{"atom_id": "A-162_2024-p073-147", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 4R lao tiềm ẩn; mẩu=thời gian colchicin duy trì 3–6 tháng"}
+{"atom_id": "A-162_2024-p073-147", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H (Hr-TB); mẩu=thời gian colchicin duy trì 3–6 tháng"}
+{"atom_id": "A-162_2024-p073-147", "record_id": "F-tb-106", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian điều trị lao xương khớp; mẩu=thời gian colchicin duy trì 3–6 tháng"}
+{"atom_id": "A-162_2024-p073-147", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn lao đa kháng; mẩu=thời gian colchicin duy trì 3–6 tháng"}
+{"atom_id": "A-162_2024-p073-147", "record_id": "F-tb-059", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HPM; mẩu=thời gian colchicin duy trì 3–6 tháng"}
+{"atom_id": "A-162_2024-p073-157", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=khoảng cách liều naproxen 8 giờ"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-003", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HRZE lao phổi người lớn; mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-002", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 4HR lao phổi người lớn; mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu phác đồ 9 tháng lao đa kháng; mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau phác đồ 9 tháng lao đa kháng; mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-059", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HPM; mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-058", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HPMZ; mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-200", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian linezolid phác đồ 9 tháng (2 tháng đầu); mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-161", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H (Hr-TB); mẩu=sàng lọc TSH mỗi 3 tháng trong 6 tháng đầu"}
+{"atom_id": "A-162_2024-p073-166", "record_id": "F-tb-141", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian isoniazid đơn trị lao tiềm ẩn (Mỹ); mẩu=ngừng điều trị ≥ 2 tháng xếp bỏ trị"}
+{"atom_id": "A-162_2024-p073-166", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 3HR lao tiềm ẩn; mẩu=ngừng điều trị ≥ 2 tháng xếp bỏ trị"}
+{"atom_id": "A-162_2024-p073-166", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 4R lao tiềm ẩn; mẩu=ngừng điều trị ≥ 2 tháng xếp bỏ trị"}
+{"atom_id": "A-162_2024-p073-166", "record_id": "F-tb-077", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 1HP lao tiềm ẩn; mẩu=ngừng điều trị ≥ 2 tháng xếp bỏ trị"}
+{"atom_id": "A-162_2024-p073-166", "record_id": "F-tb-074", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian isoniazid đơn trị lao tiềm ẩn (WHO); mẩu=ngừng điều trị ≥ 2 tháng xếp bỏ trị"}
+{"atom_id": "A-162_2024-p073-166", "record_id": "F-tb-106", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian điều trị lao xương khớp; mẩu=ngừng điều trị ≥ 2 tháng xếp bỏ trị"}
+{"atom_id": "A-162_2024-p073-166", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn lao đa kháng; mẩu=ngừng điều trị ≥ 2 tháng xếp bỏ trị"}
+{"atom_id": "A-162_2024-p073-167", "record_id": "F-tb-084", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng cách tối thiểu hai liều 3HP; mẩu=2 mẫu dương tính cách ≥ 7 ngày"}
+{"atom_id": "A-162_2024-p073-168", "record_id": "F-tb-084", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng cách tối thiểu hai liều 3HP; mẩu=2 mẫu âm tính cách ≥ 7 ngày"}
+{"atom_id": "A-162_2024-p073-172", "record_id": "F-tb-108", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm bắt đầu ARV ở người lao-HIV (Mỹ); mẩu=hạn đăng ký lao nhạy thuốc 3 ngày"}
+{"atom_id": "A-162_2024-p073-172", "record_id": "F-tb-016", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm bắt đầu ARV ở người lao-HIV (WHO); mẩu=hạn đăng ký lao nhạy thuốc 3 ngày"}
+{"atom_id": "A-162_2024-p073-172", "record_id": "F-tb-086", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 1HP khi quên liều; mẩu=hạn đăng ký lao nhạy thuốc 3 ngày"}
+{"atom_id": "A-162_2024-p073-172", "record_id": "F-tb-197", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian kéo dài tối đa 3HP khi quên 1–3 liều; mẩu=hạn đăng ký lao nhạy thuốc 3 ngày"}
+{"atom_id": "A-162_2024-p073-172", "record_id": "F-tb-085", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 3HP khi quên liều; mẩu=hạn đăng ký lao nhạy thuốc 3 ngày"}
+{"atom_id": "A-162_2024-p073-172", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=hạn đăng ký lao nhạy thuốc 3 ngày"}
+{"atom_id": "A-162_2024-p073-172", "record_id": "F-tb-084", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng cách tối thiểu hai liều 3HP; mẩu=hạn đăng ký lao nhạy thuốc 3 ngày"}
+{"atom_id": "A-162_2024-p073-173", "record_id": "F-tb-108", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm bắt đầu ARV ở người lao-HIV (Mỹ); mẩu=hạn đăng ký lao kháng thuốc 5 ngày"}
+{"atom_id": "A-162_2024-p073-173", "record_id": "F-tb-086", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 1HP khi quên liều; mẩu=hạn đăng ký lao kháng thuốc 5 ngày"}
+{"atom_id": "A-162_2024-p073-173", "record_id": "F-tb-197", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian kéo dài tối đa 3HP khi quên 1–3 liều; mẩu=hạn đăng ký lao kháng thuốc 5 ngày"}
+{"atom_id": "A-162_2024-p073-173", "record_id": "F-tb-085", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 3HP khi quên liều; mẩu=hạn đăng ký lao kháng thuốc 5 ngày"}
+{"atom_id": "A-162_2024-p073-173", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=hạn đăng ký lao kháng thuốc 5 ngày"}
+{"atom_id": "A-162_2024-p073-173", "record_id": "F-tb-084", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng cách tối thiểu hai liều 3HP; mẩu=hạn đăng ký lao kháng thuốc 5 ngày"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-142", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian ho nghi lao phổi (≥ 3 tuần); mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-108", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm bắt đầu ARV ở người lao-HIV (Mỹ); mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-086", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 1HP khi quên liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-197", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian kéo dài tối đa 3HP khi quên 1–3 liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-085", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 3HP khi quên liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-016", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm bắt đầu ARV ở người lao-HIV (WHO); mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-186", "record_id": "F-tb-084", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng cách tối thiểu hai liều 3HP; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (nhạy thuốc)"}
+{"atom_id": "A-162_2024-p073-189", "record_id": "F-tb-142", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian ho nghi lao phổi (≥ 3 tuần); mẩu=cấp thuốc ngoại trú ≤ 30 ngày (kháng thuốc)"}
+{"atom_id": "A-162_2024-p073-189", "record_id": "F-tb-086", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 1HP khi quên liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (kháng thuốc)"}
+{"atom_id": "A-162_2024-p073-189", "record_id": "F-tb-197", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian kéo dài tối đa 3HP khi quên 1–3 liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (kháng thuốc)"}
+{"atom_id": "A-162_2024-p073-189", "record_id": "F-tb-085", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 3HP khi quên liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (kháng thuốc)"}
+{"atom_id": "A-162_2024-p073-189", "record_id": "F-tb-084", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng cách tối thiểu hai liều 3HP; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (kháng thuốc)"}
+{"atom_id": "A-162_2024-p073-189", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=cấp thuốc ngoại trú ≤ 30 ngày (kháng thuốc)"}
+{"atom_id": "A-162_2024-p109-001", "record_id": "F-tb-108", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm bắt đầu ARV ở người lao-HIV (Mỹ); mẩu=bỏ trị 2 ngày liền (tấn công) thì truy tìm"}
+{"atom_id": "A-162_2024-p109-001", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=bỏ trị 2 ngày liền (tấn công) thì truy tìm"}
+{"atom_id": "A-162_2024-p109-002", "record_id": "F-tb-108", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm bắt đầu ARV ở người lao-HIV (Mỹ); mẩu=bỏ trị 7 ngày (duy trì) thì truy tìm"}
+{"atom_id": "A-162_2024-p109-002", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=bỏ trị 7 ngày (duy trì) thì truy tìm"}
+{"atom_id": "A-162_2024-p109-003", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=gián đoạn < 2 tuần 3HR/4R/6H: tiếp tục, bù liều; mẩu=bỏ thuốc 3 ngày (kháng thuốc) báo tuyến trên"}
+{"atom_id": "A-162_2024-p109-003", "record_id": "F-tb-197", "decision": "no", "note": "khác câu hỏi: bản ghi=kéo dài tối đa 3HP khi quên 1–3 liều; mẩu=bỏ thuốc 3 ngày (kháng thuốc) báo tuyến trên"}
+{"atom_id": "A-162_2024-p109-003", "record_id": "F-tb-085", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 3HP khi quên liều; mẩu=bỏ thuốc 3 ngày (kháng thuốc) báo tuyến trên"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-149", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian FQ lao tiềm ẩn tiếp xúc lao đa kháng; mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-238", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng tiếp xúc nguồn lây trẻ < 10 tuổi; mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-199", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng xét tiếp xúc trước chẩn đoán (3 tháng); mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-196", "decision": "no", "note": "khác câu hỏi: bản ghi=theo dõi tiếp xúc lao đa kháng ≥ 2 năm; mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi: bản ghi=tấn công 2HRZ(E) trẻ lao nhẹ; mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=duy trì 2HR trẻ lao nhẹ; mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-083", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (WHO 2024); mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-019", "record_id": "F-tb-128", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (Mỹ 2020); mẩu=tiếp xúc < 5 tuổi chỉ loại trừ lao hoạt động"}
+{"atom_id": "A-162_2024-p109-022", "record_id": "F-tb-199", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng xét tiếp xúc trước chẩn đoán (3 tháng); mẩu=tiếp xúc ≥ 5 tuổi cần TST/IGRA dương tính"}
+{"atom_id": "A-162_2024-p109-022", "record_id": "F-tb-196", "decision": "no", "note": "khác câu hỏi: bản ghi=theo dõi tiếp xúc lao đa kháng ≥ 2 năm; mẩu=tiếp xúc ≥ 5 tuổi cần TST/IGRA dương tính"}
+{"atom_id": "A-162_2024-p109-022", "record_id": "F-tb-149", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian FQ lao tiềm ẩn tiếp xúc lao đa kháng; mẩu=tiếp xúc ≥ 5 tuổi cần TST/IGRA dương tính"}
+{"atom_id": "A-162_2024-p109-022", "record_id": "F-tb-238", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng tiếp xúc nguồn lây trẻ < 10 tuổi; mẩu=tiếp xúc ≥ 5 tuổi cần TST/IGRA dương tính"}
+{"atom_id": "A-162_2024-p109-022", "record_id": "F-tb-082", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 1HP (từ 13 tuổi); mẩu=tiếp xúc ≥ 5 tuổi cần TST/IGRA dương tính"}
+{"atom_id": "A-162_2024-p109-022", "record_id": "F-tb-083", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (WHO 2024); mẩu=tiếp xúc ≥ 5 tuổi cần TST/IGRA dương tính"}
+{"atom_id": "A-162_2024-p109-022", "record_id": "F-tb-128", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (Mỹ 2020); mẩu=tiếp xúc ≥ 5 tuổi cần TST/IGRA dương tính"}
+{"atom_id": "A-162_2024-p109-026", "record_id": "F-tb-179", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (WHO 2020); mẩu=từ 10 tuổi dùng 4 triệu chứng loại trừ lao (HIV)"}
+{"atom_id": "A-162_2024-p109-026", "record_id": "F-tb-128", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (Mỹ 2020); mẩu=từ 10 tuổi dùng 4 triệu chứng loại trừ lao (HIV)"}
+{"atom_id": "A-162_2024-p109-026", "record_id": "F-tb-083", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (WHO 2024); mẩu=từ 10 tuổi dùng 4 triệu chứng loại trừ lao (HIV)"}
+{"atom_id": "A-162_2024-p109-026", "record_id": "F-tb-082", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 1HP (từ 13 tuổi); mẩu=từ 10 tuổi dùng 4 triệu chứng loại trừ lao (HIV)"}
+{"atom_id": "A-162_2024-p109-026", "record_id": "F-tb-141", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian INH đơn trị lao tiềm ẩn (Mỹ); mẩu=từ 10 tuổi dùng 4 triệu chứng loại trừ lao (HIV)"}
+{"atom_id": "A-162_2024-p109-026", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 3HR lao tiềm ẩn; mẩu=từ 10 tuổi dùng 4 triệu chứng loại trừ lao (HIV)"}
+{"atom_id": "A-162_2024-p109-026", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 4R lao tiềm ẩn; mẩu=từ 10 tuổi dùng 4 triệu chứng loại trừ lao (HIV)"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-179", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (WHO 2020); mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-128", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (Mỹ 2020); mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-083", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 3HP (WHO 2024); mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-082", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu 1HP (từ 13 tuổi); mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-238", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng tiếp xúc nguồn lây trẻ < 10 tuổi; mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-141", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian INH đơn trị lao tiềm ẩn (Mỹ); mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi: bản ghi=tấn công 2HRZ(E) trẻ lao nhẹ; mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-027", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=duy trì 2HR trẻ lao nhẹ; mẩu=trẻ HIV < 10 tuổi dùng bộ triệu chứng trẻ em"}
+{"atom_id": "A-162_2024-p109-031", "record_id": "F-tb-196", "decision": "no", "note": "khác câu hỏi: bản ghi=theo dõi tiếp xúc lao đa kháng ≥ 2 năm; mẩu=từ 65 tuổi: nhóm nguy cơ cao người tiếp xúc"}
+{"atom_id": "A-162_2024-p109-031", "record_id": "F-tb-149", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian FQ lao tiềm ẩn tiếp xúc lao đa kháng; mẩu=từ 65 tuổi: nhóm nguy cơ cao người tiếp xúc"}
+{"atom_id": "A-162_2024-p109-031", "record_id": "F-tb-053", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi dùng streptomycin lao kháng thuốc; mẩu=từ 65 tuổi: nhóm nguy cơ cao người tiếp xúc"}
+{"atom_id": "A-162_2024-p109-031", "record_id": "F-tb-052", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi dùng amikacin lao kháng thuốc; mẩu=từ 65 tuổi: nhóm nguy cơ cao người tiếp xúc"}
+{"atom_id": "A-162_2024-p109-031", "record_id": "F-tb-199", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng xét tiếp xúc trước chẩn đoán (3 tháng); mẩu=từ 65 tuổi: nhóm nguy cơ cao người tiếp xúc"}
+{"atom_id": "A-162_2024-p109-031", "record_id": "F-tb-238", "decision": "no", "note": "khác câu hỏi: bản ghi=khoảng tiếp xúc nguồn lây trẻ < 10 tuổi; mẩu=từ 65 tuổi: nhóm nguy cơ cao người tiếp xúc"}
+{"atom_id": "A-162_2024-p109-033", "record_id": "F-tb-217", "decision": "match", "note": "cùng thể tích PPD tiêm trong da 0,1 ml (Anh 2018; ghi 2 TU)"}
+{"atom_id": "A-162_2024-p109-033", "record_id": "F-tb-146", "decision": "match", "note": "cùng thể tích PPD tiêm trong da 0,1 ml (Mỹ 2021; ghi 5 TU)"}
+{"atom_id": "A-162_2024-p109-033", "record_id": "F-tb-093", "decision": "match", "note": "cùng thể tích PPD tiêm trong da 0,1 ml (WHO 2024)"}
+{"atom_id": "A-162_2024-p109-036", "record_id": "F-tb-216", "decision": "match", "note": "cùng khoảng giờ đọc TST sau tiêm 48–72 giờ (Anh 2018; hợp lệ tới 96 giờ)"}
+{"atom_id": "A-162_2024-p109-036", "record_id": "F-tb-145", "decision": "match", "note": "cùng khoảng giờ đọc TST sau tiêm 48–72 giờ (Mỹ 2021)"}
+{"atom_id": "A-162_2024-p109-036", "record_id": "F-tb-092", "decision": "match", "note": "cùng khoảng giờ đọc TST sau tiêm 48–72 giờ (WHO 2024)"}
+{"atom_id": "A-162_2024-p109-036", "record_id": "F-tb-142", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian ho nghi lao phổi (≥ 3 tuần); mẩu=khoảng giờ đọc TST cho phép 48–72 giờ"}
+{"atom_id": "A-162_2024-p109-037", "record_id": "F-tb-216", "decision": "no", "note": "cửa sổ đọc cho phép 48–72 giờ khác thời điểm khuyến cáo tối ưu 65–72 giờ của mẩu; ghép tạo xung đột giả"}
+{"atom_id": "A-162_2024-p109-037", "record_id": "F-tb-145", "decision": "no", "note": "cửa sổ đọc cho phép 48–72 giờ khác thời điểm khuyến cáo tối ưu 65–72 giờ của mẩu; ghép tạo xung đột giả"}
+{"atom_id": "A-162_2024-p109-037", "record_id": "F-tb-092", "decision": "no", "note": "cửa sổ đọc cho phép 48–72 giờ khác thời điểm khuyến cáo tối ưu 65–72 giờ của mẩu; ghép tạo xung đột giả"}
+{"atom_id": "A-162_2024-p109-038", "record_id": "F-tb-202", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian linezolid phác đồ dài hạn (≥ 6 tháng); mẩu=lọ tuberculin mở nắp dùng được 1 tháng"}
+{"atom_id": "A-162_2024-p109-038", "record_id": "F-tb-201", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian bedaquiline phác đồ 9 tháng (6 tháng); mẩu=lọ tuberculin mở nắp dùng được 1 tháng"}
+{"atom_id": "A-162_2024-p109-038", "record_id": "F-tb-069", "decision": "no", "note": "khác câu hỏi: bản ghi=không dùng INH: RZE 6–9 tháng; mẩu=lọ tuberculin mở nắp dùng được 1 tháng"}
+{"atom_id": "A-162_2024-p109-039", "record_id": "F-tb-107", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian giảm dần corticosteroid lao màng não; mẩu=tuberculin trong bơm tiêm: tiêm trong 20 phút"}
+{"atom_id": "A-162_2024-p109-039", "record_id": "F-tb-086", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian tối đa hoàn thành 1HP khi quên liều; mẩu=tuberculin trong bơm tiêm: tiêm trong 20 phút"}
+{"atom_id": "A-162_2024-p109-040", "record_id": "F-tb-215", "decision": "partial", "note": "cùng mốc nốt sẩn ≥ 5 mm; Anh là ngưỡng chuyển khám lao khi sàng lọc trước BCG/tiếp xúc, mẩu là ngưỡng dương tính"}
+{"atom_id": "A-162_2024-p109-040", "record_id": "F-tb-143", "decision": "partial", "note": "cùng mốc TST ≥ 5 mm; Mỹ chỉ áp cho tiếp xúc gần/HIV (phân tầng 5/10/15 mm), mẩu dùng chung mọi nhóm"}
+{"atom_id": "A-162_2024-p109-040", "record_id": "F-tb-144", "decision": "partial", "note": "cùng câu hỏi ngưỡng TST dương tính; Mỹ ≥ 10 mm cho người sinh ở nước lưu hành lao, mẩu ≥ 5 mm chung"}
+{"atom_id": "A-162_2024-p109-044", "record_id": "F-tb-141", "decision": "match", "note": "cùng thời gian điều trị lao tiềm ẩn isoniazid đơn trị (Mỹ 2020 nêu 6H hoặc 9H; Bộ Y tế chỉ 6H)"}
+{"atom_id": "A-162_2024-p109-044", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 3HR lao tiềm ẩn; mẩu=thời gian phác đồ 6H = 6 tháng"}
+{"atom_id": "A-162_2024-p109-044", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 4R lao tiềm ẩn; mẩu=thời gian phác đồ 6H = 6 tháng"}
+{"atom_id": "A-162_2024-p109-044", "record_id": "F-tb-077", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian 1HP lao tiềm ẩn; mẩu=thời gian phác đồ 6H = 6 tháng"}
+{"atom_id": "A-162_2024-p109-044", "record_id": "F-tb-074", "decision": "match", "note": "cùng thời gian điều trị lao tiềm ẩn isoniazid đơn trị (WHO 2024 nêu 6H hoặc 9H; Bộ Y tế chỉ 6H)"}
+{"atom_id": "A-162_2024-p109-044", "record_id": "F-tb-076", "decision": "no", "note": "khác phác đồ: bản ghi=6L (levofloxacin) 6 tháng; mẩu=6H (isoniazid) 6 tháng"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-180", "decision": "match", "note": "cùng liều isoniazid 6H từ đủ 10 tuổi theo cân nặng (WHO 2020: 5 mg/kg/ngày)"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-181", "decision": "no", "note": "khác quần thể: bản ghi=6H dưới 10 tuổi (10 mg/kg); mẩu=6H từ đủ 10 tuổi (5 mg/kg)"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-140", "decision": "partial", "note": "cùng liều INH 6H 5 mg/kg; Mỹ nêu người lớn, mẩu từ đủ 10 tuổi (gồm vị thành niên)"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-139", "decision": "partial", "note": "Mỹ nêu trẻ em 10–20 mg/kg, mẩu từ đủ 10 tuổi 5 mg/kg; chỉ trùng ở vị thành niên"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-183", "decision": "no", "note": "khác phác đồ và quần thể: bản ghi=3HR dưới 10 tuổi; mẩu=6H từ đủ 10 tuổi"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-134", "decision": "no", "note": "khác phác đồ: bản ghi=3HR trẻ em 10–20 mg/kg; mẩu=6H từ đủ 10 tuổi 5 mg/kg"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-132", "decision": "no", "note": "khác phác đồ: bản ghi=3HR người lớn 5 mg/kg; mẩu=6H từ đủ 10 tuổi"}
+{"atom_id": "A-162_2024-p109-046", "record_id": "F-tb-184", "decision": "no", "note": "khác phác đồ: bản ghi=1HP, INH cố định 300 mg/ngày (từ 13 tuổi); mẩu=trần INH của 6H từ đủ 10 tuổi"}
+{"atom_id": "A-162_2024-p109-046", "record_id": "F-tb-185", "decision": "no", "note": "khác thuốc và phác đồ: bản ghi=rifapentine 600 mg/ngày của 1HP; mẩu=trần INH của 6H"}
+{"atom_id": "A-162_2024-p109-047", "record_id": "F-tb-181", "decision": "match", "note": "cùng liều isoniazid 6H trẻ dưới 10 tuổi (WHO 2020: 10 mg/kg/ngày, khoảng 7–15)"}
+{"atom_id": "A-162_2024-p109-047", "record_id": "F-tb-183", "decision": "no", "note": "khác phác đồ: bản ghi=3HR dưới 10 tuổi (cùng liều INH); mẩu=6H dưới 10 tuổi"}
+{"atom_id": "A-162_2024-p109-047", "record_id": "F-tb-139", "decision": "match", "note": "cùng liều INH 6H trẻ em theo cân nặng (Mỹ 10–20 mg/kg; mẩu 10, khoảng 7–15)"}
+{"atom_id": "A-162_2024-p109-047", "record_id": "F-tb-180", "decision": "no", "note": "khác quần thể: bản ghi=6H từ đủ 10 tuổi (5 mg/kg); mẩu=6H dưới 10 tuổi"}
+{"atom_id": "A-162_2024-p109-047", "record_id": "F-tb-140", "decision": "no", "note": "khác quần thể: bản ghi=6H người lớn 5 mg/kg; mẩu=6H dưới 10 tuổi"}
+{"atom_id": "A-162_2024-p109-047", "record_id": "F-tb-134", "decision": "no", "note": "khác phác đồ: bản ghi=3HR trẻ em 10–20 mg/kg; mẩu=6H dưới 10 tuổi"}
+{"atom_id": "A-162_2024-p109-048", "record_id": "F-tb-184", "decision": "no", "note": "khác phác đồ: bản ghi=1HP, INH cố định 300 mg/ngày (từ 13 tuổi); mẩu=trần INH của 6H dưới 10 tuổi"}
+{"atom_id": "A-162_2024-p109-048", "record_id": "F-tb-185", "decision": "no", "note": "khác thuốc và phác đồ: bản ghi=rifapentine 600 mg/ngày của 1HP; mẩu=trần INH của 6H dưới 10 tuổi"}
+{"atom_id": "A-162_2024-p109-050", "record_id": "F-tb-184", "decision": "no", "note": "khác câu hỏi: bản ghi=INH cố định 300 mg/ngày của 1HP; mẩu=tổng liều INH 6H dải < 5 kg (50 mg)"}
+{"atom_id": "A-162_2024-p109-050", "record_id": "F-tb-129", "decision": "no", "note": "khác phác đồ: bản ghi=trần INH 900 mg mỗi liều tuần 3HP; mẩu=tổng liều INH ngày của 6H dải < 5 kg"}
+{"atom_id": "A-162_2024-p109-050", "record_id": "F-tb-185", "decision": "no", "note": "khác thuốc và phác đồ: bản ghi=rifapentine 1HP; mẩu=tổng liều INH ngày của 6H dải < 5 kg"}
+{"atom_id": "A-162_2024-p109-050", "record_id": "F-tb-130", "decision": "no", "note": "khác thuốc và phác đồ: bản ghi=trần rifapentine mỗi liều tuần 3HP; mẩu=tổng liều INH ngày 6H dải < 5 kg"}
+{"atom_id": "A-162_2024-p109-050", "record_id": "F-tb-213", "decision": "no", "note": "khác câu hỏi: bản ghi=trần INH 300 mg/ngày trẻ em; mẩu=tổng liều INH theo dải cân < 5 kg (50 mg)"}
+{"atom_id": "A-162_2024-p109-050", "record_id": "F-tb-065", "decision": "no", "note": "khác câu hỏi: bản ghi=trần INH 300 mg/ngày người lớn; mẩu=tổng liều INH theo dải cân < 5 kg (50 mg)"}

@@ -118,6 +118,25 @@ def batched_pairs(review_dir: Path) -> set[tuple[str, str]]:
     return out
 
 
+def invalidate(atom_ids: set[str], reason: str, parts_dir: Path, archive: Path, stamp: str) -> int:
+    """Move every foreign-pair decision of these atoms out of the batch output files into `archive` (with the reason and
+    a timestamp): used when a repair changed an atom's population or question after its pairs were reviewed, so the
+    decisions no longer apply. The pairs then count as not reviewed and the next batch round re-asks them."""
+    moved = []
+    for f in sorted(parts_dir.glob("*.jsonl")):
+        rows = _jsonl(f)
+        keep = [r for r in rows if r.get("atom_id") not in atom_ids]
+        if len(keep) != len(rows):
+            moved += [dict(r, invalidated_from=f.name, invalidated_reason=reason, invalidated_at=stamp)
+                      for r in rows if r.get("atom_id") in atom_ids]
+            f.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in keep), encoding="utf-8")
+    if moved:
+        archive.parent.mkdir(parents=True, exist_ok=True)
+        with archive.open("a", encoding="utf-8") as fh:
+            fh.write("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in moved))
+    return len(moved)
+
+
 def batched_superseded(review_dir: Path) -> set[tuple[str, str]]:
     """(atom_id, old_doc) of every row already written into a superseded batch file (logs/wf/review/superseded__*.jsonl)."""
     return {(r["atom_id"], r.get("old_doc")) for f in sorted(review_dir.glob("superseded__*.jsonl")) for r in _jsonl(f)}
@@ -296,6 +315,9 @@ def main(argv=None) -> int:
     b.add_argument("--docs", default="", help="foreign: comma-separated guidelines to include (audited documents)")
     b.add_argument("--pairs", type=int, default=0, help="foreign: close a batch at this many pairs (whole atoms)")
     sub.add_parser("attach")
+    v = sub.add_parser("invalidate", help="move the pair decisions of atoms changed by a repair to the archive")
+    v.add_argument("--atoms", required=True, help="comma-separated atom_ids")
+    v.add_argument("--reason", required=True)
     c = sub.add_parser("check")
     c.add_argument("file")
     args = ap.parse_args(argv)
@@ -339,6 +361,14 @@ def main(argv=None) -> int:
         return 0
     if args.cmd == "check":
         return check_file(Path(args.file), by_id, records)
+    if args.cmd == "invalidate":
+        import datetime as dt
+
+        ids = {x.strip() for x in args.atoms.split(",") if x.strip()}
+        n = invalidate(ids, args.reason, P.root / "data" / "interim" / "match_parts",
+                       P.root / "review" / "matching" / "invalidated_decisions.jsonl", dt.datetime.now().isoformat("T", "minutes"))
+        print(f"chuyển {n} quyết định của {len(ids)} mẩu sang review/matching/invalidated_decisions.jsonl")
+        return 0
     pairs = [r for f in sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl")) for r in _jsonl(f)]
     sup = [r for f in sorted((P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")) for r in _jsonl(f)]
     expected = {r["atom_id"]: r.get("old_doc") for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")}

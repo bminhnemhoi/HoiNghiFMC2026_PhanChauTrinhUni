@@ -187,3 +187,20 @@ def test_suggested_pairs_join_the_candidates(tmp_path):
     assert [x["record_id"] for x in out["A-1"]["candidates"]] == ["F-1", "F-9"]
     assert out["A-2"]["group"] == "tb" and out["A-2"]["candidates"] == [{"record_id": "F-8", "suggested": True}]
     assert "A-404" not in out
+
+
+def test_invalidate_moves_decisions_to_archive(tmp_path):
+    import json as _json
+
+    from vnsoc.match.review import invalidate
+
+    parts = tmp_path / "match_parts"
+    parts.mkdir()
+    (parts / "b1.jsonl").write_text('{"atom_id": "A-1", "record_id": "F-1", "decision": "match"}\n'
+                                    '{"atom_id": "A-2", "record_id": "F-1", "decision": "no"}\n', encoding="utf-8")
+    arch = tmp_path / "arch.jsonl"
+    assert invalidate({"A-1"}, "population changed", parts, arch, "2026-10-02T06:00") == 1
+    left = [_json.loads(x) for x in (parts / "b1.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
+    assert [r["atom_id"] for r in left] == ["A-2"]
+    moved = _json.loads(arch.read_text(encoding="utf-8").splitlines()[0])
+    assert moved["atom_id"] == "A-1" and moved["invalidated_from"] == "b1.jsonl" and moved["invalidated_reason"]
