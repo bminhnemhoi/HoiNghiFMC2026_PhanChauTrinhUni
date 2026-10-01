@@ -77,3 +77,11 @@ def test_atoms_of_another_disease_also_draw_from_that_group():
     assert out[0]["group"] == "ckd"
     assert [(x["record_id"], x.get("group")) for x in out[0]["candidates"]] == [("F-c1", None), ("F-h1", "hepatitis")]
     assert [x["record_id"] for x in c.candidates([hbv], recs, {"2388/2024": "ckd"}, min_score=0.0)[0]["candidates"]] == ["F-c1"]
+
+
+def test_calendar_units_are_compatible():
+    """D39: a duration in months pairs with a record in weeks or days (interval conversion); never with hours."""
+    a = _atom(intervention="thời gian điều trị", unit="month", vn=[{"lo": 6, "hi": 6, "unit": "month"}])
+    assert c.compatible(a, _rec("F-1", "thời gian điều trị", [{"lo": 24, "hi": 24, "unit": "week"}]))
+    assert c.compatible(a, _rec("F-2", "thời gian điều trị", [{"lo": 180, "hi": 180, "unit": "day"}]))
+    assert not c.compatible(a, _rec("F-3", "thời gian điều trị", [{"lo": 72, "hi": 72, "unit": "h"}]))

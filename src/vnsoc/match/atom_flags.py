@@ -35,7 +35,7 @@ from pathlib import Path
 
 from vnsoc.grade import _gap, compute_tolerance, conflict_status, log_scale
 # roundness(x) and round_to(x, step): one definition in vnsoc.match.decoys, shared with the decoy rule
-from vnsoc.match.decoys import below, check_decoy, in_atom_unit, num_item, roundness
+from vnsoc.match.decoys import below, calendar_converted, check_decoy, in_atom_unit, num_item, roundness
 from vnsoc.match.decoys import round_to as _round_to
 
 FREEZE_DATE = "2026-10-15"                    # configs/project.yaml dates.corpus_freeze
@@ -143,7 +143,7 @@ def item_roundness(it: dict, atom: dict) -> float | None:
     kind = atom["value_kind"]
     if kind == "num":
         n = in_atom_unit(it, atom)
-        if n is None:
+        if n is None or calendar_converted(it, atom):   # D39: roundness is not comparable across calendar units
             return None
         return min(roundness(n.lo), roundness(n.hi))
     if kind == "bp":

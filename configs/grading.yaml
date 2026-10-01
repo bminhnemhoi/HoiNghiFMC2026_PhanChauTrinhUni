@@ -173,7 +173,18 @@
 #     xóa như năm trích dẫn); IU/L (đọc là U/L) = mIU/mL; "nang"/"viên nang" = capsule; "ngày 2 viên/ống/nang/gói" =
 #     số đơn vị dạng thuốc mỗi ngày.
 #     Kiểm hồi quy: toàn bộ test (gồm 65 mẩu thí điểm) không đổi nhãn.
-grader_version: "1.3.2"
+#   1.3.3 (2/10/2026, trước mọi đầu ra nghiên cứu chính; DECISIONS D39): tháng/năm ↔ ngày/tuần quy đổi theo KHOẢNG
+#     (normalize_vi.convert_range): 1 tháng = 28–31 ngày (tháng ngắn nhất/dài nhất; 4 tuần = 1 tháng là quy ước lâm sàng
+#     ở đầu dưới), 1 năm = 12 tháng = 336–372 ngày. "6 tháng" ↔ 24–26,6 tuần: "24 tuần", "26 tuần", "180 ngày" khoảng
+#     cách 0 (không tạo xung đột giả), "12 tuần", "48 tuần" vẫn xung đột. Chỉ giữa 4 đơn vị này và chỉ khi không có đường
+#     chính xác (ngày↔tuần, tháng↔năm vẫn chính xác); giờ/phút không bao giờ so với tháng. Trước 1.3.3 các cặp này không
+#     quy đổi được: câu trả lời theo tuần cho mẩu theo tháng là nhãn 5 (unit_mismatch) và cặp đối chiếu tháng ↔ tuần bị
+#     bộ lọc tương thích loại (xét cặp 2/10: 26/146 cặp đề xuất). Hình học mồi/phương án (decoys.in_atom_unit) dùng một
+#     điểm theo tháng trung bình 365,25/12 ngày; trắc nghiệm hiển thị giá trị đổi lịch bằng đơn vị gốc ("48 tuần");
+#     độ tròn (S3) không xác định qua đơn vị lịch.
+#     Kiểm hồi quy: 65 mẩu thí điểm không có giá trị nào cần đổi lịch → tolerance/conflict_status 65/65 không đổi; toàn bộ
+#     test không đổi nhãn (16 test mới, câu thử tự viết; mù với đầu ra mô hình).
+grader_version: "1.3.3"
 tolerance_rule: "half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)"
 partial_overlap: wrong_in_primary_reported_separately
 multi_value_without_vn_designation: wrong_reported_separately

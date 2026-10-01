@@ -281,3 +281,20 @@ def test_log_scale_units_mirror_geometrically():
     up = {"value_kind": "num", "unit": "IU/mL", "vn": [{"lo": 2000, "hi": 2000, "cmp": ">"}],
           "foreign": [{"system": "US", "values": [{"lo": 20000, "hi": 20000, "cmp": ">="}]}]}
     assert mirror_decoy(up)[0]["lo"] == 200 and choose_decoy(up)[0]["lo"] == 200
+
+
+def test_calendar_items_use_the_mean_month():
+    """D39: decoy/option geometry reads a calendar-converted item as one point (mean month), and the MCQ shows it in
+    its own unit; roundness is undefined across calendar units."""
+    from vnsoc.match.atom_flags import item_roundness
+    from vnsoc.match.decoys import calendar_converted, in_atom_unit
+    from vnsoc.qgen.render import render_value
+
+    a = {"value_kind": "num", "unit": "month", "vn": [{"lo": 6, "hi": 6, "unit": "month"}]}
+    it = {"lo": 48, "hi": 48, "unit": "week"}
+    n = in_atom_unit(it, a)
+    assert n.lo == n.hi == pytest.approx(48 * 7 / (365.25 / 12))
+    assert calendar_converted(it, a) and not calendar_converted({"lo": 1, "hi": 1, "unit": "year"}, a)
+    assert render_value(it, a, "vi") == "48 tuần" and render_value(it, a, "en") == "48 weeks"
+    assert item_roundness(it, a) is None
+    assert item_roundness({"lo": 12, "hi": 12, "unit": "month"}, a) == 2.0

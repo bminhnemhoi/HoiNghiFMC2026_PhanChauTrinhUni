@@ -122,10 +122,10 @@ def render_value(item: dict, atom: dict, lang: str, synonyms: dict | None = None
         unit = item.get("unit") or atom.get("unit")
         lo, hi = float(item["lo"]), float(item["hi"])
         if item.get("unit") and atom.get("unit") and item["unit"] != atom["unit"]:
-            from vnsoc.match.decoys import in_atom_unit
+            from vnsoc.match.decoys import calendar_converted, in_atom_unit
 
             n = in_atom_unit(item, atom)                 # e.g. 0.01 mg/kg x 10 kg -> 100 ug, same unit as the stem
-            if n is not None:
+            if n is not None and not calendar_converted(item, atom):   # D39: "48 tuần" stays "48 tuần" in a months stem
                 lo, hi, unit = n.lo, n.hi, atom["unit"]
         body = _amount(lo, hi, unit, lang, atom.get("slot_type"))
         return f"{CMP.get(item.get('cmp') or '=', '')}{body}".strip()

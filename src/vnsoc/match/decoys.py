@@ -95,11 +95,22 @@ def nice_steps(c: float, nd: int) -> tuple[float, ...]:
 
 
 def in_atom_unit(item: dict, atom: dict):
-    """A num ValueItem as nv.Num in the atom's unit (context: weight_kg, mg_per_ml, analyte...), or None."""
+    """A num ValueItem as nv.Num in the atom's unit (context: weight_kg, mg_per_ml, analyte...), or None. A calendar
+    conversion (month/year <-> day/week, D39) uses the mean month here: decoy, filler and option geometry need one
+    point, not the comparison interval of vnsoc.grade._gap."""
     from vnsoc import normalize_vi as nv
 
     unit = atom.get("unit")
-    return nv.Num(float(item["lo"]), float(item["hi"]), item.get("unit") or unit).to(unit, atom.get("context") or {})
+    return nv.Num(float(item["lo"]), float(item["hi"]), item.get("unit") or unit).to(unit, atom.get("context") or {},
+                                                                                       calendar="mean")
+
+
+def calendar_converted(item: dict, atom: dict) -> bool:
+    """True when the item reaches the atom's unit only through the calendar interval (D39)."""
+    from vnsoc import normalize_vi as nv
+
+    return nv.calendar_only(nv.canon_unit(item.get("unit")) if item.get("unit") else None,
+                            nv.canon_unit(atom.get("unit")) if atom.get("unit") else None, atom.get("context") or {})
 
 
 def num_item(lo: float, hi: float, unit: str | None) -> dict:

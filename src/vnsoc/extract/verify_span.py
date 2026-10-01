@@ -36,6 +36,7 @@ _GLYPH = str.maketrans({"\u01a3": "\u01b0", "\u01a2": "\u01af",   # ƣ/Ƣ -> ư/
                         "\uf02b": "+", "\uf02d": "-", "\uf020": " ",   # Symbol-font + - space (bullets: 162/2024, 3879/2014)
                         "\uf06d": "\u00b5", "\uf0b0": "\u00b0",        # Symbol mu (ug/kg in 3312/2015), degree
                         "\uf0ad": "\u2191", "\uf0af": "\u2193", "\uf0b7": "\u2022",   # up/down arrows, bullet
+                        "\uf0a7": "\u25aa",                         # Wingdings square bullet (1019/2025 audit S2)
                         "\u04df": "\u1edb", "\u04af": "\u1eab"})  # Cyrillic look-alikes in 162/2024 -> Vietnamese o-horn-acute, a-circumflex-tilde
 
 

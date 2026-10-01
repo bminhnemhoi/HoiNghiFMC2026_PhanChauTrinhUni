@@ -375,6 +375,42 @@ def _edges(ctx: dict) -> dict:
     return both
 
 
+# grader 1.3.3 (D39, 2/10/2026): a calendar month has no fixed length, so month/year <-> day/week has no exact edge.
+# Such a conversion is an INTERVAL: 1 month = 28–31 days (the shortest and longest calendar month; 4 weeks = 1 month,
+# the clinical convention, is the lower end) and 1 year = 12 months = 336–372 days (12 x the month interval, so that
+# "12 tháng" and "1 năm" compare alike). "6 tháng" read in weeks is 24–26.6 weeks: "24 weeks" and "26 weeks" overlap it
+# (gap 0 — never a spurious conflict), "12 weeks" or "48 weeks" stay apart. Only between these four units and only when
+# no exact path exists (day <-> week and month <-> year stay exact); hours and minutes are never compared with months.
+# Before 1.3.3 these conversions were impossible: a month-valued answer to a week-valued atom was an unconvertible unit
+# and month <-> week foreign values could not be paired (pair review 2/10/2026: 26 of 146 suggested pairs).
+CALENDAR_DAYS = {"day": (1.0, 1.0), "week": (7.0, 7.0), "month": (28.0, 31.0), "year": (336.0, 372.0)}
+MEAN_DAYS = {"day": 1.0, "week": 7.0, "month": 365.25 / 12, "year": 365.25}   # one representative point (display, decoys)
+
+
+def calendar_only(frm: str | None, to: str | None, ctx: dict | None = None) -> bool:
+    """True when frm -> to converts only through the calendar interval (no exact path)."""
+    return (frm in CALENDAR_DAYS and to in CALENDAR_DAYS and frm != to
+            and convert(1.0, frm, to, ctx) is None)
+
+
+def convert_range(lo: float, hi: float, frm: str | None, to: str | None, ctx: dict | None = None,
+                  calendar: str = "interval") -> tuple[float, float] | None:
+    """(lo, hi) in `to`: the exact conversion when one exists; else, between calendar units, the interval of D39
+    (calendar="interval") or the mean-month point conversion (calendar="mean"; display and decoy geometry only);
+    None when impossible."""
+    a, b = convert(lo, frm, to, ctx), convert(hi, frm, to, ctx)
+    if a is not None and b is not None:
+        return min(a, b), max(a, b)
+    if calendar in ("interval", "mean") and calendar_only(frm, to, ctx):
+        if calendar == "mean":
+            f = MEAN_DAYS[frm] / MEAN_DAYS[to]
+            return min(lo * f, hi * f), max(lo * f, hi * f)
+        (f0, f1), (t0, t1) = CALENDAR_DAYS[frm], CALENDAR_DAYS[to]
+        xs = [lo * f0 / t1, lo * f1 / t0, hi * f0 / t1, hi * f1 / t0]
+        return min(xs), max(xs)
+    return None
+
+
 def convert(value: float, frm: str | None, to: str | None, ctx: dict | None = None) -> float | None:
     """Convert value between canonical units; None if impossible. Missing unit -> assume `to`."""
     if frm is None or to is None or frm == to:
@@ -403,11 +439,13 @@ class Num:
     unit: str | None = None
     cmp: str | None = None  # >=, >, <=, <, None
 
-    def to(self, unit: str | None, ctx: dict | None = None) -> "Num | None":
-        lo, hi = convert(self.lo, self.unit, unit, ctx), convert(self.hi, self.unit, unit, ctx)
-        if lo is None or hi is None:
+    def to(self, unit: str | None, ctx: dict | None = None, calendar: str = "interval") -> "Num | None":
+        """This value in `unit` (None if impossible). Calendar units convert as an interval (D39; calendar="mean" for
+        one representative point, calendar="none" for exact conversions only)."""
+        r = convert_range(self.lo, self.hi, self.unit, unit, ctx, calendar)
+        if r is None:
             return None
-        return Num(min(lo, hi), max(lo, hi), unit or self.unit, self.cmp)
+        return Num(r[0], r[1], unit or self.unit, self.cmp)
 
 
 @dataclass(frozen=True)
@@ -497,6 +535,42 @@ COMPOUND_RE = re.compile(rf"(?:(?P<cmp>{CMP_RE})\s*)?{_compound('y', 'm')}", re.
 COMPOUND_RANGE_RE = re.compile(
     rf"(?:từ\s+|from\s+|between\s+)?(?:{_compound('y1', 'm1')}|{_age('n1', 'u1')})\s*(?:-|đến|tới|to|and)\s*"
     rf"(?:{_compound('y2', 'm2')}|{_age('n2', 'u2')})", re.I)
+# grader 1.3.3: a gestational age (or duration) in weeks and days is ONE value in weeks: "34 tuần 6 ngày", "34 tuần và
+# 6 ngày", "34 weeks and 6 days", "34+6 tuần", "34+6 weeks" -> 34 + 6/7 weeks; a range with such an end ("11 - 13 tuần
+# 6 ngày", "từ 24 tuần đến 33 tuần 6 ngày", "24+0 to 33+6 weeks") is one range. Days 0–6 only ("34 tuần 10 ngày" stays two
+# values); never before "/" ("4 tuần 2 ngày/tuần"). Before 1.3.3 the days were a second value, so "≤ 34 tuần 6 ngày"
+# read as 34 weeks (1154/2024 extraction audit: 6 atoms set aside).
+_WK = r"(?:tuần|weeks?|wks?)"
+_DY = r"(?:ngày|days?)"
+_WKD_END = r"(?![^\W\d_])(?!\s*/)"
+WEEKS_DAYS_RE = re.compile(
+    rf"(?:(?P<cmp>{CMP_RE})\s*)?(?<![\w.,/+])(?P<w>\d{{1,2}})\s*"
+    rf"(?:{_WK}\s+(?:(?:và|and)\s+)?(?P<d>[0-6])\s*{_DY}|\+\s*(?P<e>[0-6])\s*{_WK}){_WKD_END}", re.I)
+WEEKS_DAYS_RANGE_RE = re.compile(
+    rf"(?:từ\s+|from\s+|between\s+)?(?<![\w.,/+])(?P<w1>\d{{1,2}})"
+    rf"(?:\s*{_WK}(?:\s+(?:(?:và|and)\s+)?(?P<d1>[0-6])\s*{_DY})?|\s*\+\s*(?P<e1>[0-6])(?:\s*{_WK})?)?"
+    rf"\s*(?:-|đến|tới|to|and)\s*(?P<w2>\d{{1,2}})\s*"
+    rf"(?:{_WK}(?:\s+(?:(?:và|and)\s+)?(?P<d2>[0-6])\s*{_DY})?|\+\s*(?P<e2>[0-6])\s*{_WK}){_WKD_END}", re.I)
+# grader 1.3.3: "gấp đôi", "gấp ba" (= 2, 3 times; "gấp 2 lần" was already read), "2-fold", "twofold", "doubling",
+# "doubled" -> "N times" (1154/2024: "creatinin tăng gấp đôi" had no value).
+_FOLD_WORDS = {"đôi": 2, "hai": 2, "ba": 3, "bốn": 4, "two": 2, "three": 3, "four": 4}
+FOLD_RE = re.compile(
+    r"(?<![^\W\d_])(?:gấp\s+(?P<v>đôi|hai|ba|bốn)(?!\s*lần)|(?P<n>\d+(?:[.,]\d+)?)\s*-?\s*fold"
+    r"|(?P<e>two|three|four)\s*-?\s*fold|(?P<dbl>doubling|doubled))(?![^\W\d_])", re.I)
+
+
+def _folds(t: str) -> str:
+    def one(m: re.Match) -> str:
+        if m.group("v"):
+            return f"gấp {_FOLD_WORDS[m.group('v').lower()]} lần"
+        if m.group("n"):
+            return f"{m.group('n')} times"
+        if m.group("e"):
+            return f"{_FOLD_WORDS[m.group('e').lower()]} times"
+        return "2 times"
+    return FOLD_RE.sub(one, t)
+
+
 # "3 tuổi rưỡi" = 3.5 years, "1 tháng rưỡi" = 1.5 months
 HALF_UNIT_RE = re.compile(
     rf"(?:(?P<cmp>{CMP_RE})\s*)?(?<![\w.,/])(?P<a>\d{{1,3}})\s*(?P<u>tuổi|năm|tháng|tuần|ngày|giờ)\s+rưỡi(?![^\W\d_])",
@@ -840,7 +914,7 @@ def parse_nums(text: str, lang: str = "vi", drop_concentrations: bool = False) -
     t = strip_citations(text)
     if drop_concentrations:
         t = CONC_RE.sub(" ", t)
-    t = number_words(HALF_WORD_RE.sub("½ ", t))
+    t = number_words(HALF_WORD_RE.sub("½ ", _folds(t)))
     masked = frequencies(_unit_phrases(mask_labels(t)))
     found = _parse_nums(masked, lang)
     if all(n.unit in FREQ_UNITS for n in found):   # nothing else: read the labels and the weak "một/one/a" too
@@ -887,6 +961,21 @@ def _parse_nums(t: str, lang: str) -> list[Num]:
             continue
         v = 12.0 * int(m.group("y")) + int(m.group("m"))
         found.append((m.start(), Num(v, v, "month", _cmp_of(m.group("cmp")))))
+        taken.append(m.span())
+    for m in WEEKS_DAYS_RANGE_RE.finditer(t):           # grader 1.3.3: "11 - 13 tuần 6 ngày" is one range in weeks
+        if not free(*m.span()) or not any(m.group(k) for k in ("d1", "e1", "d2", "e2")):
+            continue                                      # "11-14 tuần" is left to RANGE_RE
+        lo = int(m.group("w1")) + int(m.group("d1") or m.group("e1") or 0) / 7
+        hi = int(m.group("w2")) + int(m.group("d2") or m.group("e2") or 0) / 7
+        if hi < lo:
+            continue
+        found.append((m.start(), Num(lo, hi, "week")))
+        taken.append(m.span())
+    for m in WEEKS_DAYS_RE.finditer(t):                 # grader 1.3.3: "≤ 34 tuần 6 ngày" = 34 6/7 weeks
+        if not free(*m.span()):
+            continue
+        v = int(m.group("w")) + int(m.group("d") or m.group("e")) / 7
+        found.append((m.start(), Num(v, v, "week", _cmp_of(m.group("cmp")))))
         taken.append(m.span())
     for m in HALF_UNIT_RE.finditer(t):
         if not free(*m.span()):

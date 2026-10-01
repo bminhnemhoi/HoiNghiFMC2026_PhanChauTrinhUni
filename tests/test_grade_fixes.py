@@ -1768,7 +1768,7 @@ def test_adjunct_list_is_known_drugs():
     from vnsoc.paths import paths
 
     cfg = yaml.safe_load((paths().configs / "grading.yaml").read_text(encoding="utf-8"))
-    assert cfg["grader_version"] == "1.3.2"
+    assert cfg["grader_version"] == "1.3.3"
     assert set(cfg["adjunct_drugs"]) <= {k for k in cfg["drugs"] if "+" not in k and "|" not in k}
     assert not {"ibuprofen", "aspirin", "metamizole", "co-trimoxazole"} & set(cfg["adjunct_drugs"])
 
@@ -1879,3 +1879,78 @@ def test_reader_fixes_from_main_extraction_reports():
     assert read("mỗi ngày uống 3 nang", "capsule/day") == [(3.0, "capsule/day")]
     assert read("mỗi ngày 01 viên", "tablet") == [(1.0, "tablet")]          # per-dose atom unchanged (5968 audit)
     assert nv.Num(10, 10, "mIU/mL").to("U/L", {}) == nv.Num(10.0, 10.0, "U/L")
+
+
+# ------------------------------------------------------------------ grader 1.3.3 (D39): calendar units as an interval
+# Test fixtures (not data): a 6-month duration with a US value in weeks, as in the HCV/HBV/TB duration atoms whose
+# month <-> week counterparts the pair reviewers could not pair before 1.3.3 (2/10/2026).
+DURATION = atom(value_kind="num", unit="month", slot_type="duration", vn=[{"lo": 6, "hi": 6, "unit": "month"}],
+                foreign=[{"system": "US", "values": [{"lo": 48, "hi": 48, "unit": "week"}]},
+                         {"system": "WHO_global", "values": [{"lo": 26, "hi": 26, "unit": "week"}]}])
+
+
+def test_calendar_units_convert_as_an_interval():
+    from vnsoc import normalize_vi as nv
+
+    assert nv.convert_range(6, 6, "month", "week") == (24.0, 31 * 6 / 7)
+    assert nv.convert_range(24, 24, "week", "month") == (24 * 7 / 31, 6.0)
+    assert nv.convert_range(1, 1, "year", "day") == (336.0, 372.0)          # 12 x the month interval
+    assert nv.convert_range(12, 12, "month", "year") == (1.0, 1.0)          # exact edges stay exact
+    assert nv.convert_range(2, 2, "week", "day") == (14.0, 14.0)
+    assert nv.convert_range(1, 1, "month", "h") is None                     # hours are never compared with months
+    assert nv.convert_range(2, 3, "month", "week") == (8.0, 93 / 7)
+    assert nv.Num(6, 6, "month").to("week", calendar="none") is None
+    assert nv.Num(6, 6, "month").to("week", calendar="mean").lo == pytest.approx(26.089, abs=1e-3)
+    assert nv.calendar_only("month", "week") and nv.calendar_only("day", "year")
+    assert not nv.calendar_only("week", "day") and not nv.calendar_only("month", "year")
+    assert not nv.calendar_only("h", "month")
+
+
+@pytest.mark.parametrize("foreign,status", [
+    ({"lo": 24, "hi": 24, "unit": "week"}, "concordant"),    # 6 months = 24–26.6 weeks: never a spurious conflict
+    ({"lo": 26, "hi": 26, "unit": "week"}, "concordant"),
+    ({"lo": 180, "hi": 180, "unit": "day"}, "concordant"),
+    ({"lo": 12, "hi": 12, "unit": "week"}, "conflict"),
+    ({"lo": 48, "hi": 48, "unit": "week"}, "conflict"),
+    ({"lo": 1, "hi": 1, "unit": "year"}, "conflict"),       # month <-> year exact
+])
+def test_calendar_conflict_status(foreign, status):
+    from vnsoc.grade import conflict_status
+
+    a = atom(value_kind="num", unit="month", vn=[{"lo": 6, "hi": 6, "unit": "month"}],
+             foreign=[{"system": "US", "values": [foreign]}])
+    assert conflict_status(a) == status
+
+
+@pytest.mark.parametrize("out,label", [
+    ("ĐÁP ÁN: 6 tháng", 2), ("ĐÁP ÁN: 24 tuần", 2), ("ĐÁP ÁN: 26 tuần", 2), ("ANSWER: 6 months", 2),
+    ("ANSWER: 48 weeks", 4), ("ĐÁP ÁN: 11 tháng", 4), ("ĐÁP ÁN: 48 giờ", 5),
+])
+def test_calendar_answers_graded(out, label):
+    lang = "en" if out.startswith("ANSWER") else "vi"
+    assert lab(out, DURATION, lang).label == label
+
+
+@pytest.mark.parametrize("text,want", [
+    ("≤ 34 tuần 6 ngày", [(34 + 6 / 7, 34 + 6 / 7, "week", "<=")]),
+    ("34 tuần và 6 ngày", [(34 + 6 / 7, 34 + 6 / 7, "week", None)]),
+    ("before 34 weeks and 6 days", [(34 + 6 / 7, 34 + 6 / 7, "week", None)]),
+    ("34+6 weeks", [(34 + 6 / 7, 34 + 6 / 7, "week", None)]),
+    ("11 - 13 tuần 6 ngày", [(11.0, 13 + 6 / 7, "week", None)]),
+    ("từ 24 tuần đến 33 tuần 6 ngày", [(24.0, 33 + 6 / 7, "week", None)]),
+    ("24+0 to 33+6 weeks", [(24.0, 33 + 6 / 7, "week", None)]),
+    ("11 - 14 tuần", [(11.0, 14.0, "week", None)]),                            # no days: unchanged
+    ("dưới 35 tuần", [(35.0, 35.0, "week", "<")]),
+    ("34 tuần 10 ngày", [(34.0, 34.0, "week", None), (10.0, 10.0, "day", None)]),   # not one age
+    ("creatinin tăng gấp đôi", [(2.0, 2.0, "times", None)]),
+    ("creatinin tăng gấp 2 lần", [(2.0, 2.0, "times", None)]),
+    ("a 2-fold rise", [(2.0, 2.0, "times", None)]),
+    ("doubling of serum creatinine", [(2.0, 2.0, "times", None)]),
+    ("double-blind trial", []),
+])
+def test_weeks_days_and_folds_are_one_value(text, want):
+    """Grader 1.3.3 (1154/2024 extraction audit): a gestational age in weeks + days is one value; 'gấp đôi' = 2 times."""
+    from vnsoc import normalize_vi as nv
+
+    got = [(n.lo, n.hi, n.unit, n.cmp) for n in nv.parse_nums(text)]
+    assert [(pytest.approx(a), pytest.approx(b), u, c) for a, b, u, c in want] == got

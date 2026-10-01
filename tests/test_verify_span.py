@@ -155,3 +155,4 @@ def test_cyrillic_lookalikes_and_symbol_font_mapped():
     """162/2024 writes 'ớ' as U+04DF and 'ẫ' as U+04AF; Symbol-font PUA bullets, µ and arrows (audit 27/9/2026)."""
     assert norm("Người l\u04dfn và hư\u04dfng d\u04afn") == "Người lớn và hướng dẫn"
     assert norm("10\uf06dg/kg \uf02b Lao \uf0adPaCO2") == "10µg/kg + Lao ↑PaCO2"
+    assert norm("(NCPAP*) \uf0a7 Bắt đầu") == "(NCPAP*) \u25aa Bắt đầu"      # Wingdings bullet (1019/2025 audit S2)
