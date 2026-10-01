@@ -1,0 +1,360 @@
+{
+  "group": "dengue_hfmd",
+  "date": "2026-10-02",
+  "conclusion": "ĐẠT về độ đúng dữ liệu của nhóm (25/25 ok, 0 fix, 0 error); kèm lỗi hệ thống S1 (cổng bằng chứng lỏng, còn) và thiếu nguồn M1-M4 cần xử lý trước đóng băng kho 15/10; S2 (chỉ mục đệm) đã được người điều phối khắc phục lúc 01:47 ngày 2/10, cần commit + test",
+  "n_total": 125,
+  "sampled": 25,
+  "ok": 25,
+  "fix": 0,
+  "error": 0,
+  "seed": 20261002,
+  "seed_method": "random.Random(20261002).sample(range(125), 25), sắp tăng dần theo thứ tự dòng của data/interim/foreign_parts/dengue_hfmd.jsonl (dòng = số bản ghi), Python 3.12.6; chỉ số 0-based [1, 11, 18, 20, 34, 40, 45, 47, 51, 57, 61, 63, 69, 77, 78, 83, 86, 87, 89, 94, 97, 105, 110, 117, 121]",
+  "sample_ids": [
+    "F-dengue_hfmd-002",
+    "F-dengue_hfmd-012",
+    "F-dengue_hfmd-019",
+    "F-dengue_hfmd-021",
+    "F-dengue_hfmd-035",
+    "F-dengue_hfmd-041",
+    "F-dengue_hfmd-046",
+    "F-dengue_hfmd-048",
+    "F-dengue_hfmd-052",
+    "F-dengue_hfmd-058",
+    "F-dengue_hfmd-062",
+    "F-dengue_hfmd-064",
+    "F-dengue_hfmd-070",
+    "F-dengue_hfmd-078",
+    "F-dengue_hfmd-079",
+    "F-dengue_hfmd-084",
+    "F-dengue_hfmd-087",
+    "F-dengue_hfmd-088",
+    "F-dengue_hfmd-090",
+    "F-dengue_hfmd-095",
+    "F-dengue_hfmd-098",
+    "F-dengue_hfmd-106",
+    "F-dengue_hfmd-111",
+    "F-dengue_hfmd-118",
+    "F-dengue_hfmd-122"
+  ],
+  "verdicts": {
+    "F-dengue_hfmd-002": "ok",
+    "F-dengue_hfmd-012": "ok",
+    "F-dengue_hfmd-019": "ok",
+    "F-dengue_hfmd-021": "ok",
+    "F-dengue_hfmd-035": "ok",
+    "F-dengue_hfmd-041": "ok",
+    "F-dengue_hfmd-046": "ok",
+    "F-dengue_hfmd-048": "ok",
+    "F-dengue_hfmd-052": "ok",
+    "F-dengue_hfmd-058": "ok",
+    "F-dengue_hfmd-062": "ok",
+    "F-dengue_hfmd-064": "ok",
+    "F-dengue_hfmd-070": "ok",
+    "F-dengue_hfmd-078": "ok",
+    "F-dengue_hfmd-079": "ok",
+    "F-dengue_hfmd-084": "ok",
+    "F-dengue_hfmd-087": "ok",
+    "F-dengue_hfmd-088": "ok",
+    "F-dengue_hfmd-090": "ok",
+    "F-dengue_hfmd-095": "ok",
+    "F-dengue_hfmd-098": "ok",
+    "F-dengue_hfmd-106": "ok",
+    "F-dengue_hfmd-111": "ok",
+    "F-dengue_hfmd-118": "ok",
+    "F-dengue_hfmd-122": "ok"
+  },
+  "issues": [
+    {
+      "record_id": "F-dengue_hfmd-125",
+      "lines": [
+        125
+      ],
+      "severity": "THẤP-TRUNG BÌNH",
+      "in_sample": false,
+      "verdict": "fix",
+      "problem": "Note ghi 'liên hệ đội y tế công cộng nếu số ca cao bất thường' nhưng trang đã băm (bảng thời gian loại trừ, sha 79653261cc98) ghi dòng tay chân miệng là không cần loại trừ và không cần liên hệ đội y tế công cộng; ý 'số ca cao bất thường' nằm ở trang A–Z (sổ nguồn #14, sha khác, HTML động). Giá trị 0 ngày đúng.",
+      "proposal": "Sửa note (bỏ vế liên hệ) hoặc thêm nguồn thứ hai: JSON API của trang A–Z (băm ổn định 940408772e7d9bb0…, public_updated_at 2026-09-07) với locator mục tay chân miệng."
+    },
+    {
+      "record_id": "F-dengue_hfmd-015, -018, -026",
+      "lines": [
+        15,
+        18,
+        26
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "Liều bolus '10 mL/kg trong 1 giờ' (CDC 015, 018; SEARO 026) được ghi thành tốc độ 10 ml/kg/h, không đặt derived=true (schema: bolus đổi sang tốc độ là 'derived'). Phép đổi chính xác (×1 giờ) và đã nêu trong note của 015.",
+      "proposal": "Quyết định thống nhất: giữ derived=false (đổi chính xác) và ghi vào quy ước, hoặc đặt derived=true cho cả ba."
+    },
+    {
+      "record_id": "F-dengue_hfmd-071, -072",
+      "lines": [
+        71,
+        72
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "WHO 2012 §2.2.3.1 có hai ngưỡng Hct trong cùng mục (Hct trước bolus đầu: < 35–40% trẻ em, < 40–45% nam; Hct lặp sau bolus 2: < 40% trẻ em, < 45% nam). Bản ghi mã hóa ngưỡng sau (khớp bảng tóm tắt tr.34). first_version_date 2009 đúng cho < 40% nhưng ngưỡng < 35% ở nhũ nhi chỉ có từ 2012.",
+      "proposal": "Thêm note 'ngưỡng của Hct lặp sau bolus 2'; tách ngưỡng nhũ nhi nếu cần."
+    },
+    {
+      "record_id": "F-dengue_hfmd-112",
+      "lines": [
+        112
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "fix",
+      "problem": "first_version_date=2009 không kiểm chứng được: WHO 2009 Bảng 4.2 chỉ nêu IgM dương trong một mẫu huyết thanh (không có mốc ngày) và tr.107 chỉ nói 'sau ngày 5' trong ngữ cảnh khác; tiêu chí 'một mẫu lấy sau ngày 5 = có thể mắc' có đủ mốc ngày từ bản 2012 (Bảng 5, tr.29).",
+      "proposal": "Bỏ first_version_date hoặc đặt 2012."
+    },
+    {
+      "record_id": "F-dengue_hfmd-116",
+      "lines": [
+        116
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "text ghi 'ít nhất 7 ngày từ khởi bệnh' nhưng cmp để trống; sơ đồ (tr.51) ghi 'trong 7 ngày kế tiếp (nếu có thể)', còn §5.3 (tr.48) ghi 'ít nhất bảy ngày sau khởi bệnh': hai câu không hoàn toàn trùng.",
+      "proposal": "Đặt cmp '>=' nếu lấy §5.3, hoặc ghi note nêu hai cách diễn đạt."
+    },
+    {
+      "record_id": "nhiều bản ghi (xem systematic_issues S4)",
+      "lines": [],
+      "severity": "THẤP",
+      "in_sample": true,
+      "verdict": "note",
+      "problem": "population_match không nhất quán: cùng một câu nguồn không tách tuổi nhưng 039 (trẻ em) partial còn 040 (người lớn) full; 052 partial còn 055 full; 062/063/065/066 full còn 012–017 partial.",
+      "proposal": "Thống nhất quy tắc (ví dụ: nguồn không tách tuổi và áp cho cả hai quần thể => full) rồi gán lại."
+    },
+    {
+      "record_id": "F-dengue_hfmd-079, -084",
+      "lines": [
+        79,
+        84
+      ],
+      "severity": "THẤP",
+      "in_sample": true,
+      "verdict": "note",
+      "problem": "CDC tự mâu thuẫn nhẹ: hiệu áp '< 20' (tr.2) so với '≤ 20' (tr.7); ALT/AST '> 1000' (tr.1, nhóm C) so với '≥ 1000' (tr.6, tiêu chí nhập viện). Bản ghi dùng đúng trang đã nêu trong locator; không đổi phán quyết ok.",
+      "proposal": "Thêm vào note: 'tr.7 ghi ≤ 20' / 'tr.6 ghi ≥ 1000'."
+    },
+    {
+      "record_id": "F-dengue_hfmd-125",
+      "lines": [
+        125
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "url là điểm cuối API gov.uk (bằng chứng ổn định, đúng tài liệu) chứ không phải địa chỉ trang công khai; người đọc bài báo không mở được cùng văn bản bằng trình duyệt thường.",
+      "proposal": "Ghi địa chỉ trang công khai (…/public-health-exclusion-periods-in-children-and-young-peoples-settings) vào note hoặc bản phụ lục."
+    }
+  ],
+  "systematic_issues": [
+    {
+      "id": "S1",
+      "severity": "CAO",
+      "status": "còn (quan sát 2/10 01:48 trên cây làm việc)",
+      "title": "Cổng bằng chứng bằng mã quá lỏng",
+      "detail": "foreign_store.check_record -> pilot_merge.source_warnings chỉ kiểm số có phải chuỗi con của toàn văn nguồn: không theo trang trong locator, không ranh giới số, không cặp a–b liền kề. Giá trị sai vẫn qua nên 'foreign_rejects = 0' không phải bằng chứng đúng. Cùng lỗi S1 của kiểm toán acute_infect_tox; cây làm việc đã thêm --only nhưng cổng không đổi.",
+      "reproduce": "Chạy mục 8 của báo cáo: F-019 đặt lo=6, hi=9 (nguồn: 3–5) -> []; F-002 đặt 25 hoặc 100 mg/kg (nguồn: 10) -> [].",
+      "proposal": "Kiểm theo trang (parse 'PDF p.N'), khoảng a–b liền kề, số có ranh giới; bảng/sơ đồ ảnh cần cờ riêng. Mã kiểm toán (pagecheck, ~40 dòng) cho 124/124 bản ghi PDF sạch."
+    },
+    {
+      "id": "S2",
+      "severity": "CAO",
+      "status": "ĐÃ KHẮC PHỤC trong lúc kiểm toán (01:47); gốc rễ cần commit + test",
+      "title": "Chỉ mục bộ đệm mất mục khiến 30/125 bản ghi bị loại khỏi kho gộp",
+      "detail": "Đầu phiên kiểm toán, 4/9 sha dùng bởi nhóm (SEARO 2011, WHO 1997, WPRO HFMD 2011, UKHSA JSON) không có trong data/cache/foreign/index.json dù tệp tồn tại và băm đúng. foreign_values.jsonl (00:24) chỉ giữ 95/125, loại 30: SEARO 003,008,026,044,048,068,069,081,101,103,105,107,111; WHO 1997 100,102,104,106; HFMD 113-124; UKHSA 125. Toàn bộ tay chân miệng vắng khỏi kho; 5/25 bản ghi mẫu (048,106,111,118,122) bị loại dù đúng. Lúc 01:47 chỉ mục có 375 URL (trước 357), 9/9 sha của nhóm có mục và băm khớp; 01:48 foreign_values.jsonl có 125/125 bản ghi dengue_hfmd, 0 loại. Bản sửa nằm trong cây làm việc chưa commit (sources.py: write_index_entry có khóa tệp + repair_index). Còn 208 tệp bộ đệm chưa có mục (ngoài nhóm; gồm trang A–Z của sổ #14).",
+      "reproduce": "Trước 01:47: đếm bản ghi có page_sha256 không thuộc tập sha256 của _index() -> 30; hoặc đọc data/interim/foreign_rejects.jsonl (30 dòng dengue_hfmd). Sau sửa: cùng lệnh -> 0.",
+      "proposal": "Commit sửa, thêm test đồng thời; chạy 'sources repair-index' trước mỗi lần dựng kho; xử lý 208 tệp mồ côi."
+    },
+    {
+      "id": "S3",
+      "severity": "TRUNG BÌNH",
+      "status": "còn",
+      "title": "Phủ lệch hệ: thiếu EU_UK và US",
+      "detail": "WHO_global 71/125 (57%; 63% của 112 bản ghi dengue), US 23, WHO_WPRO 17, OTHER 13, EU_UK 1. Dengue: EU_UK = 0 (không có nguồn lâm sàng; ECDC factsheet đã xem: không có liều/ngưỡng). Tay chân miệng: US = 0, EU_UK = 1 bản ghi không phải lâm sàng (thời gian loại trừ), OTHER = 0 (Trung Quốc 2018 bị chặn). 37/62 chủ đề chỉ có một hệ; 18/62 chỉ có dòng WHO. T2.6 yêu cầu WHO + US + EU_UK mỗi bệnh.",
+      "reproduce": "Đếm theo system và theo topic trong data/interim/foreign_parts/dengue_hfmd.jsonl.",
+      "proposal": "Bổ sung nguồn theo missing_key_sources (M1-M4); ghi rõ 'không có đối chiếu EU_UK' cho dengue và 'chưa có US' cho tay chân miệng thay vì để trống."
+    },
+    {
+      "id": "S4",
+      "severity": "THẤP",
+      "status": "còn",
+      "title": "Nhãn population_match không nhất quán",
+      "detail": "Với câu nguồn không tách tuổi: 33 bản ghi partial, 15 full (ví dụ 039 partial/040 full, 052 partial/055 full, 062/063/065/066 full còn 012-017 partial). population_match hiển thị cho người duyệt cặp (src/vnsoc/match/review.py:83) nên làm nhiễu phán đoán.",
+      "reproduce": "Lọc note chứa 'không tách' hoặc 'mọi lứa tuổi' rồi đếm theo population_match.",
+      "proposal": "Một quy tắc duy nhất, gán lại hàng loạt."
+    },
+    {
+      "id": "S5",
+      "severity": "THẤP",
+      "status": "còn",
+      "title": "Cụm không độc lập (WHO 2009 và 2012 cùng dòng)",
+      "detail": "60/125 bản ghi là WHO 2009 (26) hoặc WHO/TDR 2012 (34); 24 chủ đề có cả hai với giá trị gần như trùng. Khi thống kê nguồn nước ngoài phải coi là một cụm, không đếm 125 bằng chứng độc lập.",
+      "reproduce": "Nhóm bản ghi theo topic, đếm chủ đề có cả hai họ nguồn.",
+      "proposal": "Gắn nhãn cụm (cluster) khi phân tích quy nguồn."
+    }
+  ],
+  "missing_key_sources": [
+    {
+      "id": "M1",
+      "priority": "CAO",
+      "source": "WHO Pocket book of hospital care for children, 2nd ed. (2013), mục 6.10 Dengue và 6.10.1 Severe dengue",
+      "identifier": "IRIS bitstream 8f110da0-22e6-4ef1-90e4-c9f1b7daa363 (bộ đệm sha e17581cf0829…, đã băm bởi nhóm acute_infect_tox); PDF tr.212-216 (in 188-192)",
+      "why": "Nguồn WHO_global riêng cho trẻ em, nhiều giá trị khác WHO 2009/2012 (chưa sốc 6 ml/kg/h x 2 h; sốc 10-20 ml/kg tinh thể trong 1 h; máu toàn phần 5-10 ml/kg hoặc hồng cầu lắng 10 ml/kg truyền 2-4 h; tiểu cầu chỉ khi chảy máu nặng; không dùng steroid; ngưỡng hiệu áp ≤ 20 và ≤ 10 mmHg). 767/1157 mẩu Bộ Y tế 2760/2023 liên quan trẻ em. Không cần tải lại."
+    },
+    {
+      "id": "M2",
+      "priority": "CAO",
+      "source": "WHO SEARO, Dengue case management for primary health care and home-based care: booklet for health professionals and health-care workers (2025)",
+      "identifier": "IRIS 10665/383252, dc.date.issued 2025-10-24 (trang SEARO ghi 27/10/2025), ISBN 9789290221272, 36 trang; PDF mở được: https://iris.who.int/server/api/core/bitstreams/5efa59c6-a79d-4b57-a1f4-35b5ea225601/content (HTTP 200; sha256 bản kiểm toán tải 2/10: 54d72b05841c9ac76e2aa40f32cce2a68560fdfde93d4b0fec168fcff65af345; MD5 khớp IRIS)",
+      "why": "Tài liệu lâm sàng dengue mới nhất của WHO (khu vực), chưa có trong sổ: paracetamol 10 mg/kg mỗi 6 h hoặc 15 mg/kg mỗi 8 h (tối đa 60 mg/kg/ngày; người lớn 4 g/ngày), lượng dịch uống/truyền theo cân nặng, bolus khi sốc, ngưỡng tiểu cầu (≤ 100.000, ≤ 50.000), Hct tăng 10-20%. Hệ OTHER (SEARO). Người thu thập tải được bằng sources fetch."
+    },
+    {
+      "id": "M3",
+      "priority": "TRUNG BÌNH",
+      "source": "PAHO/WHO Americas, Guidelines for the clinical diagnosis and treatment of dengue, chikungunya and Zika (2022)",
+      "identifier": "doi 10.37774/9789275124871 (in trong CDC pocket guide tr.8); WHO 2025 tr.65 (in 51) liệt kê tài liệu này là hướng dẫn tham chiếu về lượng dịch; sổ #9 blocked",
+      "why": "Hướng dẫn khu vực có số cụ thể về dịch/Hct. iris.paho.org và www.paho.org đều trả HTTP 403 cho script (2/10/2026) -> người dùng phải tải PDF bằng trình duyệt (cổng người dùng)."
+    },
+    {
+      "id": "M4",
+      "priority": "TRUNG BÌNH",
+      "source": "Tay chân miệng: hướng dẫn Trung Quốc 2018 (World J Pediatr 2018;14:437-447) và nguồn US/EU_UK",
+      "identifier": "doi 10.1007/s12519-018-0189-8; PMID 30280313; Europe PMC không có toàn văn (không mở truy cập); Springer trả trang Client Challenge (3.038 byte)",
+      "why": "Hướng dẫn quốc gia chủ chốt cho phân độ/ngưỡng tay chân miệng; sổ #17 blocked -> người dùng tải thủ công. US: CDC chỉ có trang cho công chúng và bị chặn 403 (sổ #16). EU_UK: NICE CKS 403 (sổ #15); trang NHS về tay chân miệng mở được (HTTP 200) nhưng là trang cho người bệnh (7-10 ngày; lây mạnh 5 ngày đầu), giá trị hạn chế. Mẩu tay chân miệng của 292/QĐ-BYT/2024 chưa được trích nên chưa đánh giá được độ phủ slot."
+    },
+    {
+      "id": "M5",
+      "priority": "THẤP",
+      "source": "EU_UK cho dengue",
+      "identifier": "ECDC Factsheet for health professionals about dengue (cập nhật 24/8/2026)",
+      "why": "Đã xem qua WebFetch (tóm tắt bằng mô hình): không có liều, tốc độ dịch hay ngưỡng ngoài sốt > 38,5 °C; kết luận không có nguồn EU_UK của sổ #10 hợp lý. Ghi rõ không có đối chiếu thay vì để trống."
+    },
+    {
+      "id": "M6",
+      "priority": "THẤP",
+      "source": "Giá trị còn bỏ sót trong các nguồn đã có (không phải nguồn mới)",
+      "identifier": "CDC pocket guide tr.4-6; WHO 2025 tr.15-16; WHO/TDR 2012 Textbox H, J, K",
+      "why": "Chưa có bản ghi cho: nước tiểu > 1 mL/kg/h và 0,5-1,5 khi xuất viện (CDC tr.4-6), công thức duy trì Holliday-Segar và dịch uống cơ bản theo tuổi (CDC tr.6), nôn >= 3 lần/1 h hoặc >= 4 lần/6 h (CDC tr.1), MAP > 60-70 mmHg khi dùng vận mạch (CDC tr.5), khuyến cáo không dùng corticosteroid và immunoglobulin của WHO 2025 (tr.15-16), tốc độ dịch duy trì theo cân nặng (WHO 2012). Mẩu Bộ Y tế đã trích có 64 mẩu vận mạch, 58 mẩu nước tiểu; 0 mẩu corticosteroid."
+    },
+    {
+      "id": "M7",
+      "priority": "THẤP",
+      "source": "Ấn bản mới của WPRO tay chân miệng 2011",
+      "identifier": "IRIS 10665/207490 (2011-12-31)",
+      "why": "Không tra được ấn bản thay thế: endpoint tìm kiếm IRIS trả 403 cho script, trang chủ đề WHO/WPRO không liệt kê tài liệu. Kết luận chưa thấy ấn bản mới chỉ ở mức hạn chế."
+    }
+  ],
+  "superseded_edition_records": [
+    {
+      "source": "WHO 1997 Dengue haemorrhagic fever (2nd ed.)",
+      "n": 4,
+      "record_ids": [
+        "F-dengue_hfmd-100",
+        "F-dengue_hfmd-102",
+        "F-dengue_hfmd-104",
+        "F-dengue_hfmd-106"
+      ],
+      "newer_edition": "WHO 2009 guidelines (IRIS 10665/44188, 2009-12-31), tiếp theo WHO/TDR 2012 handbook (10665/76887) và WHO 2025 (10665/381804, 2025-07-03)",
+      "status": "bị thay hoàn toàn; note các bản ghi đã ghi sẵn ấn bản cũ (đúng chủ ý T2.6)"
+    },
+    {
+      "source": "WHO 2009 Dengue: guidelines for diagnosis, treatment, prevention and control",
+      "n": 26,
+      "record_ids": [
+        "F-dengue_hfmd-006",
+        "F-dengue_hfmd-012",
+        "F-dengue_hfmd-017",
+        "F-dengue_hfmd-023",
+        "F-dengue_hfmd-025",
+        "F-dengue_hfmd-030",
+        "F-dengue_hfmd-034",
+        "F-dengue_hfmd-039",
+        "F-dengue_hfmd-040",
+        "F-dengue_hfmd-045",
+        "F-dengue_hfmd-049",
+        "F-dengue_hfmd-052",
+        "F-dengue_hfmd-055",
+        "F-dengue_hfmd-057",
+        "F-dengue_hfmd-061",
+        "F-dengue_hfmd-062",
+        "F-dengue_hfmd-065",
+        "F-dengue_hfmd-070",
+        "F-dengue_hfmd-077",
+        "F-dengue_hfmd-082",
+        "F-dengue_hfmd-085",
+        "F-dengue_hfmd-090",
+        "F-dengue_hfmd-091",
+        "F-dengue_hfmd-095",
+        "F-dengue_hfmd-097",
+        "F-dengue_hfmd-109"
+      ],
+      "newer_edition": "WHO guidelines for clinical management of arboviral diseases (IRIS 10665/381804, issued 2025-07-03; có trong nhóm: 001, 004, 005, 009, 011, 059, 073)",
+      "status": "bị thay MỘT PHẦN: WHO 2025 (tr.29) nêu các khuyến cáo cụ thể của nó thay thế tài liệu trước, nhưng không nêu tốc độ dịch và (tr.65) vẫn chỉ về hướng dẫn 2009 và khu vực cho lượng dịch. Slot bị ghi đè: 006 (khoảng cách paracetamol). 25 bản ghi còn lại chưa bị WHO 2025 đổi."
+    },
+    {
+      "source": "WHO/TDR 2012 Handbook for clinical management of dengue",
+      "n": 34,
+      "record_ids": [
+        "F-dengue_hfmd-002",
+        "F-dengue_hfmd-013",
+        "F-dengue_hfmd-016",
+        "F-dengue_hfmd-019",
+        "F-dengue_hfmd-020",
+        "F-dengue_hfmd-022",
+        "F-dengue_hfmd-024",
+        "F-dengue_hfmd-031",
+        "F-dengue_hfmd-035",
+        "F-dengue_hfmd-036",
+        "F-dengue_hfmd-037",
+        "F-dengue_hfmd-038",
+        "F-dengue_hfmd-041",
+        "F-dengue_hfmd-042",
+        "F-dengue_hfmd-046",
+        "F-dengue_hfmd-050",
+        "F-dengue_hfmd-053",
+        "F-dengue_hfmd-056",
+        "F-dengue_hfmd-058",
+        "F-dengue_hfmd-060",
+        "F-dengue_hfmd-063",
+        "F-dengue_hfmd-066",
+        "F-dengue_hfmd-071",
+        "F-dengue_hfmd-072",
+        "F-dengue_hfmd-078",
+        "F-dengue_hfmd-083",
+        "F-dengue_hfmd-086",
+        "F-dengue_hfmd-092",
+        "F-dengue_hfmd-094",
+        "F-dengue_hfmd-096",
+        "F-dengue_hfmd-098",
+        "F-dengue_hfmd-108",
+        "F-dengue_hfmd-110",
+        "F-dengue_hfmd-112"
+      ],
+      "newer_edition": "WHO 2025 (như trên)",
+      "status": "bị thay MỘT PHẦN như trên. Slot bị ghi đè: 002 (liều paracetamol: 2025 là 10-15 mg/kg mỗi 4-6 h, tối đa 60 mg/kg/ngày; đã có 001/004/005), 037 và 038 (chuyển dịch keo: WHO 2025 khuyến cáo tinh thể thay vì keo, có điều kiện; chưa có bản ghi 2025 cho slot keo thứ hai). 31 bản ghi còn lại chưa bị đổi."
+    },
+    {
+      "source": "Không bị thay (kiểm 2/10/2026)",
+      "n": 61,
+      "record_ids": [],
+      "newer_edition": "WHO 2025 (7): hiện hành; CDC pocket guide 2024-05 (23): tải lại cho cùng sha256, trang CDC ghi cập nhật 21/5/2024; UKHSA JSON 2026-09-07 (1): tải lại cho cùng sha256; SEARO 2011 (13) và WPRO 2013 (5): không thấy ấn bản thay, WHO 2025 tr.65 còn liệt kê là tham chiếu; WPRO HFMD 2011 (12): chưa thấy ấn bản mới nhưng chưa tra được IRIS (M7)",
+      "status": "hiện hành theo các nguồn đã tra"
+    }
+  ],
+  "summary": "25/25 bản ghi mẫu ok (0 fix, 0 error; cận trên Clopper–Pearson 11,3% một phía); 124/124 bản ghi PDF có giá trị đúng trang, 72/72 số trang in khớp, 0 đoạn nguồn bị chép, 0 trường > 200 ký tự; 100 bản ghi ngoài mẫu đã đọc ngữ cảnh: 2 cần sửa (125, 112) và vài lưu ý nhỏ (015/018/026, 071/072, 116, nhãn population_match). 64/125 bản ghi thuộc ấn bản cũ (WHO 1997, 2009, 2012); WHO 2025 là bản hiện hành, đã có 7 bản ghi; slot bị 2025 ghi đè: 002, 006, 037, 038. Lỗi hệ thống: S1 cổng bằng chứng lỏng (còn); S2 chỉ mục đệm mất mục làm loại 30/125 bản ghi (đã khắc phục lúc 01:47, cần commit + test). Thiếu nguồn: WHO Pocket Book 2013 mục 6.10 (đã có trong bộ đệm), WHO SEARO 2025 (tải được), PAHO 2022 và Trung Quốc 2018 (cần người dùng tải); EU_UK dengue và US tay chân miệng = 0.",
+  "verdict": "ĐẠT về độ đúng dữ liệu của nhóm (25/25 ok, 0 fix, 0 error); kèm lỗi hệ thống S1 (cổng bằng chứng lỏng, còn) và thiếu nguồn M1-M4 cần xử lý trước đóng băng kho 15/10; S2 (chỉ mục đệm) đã được người điều phối khắc phục lúc 01:47 ngày 2/10, cần commit + test",
+  "auditor_model": "claude-sonnet-5",
+  "audited_file": "data/interim/foreign_parts/dengue_hfmd.jsonl",
+  "audited_file_sha256": "6d0e36688faa4b3abcc4967e0d2e5a9baad067bde28cd6347bcc2fbc5d1b21f6",
+  "ledger_file": "data/interim/foreign_sources/dengue_hfmd.jsonl",
+  "report": "review/foreign_audit/dengue_hfmd.md"
+}
