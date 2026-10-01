@@ -185,3 +185,13 @@ Sửa quy trình 2/10: chỉ mục bộ đệm nguồn ghi có khóa + `sources 
 D36 (văn bản sửa một phần là bản liền trước); ghi `population_match` cho cặp partial; lô bản cũ/cặp không trùng lô
 đang chạy. DR2: gắn thử ≈ 4% mẩu xung đột → theo dõi; dự phòng DR2 theo thứ tự đăng ký: 2989/2026, 1768/2026,
 493/2026, 3510/2025, 2323/2025 (670 tr.), 3651/2024, … (`$PY -m vnsoc.extract.corpus_priority results/tables/corpus_triage.csv`).
+
+**Cập nhật 04:53 2/10 — sau giới hạn phiên.** Trích XONG 25/25 văn bản (T3.2 đóng): 15.486 mẩu
+(`$PY -m vnsoc.extract.atoms_merge --out data/interim/atoms_raw.jsonl`, 35 MB, không commit). Kiểm toán: 15/25 xong;
+10 đang chạy lại (292, 1154, 3377, 2147, 5642, 3192, 6101, 2855, 1470, 5481). Sửa theo kiểm toán (Opus): 5904, 162, 2388,
+2760 đang chạy; còn 2131, 5968, TT51, 1740, 3312, 2892, 1019, 678 + các văn bản mới sau kiểm toán (prompt:
+`node scripts/workflows/render_prompts.cjs repair <văn bản> review/extraction_audit/<tệp>.json`). Kho nước ngoài 2.538 bản
+ghi (ckd, tb cập nhật; acute, hiv thu thập có mục tiêu); còn kiểm độc lập: hiv_pmtct (chạy lại), malaria_whitmore,
+hepatitis, copd, diabetes_obesity, hypertension, cardio_stroke. Ứng viên toàn kho 33.229 cặp; hàng đợi
+`$PY scripts/workflows/review_queue.py` (r2/r3/r5 cặp; r4 + nf bản cũ). Đề xuất cặp bỏ sót: `data/interim/match_suggest/`
+(vào vòng sau). DR2: gắn thử 6,7% xung đột trên 612 mẩu đã xét.
