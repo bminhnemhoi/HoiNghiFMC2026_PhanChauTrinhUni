@@ -31,3 +31,7 @@ NOP_FMC/
 /FMC2026_Huong-dan-viet-Abstract.docx*
 # Tệp Word tạm
 ~$*
+
+# Chỉ mục RAG (A2): đoạn cắt và embedding tái tạo toàn văn hướng dẫn — không commit; chỉ giữ index_meta.json
+data/processed/rag/*
+!data/processed/rag/index_meta.json
