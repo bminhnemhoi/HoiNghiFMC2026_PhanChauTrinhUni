@@ -1,0 +1,195 @@
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-hypertension-004", "decision": "match", "note": "cùng ngưỡng HA xác định THA ở người lớn (JNC 7, bản Mỹ cũ): ≥140/90"}
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-hypertension-003", "decision": "match", "note": "cùng ngưỡng HA xác định THA ở người lớn (AHA 2025): ≥130/80"}
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-hypertension-002", "decision": "match", "note": "cùng ngưỡng HA xác định THA ở người lớn (ESC/ESH 2018): ≥140/90"}
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-hypertension-001", "decision": "match", "note": "cùng ngưỡng HA xác định THA ở người lớn (WHO fact sheet): ≥140/90"}
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-hypertension-018", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở người ≥80 tuổi (JNC8); mẩu: ngưỡng HA xác định THA ở người lớn"}
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-hypertension-017", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở người ≥80 tuổi (ESC/ESH); mẩu: ngưỡng HA xác định THA ở người lớn"}
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-pilot-htn-01-1", "decision": "match", "note": "cùng ngưỡng HA xác định THA ở người lớn (AHA 2025, bản thí điểm): ≥130/80"}
+{"atom_id": "A-5904_2019-p001-001", "record_id": "F-pilot-htn-01-3", "decision": "match", "note": "cùng ngưỡng HA xác định THA ở người lớn (WHO fact sheet, bản thí điểm): ≥140/90"}
+{"atom_id": "A-5904_2019-p001-002", "record_id": "F-hypertension-071", "decision": "no", "note": "bản ghi: tuổi <40 cần chuyển tuyến/tìm THA thứ phát; mẩu: thời hạn hoàn thành khám + xét nghiệm lần đầu"}
+{"atom_id": "A-5904_2019-p001-002", "record_id": "F-hypertension-033", "decision": "no", "note": "bản ghi: thời gian đạt HA đích sau khởi trị (3 tháng); mẩu: thời hạn hoàn thành khám + xét nghiệm lần đầu"}
+{"atom_id": "A-5904_2019-p001-002", "record_id": "F-hypertension-036", "decision": "no", "note": "bản ghi: tần suất tái khám sau khởi trị (hằng tháng); mẩu: thời hạn hoàn thành khám + xét nghiệm lần đầu"}
+{"atom_id": "A-5904_2019-p001-003", "record_id": "F-hypertension-035", "decision": "no", "note": "bản ghi: tần suất tái khám khi HA ổn định (6–9 tháng); mẩu: khoảng nhắc lại xét nghiệm cơ bản (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-003", "record_id": "F-hypertension-034", "decision": "no", "note": "bản ghi: tần suất tái khám khi HA ổn định (3–6 tháng); mẩu: khoảng nhắc lại xét nghiệm cơ bản (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-003", "record_id": "F-hypertension-071", "decision": "no", "note": "bản ghi: tuổi <40 cần chuyển tuyến/tìm THA thứ phát; mẩu: khoảng nhắc lại xét nghiệm cơ bản"}
+{"atom_id": "A-5904_2019-p001-004", "record_id": "F-hypertension-033", "decision": "no", "note": "bản ghi: thời gian đạt HA đích (3 tháng); mẩu: thời gian theo dõi sát sau khởi trị/đổi phác đồ (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-004", "record_id": "F-hypertension-036", "decision": "no", "note": "bản ghi: tần suất tái khám hằng tháng; mẩu: độ dài thời gian theo dõi sát (1 tháng đầu) — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-004", "record_id": "F-hypertension-071", "decision": "no", "note": "bản ghi: tuổi <40 cần chuyển tuyến/tìm THA thứ phát; mẩu: thời gian theo dõi sát sau khởi trị"}
+{"atom_id": "A-5904_2019-p001-005", "record_id": "F-hypertension-035", "decision": "match", "note": "cùng khoảng tái khám khi HA đã ổn định/đạt đích (PEN 2020: 6–9 tháng sau khi đạt đích)"}
+{"atom_id": "A-5904_2019-p001-005", "record_id": "F-hypertension-034", "decision": "match", "note": "cùng khoảng tái khám khi HA đã ổn định/đạt đích (WHO 2021: 3–6 tháng)"}
+{"atom_id": "A-5904_2019-p001-005", "record_id": "F-hypertension-033", "decision": "no", "note": "bản ghi: thời gian đạt HA đích (3 tháng); mẩu: khoảng khám định kỳ khi HA đã ổn định (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-005", "record_id": "F-hypertension-036", "decision": "no", "note": "bản ghi: tái khám hằng tháng đến khi đạt đích (chưa ổn định); mẩu: khoảng khám khi HA đã ổn định"}
+{"atom_id": "A-5904_2019-p001-005", "record_id": "F-hypertension-071", "decision": "no", "note": "bản ghi: tuổi <40 cần chuyển tuyến/tìm THA thứ phát; mẩu: khoảng khám định kỳ khi HA đã ổn định"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi: độ 1 ESC/ESH (140–159); mẩu: HA tối ưu (<120) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi: giai đoạn 1 AHA 2025 (130–139); mẩu: HA tối ưu (<120) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi: 'bình thường cao' ESC/ESH (130–139); mẩu: HA tối ưu (<120) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi: 'tiền THA' JNC7 (120–139) gộp bình thường + bình thường cao; mẩu: HA tối ưu (<120) — khác nhóm"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi: giai đoạn 2 JNC7 (≥160); mẩu: HA tối ưu (<120) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi: giai đoạn 2 AHA 2025 (≥140); mẩu: HA tối ưu (<120) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm HA tối ưu (<120) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm HA tối ưu (<120) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm HA tối ưu (<120) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm HA tối ưu (<120) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-006", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm HA tối ưu (<120) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-hypertension-010", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (độ 1 ESC/ESH); mẩu: HATTr nhóm HA tối ưu (<80) — ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-hypertension-009", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (giai đoạn 1 AHA 2025); mẩu: HATTr nhóm HA tối ưu (<80) — ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-hypertension-008", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT ('bình thường cao' ESC/ESH); mẩu: HATTr nhóm HA tối ưu (<80) — ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-hypertension-007", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT ('tiền THA' JNC7); mẩu: HATTr nhóm HA tối ưu (<80) — ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-hypertension-012", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (giai đoạn 2 JNC7); mẩu: HATTr nhóm HA tối ưu (<80) — ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-hypertension-011", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (giai đoạn 2 AHA 2025); mẩu: HATTr nhóm HA tối ưu (<80) — ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm HA tối ưu (<80) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm HA tối ưu (<80) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm HA tối ưu (<80) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm HA tối ưu (<80) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-007", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm HA tối ưu (<80) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi: 'bình thường cao' ESC/ESH (130–139); mẩu: HA bình thường (120–129) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi: 'tiền THA' JNC7 (120–139) gộp bình thường + bình thường cao; mẩu: chỉ HA bình thường — khác nhóm"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi: độ 1 ESC/ESH (140–159); mẩu: HA bình thường (120–129) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi: giai đoạn 1 AHA 2025 (130–139); mẩu: HA bình thường (120–129) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi: giai đoạn 2 JNC7 (≥160); mẩu: HA bình thường (120–129) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi: giai đoạn 2 AHA 2025 (≥140); mẩu: HA bình thường (120–129) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm HA bình thường (120–129) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm HA bình thường (120–129) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm HA bình thường (120–129) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm HA bình thường (120–129) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-008", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm HA bình thường (120–129) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi mã hóa HATT ('bình thường cao' ESC/ESH); mẩu: HATTr nhóm HA bình thường (80–84) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi mã hóa HATT ('tiền THA' JNC7); mẩu: HATTr nhóm HA bình thường (80–84) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi mã hóa HATT (độ 1 ESC/ESH); mẩu: HATTr nhóm HA bình thường (80–84) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 1 AHA 2025); mẩu: HATTr nhóm HA bình thường (80–84) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 JNC7); mẩu: HATTr nhóm HA bình thường (80–84) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 AHA 2025); mẩu: HATTr nhóm HA bình thường (80–84) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm HA bình thường (80–84) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm HA bình thường (80–84) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm HA bình thường (80–84) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm HA bình thường (80–84) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-009", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm HA bình thường (80–84) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-hypertension-008", "decision": "match", "note": "cùng khoảng HATT của nhóm bình thường cao (ESC/ESH 2018: 130–139)"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi: 'tiền THA' JNC7 (120–139) gộp bình thường + bình thường cao; mẩu: chỉ bình thường cao — khác nhóm"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi: độ 1 ESC/ESH (140–159); mẩu: HA bình thường cao (130–139) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-hypertension-009", "decision": "no", "note": "cùng khoảng 130–139 nhưng AHA giai đoạn 1 đã là THA; mẩu: bình thường cao (chưa là THA) — khác nhóm"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi: giai đoạn 2 JNC7 (≥160); mẩu: HA bình thường cao (130–139) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi: giai đoạn 2 AHA 2025 (≥140); mẩu: HA bình thường cao (130–139) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm HA bình thường cao (130–139) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm HA bình thường cao (130–139) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm HA bình thường cao (130–139) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-010", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm HA bình thường cao (130–139) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi mã hóa HATT ('bình thường cao' ESC/ESH); mẩu: HATTr nhóm HA bình thường cao (85–89) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi mã hóa HATT ('tiền THA' JNC7); mẩu: HATTr nhóm HA bình thường cao (85–89) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi mã hóa HATT (độ 1 ESC/ESH); mẩu: HATTr nhóm HA bình thường cao (85–89) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 1 AHA 2025); mẩu: HATTr nhóm HA bình thường cao (85–89) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 JNC7); mẩu: HATTr nhóm HA bình thường cao (85–89) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 AHA 2025); mẩu: HATTr nhóm HA bình thường cao (85–89) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm HA bình thường cao (85–89) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm HA bình thường cao (85–89) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm HA bình thường cao (85–89) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-011", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm HA bình thường cao (85–89) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-hypertension-010", "decision": "match", "note": "cùng khoảng HATT của THA độ 1 (ESC/ESH 2018: 140–159)"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-hypertension-009", "decision": "match", "note": "cùng khoảng HATT của nhóm THA đầu tiên (AHA 2025: giai đoạn 1 = 130–139)"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi: 'bình thường cao' ESC/ESH (130–139); mẩu: THA độ 1 (140–159) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi: 'tiền THA' JNC7 (120–139); mẩu: THA độ 1 (140–159) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi: giai đoạn 2 JNC7 (≥160) gộp độ 2-3; mẩu: THA độ 1 (140–159) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi: giai đoạn 2 AHA (≥140) gộp độ 1-3; mẩu: chỉ THA độ 1 — khác nhóm, ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm THA độ 1 (140–159) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm THA độ 1 (140–159) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm THA độ 1 (140–159) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm THA độ 1 (140–159) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-012", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm THA độ 1 (140–159) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi mã hóa HATT (độ 1 ESC/ESH); mẩu: HATTr nhóm THA độ 1 (90–99) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 1 AHA 2025); mẩu: HATTr nhóm THA độ 1 (90–99) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi mã hóa HATT ('bình thường cao' ESC/ESH); mẩu: HATTr nhóm THA độ 1 (90–99) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi mã hóa HATT ('tiền THA' JNC7); mẩu: HATTr nhóm THA độ 1 (90–99) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 JNC7); mẩu: HATTr nhóm THA độ 1 (90–99) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 AHA 2025); mẩu: HATTr nhóm THA độ 1 (90–99) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm THA độ 1 (90–99) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm THA độ 1 (90–99) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm THA độ 1 (90–99) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm THA độ 1 (90–99) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-013", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm THA độ 1 (90–99) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi: độ 1 ESC/ESH (140–159); mẩu: THA độ 2 (160–179) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi: giai đoạn 1 AHA 2025 (130–139); mẩu: THA độ 2 (160–179) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi: 'bình thường cao' ESC/ESH (130–139); mẩu: THA độ 2 (160–179) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi: 'tiền THA' JNC7 (120–139); mẩu: THA độ 2 (160–179) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi: giai đoạn 2 JNC7 (≥160) gộp độ 2-3, không có cận trên; mẩu: chỉ THA độ 2 — khác nhóm"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi: giai đoạn 2 AHA (≥140) gộp độ 1-3; mẩu: chỉ THA độ 2 — khác nhóm, ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm THA độ 2 (160–179) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm THA độ 2 (160–179) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm THA độ 2 (160–179) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm THA độ 2 (160–179) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-014", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm THA độ 2 (160–179) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi mã hóa HATT (độ 1 ESC/ESH); mẩu: HATTr nhóm THA độ 2 (100–109) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 1 AHA 2025); mẩu: HATTr nhóm THA độ 2 (100–109) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi mã hóa HATT ('bình thường cao' ESC/ESH); mẩu: HATTr nhóm THA độ 2 (100–109) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi mã hóa HATT ('tiền THA' JNC7); mẩu: HATTr nhóm THA độ 2 (100–109) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 JNC7); mẩu: HATTr nhóm THA độ 2 (100–109) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 AHA 2025); mẩu: HATTr nhóm THA độ 2 (100–109) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm THA độ 2 (100–109) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm THA độ 2 (100–109) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm THA độ 2 (100–109) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm THA độ 2 (100–109) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-015", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm THA độ 2 (100–109) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi: độ 1 ESC/ESH (140–159); mẩu: THA độ 3 (≥180) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi: giai đoạn 1 AHA 2025 (130–139); mẩu: THA độ 3 (≥180) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi: 'bình thường cao' ESC/ESH (130–139); mẩu: THA độ 3 (≥180) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi: 'tiền THA' JNC7 (120–139); mẩu: THA độ 3 (≥180) — khác nhóm phân độ"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi: giai đoạn 2 JNC7 (≥160) gộp độ 2-3; mẩu: chỉ THA độ 3 — khác nhóm, ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi: giai đoạn 2 AHA (≥140) gộp độ 1-3; mẩu: chỉ THA độ 3 — khác nhóm, ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm THA độ 3 (≥180) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm THA độ 3 (≥180) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm THA độ 3 (≥180) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm THA độ 3 (≥180) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-016", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm THA độ 3 (≥180) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-hypertension-010", "decision": "no", "note": "bản ghi mã hóa HATT (độ 1 ESC/ESH); mẩu: HATTr nhóm THA độ 3 (≥110) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-hypertension-009", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 1 AHA 2025); mẩu: HATTr nhóm THA độ 3 (≥110) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-hypertension-008", "decision": "no", "note": "bản ghi mã hóa HATT ('bình thường cao' ESC/ESH); mẩu: HATTr nhóm THA độ 3 (≥110) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-hypertension-007", "decision": "no", "note": "bản ghi mã hóa HATT ('tiền THA' JNC7); mẩu: HATTr nhóm THA độ 3 (≥110) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-hypertension-012", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 JNC7); mẩu: HATTr nhóm THA độ 3 (≥110) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-hypertension-011", "decision": "no", "note": "bản ghi mã hóa HATT (giai đoạn 2 AHA 2025); mẩu: HATTr nhóm THA độ 3 (≥110) — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HA nhóm THA độ 3 (≥110) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HA nhóm THA độ 3 (≥110) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HA nhóm THA độ 3 (≥110) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HA nhóm THA độ 3 (≥110) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-017", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: khoảng HA nhóm THA độ 3 (≥110) (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-hypertension-032", "decision": "no", "note": "bản ghi: HA đích ở ĐTĐ/bệnh thận mạn (JNC8 <140/90); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-hypertension-031", "decision": "no", "note": "bản ghi: HA đích ở ĐTĐ/bệnh thận mạn (JNC7 <130/80); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-hypertension-029", "decision": "no", "note": "bản ghi: HA đích ở nhóm nguy cơ cao (WHO HEARTS <130/80); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-pilot-htn-03-4", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp (WHO 2021); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-pilot-htn-03-2", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp (JNC8); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-pilot-htn-03-1", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp (AHA 2025); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-pilot-htn-01-1", "decision": "no", "note": "bản ghi: ngưỡng chẩn đoán THA (AHA 2025); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-021", "record_id": "F-pilot-htn-01-3", "decision": "no", "note": "bản ghi: ngưỡng chẩn đoán THA (WHO fact sheet); mẩu: ngưỡng HA xếp nguy cơ tim mạch cao (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-025", "record_id": "F-hypertension-071", "decision": "match", "note": "cùng ngưỡng tuổi 'THA ở người trẻ' cần chuyển tuyến/tìm THA thứ phát (WHO HEARTS: <40 tuổi)"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-hypertension-026", "decision": "no", "note": "bản ghi: HATT đích ở người ≥60 tuổi (JNC8 <150); mẩu: người <65 tuổi — khác nhóm tuổi"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-hypertension-025", "decision": "no", "note": "bản ghi: HATT đích ở người ≥65 tuổi (ESC/ESH 130–139); mẩu: người <65 tuổi — khác nhóm tuổi"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-hypertension-028", "decision": "no", "note": "bản ghi: HATTr đích (WHO <90); mẩu: HATT đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-hypertension-027", "decision": "no", "note": "bản ghi: HATTr đích (ESC/ESH 70–79); mẩu: HATT đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-pilot-htn-04-5", "decision": "match", "note": "cùng HATT đích khi điều trị THA ở người lớn <65 tuổi (WHO 2021: <140)"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-pilot-htn-04-4", "decision": "partial", "note": "JNC8 chia mốc 60 tuổi (<60: <140; ≥60: <150); mẩu <65 tuổi gồm cả 60–64"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-pilot-htn-04-1", "decision": "match", "note": "cùng HATT đích khi điều trị THA ở người lớn (ESC 2024: 120–129 cho đa số người lớn)"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi gộp 3 mức (đích đầu <140; ≤130; 120–129 cho <65): ghép tạo xung đột giả; xem F-hypertension-022"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-pilot-htn-04-3", "decision": "match", "note": "cùng HATT đích khi điều trị THA ở người lớn (AHA 2025: <130/80 cho mọi người lớn)"}
+{"atom_id": "A-5904_2019-p001-035", "record_id": "F-hypertension-021", "decision": "match", "note": "cùng HATT đích ở người <65 tuổi điều trị THA (WHO 2021: <140)"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-hypertension-026", "decision": "partial", "note": "JNC8 <150 cho người ≥60 tuổi (gồm 60–64); mẩu: người ≥65 tuổi"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-hypertension-025", "decision": "match", "note": "cùng HATT đích ở người ≥65 tuổi điều trị THA (ESC/ESH 2018: 130–139)"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-hypertension-028", "decision": "no", "note": "bản ghi: HATTr đích (WHO <90); mẩu: HATT đích ở người ≥65 tuổi — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-hypertension-027", "decision": "no", "note": "bản ghi: HATTr đích (ESC/ESH 70–79); mẩu: HATT đích ở người ≥65 tuổi — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-pilot-htn-04-5", "decision": "partial", "note": "WHO 2021 <140 cho người lớn nói chung (bản ghi gắn nhãn 18–59 tuổi); mẩu: người ≥65 tuổi"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: JNC8 <140 cho người <60 tuổi; mẩu: người ≥65 tuổi — khác nhóm tuổi"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-pilot-htn-04-1", "decision": "partial", "note": "ESC 2024 120–129 cho đa số người lớn (bản ghi gắn nhãn 18–59 tuổi); mẩu: người ≥65 tuổi"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi gộp: đích đầu <140, ≤130, 120–129 cho <65 (không có mức ≥65); mẩu ≥65 — xem F-hypertension-025"}
+{"atom_id": "A-5904_2019-p001-036", "record_id": "F-pilot-htn-04-3", "decision": "partial", "note": "AHA 2025 <130/80 cho mọi người lớn (bản ghi gắn nhãn 18–59 tuổi); mẩu: người ≥65 tuổi"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-hypertension-026", "decision": "no", "note": "bản ghi: HATT đích ở người ≥60 tuổi (JNC8 <150); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-hypertension-025", "decision": "no", "note": "bản ghi: HATT đích ở người ≥65 tuổi (ESC/ESH 130–139); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-hypertension-028", "decision": "match", "note": "cùng HATTr đích khi điều trị THA ở người lớn (WHO 2021: <90)"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-hypertension-027", "decision": "match", "note": "cùng HATTr đích khi điều trị THA ở người lớn (ESC/ESH 2018: 70–79)"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-037", "record_id": "F-hypertension-021", "decision": "no", "note": "bản ghi: HATT đích ở người <65 tuổi (WHO <140); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-038", "record_id": "F-hypertension-033", "decision": "match", "note": "cùng thời gian cần đạt HA đích sau khởi trị THA (ESC/ESH 2018: trong vòng 3 tháng)"}
+{"atom_id": "A-5904_2019-p001-038", "record_id": "F-hypertension-036", "decision": "no", "note": "bản ghi: tần suất tái khám hằng tháng đến khi đạt đích; mẩu: thời gian đạt đích — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-038", "record_id": "F-hypertension-035", "decision": "no", "note": "bản ghi: tần suất tái khám khi đã đạt đích (6–9 tháng); mẩu: thời gian đạt đích — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-038", "record_id": "F-hypertension-034", "decision": "no", "note": "bản ghi: tần suất tái khám khi đã đạt đích (3–6 tháng); mẩu: thời gian đạt đích — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-038", "record_id": "F-hypertension-071", "decision": "no", "note": "bản ghi: tuổi <40 cần chuyển tuyến/tìm THA thứ phát; mẩu: thời gian đạt HA đích sau khởi trị"}

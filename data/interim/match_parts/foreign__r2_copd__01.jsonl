@@ -1,0 +1,196 @@
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-018", "decision": "match", "note": "cùng ngưỡng SaO2 ≤ 88% chỉ định thở oxy dài hạn lúc nghỉ, giai đoạn ổn định (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-091", "decision": "match", "note": "cùng ngưỡng SaO2 ≤ 88% chỉ định LTOT lúc nghỉ ở thiếu oxy máu nặng ổn định (VA/DoD)"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-084", "decision": "match", "note": "cùng ngưỡng bão hòa ≤ 88% chỉ định LTOT lúc nghỉ (ATS ghi SpO2, mẩu ghi SaO2)"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-022", "decision": "no", "note": "mục tiêu SaO2 khi chỉnh lưu lượng oxy, khác ngưỡng SaO2 chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 88–92% khi thở oxy trong đợt cấp (BTS), khác ngưỡng chỉ định LTOT giai đoạn ổn định"}
+{"atom_id": "A-2131_2026-p001-133", "record_id": "F-copd-024", "decision": "match", "note": "cùng khoảng thời gian xác nhận thiếu oxy máu hai lần trong 3 tuần trước chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-133", "record_id": "F-copd-026", "decision": "no", "note": "thời gian xấu đi trong định nghĩa đợt cấp, khác cửa sổ xác nhận khí máu cho LTOT"}
+{"atom_id": "A-2131_2026-p001-133", "record_id": "F-copd-103", "decision": "no", "note": "mốc kiểm tra lại khí máu sau chỉnh oxy (30–60 phút), khác cửa sổ xác nhận chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-019", "decision": "match", "note": "cùng khoảng PaO2 chỉ định LTOT khi kèm tăng áp phổi/suy tim phải/đa hồng cầu (GOLD 55–60)"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-057", "decision": "no", "note": "định nghĩa tăng áp phổi bằng mPAP, khác khoảng PaO2 chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-081", "decision": "no", "note": "ngưỡng PaCO2 chỉ định NIV dài hạn, khác khoảng PaO2 chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-017", "decision": "no", "note": "PaO2 ≤ 55 là ngưỡng thiếu oxy máu nặng không cần dấu hiệu kèm; mẩu là khoảng 56–59 kèm dấu hiệu"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-092", "decision": "match", "note": "cùng khoảng PaO2 56–59 chỉ định LTOT khi thiếu oxy máu trung bình kèm dấu thiếu oxy mô (VA/DoD)"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "bản ghi áp cho nhóm không tăng áp phổi/suy tim phải (PaO2 ≤ 55); mẩu là nhóm có dấu hiệu kèm"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-083", "decision": "no", "note": "PaO2 ≤ 55 (ATS) là ngưỡng thiếu oxy máu nặng; mẩu là khoảng 56–59 kèm dấu hiệu"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-022", "decision": "no", "note": "mục tiêu SaO2 khi chỉnh lưu lượng oxy, khác ngưỡng SaO2 chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-091", "decision": "no", "note": "SaO2 ≤ 88% của nhóm thiếu oxy máu nặng không cần dấu hiệu kèm; mẩu là nhóm kèm suy tim phải/đa hồng cầu/THA phổi"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-093", "decision": "no", "note": "ngưỡng hematocrit làm tiêu chí LTOT, khác ngưỡng SaO2"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 88–92% trong đợt cấp (BTS), khác ngưỡng SaO2 chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-084", "decision": "no", "note": "SpO2 ≤ 88% của nhóm thiếu oxy máu nặng (ATS); mẩu là nhóm kèm suy tim phải/đa hồng cầu/tăng áp phổi"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-042", "decision": "no", "note": "FiO2 > 40% trong phân loại suy hô hấp đợt cấp, khác ngưỡng SaO2 chỉ định LTOT"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-086", "decision": "match", "note": "cùng ngưỡng hematocrit 55% của đa hồng cầu làm tiêu chí LTOT (ATS ghi ≥ 55%, mẩu > 55%)"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-020", "decision": "match", "note": "cùng ngưỡng hematocrit > 55% của đa hồng cầu làm tiêu chí LTOT (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-093", "decision": "match", "note": "cùng ngưỡng hematocrit > 55% làm tiêu chí LTOT khi thiếu oxy máu trung bình (VA/DoD)"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-022", "decision": "no", "note": "mục tiêu SaO2 khi chỉnh lưu lượng oxy, khác ngưỡng hematocrit"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-091", "decision": "no", "note": "ngưỡng SaO2 chỉ định LTOT, khác ngưỡng hematocrit"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 trong đợt cấp (BTS), khác ngưỡng hematocrit"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-084", "decision": "no", "note": "ngưỡng SpO2 chỉ định LTOT, khác ngưỡng hematocrit"}
+{"atom_id": "A-2131_2026-p001-138", "record_id": "F-copd-023", "decision": "no", "note": "mốc 60–90 ngày sau bắt đầu LTOT; mẩu là chỉnh lưu lượng sau 30 phút (cặp đúng: p001-142)"}
+{"atom_id": "A-2131_2026-p001-138", "record_id": "F-copd-103", "decision": "partial", "note": "cùng việc làm lại khí máu sau chỉnh oxy; BTS: BN nguy cơ tăng CO2 ở cơ sở y tế, mẩu: LTOT giai đoạn ổn định"}
+{"atom_id": "A-2131_2026-p001-139", "record_id": "F-copd-081", "decision": "no", "note": "ngưỡng PaCO2 chỉ định NIV, khác mục tiêu PaO2 khi thở oxy dài hạn"}
+{"atom_id": "A-2131_2026-p001-139", "record_id": "F-copd-017", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT, khác mục tiêu PaO2 khi đang thở oxy"}
+{"atom_id": "A-2131_2026-p001-139", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "ngưỡng PaO2/SaO2 chỉ định LTOT, khác mục tiêu PaO2 khi đang thở oxy"}
+{"atom_id": "A-2131_2026-p001-139", "record_id": "F-copd-083", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT (ATS), khác mục tiêu PaO2 khi đang thở oxy"}
+{"atom_id": "A-2131_2026-p001-139", "record_id": "F-copd-090", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT (VA/DoD), khác mục tiêu PaO2 khi đang thở oxy"}
+{"atom_id": "A-2131_2026-p001-139", "record_id": "F-copd-025", "decision": "no", "note": "ngưỡng PaCO2 chỉ định NIV, khác mục tiêu PaO2 khi thở oxy dài hạn"}
+{"atom_id": "A-2131_2026-p001-140", "record_id": "F-copd-022", "decision": "match", "note": "cùng mục tiêu SaO2 khi chỉnh lưu lượng oxy dài hạn (GOLD ≥ 90%, mẩu 90–92%)"}
+{"atom_id": "A-2131_2026-p001-140", "record_id": "F-copd-102", "decision": "partial", "note": "cùng loại mục tiêu SpO2 khi thở oxy ở BPTNMT; BTS: đợt cấp nguy cơ tăng CO2, mẩu: oxy dài hạn lúc nghỉ"}
+{"atom_id": "A-2131_2026-p001-140", "record_id": "F-copd-091", "decision": "no", "note": "ngưỡng SaO2 chỉ định LTOT, khác mục tiêu SaO2 khi đang thở oxy"}
+{"atom_id": "A-2131_2026-p001-142", "record_id": "F-copd-023", "decision": "match", "note": "cùng mốc làm lại khí máu sau 60–90 ngày điều trị oxy dài hạn"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-081", "decision": "partial", "note": "cùng ngưỡng PaCO2 ban ngày chỉ định NIV tại nhà; ATS: tăng CO2 mạn ổn định nói chung, mẩu thêm mới nhập viện"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-025", "decision": "match", "note": "cùng ngưỡng PaCO2 > 53 chỉ định NIV tại nhà ở BPTNMT ổn định sau nhập viện (GOLD)"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 chỉ định NIV trong đợt cấp (kèm toan), khác NIV tại nhà giai đoạn ổn định"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-017", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT, khác ngưỡng PaCO2 chỉ định NIV"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "ngưỡng PaO2/SaO2 chỉ định LTOT, khác ngưỡng PaCO2 chỉ định NIV"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-090", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT, khác ngưỡng PaCO2 chỉ định NIV"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp trong đợt cấp, khác chỉ định NIV tại nhà giai đoạn ổn định"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp trong đợt cấp, khác chỉ định NIV tại nhà giai đoạn ổn định"}
+{"atom_id": "A-2131_2026-p001-147", "record_id": "F-copd-099", "decision": "no", "note": "thời gian bỏ thuốc để đủ điều kiện CT sàng lọc ung thư phổi (USPSTF), khác điều kiện phẫu thuật giảm thể tích phổi"}
+{"atom_id": "A-2131_2026-p001-153", "record_id": "F-copd-053", "decision": "match", "note": "cùng khoảng BODE 5–6 để xem xét/chuyển đánh giá ghép phổi (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-153", "record_id": "F-copd-056", "decision": "no", "note": "BODE ≥ 7 là ngưỡng đưa vào danh sách chờ, khác bước xem xét ghép phổi (BODE 5–6)"}
+{"atom_id": "A-2131_2026-p001-154", "record_id": "F-copd-054", "decision": "match", "note": "cùng ngưỡng PaCO2 > 50 mmHg để xem xét/chuyển đánh giá ghép phổi (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-154", "record_id": "F-copd-081", "decision": "no", "note": "ngưỡng PaCO2 chỉ định NIV tại nhà, khác ngưỡng PaCO2 xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-154", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "ngưỡng PaO2/SaO2 chỉ định LTOT, khác ngưỡng PaCO2 xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-154", "record_id": "F-copd-019", "decision": "no", "note": "khoảng PaO2 chỉ định LTOT, khác ngưỡng PaCO2 xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-copd-083", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT (ATS), khác ngưỡng PaO2 xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-copd-019", "decision": "no", "note": "khoảng PaO2 chỉ định LTOT, khác ngưỡng PaO2 xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-copd-054", "decision": "no", "note": "ngưỡng PaCO2 xem xét ghép phổi, khác ngưỡng PaO2"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "ngưỡng PaO2/SaO2 chỉ định LTOT, khác ngưỡng PaO2 xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-copd-081", "decision": "no", "note": "ngưỡng PaCO2 chỉ định NIV, khác ngưỡng PaO2 xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-156", "record_id": "F-copd-056", "decision": "match", "note": "cùng ngưỡng BODE (≥ 7 / > 7) để đưa vào danh sách chờ ghép phổi (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-156", "record_id": "F-copd-053", "decision": "no", "note": "BODE 5–6 là bước xem xét/chuyển đánh giá ghép phổi, khác bước đưa vào danh sách chờ"}
+{"atom_id": "A-2131_2026-p001-157", "record_id": "F-copd-055", "decision": "no", "note": "FEV1 < 25% là tiêu chí chuyển đánh giá ghép phổi, khác bước đưa vào danh sách chờ (FEV1 < 15–20%)"}
+{"atom_id": "A-2131_2026-p001-157", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán tắc nghẽn, khác ngưỡng FEV1 % đưa vào danh sách ghép phổi"}
+{"atom_id": "A-2131_2026-p001-160", "record_id": "F-copd-052", "decision": "no", "note": "khoảng cách đo lại chức năng hô hấp, khác khoảng cách tái khám định kỳ"}
+{"atom_id": "A-2131_2026-p001-161", "record_id": "F-copd-052", "decision": "match", "note": "cùng khoảng cách đo lại chức năng hô hấp khi theo dõi BPTNMT ổn định (GOLD ít nhất mỗi năm; MoH 3–6 tháng)"}
+{"atom_id": "A-2131_2026-p001-162", "record_id": "F-copd-052", "decision": "no", "note": "khoảng cách đo chức năng hô hấp, khác khoảng cách chụp X-quang tim phổi"}
+{"atom_id": "A-2131_2026-p001-166", "record_id": "F-copd-026", "decision": "match", "note": "cùng cửa sổ thời gian nặng lên (≤ 14 ngày) trong định nghĩa đợt cấp BPTNMT (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-166", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticoid uống trong đợt cấp, khác cửa sổ thời gian trong định nghĩa đợt cấp"}
+{"atom_id": "A-2131_2026-p001-168", "record_id": "F-copd-026", "decision": "no", "note": "cửa sổ tối đa 14 ngày trong định nghĩa đợt cấp, khác thời gian xấu đi tối thiểu 2 ngày của Anthonisen"}
+{"atom_id": "A-2131_2026-p001-168", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticoid uống, khác thời gian xấu đi tối thiểu của tiêu chuẩn Anthonisen"}
+{"atom_id": "A-2131_2026-p001-169", "record_id": "F-copd-026", "decision": "no", "note": "cửa sổ tối đa 14 ngày trong định nghĩa đợt cấp, khác thời gian tăng tối thiểu 2 ngày của triệu chứng phụ"}
+{"atom_id": "A-2131_2026-p001-169", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticoid uống, khác thời gian tăng tối thiểu của triệu chứng phụ (Anthonisen)"}
+{"atom_id": "A-2131_2026-p001-170", "record_id": "F-copd-035", "decision": "match", "note": "cùng mốc VAS khó thở 5 của phân loại Rome; MoH ghi mức nhẹ (< 5), bản ghi ghi mức trung bình (≥ 5)"}
+{"atom_id": "A-2131_2026-p001-171", "record_id": "F-copd-031", "decision": "match", "note": "cùng mốc nhịp thở 24/phút của phân loại Rome; MoH ghi mức nhẹ (< 24), bản ghi mức trung bình (≥ 24)"}
+{"atom_id": "A-2131_2026-p001-171", "record_id": "F-copd-032", "decision": "no", "note": "tiêu chí nhịp tim ≥ 95 của phân loại Rome, khác tiêu chí nhịp thở"}
+{"atom_id": "A-2131_2026-p001-171", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 là chỉ định NIV (BTS/ICS), khác tiêu chí phân loại mức độ nặng Rome"}
+{"atom_id": "A-2131_2026-p001-171", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở > 24 của phân loại suy hô hấp khi nhập viện, khác phân loại mức độ nặng Rome"}
+{"atom_id": "A-2131_2026-p001-172", "record_id": "F-copd-032", "decision": "match", "note": "cùng mốc nhịp tim 95/phút của phân loại Rome; MoH ghi mức nhẹ (< 95), bản ghi mức trung bình (≥ 95)"}
+{"atom_id": "A-2131_2026-p001-172", "record_id": "F-copd-031", "decision": "no", "note": "tiêu chí nhịp thở của phân loại Rome, khác tiêu chí nhịp tim"}
+{"atom_id": "A-2131_2026-p001-172", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 là chỉ định NIV (BTS/ICS), khác tiêu chí nhịp tim của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-172", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở của phân loại suy hô hấp khi nhập viện, khác tiêu chí nhịp tim của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-173", "record_id": "F-copd-033", "decision": "match", "note": "cùng mốc SaO2 khí trời lúc nghỉ 92% của phân loại Rome; MoH ghi mức nhẹ (> 92), bản ghi mức trung bình (< 92)"}
+{"atom_id": "A-2131_2026-p001-173", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1 là mức tắc nghẽn theo FEV1, khác tiêu chí SaO2 của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-173", "record_id": "F-copd-091", "decision": "no", "note": "ngưỡng SaO2 chỉ định LTOT giai đoạn ổn định, khác tiêu chí SaO2 phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-173", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác tiêu chí SaO2 khí trời phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-033", "decision": "no", "note": "SaO2 khí trời tuyệt đối < 92%, khác mức thay đổi SaO2 so với giá trị đã biết"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1 là mức tắc nghẽn theo FEV1, khác mức thay đổi SaO2"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4 là mức tắc nghẽn theo FEV1, khác mức thay đổi SaO2"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác mức thay đổi SaO2 so với giá trị đã biết"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2 là mức tắc nghẽn theo FEV1, khác mức thay đổi SaO2"}
+{"atom_id": "A-2131_2026-p001-175", "record_id": "F-copd-034", "decision": "match", "note": "cùng mốc CRP 10 mg/L của phân loại Rome; MoH ghi mức nhẹ (< 10), bản ghi mức trung bình (≥ 10)"}
+{"atom_id": "A-2131_2026-p001-176", "record_id": "F-copd-035", "decision": "match", "note": "cùng mốc VAS khó thở 5 của phân loại Rome mức trung bình (MoH > 5, bản ghi ≥ 5)"}
+{"atom_id": "A-2131_2026-p001-177", "record_id": "F-copd-031", "decision": "match", "note": "cùng tiêu chí nhịp thở ≥ 24/phút của phân loại Rome mức trung bình"}
+{"atom_id": "A-2131_2026-p001-177", "record_id": "F-copd-032", "decision": "no", "note": "tiêu chí nhịp tim của phân loại Rome, khác tiêu chí nhịp thở"}
+{"atom_id": "A-2131_2026-p001-177", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 là chỉ định NIV (BTS/ICS), khác tiêu chí phân loại mức độ nặng Rome"}
+{"atom_id": "A-2131_2026-p001-177", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở > 24 của phân loại suy hô hấp khi nhập viện, khác phân loại mức độ nặng Rome"}
+{"atom_id": "A-2131_2026-p001-178", "record_id": "F-copd-032", "decision": "match", "note": "cùng tiêu chí nhịp tim ≥ 95/phút của phân loại Rome mức trung bình"}
+{"atom_id": "A-2131_2026-p001-178", "record_id": "F-copd-031", "decision": "no", "note": "tiêu chí nhịp thở của phân loại Rome, khác tiêu chí nhịp tim"}
+{"atom_id": "A-2131_2026-p001-178", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 là chỉ định NIV (BTS/ICS), khác tiêu chí nhịp tim của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-178", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở của phân loại suy hô hấp khi nhập viện, khác tiêu chí nhịp tim của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-179", "record_id": "F-copd-033", "decision": "match", "note": "cùng tiêu chí SaO2 khí trời lúc nghỉ < 92% của phân loại Rome mức trung bình"}
+{"atom_id": "A-2131_2026-p001-179", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2 là mức tắc nghẽn theo FEV1, khác tiêu chí SaO2 của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-179", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4 là mức tắc nghẽn theo FEV1, khác tiêu chí SaO2 của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-179", "record_id": "F-copd-091", "decision": "no", "note": "ngưỡng SaO2 chỉ định LTOT giai đoạn ổn định, khác tiêu chí SaO2 phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-179", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác tiêu chí SaO2 khí trời phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-180", "record_id": "F-copd-033", "decision": "no", "note": "SaO2 khí trời tuyệt đối < 92%, khác mức thay đổi SaO2 so với giá trị đã biết"}
+{"atom_id": "A-2131_2026-p001-180", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2 là mức tắc nghẽn theo FEV1, khác mức thay đổi SaO2"}
+{"atom_id": "A-2131_2026-p001-180", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác mức thay đổi SaO2 so với giá trị đã biết"}
+{"atom_id": "A-2131_2026-p001-181", "record_id": "F-copd-034", "decision": "match", "note": "cùng tiêu chí CRP ≥ 10 mg/L của phân loại Rome mức trung bình"}
+{"atom_id": "A-2131_2026-p001-182", "record_id": "F-copd-038", "decision": "no", "note": "PaCO2 > 45 kèm pH < 7,35 là tiêu chí mức nặng, khác tiêu chí PaO2 của mức trung bình"}
+{"atom_id": "A-2131_2026-p001-182", "record_id": "F-copd-036", "decision": "match", "note": "cùng tiêu chí PaO2 khí máu của Rome mức trung bình; bản ghi 70–80 (xếp ≤ 60 vào mức nặng), MoH ≤ 60"}
+{"atom_id": "A-2131_2026-p001-182", "record_id": "F-copd-083", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT giai đoạn ổn định (ATS), khác tiêu chí PaO2 phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-182", "record_id": "F-copd-090", "decision": "no", "note": "ngưỡng PaO2 chỉ định LTOT giai đoạn ổn định (VA/DoD), khác tiêu chí PaO2 phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-182", "record_id": "F-copd-092", "decision": "no", "note": "khoảng PaO2 chỉ định LTOT giai đoạn ổn định (VA/DoD), khác tiêu chí PaO2 phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-183", "record_id": "F-copd-038", "decision": "no", "note": "PaCO2 > 45 kèm toan là tiêu chí mức nặng; mẩu là mức trung bình (tăng CO2 chưa toan máu)"}
+{"atom_id": "A-2131_2026-p001-183", "record_id": "F-copd-036", "decision": "no", "note": "tiêu chí PaO2 của Rome mức trung bình, khác tiêu chí PaCO2"}
+{"atom_id": "A-2131_2026-p001-183", "record_id": "F-copd-081", "decision": "no", "note": "ngưỡng PaCO2 chỉ định NIV tại nhà giai đoạn ổn định, khác tiêu chí PaCO2 phân loại độ nặng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-183", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp khi nhập viện, khác tiêu chí PaCO2 của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-183", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp khi nhập viện, khác tiêu chí PaCO2 của phân loại Rome"}
+{"atom_id": "A-2131_2026-p001-184", "record_id": "F-copd-038", "decision": "match", "note": "cùng tiêu chí PaCO2 > 45 mmHg kèm toan (pH < 7,35) của Rome mức nặng (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-184", "record_id": "F-copd-036", "decision": "no", "note": "tiêu chí PaO2 của Rome mức trung bình, khác tiêu chí PaCO2/pH của mức nặng"}
+{"atom_id": "A-2131_2026-p001-184", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp đe dọa tính mạng, khác phân loại mức độ nặng Rome"}
+{"atom_id": "A-2131_2026-p001-184", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp không đe dọa tính mạng, khác phân loại mức độ nặng Rome"}
+{"atom_id": "A-2131_2026-p001-185", "record_id": "F-copd-026", "decision": "no", "note": "cửa sổ 14 ngày trong định nghĩa đợt cấp, khác khoảng thời gian nhiễm khuẩn hô hấp trên trước đó (5 ngày)"}
+{"atom_id": "A-2131_2026-p001-185", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticoid uống, khác khoảng thời gian nhiễm khuẩn hô hấp trên trước đó"}
+{"atom_id": "A-2131_2026-p001-186", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác mức tăng nhịp thở/nhịp tim so với ban đầu"}
+{"atom_id": "A-2131_2026-p001-186", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1 là mức tắc nghẽn theo FEV1, khác mức tăng nhịp thở/nhịp tim so với ban đầu"}
+{"atom_id": "A-2131_2026-p001-187", "record_id": "F-copd-015", "decision": "no", "note": "tuổi làm tăng nguy cơ viêm phổi khi dùng ICS, khác khoảng thời gian nhập viện vì đợt cấp trước đó"}
+{"atom_id": "A-2131_2026-p001-189", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác ngưỡng FEV1 là yếu tố nguy cơ kết cục xấu của đợt cấp"}
+{"atom_id": "A-2131_2026-p001-189", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4 (FEV1 < 30%) là mức phân loại tắc nghẽn, khác yếu tố nguy cơ kết cục xấu FEV1 < 50%"}
+{"atom_id": "A-2131_2026-p001-189", "record_id": "F-copd-013", "decision": "no", "note": "ngưỡng FEV1 để thêm roflumilast, khác yếu tố nguy cơ kết cục xấu của đợt cấp"}
+{"atom_id": "A-2131_2026-p001-189", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán tắc nghẽn, khác ngưỡng FEV1 % là yếu tố nguy cơ kết cục xấu"}
+{"atom_id": "A-2131_2026-p001-189", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3 (30% ≤ FEV1 < 50%) là mức phân loại tắc nghẽn, khác yếu tố nguy cơ kết cục xấu của đợt cấp"}
+{"atom_id": "A-2131_2026-p001-190", "record_id": "F-copd-015", "decision": "no", "note": "tuổi ≥ 55 làm tăng nguy cơ viêm phổi khi dùng ICS, khác tuổi là yếu tố nguy cơ kết cục xấu của đợt cấp"}
+{"atom_id": "A-2131_2026-p001-191", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác ngưỡng FEV1 là yếu tố nguy cơ nhiễm Pseudomonas"}
+{"atom_id": "A-2131_2026-p001-191", "record_id": "F-copd-013", "decision": "no", "note": "ngưỡng FEV1 để thêm roflumilast, khác yếu tố nguy cơ nhiễm Pseudomonas"}
+{"atom_id": "A-2131_2026-p001-193", "record_id": "F-copd-015", "decision": "no", "note": "tuổi làm tăng nguy cơ viêm phổi khi dùng ICS, khác khoảng thời gian dùng kháng sinh phổ rộng trước đó"}
+{"atom_id": "A-2131_2026-p034-007", "record_id": "F-copd-039", "decision": "match", "note": "cùng tiêu chí nhịp thở ≤ 24/phút của đợt cấp nhập viện không suy hô hấp (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-007", "record_id": "F-copd-031", "decision": "no", "note": "nhịp thở ≥ 24 của phân loại mức độ nặng Rome, khác phân loại mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-007", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở > 24 của mức đe dọa tính mạng; mẩu là mức không suy hô hấp (cặp đúng: F-copd-039)"}
+{"atom_id": "A-2131_2026-p034-007", "record_id": "F-copd-032", "decision": "no", "note": "nhịp tim của phân loại Rome, khác tiêu chí nhịp thở của mức độ suy hô hấp"}
+{"atom_id": "A-2131_2026-p034-007", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 là chỉ định NIV (BTS/ICS), khác tiêu chí mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-042", "decision": "no", "note": "FiO2 > 40% của mức đe dọa tính mạng; mẩu là mức không suy hô hấp (cặp đúng: F-copd-041)"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-041", "decision": "match", "note": "cùng tiêu chí FiO2 (Venturi 24–35%) cải thiện oxy máu ở mức không suy hô hấp (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác tiêu chí FiO2 cải thiện oxy hóa máu"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-010", "record_id": "F-copd-039", "decision": "no", "note": "nhịp thở ≤ 24 của mức không suy hô hấp, khác mức suy hô hấp không đe dọa tính mạng"}
+{"atom_id": "A-2131_2026-p034-010", "record_id": "F-copd-040", "decision": "partial", "note": "ghi chú bản ghi: GOLD 2026 dùng RR > 24 cho cả suy hô hấp và suy thông khí; bản ghi gắn mức đe dọa, MoH mức không đe dọa"}
+{"atom_id": "A-2131_2026-p034-010", "record_id": "F-copd-031", "decision": "no", "note": "nhịp thở ≥ 24 của phân loại Rome, khác phân loại mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-010", "record_id": "F-copd-032", "decision": "no", "note": "nhịp tim của phân loại Rome, khác tiêu chí nhịp thở của mức độ suy hô hấp"}
+{"atom_id": "A-2131_2026-p034-010", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 là chỉ định NIV (BTS/ICS), khác tiêu chí mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-042", "decision": "no", "note": "FiO2 > 40% của mức đe dọa tính mạng, khác mức không đe dọa tính mạng (35 < FiO2 ≤ 40%)"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-041", "decision": "no", "note": "Venturi FiO2 24–35% của mức không suy hô hấp, khác mức suy hô hấp không đe dọa tính mạng"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác tiêu chí FiO2 cải thiện giảm oxy máu"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-012", "record_id": "F-copd-043", "decision": "match", "note": "cùng tiêu chí PaCO2 50–60 mmHg của suy hô hấp không đe dọa tính mạng khi nhập viện (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-012", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 của mức đe dọa tính mạng, khác mức không đe dọa tính mạng (50–60)"}
+{"atom_id": "A-2131_2026-p034-012", "record_id": "F-copd-038", "decision": "no", "note": "PaCO2 > 45 kèm toan của Rome mức nặng, khác phân loại mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-012", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 ≥ 45 kèm pH ≤ 7,35 là chỉ định NIV, khác tiêu chí mức độ suy hô hấp"}
+{"atom_id": "A-2131_2026-p034-014", "record_id": "F-copd-039", "decision": "no", "note": "nhịp thở ≤ 24 của mức không suy hô hấp, khác mức đe dọa tính mạng"}
+{"atom_id": "A-2131_2026-p034-014", "record_id": "F-copd-040", "decision": "match", "note": "cùng tiêu chí nhịp thở của suy hô hấp đe dọa tính mạng khi nhập viện (GOLD 2026 > 24, MoH > 30)"}
+{"atom_id": "A-2131_2026-p034-014", "record_id": "F-copd-031", "decision": "no", "note": "nhịp thở ≥ 24 của phân loại Rome, khác phân loại mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-014", "record_id": "F-copd-032", "decision": "no", "note": "nhịp tim của phân loại Rome, khác tiêu chí nhịp thở của mức độ suy hô hấp"}
+{"atom_id": "A-2131_2026-p034-014", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 là chỉ định NIV (BTS/ICS), khác tiêu chí mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-015", "record_id": "F-copd-042", "decision": "match", "note": "cùng tiêu chí FiO2 > 40% của suy hô hấp đe dọa tính mạng khi nhập viện (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-015", "record_id": "F-copd-041", "decision": "no", "note": "Venturi FiO2 24–35% của mức không suy hô hấp, khác mức đe dọa tính mạng"}
+{"atom_id": "A-2131_2026-p034-015", "record_id": "F-copd-102", "decision": "no", "note": "mục tiêu SpO2 khi thở oxy (BTS), khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-015", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4 là mức tắc nghẽn theo FEV1, khác tiêu chí FiO2"}
+{"atom_id": "A-2131_2026-p034-016", "record_id": "F-copd-044", "decision": "match", "note": "cùng tiêu chí PaCO2 > 60 mmHg của suy hô hấp đe dọa tính mạng khi nhập viện (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-016", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 của mức không đe dọa tính mạng, khác mức đe dọa tính mạng (> 60)"}
+{"atom_id": "A-2131_2026-p034-016", "record_id": "F-copd-038", "decision": "no", "note": "PaCO2 > 45 kèm toan của Rome mức nặng, khác phân loại mức độ suy hô hấp khi nhập viện"}
+{"atom_id": "A-2131_2026-p034-017", "record_id": "F-copd-045", "decision": "match", "note": "cùng tiêu chí toan máu pH ≤ 7,25 của suy hô hấp đe dọa tính mạng khi nhập viện (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p034-017", "record_id": "F-copd-037", "decision": "no", "note": "pH < 7,35 của Rome mức nặng, khác tiêu chí pH ≤ 7,25 của mức suy hô hấp đe dọa tính mạng"}
+{"atom_id": "A-2131_2026-p034-017", "record_id": "F-copd-107", "decision": "no", "note": "pH < 7,25 gợi ý thở máy xâm nhập thay NIV (BTS/ICS), khác tiêu chí phân loại mức độ suy hô hấp"}
+{"atom_id": "A-2131_2026-p034-017", "record_id": "F-copd-104", "decision": "no", "note": "pH < 7,35 là chỉ định NIV (BTS/ICS), khác tiêu chí pH của mức đe dọa tính mạng"}
+{"atom_id": "A-2131_2026-p034-021", "record_id": "F-copd-072", "decision": "no", "note": "WHO PEN 2013: salbutamol khi cần ở BPTNMT ổn định (tối đa 4 lần/ngày), khác đợt cấp ngoại trú"}
+{"atom_id": "A-2131_2026-p034-021", "record_id": "F-copd-066", "decision": "no", "note": "WHO PEN 2020: salbutamol khi cần ở BPTNMT ổn định (tối đa 4 lần/ngày), khác đợt cấp ngoại trú"}
+{"atom_id": "A-2131_2026-p034-022", "record_id": "F-copd-070", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần lúc đầu trong đợt cấp (WHO PEN 2013: 4 nhát, tuyến ban đầu)"}
+{"atom_id": "A-2131_2026-p034-022", "record_id": "F-copd-064", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần lúc đầu trong đợt cấp (WHO PEN 2020: 4 nhát, tuyến ban đầu)"}
+{"atom_id": "A-2131_2026-p034-022", "record_id": "F-copd-071", "decision": "no", "note": "WHO PEN 2013: 2 nhát khi cần ở BPTNMT ổn định, khác liều trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-022", "record_id": "F-copd-065", "decision": "no", "note": "WHO PEN 2020: 2 nhát khi cần ở BPTNMT ổn định, khác liều trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-023", "record_id": "F-copd-029", "decision": "no", "note": "thời gian dùng kháng sinh cho đợt cấp, khác khoảng cách giữa các liều salbutamol"}
+{"atom_id": "A-2131_2026-p034-023", "record_id": "F-copd-069", "decision": "match", "note": "cùng khoảng cách các liều salbutamol MDI lúc đầu trong đợt cấp (WHO PEN 2013: mỗi 20 phút trong 1 giờ)"}
+{"atom_id": "A-2131_2026-p034-023", "record_id": "F-copd-063", "decision": "match", "note": "cùng khoảng cách các liều salbutamol MDI lúc đầu trong đợt cấp (WHO PEN 2020: mỗi 20 phút trong 1 giờ)"}
+{"atom_id": "A-2131_2026-p034-023", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticoid uống, khác khoảng cách giữa các liều salbutamol"}
+{"atom_id": "A-2131_2026-p034-024", "record_id": "F-copd-029", "decision": "no", "note": "thời gian dùng kháng sinh cho đợt cấp, khác khoảng cách giữa các liều salbutamol"}
+{"atom_id": "A-2131_2026-p034-024", "record_id": "F-copd-069", "decision": "no", "note": "bản ghi là khoảng cách trong giờ đầu (mỗi 20 phút); mẩu là khoảng cách sau 2–3 liều đầu"}
+{"atom_id": "A-2131_2026-p034-024", "record_id": "F-copd-063", "decision": "no", "note": "bản ghi là khoảng cách trong giờ đầu (mỗi 20 phút); mẩu là khoảng cách sau 2–3 liều đầu"}
+{"atom_id": "A-2131_2026-p034-024", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticoid uống, khác khoảng cách giữa các liều salbutamol"}
