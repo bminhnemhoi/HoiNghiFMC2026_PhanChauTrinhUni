@@ -1,0 +1,20 @@
+# Prompt trích mẩu của nghiên cứu chính (T3.1). Bộ trích bằng API trả phí của kế hoạch gốc đã được thay bằng agent AI
+# chạy theo giao thức viết sẵn (docs/DECISIONS.md 2026-09-26T20:40, chỉ laptop, không API trả phí). Tệp này ghi lại
+# prompt chuẩn đang dùng và mã băm của nó; mọi mẩu mang extraction.protocol_sha256 của giao thức.
+protocol:
+  file: configs/extraction_protocol.md          # prompt chuẩn (tiếng Việt): schema mẩu, quy tắc §1–§5
+  version: "1.1"                                # 27/9/2026, sau đợt trích thử 4 văn bản + kiểm toán độc lập
+  sha256: 8b2041f50e3e2d8aaeaae73fdc734300e09b0aa1fd352a784d0a6721edd589c1
+workflow:
+  file: scripts/workflows/main_atom_extraction.js   # lời gọi agent: extractP (trích theo phần trang), auditP, repairP
+  sha256: 31985dabe97551df755f112c7c959c6916d9c142e439d59af84da12f99fa0f98
+  render: node scripts/workflows/render_prompts.cjs # xuất prompt ra logs/wf/prompts/ (không commit) khi không dùng Workflow
+  resume: scripts/workflows/resume_args.py          # phần trang còn phải trích, từ các tệp _coverage.md
+agents:
+  extract: {type: atom-extractor, model: opus}      # D32: trích và sửa theo kiểm toán giữ một mô hình
+  audit: {type: integrity-auditor, model: sonnet}   # D32: kiểm toán độc lập bằng mô hình khác người trích
+  repair: {type: atom-extractor, model: opus}
+checks:                                             # mã kiểm, không tin agent
+  - "$PY -m vnsoc.extract.atoms_merge --only <phần>"  # schema + span nguyên văn đúng trang + giá trị đọc lại được
+  - "$PY -m vnsoc.extract.atomize refind"             # tỉ lệ tìm lại mẩu thí điểm (đích >= 90%)
+paid_api: none                                      # chi phí trích = 0 USD (sổ state/budget_ledger.csv không đổi)
