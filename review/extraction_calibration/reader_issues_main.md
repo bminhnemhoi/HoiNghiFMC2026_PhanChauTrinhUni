@@ -10,6 +10,8 @@
 | 1/10 | 5904/2019 tr.23, 31 | **ƯU TIÊN CAO** — liều/ngày chia N lần ('2000mg/ngày chia làm 2 lần') bị đọc thành 2000 mg mỗi liều | không tạo được mẩu; câu trả lời đúng dạng này bị chấm sai ở mọi văn bản |
 | 1/10 | TT51/2017 tr.10–20 | OCR mất chữ số ('Smg', '1- -Smg', 'Img/kg') | đã skipped; bước phân loại bản cũ có ocr_fix |
 | 2/10 | 1840/2025 mẩu 030–032 | 'N liều' (đếm liều, ví dụ '1 liều duy nhất') bị bộ đọc lấy thành số 1 không đơn vị | đáp án nguyên văn bị chấm nhãn 5 (kiểm toán 1840/2025) |
+| 2/10 | 162/2024 (kiểm toán S1) | đơn vị đếm chưa có: 'N mẫu' (mẫu bệnh phẩm/nuôi cấy), 'N thuốc', 'N loại (thuốc)', 'N liều' — parse_nums trả unit=None; mẩu cũ ghi 'times' thay thế (cấm, giao thức §5.6) | 35 mẩu gỡ về _skipped unit_gap, giữ atom_id và bản đầy đủ ở review/extraction_audit/162_2024_removed_atoms.jsonl; đề xuất đơn vị 'sample', 'drug', 'dose' rồi khôi phục |
+| 2/10 | 162/2024 tr.47, 49, 71 (kiểm toán fix 3) | bảng thuốc: mã một chữ H, R, Z trong 'với 04 loại thuốc: H, R, Z, Eto' không đọc (chuỗi < 3 thuốc neo); mã phác đồ '2HPMZ/2HPM' không đọc (P = rifapentine, M = moxifloxacin); 'Phác đồ C3 : 9-11 Bdq [6] Lfx Lzd Cfz (Z), hoặc - Phác đồ BPaL' bị gộp Bdq + Lzd vào BPaL | 2 mẩu gỡ (A-162_2024-p037-081, -097) + 1 mẩu không tạo được (tr.71) → _skipped drug_table_gap |
 | 2/10 | xét cặp nước ngoài (HIV F-hiv_pmtct-045, acute, cardio) | không quy đổi tháng ↔ ngày/tuần (tháng không cố định độ dài); 'mg' (mỗi liều) ↔ 'mg/ngày' chặn khi không biết số lần/ngày | cặp đối chiếu thật bị bộ lọc tương thích loại → mất xung đột; quyết định ở R1.2b: thêm quy đổi xấp xỉ (30,44 ngày/tháng) KÈM quy tắc coi bằng nhau khi lệch ≤ 5% để không tạo xung đột giả, hay giữ chặn |
 
 ## Trạng thái (1/10/2026)

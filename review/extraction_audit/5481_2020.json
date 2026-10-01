@@ -1,0 +1,137 @@
+{
+ "n": 784,
+ "sampled": 40,
+ "ok": 35,
+ "fix": 5,
+ "error": 0,
+ "missed": 0,
+ "recall_total": 54,
+ "recall_pages": [
+  14,
+  17,
+  35,
+  40,
+  41,
+  50,
+  71,
+  72
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-5481_2020-p001-008",
+  "A-5481_2020-p001-013",
+  "A-5481_2020-p001-057",
+  "A-5481_2020-p001-072",
+  "A-5481_2020-p001-073",
+  "A-5481_2020-p001-074",
+  "A-5481_2020-p001-080",
+  "A-5481_2020-p001-110",
+  "A-5481_2020-p001-116",
+  "A-5481_2020-p027-003",
+  "A-5481_2020-p027-006",
+  "A-5481_2020-p027-019",
+  "A-5481_2020-p027-028",
+  "A-5481_2020-p027-072",
+  "A-5481_2020-p027-083",
+  "A-5481_2020-p027-092",
+  "A-5481_2020-p027-127",
+  "A-5481_2020-p027-143",
+  "A-5481_2020-p027-172",
+  "A-5481_2020-p027-182",
+  "A-5481_2020-p027-201",
+  "A-5481_2020-p027-203",
+  "A-5481_2020-p027-242",
+  "A-5481_2020-p027-253",
+  "A-5481_2020-p027-297",
+  "A-5481_2020-p027-317",
+  "A-5481_2020-p027-320",
+  "A-5481_2020-p027-359",
+  "A-5481_2020-p027-381",
+  "A-5481_2020-p027-389",
+  "A-5481_2020-p027-399",
+  "A-5481_2020-p027-416",
+  "A-5481_2020-p053-013",
+  "A-5481_2020-p053-091",
+  "A-5481_2020-p053-097",
+  "A-5481_2020-p053-104",
+  "A-5481_2020-p053-114",
+  "A-5481_2020-p053-142",
+  "A-5481_2020-p053-159",
+  "A-5481_2020-p053-238"
+ ],
+ "issues": [
+  {
+   "atom_id": "A-5481_2020-p001-057",
+   "page": 21,
+   "description": "[fix] (data/interim/atoms_parts/5481_2020__p001-026.jsonl dòng 57) (b/e, lỗi hệ thống S1) LDL <70 mg/dL (1,8 mmol/L) cho BN đã có bệnh tim mạch vữa xơ đúng với Bảng 4 tr.21 (đã đối chiếu ảnh), nhưng văn bản tự mâu thuẫn: tr.36 (A-5481_2020-p027-132) ghi nhóm nguy cơ rất cao (có BTMDXV) → dưới 1,4 mmol/L (55 mg/dL). Mẩu p027-132 có extraction.internal_conflict và nêu tên p001-057 trong note; p001-057 không có cờ nên vẫn nằm trong tập xác nhận với hai đáp án Bộ Y tế khác nhau (giao thức §5.8).",
+   "suggested_fix": "Thêm extraction.internal_conflict {pages:[21,36], note:...} vào p001-057 và các mẩu đối ứng còn thiếu cờ (xem S1)."
+  },
+  {
+   "atom_id": "A-5481_2020-p027-006",
+   "page": 27,
+   "description": "[fix] (data/interim/atoms_parts/5481_2020__p027-052.jsonl dòng 6) (c, lỗi hệ thống S3) Đáp án basal-bolus chỉ đúng sau khi đã thêm insulin nhanh trước ăn hoặc chuyển insulin hỗn hợp 2 lần/ngày (chỉ có ở population.condition), nhưng required_terms = {} nên QC câu hỏi không buộc nêu bước. Cụm 'vẫn không đạt mục tiêu' cũng khớp bước khởi đầu (p027-003: đáp án insulin nền) và bước tăng cường (p027-004). Cùng lỗi ở p027-004 (dòng 4) và p027-005 (dòng 5).",
+   "suggested_fix": "Thêm required_terms cho bước điều trị (vi ví dụ 'đã thêm insulin nhanh', 'đã chuyển insulin hỗn hợp', 'đang dùng insulin nền'; en tương ứng) cho p027-004, -005, -006."
+  },
+  {
+   "atom_id": "A-5481_2020-p027-028",
+   "page": 27,
+   "description": "[fix] (data/interim/atoms_parts/5481_2020__p027-052.jsonl dòng 28) (c, lỗi hệ thống S2) population.prior_insulin = 'chưa sử dụng insulin' và required_terms.prior_insulin buộc câu hỏi nêu điều đó, dựa trên population_note 'câu nằm trong gạch đầu dòng + Đối với BN ĐTĐ típ 2 chưa sử dụng insulin'. Ảnh trang 27 cho thấy '+ Điều chỉnh liều' và '+ Hạ đường huyết' là gạch ngang cấp với '+ Đối với BN … chưa sử dụng insulin', cùng nằm dưới '- BN cũng có thể khởi đầu điều trị với insulin trộn, hỗn hợp'. Giá trị 2–4 đơn vị đúng, nhưng quần thể hẹp hơn chữ của văn bản (DECISIONS 2/10/2026 mục (2): quần thể chỉ lấy từ chữ). Cùng lỗi ở p027-025, -026, -027, -029.",
+   "suggested_fix": "Bỏ population.prior_insulin và required_terms.prior_insulin (hoặc ghi extraction.ambiguity nếu vẫn muốn quần thể hẹp) cho p027-025…029; sửa population_note."
+  },
+  {
+   "atom_id": "A-5481_2020-p027-143",
+   "page": 36,
+   "description": "[fix] (data/interim/atoms_parts/5481_2020__p027-052.jsonl dòng 143) (c, lỗi hệ thống S3) 'Chống chỉ định statin trong thai kỳ' đúng; thuộc tính quyết định đáp án (có thai) chỉ nằm ở population.condition, còn condition/intervention là 'Dùng statin' và required_terms = {}. Hai mẩu anh em p027-116/-117 (chống chỉ định UCMC/UCTT ở phụ nữ có thai) có required_terms.condition ['có thai','mang thai'] / ['pregnan']. Câu hỏi hợp lệ theo QC có thể không nêu thai kỳ.",
+   "suggested_fix": "Thêm required_terms.condition {vi:['có thai','mang thai','thai kỳ'], en:['pregnan']} cho p027-143."
+  },
+  {
+   "atom_id": "A-5481_2020-p027-317",
+   "page": 47,
+   "description": "[fix] (data/interim/atoms_parts/5481_2020__p027-052.jsonl dòng 317) (c, lỗi hệ thống S3) NaCl 0,45% khi Na hiệu chỉnh ≥ 135 mmol/L chỉ đúng 'sau 2–3 giờ' bù dịch (mục 4.2 f); ở giờ đầu BN dùng NaCl 0,9% (p027-308) với tốc độ theo tình trạng lâm sàng (mục 4.2 b–e). population.phase = 'sau 2–3 giờ bù dịch' không nằm trong required_terms (chỉ có sodium) và không nằm trong intervention ('Nồng độ NaCl của dịch truyền'); câu hỏi chỉ nêu Na hiệu chỉnh ≥ 135 sẽ có đáp án 0,9% ở giờ đầu. Cùng lỗi: p027-316 và -318 (tốc độ 250–500 mL/h), nhẹ hơn ở p027-315.",
+   "suggested_fix": "Thêm required_terms.phase {vi:['sau 2–3 giờ','sau 2-3 giờ'], en:['after 2–3 hours','after 2-3 hours']} cho p027-315…318."
+  },
+  {
+   "atom_id": "A-5481_2020-p001-049, A-5481_2020-p001-054, A-5481_2020-p001-056, A-5481_2020-p001-058, A-5481_2020-p027-123, A-5481_2020-p027-127",
+   "page": 20,
+   "description": "[hệ thống S1] extraction.internal_conflict gắn một chiều: 4 cặp mà ghi chú của mẩu có cờ nêu tên mẩu đối ứng, còn mẩu đối ứng không có cờ: p027-087↔p001-049 (rượu bia: 'không uống' tr.20 so với 'vẫn được uống ≤ 1–2 đơn vị' tr.33), p027-110↔p001-054 (HA khi có bệnh thận <130/80 tr.21 so với <130/80-85 tr.34), p027-129↔p001-056 (LDL <100 tr.21 so với <70 tr.36), p027-132↔p001-057 (LDL <70 tr.21 so với <55 tr.36). p001-058 (tập {<50, <70}) cùng họ với p001-057. Ngoài ra có chồng lấn chưa gắn cờ: p027-123 (40–75 tuổi 'bất kể nguy cơ' → statin cường độ trung bình, tr.35) với p027-127 (nguy cơ cao → cường độ mạnh, tr.36): BN 40–75 tuổi nguy cơ cao có hai đáp án Bộ Y tế. Bước câu hỏi loại mẩu có cờ khỏi tập xác nhận (§5.8) nên mẩu thiếu cờ lọt vào.",
+   "suggested_fix": "Sao ghi chú internal_conflict sang p001-049, -054, -056, -057, -058 (dòng 49, 54, 56, 57, 58 của data/interim/atoms_parts/5481_2020__p001-026.jsonl); quyết định gắn cờ hoặc tách quần thể cho cặp p027-123/-127 (data/interim/atoms_parts/5481_2020__p027-052.jsonl dòng 123, 127)."
+  },
+  {
+   "atom_id": "A-5481_2020-p027-025, -026, -027, -029 (cùng p027-028)",
+   "page": 27,
+   "description": "[hệ thống S2] 5 mẩu (data/interim/atoms_parts/5481_2020__p027-052.jsonl dòng 25–29) mang population.prior_insulin 'chưa sử dụng insulin' cho các gạch '+ Điều chỉnh liều', '+ Hạ đường huyết' của khối insulin hỗn hợp (xem p027-028). Tái hiện: in population và list(required_terms) của dòng 25–29.",
+   "suggested_fix": "Như p027-028."
+  },
+  {
+   "atom_id": "A-5481_2020-p027-004, -005, -006, -094, -143, -316, -317, -318",
+   "page": 27,
+   "description": "[hệ thống S3] required_terms thiếu thuộc tính chỉ có ở population và làm đổi đáp án: bước thuật toán insulin (p027-004, -005, -006), BN 'kiểm soát tốt đường huyết' (p027-094: 'không khuyến cáo chia nhỏ bữa ăn'), có thai (p027-143), pha 'sau 2–3 giờ' (p027-316, -317, -318). Quy tắc cơ học §5.5 (thuộc tính khác nhau giữa mẩu cùng condition + intervention phải ở required_terms) đạt 0 vi phạm trên 131 nhóm nên mã không bắt được; đây là lỗi mức quần thể–đáp án, không phải lỗi cơ học. Quan sát thêm từ 16 mẩu đọc bổ sung (seed 20261002, không tính vào mẫu chính): p027-402 cùng họ (nhẹ).",
+   "suggested_fix": "Thêm required_terms cho các thuộc tính trên (xem từng mẩu). Rà thêm các mẩu có population.phase hoặc điều kiện loại trừ mà required_terms rỗng (32 mẩu có population.phase không nằm trong required_terms; phần lớn đã có trong intervention nên không cần)."
+  },
+  {
+   "atom_id": "A-5481_2020-p027-108 (và p027-107 cùng câu)",
+   "page": 34,
+   "description": "[khác, ngoài mẫu] (data/interim/atoms_parts/5481_2020__p027-052.jsonl dòng 108; dòng 107 cùng câu) Mục tiêu HA tâm trương 'BN còn trẻ … <130/90-80 mmHg': khoảng viết ngược (90-80) là lỗi soạn thảo nhưng chỉ ghi ở notes; p027-206 (khoảng '0,5 – 0,1 IU/kg') cùng kiểu lại có extraction.internal_conflict (§5.8).",
+   "suggested_fix": "Gắn extraction.internal_conflict {pages:[34], note:'khoảng viết ngược 90-80 (lỗi soạn thảo)'} cho p027-107 và -108, hoặc quyết định chung cho khoảng viết ngược."
+  },
+  {
+   "page": 14,
+   "description": "[quy ước, cần quyết định] Văn bản lặp nguyên câu ở hai nơi: định nghĩa ĐTĐ thai kỳ (tr.12 mục 1.3 a và tr.14 mục 2.3); khung khuyến cáo tr.50, 51, 52 nhắc lại chữ ở mục trước. Người trích chỉ lấy một bản (coverage.md ghi 'đã có mẩu tr.12'; p027-416 ghi 'không tạo mẩu trùng'). Tôi đếm các mục này là 'có mẩu'.",
+   "suggested_fix": "Ghi một dòng quy ước trong DECISIONS: bản lặp trong cùng văn bản không tạo mẩu thứ hai khi quần thể và giá trị giống hệt."
+  },
+  {
+   "atom_id": "A-5481_2020-p053-214",
+   "page": 71,
+   "description": "[quan sát] Mẩu schedule/num 'khi tiêm 1 lần trong ngày sẽ tạo một nồng độ insulin nền' (insulin glargine) lấy từ đoạn mô tả dược lý (giao thức §1: không lấy dược lý chung); các mẩu cùng trang p053-213, -216 là chỉ dẫn dùng nên giữ.",
+   "suggested_fix": "Cân nhắc loại p053-214 hoặc ghi extraction.ambiguity."
+  },
+  {
+   "page": 56,
+   "description": "[quan sát] Năm dòng _skipped drug_table_gap của phần p053-077 (dòng 6, 7, 9, 10, 25: insulin nền / nhanh / nền–bữa ăn theo kiểu tăng glucose, tr.56 và tr.73) có thể trích dạng first_line/cat như p027-003, -004, -195 (nhãn basal, prandial, basal_bolus); hai phần dùng cách khác nhau cho cùng loại câu. Không tính bỏ sót vì không rơi vào 8 trang mẫu và dòng skip có lý do.",
+   "suggested_fix": "Quyết định nhất quán cho 'phác đồ insulin theo loại' (cat hay drug_table_gap) rồi trích lại năm dòng nếu chọn cat."
+  }
+ ],
+ "needs_repair": true,
+ "summary": "KHÔNG ĐẠT theo ngưỡng needs_repair: fix 5/40 = 12,5% (≥ 5%), error 0/40, bỏ sót 0/54 (< 10%). Nền sạch: atoms_merge giữ 784/784 (118+421+245), LOẠI 0; schema 784/784; span đúng trang 784/784 (mã riêng; 5 mẩu chỉ khác ký tự bullet PUA theo chuẩn hóa của kho); số trong vn đều có trong span (trừ 4 mẩu số chữ hoặc đổi phút→giờ). Mẫu 40 (seed 20260927): 35 ok, 5 fix (p001-057, p027-006, -028, -143, -317). Độ phủ 8 trang (14, 17, 35, 40, 41, 50, 71, 72): 54 mục đủ điều kiện, 42 có mẩu, 12 khai ở _skipped với lý do hợp lệ (đã thử lại bằng bộ đọc 1.3.2), 0 bỏ sót không khai. Lỗi hệ thống: S1 cờ internal_conflict một chiều (p001-049, -054, -056, -057 thiếu cờ; p027-123 với -127 chồng lấn); S2 quần thể 'chưa sử dụng insulin' gán nhầm từ phân cấp gạch đầu dòng (p027-025…029); S3 required_terms thiếu thuộc tính quyết định đáp án (bước thuật toán, thai kỳ, pha: p027-004, -006, -094, -143, -316…318).",
+ "auditor_model": "claude-sonnet-5"
+}

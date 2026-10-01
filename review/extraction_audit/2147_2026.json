@@ -1,0 +1,246 @@
+{
+ "n": 1016,
+ "sampled": 40,
+ "ok": 37,
+ "fix": 3,
+ "error": 0,
+ "missed": 4,
+ "recall_total": 126,
+ "recall_pages": [
+  20,
+  26,
+  41,
+  51,
+  72,
+  83,
+  84,
+  89
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-2147_2026-p001-008",
+  "A-2147_2026-p001-013",
+  "A-2147_2026-p001-073",
+  "A-2147_2026-p001-074",
+  "A-2147_2026-p001-080",
+  "A-2147_2026-p032-010",
+  "A-2147_2026-p032-024",
+  "A-2147_2026-p032-037",
+  "A-2147_2026-p032-046",
+  "A-2147_2026-p032-090",
+  "A-2147_2026-p032-101",
+  "A-2147_2026-p032-145",
+  "A-2147_2026-p032-161",
+  "A-2147_2026-p032-200",
+  "A-2147_2026-p032-219",
+  "A-2147_2026-p032-221",
+  "A-2147_2026-p032-260",
+  "A-2147_2026-p032-271",
+  "A-2147_2026-p032-315",
+  "A-2147_2026-p032-377",
+  "A-2147_2026-p032-399",
+  "A-2147_2026-p032-407",
+  "A-2147_2026-p032-417",
+  "A-2147_2026-p032-434",
+  "A-2147_2026-p032-452",
+  "A-2147_2026-p063-021",
+  "A-2147_2026-p063-034",
+  "A-2147_2026-p063-044",
+  "A-2147_2026-p063-072",
+  "A-2147_2026-p063-089",
+  "A-2147_2026-p063-168",
+  "A-2147_2026-p063-197",
+  "A-2147_2026-p063-239",
+  "A-2147_2026-p063-288",
+  "A-2147_2026-p063-302",
+  "A-2147_2026-p063-314",
+  "A-2147_2026-p063-319",
+  "A-2147_2026-p063-343",
+  "A-2147_2026-p063-374",
+  "A-2147_2026-p063-380"
+ ],
+ "issues": [
+  {
+   "id": "I1",
+   "loai": "fix (hệ thống, 14 mẩu; 2 trong mẫu)",
+   "atom_id": [
+    "A-2147_2026-p001-024",
+    "A-2147_2026-p001-025",
+    "A-2147_2026-p001-026",
+    "A-2147_2026-p032-218",
+    "A-2147_2026-p032-219",
+    "A-2147_2026-p032-220",
+    "A-2147_2026-p032-221",
+    "A-2147_2026-p032-222",
+    "A-2147_2026-p032-223",
+    "A-2147_2026-p032-224",
+    "A-2147_2026-p032-225",
+    "A-2147_2026-p032-226",
+    "A-2147_2026-p032-227",
+    "A-2147_2026-p032-228"
+   ],
+   "trang": [
+    22,
+    23,
+    49
+   ],
+   "mo_ta": "condition kết thúc bằng tên bảng: '(Bảng 2.1)' ở p001-024..026 (2147_2026__p001-031.jsonl dòng 24-26; cùng 3 mẩu này có intervention 'Kỹ thuật xét nghiệm vi sinh chỉ định theo Bảng 2.1') và '(Bảng 5.1)' ở p032-218..228 (2147_2026__p032-062.jsonl dòng 218-228). Câu hỏi dựng từ condition/intervention mang theo tham chiếu treo và gợi ý nguồn (skill question-generation: không từ gợi ý nguồn; cùng loại lỗi kiểm toán 2131 mục 4.1 nhưng ở condition/intervention). Trong mẫu: p032-219 (#15), p032-221 (#16).",
+   "sua_de_xuat": "Bỏ '(Bảng …)' khỏi condition và 'theo Bảng 2.1' khỏi intervention (tên bảng đã có ở section). Sửa bằng script, không cần trích lại.",
+   "tai_hien": "Duyệt condition, intervention, population, disease của 3 file mẩu bằng biểu thức chính quy tìm 'Bảng' hoặc 'Hình' kèm số, 'lưu đồ', 'Biểu đồ' (không phân biệt hoa thường): đúng 14 mẩu (condition 14, intervention 3, population 0, disease 0)."
+  },
+  {
+   "id": "I2",
+   "loai": "fix (trong mẫu, #14)",
+   "atom_id": [
+    "A-2147_2026-p032-200"
+   ],
+   "trang": [
+    48
+   ],
+   "mo_ta": "2147_2026__p032-062.jsonl dòng 200: vn[0].text = 'CRP thay thế PCT' khớp đồng thời mẫu của nhãn 'crp' và nhãn 'pct' trong cat_options; chính đáp án của mẩu bị đọc thành hai nhãn, nên câu trả lời đúng 'CRP thay thế PCT' (câu hỏi đã nêu PCT) sẽ bị chấm nhiều nhãn. Chỉ 1/180 mẩu cat có lỗi này.",
+   "sua_de_xuat": "Bỏ nhãn 'pct' (không phải ứng viên đáp án) hoặc cho mẫu 'pct' bỏ qua cụm 'thay (thế) pct'; hoặc rút vn.text về 'CRP'.",
+   "tai_hien": "from vnsoc.grade import parse_cat; parse_cat('CRP thay thế PCT', atom) cho Cat(labels={'crp','pct'}); parse_cat('CRP', atom) cho {'crp'}."
+  },
+  {
+   "id": "I3",
+   "loai": "fix (ngoài mẫu)",
+   "atom_id": [
+    "A-2147_2026-p001-083"
+   ],
+   "trang": [
+    30
+   ],
+   "mo_ta": "2147_2026__p001-031.jsonl dòng 83: span 'BUN ≥30 mg/dl (11 mmol/L) + 20' nhưng vn chỉ có 30 mg/dL; mẩu anh em p001-086 (đường máu, cùng bảng PSI) ghi cả hai đơn vị. Câu trả lời 'BUN ≥ 11 mmol/L' (cách viết của chính Bộ Y tế) không đọc được dưới mẩu này (parse_values trả rỗng vì đơn vị mẩu là mg/dL, không có context.analyte).",
+   "sua_de_xuat": "Thêm item {lo:11, hi:11, unit:'mmol/L', cmp:'>='} như p001-086 (và context.analyte nếu bộ đổi đơn vị hỗ trợ BUN/ure), hoặc tách mẩu mmol/L.",
+   "tai_hien": "parse_values('BUN ≥ 11 mmol/L', dict(atom, tolerance=0.0), 'vi') trả [], còn 'BUN ≥ 30 mg/dL' trả Num(30 mg/dL)."
+  },
+  {
+   "id": "I4",
+   "loai": "recall (chính sách; 14 dòng _skipped đọc được dưới grader 1.3.2)",
+   "trang": [
+    19,
+    20,
+    21,
+    25,
+    26,
+    29,
+    30,
+    31,
+    55,
+    73
+   ],
+   "mo_ta": "Các dòng bỏ qua với lý do unit_gap nhưng bộ đọc hiện hành đọc được số khi mẩu mang nhãn đơn vị giả định (cách 2131 đã dùng index/times/pH): 2147_2026__p001-031_skipped.jsonl dòng 4, 5, 6, 9, 14, 15, 16, 21, 22, 25, 26, 27; 2147_2026__p032-062_skipped.jsonl dòng 44; 2147_2026__p063-093_skipped.jsonl dòng 21. Gồm bạch cầu > 10 và < 4,4 Giga/lít (10^9/L), pH < 7,35, PaO2/FiO2 ≤ 250, '2 vị trí/2 chai', '2 mẫu huyết thanh', tế bào/vi trường, ngày thứ 3 và 5-7 (PCT), điểm CURB-65 và '1-2 yếu tố', '≥ 3 tiêu chuẩn phụ', PaO2 < 8 kPa (60 mmHg), 'x 3 liều'. Bốn mục nằm trên 8 trang độ phủ (tr.20 ×2, tr.26 ×2) và được tính vào missed.",
+   "sua_de_xuat": "Thống nhất chính sách đơn vị giả định với 2131, rồi trích bổ sung 14 dòng (unit 10^9/L, pH, mmHg, kPa, day, index hoặc times) và sửa lý do bỏ qua.",
+   "tai_hien": "parse_values(text, {'value_kind':'num','unit':U,'context':{},'tolerance':0.0,'slot_type':'threshold'}, 'vi', syn, combos) với U='10^9/L' cho '(> 10 Giga/lít)' trả [('assumed', Num(10,10,'10^9/L',cmp='>'))] và matches() = True; tương tự U='pH' cho 'pH < 7,35', U='index' cho '≥ 3 tiêu chuẩn phụ', U='kPa' cho 'PaO2 <8 kPa (60mmHg)' (trạng thái ok)."
+  },
+  {
+   "id": "I5",
+   "loai": "recall (chính sách; 18 dòng span_across_pages)",
+   "trang": [
+    23,
+    24,
+    27,
+    41,
+    47,
+    72,
+    76,
+    77,
+    86,
+    87,
+    88,
+    89
+   ],
+   "mo_ta": "18 khuyến cáo bỏ qua vì câu dẫn hoặc nhãn quần thể nằm ở trang kia: Bảng 2.1 kháng nguyên niệu (tr.23, cột chỉ định ở tr.22) và hàng C. pneumoniae (tr.24, tên tác nhân ở tr.23); 4 chỉ định chụp CT ngực (tr.27, câu dẫn ở tr.26); ceftarolin (tr.41, tên thuốc ở tr.40); chỉ định nhập viện nhóm ngoại trú > 65 tuổi (tr.47); 3 ô amikacin (tr.72, nhãn Clcr ở tr.71); câu 'thay clarithromycin bằng azithromycin' của STT 3 và 5 (tr.76, 77); mục 2 'giám sát chặt chẽ' của STT 25-28 (tr.86-88); STT 30 linezolid với thuốc chống Parkinson (tr.89). Lý do hợp lệ theo §5.6, nhưng người trích đã dùng extraction.context_outside_span cho 25 mẩu cùng trang, nên cùng cơ chế (khóa page) có thể mang câu dẫn ở trang kia.",
+   "sua_de_xuat": "Quyết định có cho phép span ở một trang kèm context_outside_span ở trang kia hay không; nếu có thì trích bổ sung 18 dòng.",
+   "tai_hien": "Đếm reason == 'span_across_pages' trong 3 file _skipped: 18 dòng (p001-031: 10, 13, 17-20; p032-062: 8, 24; p063-093: 6-8, 25-29, 31, 32)."
+  },
+  {
+   "id": "I6",
+   "loai": "recall (khoảng trống bộ đọc còn lại, hợp lệ; đề nghị thêm khóa lớp)",
+   "trang": [
+    39,
+    47,
+    48,
+    49,
+    71,
+    72,
+    73,
+    88
+   ],
+   "mo_ta": "14 dòng drug_table_gap (13 ở tr.39-49) vì drugs chưa có khóa lớp macrolid, fluoroquinolon, aminoglycosid, beta-lactam (parse_drugs('kết hợp với kháng sinh macrolid hoặc fluoroquinolon') cho tập rỗng), thiếu oxycodone, buprenorphine, amoxicillin/sulbactam; 21 dòng 'other' do 'mg/kg mỗi 24h' bị gộp thành mg/kg/day và 'mg/12h' bị bỏ '/12h'; còn 'chia 2-3 lần', 'MIC ≥ 16 µg/mL', 'một tuần', MIU↔g. Tôi thử lại với grader 1.3.2: vẫn không đọc được nên bỏ qua là hợp lệ. Hậu quả: phác đồ kinh nghiệm nội trú và ICU ở chương 5 ('β-lactam + macrolid/fluoroquinolon') chỉ còn phần nêu tên thuốc ở Bảng 5.1.",
+   "sua_de_xuat": "Người điều phối thêm khóa lớp (hoặc chấp nhận quy ước cat cho lớp thuốc, §5.2) rồi cho trích lại 13 dòng tr.39-49.",
+   "tai_hien": "from vnsoc import normalize_vi as nv; nv.parse_drugs('kết hợp với kháng sinh macrolid hoặc fluoroquinolon', syn, combos) cho Drugs(names=frozenset())."
+  },
+  {
+   "id": "I7",
+   "loai": "chính sách nguồn nước ngoài (quan sát, không tính fix)",
+   "atom_id": [
+    "A-2147_2026-p001-068",
+    "A-2147_2026-p001-069",
+    "A-2147_2026-p001-070",
+    "A-2147_2026-p001-071",
+    "A-2147_2026-p001-072",
+    "A-2147_2026-p001-093",
+    "A-2147_2026-p001-094",
+    "A-2147_2026-p001-095",
+    "A-2147_2026-p001-096",
+    "A-2147_2026-p001-097",
+    "A-2147_2026-p001-098",
+    "A-2147_2026-p001-099"
+   ],
+   "trang": [
+    28,
+    30,
+    31
+   ],
+   "mo_ta": "12 mẩu lấy từ công cụ nước ngoài được Bộ Y tế chép vào văn bản (CURB-65 'của BTS' tr.28; tiêu chuẩn ICU 'của ATS' tr.30-31) và xử lý như nội dung Bộ Y tế; 7 trong đó (p001-093..099) mang chữ 'ATS' ngay trong condition/intervention/population, nên câu hỏi sẽ nêu tên hệ thống nước ngoài. Khi ghép đối chiếu các mẩu này trùng giá trị nước ngoài do cấu trúc. Giao thức §5.4 chưa nói rõ trường hợp này (cùng vấn đề kiểm toán 2131 mục 4.3).",
+   "sua_de_xuat": "Ghi quyết định vào docs/DECISIONS.md: giữ và gắn cờ 'chép nguyên từ nguồn nước ngoài' (không tính bằng chứng xung đột độc lập), hoặc bỏ tên ATS khỏi condition/intervention.",
+   "tai_hien": "Duyệt condition, intervention, population của 1.016 mẩu bằng biểu thức chính quy tìm nguyên từ ATS, BTS, IDSA, FDA, WHO, ERS, SPILF, CDC: 7 mẩu p001-093..099."
+  },
+  {
+   "id": "I8",
+   "loai": "nhẹ (slot và value_kind)",
+   "atom_id": [
+    "A-2147_2026-p001-012",
+    "A-2147_2026-p001-013",
+    "A-2147_2026-p032-007"
+   ],
+   "trang": [
+    19,
+    20,
+    34
+   ],
+   "mo_ta": "slot_type 'procedure' với value_kind 'num' (thể tích máu cấy 8-10 ml; thể tích đờm 1-2 ml; lớp cắt CLVT 1 mm). Hợp lệ theo schema nhưng giao thức §5.2 chỉ nêu procedure cho cat và kỹ thuật; tham số số của kỹ thuật nên là 'threshold'. Không ảnh hưởng chấm (src/vnsoc không phân nhánh theo procedure).",
+   "sua_de_xuat": "Đổi slot_type sang threshold hoặc ghi rõ trong giao thức rằng tham số số của kỹ thuật dùng procedure.",
+   "tai_hien": "Lọc slot_type == 'procedure' và value_kind == 'num': đúng 3 mẩu."
+  },
+  {
+   "id": "I9",
+   "loai": "nhẹ (ghi chú)",
+   "atom_id": [
+    "A-2147_2026-p032-175",
+    "A-2147_2026-p032-101"
+   ],
+   "trang": [
+    47,
+    44
+   ],
+   "mo_ta": "p032-175 dùng extraction.dr8_sources cho span cùng văn bản, cùng trang (ampicillin ở câu liền trước); DR8 dành cho văn bản Bộ Y tế khác, công cụ vẫn chấp nhận. p032-101: nhãn population.formulation 'không phải dạng giải phóng kéo dài' là suy luận (ngoặc '(dạng giải phóng kéo dài)' gắn với vế '500 mg mỗi 24 giờ'), hợp lý nhưng không ghi extraction.ambiguity (§5.7); giá trị 500 mg đúng với mọi cách hiểu.",
+   "sua_de_xuat": "p032-175: ghi chú rõ hoặc tách ampicillin ra mẩu riêng. p032-101: thêm extraction.ambiguity.",
+   "tai_hien": "Đọc tr.47 và ảnh tr.44 cùng hai mẩu."
+  },
+  {
+   "id": "I10",
+   "loai": "bỏ sót hạng viền (không tính missed)",
+   "trang": [
+    20
+   ],
+   "mo_ta": "Tr.20: 'Bệnh phẩm đờm có thể chỉ định nhuộm Gram và nuôi cấy' và 'Legionella spp., B. anthracis, B. pseudomallei, M. pneumoniae, C. pneumoniae, C. psittaci cho dù số lượng bao nhiêu cũng là căn nguyên gây bệnh' không có mẩu và không có dòng bỏ qua (lời khuyên mềm hoặc quy tắc diễn giải).",
+   "sua_de_xuat": "Người điều phối quyết định chính sách cho câu cat dạng 'có thể' và quy tắc diễn giải.",
+   "tai_hien": "So tr.20 với 4 mẩu p001-013..016."
+  }
+ ],
+ "needs_repair": true,
+ "summary": "Kiểm toán độc lập 2147/2026 (VPMPCĐ, 1.016 mẩu; atoms_merge LOẠI 0 ở cả 3 phần; schema và verify_span sạch). Mẫu 40 (seed 20260927): ok 37, fix 3, error 0; 40/40 span đúng trang, giá trị và đơn vị đúng; 1.016/1.016 span có trên đúng trang; 325/340 mẩu Phụ lục 1 khớp ô bảng PDF (15 mẩu ô gộp xem tay, 0 lệch). Độ phủ 8 trang (20, 26, 41, 51, 72, 83, 84, 89): danh sách 126 mục hạng A: có trên trang 105, phủ nơi khác có ghi 2, bỏ qua hợp lệ 15, bỏ qua nhưng nay đọc được 4 (tính là sót), sót không dấu vết 0; missed 4/126 = 3,2%. needs_repair = true vì fix 3/40 = 7,5% > 5%; lỗi thuộc siêu dữ liệu, sửa cơ học: (1) 14 mẩu có tên bảng trong condition/intervention (p001-024..026, p032-218..228); (2) p032-200 nhãn cat crp/pct trùng; (3) p001-083 thiếu 11 mmol/L; (4) 14 dòng _skipped đọc được dưới grader 1.3.2 khi gán đơn vị giả định.",
+ "auditor_model": "claude-sonnet-5"
+}

@@ -1,0 +1,128 @@
+{
+ "n": 330,
+ "sampled": 40,
+ "ok": 40,
+ "fix": 0,
+ "error": 0,
+ "missed": 1,
+ "recall_total": 45,
+ "recall_pages": [
+  10,
+  11,
+  15,
+  18,
+  23
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-2855_2024-004",
+  "A-2855_2024-007",
+  "A-2855_2024-019",
+  "A-2855_2024-020",
+  "A-2855_2024-029",
+  "A-2855_2024-036",
+  "A-2855_2024-037",
+  "A-2855_2024-040",
+  "A-2855_2024-055",
+  "A-2855_2024-058",
+  "A-2855_2024-061",
+  "A-2855_2024-062",
+  "A-2855_2024-066",
+  "A-2855_2024-069",
+  "A-2855_2024-073",
+  "A-2855_2024-095",
+  "A-2855_2024-101",
+  "A-2855_2024-105",
+  "A-2855_2024-123",
+  "A-2855_2024-131",
+  "A-2855_2024-145",
+  "A-2855_2024-150",
+  "A-2855_2024-160",
+  "A-2855_2024-161",
+  "A-2855_2024-180",
+  "A-2855_2024-186",
+  "A-2855_2024-208",
+  "A-2855_2024-218",
+  "A-2855_2024-219",
+  "A-2855_2024-239",
+  "A-2855_2024-250",
+  "A-2855_2024-254",
+  "A-2855_2024-259",
+  "A-2855_2024-267",
+  "A-2855_2024-276",
+  "A-2855_2024-314",
+  "A-2855_2024-315",
+  "A-2855_2024-318",
+  "A-2855_2024-322",
+  "A-2855_2024-327"
+ ],
+ "issues": [
+  {
+   "code": "I1",
+   "atom_id": "(không có mẩu)",
+   "page": 10,
+   "pages": "10",
+   "description": "[bỏ sót, ranh giới; đã tính vào missed=1] (data/interim/atoms_parts/2855_2024.jsonl, tr.10) Câu 'Chẩn đoán nhiễm HCV cấp khi (1) có chuyển đảo anti-HCV từ âm tính sang dương tính hoặc (2) anti-HCV âm tính nhưng kháng nguyên HCV (HCV RNA, HCVcAg) dương tính ở người bình thường' không có mẩu và không có dòng _skipped; coverage.md ghi 'tổ hợp tiêu chí'. Trong khi A-2855_2024-010 (tr.11, tiêu chí chẩn đoán ở người lọc máu hoặc suy giảm miễn dịch nặng, cũng không có số) được lấy, nên xử lý chưa đối xứng theo §5.2. Tái hiện: verify_span --image 2855/2024 10 (đoạn cuối mục 2.2.1), rồi đếm mẩu tr.10: chỉ có A-007, A-008, A-009.",
+   "suggested_fix": "Thêm 1 mẩu procedure/cat (quần thể: viêm gan C cấp, người bình thường; nhãn: chuyển đảo huyết thanh, hoặc HCV RNA/HCVcAg dương) hoặc ghi 1 dòng _skipped (other) kèm quyết định trong docs/DECISIONS.md để A-010 và tiêu chí cấp được xử lý đồng nhất."
+  },
+  {
+   "code": "I2",
+   "atom_id": "A-2855_2024-223, -227, -231, -233 (tr.21) và A-2855_2024-255, -256 (tr.23)",
+   "page": 21,
+   "pages": "21; 23",
+   "description": "[HỆ THỐNG, ngoài mẫu, chưa gắn cờ] Mâu thuẫn nội bộ có thể có (§5.8) về thời gian G/P ở người đã điều trị trước: Hình 1 chú thích * (tr.23, ảnh) 'đã thất bại trước đó bằng interferon, ribavirin và/hoặc sofosbuvir ... kiểu gen 3 có hoặc không có xơ gan nên được điều trị trong 16 tuần' (A-255, A-256 = 16 tuần) so với Bảng 7 (tr.21, ảnh) các hàng thất bại SOF + RBV, SOF/DAC, SOF/LDV, SOF/VEL, cột 'Không xơ gan và xơ gan còn bù': G/P 12 tuần (A-223, A-227, A-231, A-233 = 12 tuần). Quần thể giao nhau (kiểu gen 3 nằm trong mọi kiểu gen; thất bại phác đồ có sofosbuvir) và hai giá trị khác nhau; hiện chỉ A-102 có extraction.internal_conflict (1/330). Tái hiện: in extraction.internal_conflict của 6 mẩu (rỗng), rồi mở ảnh verify_span --image 2855/2024 21 và 23.",
+   "suggested_fix": "Gắn extraction.internal_conflict {pages:[21,23], note:'G/P kiểu gen 3 đã điều trị trước: 16 tuần (Hình 1 chú thích *) so với 12 tuần (Bảng 7)'} cho 6 mẩu (cơ học, không trích lại) để bước câu hỏi loại khỏi tập xác nhận; hoặc người điều phối quyết định phạm vi mỗi bên trước khi tạo câu hỏi."
+  },
+  {
+   "code": "I3",
+   "atom_id": "A-2855_2024-001…330 (dòng 1–330)",
+   "page": 9,
+   "pages": "9–33",
+   "description": "[hình thức, nhẹ] span_verified=true đã được ghi sẵn ở 330/330 mẩu trong data/interim/atoms_parts/2855_2024.jsonl (commit 7d45784). atoms_merge --only chỉ ghi ra --out nên không phải do mã; theo commit d3cfe98 trường này do atoms_merge đặt, không phụ thuộc agent. Không gây sai: kiểm riêng (PyMuPDF + OCR sidecar có sha khớp) cho thấy 330/330 span đúng trang. Tái hiện: đếm a['span_verified'] is True trong tệp part = 330.",
+   "suggested_fix": "Bỏ trường khỏi tệp part hoặc để nguyên (atoms_merge ghi đè); nhắc agent trích không ghi span_verified (cùng mục S5 của kiểm toán 3312/2024)."
+  },
+  {
+   "code": "I4",
+   "atom_id": "A-2855_2024-314…319 (dòng 314–319; mẫu: -314, -315, -318 = ok kèm ghi chú)",
+   "page": 32,
+   "pages": "32",
+   "description": "[nhẹ] 6 mẩu SMV ghi 'SMV (simeprevir)' ở condition, intervention và population.hcv_regimen, nhưng văn bản không viết 'simeprevir' ở đâu (danh mục chữ viết tắt tr.6-7 không có SMV; verify_span --find 2855/2024 simeprevir cho []), nên đây là giãn viết tắt từ kiến thức ngoài văn bản (§3). Thêm nữa vn.text 'Không sử dụng đồng thời trong quá trình điều trị viêm gan C' mượn từ hàng khác; hàng SMV viết 'Không nên sử dụng SMV với NVP, EFV, PI/r, delavirdin, etravirin, cobicistat' (nhẹ hơn). Nhãn not_indicated đúng.",
+   "suggested_fix": "Giữ 'SMV' như văn bản và ghi extraction.notes 'SMV = simeprevir (kiến thức ngoài văn bản)', hoặc ghi quy ước giãn viết tắt vào DECISIONS; đặt vn.text đúng chữ của hàng ('Không nên sử dụng SMV với …')."
+  },
+  {
+   "code": "I5",
+   "atom_id": "A-2855_2024-188, -198, -293, -298 (schedule/cat) so với -122, -123, -124, -153, -244 (procedure/cat)",
+   "page": 15,
+   "pages": "15; 16; 19; 22; 30; 31",
+   "description": "[hình thức, nhẹ] Cùng loại câu hỏi 'khi nào' mang nhãn cat được gán slot_type khác nhau: schedule/cat cho thời điểm xét nghiệm lại HCV RNA 'càng sớm càng tốt' (A-188, A-198) và thời điểm uống thuốc so với PPI/H2 (A-293, A-298), nhưng procedure/cat cho thời điểm bắt đầu hoặc trì hoãn điều trị (A-122 trì hoãn đến 3 tuổi, A-123 ARV ngay, A-124 điều trị HCV sau khi dung nạp ARV, A-153 điều trị đồng thời HBV-HCV, A-244 trước khi mang thai). §5.2 không nêu quy ước slot cho cat về thời điểm. Tái hiện: đếm slot_type của các mẩu có intervention chứa 'Thời điểm'.",
+   "suggested_fix": "Ghi một dòng quy ước trong DECISIONS (đề xuất: khoảng cách giờ giữa hai thuốc hoặc xét nghiệm theo lịch -> schedule; thời điểm bắt đầu hoặc trì hoãn điều trị -> procedure) rồi đổi slot_type của mẩu lệch; ảnh hưởng chỉ ở phân tầng theo slot."
+  },
+  {
+   "code": "I6",
+   "atom_id": "_skipped dòng 1-8, 11-22, 29-32, 35-38 (data/interim/atoms_parts/2855_2024_skipped.jsonl)",
+   "page": 12,
+   "pages": "12; 13; 17; 18; 21",
+   "description": "[thông tin, không phải lỗi] 28/58 dòng _skipped chờ bộ đọc chứ không phải không trích được: 15 dòng 'G/P' (tr.12 x8, tr.17 x3, tr.21 x4; mẩu first_line), 1 dòng 'darbepoietin' (tr.18; bộ đọc chỉ có 'darbepoetin'), 12 dòng liều phối hợp Bảng 3 (tr.13; bộ đọc đọc '400/60 mg' thành hai số 400 mg và 60 mg). Thử với bộ chấm 1.3.2 hiện hành: parse_values không nhận 'G/P' (configs/grading.yaml chỉ có gle, pib và mavyret), nên các dòng bỏ qua hợp lệ ở thời điểm này. Phụ lục 3 (tr.28) của chính văn bản định nghĩa 'G/P: viên phối hợp Glecaprevir/Pibrentasvir'.",
+   "suggested_fix": "Thêm bí danh 'g/p' (glecaprevir+pibrentasvir) và 'darbepoietin' vào configs/grading.yaml rồi cho trích lại 16 mẩu; quyết định cách đọc liều phối hợp 'a/b mg' rồi trích lại 12 mẩu Bảng 3."
+  },
+  {
+   "code": "I7",
+   "atom_id": "A-2855_2024-280; _skipped dòng 48-49",
+   "page": 26,
+   "pages": "26",
+   "description": "[phủ, ngoài mẫu] Phụ lục 2 (tr.26, bảng 16 xét nghiệm x 3 mốc thời gian, tối đa 33 ô 'x', chú thích 1-6) chỉ có 1 mẩu (A-280: HBsAg, anti-HBc, anti-HBs trước điều trị) và 2 dòng _skipped. A-280 dùng span cả bảng cộng ocr_reading từ ảnh, cho thấy các ô khác cũng đọc được theo cách đó (ảnh rõ). Việc không thêm hàng loạt phù hợp DECISIONS 2026-10-02T01:27 điểm (3), nhưng A-280 là ngoại lệ chưa đồng nhất; nhiều ô trùng mẩu ở tr.14-15 (HIV, HBV, thử thai, kiểu gen). Trang này không nằm trong 5 trang mẫu độ phủ, nên tỉ lệ bỏ sót 1/45 không phản ánh các bảng dạng 'x'.",
+   "suggested_fix": "Một dòng quyết định: hoặc thêm các ô xét nghiệm theo mốc không trùng tr.14-15 (cùng kiểu A-280), hoặc bỏ A-280 cho đồng nhất; ghi vào coverage.md."
+  },
+  {
+   "code": "I8",
+   "atom_id": "(toàn bộ 330 mẩu)",
+   "page": 9,
+   "pages": "9-33",
+   "description": "[giới hạn] Cả 33/33 trang là OCR (tesseract 5.4, không lớp chữ); span là chữ OCR nguyên văn (kể cả lỗi), giá trị thật nằm ở extraction.ocr_reading do agent AI đối chiếu ảnh. Kiểm toán này (AI thứ hai) mở ảnh cả 23 trang có mẩu (tr.9-26, 29-33; 150 dpi; cắt 260 dpi cho hemoglobin tr.18) và đối chiếu từng ô của 40 mẫu và không thấy sai giá trị; vn đọc lại được từ cả span lẫn ocr_reading ở 330/330 mẩu. Vẫn chưa có người so ảnh (DECISIONS 2026-09-26T14:30).",
+   "suggested_fix": "Giữ ở danh sách cần người so lại (HG), ưu tiên Bảng 2, 3, 7, Phụ lục 1 và các sơ đồ tr.19, 23."
+  }
+ ],
+ "needs_repair": false,
+ "summary": "Kiểm toán độc lập (AI, không phải bác sĩ) 2855/2024 (Viêm gan vi rút C, 33 tr., OCR 33/33 tr.): 330 mẩu; atoms_merge --only: giữ 330, LOẠI 0. Mã riêng: 330/330 span nguyên văn đúng trang (sha PDF và OCR khớp manifest), vn đọc lại được từ cả span lẫn ocr_reading, 0 trùng, 0 thiếu required_terms phân biệt, 0 ghi chú người trích trong population, 0 đoạn nước ngoài. Mẫu 40 (random.Random(20260927)): 40 ok, 0 fix, 0 error; mọi giá trị đối chiếu ảnh trang. Độ phủ 5 trang (10, 11, 15, 18, 23; 45 mục lõi liệt kê trước khi mở tệp): bỏ sót 1/45 = 2,2% (tr.10 tiêu chí chẩn đoán cấp, ranh giới); 29 có mẩu, 12 trùng giá trị ở trang khác, 3 có _skipped hợp lệ. Xử lý nhẹ: I2 G/P kiểu gen 3 (16 tuần tr.23) so với Bảng 7 (12 tuần tr.21) chưa gắn internal_conflict (6 mẩu); I3 span_verified ghi sẵn 330/330; I4 'simeprevir' ngoài văn bản (6 mẩu); I5 slot 'khi nào' chưa đồng nhất; I6 28 dòng _skipped chờ bộ đọc; I7 Phụ lục 2 tr.26 chỉ 1 mẩu. needs_repair = false (fix 0/40, error 0, bỏ sót 2,2%); chưa có người so ảnh OCR.",
+ "auditor_model": "claude-sonnet-5"
+}

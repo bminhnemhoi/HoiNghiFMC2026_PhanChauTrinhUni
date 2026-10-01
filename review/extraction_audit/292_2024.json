@@ -1,0 +1,130 @@
+{
+ "n": 275,
+ "sampled": 40,
+ "ok": 37,
+ "fix": 3,
+ "error": 0,
+ "missed": 1,
+ "recall_total": 107,
+ "recall_pages": [
+  8,
+  14,
+  17,
+  21,
+  22
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-292_2024-123",
+  "A-292_2024-250",
+  "A-292_2024-161",
+  "A-292_2024-062",
+  "A-292_2024-037",
+  "A-292_2024-040",
+  "A-292_2024-254",
+  "A-292_2024-208",
+  "A-292_2024-186",
+  "A-292_2024-055",
+  "A-292_2024-160",
+  "A-292_2024-271",
+  "A-292_2024-095",
+  "A-292_2024-239",
+  "A-292_2024-150",
+  "A-292_2024-131",
+  "A-292_2024-004",
+  "A-292_2024-069",
+  "A-292_2024-180",
+  "A-292_2024-101",
+  "A-292_2024-164",
+  "A-292_2024-259",
+  "A-292_2024-225",
+  "A-292_2024-130",
+  "A-292_2024-264",
+  "A-292_2024-134",
+  "A-292_2024-231",
+  "A-292_2024-238",
+  "A-292_2024-018",
+  "A-292_2024-073",
+  "A-292_2024-053",
+  "A-292_2024-159",
+  "A-292_2024-198",
+  "A-292_2024-110",
+  "A-292_2024-029",
+  "A-292_2024-109",
+  "A-292_2024-031",
+  "A-292_2024-015",
+  "A-292_2024-228",
+  "A-292_2024-157"
+ ],
+ "issues": [
+  {
+   "atom_id": "A-292_2024-037",
+   "page": 11,
+   "description": "[fix] (data/interim/atoms_parts/292_2024.jsonl dòng 37) (e) Giá trị đúng theo ảnh tr.11 ('Trẻ dưới 12 tháng HA ≥ 100 mmHg', cmp >=), nhưng Phụ lục 1 (tr.22, ô độ 3) ghi cùng quần thể là '> 100 mmHg (trẻ < 12 tháng), > 110 mmHg (trẻ 12-23 tháng), > 115 mmHg (trẻ ≥ 24 tháng)' (dấu > chặt; ảnh phóng 300 dpi). Hai dấu so sánh khác nhau trong cùng văn bản: giao thức 1.1 mục 5.8 yêu cầu extraction.internal_conflict để bước câu hỏi loại mẩu khỏi tập xác nhận; mẩu chỉ có ghi chú 'Ảnh: ≥' của tr.11, không có cờ. Tái hiện: verify_span --image 292/2024 11 và --image 292/2024 22, đọc ô độ 3 ở tr.22 (phóng vùng x 8-50%, y 21-34% của trang).",
+   "suggested_fix": "Gắn extraction.internal_conflict = {pages: [11, 22], note: 'tr.11 ghi HA ≥ 100/110/115 mmHg; Phụ lục 1 tr.22 ghi > 100/110/115 mmHg (độ 3, ba nhóm tuổi)'} cho A-037, A-038, A-039; không đổi vn (xem S2)."
+  },
+  {
+   "atom_id": "A-292_2024-053",
+   "page": 12,
+   "description": "[fix] (data/interim/atoms_parts/292_2024.jsonl dòng 53) (c)/(e) vn chỉ có do_2b ('độ 2b trở lên') nhưng câu nguồn là 'Chuyển tuyến: đối với bệnh tay chân miệng độ 2b trở lên hoặc độ 2a có bệnh phối hợp kèm theo.'; population chỉ có level và required_terms chỉ có level, không loại trừ bệnh phối hợp. Tái hiện: parse_values(extraction.ocr_reading của A-053, atom, 'vi', syn, combos) trả hai giá trị {do_2a} và {do_2b}, nên một câu trả lời đúng nguyên văn Bộ Y tế bị coi là đa giá trị. A-052 (độ 2a không bệnh phối hợp, đã khai population_inferred) và A-054 (độ 2a có bệnh phối hợp) đã tách đúng; chỉ mẩu ngưỡng bị thiếu điều kiện. Cùng kiểu: A-048 (trạm y tế xã: vn do_2a nhưng câu gốc thêm 'độ 1 với trẻ dưới 12 tháng hoặc có bệnh phối hợp'; parse_values trả {do_1, do_2a}).",
+   "suggested_fix": "Theo giao thức mục 5.7 (quần thể hẹp nhất mà mọi cách hiểu đều đúng): thêm comorbidity = 'không có bệnh phối hợp' vào population và required_terms của A-053 (khai population_inferred = ['comorbidity'] như A-052); với A-048 thêm age = 'từ 12 tháng trở lên' và comorbidity = 'không có bệnh phối hợp' (như A-047)."
+  },
+  {
+   "atom_id": "A-292_2024-131",
+   "page": 15,
+   "description": "[fix] (data/interim/atoms_parts/292_2024.jsonl dòng 131) (c)/(e) slot first_line với intervention 'Thuốc truyền tĩnh mạch được nêu ở mục 3.3.3 (độ 3)': tiêu chí phân biệt là số mục của văn bản, không phải thuộc tính lâm sàng; span chỉ nêu phenobarbital, không nêu chỉ định; required_terms chỉ có grade. moh_scope = exhaustive (chỉ đúng trong phạm vi số mục 3.3.3) nhưng cùng độ 3 văn bản liệt kê thêm Immunoglobulin (3.3.4, tr.16), Dobutamin (3.3.5), Milrinone (3.3.6) và Phụ lục 1 (tr.22, ô độ 3), nên 'thuốc truyền tĩnh mạch ở độ 3' có nhiều đáp án đúng của Bộ Y tế và câu hỏi tự nhiên không viết được nếu không nêu liều (đáp án của A-132). Tái hiện: liệt kê mẩu slot first_line (14 mẩu): A-080, A-103, A-131 có intervention dựa vào thứ tự hoặc số mục của văn bản. Cùng kiểu: A-103 (độ 2b: 'đầu tiên được nêu ... trước Immunoglobulin') và A-080 (độ 2a: 'dùng thêm ngoài điều trị như độ 1', exhaustive nhưng Ibuprofen cũng được thêm ở A-082).",
+   "suggested_fix": "Bỏ A-103 và A-131 (thông tin đã nằm ở mẩu liều A-104..107 và A-132..135, có grade + drug + route); với A-080 đổi moh_scope sang acceptable hoặc thêm ibuprofen vào vn kèm điều kiện sốt cao; chỉ giữ first_line khi văn bản nêu chỉ định lâm sàng của thuốc (xem S1)."
+  },
+  {
+   "atom_id": "A-292_2024-080, A-292_2024-103, A-292_2024-131",
+   "page": null,
+   "description": "[hệ thống S1, 3 mẩu] first_line định danh theo cấu trúc văn bản thay vì thuộc tính lâm sàng, và moh_scope = exhaustive trái các thuốc khác cùng độ: A-080 (tr.14, độ 2a: 'Thuốc dùng thêm ở độ 2a (ngoài điều trị như độ 1)' -> phenobarbital; Ibuprofen cũng được thêm khi sốt cao không đáp ứng, A-082), A-103 (tr.14, độ 2b: 'Thuốc truyền tĩnh mạch đầu tiên được nêu cho độ 2b (trước Immunoglobulin)'), A-131 (tr.15, độ 3: 'mục 3.3.3'). Tái hiện: đọc intervention và moh_scope của ba dòng 80, 103, 131 trong data/interim/atoms_parts/292_2024.jsonl; so với A-082, A-108/110 (IVIG độ 2b), A-136/137 (IVIG độ 3), A-146 (milrinone), A-171 (midazolam/diazepam). Các first_line còn lại (A-046, 060, 082, 102, 124, 146, 164, 171, 193, 211, 233) có thuộc tính lâm sàng rõ.",
+   "suggested_fix": "Rà cả 3 mẩu như trên; không tạo first_line mới theo thứ tự trình bày của văn bản."
+  },
+  {
+   "atom_id": "A-292_2024-037, A-292_2024-038, A-292_2024-039, A-292_2024-074",
+   "page": null,
+   "description": "[hệ thống S2, 4 mẩu] Chênh lệch dấu so sánh giữa thân bài và Phụ lục (ảnh) chưa gắn extraction.internal_conflict: A-037/038/039 (tr.11: HA tâm thu độ 3 '≥ 100/110/115 mmHg'; Phụ lục 1 tr.22: '> 100/110/115 mmHg') và A-074 (tr.13: 'Sốt trên 39°C hoặc kéo dài trên 48 giờ' -> vn > 48 h; Phụ lục 3 tr.24, ô độ 1: 'Sốt ≥ 39°C hoặc kéo dài ≥ 48 giờ'; _skipped số 36 đã ghi nhận chênh lệch này nhưng mẩu A-074 không có cờ). Trong khi 6 mẩu đã có cờ (A-093, 096, 118, 123, 261, 266) cho chênh lệch nơi nằm và thời gian theo dõi. Tái hiện: verify_span --image 292/2024 22 (ô độ 3) và --image 292/2024 24 (ô độ 1, phóng 260 dpi) so với ảnh tr.11 và tr.13.",
+   "suggested_fix": "Gắn internal_conflict cho 4 mẩu (A-037/038/039: pages [11, 22]; A-074: pages [13, 24]). Cân nhắc thêm các cặp thân bài - phụ lục còn lại: A-071/072 ('mỗi 1-2 ngày trong 7-10 ngày đầu' so với 'mỗi ngày đến N8', tr.24) và A-251/252 ('mỗi 15-30 phút đến khi ổn định' so với 'trong 2 giờ đầu', tr.22); giá trị khoảng cách không đổi nên mức độ nhẹ."
+  },
+  {
+   "atom_id": null,
+   "page": 22,
+   "description": "[bỏ sót, 1/107] Phụ lục 1 (tr.22), ô độ 2a 'Nhập viện': 'Paracetamol liều 10-15 mg/kg/lần (uống)'. Quần thể độ 2a (nhập viện) khác A-061 (độ 1 ngoại trú); thân bài độ 2a chỉ ghi 'Điều trị như độ 1' (tr.14); giao thức 1.1 mục 5.1 yêu cầu mẩu riêng cho mỗi quần thể dù giá trị trùng. Lớp OCR tr.22 đọc được và bộ đọc 1.3.2 đọc lại được (10-15 mg/kg); span_on_page tr.22 = True. A-260 và A-261 dùng cùng ô nhưng cho giá trị khác (xét nghiệm, nơi nằm). Không có dòng _skipped. Mục borderline: nếu coi 'như độ 1' là bản lặp thì bỏ sót = 0.",
+   "suggested_fix": "Thêm một mẩu dose/num (mg/kg, lo 10, hi 15; population grade 'độ 2a (nhập viện)', drug Paracetamol, route uống; required_terms grade + route) với span 'Paracetamol liều 10-15 mg/kg/lần (uống)' cắt từ lớp OCR tr.22, ghi extraction.same_value_locations tr.13."
+  },
+  {
+   "atom_id": "A-292_2024-055",
+   "page": 12,
+   "description": "[lưu ý, không chặn, mẩu ok] population.grade = 'tất cả các độ (độ 3, độ 4: khi có đủ điều kiện hồi sức tích cực Nhi)': phần trong ngoặc là suy ra từ mệnh đề 'chuyển tuyến ... khi không có đủ điều kiện' (giao thức mục 2: không ghi chú của người trích vào population) và không khai extraction.population_inferred (A-047, A-052, A-250 có khai). A-056 và A-057 mang nhánh chuyển tuyến bằng khóa capacity riêng.",
+   "suggested_fix": "Tách capacity = 'có đủ điều kiện hồi sức tích cực Nhi' thành khóa riêng như A-056/057 và khai population_inferred = ['capacity']."
+  },
+  {
+   "atom_id": null,
+   "page": 22,
+   "description": "[lưu ý, không chặn] Quy ước bản lặp trong Phụ lục: trên tr.22 chỉ 2 trong 43 mục hạng A có mẩu riêng (A-260, A-261); 33 mục là bản lặp của mẩu thân bài và 8 mục có _skipped; Phụ lục 1 (tr.22), Phụ lục 3 (tr.24) mỗi nơi chỉ có một dòng _skipped image_only (số 34 và 36) gộp nhiều ô, trong khi mục 5.6 yêu cầu mỗi dòng một giá trị. Nếu người điều phối quyết định mỗi ô Phụ lục là một mẩu riêng (mục 5.1) thì tr.22 chỉ có 9/43 mục được xử lý tại chỗ (1 mẩu + 8 dòng _skipped); 34 mục (33 bản lặp + 1 bỏ sót nêu ở mục trên) chưa có mẩu riêng. Đồng thời dòng _skipped số 2 (OCR '390C' ở tr.10) có thể thu hồi từ tr.22: lớp OCR tr.22 đọc đúng 'Sốt trên 2 ngày hoặc sốt > 39°C kèm nôn ói nhiều, lừ đừ, khó ngủ, quấy khóc vô cớ' (span_on_page = True; ảnh ghi '≥ 39°C').",
+   "suggested_fix": "Chốt một quy ước (ghi docs/DECISIONS.md) cho ô Phụ lục trùng thân bài; tách các dòng _skipped gộp; tạo mẩu ngưỡng sốt độ 2a (≥ 39°C) từ span tr.22."
+  },
+  {
+   "atom_id": null,
+   "page": 23,
+   "description": "[lưu ý, thu hồi được] _skipped số 35 (image_only): bảng cân nặng hiệu chỉnh 2-16 tuổi x nam/nữ của Phụ lục 2 (30 ô số, ảnh tr.23) không có trong lớp OCR (p023.txt dừng ở 'Tuổi(năm) | Nam(kg) |'). Lý do hợp lệ, nhưng đây là khoảng trống lớn nhất còn thu hồi được của văn bản. Tái hiện: verify_span --page 292/2024 23 và --image 292/2024 23 (bảng hiện rõ trên ảnh).",
+   "suggested_fix": "OCR lại vùng bảng (cắt ảnh, tesseract psm 6 hoặc nhập tay có đối chiếu ảnh), kiểm bằng ảnh, rồi tạo mẩu num (kg) theo tuổi x giới nếu giao thức chấp nhận (đã khai ở _skipped)."
+  },
+  {
+   "atom_id": "A-292_2024-166, A-292_2024-167, A-292_2024-168, A-292_2024-169, A-292_2024-170",
+   "page": 20,
+   "description": "[lưu ý, quy ước span qua trang] _skipped số 32 (tr.20: 'nước tiểu < 0,5ml/kg/giờ' và 'rối loạn nhịp ... kém đáp ứng', tiếp danh sách chỉ định ECMO của tr.19) bị bỏ vì span_across_pages, trong khi nhóm Methylprednisolone (A-166..A-170, span tr.17, điều kiện mở đầu ở cuối tr.16) vẫn được tạo mẩu. Bộ đọc 1.3.2 đọc được '< 0,5 ml/kg/giờ' (ml/kg/h). Hai cách xử lý cùng tình huống không thống nhất.",
+   "suggested_fix": "Chọn một quy ước: hoặc tạo mẩu tr.20 với population ECMO (độ 4) như nhóm Methylprednisolone, hoặc ghi _skipped cho cả nhóm Methylprednisolone."
+  },
+  {
+   "atom_id": null,
+   "page": null,
+   "description": "[lưu ý, việc của người] Cả 275 mẩu đều là OCR (bản quét): extraction.ocr_checked = true là do agent AI so với ảnh (không phải người); ghi chú trong mẩu và _coverage.md đều yêu cầu NGƯỜI so lại (DECISIONS 2026-09-26T14:30). 25 mẩu có reader_unit_assumed nên được người so trước: 006, 011, 015, 027, 035, 129, 130, 137, 141, 154, 169, 170, 175, 198, 201-205, 209, 221, 232, 241, 243, 256. Kết quả kiểm toán này (40/40 giá trị và dấu so sánh đúng ảnh) không thay thế việc đó.",
+   "suggested_fix": "Không cần sửa mẩu; giữ cổng người so ảnh trước khi đóng băng mẩu."
+  }
+ ],
+ "needs_repair": true,
+ "summary": "KHÔNG ĐẠT (needs_repair = true, mức nhẹ). 292/2024 (Tay chân miệng, 24 tr., bản quét OCR): n = 275 mẩu; atoms_merge --only LOẠI 0; 275/275 span đúng trang theo mã riêng và verify_span; mọi giá trị đối chiếu ảnh trang, 0 giá trị hay dấu so sánh sai trong mẫu. Mẫu 40 (seed 20260927): ok 37, fix 3, error 0 (fix 7,5% ≥ ngưỡng 5%): A-037 (Phụ lục 1 ghi '> 100/110/115 mmHg', thân bài '≥': thiếu internal_conflict), A-053 (vn chỉ do_2b, câu gốc thêm 'độ 2a có bệnh phối hợp'; parse_values trả {do_2a, do_2b}), A-131 (first_line theo 'mục 3.3.3', exhaustive trái IVIG/Dobutamin/Milrinone cùng độ 3). Độ phủ 5 trang (8, 14, 17, 21, 22): 107 mục hạng A lập trước khi mở tệp mẩu: 61 có mẩu, 33 bản lặp ở trang khác (đều tr.22), 12 _skipped hợp lệ, bỏ sót 1 (0,9%: Paracetamol uống độ 2a, tr.22; borderline). Lỗi hệ thống: S1 first_line định danh theo cấu trúc văn bản (A-080/103/131); S2 thân bài - Phụ lục chênh ≥/> chưa gắn internal_conflict (A-037/038/039/074). 36 dòng _skipped còn hợp lệ với bộ đọc 1.3.2.",
+ "auditor_model": "claude-sonnet-5"
+}
