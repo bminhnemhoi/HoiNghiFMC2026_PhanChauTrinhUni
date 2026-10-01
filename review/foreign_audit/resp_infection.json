@@ -1,0 +1,383 @@
+{
+  "group": "resp_infection",
+  "date": "2026-10-02",
+  "conclusion": "ĐẠT về độ đúng dữ liệu của nhóm (25/25 ok, 0 fix, 0 error; 167/167 giá trị khớp nguồn đã băm, 1 giá trị suy ra), kèm điều kiện trước đóng băng kho 15/10: sửa/gắn cờ bản ghi 112 (giá trị 7 ngày của BTS 2009 đã bị BTS ghi nhận lệch so với NICE 5 ngày) và các lỗi locator/ghi chú nhỏ (048, 049, 027, 065, 153; 025 nên dẫn WHO 2024); xử lý S1 (cổng bằng chứng lỏng, còn) và S2 (UA bị CDC chặn); bổ sung nguồn M1-M3 (CDC thuốc kháng vi rút cúm, CDC lâm sàng sởi, NICE NG250) và M6 (BTS chú giải 2015)",
+  "n_total": 167,
+  "sampled": 25,
+  "ok": 25,
+  "fix": 0,
+  "error": 0,
+  "seed": 20261002,
+  "seed_method": "random.Random(20261002).sample(range(167), 25), sắp tăng dần theo thứ tự dòng của data/interim/foreign_parts/resp_infection.jsonl (dòng = số bản ghi, F-resp_infection-NNN ở dòng NNN), Python 3.12.6; chỉ số 0-based sắp tăng [3, 4, 21, 23, 28, 29, 36, 41, 53, 54, 68, 69, 73, 81, 90, 94, 96, 103, 115, 122, 127, 131, 132, 138, 155]; thứ tự rút gốc [41, 36, 138, 94, 103, 90, 23, 127, 81, 69, 122, 155, 68, 3, 115, 53, 73, 96, 132, 21, 131, 29, 4, 54, 28]. Hạt giống và mẫu được tính trước khi đọc nội dung từng bản ghi.",
+  "sample_ids": [
+    "F-resp_infection-004",
+    "F-resp_infection-005",
+    "F-resp_infection-022",
+    "F-resp_infection-024",
+    "F-resp_infection-029",
+    "F-resp_infection-030",
+    "F-resp_infection-037",
+    "F-resp_infection-042",
+    "F-resp_infection-054",
+    "F-resp_infection-055",
+    "F-resp_infection-069",
+    "F-resp_infection-070",
+    "F-resp_infection-074",
+    "F-resp_infection-082",
+    "F-resp_infection-091",
+    "F-resp_infection-095",
+    "F-resp_infection-097",
+    "F-resp_infection-104",
+    "F-resp_infection-116",
+    "F-resp_infection-123",
+    "F-resp_infection-128",
+    "F-resp_infection-132",
+    "F-resp_infection-133",
+    "F-resp_infection-139",
+    "F-resp_infection-156"
+  ],
+  "verdicts": {
+    "F-resp_infection-004": "ok",
+    "F-resp_infection-005": "ok",
+    "F-resp_infection-022": "ok",
+    "F-resp_infection-024": "ok",
+    "F-resp_infection-029": "ok",
+    "F-resp_infection-030": "ok",
+    "F-resp_infection-037": "ok",
+    "F-resp_infection-042": "ok",
+    "F-resp_infection-054": "ok",
+    "F-resp_infection-055": "ok",
+    "F-resp_infection-069": "ok",
+    "F-resp_infection-070": "ok",
+    "F-resp_infection-074": "ok",
+    "F-resp_infection-082": "ok",
+    "F-resp_infection-091": "ok",
+    "F-resp_infection-095": "ok",
+    "F-resp_infection-097": "ok",
+    "F-resp_infection-104": "ok",
+    "F-resp_infection-116": "ok",
+    "F-resp_infection-123": "ok",
+    "F-resp_infection-128": "ok",
+    "F-resp_infection-132": "ok",
+    "F-resp_infection-133": "ok",
+    "F-resp_infection-139": "ok",
+    "F-resp_infection-156": "ok"
+  },
+  "issues": [
+    {
+      "id": "I1",
+      "record_id": "F-resp_infection-112",
+      "lines": [
+        112
+      ],
+      "severity": "TRUNG BÌNH",
+      "in_sample": false,
+      "verdict": "fix",
+      "problem": "Giá trị 7 ngày (BTS 2009, khuyến cáo 106, tr. PDF 11) cho 'VPMPCĐ không biến chứng' đúng với BTS 2009, nhưng chính BTS đã đánh dấu khuyến cáo 106 là 'chồng lấn với NICE, có khác biệt' trong bản chú giải 1/2015 (tr. 12, tam giác cam; tr. 1 liệt kê 5 khuyến cáo lệch: 27, 28, 59, 60, 106): NICE CG191 mục 1.2.10 và 1.2.15 nêu 5 ngày cho mức nhẹ, 7-10 ngày cho mức trung bình/nặng. Note bản ghi chỉ ghi 'BTS: mức nhẹ/trung bình không biến chứng', không nhắc ấn bản bị thay. Hệ quả: giá trị 'nhẹ' hiện hành của Anh là 5 ngày chứ không phải 7; bản ghi 112 đại diện EU_UK sẽ lệch.",
+      "proposal": "Ghi note 'ấn bản cũ; BTS chú giải 2015: NICE 5 ngày (nhẹ), 7-10 ngày (trung bình/nặng)'; thêm bản ghi EU_UK trích BTS annotated 2015 tr. 12 (nguồn mở, PDF 17 tr., sha256 331d05a4d399e2c98bb326cc18bd781b46bd71072a5db968fd1dd473549d37bc) với 5 ngày (nhẹ) và 7-10 ngày (trung bình/nặng), và/hoặc NICE NG250 khi mở được (xem M3, M6).",
+      "reproduce": "Tải https://www.brit-thoracic.org.uk/document-library/guidelines/pneumonia-adults/annotated-bts-cap-guideline-summary-of-recommendations/ (UA ngắn 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) vn-soc-audit research (non-commercial)', HTTP 200, application/pdf, 569755 byte) -> tr. 12, khuyến cáo 106; tr. 1: danh sách 5 khuyến cáo lệch. BTS 2009 tr. 11: $PY -m vnsoc.match.sources grep df00993956c0 \"7 days of appro\" -> [p.11] và [p.45]. Khuyến cáo 76 (bản ghi 116), 81 (111), 87 (110) đều ô vuông xanh = còn hiệu lực ở 1/2015."
+    },
+    {
+      "id": "I2",
+      "record_id": "F-resp_infection-048, -049",
+      "lines": [
+        48,
+        49
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "fix",
+      "problem": "locator 'Bảng 1 (tr. 4)' sai số bảng: trang 4 của IDSA 2018 là 'Table 4. Persons Who Are at High Risk of Complications From Influenza'; 'Table 1' là bảng phân loại bằng chứng ở tr. 2. Trang và giá trị (>= 65 tuổi; < 5 tuổi) đúng.",
+      "proposal": "Sửa locator thành 'Bảng 4 (tr. 4)' (048 giữ thêm 'Khuyến cáo 18 (tr. 5)').",
+      "reproduce": "$PY -m vnsoc.match.sources grep b7d5dbb9c921 \"Table 4. Persons Who Are at High Risk\" -> [p.4]; grep b7d5dbb9c921 \"Table 1. Infectious Diseases Society\" -> [p.2]"
+    },
+    {
+      "id": "I3",
+      "record_id": "F-resp_infection-025",
+      "lines": [
+        25
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "Bản ghi dựa trên WHO 2022 (tr. PDF 9, khuyến cáo 2 và 4; ấn bản đã bị WHO 2024 thay) trong khi WHO 2024 (hiện hành) có cùng nội dung: khuyến cáo có điều kiện không dùng zanamivir và không dùng peramivir cho cúm nặng (mục 1.5, tr. PDF 20-21). Giá trị không sai.",
+      "proposal": "Dẫn WHO 2024 (tr. PDF 21) làm bản ghi chính, đặt first_version_date = 2022.",
+      "reproduce": "$PY -m vnsoc.match.sources grep c845b39c8d6a \"conditional recommendation against the use of zanamivir for patients with severe\" -> [p.21]; grep 00042e66886b \"We suggest not administering inhaled zanamivir\" -> [p.9]"
+    },
+    {
+      "id": "I4",
+      "record_id": "F-resp_infection-027",
+      "lines": [
+        27
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "locator 'Mục 1.4 (tr. PDF 20); Bảng 7.1' có 'Bảng 7.1' không kèm trang (tr. PDF 51), và Bảng 7.1 là bảng liều baloxavir theo cân nặng, không phải câu nêu thuốc đầu tay (mục 1.4, tr. 20).",
+      "proposal": "Bỏ 'Bảng 7.1' hoặc ghi '(tr. PDF 51)'.",
+      "reproduce": "$PY -m vnsoc.match.sources grep c845b39c8d6a \"Table 7.1 Dosing of baloxavir by weight\" -> [p.51]"
+    },
+    {
+      "id": "I5",
+      "record_id": "F-resp_infection-065, -153",
+      "lines": [
+        65,
+        153
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "fix",
+      "problem": "population_match='partial' nhưng note rỗng (quy ước schema: note nêu khác ở đâu). 065: UKHSA baloxavir >= 80 kg, cùng lý do với 063 (ở Anh baloxavir là bậc 3 hoặc bậc 2 trong một số tình huống). 153: tuổi tối thiểu 9 tháng cho MMR sau phơi nhiễm; trẻ 6-8 tháng chỉ ngoài hộ gia đình mới dùng MMR (UKHSA Bảng 5, tr. PDF 32); text của giá trị có nói nhưng note thì không.",
+      "proposal": "Bổ sung note cho hai bản ghi.",
+      "reproduce": "đọc dòng 65 và 153 của resp_infection.jsonl: trường note rỗng, population_match = partial"
+    },
+    {
+      "id": "I6",
+      "record_id": "F-resp_infection-022, -026, -028, -128, -129, -130, -131, -132",
+      "lines": [
+        22,
+        26,
+        28,
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "severity": "THẤP",
+      "in_sample": true,
+      "verdict": "note",
+      "problem": "first_version_date = ấn bản SỚM NHẤT ĐÃ MỞ (WHO 2022 cho 022/026/028; WHO 2004 cho 128-132), không phải ấn bản đầu: bản gốc 'Treating measles in children' ghi 1996-12-31 trên IRIS (10665/63706, WHO/EPI/TRAM/97.02), hướng dẫn WHO 2010 về thuốc cho cúm đại dịch bị WHO 2022 thay. Note đã nêu 'ấn bản sớm nhất đã mở' nên không sai, nhưng trường này dùng cho phân tích 'bản cũ' (R1.4) và schema không có cách ghi 'không muộn hơn'.",
+      "proposal": "Để trống first_version_date khi chưa mở ấn bản đầu, hoặc ghi quy ước 'sớm nhất đã mở' vào docs/DECISIONS.md.",
+      "reproduce": "WHO 2004 tr. 1: 'WHO/EPI/TRAM/97.02 (updated 2004)'; IRIS 10665/63706 dc.date.issued = 1996-12-31"
+    },
+    {
+      "id": "I7",
+      "record_id": "F-resp_infection-132",
+      "lines": [
+        132
+      ],
+      "severity": "THÔNG TIN",
+      "in_sample": true,
+      "verdict": "note",
+      "problem": "Giá trị 1 ngày suy ra từ chữ 'ngày hôm sau' (WHO 2020 tr. PDF 10 và 19; WHO 2004 tr. 49), không có số 1 trên trang; derived=false. Cách đọc đúng nghĩa; mã kiểm riêng chỉ cờ vì không có số.",
+      "proposal": "Giữ nguyên (đã có note); ghi vào quy ước nếu muốn đồng bộ với bolus 'derived'.",
+      "reproduce": "$PY -m vnsoc.match.sources grep 3229abd0bdf6 \"Next day\" -> [p.49]"
+    },
+    {
+      "id": "I8",
+      "record_id": "F-resp_infection-099",
+      "lines": [
+        99
+      ],
+      "severity": "THÔNG TIN",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "unit 'mmHg' cho tỉ số PaO2/FiO2 (nguồn không có đơn vị); note đã nêu lý do (khớp mẩu Bộ Y tế).",
+      "proposal": "Giữ nguyên.",
+      "reproduce": "ATS/IDSA 2019 Bảng 1 (PMC6812437)"
+    },
+    {
+      "id": "I9",
+      "record_id": "F-resp_infection-107, -108, -109",
+      "lines": [
+        107,
+        108,
+        109
+      ],
+      "severity": "THÔNG TIN",
+      "in_sample": false,
+      "verdict": "note",
+      "problem": "version_date 2023-04-03 trong khi Crossref và PMC ghi online 2023-04-04 (Crossref created 2023-04-03T23:02Z). Bản đính chính 17/5/2023 (Intensive Care Med 2023;49:1040-1041, doi 10.1007/s00134-023-07082-z) chỉ sửa tên và cơ quan tác giả (nội dung nằm trong bản đệm, mục Change history), không đổi khuyến cáo.",
+      "proposal": "Không cần sửa; có thể ghi 2023-04-04.",
+      "reproduce": "$PY -m vnsoc.match.sources grep c32e395f490a \"four author names were corrected\""
+    }
+  ],
+  "systematic_issues": [
+    {
+      "id": "S1",
+      "severity": "CAO",
+      "status": "còn (tái hiện 2/10/2026 trên cây làm việc, HEAD c09eafb rồi a0c2454; mã cổng không đổi)",
+      "title": "Cổng bằng chứng bằng mã quá lỏng",
+      "detail": "foreign_store.check_record -> pilot_merge.source_warnings (src/vnsoc/extract/pilot_merge.py dòng 42-82) chỉ kiểm số/tên thuốc có là chuỗi con của TOÀN văn nguồn: không theo trang trong locator, không ranh giới số, không cặp a-b liền kề. Giá trị sai vẫn qua nên 'giữ 167, loại 0' không phải bằng chứng đúng. Cùng lỗi S1 của kiểm toán acute_infect_tox và dengue_hfmd.",
+      "reproduce": "Python trong repo (không ghi tệp): from vnsoc.match.foreign_store import check_record; from vnsoc.match.sources import block_hashes; sửa trong bộ nhớ bản ghi 004 lo=hi=40 (nguồn 45), 133 lo=3 hi=5 hoặc lo=2 hi=6 (nguồn 4-6), 123 lo=hi=1 (nguồn 2 g), 156 lo=hi=5 (nguồn 3 g/L) -> check_record(r, block_hashes()) == [] cả 5 lần.",
+      "proposal": "Kiểm theo trang (parse 'tr. PDF N' hoặc 'tr. N' từ locator), số có ranh giới, khoảng a-b liền kề; bảng/ảnh cần cờ riêng. Mã kiểm toán (~60 dòng, C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__resp_infection/pagecheck.py) cho 109/110 bản ghi PDF đúng trang (ngoại lệ duy nhất 132 là giá trị suy ra) và 57 bản ghi HTML/XML đúng văn bản; có thể chuyển vào foreign_store."
+    },
+    {
+      "id": "S2",
+      "severity": "TRUNG BÌNH",
+      "status": "mới, còn",
+      "title": "Chuỗi User-Agent của sources.fetch khiến CDC trả 403: hai nguồn Mỹ chủ chốt bị ghi 'blocked' oan",
+      "detail": "sổ nguồn dòng 14 (CDC thuốc kháng vi rút cúm) và 15 (CDC lâm sàng sởi) ghi HTTP 403. Tái hiện: UA của dự án ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 vn-soc-audit research (non-commercial)') và UA không bắt đầu bằng 'Mozilla/5.0' đều bị 403 (khoảng 425 byte); UA ngắn 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) vn-soc-audit research (non-commercial)' được HTTP 200 (172194 và 91473 byte), lặp 2 vòng, 2 URL. robots.txt của cdc.gov không cấm /flu/hcp/ và /measles/hcp/. Hệ quả: Mỹ có 0 bản ghi baloxavir và 0 bản ghi lâm sàng sởi ngoài dự phòng sau phơi nhiễm.",
+      "reproduce": "$PY -c \"import requests,sys; sys.path.insert(0,'src'); from vnsoc.match.sources import UA; u='https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html'; print(requests.get(u,headers={'User-Agent':UA},timeout=40).status_code, requests.get(u,headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) vn-soc-audit research (non-commercial)'},timeout=40).status_code)\" -> 403 200",
+      "proposal": "Người điều phối quyết định đổi UA (không giả Chrome) rồi chạy lại hai dòng 14-15 bằng công cụ của dự án; không sửa tay sổ nguồn."
+    },
+    {
+      "id": "S3",
+      "severity": "THẤP-TRUNG BÌNH",
+      "status": "còn (cùng S2 của kiểm toán ckd)",
+      "title": "Không có trường 'bị thay' ở mức bản ghi",
+      "detail": "15 bản ghi thuộc ấn bản bị thay hoặc bị thay một phần (xem superseded_edition_records) nhưng ForeignRecord (extra=forbid) không có trường superseded_by; chỉ 7 bản ghi có chữ đánh dấu trong note (023, 024, 025, 095, 096, 116, 162). 8 bản ghi không có dấu: 110-115 (BTS 2009) và 161, 163 (WHO 2004).",
+      "reproduce": "Đọc note của 110-115, 161, 163 trong resp_infection.jsonl.",
+      "proposal": "Thêm trường superseded_by (hoặc dấu chuẩn trong note) và để candidates.py ưu tiên bản hiện hành."
+    },
+    {
+      "id": "S4",
+      "severity": "THẤP",
+      "status": "còn",
+      "title": "Tái lập bằng chứng: url là điểm cuối API; sha HTML gov.uk không ổn định",
+      "detail": "25 bản ghi (083-104 ATS/IDSA; 107-109 ERS) có url là eutils efetch XML của PMC, không phải trang bài hay DOI. 32 bản ghi UKHSA cúm có page_sha256 của HTML gov.uk: tải lại hôm nay cùng 400075 byte nhưng sha khác (markup động), trong khi văn bản bảng liều giống hệt. Các nguồn còn lại tái lập đúng byte: PMC XML 2/2, IDSA PDF, BTS PDF, CDC MMWR PDF, UKHSA sởi PDF; 6/6 PDF của IRIS khớp MD5 do IRIS công bố.",
+      "reproduce": "so sánh sha256 của bản tải lại với page_sha256 (xem báo cáo, mục 3)",
+      "proposal": "Ghi DOI/PMCID vào note; với HTML động ghi thêm băm của văn bản đã trích hoặc dùng content API của gov.uk."
+    },
+    {
+      "id": "S5",
+      "severity": "THÔNG TIN",
+      "status": "đã khắc phục",
+      "title": "Lỗi công cụ của các kiểm toán trước không còn trên nhóm này",
+      "detail": "sources grep nhận sha256 hoặc tiền tố >= 12 ký tự (commit 87362c6; đã dùng cho mọi tái hiện ở đây); chỉ mục bộ đệm có đủ 13/13 sha của nhóm, đúng băm tệp; foreign_store --only resp_infection: 167 bản ghi, 0 bị loại (không ghi tệp); 167/167 bản ghi có trong foreign_values.jsonl (2200 bản ghi, 2/10 01:48).",
+      "reproduce": "$PY -m vnsoc.match.foreign_store --only resp_infection",
+      "proposal": "Không cần làm gì."
+    }
+  ],
+  "missing_key_sources": [
+    {
+      "id": "M1",
+      "priority": "CAO",
+      "source": "CDC 'Influenza Antiviral Medications: Summary for Clinicians' (US)",
+      "identifier": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html; trang ghi cdc:last_updated 10/3/2026; sổ nguồn dòng 14 = blocked",
+      "why": "Tải được (HTTP 200) với UA ngắn (S2). Là nguồn Mỹ hiện hành cho thuốc kháng vi rút cúm: liều oseltamivir theo cân nặng, thời gian điều trị, dự phòng sau phơi nhiễm và đợt dịch, baloxavir (FDA: điều trị trong 2 ngày từ khi khởi bệnh, từ 5 tuổi; dự phòng trong 48 giờ, từ 5 tuổi). IDSA 2018 là nguồn Mỹ duy nhất trong kho và có trước baloxavir nên Mỹ có 0 bản ghi baloxavir (EU_UK 3, WHO 6) dù mẩu Bộ Y tế 1840/2025 có 17 mẩu về baloxavir (liều điều trị và dự phòng, số liều, tuổi tối thiểu, thai kỳ, cho con bú)."
+    },
+    {
+      "id": "M2",
+      "priority": "CAO",
+      "source": "CDC 'Clinical Overview of Measles' (US)",
+      "identifier": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html; cdc:last_updated 5/8/2026 (mục 'Updated vitamin A recommendation'); sổ nguồn dòng 15 = blocked",
+      "why": "Tải được với UA ngắn. Mỹ hiện chỉ cho vitamin A khi bệnh nặng hoặc nhập viện và dưới giám sát (2 liều 50000/100000/200000 IU theo tuổi), cách ly 4 ngày sau phát ban, lây từ 4 ngày trước đến 4 ngày sau phát ban; WHO 2020 cho mọi trẻ < 5 tuổi. Đây là khác biệt Mỹ-WHO đúng loại dự án cần (mẩu Bộ Y tế 1019/2025 có 18 mẩu về vitamin A: số liều 4, khoảng cách liều 1-2 là 4, liều mỗi lần 3, liều thứ 3 là 4, liều thấp hằng ngày 2, thai kỳ 1; cộng 2 mẩu cách ly/nghỉ học tính từ phát ban); kho Mỹ về sởi chỉ có ACIP 2013 (dự phòng sau phơi nhiễm). Trang CDC về vắc xin sởi (cập nhật 3/3/2026) vẫn dẫn ACIP 2013 cho dự phòng sau phơi nhiễm (MMR <= 72 giờ, IG <= 6 ngày, IMIG 0,5 mL/kg): ACIP 2013 chưa bị thay."
+    },
+    {
+      "id": "M3",
+      "priority": "CAO",
+      "source": "NICE NG250 'Pneumonia: diagnosis and management' (EU_UK)",
+      "identifier": "https://www.nice.org.uk/guidance/ng250 (ngày 2/9/2025 theo sổ nguồn dòng 18, không tự xác minh); HTTP 403 với UA dự án, UA ngắn và WebFetch; Europe PMC không có",
+      "why": "Hướng dẫn quốc gia hiện hành của Anh cho VPMPCĐ người lớn (theo sổ thay NICE CG191, 12/2014, mà BTS 2015 đã đối chiếu); BTS 2009 (110-116) là ấn bản cũ. EU_UK cho VPMPCĐ chỉ còn BTS 2009 và ERS 2023 (sCAP). Cần người dùng lưu trang/PDF bằng tay (không dùng tự động)."
+    },
+    {
+      "id": "M4",
+      "priority": "TRUNG BÌNH",
+      "source": "ATS clinical practice guideline 'Diagnosis and Management of Community-acquired Pneumonia' (cập nhật 4 câu hỏi)",
+      "identifier": "doi 10.1164/rccm.202507-1692ST; PMID 40679934; PubMed ghi ngày 2026-01-01; Europe PMC isOpenAccess=N, inPMC=N; OUP 403",
+      "why": "Tóm tắt PubMed nêu bản này cập nhật 4 câu hỏi: siêu âm phổi để chẩn đoán, kháng sinh theo kinh nghiệm khi xét nghiệm virus hô hấp dương tính, thời gian dùng kháng sinh, corticosteroid toàn thân. Hai trong số đó thuộc phạm vi của bản ghi 095 (>= 5 ngày) và 096 (không dùng corticosteroid thường quy cho VPMPCĐ nặng). Giá trị khuyến cáo mới chưa đọc được (không truy cập mở) nên chưa thể nói hai bản ghi đã sai; cần người dùng tải qua cơ quan hoặc tài khoản."
+    },
+    {
+      "id": "M5",
+      "priority": "TRUNG BÌNH",
+      "source": "WHO Pocket book of hospital care for children, 2nd ed. (2013), mục 6.4 Measles",
+      "identifier": "bản đệm sha e17581cf0829 (đã băm bởi nhóm acute_infect_tox); PDF tr. 198-201 (in 174-177); không cần tải lại",
+      "why": "Nguồn WHO_global nhi khoa cho sởi: vitamin A 50000/100000/200000 IU, liều thứ 3 sau 2-4 tuần nếu có dấu hiệu mắt, paracetamol khi >= 39 độ C, kháng sinh cho viêm phổi sởi, tetracyclin tra mắt 3 lần/ngày x 7 ngày, không dùng steroid cho croup sởi. Liên quan các mẩu 1019/2025 về ngưỡng sốt, thuốc hạ sốt, corticoid, thuốc tra mắt. Cũng chưa dùng: WHO 2020 Bảng 5.3 (tr. PDF 20; đã băm): súc miệng >= 4 lần/ngày, tetracyclin tra mắt 3 lần/ngày x 7 ngày, không dùng thuốc mỡ steroid."
+    },
+    {
+      "id": "M6",
+      "priority": "TRUNG BÌNH",
+      "source": "BTS 'Annotated BTS CAP Guideline Summary of Recommendations' (1/2015)",
+      "identifier": "https://www.brit-thoracic.org.uk/document-library/guidelines/pneumonia-adults/annotated-bts-cap-guideline-summary-of-recommendations/; PDF 17 tr., HTTP 200, 569755 byte, sha256 331d05a4d399e2c98bb326cc18bd781b46bd71072a5db968fd1dd473549d37bc",
+      "why": "Cùng trang BTS với bản 2009 (trang 2009 ghi 'xem bản chú giải 2015'). Nguồn mở duy nhất đã mở được chỉ ra 5 khuyến cáo BTS lệch với NICE CG191 và nêu giá trị NICE (5 ngày cho mức nhẹ): sửa trực tiếp bản ghi 112 (I1) khi chưa có NICE NG250."
+    },
+    {
+      "id": "M7",
+      "priority": "THẤP",
+      "source": "WHO Measles outbreak guide (2022)",
+      "identifier": "IRIS 10665/360891, dc.date.issued 2022-07-27, ISBN 9789240052079, 96 tr.; PDF mở được, tải thử vào thư mục tạm",
+      "why": "Mục 5.6 (vitamin A, xử trí biến chứng), dự phòng sau phơi nhiễm 72 giờ (tr. PDF 50), cách ly: nhắc lại nội dung WHO 2020 và dẫn về WHO 2020; chỉ làm nguồn WHO thứ hai nếu cần. WHO hiện hành cho lâm sàng sởi vẫn là hướng dẫn 2020."
+    },
+    {
+      "id": "M8",
+      "priority": "THẤP",
+      "source": "Erratum của IDSA 2018 cúm (Clin Infect Dis 2019;68(10):1790)",
+      "identifier": "doi 10.1093/cid/ciz044, PMID 30753352, PubMed ghi 2019-05-02; OUP 403, Europe PMC không có",
+      "why": "Nội dung đính chính không đọc được. Bản đệm là bản advance article 27/12/2018 và trùng từng byte với tệp idsociety.org đang phục vụ hôm nay; trang IDSA ghi hướng dẫn là hiện hành (theo WebFetch). Người dùng nên mở erratum và đối chiếu Bảng 8 (031-044, 105) trước đóng băng; không chặn kết luận."
+    },
+    {
+      "id": "M9",
+      "priority": "THÔNG TIN",
+      "source": "WHO hiện hành: kết quả rà",
+      "identifier": "IRIS (API, tìm 2/10/2026)",
+      "why": "Cúm: WHO 2024 (10665/378872) là bản mới nhất, WHO 2022 (10665/352453) đã bị thay; đã có. Sởi: WHO 2020 (10665/331599) là bản lâm sàng hiện hành; đã có. Kháng sinh: AWaRe 2022 (10665/365237) không có ấn bản mới (bản tiếng Việt 19/12/2025, 10665/384549, là bản dịch). Không thấy hướng dẫn cúm hoặc VPMPCĐ người lớn của WHO WPRO (khớp sổ dòng 19-20); kho không có bản ghi OTHER."
+    }
+  ],
+  "superseded_edition_records": [
+    {
+      "source": "WHO Guidelines for the clinical management of severe illness from influenza virus infections (2022-03-15)",
+      "n": 3,
+      "record_ids": [
+        "F-resp_infection-023",
+        "F-resp_infection-024",
+        "F-resp_infection-025"
+      ],
+      "newer_edition": "WHO Clinical practice guidelines for influenza (IRIS 10665/378872, 2024-09-12; tr. PDF 4 ghi là bản cập nhật của tài liệu 2022; có trong nhóm: 001-022, 026-030)",
+      "status": "bị thay hoàn toàn; note đã ghi 'ấn bản WHO trước'. 023 và 024 là mốc chỉ còn ở bản 2022 (bản 2024 chỉ dùng mốc 2 tuần sau sinh ở phân tích phân nhóm, không có mốc tuổi trẻ em). 025 có cùng nội dung ở 2024 tr. 21 (I3)."
+    },
+    {
+      "source": "WHO/EPI/TRAM/97.02 'Treating measles in children' (updated 2004)",
+      "n": 3,
+      "record_ids": [
+        "F-resp_infection-161",
+        "F-resp_infection-162",
+        "F-resp_infection-163"
+      ],
+      "newer_edition": "WHO Guide for clinical case management and infection prevention and control during a measles outbreak (IRIS 10665/331599, 2020-03-27; có trong nhóm: 128-139)",
+      "status": "bị thay; chỉ 162 ghi 'ấn bản WHO trước' (khác biệt có thật: liều vitamin A thứ 3 sau 2-4 tuần so với 4-6 tuần); 161 và 163 chưa ghi (S3)."
+    },
+    {
+      "source": "BTS Guidelines for the management of CAP in adults: update 2009",
+      "n": 7,
+      "record_ids": [
+        "F-resp_infection-110",
+        "F-resp_infection-111",
+        "F-resp_infection-112",
+        "F-resp_infection-113",
+        "F-resp_infection-114",
+        "F-resp_infection-115",
+        "F-resp_infection-116"
+      ],
+      "newer_edition": "BTS chú giải 1/2015 (cùng tổ chức; chưa có trong sổ) và NICE CG191 (12/2014), thay bởi NICE NG250 (2/9/2025 theo sổ dòng 18; không tự mở được)",
+      "status": "ấn bản cũ. Theo BTS 2015, khuyến cáo 87 (110), 81 (111), 76 (116) vẫn còn hiệu lực (ô vuông xanh); CURB65 (113-115) đúng định nghĩa chuẩn (đã xem ảnh trang); khuyến cáo 106 (112) LỆCH với NICE (5 ngày mức nhẹ) -> I1. Chỉ 116 ghi chú NICE NG250 trong note."
+    },
+    {
+      "source": "ATS/IDSA Diagnosis and Treatment of Adults with CAP (2019-10-01)",
+      "n": 2,
+      "record_ids": [
+        "F-resp_infection-095",
+        "F-resp_infection-096"
+      ],
+      "newer_edition": "ATS CAP guideline cập nhật (doi 10.1164/rccm.202507-1692ST, PMID 40679934, PubMed 2026-01-01): 4 câu hỏi gồm thời gian kháng sinh và corticosteroid toàn thân",
+      "status": "bị thay MỘT PHẦN: 095 (thời gian) và 096 (corticosteroid) nằm trong phạm vi cập nhật; note đã ghi 'ATS 2025 đã cập nhật (chưa kiểm)'. 20 bản ghi còn lại của ATS/IDSA 2019 (083-094, 097-104) không thuộc 4 câu hỏi."
+    }
+  ],
+  "checks_whole_store": {
+    "records": 167,
+    "schema_and_store_gate": "167/167 hợp lệ ForeignRecord, 0 bị loại bởi vnsoc.match.foreign_store --only resp_infection; 167/167 có trong data/interim/foreign_values.jsonl",
+    "value_on_cited_page": "mã riêng (số có ranh giới, 50 000 = 50,000 = 50000, khoảng a-b liền kề, tên thuốc, trang parse từ locator): 109/110 bản ghi PDF đúng trang, ngoại lệ 132 (suy ra từ 'ngày hôm sau'); 57 bản ghi HTML/XML đúng văn bản; ngoài ra đọc đối chiếu bảng/khuyến cáo nguồn cho cả 167 bản ghi",
+    "locator_numbers": "số bảng/câu hỏi/khuyến cáo/mục có trên trang trích dẫn: 7 cờ, thật ở 027, 048, 049 (I2, I4); 149, 164, 165, 167 là dương tính giả (số mục nằm ở mục lục hoặc trang trước)",
+    "fields_over_200_chars": 0,
+    "longest_field_chars": 119,
+    "copied_source_passage": "0 (không có chuỗi >= 5 từ trùng văn nguồn ngoài tên hướng dẫn; chuỗi 3-4 từ chỉ là tiêu đề mục trong locator và chuỗi liều/đơn vị)",
+    "locator_on_corrigendum_or_change_page": 0,
+    "corrigenda_in_sources": [
+      "WHO 2024 tr. PDF 5: sửa Bảng 9.4 dòng 3 và Phụ lục 1 (laninamivir; đã nằm trong tệp từ 17/9/2024; không bản ghi nào dùng)",
+      "ACIP 2013 tr. 1 và 10: erratum MMWR 2015;64(9):259 (câu mô tả vắc xin lịch sử ở tr. 8; không ảnh hưởng giá trị)",
+      "ERS 2023: Change history 17/5/2023 (tên và cơ quan tác giả)",
+      "IDSA 2018: erratum CID 2019;68(10):1790 không đọc được (M8)"
+    ],
+    "provenance": "6/6 PDF của IRIS khớp MD5 do IRIS công bố; PMC XML (ATS, ERS), IDSA PDF, BTS PDF, UKHSA sởi PDF, CDC MMWR PDF tải lại trùng từng byte; UKHSA cúm HTML sha khác nhưng bảng liều giống hệt (S4); gov.uk 'Updated 23 January 2026' = public_updated_at hiện hành",
+    "currency_checks": "UKHSA cúm: public_updated_at 2026-01-23 (hiện hành); UKHSA sởi: v8 công bố 2026-07-30 (hiện hành); WHO cúm 2024 và WHO sởi 2020: không có bản mới trong IRIS; ERS 2023: không thấy bản mới; ACIP 2013: CDC (3/3/2026) vẫn dẫn làm khuyến cáo dự phòng sau phơi nhiễm"
+  },
+  "summary": "25/25 bản ghi mẫu ok (0 fix, 0 error; cận trên Clopper-Pearson 11,3% một phía, 13,7% hai phía). Kiểm cả 167 bản ghi bằng mã riêng và đọc bảng nguồn: không sai giá trị hoặc đơn vị; 0 trường > 200 ký tự, 0 đoạn nguồn chép, 0 locator trỏ trang đính chính. Ngoài mẫu: 112 cần sửa hoặc gắn cờ (BTS 2009 nêu 7 ngày, bị BTS 2015 ghi nhận lệch NICE 5 ngày), và lỗi nhỏ 048/049 (số bảng), 027 (locator), 065/153 (partial không note), 025 (nên dẫn WHO 2024). 15 bản ghi thuộc ấn bản bị thay hoặc bị thay một phần (WHO 2022 x3, WHO 2004 x3, BTS 2009 x7, ATS 2019 x2). Lỗi hệ thống: S1 cổng bằng chứng lỏng (còn), S2 UA bị CDC chặn khiến 2 nguồn Mỹ chủ chốt bị ghi blocked oan, S3 không có trường 'bị thay', S4 tái lập bằng chứng. Thiếu nguồn: CDC cúm và CDC sởi (tải được), NICE NG250 (403), ATS 2025 (không mở), BTS chú giải 2015 (mở được), WHO Pocket book 2013 mục 6.4 (đã trong bộ đệm), WHO sởi 2022 (tùy chọn).",
+  "verdict": "ĐẠT về độ đúng dữ liệu của nhóm (25/25 ok, 0 fix, 0 error), kèm điều kiện: sửa hoặc gắn cờ 112 và các lỗi nhỏ (048, 049, 027, 065, 153, 025), xử lý S1 và S2, bổ sung M1-M3 và M6 trước đóng băng kho 15/10; M4 và M8 cần người dùng",
+  "auditor_model": "claude-sonnet-5",
+  "audited_file": "data/interim/foreign_parts/resp_infection.jsonl",
+  "audited_file_sha256": "8f3c7a3acbbd4289694bcdc7f507e268b2385711c96b538241b149dd886133bd",
+  "ledger_file": "data/interim/foreign_sources/resp_infection.jsonl",
+  "ledger_file_sha256": "13dbebc3fc551073b03bd4a440ff0dd20b9568510aceca5004a4dc5de0c562d0",
+  "report": "review/foreign_audit/resp_infection.md"
+}
