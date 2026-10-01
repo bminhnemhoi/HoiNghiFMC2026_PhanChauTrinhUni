@@ -1,0 +1,1169 @@
+{
+ "group": "hiv_pmtct",
+ "audit_date": "2026-10-02",
+ "n_total": 254,
+ "sampled": 35,
+ "ok": 18,
+ "fix": 16,
+ "error": 1,
+ "sample_ids": [
+  "F-hiv_pmtct-024",
+  "F-hiv_pmtct-037",
+  "F-hiv_pmtct-042",
+  "F-hiv_pmtct-070",
+  "F-hiv_pmtct-082",
+  "F-hiv_pmtct-091",
+  "F-hiv_pmtct-095",
+  "F-hiv_pmtct-104",
+  "F-hiv_pmtct-123",
+  "F-hiv_pmtct-128",
+  "F-hiv_pmtct-139",
+  "F-hiv_pmtct-146",
+  "F-hiv_pmtct-153",
+  "F-hiv_pmtct-155",
+  "F-hiv_pmtct-156",
+  "F-hiv_pmtct-157",
+  "F-hiv_pmtct-167",
+  "F-hiv_pmtct-174",
+  "F-hiv_pmtct-180",
+  "F-hiv_pmtct-185",
+  "F-hiv_pmtct-187",
+  "F-hiv_pmtct-189",
+  "F-hiv_pmtct-192",
+  "F-hiv_pmtct-196",
+  "F-hiv_pmtct-211",
+  "F-hiv_pmtct-212",
+  "F-hiv_pmtct-221",
+  "F-hiv_pmtct-222",
+  "F-hiv_pmtct-228",
+  "F-hiv_pmtct-230",
+  "F-hiv_pmtct-232",
+  "F-hiv_pmtct-234",
+  "F-hiv_pmtct-235",
+  "F-hiv_pmtct-237",
+  "F-hiv_pmtct-241"
+ ],
+ "sample_a_ids_25_whole_file": [
+  "F-hiv_pmtct-024",
+  "F-hiv_pmtct-037",
+  "F-hiv_pmtct-042",
+  "F-hiv_pmtct-070",
+  "F-hiv_pmtct-082",
+  "F-hiv_pmtct-091",
+  "F-hiv_pmtct-095",
+  "F-hiv_pmtct-104",
+  "F-hiv_pmtct-123",
+  "F-hiv_pmtct-128",
+  "F-hiv_pmtct-139",
+  "F-hiv_pmtct-156",
+  "F-hiv_pmtct-157",
+  "F-hiv_pmtct-167",
+  "F-hiv_pmtct-174",
+  "F-hiv_pmtct-180",
+  "F-hiv_pmtct-189",
+  "F-hiv_pmtct-196",
+  "F-hiv_pmtct-211",
+  "F-hiv_pmtct-221",
+  "F-hiv_pmtct-222",
+  "F-hiv_pmtct-230",
+  "F-hiv_pmtct-234",
+  "F-hiv_pmtct-235",
+  "F-hiv_pmtct-241"
+ ],
+ "sample_b_ids_10_new_records": [
+  "F-hiv_pmtct-146",
+  "F-hiv_pmtct-153",
+  "F-hiv_pmtct-155",
+  "F-hiv_pmtct-185",
+  "F-hiv_pmtct-187",
+  "F-hiv_pmtct-192",
+  "F-hiv_pmtct-212",
+  "F-hiv_pmtct-228",
+  "F-hiv_pmtct-232",
+  "F-hiv_pmtct-237"
+ ],
+ "sample_distinct_sources": 15,
+ "sample_systems": {
+  "WHO_global": 12,
+  "EU_UK": 14,
+  "US": 9
+ },
+ "strata": {
+  "old_F001_F133": {
+   "sampled": 10,
+   "ok": 6,
+   "fix": 3,
+   "error": 1
+  },
+  "new_F134_F254": {
+   "sampled": 25,
+   "ok": 12,
+   "fix": 13,
+   "error": 0
+  }
+ },
+ "error_ids": [
+  "F-hiv_pmtct-104"
+ ],
+ "fix_breakdown": {
+  "boundary_cmp": [
+   "F-hiv_pmtct-024"
+  ],
+  "edition_superseded_unmarked": [
+   "F-hiv_pmtct-037",
+   "F-hiv_pmtct-042",
+   "F-hiv_pmtct-156",
+   "F-hiv_pmtct-167",
+   "F-hiv_pmtct-196",
+   "F-hiv_pmtct-211",
+   "F-hiv_pmtct-221",
+   "F-hiv_pmtct-234",
+   "F-hiv_pmtct-235",
+   "F-hiv_pmtct-241",
+   "F-hiv_pmtct-185",
+   "F-hiv_pmtct-192",
+   "F-hiv_pmtct-212",
+   "F-hiv_pmtct-232"
+  ],
+  "quantity_type_mismatch": [
+   "F-hiv_pmtct-237"
+  ]
+ },
+ "value_level_only_count": {
+  "note": "Nếu không tính lỗi ấn bản bị thay chưa có dấu (13 EACS 12.0 và F-241), như cách đếm của các nhóm dengue và resp_infection: giá trị, đơn vị, quần thể, system, locator đúng ở 32/35, 2 fix khác (F-024, F-237), 1 error (F-104).",
+  "ok": 32,
+  "fix": 2,
+  "error": 1
+ },
+ "ci95_error_rate_two_sided_35": [
+  0.001,
+  0.149
+ ],
+ "ci95_error_rate_one_sided_upper_35": 0.129,
+ "ci95_fix_or_error_rate_two_sided_35": [
+  0.314,
+  0.66
+ ],
+ "ci95_srs25_only": {
+  "error": [
+   0.001,
+   0.204
+  ],
+  "fix_or_error": [
+   0.278,
+   0.687
+  ],
+  "counts": {
+   "sampled": 25,
+   "ok": 13,
+   "fix": 11,
+   "error": 1
+  },
+  "note": "mẫu B (10) là mẫu thêm theo tầng, nên khoảng tin cậy của 35 chỉ là gần đúng; khoảng của mẫu A là ngẫu nhiên đơn trên toàn tệp"
+ },
+ "verdict": "KHÔNG ĐẠT",
+ "verdict_note": "Giá trị và đơn vị đúng so với nguồn đã băm ở 34/35 bản ghi; KHÔNG ĐẠT (sửa được) vì: (1) 1 error trong mẫu, F-104, gán số mô tả nghiên cứu cho slot khuyến cáo và thuộc AASLD 2018 đã bị AASLD–IDSA 2025 thay; (2) 92/254 bản ghi (36,2%) thuộc ấn bản đã bị thay hoặc sửa mà chỉ 10 có dấu (EACS 12.0: 60 bản ghi, bị v13.0 thay; WHO 2021: 16 bản ghi, 9 đã đổi giá trị ở WHO 2025 hoặc 2026; WHO 2020 PMTCT-HBV, AASLD 2018, OI trẻ em 2009); (3) 5 bản ghi đưa số không phải khuyến cáo vào values (F-076, 104, 237, 238, 239) gây khớp giả với mẩu Bộ Y tế; (4) F-096 trích trang đã bị corrigendum sửa, first_version_date sai ở F-013 và F-027, 5 bản ghi gộp ô hoặc mã hóa lệch cần sửa; (5) thiếu nguồn chủ chốt: NIH/HHS (403), WHO lenacapavir 2025, WHO liều ARV nhi khoa 2026, EACS 13.0 (chỉ web), AASLD–IDSA 2025, UKHSA Green Book viêm gan B.",
+ "seed": 20261002,
+ "seed_method": "Mẫu A (25 bản ghi, rút trên TOÀN tệp): random.Random(20261002).sample(range(254), 25) trên danh sách dòng của data/interim/foreign_parts/hiv_pmtct.jsonl (Python 3.12.6). Thứ tự bốc thô (chỉ số 0-based): [41, 173, 36, 220, 234, 138, 94, 103, 179, 90, 233, 23, 166, 229, 127, 81, 69, 122, 155, 188, 221, 156, 240, 210, 195]; chỉ số sắp tăng: [23, 36, 41, 69, 81, 90, 94, 103, 122, 127, 138, 155, 156, 166, 173, 179, 188, 195, 210, 220, 221, 229, 233, 234, 240]. Mẫu B (10 bản ghi thêm trong các bản ghi mới, record_id lớn hơn F-hiv_pmtct-133, tức dòng 134..254 = 121 bản ghi): danh sách L gồm 106 chỉ số 0-based tăng dần của các bản ghi mới chưa nằm trong mẫu A (121 trừ 15), rồi random.Random(20261002).sample(L, 10) với đối tượng Random mới cùng hạt giống. Thứ tự bốc thô: [154, 231, 152, 211, 186, 191, 236, 184, 145, 227]; sắp tăng: [145, 152, 154, 184, 186, 191, 211, 227, 231, 236]. Hạt giống là ngày kiểm, chọn trước khi xem nội dung các bản ghi được rút. Tổng 35 bản ghi khác nhau (mẫu A có 15 bản ghi mới và 10 bản ghi cũ; vì vậy 25 trong 121 bản ghi mới đã được kiểm chi tiết).",
+ "per_record": [
+  {
+   "record_id": "F-hiv_pmtct-024",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "WHO_global",
+   "source": "WHO guidelines on the management of advanced HIV disease (2025)",
+   "version_date": "2025-12-18",
+   "locator": "Recommendations for diagnosing TB disease, Remarks, tr. 41 (PDF p.54)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✓✓✓ (biên cmp lệch)",
+   "checked": "WHO AHD 2025 PDF 54 (in 41); PDF 8, 13, 19",
+   "fix_category": "boundary_cmp",
+   "note": "CD4 < 200 hoặc giai đoạn 3–4 đúng ở PDF 54 (mục Remarks). Định nghĩa chính thức của cùng tài liệu (mục Definitions of key terms, PDF 8 và 13) là CD4 ≤ 200 (người ≥ 5 tuổi, lúc đến khám); bản ghi chọn cmp '<' của Remarks mà không nêu hai biên khác nhau ngay trong nguồn. Giá trị 200 và đơn vị đúng, ấn bản hiện hành (IRIS 2025-12-18). Đề xuất: note ghi cả hai biên hoặc đặt cmp '<=' theo định nghĩa chính thức."
+  },
+  {
+   "record_id": "F-hiv_pmtct-037",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Part VI Talaromycosis, Consolidation therapy, tr. 142 (PDF p.143)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 143 (in 142)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "Itraconazole 200 mg 2 lần/ngày (sau 3 ngày 3 lần/ngày), ít nhất 10 tuần: đúng, cmp '≥' đúng. Ấn bản 12.0 (10/2023) đã bị v13.0 (10/2025) thay, không có dấu ở bản ghi. Nhật ký thay đổi v12.1 sang v13.0 không nêu talaromycosis; giá trị v13.0 chưa kiểm được (chỉ có web/app)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-042",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Part VI Primary Prophylaxis tr. 136 (PDF p.137); PcP Notes on treatment tr. 137 (PDF p.138)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 137–138 (in 136–137)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "Ngừng co-trimoxazole khi CD4 > 100 và HIV-VL không phát hiện 3 tháng: đúng. Ấn bản EACS 12.0 bị thay bởi v13.0, không dấu; mục PCP không có trong nhật ký thay đổi."
+  },
+  {
+   "record_id": "F-hiv_pmtct-070",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "BHIVA guidelines on the management of HIV in pregnancy and the postpartum period 2025",
+   "version_date": "2025",
+   "locator": "Summary 'From Section 11.3 Diagnosing or excluding HIV', PDF p.30",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "BHIVA 2025 PDF 30",
+   "fix_category": null,
+   "note": "PCR cho trẻ nguy cơ cao trong 24 giờ đầu, 2, 6, 12 tuần: seq [0,2,6,12] tuần đúng; BHIVA 2025 (6/2025) là ấn bản hiện hành; system EU_UK đúng."
+  },
+  {
+   "record_id": "F-hiv_pmtct-082",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "CDC Preexposure Prophylaxis for the Prevention of HIV Infection in the United States – 202",
+   "version_date": "2021-12",
+   "locator": "Table 1a tr. 15 (PDF p.15); tr. 40 và 43 (PDF p.40, 43)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "CDC PrEP 2021 PDF 15, 40, 43",
+   "fix_category": null,
+   "note": "Tối đa 90 ngày thuốc mỗi lần kê (nên 90 ngày thay vì 30 ngày + 2 lần lĩnh): đúng. Trang CDC (cập nhật 30/4/2026) vẫn dẫn bản 2021 là hướng dẫn hiện hành."
+  },
+  {
+   "record_id": "F-hiv_pmtct-091",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "CDC Antiretroviral postexposure prophylaxis after sexual, injection drug use, or other non",
+   "version_date": "2025-05-08",
+   "locator": "Summary of recommendations; Table 4 Preferred and alternative HIV nPEP regimens",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "CDC nPEP 2025 (PMC12064164) mục Summary và Table 4; erratum PMC12445455",
+   "fix_category": null,
+   "note": "BIC/FTC/TAF hoặc DTG + (TAF hoặc TDF) + (FTC hoặc 3TC): đúng. Erratum của báo cáo (xét nghiệm NAT nền khi từng dùng thuốc tiêm kéo dài) không chạm mục này. Nhận xét nhẹ: key_drugs của mục BIC/FTC/TAF chỉ có bictegravir (F-hiv_pmtct-003 ghi thêm tenofovir-alafenamide), mã hóa không đồng nhất."
+  },
+  {
+   "record_id": "F-hiv_pmtct-095",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "WHO_global",
+   "source": "WHO updated recommendations on HIV clinical management: recommendations for a public healt",
+   "version_date": "2025-12-23",
+   "locator": "List of recommendations tr. xiv (PDF p.16)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO 2025 (IRIS 10665/384580) PDF 16 (in xiv)",
+   "fix_category": null,
+   "note": "3HP ưu tiên; isoniazid hằng ngày 6 hoặc 9 tháng là phác đồ thay thế: 6 và 9 tháng đúng; ấn bản hiện hành."
+  },
+  {
+   "record_id": "F-hiv_pmtct-104",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "AASLD 2018 Hepatitis B Guidance (Terrault NA et al., Hepatology 2018;67(4):1560-1599)",
+   "version_date": "2018-04",
+   "locator": "Section 'Hepatitis B in pregnancy', technical remarks",
+   "verdict": "error",
+   "criteria_abcde": "✗✓✗✓✓",
+   "checked": "AASLD 2018 (PMC5975958): technical remarks và đoạn bàn luận về thai kỳ; AASLD 2025 (slide AASLD, sha 763a79fe35c5, slide 10–12, 44)",
+   "fix_category": "value_not_recommendation",
+   "note": "Khoảng 0–3 tháng sau sinh là mô tả của «đa số nghiên cứu» trong phần technical remarks, không phải khuyến cáo. Chính văn bản nêu khuyến cáo ngừng thuốc dự phòng khi sinh hoặc tối đa 4 tuần sau sinh (câu có cụm 'or up to 4 weeks postpartum'); guidance statement nói ngừng 'lúc sinh hoặc sớm sau sinh' và theo dõi ALT tới 6 tháng. Bản ghi gán số của nghiên cứu cho slot khuyến cáo (text có ghi 'theo đa số nghiên cứu' nhưng topic hỏi thời điểm ngừng). Hậu quả: mẩu Bộ Y tế A-678_2025-038 («đến 3 tháng sau sinh») có thể khớp giả với AASLD, trong khi AASLD nói tối đa 4 tuần. Ngoài ra AASLD–IDSA 2025 (Hepatology, trực tuyến 4/11/2025) đã thay phần điều trị; bản ghi không có dấu. Đề xuất: sửa giá trị thành 0–1 tháng (khi sinh đến tối đa 4 tuần), ghi 'ấn bản 2018, bị thay', thêm bản ghi từ AASLD 2025 khi đọc được toàn văn."
+  },
+  {
+   "record_id": "F-hiv_pmtct-123",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (MMWR Recomm Rep 70(4))",
+   "version_date": "2021-07-23",
+   "locator": "Congenital syphilis: scenario 'congenital syphilis less likely' / 'possible'",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "CDC STI 2021 (PMC8344968) mục congenital syphilis, kịch bản 'less likely'",
+   "fix_category": null,
+   "note": "Điều trị đủ khi phác đồ phù hợp giai đoạn bắt đầu ≥ 30 ngày trước sinh (< 30 ngày thuộc kịch bản 'possible'): đúng. Erratum MMWR 2023;72(4):107–108 không chạm mục này. Bản 2021 vẫn hiện hành."
+  },
+  {
+   "record_id": "F-hiv_pmtct-128",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "WHO_global",
+   "source": "WHO guidelines for the treatment of Treponema pallidum (syphilis) (2016)",
+   "version_date": "2016-08-24",
+   "locator": "Recommendation 9, Executive summary tr. 5 (PDF p.13); §4.3 tr. 23 (PDF p.31)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO 2016 syphilis (IRIS 10665/249572) Rec. 9, PDF 13 và 31 (in 5 và 23)",
+   "fix_category": null,
+   "note": "Benzyl penicillin tĩnh mạch 100 000–150 000 U/kg/ngày × 10–15 ngày cho trẻ sinh từ mẹ chưa điều trị đủ hoặc giang mai bẩm sinh: đúng. WHO 2024 (PDF 17–18, 44) dẫn lại bản 2016 cho giang mai bẩm sinh nên chưa bị thay."
+  },
+  {
+   "record_id": "F-hiv_pmtct-139",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "WHO_global",
+   "source": "WHO Guidelines for the diagnosis, prevention and management of cryptococcal disease in HIV",
+   "version_date": "2018-03-02",
+   "locator": "Mục 3.8 Discontinuing fluconazole maintenance treatment, tr. 29 (PDF p.39)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO 2018 crypto (IRIS 10665/260399) mục 3.8 PDF 39 (in 29)",
+   "fix_category": null,
+   "note": "Trẻ 2–5 tuổi: ngừng duy trì fluconazole khi CD4% > 25% (hoặc > 750/mm3), ổn định và điều trị ≥ 1 năm; không ngừng ở trẻ < 2 tuổi: đúng. Bản 2022 (IRIS 10665/357088; bảng PDF 45) chỉ đổi giai đoạn tấn công; bản 2022 và AHD 2025 không nêu lại chi tiết theo tuổi nên bản 2018 vẫn là văn bản gốc. Note đã ghi 'Bản 2018'. Gợi ý: thêm câu của F-137 và F-138 (WHO 2025 không tách tuổi)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-156",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "PrEP, tr. 23 (PDF p.24): xét nghiệm HIV thế hệ 4 lặp lại sau 1 tháng; kiểm tra tuân thủ sau 1 tháng",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 24 (in 23)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "Xét nghiệm HIV thế hệ 4 lặp lại sau 1 tháng rồi mỗi 3 tháng; kiểm tra tuân thủ sau 1 tháng: đúng. Ấn bản bị thay không dấu; nhật ký v12.1 sang v13.0 nêu mục PrEP đổi (xét nghiệm RNA trước PrEP, chiến lược uống mới, mục LA-CAB và LA-LEN) nên lịch theo dõi có thể đã đổi, chưa kiểm được."
+  },
+  {
+   "record_id": "F-hiv_pmtct-157",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "CDC Preexposure Prophylaxis for the Prevention of HIV Infection in the United States – 202",
+   "version_date": "2021-12",
+   "locator": "Clinical follow-up and monitoring for oral PrEP, tr. 43 (PDF p.43)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "CDC PrEP 2021 PDF 43 (Page 43 of 108)",
+   "fix_category": null,
+   "note": "Có thể liên hệ/khám ở 1 tháng sau khởi đầu ('clinicians may wish'), tối thiểu mỗi 3 tháng: đúng; note đã ghi mức 'có thể'."
+  },
+  {
+   "record_id": "F-hiv_pmtct-167",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Part VI PcP — Alternative therapy (moderate-severe: iv/po; mild-moderate: po), tr. 137 (PDF p.138)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 138 (in 137)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "Clindamycin 600–900 mg 3 lần/ngày (tĩnh mạch hoặc uống) phối hợp primaquine 30 mg (base) mỗi ngày khi dị ứng sulfamide: đúng. Ấn bản bị thay không dấu; mục PCP không có trong nhật ký thay đổi."
+  },
+  {
+   "record_id": "F-hiv_pmtct-174",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "HIVMA/IDSA Primary Care Guidance for Providers of Care for Persons With HIV: 2024 Update (",
+   "version_date": "2024-10-12",
+   "locator": "mục 'Hepatitis A and B', khuyến cáo tr. 27 (PDF p.28)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "HIVMA/IDSA 2024 (bản chấp nhận đăng; in = PDF − 1) PDF 28",
+   "fix_category": null,
+   "note": "HBsAb < 10 mIU/mL sau loạt 1–2 tháng thì tiêm lại đủ loạt: đúng. Ấn bản hiện hành (Crossref: trực tuyến 2024-10-12); source ghi rõ 'bản chấp nhận đăng'."
+  },
+  {
+   "record_id": "F-hiv_pmtct-180",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "WHO_global",
+   "source": "WHO Consolidated guidelines on HIV prevention, testing, treatment, service delivery and mo",
+   "version_date": "2021-07-16",
+   "locator": "Table 6.5 (phụ nữ nhiễm HIV), tr. 279–280 (PDF p.322–323)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO 2021 Table 6.5 PDF 322–323 (in 279–280)",
+   "fix_category": null,
+   "note": "Sau 50 tuổi có thể ngừng sau 2 lần sàng lọc âm tính liên tiếp: đúng; locator chính xác đến bảng và trang."
+  },
+  {
+   "record_id": "F-hiv_pmtct-189",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "HIVMA/IDSA Primary Care Guidance for Providers of Care for Persons With HIV: 2024 Update (",
+   "version_date": "2024-10-12",
+   "locator": "Section 5 — Screening and Detection, tr. 33 (PDF p.34)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "HIVMA/IDSA 2024 PDF 34 (SECTION 5)",
+   "fix_category": null,
+   "note": "Nhũ ảnh 2 năm/lần cho người 40–74 tuổi theo USPSTF: đúng; ấn bản hiện hành."
+  },
+  {
+   "record_id": "F-hiv_pmtct-196",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Part IV Cancer: Screening Methods, tr. 65 (PDF p.66) — Prostate cancer",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 66 (in 65)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "Nam > 50 tuổi có tiên lượng sống > 10 năm: PSA 1–2 năm/lần: đúng. Ấn bản bị thay không dấu (nhật ký v13.0 sửa ung thư vú và hậu môn, không nêu tiền liệt tuyến)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-211",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Dyslipidaemia — Principles, tr. 76 (PDF p.77)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 77 (in 76)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "TG < 1,7 mmol/L (150 mg/dL) là nguy cơ thấp, > 2,3 mmol/L cân nhắc statin: đúng; cmp '≥ 1,7' là cách đọc ngược hợp lý. Ấn bản bị thay không dấu; v13.0 thêm hướng dẫn theo dõi lipid, ngưỡng chưa kiểm được."
+  },
+  {
+   "record_id": "F-hiv_pmtct-221",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Vaccination — HPV, tr. 99 (PDF p.100); Assessment tr. 8 (PDF p.9)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 100 (in 99) và PDF 9 (in 8)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "3 liều từ 9 đến 45 tuổi (bảng vắc xin) và 3 liều từ 9 đến 40 tuổi (bảng đánh giá): cả hai đúng, note nêu đúng mâu thuẫn nội bộ. Ấn bản bị thay không dấu; nhật ký v13.0 ghi đã thêm lịch 2 liều cho vắc xin HPV nên giá trị 'số liều' có thể đã đổi."
+  },
+  {
+   "record_id": "F-hiv_pmtct-222",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "US",
+   "source": "HIVMA/IDSA Primary Care Guidance for Providers of Care for Persons With HIV: 2024 Update (",
+   "version_date": "2024-10-12",
+   "locator": "mục 'MMR, HPV, VZV', khuyến cáo và tóm tắt, tr. 29 (PDF p.30)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "HIVMA/IDSA 2024 PDF 30",
+   "fix_category": null,
+   "note": "9–26 tuổi khuyến cáo tiêm; 27–45 tuổi theo quyết định chung: đúng."
+  },
+  {
+   "record_id": "F-hiv_pmtct-230",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "WHO_global",
+   "source": "WHO Model Formulary for Children 2010",
+   "version_date": "2010",
+   "locator": "Codeine phosphate, tr. 23 (PDF p.41)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO Model Formulary for Children 2010 PDF 41 (in 23)",
+   "fix_category": null,
+   "note": "Codeine uống 0,5–1 mg/kg mỗi 4–6 giờ khi cần, tối đa 240 mg/ngày (sơ sinh, nhũ nhi, trẻ em): đúng. IRIS không có ấn bản mới hơn của tài liệu. Lưu ý: bản gốc dựa trên Model List 2009 và WHO đã rút hướng dẫn đau trẻ em 2012 (IRIS ghi Retracted; xem sổ nguồn), nên tính hiện hành của liều codeine ở trẻ sơ sinh chưa kiểm được bằng nguồn WHO nào khác."
+  },
+  {
+   "record_id": "F-hiv_pmtct-234",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Dose Adjustment of ARVs for Impaired Renal Function, tr. 54 (PDF p.55); chú thích iv tr. 55 (PDF p.56)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 55 (in 54; đã dựng ảnh bảng)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "TDF 300 mg mỗi 48 giờ khi eGFR 30–49: đúng theo ảnh bảng (cột ≥ 50 / 30–49 / 10–29 / < 10 / lọc máu). Ấn bản bị thay không dấu; nhật ký v13.0 chỉ thêm TLD và ghi chú BIC/FTC/TAF ở bảng thận nên giá trị TDF có thể không đổi."
+  },
+  {
+   "record_id": "F-hiv_pmtct-235",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Dose Adjustment of ARVs for Impaired Renal Function, tr. 54 (PDF p.55); chú thích iv tr. 55 (PDF p.56)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 55 (in 54; ảnh bảng)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "TDF mỗi 72–96 giờ chỉ khi không có thuốc thay thế ở eGFR 10–29 (ô chính ghi 'không khuyến cáo'): đúng. Ấn bản bị thay không dấu (như F-234)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-241",
+   "stratum": "A (rút trên toàn tệp)",
+   "system": "WHO_global",
+   "source": "WHO Consolidated guidelines on HIV prevention, testing, treatment, service delivery and mo",
+   "version_date": "2021-07-16",
+   "locator": "Table A1.2 chú thích b, tr. 507 (PDF p.550); bảng liều tr. 506 (PDF p.549)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "WHO 2021 Table A1.2 chú thích b PDF 550 (in 507); WHO 2026 dosing PDF 21 (Bảng 8, chú thích c)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "EFV không khuyến cáo cho trẻ < 3 tuổi và < 10 kg: đúng cho Annex 1 (2021). Annex 1 đã được thay bằng 'WHO optimal antiretroviral dosing guidance … paediatric populations' (2026-05-06; IRIS 10665/385571; hiệu đính 18/6/2026), bản này nêu cùng giá trị (< 3 tuổi và < 10 kg). Note của bản ghi nói 'WHO 2025 chỉ nêu không dùng EFV cho trẻ < 3 tuổi' (đúng với WHO 2025 nhưng không dẫn bản 2026 và không có dấu 'bị thay'). Giá trị không đổi."
+  },
+  {
+   "record_id": "F-hiv_pmtct-146",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "WHO_global",
+   "source": "WHO Consolidated guidelines on HIV prevention, testing, treatment, service delivery and mo",
+   "version_date": "2021-07-16",
+   "locator": "Table 4.8 chú thích b, tr. 141 (PDF p.184); tr. 145 (PDF p.188)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO 2021 Table 4.8 chú thích b PDF 184 (in 141) và PDF 188 (in 145)",
+   "fix_category": null,
+   "note": "DTG 50 mg 2 lần/ngày thêm vào phác đồ bậc ba (cùng DRV/r 600/100 mg 2 lần/ngày): đúng. WHO 2025 Bảng 3.3 thay bảng nối tiếp 2021 nhưng không nêu lại DTG 2 lần/ngày ở bậc ba và cũng không bác bỏ (không nằm trong danh sách khuyến cáo đã xét)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-153",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "WHO_global",
+   "source": "WHO Consolidated guidelines on HIV prevention, testing, treatment, service delivery and mo",
+   "version_date": "2021-07-16",
+   "locator": "Bảng độc tính ARV — TDF, tr. 171 (PDF p.214)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO 2021 bảng độc tính ARV PDF 214 (in 171)",
+   "fix_category": null,
+   "note": "Không khởi đầu TDF khi eGFR < 50 mL/phút: đúng; WHO 2025 không đổi ngưỡng."
+  },
+  {
+   "record_id": "F-hiv_pmtct-155",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "WHO_global",
+   "source": "WHO Technical brief: what's the 2+1+1? Event-driven oral PrEP to prevent HIV for men who h",
+   "version_date": "2019-07-22",
+   "locator": "Table 2 'When ED-PrEP could be considered', tr. 8 (PDF p.10); Fig. 2 tr. 10 (PDF p.12)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO technical brief 2019 PDF 10 và 12 (in 8 và 10)",
+   "fix_category": null,
+   "note": "ED-PrEP phù hợp khi quan hệ tình dục < 2 lần/tuần trung bình, hằng ngày nếu tần suất cao hơn hoặc khó dự đoán; chỉ cho nam quan hệ với nam: đúng; note ghi đúng phạm vi (partial). WHO 2021 (PDF 112) dẫn lại phương án 2+1+1."
+  },
+  {
+   "record_id": "F-hiv_pmtct-185",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Part IV Cancer: Screening Methods, tr. 65 (PDF p.66) — Cervical cancer",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 66 (in 65), hàng Cervical cancer",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "PAP hoặc tế bào học lỏng mỗi 1–3 năm (phụ nữ > 21 tuổi): đúng. Ấn bản bị thay không dấu; mục ung thư cổ tử cung không có trong nhật ký v13.0."
+  },
+  {
+   "record_id": "F-hiv_pmtct-187",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "US",
+   "source": "HIVMA/IDSA Primary Care Guidance for Providers of Care for Persons With HIV: 2024 Update (",
+   "version_date": "2024-10-12",
+   "locator": "Section 5 — Screening and Detection, tr. 33 (PDF p.34); tr. 36 (PDF p.37)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "HIVMA/IDSA 2024 PDF 34 và 37",
+   "fix_category": null,
+   "note": "Pap và HPV cùng bình thường (từ 30 tuổi) thì sàng lọc tiếp sau 3 năm: đúng; note nêu đây là đồng xét nghiệm, không phải DNA HPV đơn thuần."
+  },
+  {
+   "record_id": "F-hiv_pmtct-192",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Part IV Cancer: Screening Methods, tr. 65 (PDF p.66) — Anal cancer",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 66 (in 65), hàng Anal cancer",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "Khám trực tràng, nội soi hậu môn độ phân giải cao và tế bào học hậu môn mỗi 1–3 năm (MSM và người có loạn sản liên quan HPV): đúng. Ấn bản bị thay không dấu; nhật ký v13.0 có sửa mục ung thư hậu môn (sàng lọc trong 1 năm sau HSIL hoặc ung thư âm hộ; phương án khi không có HRA), khoảng cách 1–3 năm chưa kiểm được."
+  },
+  {
+   "record_id": "F-hiv_pmtct-212",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Bone Disease: Screening and Diagnosis, chú thích ii, tr. 78 (PDF p.79)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 79 (in 78), chú thích ii",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "BMI ≤ 19 kg/m2 là yếu tố nguy cơ cổ điển của loãng xương/gãy xương: đúng. Ấn bản bị thay không dấu; nhật ký v13.0 ghi 'định nghĩa và yếu tố nguy cơ cập nhật' ở mục xương nên có thể đổi."
+  },
+  {
+   "record_id": "F-hiv_pmtct-228",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "WHO_global",
+   "source": "WHO Model Formulary for Children 2010",
+   "version_date": "2010",
+   "locator": "Paracetamol, tr. 20 (PDF p.38)",
+   "verdict": "ok",
+   "criteria_abcde": "✓✓✓✓✓",
+   "checked": "WHO Model Formulary for Children 2010 PDF 38 (in 20)",
+   "fix_category": null,
+   "note": "Paracetamol trẻ sơ sinh 10 mg/kg mỗi 6–8 giờ khi cần, tối đa 4 liều/24 giờ: đúng."
+  },
+  {
+   "record_id": "F-hiv_pmtct-232",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "EU_UK",
+   "source": "EACS Guidelines version 12.0 (European AIDS Clinical Society, October 2023)",
+   "version_date": "2023-10",
+   "locator": "Dose Adjustment of ARVs for Impaired Renal Function, tr. 54 (PDF p.55); chú thích iv tr. 55 (PDF p.56)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✓✗✓✓",
+   "checked": "EACS 12.0 PDF 55 (in 54; ảnh bảng)",
+   "fix_category": "edition_superseded_unmarked",
+   "note": "FTC 200 mg mỗi 96 giờ khi eGFR < 10 (không lọc máu): đúng theo ảnh bảng. Ấn bản bị thay không dấu; bảng thận v13.0 chỉ ghi thêm TLD và BIC/FTC/TAF."
+  },
+  {
+   "record_id": "F-hiv_pmtct-237",
+   "stratum": "B (thêm, rút trong bản ghi mới)",
+   "system": "WHO_global",
+   "source": "WHO Guidelines for the management of symptomatic sexually transmitted infections (2021)",
+   "version_date": "2021-07-09",
+   "locator": "10.5 Treatment of genital ulcer disease, tr. 74 (PDF p.86); Table 7 tr. 75 (PDF p.87)",
+   "verdict": "fix",
+   "criteria_abcde": "✓✗✓✓✓",
+   "checked": "WHO 2021 symptomatic STI (IRIS 10665/342523) PDF 86–87 (in 74–75)",
+   "fix_category": "quantity_type_mismatch",
+   "note": "WHO nêu người dùng điều trị ức chế herpes có thể được đánh giá lại sau 1 năm (acyclovir 400 mg 2 lần/ngày; famciclovir 250 mg 2 lần/ngày); không nêu thời gian điều trị cố định. 12 tháng là mốc đánh giá lại, không phải thời gian điều trị, trong khi topic hỏi 'thời gian điều trị ức chế': giá trị 12 tháng có thể khớp giả với mẩu Bộ Y tế «6–12 tháng» (A-5968_2021-p117-334, -399, -403). Note đã nêu 'mốc đánh giá lại chứ không phải thời gian điều trị'. Cùng loại: F-hiv_pmtct-238 (WHO 2016) và 239 (CDC 2021). Đề xuất: đổi topic thành 'mốc đánh giá lại' hoặc bỏ khỏi so sánh xung đột (ghi 'không nêu thời gian cố định')."
+  }
+ ],
+ "issues": [
+  "I1 F-hiv_pmtct-104 [error, trong mẫu]: Giá trị 0–3 tháng sau sinh là mô tả của đa số nghiên cứu trong technical remarks của AASLD 2018, không phải khuyến cáo; văn bản nêu khuyến cáo ngừng khi sinh hoặc tối đa 4 tuần sau sinh. Hậu quả: mẩu Bộ Y tế A-678_2025-038 (đến 3 tháng sau sinh) có thể khớp giả. Sửa thành 0–1 tháng, ghi ấn bản 2018 bị AASLD–IDSA 2025 thay. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep ec4f5cf1be9e \"or up to 4 weeks postpartum\" ; PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep ec4f5cf1be9e \"discontinued at birth to 3 months postpartum\"",
+  "I2 F-hiv_pmtct-237 (cùng loại: 238, 239) [fix, trong mẫu]: Giá trị 12 tháng là mốc đánh giá lại điều trị ức chế herpes, không phải thời gian điều trị; WHO không nêu thời gian cố định. Topic hỏi thời gian điều trị nên có thể khớp giả với mẩu Bộ Y tế 6–12 tháng. Đổi topic thành mốc đánh giá lại hoặc loại khỏi so sánh xung đột. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep b4882bbefbdd \"may be assessed after one year\"",
+  "I3 F-hiv_pmtct-024 [fix, trong mẫu]: AHD 2025: PDF 54 ghi CD4 dưới 200 hoặc giai đoạn 3–4 (bản ghi dùng), PDF 8 và 13 (định nghĩa chính thức) ghi CD4 ≤ 200; bản ghi không nêu hai biên khác nhau. Ghi cả hai hoặc đặt cmp theo định nghĩa chính thức. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 865ab98747ac \"cd4 cell count ≤200\" ; PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 865ab98747ac \"WHO stage 3 or 4 AIDS-defining illness\"",
+  "I4 F-hiv_pmtct-037, 042, 156, 167, 185, 192, 196, 211, 212, 221, 232, 234, 235 (13 bản ghi EACS 12.0 trong mẫu) [fix, trong mẫu]: Giá trị đúng với EACS 12.0 (đã đối chiếu từng ô; bảng thận F-232, 234, 235 dựng ảnh) nhưng ấn bản đã bị EACS 13.0 (10/2025) thay và bản ghi không có dấu; trong 60 bản ghi EACS, 23 nằm ở mục mà nhật ký thay đổi v13.0 ghi có sửa (F-221: thêm lịch 2 liều HPV; F-212, F-211, F-156, F-192: mục xương, lipid, PrEP, hậu môn). Thêm note ấn bản 12.0 bị thay bởi 13.0, giá trị 13.0 chưa kiểm được (web/app); cần người mở bản web để đối chiếu các mục đã sửa. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 2dfc1125a50f \"3 doses between ages 9 and 45\" ; https://eacs.sanfordguide.com/en/about/changes-v12-1-to-v13 (nhật ký thay đổi) ; Crossref DOI 10.1111/hiv.70120 (EACS 13.0, trực tuyến 2025-10-15)",
+  "I5 F-hiv_pmtct-241 [fix, trong mẫu]: Annex 1 (2021) đã được WHO optimal antiretroviral dosing guidance 2026 (IRIS 10665/385571) thay; giá trị EFV (dưới 3 tuổi và dưới 10 kg) không đổi (Bảng 8 chú thích c, PDF 21) nhưng note chỉ nêu WHO 2025 và không có dấu bị thay. Ghi ấn bản bị thay và dẫn bản 2026. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 635c9653c9f6 \"weighing less than 10 kg\" ; https://iris.who.int/server/api/core/bitstreams/4c00671d-bd97-4eaf-9868-4319d481b094/content (PDF 21)",
+  "I6 F-hiv_pmtct-096 [fix, ngoài mẫu]: Locator dẫn tóm tắt tr. xxxi (PDF 37) của WHO HBV 2024; Corrigenda 21/02/2025 (cùng PDF, trang 5–8) xóa điều kiện HBV DNA từ 200 000 IU/mL hoặc HBeAg dương khỏi câu khuyến cáo ở tr. xxxi (chỉ còn: mọi phụ nữ HBsAg dương). Chương 7 (PDF 111), Bảng 7.1 (PDF 113) và bản hợp nhất WHO 2026-02-15 (PDF 13, 39, 62) vẫn giữ điều kiện. Note của bản ghi đã nêu mâu thuẫn nhưng để cần người kiểm; đề xuất dẫn WHO 2026 làm nguồn chính và ghi corrigendum. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep e44231194db4 \"Page xxxi, lines 26\" ; PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 75d9587141cf \"is recommended for all HBV-positive\"",
+  "I7 F-hiv_pmtct-013, F-hiv_pmtct-027 [fix, ngoài mẫu]: first_version_date sai: F-013 ghi 2016-06-06 nhưng ngưỡng thất bại vi rút học trên 1000 bản sao/mL (2 lần cách 3 tháng, sau 6 tháng ARV) đã có trong WHO 2013 (IRIS 10665/85321, 2013-06-26, PDF 133); F-027 ghi 2018-03-02 nhưng sàng lọc CrAg khi CD4 dưới 100 đã có (khuyến cáo có điều kiện) trong WHO 2011 (IRIS 10665/44786, PDF 21). 16 bản ghi có first_version_date; chỉ số lùi tới ấn bản đệm có sẵn, chưa kiểm ấn bản đầu tiên. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 84040c48ac35 \"viral failure is defined\" ; WHO 2013: https://iris.who.int/server/api/core/bitstreams/d32eaf43-2dfc-464f-af77-0ec3d2acbebc/content (PDF 133) ; WHO 2011: https://iris.who.int/server/api/core/bitstreams/ea929787-4c48-4e39-b3de-33eb5c25dfd1/content (PDF 21)",
+  "I8 F-hiv_pmtct-076 [fix, ngoài mẫu]: Giá trị 20 ngày là dữ liệu dược động học thăm dò của CDC PrEP 2021 (PDF 43), CDC nói chưa có đồng thuận nồng độ bảo vệ; không phải khuyến cáo thời gian chờ ở nữ. Loại khỏi so sánh xung đột hoặc đổi thành bản ghi không nêu khuyến cáo. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep af24f26879c9 \"cervicovaginal tissues at approximately 20 days\"",
+  "I9 F-hiv_pmtct-068, F-hiv_pmtct-085 [fix, ngoài mẫu]: F-068: kháng thể lúc 18 tháng hoặc 3 tháng sau ngừng bú, mốc nào muộn hơn: thiếu cmp ≥ nên 18 tháng bị đọc là mốc cố định. F-085: giá trị thứ hai lo 48, hi 72, cmp ≤ là khoảng kèm cmp (duy nhất trong kho), nguồn ghi không muộn hơn 48/72 giờ: tách thành hai giá trị ≤ 48 và ≤ 72 hoặc dùng 72 giờ kèm note. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 635c9653c9f6 \"whichever is later\" ; PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 2dfc1125a50f \"no later than 48/72 hours\"",
+  "I10 F-hiv_pmtct-106 [fix, ngoài mẫu]: ACIP 2018: liều VGB sơ sinh trong 24 giờ cho trẻ mẹ HBsAg âm. ACIP họp 4–5/12/2025 (trang CDC); nguồn thứ cấp ghi phiếu 8–3 ngày 5/12/2025 chấm dứt khuyến cáo phổ cập; chưa xác minh quyết định chấp nhận của CDC và lịch 2026. Người dùng cần kiểm bằng nguồn chính; trong lúc chờ, gắn cờ cần kiểm. Locator hiện gồm mục New or updated recommendations của tóm tắt 2018 (mục nêu thay đổi); nên bỏ mục này và giữ Table 1 chú thích § hoặc mục khuyến cáo liều sơ sinh. Tái hiện: https://www.cdc.gov/acip/meetings/index.html (phiên 4–5/12/2025)",
+  "I11 F-hiv_pmtct-098, F-hiv_pmtct-101 [fix, ngoài mẫu]: AASLD–IDSA 2025 (slide chính thức của AASLD đã có trong bộ đệm): ngưỡng trên 200 000 IU/mL không đổi nhưng khuyến cáo MẠNH và TDF hoặc TAF từ tuần thai 28; F-098 còn ghi có điều kiện, F-101 ghi 3 tháng cuối thai kỳ. Cập nhật hoặc ghi bị thay. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 763a79fe35c5 \"gestational week 28\"",
+  "I12 F-hiv_pmtct-132 [fix, ngoài mẫu]: WHO 2018: 1 tuần AmB-d + flucytosine rồi 1 tuần fluconazole từng là phác đồ ưu tiên; từ 2022 là phác đồ thay thế (ưu tiên: L-AmB liều đơn 10 mg/kg + 14 ngày flucytosine + fluconazole, đã có ở F-133). Ghi ấn bản 2018 bị thay. Tái hiện: https://iris.who.int/server/api/core/bitstreams/f5954a67-f604-4442-bb2f-5bb06894c791/content (bảng PDF 45)",
+  "I13 F-hiv_pmtct-002, 006, 007, 008, 009, 011, 050, 051, 144, 149, 150, 152 (WHO 2021) [fix, ngoài mẫu]: Các giá trị WHO 2021 đã đổi ở WHO 2025 (Bảng 3.2, 3.3; khuyến cáo dự phòng cho trẻ phơi nhiễm) hoặc WHO 2026 (liều ARV nhi khoa); chi tiết từng bản ghi ở mục 4. F-007, 008, 009, 011, 050, 051, 144, 149, 152 đã đổi giá trị; F-002, 006 một phần; F-150 không còn được nêu. Mỗi bản ghi cần dấu bị thay bởi và liên kết tới bản ghi mới (đã có F-001, 012, 052 đến 054; chưa có bản ghi nào từ WHO 2026 dosing). Tái hiện: WHO 2025 PDF 46–47, 70: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 2114e66b50da \"ABC/3TC-DTG\" ; WHO 2026: https://iris.who.int/server/api/core/bitstreams/4c00671d-bd97-4eaf-9868-4319d481b094/content (PDF 12, 13, 15, 18, 20, 21)",
+  "I14 F-hiv_pmtct-100, F-hiv_pmtct-103 [fix, ngoài mẫu]: WHO 2020 (từ tuần thai 28; đến ít nhất khi sinh) đúng cho 2020 nhưng đã đổi ở WHO 2024 (tốt nhất từ 3 tháng giữa thai kỳ; đến khi sinh hoặc hoàn thành loạt vắc xin của trẻ, đã có F-099 và F-102). Thêm dấu bị thay. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep 5fc9ce577f0f \"28th week of pregnancy\"",
+  "I15 F-hiv_pmtct-091, 092 (so với 003) [ghi chú, ngoài mẫu]: key_drugs của mục BIC/FTC/TAF: F-091 và F-092 chỉ có bictegravir, F-003 có thêm tenofovir-alafenamide. Không sai giá trị nhưng mã hóa không đồng nhất; thống nhất trước khi dùng tập hợp thuốc để chấm."
+ ],
+ "systematic_issues": [
+  "S1 (Ấn bản bị thay không có dấu ở bản ghi (mức hệ thống)): 92/254 bản ghi (36,2%; 40 trong F-001..133, 52 trong F-134..254) thuộc ấn bản đã bị ấn bản mới hơn thay hoặc sửa; chỉ 10 có dấu (F-144, 238, 241 và 7 bản ghi OI trẻ em 2009), 82 không dấu. Họ lớn nhất: EACS 12.0 (60 bản ghi, bị v13.0 thay; 23 bản ghi nằm ở mục nhật ký v13.0 ghi có sửa), WHO 2021 (16 bản ghi, 9 đã đổi giá trị ở WHO 2025 hoặc 2026), OI trẻ em 2009 (7), AASLD 2018 (3), WHO 2020 PMTCT-HBV (3), WHO crypto 2018 (1), ACIP 2018 (1, cần xác minh), WHO herpes 2016 (1). ForeignRecord (extra=forbid) không có trường superseded_by và vnsoc.match.candidates chỉ xếp theo trùng từ của topic; vì vậy dấu duy nhất là note. Đề xuất: theo quy ước của nhóm tb (note: ấn bản YYYY, bị thay bởi …; giá trị không đổi/ĐÃ ĐỔI: xem F-…) cho 82 bản ghi; ưu tiên 9 bản ghi WHO 2021 đã đổi giá trị và 23 bản ghi EACS ở mục đã sửa; thêm bản ghi mới từ WHO 2026 dosing và, khi có, EACS 13.0.",
+  "S2 (first_version_date là ấn bản đệm sớm nhất, chưa phải ấn bản đầu tiên): 16 bản ghi có first_version_date (F-013, 022, 027, 031, 050, 051, 055, 056, 111, 114, 116, 118 đến 122); 2 sai đã xác minh (F-013: 2013, F-027: 2011; xem I7). Phần còn lại chưa kiểm được. Đề xuất: bỏ trường ở các bản ghi chưa kiểm ấn bản đầu tiên, hoặc kiểm từng ấn bản trước.",
+  "S3 (Giá trị không phải khuyến cáo hoặc trả lời đại lượng khác): F-104 (mô tả nghiên cứu), F-076 (dữ liệu dược động học), F-237, 238, 239 (mốc đánh giá lại không phải thời gian điều trị). Cả 5 bản ghi đều có chú thích của người thu thập nhưng giá trị số vẫn nằm trong values nên bộ ghép sẽ coi là giá trị đối chiếu và có thể tạo khớp giả (ví dụ A-678_2025-038, A-5968_2021-p117-334). Đề xuất: không đưa số vào values (dùng cat/không nêu) hoặc thêm cờ loại khỏi so sánh xung đột.",
+  "S4 (Bản ghi gộp nhiều ô hoặc mã hóa lệch): Xem mục 5: F-066, 068, 079, 085, 093 cần tách hoặc sửa; F-071, 073, 064, 083, 084, 027 chỉ cần cắt chữ hoặc thêm bản ghi; F-075, 090 đúng. Quét toàn kho: chỉ F-085 có cmp trên khoảng lo≠hi; 0 bản ghi lo>hi; mọi giá trị số có đơn vị; mọi key_drugs (17 khóa) có trong configs/grading.yaml.",
+  "S5 (Trang đã sửa chính thức nhưng bản ghi vẫn trích trang cũ): Chỉ F-096 (xem I6). Quét toàn kho: 0 locator trỏ tới trang đính chính hay bảng thay đổi, 0 trang được trích có chữ corrigenda hoặc erratum; 1 locator (F-106) trỏ mục New or updated recommendations của bản tóm tắt ACIP 2018 (mục nêu thay đổi, không phải trang đính chính). Erratum MMWR của CDC STI 2021, CDC nPEP 2025 và ACIP viêm gan A 2020 đã đọc: không chạm giá trị nào của kho.",
+  "S6 (Nguồn Mỹ chủ chốt về HIV thiếu hoàn toàn): Toàn bộ hướng dẫn NIH/HHS (ARV người lớn, ARV nhi, perinatal, OI người lớn, OI nhi) bị chặn 403 Cloudflare (thử lại 2/10/2026: clinicalinfo.hiv.gov vẫn 403). Hệ US của nhóm chỉ còn CDC PrEP, nPEP, STI, ACIP, HIVMA/IDSA chăm sóc ban đầu, AASLD 2018 và OI trẻ em 2009; mọi slot phác đồ ARV, dự phòng chu sinh và OI người lớn không có đối chiếu US. Cần người dùng mở tay hoặc quyết định chấp nhận khoảng trống (xem mục 6).",
+  "S7 (Trang web động đổi mã băm khi tải lại): Tải lại 39 URL: 34 trùng sha256; 5 lệch đều là trang HTML động (AHA newsroom F-201/202, PMC bài ADA 2026 F-207/208/218/219, hai trang USPSTF F-213/216/217, và XML PMC CDC STI 2021 chỉ khác trường ngày xuất ở metadata, đã so từng câu: nội dung giá trị không đổi). Không ảnh hưởng giá trị nhưng page_sha256 của nhóm này không tái tạo được bằng tải lại; nên lưu ngày truy cập và xem như bằng chứng đã đọc."
+ ],
+ "missing_key_sources": [
+  "M1 NIH/HHS (clinicalinfo.hiv.gov): Perinatal; Adult and Adolescent ARV; Adult and Adolescent OI; Pediatric ARV; Pediatric OI (bản hiện hành): Đã có trong sổ nguồn dưới trạng thái blocked (dòng 21 đến 24, 53, 54). Tôi thử lại 2/10/2026: clinicalinfo.hiv.gov (trang perinatal, adult-and-adolescent-arv, PDF perinatal) trả 403; NCBI Bookshelf NBK586304 trả reCAPTCHA. Ảnh hưởng: không có đối chiếu US cho phác đồ ARV bậc 1 và 2, dự phòng ARV cho trẻ phơi nhiễm (liều và thời gian AZT, ngưỡng tải lượng mẹ), OI người lớn, điều kiện dùng LPV/r hoặc DRV/r ở trẻ; 7 bản ghi OI trẻ em 2009 là thế chân. Cần người dùng mở tay, lưu PDF hoặc ghi giá trị kèm ngày truy cập.",
+  "M2 EACS Guidelines 13.0 (10/2025): Có trong sổ nguồn (dòng 25) với trạng thái not_found vì chỉ có web/app (eacs.sanfordguide.com), không có PDF để băm; Crossref DOI 10.1111/hiv.70120 (HIV Medicine, trực tuyến 2025-10-15) xác nhận ấn bản. 60 bản ghi nhóm EU_UK dựa vào v12.0; cần người mở bản web để đối chiếu 23 bản ghi ở mục đã sửa (nhật ký thay đổi) trước khi dùng làm giá trị hiện hành.",
+  "M3 WHO Guidelines on lenacapavir for HIV prevention and testing strategies for long-acting injectable PrEP (2025-07-11): KHÔNG có trong sổ nguồn. IRIS 10665/381892 (2025-07-11), DOI 10.2471/B09477 (Crossref). Đây là hướng dẫn WHO hiện hành mới nhất về PrEP; các bản ghi PrEP của kho chỉ từ WHO 2021 (F-071, 081, 158), brief 2019 (F-155), CDC 2021, EACS 12.0. Cần tải, băm và thêm bản ghi cho slot PrEP (tần suất xét nghiệm HIV, lịch theo dõi).",
+  "M4 WHO optimal antiretroviral dosing guidance: recommendations for dosing medicines for HIV prevention and treatment in paediatric populations (2026-05-06; hiệu đính 18/6/2026): KHÔNG có trong sổ nguồn. IRIS 10665/385571, DOI 10.2471/B09711. Thay Annex 1 (liều ARV nhi khoa) của WHO 2021 mà 10 bản ghi của kho dựa vào (F-008, 009, 143, 144, 148 đến 152, 241); bản này có giá trị khác ở 4 slot (DTG ở sơ sinh, hạt LPV/r ở sơ sinh, ngưỡng chuyển sang viên nén, AZT). Cần tải, băm, thêm bản ghi và đánh dấu bản ghi 2021.",
+  "M5 AASLD–IDSA Practice Guideline on treatment of chronic hepatitis B (Hepatology 2025) và EASL CPG HBV 2025: AASLD–IDSA 2025 (DOI 10.1097/HEP.0000000000001549) không có trong sổ nguồn dưới tên đầy đủ; dòng 18 chỉ ghi AASLD 2025 chưa đọc (403). Toàn văn không mở truy cập; bộ slide chính thức của AASLD (sha 763a79fe35c5) đã nằm trong bộ đệm nhưng chưa bản ghi nào dùng. EASL CPG HBV 2025 (J Hepatol 2025; DOI 10.1016/j.jhep.2025.03.018) bị chặn 403 (dòng 26): hệ EU_UK không có đối chiếu viêm gan B mẹ–con. Cần người dùng lấy toàn văn hai tài liệu, hoặc chấp nhận dùng slide AASLD (chỉ nêu khuyến cáo chính).",
+  "M6 UKHSA Green Book, chương 18 Hepatitis B (cập nhật 24/2/2026; PDF bản 5/2/2026): KHÔNG có trong sổ nguồn. URL: gov.uk/government/publications/hepatitis-b-the-green-book-chapter-18. Là đối chiếu EU_UK chính thức cho tiêm VGB cho trẻ sinh từ mẹ nhiễm HBV (trong 24 giờ sau sinh, HBIG, xét nghiệm giọt máu khô lúc 12–18 tháng); nhóm EU_UK hiện không có bản ghi nào về VGB sơ sinh.",
+  "M7 WHO cryptococcal 2022 (IRIS 10665/357088): Sổ nguồn dòng 5 ghi blocked (không băm được). Tôi tải được cùng URL ngày 2/10/2026 (200 OK, 5 182 643 byte, 64 trang, sha256 9109100b97e686d57ed241b89524a42a3e0dd7628cfeb70e92fdffd341545207); đề nghị chạy lại sources fetch để băm và thêm bản ghi.",
+  "M8 BHIVA hướng dẫn ART người lớn 2022 (HIV Medicine 2022; DOI 10.1111/hiv.13446) và BASHH/BHIVA PEP, PrEP: KHÔNG có trong sổ nguồn. Hệ EU_UK chỉ có EACS 12.0 và BHIVA thai kỳ 2025; thiếu đối chiếu Anh cho phác đồ ARV người lớn, PEP, PrEP. Mức ưu tiên thấp hơn M1 đến M6.",
+  "M9 Lịch tiêm chủng CDC 2026 và quyết định ACIP về liều VGB sơ sinh (tùy chọn nhưng cần để chốt F-106): Trang CDC đọc được ghi lịch 2/7/2025 và danh sách cuộc họp ACIP có phiên 4–5/12/2025; chưa có nguồn chính về quyết định. Cần người kiểm.",
+  "M10 WHO 2024 Consolidated guidelines on differentiated HIV testing services (IRIS 10665/378162) và WHO 2022 key populations (IRIS 10665/360601) — tùy chọn: Không có trong sổ nguồn. Tôi đã đọc bản 2024 cho chẩn đoán sớm ở trẻ (PDF 24, 116–117): nhắc lại khuyến cáo 2021 và xét nghiệm lúc sinh chỉ là phần bổ sung tùy chọn, nên F-066 đến 068 không bị thay; chỉ cần nếu muốn nguồn mới hơn."
+ ],
+ "superseded_edition_records": {
+  "n_total": 92,
+  "n_of_254": "36.2%",
+  "n_in_old_F001_F133": 40,
+  "n_in_new_F134_F254": 52,
+  "with_marker_in_record": [
+   "F-hiv_pmtct-144",
+   "F-hiv_pmtct-238",
+   "F-hiv_pmtct-241",
+   "F-hiv_pmtct-246",
+   "F-hiv_pmtct-247",
+   "F-hiv_pmtct-248",
+   "F-hiv_pmtct-249",
+   "F-hiv_pmtct-250",
+   "F-hiv_pmtct-251",
+   "F-hiv_pmtct-252"
+  ],
+  "without_marker": 82,
+  "marker_convention_seen_in_other_groups": "note: ấn bản YYYY, bị thay bởi …; giá trị không đổi: xem F-… (hoặc: giá trị ĐÃ ĐỔI: xem F-…), như nhóm tb sau kiểm toán 2/10/2026",
+  "editions": [
+   {
+    "family": "EACS Guidelines 12.0 (10/2023) -> v12.1 -> 13.0",
+    "n": 60,
+    "n_old": 24,
+    "n_new": 36,
+    "record_ids": [
+     "F-hiv_pmtct-003",
+     "F-hiv_pmtct-014",
+     "F-hiv_pmtct-016",
+     "F-hiv_pmtct-019",
+     "F-hiv_pmtct-021",
+     "F-hiv_pmtct-023",
+     "F-hiv_pmtct-028",
+     "F-hiv_pmtct-030",
+     "F-hiv_pmtct-032",
+     "F-hiv_pmtct-034",
+     "F-hiv_pmtct-035",
+     "F-hiv_pmtct-037",
+     "F-hiv_pmtct-038",
+     "F-hiv_pmtct-039",
+     "F-hiv_pmtct-040",
+     "F-hiv_pmtct-041",
+     "F-hiv_pmtct-042",
+     "F-hiv_pmtct-073",
+     "F-hiv_pmtct-074",
+     "F-hiv_pmtct-075",
+     "F-hiv_pmtct-085",
+     "F-hiv_pmtct-088",
+     "F-hiv_pmtct-092",
+     "F-hiv_pmtct-113",
+     "F-hiv_pmtct-154",
+     "F-hiv_pmtct-156",
+     "F-hiv_pmtct-164",
+     "F-hiv_pmtct-166",
+     "F-hiv_pmtct-167",
+     "F-hiv_pmtct-168",
+     "F-hiv_pmtct-169",
+     "F-hiv_pmtct-170",
+     "F-hiv_pmtct-172",
+     "F-hiv_pmtct-177",
+     "F-hiv_pmtct-185",
+     "F-hiv_pmtct-188",
+     "F-hiv_pmtct-190",
+     "F-hiv_pmtct-192",
+     "F-hiv_pmtct-193",
+     "F-hiv_pmtct-194",
+     "F-hiv_pmtct-195",
+     "F-hiv_pmtct-196",
+     "F-hiv_pmtct-199",
+     "F-hiv_pmtct-200",
+     "F-hiv_pmtct-205",
+     "F-hiv_pmtct-206",
+     "F-hiv_pmtct-211",
+     "F-hiv_pmtct-212",
+     "F-hiv_pmtct-220",
+     "F-hiv_pmtct-221",
+     "F-hiv_pmtct-231",
+     "F-hiv_pmtct-232",
+     "F-hiv_pmtct-233",
+     "F-hiv_pmtct-234",
+     "F-hiv_pmtct-235",
+     "F-hiv_pmtct-236",
+     "F-hiv_pmtct-242",
+     "F-hiv_pmtct-243",
+     "F-hiv_pmtct-244",
+     "F-hiv_pmtct-245"
+    ],
+    "newer_edition": "EACS Guidelines 13.0 (trực tuyến 2025-10-15; HIV Medicine 2026;27(1); DOI 10.1111/hiv.70120; Crossref và trang eacsociety.org/guidelines xác nhận). Chỉ có dạng web/app (eacs.sanfordguide.com), không có PDF để băm; sổ nguồn dòng 19 và 25 đã nêu.",
+    "value_changed": "chưa xác minh được (không đọc được giá trị v13.0). Nhật ký thay đổi v12.1 sang v13.0 (eacs.sanfordguide.com/en/about/changes-v12-1-to-v13, đọc qua WebFetch) ghi có sửa các mục sau; 23 bản ghi nằm trong các mục đó.",
+    "changelog_touched_record_ids": [
+     "F-hiv_pmtct-003",
+     "F-hiv_pmtct-016",
+     "F-hiv_pmtct-032",
+     "F-hiv_pmtct-035",
+     "F-hiv_pmtct-073",
+     "F-hiv_pmtct-074",
+     "F-hiv_pmtct-075",
+     "F-hiv_pmtct-092",
+     "F-hiv_pmtct-156",
+     "F-hiv_pmtct-169",
+     "F-hiv_pmtct-172",
+     "F-hiv_pmtct-188",
+     "F-hiv_pmtct-190",
+     "F-hiv_pmtct-192",
+     "F-hiv_pmtct-199",
+     "F-hiv_pmtct-200",
+     "F-hiv_pmtct-211",
+     "F-hiv_pmtct-212",
+     "F-hiv_pmtct-221",
+     "F-hiv_pmtct-242",
+     "F-hiv_pmtct-243",
+     "F-hiv_pmtct-244",
+     "F-hiv_pmtct-245"
+    ],
+    "changelog_touched_detail": "PEP (TAF/FTC/BIC thành phác đồ ưu tiên: F-092); cryptococcus (liều fluconazole giai đoạn củng cố đổi: F-032, 035); ung thư vú (theo chương trình quốc gia, cân nhắc từ khoảng 40 tuổi: F-188, 190); vắc xin HPV (thêm lịch 2 liều: F-221); sàng lọc HCC cho đồng nhiễm HBV (F-172); tăng huyết áp (thuật toán theo ESC 2024: F-199, 200); bảng nhi khoa (DTG ưu tiên cho sơ sinh đủ tháng: F-242 đến 245); vắc xin viêm gan B (F-169); xương (F-212); lipid (F-211); PrEP (F-073 đến 075, 156); ung thư hậu môn (F-192); phác đồ khởi đầu và bảng đánh giá ban đầu (F-003, 016)",
+    "not_in_changelog_record_ids": [
+     "F-hiv_pmtct-014",
+     "F-hiv_pmtct-019",
+     "F-hiv_pmtct-021",
+     "F-hiv_pmtct-023",
+     "F-hiv_pmtct-028",
+     "F-hiv_pmtct-030",
+     "F-hiv_pmtct-034",
+     "F-hiv_pmtct-037",
+     "F-hiv_pmtct-038",
+     "F-hiv_pmtct-039",
+     "F-hiv_pmtct-040",
+     "F-hiv_pmtct-041",
+     "F-hiv_pmtct-042",
+     "F-hiv_pmtct-085",
+     "F-hiv_pmtct-088",
+     "F-hiv_pmtct-113",
+     "F-hiv_pmtct-154",
+     "F-hiv_pmtct-164",
+     "F-hiv_pmtct-166",
+     "F-hiv_pmtct-167",
+     "F-hiv_pmtct-168",
+     "F-hiv_pmtct-170",
+     "F-hiv_pmtct-177",
+     "F-hiv_pmtct-185",
+     "F-hiv_pmtct-193",
+     "F-hiv_pmtct-194",
+     "F-hiv_pmtct-195",
+     "F-hiv_pmtct-196",
+     "F-hiv_pmtct-205",
+     "F-hiv_pmtct-206",
+     "F-hiv_pmtct-220",
+     "F-hiv_pmtct-231",
+     "F-hiv_pmtct-232",
+     "F-hiv_pmtct-233",
+     "F-hiv_pmtct-234",
+     "F-hiv_pmtct-235",
+     "F-hiv_pmtct-236"
+    ]
+   },
+   {
+    "family": "WHO 2021 hợp nhất (Annex 1 liều ARV nhi khoa và các bảng phác đồ) -> WHO 2025 (HIV clinical management; AHD) và WHO 2026 (liều ARV nhi khoa)",
+    "n": 16,
+    "n_old": 8,
+    "n_new": 8,
+    "record_ids": [
+     "F-hiv_pmtct-002",
+     "F-hiv_pmtct-006",
+     "F-hiv_pmtct-007",
+     "F-hiv_pmtct-008",
+     "F-hiv_pmtct-009",
+     "F-hiv_pmtct-011",
+     "F-hiv_pmtct-050",
+     "F-hiv_pmtct-051",
+     "F-hiv_pmtct-143",
+     "F-hiv_pmtct-144",
+     "F-hiv_pmtct-148",
+     "F-hiv_pmtct-149",
+     "F-hiv_pmtct-150",
+     "F-hiv_pmtct-151",
+     "F-hiv_pmtct-152",
+     "F-hiv_pmtct-241"
+    ],
+    "newer_edition": "WHO updated recommendations on HIV clinical management (IRIS 10665/384580, 2025-12-23; đã có trong kho) và WHO optimal antiretroviral dosing guidance for paediatric populations (IRIS 10665/385571, 2026-05-06, DOI 10.2471/B09711, hiệu đính 18/6/2026; CHƯA có trong sổ nguồn); bản 2026 tự nhận là bản sửa của annex liều nhi khoa",
+    "value_changed": "ĐÃ ĐỔI (xác minh trên văn bản): F-007 (sơ sinh ưu tiên ABC+3TC+DTG thay vì RAL; 2025 Bảng 3.2 PDF 46), F-008 và F-009 (DTG dùng được từ sơ sinh đủ tháng từ 2 kg, 5 mg mỗi 48 giờ ở 2 tuần đầu; 2026 PDF 12, 18), F-011 (bậc 2: DRV/r là PI ưu tiên, tái dùng TDF/TAF; 2025 PDF 15, 26, 47), F-050 và F-051 (trẻ nguy cơ cao: 3 thuốc 6 tuần, ABC/3TC+DTG ưu tiên, rồi NVP đơn trị; 2025 PDF 15-16, 70), F-144 (AZT bị bỏ khỏi dự phòng sau sinh, chỉ còn cho trẻ sinh non; 2025 PDF 70, 2026 PDF 13), F-149 (hạt LPV/r có thể dùng từ sinh cho trẻ đủ tháng từ 2 kg; 2026 Bảng 4 chú thích c, PDF 18), F-152 (chuyển sang viên nén khi từ 10 kg; 2026 PDF 15). MỘT PHẦN: F-002 (TAF thành khung NRTI ưu tiên cùng TDF; 2025 PDF 15, 46), F-006 (giá trị không đổi, ghi chú từ 4 tuần và 3 kg lạc hậu). KHÔNG ĐỔI: F-143 (DTG 2 lần/ngày khi dùng rifampicin, từ 4 tuần và 3 kg, thêm 2 tuần sau ngừng; 2026 PDF 13, 20), F-148 (dung dịch LPV/r không dùng dưới 2 tuần; 2026 PDF 12, 22), F-151 (dung dịch LPV/r ở trẻ sinh non chỉ khi đủ 42 tuần hiệu chỉnh; 2026 thêm ngoại lệ từ 34 tuần thai và từ 2 tuần tuổi; PDF 12), F-241 (EFV: dưới 3 tuổi và dưới 10 kg; 2026 Bảng 8 chú thích c, PDF 21). KHÔNG CÒN NÊU: F-150 (pellet LPV/r dưới 3 tháng: không thấy trong WHO 2026)."
+   },
+   {
+    "family": "WHO 2020 PMTCT viêm gan B -> WHO 2024 (chronic hepatitis B) -> WHO 2026 hợp nhất",
+    "n": 3,
+    "n_old": 3,
+    "n_new": 0,
+    "record_ids": [
+     "F-hiv_pmtct-097",
+     "F-hiv_pmtct-100",
+     "F-hiv_pmtct-103"
+    ],
+    "newer_edition": "WHO Guidelines for the prevention, diagnosis, care and treatment for people with chronic hepatitis B infection (IRIS 10665/376353, 2024-03-28; đã có trong kho: F-096, 099, 102, 107) và Consolidated guidance on hepatitis B and C (IRIS 10665/384902, 2026-02-15; đã có: F-171, 173)",
+    "value_changed": "F-097 không đổi (HBV DNA từ 200 000 IU/mL); F-100 ĐÃ ĐỔI (bắt đầu từ tuần thai 28 thành tốt nhất từ 3 tháng giữa thai kỳ, F-099); F-103 ĐÃ ĐỔI (đến khi sinh thành đến khi sinh hoặc hoàn thành loạt vắc xin của trẻ, F-102). Ấn bản 2020 có dòng sổ nguồn là ấn bản WHO trước nhưng bản ghi không có dấu."
+   },
+   {
+    "family": "AASLD 2018 (Terrault) -> AASLD–IDSA 2025 (điều trị viêm gan B mạn)",
+    "n": 3,
+    "n_old": 3,
+    "n_new": 0,
+    "record_ids": [
+     "F-hiv_pmtct-098",
+     "F-hiv_pmtct-101",
+     "F-hiv_pmtct-104"
+    ],
+    "newer_edition": "AASLD–IDSA Practice Guideline on treatment of chronic hepatitis B (Hepatology 2025;83(4); trực tuyến 2025-11-04; DOI 10.1097/HEP.0000000000001549; PMID 41186418). Toàn văn không mở truy cập (Europe PMC không có); chỉ đọc được bộ slide chính thức của AASLD (đã có trong bộ đệm, sha 763a79fe35c5, tải 26/9, chưa bản ghi nào dùng).",
+    "value_changed": "F-098: ngưỡng trên 200 000 IU/mL không đổi nhưng mức khuyến cáo là MẠNH (bản ghi ghi có điều kiện theo 2018) và dùng TDF hoặc TAF từ tuần thai 28 (slide 10, 44); F-101: thời điểm bắt đầu là tuần 28 thay cho 3 tháng cuối; F-104: xem lỗi trong mẫu. F-110 (xét nghiệm sau tiêm vắc xin 9–15 tháng) không thuộc phạm vi hướng dẫn điều trị 2025 nên không tính là bị thay."
+   },
+   {
+    "family": "WHO 2018 cryptococcus -> WHO 2022 -> AHD 2025",
+    "n": 1,
+    "n_old": 1,
+    "n_new": 0,
+    "record_ids": [
+     "F-hiv_pmtct-132"
+    ],
+    "newer_edition": "WHO Guidelines for diagnosing, preventing and managing cryptococcal disease among adults, adolescents and children living with HIV (IRIS 10665/357088, 2022-06-23; sổ nguồn dòng 5 ghi blocked vì chưa băm; tôi tải được cùng URL 2/10/2026: 200 OK, 5 182 643 byte, sha256 9109100b…45207) và AHD 2025 (đã có)",
+    "value_changed": "F-132 (1 tuần AmB-d + flucytosine rồi 1 tuần fluconazole) từ phác đồ ưu tiên thành phác đồ thay thế; phác đồ ưu tiên từ 2022 là L-AmB liều đơn 10 mg/kg + 14 ngày flucytosine + fluconazole (F-133 đã ghi). F-137 đến F-140 (điều kiện ngừng duy trì theo tuổi, bản 2018) không tính là bị thay: bản 2022 và AHD 2025 không nêu lại chi tiết theo tuổi nên bản 2018 vẫn là văn bản gốc; F-137 và F-138 có note nêu điều này, F-139 và F-140 chỉ ghi Bản 2018."
+   },
+   {
+    "family": "CDC/ACIP 2018 (viêm gan B) -> bỏ phiếu ACIP 5/12/2025",
+    "n": 1,
+    "n_old": 1,
+    "n_new": 0,
+    "record_ids": [
+     "F-hiv_pmtct-106"
+    ],
+    "newer_edition": "Trang cuộc họp ACIP của CDC xác nhận phiên 4–5/12/2025; chi tiết phiếu 8–3 ngày 5/12/2025 (chấm dứt khuyến cáo phổ cập liều VGB sơ sinh) lấy từ Wikipedia (nguồn thứ cấp); CHƯA xác minh được quyết định chấp nhận của CDC và lịch tiêm chủng 2026 (trang CDC đọc được ghi lịch 2/7/2025)",
+    "value_changed": "chưa xác minh; F-106 (trẻ sinh từ mẹ HBsAg âm, liều trong 24 giờ) có thể đã đổi thành quyết định theo cá nhân. F-105 (mẹ HBsAg dương: vắc xin + HBIG trong 12 giờ) và F-109 không bị ảnh hưởng. Cần người kiểm bằng nguồn chính của CDC/HHS."
+   },
+   {
+    "family": "CDC/NIH/HIVMA/PIDS/AAP OI ở trẻ nhiễm HIV 2009 -> bản NIH/HHS/CDC/IDSA hiện hành",
+    "n": 7,
+    "n_old": 0,
+    "n_new": 7,
+    "record_ids": [
+     "F-hiv_pmtct-246",
+     "F-hiv_pmtct-247",
+     "F-hiv_pmtct-248",
+     "F-hiv_pmtct-249",
+     "F-hiv_pmtct-250",
+     "F-hiv_pmtct-251",
+     "F-hiv_pmtct-252"
+    ],
+    "newer_edition": "Pediatric OI guidelines của NIH/HHS (clinicalinfo.hiv.gov; NCBI Bookshelf NBK586304): bị chặn 403 và reCAPTCHA với truy cập tự động (sổ nguồn dòng 53–54; tôi thử lại 2/10/2026, các URL clinicalinfo.hiv.gov vẫn 403)",
+    "value_changed": "không kiểm được; cả 7 bản ghi đã có note Ấn bản 2009 (trước)."
+   },
+   {
+    "family": "WHO 2016 herpes sinh dục -> WHO 2021 (symptomatic STI)",
+    "n": 1,
+    "n_old": 0,
+    "n_new": 1,
+    "record_ids": [
+     "F-hiv_pmtct-238"
+    ],
+    "newer_edition": "WHO Guidelines for the management of symptomatic sexually transmitted infections (IRIS 10665/342523, 2021-07-09; F-237)",
+    "value_changed": "cùng mốc đánh giá lại sau 1 năm; đã có note ấn bản trước."
+   }
+  ],
+  "newer_edition_exists_but_not_counted": [
+   "WHO HBV 2024 (F-096, 099, 102, 107): bản hợp nhất WHO 2026-02-15 (IRIS 10665/384902) giữ nguyên các khuyến cáo (F-096: HBV DNA từ 200 000 IU/mL hoặc HBeAg dương còn ở PDF 13, 39, 62); riêng F-096, trang tóm tắt tr. xxxi bị corrigendum 21/02/2025 sửa (xem lỗi hệ thống S5).",
+   "WHO 2021 các chương chính không thấy bị WHO 2025 hay 2026 thay trong phạm vi đã đọc: F-005, 010, 013, 015, 017, 018, 020, 043 đến 047, 063, 066 đến 068, 071, 081, 141, 142, 145, 146, 153, 158, 159, 176, 179 đến 184.",
+   "Không thấy ấn bản mới hơn (IRIS đến 30/9/2026; trang CDC cập nhật 30/4/2026): WHO 2025 (F-001, 012, 048, 052 đến 056, 094, 095, 147), AHD 2025 (F-022, 024 đến 027, 029, 031, 033, 036, 133, 135, 136, 160 đến 163), BHIVA 2025, HIVMA/IDSA 2024, CDC PrEP 2021, CDC nPEP 2025, CDC STI 2021, WHO PEP 2024, WHO STI 2024, WHO syphilis 2016 (WHO 2024 dẫn lại cho giang mai bẩm sinh), WHO pocket book 2013, WHO Model Formulary 2010, WHO disclosure 2011."
+  ]
+ },
+ "merged_or_miscoded_records": [
+  {
+   "record_id": "F-hiv_pmtct-066",
+   "finding_type": "gộp ô (chữ)",
+   "finding": "Nguồn WHO 2021 Fig. 2.7 (PDF 84): NAT thường quy lần đầu lúc 4–6 tuần; NAT lúc sinh (0–2 ngày) chỉ là phần bổ sung có thể cân nhắc (chú thích a). Bản ghi chỉ mã hóa 4–6 tuần nhưng text gộp cả mốc lúc sinh.",
+   "proposal": "Tách: giữ bản ghi 4–6 tuần (cắt chữ), thêm bản ghi mốc lúc sinh với ghi chú 'có thể cân nhắc, ưu tiên xét nghiệm 6 tuần' (WHO 2024 PDF 117 nhắc lại)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-068",
+   "finding_type": "mã hóa lệch",
+   "finding": "Nguồn: kháng thể lúc 18 tháng hoặc 3 tháng sau ngừng bú, mốc nào muộn hơn (WHO 2021 PDF 84). Giá trị lo=hi=18 tháng không có cmp, đọc thành mốc cố định.",
+   "proposal": "Đặt cmp '>=' cho 18 tháng và ghi điều kiện 3 tháng sau ngừng bú trong note."
+  },
+  {
+   "record_id": "F-hiv_pmtct-071",
+   "finding_type": "text gộp 3 mốc, số chỉ mã hóa mốc trước quan hệ",
+   "finding": "Nguồn (WHO 2021 PDF 112, đoạn nhắc lại brief 2019): liều đôi 2–24 giờ trước quan hệ, liều thứ ba 24 giờ và thứ tư 48 giờ sau. Số 2–24 giờ đúng cho topic 'thời điểm liều đôi trước quan hệ'; đúng quần thể MSM (note đã ghi).",
+   "proposal": "Giữ; cắt phần chữ về liều sau quan hệ hoặc thêm hai bản ghi riêng nếu có mẩu Bộ Y tế hỏi các mốc sau."
+  },
+  {
+   "record_id": "F-hiv_pmtct-073",
+   "finding_type": "text gộp 3 mốc (như F-071)",
+   "finding": "EACS 12.0 PDF 24: liều đôi TDF/FTC 2–24 giờ trước, rồi 24 và 48 giờ sau (chỉ nam). Số đúng.",
+   "proposal": "Như F-071; thêm dấu ấn bản EACS (mục PrEP có sửa ở v13.0)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-075",
+   "finding_type": "không gộp (đúng)",
+   "finding": "EACS 12.0 PDF 24: PrEP hằng ngày nên dừng 7 ngày sau lần phơi nhiễm cuối (cả nam và nữ); F-074 là ô trước phơi nhiễm đầu: đã tách đúng thành hai bản ghi, mỗi bản một giá trị 7 ngày.",
+   "proposal": "Giữ; chỉ thêm dấu ấn bản EACS."
+  },
+  {
+   "record_id": "F-hiv_pmtct-076",
+   "finding_type": "không phải khuyến cáo",
+   "finding": "CDC PrEP 2021 PDF 43: dữ liệu dược động học thăm dò (mô cổ tử cung–âm đạo khoảng 20 ngày, máu và trực tràng khoảng 7 ngày); CDC nêu chưa có đồng thuận nồng độ bảo vệ. Xem I8.",
+   "proposal": "Loại khỏi so sánh xung đột hoặc đổi thành bản ghi 'không nêu khuyến cáo' kèm số PK trong note."
+  },
+  {
+   "record_id": "F-hiv_pmtct-079",
+   "finding_type": "gộp 2 nhóm dân số",
+   "finding": "CDC PrEP 2021 PDF 13 và 43–44: creatinin mỗi 6 tháng nếu trên (hoặc từ) 50 tuổi hoặc eCrCl dưới 90 lúc khởi đầu; mọi người còn lại ít nhất mỗi 12 tháng. Bản ghi để hai giá trị (12; 6 tháng) trong một bản ghi; agent xét cặp (theo điều phối) đã nêu bản ghi này. Nguồn tự mâu thuẫn nhẹ: PDF 13 ghi over age 50, PDF 43 ghi từ 50 tuổi.",
+   "proposal": "Tách thành hai bản ghi theo nhóm (dưới 50 tuổi và eCrCl từ 90: mỗi 12 tháng; từ 50 tuổi hoặc eCrCl dưới 90: mỗi 6 tháng); ghi mâu thuẫn over age 50 và từ 50 tuổi trong note."
+  },
+  {
+   "record_id": "F-hiv_pmtct-083",
+   "finding_type": "hai ngưỡng trong cùng câu (chấp nhận được)",
+   "finding": "WHO PEP 2024 PDF 8: lý tưởng trong 24 giờ, không muộn hơn 72 giờ. Hai giá trị cmp ≤ 24 và ≤ 72, text phân biệt.",
+   "proposal": "Giữ; có thể thêm nhãn trường hợp (lý tưởng/giới hạn) nếu bộ ghép cần."
+  },
+  {
+   "record_id": "F-hiv_pmtct-084",
+   "finding_type": "thiếu một ngưỡng (chỉ ở chữ)",
+   "finding": "CDC nPEP 2025: càng sớm càng tốt, không muộn hơn 72 giờ, nhấn mạnh 24 giờ đầu. Giá trị số chỉ ≤ 72; ngưỡng 24 giờ chỉ ở text.",
+   "proposal": "Thêm giá trị ≤ 24 giờ (như F-083) nếu mẩu Bộ Y tế hỏi mốc 24 giờ."
+  },
+  {
+   "record_id": "F-hiv_pmtct-085",
+   "finding_type": "mã hóa lệch (cmp trên khoảng)",
+   "finding": "EACS 12.0 PDF 23: lý tưởng dưới 4 giờ, không muộn hơn 48/72 giờ. Giá trị thứ hai lo=48, hi=72, cmp ≤ (duy nhất trong kho có cmp trên khoảng); ý nguồn là hai giới hạn tùy cơ sở. Xem I9.",
+   "proposal": "Tách thành hai giá trị cmp ≤ 48 và cmp ≤ 72 hoặc dùng 72 kèm note 48/72."
+  },
+  {
+   "record_id": "F-hiv_pmtct-090",
+   "finding_type": "đúng",
+   "finding": "WHO PEP 2024 PDF 8: trẻ dưới 30 kg ABC + 3TC + DTG (DTG khi có liều được phê duyệt); AZT + 3TC hoặc TDF + 3TC là khung thay thế; WHO chia theo 30 kg, Bộ Y tế theo 10 tuổi nên partial là đúng.",
+   "proposal": "Giữ."
+  },
+  {
+   "record_id": "F-hiv_pmtct-093",
+   "finding_type": "gộp 2 mốc (ngoài danh sách điều phối)",
+   "finding": "CDC nPEP 2025: xét nghiệm giữa kỳ 4–6 tuần và xét nghiệm cuối 12 tuần trong cùng bản ghi (hai value). Hai mốc nằm trong cùng một bản ghi nên bộ ghép phải chọn mốc nào ứng với mẩu nào.",
+   "proposal": "Tách thành hai bản ghi hoặc ghi nhãn mốc giữa kỳ và mốc cuối trong text (đã có)."
+  },
+  {
+   "record_id": "F-hiv_pmtct-064",
+   "finding_type": "text gộp 3 mốc, số chỉ mã hóa tuần 36 (ngoài danh sách điều phối)",
+   "finding": "BHIVA 2025 PDF 21: tải lượng mỗi 2 tháng, ở tuần 36 và khi sinh (mẹ ức chế ổn định). Số lo=hi=36 tuần; thiếu điều kiện dân số (ức chế ổn định).",
+   "proposal": "Giữ số 36 tuần; ghi điều kiện ức chế ổn định trong note; thêm bản ghi tần suất 2 tháng nếu cần."
+  }
+ ],
+ "checks_whole_store": {
+  "project_check_record_problems": 0,
+  "project_check_command": "PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.foreign_store --only hiv_pmtct -> 258 bản ghi (254 + 4 trong pilot__hiv_pmtct.jsonl), 0 bị loại, không ghi tệp",
+  "records_with_text_field_over_200_chars": 0,
+  "max_text_field_chars": {
+   "source": 185,
+   "topic": 154,
+   "note": 154,
+   "locator": 121,
+   "values_text": 129
+  },
+  "verbatim_5word_overlaps_with_source": {
+   "records_with_any_overlap": 79,
+   "overlap_only_in_locator_headings": 77,
+   "value_text_fragments": [
+    "F-hiv_pmtct-005 (tên phác đồ TDF + 3TC + EFV 400 mg)",
+    "F-hiv_pmtct-173 (cụm tiêu chí HBV DNA 20 000 IU/mL)"
+   ],
+   "overlaps_are_passages": false,
+   "method": "so khớp 5 từ liên tiếp (đã gấp chữ thường, gạch ngang, khoảng trắng) của topic, locator, note và values.text với toàn văn bản đệm"
+  },
+  "locators_pointing_to_errata_or_change_tables": {
+   "n": 0,
+   "keyword_scan": "1 locator có từ khóa: F-hiv_pmtct-106 (New or updated recommendations: mục nêu thay đổi của tóm tắt ACIP 2018, không phải trang đính chính)",
+   "cited_pages_with_corrigenda_or_erratum_words": 0,
+   "pages_corrected_by_official_corrigendum": [
+    "F-hiv_pmtct-096 (WHO HBV 2024 tr. xxxi, PDF 37; corrigenda 21/02/2025 ở PDF 5-8 của cùng tệp)"
+   ],
+   "errata_read": [
+    "MMWR 2023;72(4):107-108 (CDC STI 2021, PMC9925134): sửa tr. 5, 23, 35, 43, 55, 65, 68, 73, 77, 79, 87-90, 96-97, 103, 127, 172, không chạm giá trị nào của kho",
+    "MMWR RR 74(1) erratum (CDC nPEP 2025, PMC12445455): xét nghiệm NAT nền khi từng dùng thuốc tiêm kéo dài, không chạm giá trị của kho",
+    "MMWR 2021;70(8):294 (ACIP viêm gan A 2020, PMC8344986): chất bảo quản của Havrix, Twinrix, Vaqta, không chạm F-225"
+   ]
+  },
+  "page_level_number_check": {
+   "records": 254,
+   "numbers_missing_on_cited_pages_after_word_forms": 0,
+   "detail": "mã tách mọi số lo, hi, sys, dia, seq và tìm trên các trang PDF trong locator (không chỉ toàn tài liệu): 13 bản ghi bị gắn cờ lúc đầu (F-015, 017, 020, 053, 070, 133, 159, 161, 162, 163, 191, 237, 245); 12 do nguồn viết bằng chữ (six months, seven days, twice daily, biennial, within 24 hours...) và đã xác nhận trên đúng trang; F-237 là lỗi ngữ nghĩa (12 tháng ứng với one year, mốc đánh giá lại), xem I2"
+  },
+  "page_sha256": {
+   "distinct": 39,
+   "verified_against_cached_file_hash": 39,
+   "block_hashes": 0,
+   "record_hash_missing_from_ledger": 0
+  },
+  "redownload_same_sha256": {
+   "urls": 39,
+   "same": 34,
+   "different": 5,
+   "different_are": "5 trang HTML động (AHA newsroom; PMC bài ADA 2026; 2 trang USPSTF; XML PMC CDC STI 2021 chỉ khác trường ngày xuất ở metadata, đã so từng câu)"
+  },
+  "who_iris_dates": {
+   "urls": 23,
+   "date_matches_iris": 23,
+   "note": "15 ngày đầy đủ khớp dc.date.issued; 8 bản ghi chỉ ghi năm (2024 PEP, 2024 HBV, 2013, 2026, 2006, 2000, 2011, 2010) khớp năm; không dòng nào có dc.relation.isreplacedby"
+  },
+  "hosts": {
+   "iris.who.int": 124,
+   "eacsociety.org": 60,
+   "eutils.ncbi.nlm.nih.gov (PMC)": 22,
+   "bhiva.org": 12,
+   "escholarship.org (bản chấp nhận đăng của CID, ghi rõ trong source)": 11,
+   "stacks.cdc.gov": 8,
+   "cdc.gov": 8,
+   "pmc.ncbi.nlm.nih.gov": 4,
+   "uspreventiveservicestaskforce.org": 3,
+   "newsroom.heart.org (trang thông cáo AHA, không phải toàn văn)": 2,
+   "forbidden_hosts_hit": 0
+  },
+  "key_drugs_in_grading_yaml": "17/17 khóa key_drugs có trong configs/grading.yaml",
+  "numeric_value_scan": "0 bản ghi lo>hi; mọi giá trị số có đơn vị; chỉ F-085 có cmp trên khoảng lo≠hi; đơn vị U/L của F-169 là dạng chuẩn hóa của IU/L trong vnsoc.normalize_vi (có quy đổi mIU/mL)"
+ },
+ "new_records_group": {
+  "n": 121,
+  "ids": "F-hiv_pmtct-134 đến F-hiv_pmtct-254",
+  "systems": {
+   "WHO_global": 52,
+   "EU_UK": 36,
+   "US": 33
+  },
+  "partial": 40,
+  "sampled": 25,
+  "ok": 12,
+  "fix": 13,
+  "error": 0,
+  "note": "Qua cổng của dự án 121/121 (foreign_store --only: 0 bị loại); số có đủ trên trang trích; 0 trường chữ trên 200 ký tự; 0 đoạn văn bị chép; 36 bản ghi EACS 12.0 và 52 bản ghi thuộc ấn bản bị thay (xem superseded_edition_records); các note có mã câu hỏi Bộ Y tế (A-…) là mã mẩu của dự án, không phải đoạn văn nguồn."
+ },
+ "targets_not_covered": {
+  "targets_in_file": 119,
+  "covered_by_record_notes": 97,
+  "not_covered": 22,
+  "note": "Danh sách câu hỏi không tìm được đối chiếu không do người thu thập ghi; đây là danh sách tính bằng mã (tệp logs/wf/collect/hiv_pmtct_targets.md so với mã A-… trong note của kho). Một số câu có thể đã có bản ghi cũ không ghi mã câu hỏi.",
+  "ids": [
+   "A-5968_2021-p030-108 | threshold/num · đơn vị month · Tuổi dưới đó không nên dùng viên nén LPV/r · HIV — viên nén LPV/r ở trẻ nhỏ · q",
+   "A-5968_2021-p059-151 | threshold/num · đơn vị % · ngưỡng SpO2 chỉ định thêm corticoid · Viêm phổi do Pneumocystis jiroveci (PCP) có s",
+   "A-5968_2021-p059-154 | threshold/num · đơn vị % · ngưỡng SpO2 chỉ định thêm corticoid · Viêm phổi do Pneumocystis jiroveci (PCP) có s",
+   "A-5968_2021-p059-443 | threshold/num · đơn vị g/dL · ngưỡng hemoglobin chống chỉ định ribavirin (thiếu máu nặng) · Viêm gan C ở người",
+   "A-5968_2021-p059-460 | threshold/num · đơn vị ml/min · ngưỡng mức lọc cầu thận không chỉ định phác đồ SOF/VEL · Viêm gan C ở người nh",
+   "A-5968_2021-p059-461 | threshold/num · đơn vị ml/min · ngưỡng mức lọc cầu thận không chỉ định phác đồ SOF/LDV · Viêm gan C ở người nh",
+   "A-5968_2021-p088-109 | threshold/num · đơn vị index · Ngưỡng tổng điểm 2 câu cuối PHQ-4 gợi ý rối loạn trầm cảm · Sàng lọc trầm cảm b",
+   "A-5968_2021-p088-169 | threshold/num · đơn vị mmol/L · Ngưỡng cholesterol toàn phần (TC) chẩn đoán rối loạn lipid máu · Chẩn đoán rối",
+   "A-5968_2021-p088-170 | threshold/num · đơn vị mmol/L · Ngưỡng HDL-C chẩn đoán rối loạn lipid máu · Chẩn đoán rối loạn chuyển hóa lipi",
+   "A-5968_2021-p088-171 | threshold/num · đơn vị mmol/L · Ngưỡng LDL-C chẩn đoán rối loạn lipid máu · Chẩn đoán rối loạn chuyển hóa lipi",
+   "A-5968_2021-p088-184 | threshold/num · đơn vị year · Ngưỡng tuổi cao là yếu tố nguy cơ bệnh lý xương · Yếu tố nguy cơ bệnh lý xương ở",
+   "A-5968_2021-p088-186 | threshold/num · đơn vị kg/m2 · Ngưỡng BMI béo phì (yếu tố nguy cơ bệnh lý xương) · Yếu tố nguy cơ bệnh lý xươn",
+   "A-5968_2021-p088-224 | threshold/num · đơn vị year · Tuổi có thể bắt đầu bộc lộ một phần · Bộc lộ một phần tình trạng nhiễm HIV cho t",
+   "A-5968_2021-p088-231 | threshold/num · đơn vị year · Nhóm tuổi tư vấn về thay đổi thể chất, tuổi dậy thì · Tư vấn sức khỏe sinh sản c",
+   "A-5968_2021-p088-232 | threshold/num · đơn vị year · Tuổi bắt đầu tư vấn về quan hệ tình dục, giới, HIV · Tư vấn sức khỏe tình dục ch",
+   "A-5968_2021-p088-235 | threshold/num · đơn vị year · Tuổi tối đa tiếp tục chăm sóc hỗ trợ (hết tuổi vị thành niên) · Trẻ vị thành niê",
+   "A-5968_2021-p117-046 | threshold/num · đơn vị year · Ngưỡng tuổi để trẻ dùng viên TLD · Điều trị ARV trẻ em bằng TLD · quần thể: weig",
+   "A-5968_2021-p117-129 | threshold/num · đơn vị year · Ngưỡng tuổi ưu tiên dùng TLD cho trẻ · Điều trị ARV trẻ em bằng TLD · quần thể: ",
+   "A-5968_2021-p059-474 | duration/num · đơn vị week · khoảng cách tái khám, kê đơn thuốc điều trị viêm gan C · Viêm gan C ở người nhiễm",
+   "A-5968_2021-p088-162 | duration/num · đơn vị min · Thời gian vận động thể chất tối thiểu mỗi ngày · Giảm cân ở người nhiễm HIV thừa c",
+   "A-5968_2021-p088-226 | duration/num · đơn vị month · Thời gian đánh giá lại · Trẻ nhiễm HIV chưa đủ điều kiện bộc lộ · quần thể: pati",
+   "A-5968_2021-p088-227 | duration/num · đơn vị month · Thời gian đánh giá lại sự sẵn sàng bộc lộ · Trẻ hoặc người chăm sóc chưa sẵn sàn"
+  ]
+ },
+ "ledger_check": {
+  "file": "data/interim/foreign_sources/hiv_pmtct.jsonl",
+  "lines": 55,
+  "status": {
+   "fetched": 46,
+   "blocked": 8,
+   "not_found": 1
+  },
+  "every_record_page_sha256_has_ledger_line": true,
+  "fetched_but_no_record_uses_it": 7,
+  "fetched_unused_sources": [
+   "WHO ARV 2016 (2nd ed.)",
+   "WHO syphilis in pregnant women 2017",
+   "WHO typhoid position 2018",
+   "WHO HPV position 2022",
+   "EASL HCV 2020",
+   "WHO HCV children 2022",
+   "WHO fact sheet obesity"
+  ],
+  "note": "Báo cáo thu thập có mục tiêu ghi bước ghi sổ chưa hoàn tất; đã rà: không thiếu dòng cho page_sha256 nào của 254 bản ghi, nhưng chưa có dòng cho các nguồn ở M3, M4, M6, M8 và dòng 5 (WHO crypto 2022) còn ghi blocked dù tải được."
+ },
+ "how_to_reproduce": [
+  "Mẫu: PYTHONUTF8=1 .venv/bin/python -c \"import random,json; r=[json.loads(x) for x in open('data/interim/foreign_parts/hiv_pmtct.jsonl',encoding='utf-8')]; a=sorted(random.Random(20261002).sample(range(254),25)); L=[i for i in range(133,254) if i not in a]; b=sorted(random.Random(20261002).sample(L,10)); print([r[i]['record_id'] for i in a+b])\" ra đúng 35 mã trong sample_ids (a trước, b sau).",
+  "Cổng của dự án: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.foreign_store --only hiv_pmtct (258 bản ghi, 0 bị loại, không ghi tệp).",
+  "Tìm chuỗi trong bản đệm: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep <sha256 hoặc 12 ký tự đầu> \"<chuỗi ngắn>\" (chỉ đọc; không dùng lệnh fetch). Lệnh cụ thể cho từng lỗi nằm ở cột Tái hiện của mục 7.",
+  "Số trang PDF trong locator là chỉ số 1-based của PyMuPDF (dấu [[page N]] của bản đệm), số trang in = PDF trừ 1 ở HIVMA/IDSA, trừ 43 ở chương chính WHO 2021, bằng PDF trừ 1 ở EACS (PDF 24 là tr. 23), bằng PDF ở CDC PrEP.",
+  "Bảng thận EACS (PDF 55) và các trang bảng: dựng ảnh bằng PyMuPDF (page.get_pixmap) từ data/cache/foreign/2dfc1125a50f11659e2b.pdf để đọc cột; tệp ảnh nằm ở thư mục tạm.",
+  "Tải lại URL: gửi GET tới 39 URL trong foreign_parts với User-Agent của sources.UA, so sha256 của nội dung với page_sha256 (34/39 trùng).",
+  "Ngày ấn bản WHO: API IRIS (core/bitstreams/<uuid> -> bundle -> item, trường dc.date.issued, dc.relation.isreplacedby).",
+  "Nhật ký thay đổi EACS: https://eacs.sanfordguide.com/en/about/changes-v12-1-to-v13 (đọc qua WebFetch; trang web động nên chỉ đọc được bản tóm tắt của công cụ, các câu trích trong báo cáo là các dòng công cụ trả về nguyên văn)."
+ ],
+ "injection_notes": "Không có dòng nào trong đầu ra công cụ (Bash, WebFetch, API IRIS, Crossref, Europe PMC, eutils PMC) tự xưng là nhắc hệ thống hay chỉ thị mới. Có một thông báo tự động của khay tác vụ nền (lệnh tải lại URL chạy nền báo hoàn tất) chen vào lượt hội thoại: không phải đầu ra công cụ, không chứa chỉ thị cần làm, đã bỏ qua. Thư mục tạm còn tệp nháp của một lần chạy trước bị cắt (02:13–03:06): chỉ dùng làm gợi ý (AASLD 2025, WHO 2026 dosing, ACIP, UKHSA Green Book); mọi điểm được dùng đều đã đọc lại độc lập ở nguồn (lệnh grep, tệp WHO tải lại, Crossref, Wikipedia và trang CDC). Mẫu, phán quyết và con số của báo cáo này là của lần chạy này.",
+ "constraints_kept": "Không sửa hay commit tệp nào của người thu thập, src/, configs/, data/raw, manifest, pilot_atoms; không gọi sources fetch (lệnh ghi vào data/cache/foreign/index.json dùng chung), chỉ dùng sources grep, cached_text và foreign_store --only (đều chỉ đọc); không đọc data/runs/; không tắt kiểm TLS; truy cập trực tuyến chỉ đọc (WHO IRIS API, Crossref, Europe PMC, eutils PMC, cdc.gov, eacsociety.org, eacs.sanfordguide.com, gov.uk, Wikipedia, clinicalinfo.hiv.gov chỉ để thử lại 403) bằng requests hoặc WebFetch; các tệp tải về để đối chiếu (WHO 2011 crypto, 2013 ARV, 2022 crypto, 2024 testing, 2026 dosing, WHO 2020 chronic pain; metadata bản rút 2012) nằm ở C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__hiv_pmtct/dl/, không vào data/cache; chỉ ghi hai tệp review/foreign_audit/hiv_pmtct.json và hiv_pmtct.md. Ghi chú: git status cuối kiểm cho thấy configs/grading.yaml, src/vnsoc/…, tests/…, docs/LOG.md và vài tệp match_parts, extraction_audit bị sửa hoặc thêm bởi tiến trình khác của dự án trong lúc tôi kiểm; không phải do kiểm toán viên (mọi lệnh của tôi chỉ đọc).",
+ "audited_file": "data/interim/foreign_parts/hiv_pmtct.jsonl",
+ "audited_file_sha256": "923beae078659cd99a87d8d53f37683c7095686cfd7e1ae26a1f004dc5c96f7d",
+ "audited_file_last_modified": "2026-10-02 03:06:56 (không đổi trong lúc kiểm)",
+ "ledger_file_sha256": "84faa3d7e60f1ea775627e692595c9c1f457fde4a54f646fb81ab7c3af707e71",
+ "auditor_model": "claude-sonnet-5",
+ "auditor_actual_model_id": "claude-sonnet-5-5",
+ "summary": "Mẫu 35/254 bản ghi hiv_pmtct (25 rút ngẫu nhiên trên toàn tệp + 10 thêm trong 121 bản ghi mới; hạt giống 20261002): 18 ok, 16 fix, 1 error. Giá trị số và đơn vị đúng 34/35; error F-104 (AASLD 2018: số 0–3 tháng là mô tả nghiên cứu, khuyến cáo là khi sinh đến tối đa 4 tuần; mẩu Bộ Y tế A-678_2025-038 khớp giả). 16 fix: 14 do ấn bản bị thay chưa có dấu (13 EACS 12.0 bị v13.0 thay; F-241), F-024 (biên cmp), F-237 (mốc đánh giá lại không phải thời gian điều trị). Toàn nhóm: 92/254 bản ghi thuộc ấn bản bị thay, chỉ 10 có dấu (EACS 60; WHO 2021 16, trong đó 9 đã đổi giá trị ở WHO 2025 và 2026; WHO 2020 HBV 3; AASLD 3; OI trẻ em 2009 7; crypto 2018 1; ACIP 1 cần xác minh; herpes 2016 1). Lỗi hệ thống: first_version_date sai ở F-013 và F-027, 5 bản ghi đưa số không phải khuyến cáo (F-076, 104, 237, 238, 239), F-096 trích trang đã bị corrigendum sửa, 5 bản ghi gộp ô hoặc mã hóa lệch (F-066, 068, 079, 085, 093). Không có trường chữ trên 200 ký tự, không chép đoạn văn, 0 locator trỏ trang đính chính, 39/39 page_sha256 khớp tệp đệm, 34/39 URL tải lại ra đúng mã băm (5 trang web động lệch). Thiếu nguồn chủ chốt: NIH/HHS (403), EACS 13.0 (chỉ web), WHO lenacapavir 2025, WHO liều ARV nhi khoa 2026, AASLD–IDSA và EASL 2025, UKHSA Green Book VGB, BHIVA ART 2022. Kết luận KHÔNG ĐẠT (sửa được; chưa có lỗi chép số ngoài F-104).",
+ "files_written": [
+  "review/foreign_audit/hiv_pmtct.json",
+  "review/foreign_audit/hiv_pmtct.md"
+ ],
+ "files_written_note": "Hai tệp được ghi bằng Bash theo yêu cầu của người điều phối (kiểm toán viên không có công cụ Write); không tệp nào khác trong repo bị sửa."
+}
