@@ -869,7 +869,7 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-01T23:54:41+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-02T00:28:00+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
@@ -891,14 +891,14 @@ Snapshot 2026-10-01T23:54:41+07:00. SHA-256 of the registered analysis package (
 | `src/vnsoc/schemas.py` | `5e99fb9092d50ec1f2976a32e08c3ac711bfe70c09bed9e23d17fe6716a76510` |
 | `src/vnsoc/match/candidates.py` | `ef2f5a7dd18c99161ba84a5a59cbf2b5061d062482c1997d5f64a818e55c463c` |
 | `src/vnsoc/match/superseded.py` | `6da2770e709391977ac7b5efd24337ff43c18ebf50dd57323ceeda2f9d10df25` |
-| `src/vnsoc/match/review.py` | `c969874791688363365557171c18478df96f5700d6228c7edb6f9e4eaeb21eb0` |
+| `src/vnsoc/match/review.py` | `06d2504dcd0b169919689639f06a4ebe581e1487fdfca634d054a5f3f3158577` |
 | `configs/foreign_groups.yaml` | `b594774eba0fc6bf440518787a918dcc42468f592fa8627a62664361d55ccfef` |
 | `tests/test_match_candidates.py` | `baba0d80827f5fee1fd69cfe3a81b3e58b96b392ba71b63147c6789728e186f0` |
-| `tests/test_match_review.py` | `6ab2859e9165c8dcf4f155d548419ad68ab8a15af3faf1f38edb8c9411b94953` |
+| `tests/test_match_review.py` | `bce2520dc479ca3fab93a478329271bda15f21d3c04249d0367a6ef24423cf72` |
 | `configs/project.yaml` | `3df7f295eac02c03abf5d834d5d0c024caac27d599b562f5478b9592590560df` |
 | `configs/conditions.yaml` | `9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597` |
 | `configs/grading.yaml` | `60a6c627ed0f3d312b9d5ef7457a83422ebd0fa4f24bf219bff839735150f708` |
-| `configs/models.yaml` | `a6df01228f85880a8138aea37746708a7aebd1029e3f5d7160b2fd446e88182b` |
+| `configs/models.yaml` | `d75ccf70fdb89b2bb7d70fd26738a98987fd6408261d581a46fed4c189a4d8b2` |
 | `tests/test_prereg_code.py` | `a6f8d4b05d1a21a1e9b52ca301180ecb07f35add2f0cccb5a3c3161fe18a159a` |
 | `tests/test_atom_flags.py` | `871ce75caf1d451a60abda861582fe51a22b31af81bc4e7b00aed0d9b2b994ad` |
 | `tests/test_grade_review.py` | `2606513547ce371f9b134573cf071a49a1b0ee118e9478ca36e84236bc861247` |
@@ -1547,7 +1547,7 @@ mcq: {stem}\n{options}\nChoose one option only. Last line: ANSWER: <letter>
 | --- | --- | --- | --- | --- | --- |
 | 1 | Qwen3-8B | `qwen3:8b` (GGUF Q4_K_M, digest `500a1f067a9f`) | Apache-2.0 | 2025-04-29, release date; no cutoff documented, so an upper bound | Thinking disabled; the same weights as the pilot |
 | 2 | Sailor2-8B-Chat | `sailor2:8b` (GGUF Q4_K_M, digest `f08f378f040a`) | Apache-2.0 | 2024-12-03, weight upload; no cutoff documented, so an upper bound | No A4 |
-| 3 | Vistral-7B-Chat | `hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0` | AFL-3.0 | 2024-01-23, upload of the GGUF file; no cutoff documented, so an upper bound | Q4_0, because no public Q4_K_M file exists; the chat template is checked before the runs |
+| 3 | Vistral-7B-Chat | `hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0`, served as `vistral-7b-chat-vnsoc` (same weights; Llama-2 chat template `[INST] {prompt} [/INST]` with stop tokens `</s>`, `[INST]`, as documented in the GGUF repository; `configs/ollama/vistral-7b-chat-vnsoc.json`) | AFL-3.0 | 2024-01-23, upload of the GGUF file; no cutoff documented, so an upper bound | Q4_0, because no public Q4_K_M file exists. Chat template checked on 2 October 2026: Ollama applied a ChatML template to the GGUF import, under which the model never stopped (128-token limit reached in 11 of 12 A2/A3 test prompts); with the documented template, 0 of 18 (decision D33; lengths only were inspected, not answers) |
 | 4 | Llama-3.1-8B-Instruct | `llama3.1:8b` (GGUF Q4_K_M, digest `46e0c10c039e`) | Llama 3.1 Community License | December 2023, stated by the developer | Vietnamese is not among its officially supported languages, and Vietnamese results are interpreted with that in mind |
 
 **Optional exploratory model.** Gemma 4 E4B-it (`gemma4:e4b-it-qat`, Q4_0 QAT; cutoff January 2025, stated). If it does not fit the laptop's 6 GB of VRAM, Gemma 3 4B-it (`gemma3:4b`, Q4_K_M; cutoff August 2024, stated) is used instead. Either is run only if DR6 allows, and is never pooled with the four open models.

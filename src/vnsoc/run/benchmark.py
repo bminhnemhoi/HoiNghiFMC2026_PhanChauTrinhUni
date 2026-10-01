@@ -23,7 +23,7 @@ import yaml
 from vnsoc.paths import paths
 
 MODELS = {"qwen3_8b": "qwen3:8b", "llama31_8b": "llama3.1:8b", "sailor2_8b": "sailor2:8b",
-          "vistral_7b": "hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0"}
+          "vistral_7b": "vistral-7b-chat-vnsoc"}   # D33: documented chat template
 
 
 def prompts(n: int, lang: str = "vi") -> dict[str, list[str]]:

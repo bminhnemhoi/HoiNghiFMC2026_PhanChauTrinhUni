@@ -144,7 +144,12 @@ local_main:                            # R1.4 (review/M1/response.md; review/M1/
     cutoff_source: https://huggingface.co/Viet-Mistral/Vistral-7B-Chat   # model card không nêu; báo cáo kỹ thuật chưa công bố theo model card
     cutoff_used: "2024-01-23"
     cutoff_basis: release_upper_bound    # ngày tải bản GGUF Q4_0 (commit uonlp 2024-01-23T21:14Z), muộn hơn createdAt bản gốc
-    note: "Mở rộng từ Mistral-7B-v0.1. Bản gốc gated (đồng ý điều khoản trên HF). Phải kiểm chat template: repo GGUF kèm template_chat.json riêng; có thể cần Modelfile TEMPLATE."
+    ollama_tag: "vistral-7b-chat-vnsoc"  # D33 (2/10/2026): cùng trọng số hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0 (a754ec11de43), mẫu hội thoại Llama-2
+    #   "[INST] {prompt} [/INST]" + dừng "</s>", "[INST]" theo README/template_chat.json của repo GGUF (tải 2/10/2026); tạo lại bằng
+    #   POST /api/create với configs/ollama/vistral-7b-chat-vnsoc.json. Ollama tự áp ChatML cho bản GGUF gốc → mô hình không dừng
+    #   (chạm trần 128 token ở 11/12 câu A2/A3, cả ở 256); với mẫu đúng: 0/18 bị cắt (review/runs/throughput_2026-10-02*.json).
+    #   Không dùng system prompt mặc định (như các mô hình khác).
+    note: "Mở rộng từ Mistral-7B-v0.1. Bản gốc gated (đồng ý điều khoản trên HF). Chat template đã kiểm và sửa (D33)."
   - key: gemma4_e4b
     role: optional
     name: Gemma 4 E4B-it (QAT)

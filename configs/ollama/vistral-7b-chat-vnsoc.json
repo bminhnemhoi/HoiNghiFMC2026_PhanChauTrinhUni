@@ -1,0 +1,3 @@
+{"model": "vistral-7b-chat-vnsoc", "from": "hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0",
+ "template": "[INST] {{ if .System }}<<SYS>>\n{{ .System }}\n<</SYS>>\n\n{{ end }}{{ .Prompt }} [/INST]",
+ "parameters": {"stop": ["[INST]", "</s>"]}, "stream": false}
