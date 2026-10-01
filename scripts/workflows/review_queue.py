@@ -21,22 +21,42 @@ def _rows(f: Path) -> int:
     return sum(1 for x in f.read_text(encoding="utf-8").splitlines() if x.strip()) if f.exists() else 0
 
 
+def _current_atoms(root: Path) -> set[str] | None:
+    """atom_ids now in data/interim/atoms_parts (None if unreadable): rows of atoms a repair removed after their batch
+    was written are not expected any more (an agent cannot review an atom that is gone)."""
+    try:
+        sys.path.insert(0, str(root / "src"))
+        from vnsoc.extract.atoms_merge import load_parts
+
+        return {a["atom_id"] for a in load_parts(root / "data" / "interim" / "atoms_parts")}
+    except Exception:                                    # noqa: BLE001 — the queue still works without the filter
+        return None
+
+
 def queue(root: Path = ROOT) -> dict[str, list[tuple[str, int, int]]]:
     """{kind: [(label, expected rows, rows written)]} for every batch file."""
     import json
     from collections import Counter
 
+    atoms = _current_atoms(root)
     rev = root / "logs" / "wf" / "review"
     arch = root / "review" / "matching" / "invalidated_decisions.jsonl"
     moved = Counter(json.loads(x).get("invalidated_from", "")[:-6] for x in arch.read_text(encoding="utf-8").splitlines()
                     if x.strip()) if arch.exists() else Counter()       # decisions moved out by `review invalidate`
     out: dict[str, list] = {"foreign": [], "superseded": []}
     for f in sorted(rev.glob("foreign__*.md")):
-        want = sum(1 for x in f.read_text(encoding="utf-8").splitlines() if x.startswith("- "))
+        want, keep = 0, True
+        for x in f.read_text(encoding="utf-8").splitlines():
+            if x.startswith("### "):
+                keep = atoms is None or x[4:].split(" ", 1)[0] in atoms
+            elif x.startswith("- ") and keep:
+                want += 1
         have = _rows(root / "data" / "interim" / "match_parts" / f"{f.stem}.jsonl")
         out["foreign"].append((f.stem, want, have + moved.get(f.stem, 0) if have else 0))
     for f in sorted(rev.glob("superseded__*.jsonl")):
-        out["superseded"].append((f.stem, _rows(f), _rows(root / "data" / "interim" / "superseded_parts" / f"{f.stem}.jsonl")))
+        rows = [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()]
+        want = sum(1 for r in rows if atoms is None or r.get("atom_id") in atoms)
+        out["superseded"].append((f.stem, want, _rows(root / "data" / "interim" / "superseded_parts" / f"{f.stem}.jsonl")))
     return out
 
 
