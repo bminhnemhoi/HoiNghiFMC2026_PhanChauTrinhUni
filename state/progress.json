@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-09-27T10:48:54+07:00",
+ "updated": "2026-10-02T02:01:12+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -100,7 +100,8 @@
   "R1.7",
   "R1.2b",
   "C2.5",
-  "C4.8"
+  "C4.8",
+  "T2.6b"
  ],
  "tasks": {
   "T0.1": {
@@ -1098,11 +1099,16 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "in_progress",
+   "status": "done",
    "history": [
     {
      "t": "2026-09-27T10:48:54+07:00",
      "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-10-02T02:00:12+07:00",
+     "event": "done",
      "note": ""
     }
    ],
@@ -1205,8 +1211,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-10-02T02:01:11+07:00",
+     "event": "done",
+     "note": "Pipeline trích bằng agent theo giao thức 1.1 (configs/prompts_extract.yaml) + verify_span/atoms_merge (tests/test_extract.py). Tìm lại mẩu thí điểm (refind 2/10/2026): 48/49 = 98% trên các văn bản đã trích xong; 48/61 = 78,7% tính cả văn bản đang trích (12 thiếu thuộc 3377/2023, 5642/2015, 5481/2020, 3192/2010; 1 thuộc TT51/2017) — chạy lại sau T3.2. Chi phí API 0."
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -1235,8 +1247,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "in_progress",
+   "history": [
+    {
+     "t": "2026-10-02T02:01:12+07:00",
+     "event": "start",
+     "note": ""
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -1267,10 +1285,18 @@
    "timeout_s": null,
    "gate": null,
    "status": "pending",
-   "history": [],
+   "history": [
+    {
+     "t": "2026-10-02T02:00:21+07:00",
+     "event": "wait_for",
+     "note": "T2.6b"
+    }
+   ],
    "note": "",
    "source": "plan",
-   "extra_depends": []
+   "extra_depends": [
+    "T2.6b"
+   ]
   },
   "T3.4": {
    "id": "T3.4",
@@ -3322,6 +3348,41 @@
      "t": "2026-09-27T03:26:11+07:00",
      "event": "done",
      "note": "manuscript/main.md (~11.600 từ khung), TODO_manuscript.md (240 khóa mới, 16 TODO-CITE)"
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T2.6b": {
+   "id": "T2.6b",
+   "title": "Cập nhật kho nước ngoài theo kiểm độc lập 12 nhóm (sửa lỗi, ấn bản hiện hành, nguồn chủ chốt thiếu, tách bản ghi gộp)",
+   "phase": "P2",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T2.6"
+   ],
+   "outputs": [
+    "data/interim/foreign_values.jsonl",
+    "review/foreign_audit"
+   ],
+   "acceptance": "12/12 nhóm có review/foreign_audit/<nhóm>.json; mọi nhóm KHÔNG ĐẠT có <nhóm>_update.md; kho gộp loại 0 bản ghi; bản ghi ấn bản cũ ghi chú 'bị thay bởi'; nguồn bị chặn ghi sổ nguồn để người dùng lấy tay; record_id cũ giữ nguyên",
+   "check": "test $(ls review/foreign_audit/*.json | wc -l) -ge 12 && $PY -m vnsoc.match.foreign_store && test ! -s data/interim/foreign_rejects.jsonl",
+   "skill": null,
+   "agent": null,
+   "instructions": "Prompt chuẩn: scripts/workflows/prompts/foreign_store_update.md (agent counterpart-matcher). Kiểm độc lập: logs/wf/prompts/verify__<nhóm>.md (integrity-auditor, ghi báo cáo bằng Bash). Sau cập nhật: chạy lại vnsoc.match.candidates và vòng xét cặp mới cho bản ghi mới.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-02T02:00:21+07:00",
+     "event": "add",
+     "note": ""
     }
    ],
    "note": "",

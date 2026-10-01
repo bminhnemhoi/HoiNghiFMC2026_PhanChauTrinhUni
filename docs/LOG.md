@@ -75,3 +75,7 @@
 - 2026-09-27T23:55:00+07:00 · BÀN GIAO (người dùng tạm nghỉ; autopilot tạm dừng) · abstract FMC 250 từ theo mẫu → Nop_Final_PhanChauTrinh_HT2026/ (chờ HG1.9, hạn 30/9); trích mẩu 45/62 phần, 10.903 mẩu thô, chưa kiểm toán; kho nước ngoài 10/12 nhóm, chưa kiểm; workflow chạy tiếp được lưu ở scripts/workflows/ (resume_args.py); xem docs/HANDOFF.md
 - 2026-10-01T01:36:10+07:00 · CHẠY TIẾP (bỏ state/PAUSE)
 - 2026-10-02T00:45:40+07:00 · nén ngữ cảnh (auto); đang làm: T2.6
+- 2026-10-02T02:00:12+07:00 · T2.6 XONG · Kho đối chiếu nước ngoài có phiên bản (chỉ giá trị + nguồn + vị trí)
+- 2026-10-02T02:00:21+07:00 · thêm task T2.6b · Cập nhật kho nước ngoài theo kiểm độc lập 12 nhóm (sửa lỗi, ấn bản hiện hành, nguồn chủ chốt thiếu, tách bản ghi gộp)
+- 2026-10-02T02:01:11+07:00 · T3.1 XONG · Viết pipeline trích mẩu (atomize + verify_span) và test · Pipeline trích bằng agent theo giao thức 1.1 (configs/prompts_extract.yaml) + verify_span/atoms_merge (tests/test_extract.py). Tìm lại mẩu thí điểm (refind 2/10/2026): 48/49 = 98% trên các văn bản đã trích xong; 48/61 = 78,7% tính cả văn bản đang trích (12 thiếu thuộc 3377/2023, 5642/2015, 5481/2020, 3192/2010; 1 thuộc TT51/2017) — chạy lại sau T3.2. Chi phí API 0.
+- 2026-10-02T02:01:12+07:00 · T3.2 bắt đầu · Trích mẩu trên kho đã chọn (trước khi đóng băng; văn bản thêm theo DR2 trích bổ sung)
