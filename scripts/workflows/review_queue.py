@@ -23,11 +23,18 @@ def _rows(f: Path) -> int:
 
 def queue(root: Path = ROOT) -> dict[str, list[tuple[str, int, int]]]:
     """{kind: [(label, expected rows, rows written)]} for every batch file."""
+    import json
+    from collections import Counter
+
     rev = root / "logs" / "wf" / "review"
+    arch = root / "review" / "matching" / "invalidated_decisions.jsonl"
+    moved = Counter(json.loads(x).get("invalidated_from", "")[:-6] for x in arch.read_text(encoding="utf-8").splitlines()
+                    if x.strip()) if arch.exists() else Counter()       # decisions moved out by `review invalidate`
     out: dict[str, list] = {"foreign": [], "superseded": []}
     for f in sorted(rev.glob("foreign__*.md")):
         want = sum(1 for x in f.read_text(encoding="utf-8").splitlines() if x.startswith("- "))
-        out["foreign"].append((f.stem, want, _rows(root / "data" / "interim" / "match_parts" / f"{f.stem}.jsonl")))
+        have = _rows(root / "data" / "interim" / "match_parts" / f"{f.stem}.jsonl")
+        out["foreign"].append((f.stem, want, have + moved.get(f.stem, 0) if have else 0))
     for f in sorted(rev.glob("superseded__*.jsonl")):
         out["superseded"].append((f.stem, _rows(f), _rows(root / "data" / "interim" / "superseded_parts" / f"{f.stem}.jsonl")))
     return out

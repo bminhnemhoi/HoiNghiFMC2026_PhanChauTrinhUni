@@ -335,7 +335,9 @@ def main(argv=None) -> int:
         if args.kind == "foreign":
             docs = set(args.docs.split(",")) if args.docs else None
             parts = sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl"))
-            done = {(x["atom_id"], x["record_id"]) for f in parts for x in _jsonl(f)} | batched_pairs(out)
+            stale = {(x["atom_id"], x["record_id"])                       # invalidated: to be asked again
+                     for x in _jsonl(P.root / "review" / "matching" / "invalidated_decisions.jsonl")}
+            done = {(x["atom_id"], x["record_id"]) for f in parts for x in _jsonl(f)} | (batched_pairs(out) - stale)
             from vnsoc.match.candidates import group_of
 
             cands = with_suggestions(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"),
