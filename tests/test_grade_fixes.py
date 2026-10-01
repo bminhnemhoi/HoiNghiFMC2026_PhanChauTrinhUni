@@ -1867,6 +1867,15 @@ def test_reader_fixes_from_main_extraction_reports():
     assert [(n.lo, n.hi, n.unit) for n in nv.parse_nums("HBV DNA 2000 - 20000 IU/mL")] == [(2000.0, 20000.0, "IU/mL")]
     assert [(n.lo, n.unit, n.cmp) for n in nv.parse_nums("theo ADA 2025 HbA1c < 7%")] == [(7.0, "%", "<")]
     assert nv.parse_nums("WHO 2009 - 2010") == []
-    assert [(n.lo, n.unit) for n in nv.parse_nums("ngày 2 viên")] == [(2.0, "tablet/day")]
-    assert [(n.lo, n.unit) for n in nv.parse_nums("mỗi ngày uống 3 nang")] == [(3.0, "capsule/day")]
+    from vnsoc.extract.verify_span import drug_tables
+    from vnsoc.grade import parse_values
+
+    syn, combos = drug_tables()
+
+    def read(text, unit):
+        return [(v.lo, v.unit) for _, v in parse_values(text, {"value_kind": "num", "unit": unit, "context": {}}, "vi", syn, combos)]
+
+    assert read("ngày 2 viên", "tablet/day") == [(2.0, "tablet/day")]
+    assert read("mỗi ngày uống 3 nang", "capsule/day") == [(3.0, "capsule/day")]
+    assert read("mỗi ngày 01 viên", "tablet") == [(1.0, "tablet")]          # per-dose atom unchanged (5968 audit)
     assert nv.Num(10, 10, "mIU/mL").to("U/L", {}) == nv.Num(10.0, 10.0, "U/L")

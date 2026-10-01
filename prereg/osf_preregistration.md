@@ -869,14 +869,14 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-02T00:28:00+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-02T00:31:16+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
 | `src/vnsoc/analysis/confirmatory.py` | `143b878523885d301dede96e837b74b5d6d7e8e36a079cbe03944fa9c0d45b32` |
 | `src/vnsoc/ltt.py` | `53ba2d23021ad1c13f043881a94da806414711770eabb4437eefb880dadee38c` |
-| `src/vnsoc/grade.py` | `fcc9096e4bcd2c4c50f8b0831498e662031ee9f888c450febe17cb6ea66202a3` |
-| `src/vnsoc/normalize_vi.py` | `27b084f6c3dc76664775bd68794f97e1ae2bafe9b92f5fa343ff036ccba74221` |
+| `src/vnsoc/grade.py` | `8dcf8f1c97dda5d9e9aa047054a3d5b5a61f55911964a493783e33aeef434a6e` |
+| `src/vnsoc/normalize_vi.py` | `ce9b6d044e6271e2e79c40914464bc13fe2d7f70dda02da213a3a913e0503082` |
 | `src/vnsoc/match/decoys.py` | `6f10c554bc1dd8212c11de6ca4951ba1d6357ab16c777a28baa550be631c3bd8` |
 | `src/vnsoc/match/atom_flags.py` | `3122128e8cc7b0e2f3ad56d0b75ddbb0fa4167f25750460e4e53b13891d56d1d` |
 | `src/vnsoc/qgen/mcq.py` | `21e2dfc6a01c59564a9a6c32c67649f66ba247f17099d7379e9a79c815787af9` |

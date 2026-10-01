@@ -804,8 +804,13 @@ FORM_PER_DAY_RE = re.compile(
     re.I)
 
 
+FORM_DAY_UNITS = frozenset({"tablet/day", "capsule/day", "ampoule/day", "sachet/day"})
+
+
 def form_per_day(t: str) -> str:
-    """'ngày 2 viên', 'mỗi ngày uống 3 nang' -> '2 viên/ngày', '3 nang/ngày' (grader 1.3.2; 5904/2019 reports)."""
+    """'ngày 2 viên', 'mỗi ngày uống 3 nang' -> '2 viên/ngày', '3 nang/ngày' (grader 1.3.2; 5904/2019 reports). Applied
+    by vnsoc.grade.parse_values only for atoms whose unit is a per-day count of a dose form: for a per-dose atom
+    ('tablet') "mỗi ngày 01 viên" stays 1 tablet (regression found by the 5968/2021 audit, A-5968_2021-p001-094)."""
     return FORM_PER_DAY_RE.sub(lambda m: f"{m.group('x')} {m.group('u')}/ngày", t)
 
 
@@ -836,7 +841,6 @@ def parse_nums(text: str, lang: str = "vi", drop_concentrations: bool = False) -
     if drop_concentrations:
         t = CONC_RE.sub(" ", t)
     t = number_words(HALF_WORD_RE.sub("½ ", t))
-    t = form_per_day(t)
     masked = frequencies(_unit_phrases(mask_labels(t)))
     found = _parse_nums(masked, lang)
     if all(n.unit in FREQ_UNITS for n in found):   # nothing else: read the labels and the weak "một/one/a" too
