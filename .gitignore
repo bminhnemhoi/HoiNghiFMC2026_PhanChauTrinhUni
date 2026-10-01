@@ -35,3 +35,9 @@ NOP_FMC/
 # Chỉ mục RAG (A2): đoạn cắt và embedding tái tạo toàn văn hướng dẫn — không commit; chỉ giữ index_meta.json
 data/processed/rag/*
 !data/processed/rag/index_meta.json
+
+# Mẩu gộp (35 MB) dựng lại từ data/interim/atoms_parts bằng: $PY -m vnsoc.extract.atoms_merge --out data/interim/atoms_raw.jsonl
+data/interim/atoms_raw.jsonl
+data/interim/atoms_raw_rejects.jsonl
+data/interim/atoms_matched_parts.jsonl
+data/interim/atoms_matched_rejects.jsonl
