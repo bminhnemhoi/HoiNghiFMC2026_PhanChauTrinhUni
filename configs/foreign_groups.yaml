@@ -21,7 +21,7 @@ groups:
 disease_keywords:
   dengue_hfmd: ["dengue", "sốt xuất huyết", "tay chân miệng"]
   tb: ["lao"]
-  malaria_whitmore: ["sốt rét", "whitmore", "melioidosis"]
+  malaria_whitmore: ["sốt rét", "whitmore", "melioidosis", "pseudomallei"]
   hepatitis: ["viêm gan"]
   hiv_pmtct: ["hiv"]
   resp_infection: ["cúm", "viêm phổi mắc phải cộng đồng", "sởi"]

@@ -156,3 +156,40 @@ def test_cyrillic_lookalikes_and_symbol_font_mapped():
     assert norm("Người l\u04dfn và hư\u04dfng d\u04afn") == "Người lớn và hướng dẫn"
     assert norm("10\uf06dg/kg \uf02b Lao \uf0adPaCO2") == "10µg/kg + Lao ↑PaCO2"
     assert norm("(NCPAP*) \uf0a7 Bắt đầu") == "(NCPAP*) \u25aa Bắt đầu"      # Wingdings bullet (1019/2025 audit S2)
+
+
+def test_ocr_corrections_apply_to_the_ocr_text_only(proj):
+    """Image-confirmed OCR misreads (data/interim/ocr_corrections.jsonl) are applied to the sidecar text of that page
+    when the misread occurs exactly once; the text layer of other pages and the sidecar files are untouched."""
+    import hashlib
+    import json
+
+    fitz = pytest.importorskip("pymupdf")
+    doc = fitz.open()
+    doc.new_page().insert_text((72, 72), "A page that has a normal text layer with lg and enough characters in it.")
+    doc.new_page()
+    p = pdf_path("7777/2099", proj)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    doc.save(p)
+    from vnsoc.extract.ocr import sidecar_dir
+    from vnsoc.extract.verify_span import ocr_corrections_file, page_text
+
+    d = sidecar_dir(p, proj)
+    d.mkdir(parents=True)
+    (d / "p002.txt").write_text("- Meropenem: lg truyền tĩnh mạch, mỗi 8 giờ; trung 2 6 ương", encoding="utf-8")
+    (d / "meta.json").write_text(json.dumps({"pdf_sha256": hashlib.sha256(p.read_bytes()).hexdigest()}), encoding="utf-8")
+    assert "Meropenem: lg" in page_text(p, 2)
+    f = ocr_corrections_file(proj)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    rows = [{"pdf_stem": "7777_2099", "page": 2, "find": "Meropenem: lg", "replace": "Meropenem: 1g", "evidence": "x"},
+            {"pdf_stem": "7777_2099", "page": 2, "find": "trung 2 6", "replace": "trung 8 6", "evidence": "x"},
+            {"pdf_stem": "7777_2099", "page": 1, "find": "lg", "replace": "1g", "evidence": "text layer page: ignored"},
+            {"pdf_stem": "other", "page": 2, "find": "mỗi 8 giờ", "replace": "mỗi 6 giờ", "evidence": "other pdf"}]
+    f.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    t2 = page_text(p, 2)
+    assert "Meropenem: 1g" in t2 and "trung 8 6" in t2 and "mỗi 8 giờ" in t2
+    assert "with lg and" in page_text(p, 1)                                  # not an OCR page
+    assert "Meropenem: lg" in (d / "p002.txt").read_text(encoding="utf-8")   # Tesseract output untouched
+    a = {"atom_id": "o", "guideline": "7777/2099", "page": 2, "value_kind": "num", "unit": "g",
+         "span": "Meropenem: 1g truyền tĩnh mạch", "vn": [{"lo": 1, "hi": 1, "unit": "g"}]}
+    assert verify_atom(a, proj, SYN, COMBOS)["ok"]

@@ -76,11 +76,32 @@ def _pages(pdf: str, mtime: float) -> tuple[str, ...]:
         return tuple(norm(p.get_text("text")) for p in doc)
 
 
+def ocr_corrections_file(root=None) -> Path:
+    """data/interim/ocr_corrections.jsonl: misreads of the OCR sidecar text confirmed on the page image, one per row
+    {pdf_stem, page, find, replace, evidence}. The Tesseract output stays untouched; verify_span applies each row to
+    the normalized OCR text of that page when `find` occurs exactly once (DECISIONS 2026-10-02, 6101/2019 audit S1:
+    'Meropenem: lg' -> '1g', 'trung 2 6 ương' -> '8 6')."""
+    return paths(root).root / "data" / "interim" / "ocr_corrections.jsonl"
+
+
+def ocr_corrections(pdf: Path | str, root=None) -> dict[int, list[tuple[str, str]]]:
+    f = ocr_corrections_file(root)
+    out: dict[int, list[tuple[str, str]]] = {}
+    for x in (f.read_text(encoding="utf-8").splitlines() if f.exists() else []):
+        if x.strip():
+            r = json.loads(x)
+            if r.get("pdf_stem") == Path(pdf).stem:
+                out.setdefault(int(r["page"]), []).append((norm(r["find"]), norm(r["replace"])))
+    return out
+
+
 def _side_mtime(pdf: Path) -> float:
     from vnsoc.extract.ocr import sidecar_dir  # lazy: ocr imports this module
 
     d = sidecar_dir(pdf)
-    return max((f.stat().st_mtime for f in d.glob("*")), default=0.0) if d.exists() else 0.0
+    corr = ocr_corrections_file()
+    m = max((f.stat().st_mtime for f in d.glob("*")), default=0.0) if d.exists() else 0.0
+    return max(m, corr.stat().st_mtime) if m and corr.exists() else m
 
 
 @lru_cache(maxsize=32)
@@ -95,11 +116,15 @@ def _resolved(pdf: str, mtime: float, smtime: float) -> tuple[tuple[str, ...], f
 
         meta = sidecar_meta(pdf) or {}
         if meta.get("pdf_sha256") == hashlib.sha256(Path(pdf).read_bytes()).hexdigest():
+            fixes = ocr_corrections(pdf)
             for i in range(len(base)):
                 t = sidecar_page(pdf, i + 1)
                 if t is None:
                     continue
                 t = norm(t)
+                for find, repl in fixes.get(i + 1, []):     # image-confirmed OCR misreads (ocr_corrections_file)
+                    if t.count(find) == 1:
+                        t = t.replace(find, repl)
                 # scanned pages often carry only a digital-signature / watermark line in their text layer
                 if meta.get("override_text_layer") or (len(base[i]) < 200 and len(t) > 2 * len(base[i])):
                     base[i], _ = t, ocr.add(i + 1)

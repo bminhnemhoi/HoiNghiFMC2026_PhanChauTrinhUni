@@ -142,14 +142,18 @@ def disease_keywords(root=None) -> dict[str, list[str]]:
     return cfg.get("disease_keywords") or {}
 
 
-def groups_for(atom: dict, groups: dict[str, str], keywords: dict[str, list[str]] | None = None) -> list[str]:
-    """The document's group first, then (D35) every other group whose keyword names the atom's disease (whole word)."""
+def groups_for(atom: dict, groups: dict[str, str], keywords: dict[str, list[str]] | None = None,
+               fields: tuple[str, ...] = ("disease", "condition")) -> list[str]:
+    """The document's group first, then (D35) every other group whose keyword names the atom's disease (whole word),
+    then (D35b, 2/10/2026) every group whose keyword names its condition — the pathogen or comorbidity context the
+    disease field does not carry ('Viêm phổi … do Burkholderia pseudomallei (melioidosis)', 'Lao … ở người nhiễm HIV')."""
     out = [groups[atom["guideline"]]] if atom.get("guideline") in groups else []
-    dis = unicodedata.normalize("NFC", atom.get("disease") or "").lower()
-    for g, kws in (keywords or {}).items():
-        if g not in out and any(re.search(r"(?<!\w)" + re.escape(unicodedata.normalize("NFC", k).lower()) + r"(?!\w)", dis)
-                                for k in kws):
-            out.append(g)
+    for field in fields:
+        text = unicodedata.normalize("NFC", atom.get(field) or "").lower()
+        for g, kws in (keywords or {}).items():
+            if g not in out and any(re.search(r"(?<!\w)" + re.escape(unicodedata.normalize("NFC", k).lower()) + r"(?!\w)",
+                                              text) for k in kws):
+                out.append(g)
     return out
 
 

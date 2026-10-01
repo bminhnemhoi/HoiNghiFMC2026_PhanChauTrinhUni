@@ -33,7 +33,7 @@ def targets(root: Path = ROOT) -> dict[str, list[dict]]:
     for a in atoms:
         if a["atom_id"] in have or a.get("value_kind") not in KINDS or a.get("slot_type") not in SLOTS:
             continue
-        gs = groups_for(a, groups, kw)
+        gs = groups_for(a, groups, kw, fields=("disease",))      # the disease's own group, not a comorbidity (D35b)
         if gs:
             out[gs[-1] if len(gs) > 1 else gs[0]].append(a)        # the disease-specific group when there is one
     for g in out:

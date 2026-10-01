@@ -70,7 +70,8 @@ def test_atoms_of_another_disease_also_draw_from_that_group():
     hbv = _atom(guideline="2388/2024", disease="Viêm gan virus B ở bệnh nhân bệnh thận mạn",
                 intervention="liều tenofovir", condition="viêm gan B", unit="mg", vn=[{"lo": 300, "hi": 300, "unit": "mg"}])
     assert c.groups_for(hbv, {"2388/2024": "ckd"}, kw) == ["ckd", "hepatitis"]
-    assert c.groups_for(dict(hbv, disease="Bệnh nhân cao tuổi (lão khoa)"), {"2388/2024": "ckd"}, kw) == ["ckd"]  # 'lão' is not 'lao'
+    assert c.groups_for(dict(hbv, disease="Bệnh nhân cao tuổi (lão khoa)", condition="người cao tuổi"),
+                        {"2388/2024": "ckd"}, kw) == ["ckd"]  # 'lão' is not 'lao'
     recs = {"ckd": [_rec("F-c1", "liều tenofovir ở bệnh thận mạn", [{"lo": 300, "hi": 300, "unit": "mg"}])],
             "hepatitis": [_rec("F-h1", "liều tenofovir viêm gan B", [{"lo": 300, "hi": 300, "unit": "mg"}])]}
     out = c.candidates([hbv], recs, {"2388/2024": "ckd"}, min_score=0.0, keywords=kw)
@@ -85,3 +86,18 @@ def test_calendar_units_are_compatible():
     assert c.compatible(a, _rec("F-1", "thời gian điều trị", [{"lo": 24, "hi": 24, "unit": "week"}]))
     assert c.compatible(a, _rec("F-2", "thời gian điều trị", [{"lo": 180, "hi": 180, "unit": "day"}]))
     assert not c.compatible(a, _rec("F-3", "thời gian điều trị", [{"lo": 72, "hi": 72, "unit": "h"}]))
+
+
+def test_condition_keywords_add_secondary_groups():
+    """D35b: the condition names a pathogen or comorbidity the disease field does not (melioidosis pneumonia, TB in
+    people with HIV); the disease's own keyword groups come first."""
+    kw = {"malaria_whitmore": ["sốt rét", "melioidosis", "pseudomallei"], "hiv_pmtct": ["hiv"], "tb": ["lao"]}
+    groups = {"2147/2026": "resp_infection", "162/2024": "tb", "5642/2015": "acute_infect_tox"}
+    a = {"guideline": "2147/2026", "disease": "Viêm phổi mắc phải cộng đồng ở người lớn",
+         "condition": "Điều trị viêm phổi do Burkholderia pseudomallei (melioidosis)"}
+    assert c.groups_for(a, groups, kw) == ["resp_infection", "malaria_whitmore"]
+    assert c.groups_for(a, groups, kw, fields=("disease",)) == ["resp_infection"]
+    b = {"guideline": "162/2024", "disease": "Lao", "condition": "Lao kháng H nhạy R ở người nhiễm HIV"}
+    assert c.groups_for(b, groups, kw) == ["tb", "hiv_pmtct"]
+    s = {"guideline": "5642/2015", "disease": "Nhiễm khuẩn huyết", "condition": "Nhiễm khuẩn huyết do Burkholderia pseudomallei"}
+    assert c.groups_for(s, groups, kw) == ["acute_infect_tox", "malaria_whitmore"]
