@@ -57,6 +57,33 @@ def chains(root=None) -> dict[str, list[str]]:
     return {k: walk(k, set()) for k, r in rows.items() if r.get("in_corpus") == "True"}
 
 
+def amendments(root=None) -> dict[str, list[str]]:
+    """predecessor doc_key -> documents that partially amended it and were superseded with it (not in the corpus), e.g.
+    1314/2020 -> [2760/2021] (2760/2021 replaced pp. 43–53 of 1314/2020, the drug-resistant TB treatment section, before
+    162/2024 replaced 1314/2020). For the amended content the amendment is the version in force before the current
+    document (D36)."""
+    f = paths(root).root / "results" / "tables" / "supersession.csv"
+    rows = {r["doc_key"]: r for r in csv.DictReader(f.open(encoding="utf-8"))}
+    out = {}
+    for k, r in rows.items():
+        amd = [x.strip() for x in re.split(r"[;,]", r.get("partially_amended_by") or "") if x.strip()]
+        amd = [x for x in amd if rows.get(x, {}).get("in_corpus") != "True"]
+        if amd:
+            out[k] = amd
+    return out
+
+
+def pick_predecessor(base: tuple[str, float], alts: list[tuple[str, float]], near: float = None) -> str:
+    """The predecessor document for one atom (D36): an amendment wins only when the atom's span aligns with it at
+    >= NEAR and better than with the amended document; otherwise the amended (nearest) predecessor."""
+    near = NEAR if near is None else near
+    best = base
+    for doc, score in alts:
+        if score >= near and score > best[1]:
+            best = (doc, score)
+    return best[0]
+
+
 def trigrams(text: str) -> set[tuple[str, ...]]:
     w = text.lower().split()
     return {tuple(w[i:i + 3]) for i in range(max(0, len(w) - 2))}
@@ -161,23 +188,33 @@ def run(atoms: list[dict], root=None) -> list[dict]:
 
     P = paths(root)
     syn, combos = drug_tables(root)
-    ch = chains(root)
+    ch, amd = chains(root), amendments(root)
     cache: dict[str, tuple] = {}
+
+    def load(k):
+        if k not in cache:
+            from vnsoc.normalize_vi import parse_drugs
+
+            pages = page_texts(pdf_path(k, root))
+            names = frozenset(n for t in pages for n in parse_drugs(t, syn, combos).names if "|" not in n)
+            cache[k] = (pages, [trigrams(t) for t in pages], names, ocr_pages(pdf_path(k, root)))
+        return cache[k]
+
+    def has_pdf(k):
+        return (P.root / "data" / "raw" / f"{k.replace('/', '_')}.pdf").exists()
+
     out = []
     for a in atoms:
-        preds = [k for k in ch.get(a["guideline"], []) if (P.root / "data" / "raw" / f"{k.replace('/', '_')}.pdf").exists()]
+        preds = [k for k in ch.get(a["guideline"], []) if has_pdf(k)]
         if not preds:
             out.append({"atom_id": a["atom_id"], "guideline": a["guideline"], "old_doc": None, "status": "no_predecessor"})
             continue
-        old = preds[0]
-        if old not in cache:
-            from vnsoc.normalize_vi import parse_drugs
-
-            pages = page_texts(pdf_path(old, root))
-            names = frozenset(n for t in pages for n in parse_drugs(t, syn, combos).names if "|" not in n)
-            cache[old] = (pages, [trigrams(t) for t in pages], names, ocr_pages(pdf_path(old, root)))
-        pages, grams, old_drugs, ocr = cache[old]
-        score, page, passage, shared = locate(a.get("span") or "", pages, grams)
+        found = {preds[0]: locate(a.get("span") or "", *load(preds[0])[:2])}
+        for k in (x for x in amd.get(preds[0], []) if has_pdf(x)):
+            found[k] = locate(a.get("span") or "", *load(k)[:2])
+        old = pick_predecessor((preds[0], found[preds[0]][0]), [(k, v[0]) for k, v in found.items() if k != preds[0]])
+        pages, grams, old_drugs, ocr = load(old)
+        score, page, passage, shared = found[old]
         status = classify(a, score, passage, shared, old_drugs, syn, combos, ocr=page in ocr)
         rule = "strict"
         if status in ("changed", "not_found"):

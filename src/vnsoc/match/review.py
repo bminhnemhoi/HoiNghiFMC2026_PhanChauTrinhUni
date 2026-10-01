@@ -142,8 +142,10 @@ def check_superseded(atom: dict, row: dict, root=None, synonyms=None, combos=Non
     return probs
 
 
-def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict], root=None) -> tuple[list, list, Counter]:
-    """(atoms with counterparts attached and finalized, rejected rows, counts)."""
+def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict], root=None,
+           expected_old: dict | None = None) -> tuple[list, list, Counter]:
+    """(atoms with counterparts attached and finalized, rejected rows, counts). With `expected_old` ({atom_id: the
+    predecessor the code now assigns}), a superseded review made against another document is stale and not used (D36)."""
     from vnsoc.extract.verify_span import drug_tables
     from vnsoc.match.candidates import compatible
     from vnsoc.match.decoys import finalize
@@ -161,6 +163,9 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
             continue
         if any(f.get("record_id") == r["record_id"] for f in a.get("foreign") or []):
             continue
+        if any(_same_value_record(f, r) for f in a.get("foreign") or []):   # e.g. a pilot import of the same cell
+            n["foreign_duplicate"] += 1
+            continue
         a.setdefault("foreign", [])
         a["foreign"] = list(a["foreign"]) + [dict({k: r.get(k) for k in FOREIGN_FIELDS if r.get(k) is not None},
                                                    verified_by="auto")]
@@ -170,6 +175,9 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
         d = s.get("decision")
         if a is None:
             rejects.append({**s, "problem": "không có mẩu"})
+            continue
+        if expected_old is not None and expected_old.get(a["atom_id"]) != s.get("old_doc"):
+            n["superseded_stale"] += 1
             continue
         n[f"superseded_{d}"] += 1
         if d != "different":
@@ -190,6 +198,15 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
 
     # num/bp decoys by the registered rule now that the conflicting foreign values are attached (prereg §6.4)
     return [finalize(enforce_decoy_rule(a)) for a in by_id.values()], rejects, n
+
+
+def _same_value_record(f: dict, r: dict) -> bool:
+    """Two foreign records carry the same evidence: same system, source, version date and value items."""
+    def key(x):
+        return (x.get("system"), (x.get("source") or "").strip().lower(), x.get("version_date"),
+                json.dumps(sorted(({k: v for k, v in it.items() if k != "text"} for it in x.get("values") or []),
+                                  key=lambda d: json.dumps(d, sort_keys=True)), sort_keys=True))
+    return key(f) == key(r)
 
 
 def drifted(atom: dict, old_items: list[dict]) -> bool:
@@ -279,10 +296,10 @@ def main(argv=None) -> int:
                 print(f"tên lô đã có đầu ra, cần --tag mới: {clash[:5]}")
                 return 1
         else:
-            done = {x["atom_id"] for f in (P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")
-                    for x in _jsonl(f)}
+            done = {(x["atom_id"], x.get("old_doc")) for f in (P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")
+                    for x in _jsonl(f)}                 # a review against another predecessor is stale (D36)
             rows = [r for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")
-                    if r["status"] == args.status and r["atom_id"] in by_id and r["atom_id"] not in done]
+                    if r["status"] == args.status and r["atom_id"] in by_id and (r["atom_id"], r["old_doc"]) not in done]
             if args.sample:
                 rows = random.Random(NOT_FOUND_SEED).sample(sorted(rows, key=lambda r: r["atom_id"]),
                                                             min(args.sample, len(rows)))
@@ -295,7 +312,8 @@ def main(argv=None) -> int:
         return check_file(Path(args.file), by_id, records)
     pairs = [r for f in sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl")) for r in _jsonl(f)]
     sup = [r for f in sorted((P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")) for r in _jsonl(f)]
-    matched, rejects, n = attach(atoms, records, pairs, sup)
+    expected = {r["atom_id"]: r.get("old_doc") for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")}
+    matched, rejects, n = attach(atoms, records, pairs, sup, expected_old=expected or None)
     out = P.root / "data" / "interim" / "atoms_matched_parts.jsonl"
     out.write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in matched), encoding="utf-8")
     (out.with_name("atoms_matched_rejects.jsonl")).write_text(

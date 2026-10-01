@@ -115,3 +115,36 @@ def test_batched_pairs_reads_existing_batch_files(tmp_path):
         "- F-2: t · 3 · S (2020; full)\n\n### A-2 (2760/2023 tr.6)\nMoH: …\n- F-1: t · 2 · S (2020; full)\n", encoding="utf-8")
     (tmp_path / "superseded__r2_x__001.jsonl").write_text("{}\n", encoding="utf-8")
     assert batched_pairs(tmp_path) == {("A-1", "F-1"), ("A-1", "F-2"), ("A-2", "F-1")}
+
+
+def test_amendment_is_the_predecessor_only_when_it_aligns_well():
+    from vnsoc.match.superseded import pick_predecessor
+
+    assert pick_predecessor(("1314/2020", 92.0), [("2760/2021", 95.0)]) == "2760/2021"
+    assert pick_predecessor(("1314/2020", 40.0), [("2760/2021", 45.0)]) == "1314/2020"      # both weak: nearest
+    assert pick_predecessor(("1314/2020", 97.0), [("2760/2021", 90.0)]) == "1314/2020"
+
+
+def test_superseded_review_against_another_predecessor_is_stale():
+    from vnsoc.match.review import attach
+
+    atom = {"atom_id": "A-1", "guideline": "162/2024", "value_kind": "num", "unit": "day", "context": {},
+            "vn": [{"lo": 7, "hi": 7, "unit": "day"}], "foreign": [], "superseded": []}
+    row = {"atom_id": "A-1", "old_doc": "1314/2020", "decision": "same", "values": []}
+    _, _, n = attach([atom], {}, [], [row], expected_old={"A-1": "2760/2021"})
+    assert n["superseded_stale"] == 1 and n["superseded_same"] == 0
+    _, _, n = attach([atom], {}, [], [row], expected_old={"A-1": "1314/2020"})
+    assert n["superseded_same"] == 1
+
+
+def test_same_cell_recorded_twice_is_attached_once():
+    from vnsoc.match.review import attach
+
+    atom = {"atom_id": "A-1", "guideline": "2760/2023", "value_kind": "num", "unit": "ml/kg/h", "context": {},
+            "vn": [{"lo": 15, "hi": 15, "unit": "ml/kg/h"}], "foreign": [], "superseded": []}
+    rec = {"system": "WHO_global", "source": "WHO 2012 dengue", "version_date": "2012", "url": "u", "locator": "p.1",
+           "fetched_at": "2026-09-26", "page_sha256": "x", "values": [{"lo": 5, "hi": 7, "unit": "ml/kg/h", "text": "5–7"}]}
+    records = {"F-1": dict(rec, record_id="F-1"), "F-pilot-1": dict(rec, record_id="F-pilot-1", values=[{"lo": 5, "hi": 7, "unit": "ml/kg/h", "text": "5-7 ml/kg/giờ"}])}
+    pairs = [{"atom_id": "A-1", "record_id": "F-1", "decision": "match"}, {"atom_id": "A-1", "record_id": "F-pilot-1", "decision": "match"}]
+    out, _, n = attach([atom], records, pairs, [])
+    assert n["foreign_attached"] == 1 and n["foreign_duplicate"] == 1 and len(out[0]["foreign"]) == 1

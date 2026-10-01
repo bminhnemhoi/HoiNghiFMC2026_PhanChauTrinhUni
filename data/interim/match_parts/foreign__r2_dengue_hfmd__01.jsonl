@@ -1,0 +1,200 @@
+{"atom_id": "A-2760_2023-p001-001", "record_id": "F-dengue_hfmd-090", "decision": "match", "note": "cùng câu hỏi: ngày bệnh thường vào giai đoạn nguy hiểm (3–7)"}
+{"atom_id": "A-2760_2023-p001-001", "record_id": "F-dengue_hfmd-093", "decision": "no", "note": "bản ghi nêu thời gian kéo dài giai đoạn nguy hiểm (24–48 giờ), không phải ngày bệnh bắt đầu"}
+{"atom_id": "A-2760_2023-p001-001", "record_id": "F-dengue_hfmd-092", "decision": "no", "note": "bản ghi nêu thời gian thoát huyết tương kéo dài 24–48 giờ, không phải ngày bệnh bắt đầu giai đoạn"}
+{"atom_id": "A-2760_2023-p001-001", "record_id": "F-dengue_hfmd-091", "decision": "no", "note": "bản ghi nêu thời gian thoát huyết tương kéo dài 24–48 giờ, không phải ngày bệnh bắt đầu giai đoạn"}
+{"atom_id": "A-2760_2023-p001-002", "record_id": "F-dengue_hfmd-087", "decision": "match", "note": "cùng ngưỡng gan to dưới bờ sườn; MoH > 2 cm, CDC ≥ 2 cm (cùng mốc 2 cm)"}
+{"atom_id": "A-2760_2023-p001-002", "record_id": "F-dengue_hfmd-086", "decision": "match", "note": "cùng ngưỡng gan to dưới bờ sườn > 2 cm (WHO/TDR 2012)"}
+{"atom_id": "A-2760_2023-p001-002", "record_id": "F-dengue_hfmd-085", "decision": "match", "note": "cùng ngưỡng gan to dưới bờ sườn > 2 cm (WHO 2009)"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-pilot-dengue-10-3", "decision": "match", "note": "cùng ngưỡng hiệu áp định nghĩa huyết áp kẹt; CDC '< 20', MoH '≤ 20' cùng mốc 20 mmHg"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-pilot-dengue-10-2", "decision": "match", "note": "cùng ngưỡng hiệu áp ≤ 20 mmHg (WHO 2012 nêu cho trẻ em; MoH mục chung không phân tuổi)"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-pilot-dengue-10-1", "decision": "match", "note": "cùng ngưỡng hiệu áp ≤ 20 mmHg (WHO 2009 nêu cho trẻ em; MoH mục chung không phân tuổi)"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-dengue_hfmd-089", "decision": "no", "note": "bản ghi là ngưỡng HA tâm thu tụt huyết áp (< 90 mmHg), khác đại lượng với hiệu áp"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-dengue_hfmd-081", "decision": "match", "note": "cùng ngưỡng hiệu áp ≤ 20 mmHg (SEARO 2011, tiêu chuẩn sốc)"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-dengue_hfmd-080", "decision": "match", "note": "cùng ngưỡng hiệu áp ≤ 20 mmHg (WPRO 2013)"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-dengue_hfmd-077", "decision": "match", "note": "cùng ngưỡng hiệu áp ≤ 20 mmHg (WHO 2009 nêu cho trẻ em; MoH mục chung không phân tuổi)"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-dengue_hfmd-078", "decision": "match", "note": "cùng ngưỡng hiệu áp ≤ 20 mmHg (WHO/TDR 2012 nêu cho trẻ em; MoH mục chung không phân tuổi)"}
+{"atom_id": "A-2760_2023-p001-003", "record_id": "F-dengue_hfmd-079", "decision": "match", "note": "cùng mốc hiệu áp 20 mmHg; CDC '< 20', MoH '≤ 20'"}
+{"atom_id": "A-2760_2023-p001-004", "record_id": "F-dengue_hfmd-084", "decision": "match", "note": "cùng ngưỡng AST/ALT 1000 xếp tổn thương gan nặng; CDC '> 1000', MoH '≥ 1000' cùng mốc"}
+{"atom_id": "A-2760_2023-p001-004", "record_id": "F-dengue_hfmd-083", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp tổn thương gan nặng (WHO/TDR 2012)"}
+{"atom_id": "A-2760_2023-p001-004", "record_id": "F-dengue_hfmd-082", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp tổn thương gan nặng (WHO 2009)"}
+{"atom_id": "A-2760_2023-p001-004", "record_id": "F-pilot-dengue-09-3", "decision": "match", "note": "cùng ngưỡng AST/ALT 1000 xếp tổn thương gan nặng; CDC '> 1000', MoH '≥ 1000' cùng mốc"}
+{"atom_id": "A-2760_2023-p001-004", "record_id": "F-pilot-dengue-09-2", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp tổn thương gan nặng (WHO 2012)"}
+{"atom_id": "A-2760_2023-p001-004", "record_id": "F-pilot-dengue-09-1", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp tổn thương gan nặng (WHO 2009)"}
+{"atom_id": "A-2760_2023-p001-005", "record_id": "F-dengue_hfmd-108", "decision": "partial", "note": "cùng ngưỡng tăng Hct ≥ 20%; bản ghi lấy từ mục nhũ nhi (WHO 2012), MoH mục chung không phân tuổi"}
+{"atom_id": "A-2760_2023-p001-005", "record_id": "F-dengue_hfmd-107", "decision": "match", "note": "cùng mức tăng Hct so với nền xác định cô đặc máu (SEARO ≥ 20%, MoH > 20%)"}
+{"atom_id": "A-2760_2023-p001-005", "record_id": "F-dengue_hfmd-106", "decision": "match", "note": "cùng mức tăng Hct xác định cô đặc máu (WHO 1997 ≥ 20%, MoH > 20%)"}
+{"atom_id": "A-2760_2023-p001-005", "record_id": "F-dengue_hfmd-072", "decision": "no", "note": "bản ghi là ngưỡng Hct tuyệt đối gợi ý xuất huyết khi sốc, không phải mức tăng Hct so với nền"}
+{"atom_id": "A-2760_2023-p001-005", "record_id": "F-dengue_hfmd-071", "decision": "no", "note": "bản ghi là ngưỡng Hct tuyệt đối gợi ý xuất huyết khi sốc, không phải mức tăng Hct so với nền"}
+{"atom_id": "A-2760_2023-p001-005", "record_id": "F-dengue_hfmd-070", "decision": "no", "note": "bản ghi là ngưỡng Hct tuyệt đối gợi ý xuất huyết khi sốc, không phải mức tăng Hct so với nền"}
+{"atom_id": "A-2760_2023-p001-006", "record_id": "F-dengue_hfmd-105", "decision": "match", "note": "cùng ngưỡng tiểu cầu 100.000/mm3 định nghĩa giảm tiểu cầu; SEARO '≤', MoH '<' cùng mốc"}
+{"atom_id": "A-2760_2023-p001-006", "record_id": "F-dengue_hfmd-104", "decision": "match", "note": "cùng ngưỡng tiểu cầu 100.000/mm3 định nghĩa giảm tiểu cầu (WHO 1997 '≤', MoH '<' cùng mốc)"}
+{"atom_id": "A-2760_2023-p001-006", "record_id": "F-dengue_hfmd-103", "decision": "no", "note": "bản ghi là ngưỡng tiểu cầu cho xuất viện (> 50.000), khác câu hỏi với giảm tiểu cầu giai đoạn nguy hiểm"}
+{"atom_id": "A-2760_2023-p001-006", "record_id": "F-dengue_hfmd-102", "decision": "no", "note": "bản ghi là ngưỡng tiểu cầu cho xuất viện (> 50.000), khác câu hỏi với giảm tiểu cầu giai đoạn nguy hiểm"}
+{"atom_id": "A-2760_2023-p001-007", "record_id": "F-dengue_hfmd-090", "decision": "no", "note": "bản ghi nêu ngày bệnh của giai đoạn nguy hiểm (3–7), mẩu hỏi giai đoạn hồi phục (7–10)"}
+{"atom_id": "A-2760_2023-p001-007", "record_id": "F-dengue_hfmd-093", "decision": "no", "note": "bản ghi nêu thời gian kéo dài giai đoạn nguy hiểm, khác giai đoạn và khác loại giá trị"}
+{"atom_id": "A-2760_2023-p001-007", "record_id": "F-dengue_hfmd-092", "decision": "no", "note": "bản ghi nêu thời gian kéo dài thoát huyết tương, khác giai đoạn và khác loại giá trị"}
+{"atom_id": "A-2760_2023-p001-007", "record_id": "F-dengue_hfmd-091", "decision": "no", "note": "bản ghi nêu thời gian kéo dài thoát huyết tương, khác giai đoạn và khác loại giá trị"}
+{"atom_id": "A-2760_2023-p001-009", "record_id": "F-dengue_hfmd-112", "decision": "no", "note": "bản ghi là thời điểm xét nghiệm IgM (sau ngày 5), không phải cửa sổ ngày bệnh làm NS1"}
+{"atom_id": "A-2760_2023-p001-009", "record_id": "F-dengue_hfmd-090", "decision": "no", "note": "bản ghi nêu ngày bệnh của giai đoạn nguy hiểm, không liên quan cửa sổ làm NS1"}
+{"atom_id": "A-2760_2023-p001-010", "record_id": "F-dengue_hfmd-112", "decision": "no", "note": "bản ghi là thời điểm xét nghiệm IgM (sau ngày 5), không phải khoảng ưu tiên làm NS1"}
+{"atom_id": "A-2760_2023-p001-010", "record_id": "F-dengue_hfmd-090", "decision": "no", "note": "bản ghi nêu ngày bệnh của giai đoạn nguy hiểm, không liên quan khoảng ưu tiên làm NS1"}
+{"atom_id": "A-2760_2023-p001-011", "record_id": "F-dengue_hfmd-112", "decision": "match", "note": "cùng câu hỏi: ngày bệnh từ đó xét nghiệm IgM; MoH 'từ ngày thứ 5', WHO 'sau ngày 5'"}
+{"atom_id": "A-2760_2023-p001-011", "record_id": "F-dengue_hfmd-090", "decision": "no", "note": "bản ghi nêu ngày bệnh của giai đoạn nguy hiểm, không liên quan thời điểm làm kháng thể"}
+{"atom_id": "A-2760_2023-p001-016", "record_id": "F-dengue_hfmd-088", "decision": "match", "note": "cùng câu hỏi: ngưỡng tuổi cao cân nhắc nhập viện khi chưa có dấu hiệu cảnh báo (MoH ≥ 60, CDC > 65)"}
+{"atom_id": "A-2760_2023-p001-019", "record_id": "F-dengue_hfmd-124", "decision": "no", "note": "bản ghi về tay chân miệng độ 1, khác bệnh với SXHD"}
+{"atom_id": "A-2760_2023-p001-020", "record_id": "F-dengue_hfmd-003", "decision": "match", "note": "cùng liều paracetamol mỗi lần (mg/kg/liều); SEARO nêu cho trẻ em, MoH mục chung không phân tuổi"}
+{"atom_id": "A-2760_2023-p001-020", "record_id": "F-dengue_hfmd-002", "decision": "match", "note": "cùng liều paracetamol mỗi lần (mg/kg/liều); WHO 2012 nêu cho trẻ em, MoH mục chung không phân tuổi"}
+{"atom_id": "A-2760_2023-p001-020", "record_id": "F-dengue_hfmd-001", "decision": "match", "note": "cùng liều paracetamol mỗi lần (mg/kg); WHO 2025 nêu cho trẻ em, MoH mục chung không phân tuổi"}
+{"atom_id": "A-2760_2023-p001-020", "record_id": "F-pilot-dengue-08-2", "decision": "match", "note": "cùng liều paracetamol mỗi lần (mg/kg/liều); WHO 2012 nêu cho trẻ em, MoH mục chung không phân tuổi"}
+{"atom_id": "A-2760_2023-p001-020", "record_id": "F-pilot-dengue-08-1", "decision": "match", "note": "cùng liều paracetamol mỗi lần (mg/kg); WHO 2025 nêu cho trẻ em, MoH mục chung không phân tuổi"}
+{"atom_id": "A-2760_2023-p001-021", "record_id": "F-dengue_hfmd-008", "decision": "match", "note": "cùng khoảng cách giữa các liều paracetamol (SEARO 'không dưới 6 giờ', MoH 4–6 giờ)"}
+{"atom_id": "A-2760_2023-p001-021", "record_id": "F-dengue_hfmd-007", "decision": "match", "note": "cùng khoảng cách giữa các liều paracetamol (CDC mỗi 6 giờ, MoH 4–6 giờ)"}
+{"atom_id": "A-2760_2023-p001-021", "record_id": "F-dengue_hfmd-006", "decision": "match", "note": "cùng khoảng cách giữa các liều paracetamol (WHO 2009 'không dưới 6 giờ', MoH 4–6 giờ)"}
+{"atom_id": "A-2760_2023-p001-021", "record_id": "F-dengue_hfmd-005", "decision": "match", "note": "cùng khoảng cách giữa các liều paracetamol (WHO 2025 mỗi 4–6 giờ)"}
+{"atom_id": "A-2760_2023-p001-021", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, khác can thiệp và khác slot"}
+{"atom_id": "A-2760_2023-p001-022", "record_id": "F-dengue_hfmd-004", "decision": "match", "note": "cùng tổng liều paracetamol tối đa mỗi 24 giờ (60 mg/kg; WHO 2025 nêu cho trẻ em)"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-101", "decision": "no", "note": "bản ghi là thời gian hết sốt tối thiểu để xuất viện, khác câu hỏi (MoH: không tiểu > 6 giờ thì khám lại)"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-100", "decision": "no", "note": "bản ghi là thời gian hết sốt tối thiểu để xuất viện, khác câu hỏi (MoH: không tiểu > 6 giờ thì khám lại)"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-099", "decision": "no", "note": "bản ghi là thời gian hết sốt tối thiểu để xuất viện, khác câu hỏi (MoH: không tiểu > 6 giờ thì khám lại)"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-098", "decision": "no", "note": "bản ghi là thời gian hết sốt tối thiểu để xuất viện, khác câu hỏi (MoH: không tiểu > 6 giờ thì khám lại)"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-097", "decision": "no", "note": "bản ghi là thời gian hết sốt tối thiểu để xuất viện, khác câu hỏi (MoH: không tiểu > 6 giờ thì khám lại)"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-116", "decision": "no", "note": "bản ghi là thời gian theo dõi tái khám tay chân miệng, khác bệnh và khác slot"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-091", "decision": "no", "note": "bản ghi là thời gian thoát huyết tương kéo dài, không phải thời gian không tiểu"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-092", "decision": "no", "note": "bản ghi là thời gian thoát huyết tương kéo dài, không phải thời gian không tiểu"}
+{"atom_id": "A-2760_2023-p001-038", "record_id": "F-dengue_hfmd-093", "decision": "no", "note": "bản ghi là thời gian giai đoạn nguy hiểm kéo dài, không phải thời gian không tiểu"}
+{"atom_id": "A-2760_2023-p001-041", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải khoảng cách theo dõi sinh hiệu/Hct"}
+{"atom_id": "A-2760_2023-p001-041", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-041", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-041", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-041", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-041", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-048", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi là tốc độ bước 2 (3–5 ml/kg/giờ), mẩu hỏi bước khởi đầu: khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-048", "record_id": "F-dengue_hfmd-015", "decision": "partial", "note": "CDC không tách tuổi; 10 mL/kg trong 1 giờ cho bước khởi đầu; mẩu MoH chỉ trẻ em"}
+{"atom_id": "A-2760_2023-p001-048", "record_id": "F-dengue_hfmd-014", "decision": "partial", "note": "WPRO 2013 không tách trẻ em/người lớn ở nhóm B; cùng bước khởi đầu 5–7 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p001-048", "record_id": "F-dengue_hfmd-013", "decision": "partial", "note": "WHO 2012 không tách trẻ em/người lớn ở nhóm B; cùng bước khởi đầu 5–7 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p001-048", "record_id": "F-dengue_hfmd-012", "decision": "partial", "note": "WHO 2009 không tách trẻ em/người lớn ở nhóm B; cùng bước khởi đầu 5–7 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p001-048", "record_id": "F-dengue_hfmd-021", "decision": "no", "note": "bản ghi gắn nhãn người lớn và là tốc độ bước 2: khác quần thể, khác bước"}
+{"atom_id": "A-2760_2023-p001-048", "record_id": "F-dengue_hfmd-016", "decision": "no", "note": "bản ghi gắn nhãn người lớn; cùng đoạn nguồn với bản ghi trẻ em F-dengue_hfmd-013 đã xét"}
+{"atom_id": "A-2760_2023-p001-049", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải thời gian truyền bước khởi đầu"}
+{"atom_id": "A-2760_2023-p001-049", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước khởi đầu nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-049", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước khởi đầu nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-049", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước khởi đầu nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-049", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước khởi đầu nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-049", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước khởi đầu nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-049", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thời gian truyền bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-050", "record_id": "F-dengue_hfmd-019", "decision": "partial", "note": "WHO 2012 không tách tuổi; cùng bước 2 (WHO 3–5, MoH 5 ml/kg/giờ)"}
+{"atom_id": "A-2760_2023-p001-050", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi là tốc độ khởi đầu (10 mL/kg/giờ), mẩu hỏi bước 2: khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-050", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi là tốc độ khởi đầu (5–7 ml/kg/giờ), mẩu hỏi bước 2: khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-050", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi là tốc độ khởi đầu (5–7 ml/kg/giờ), mẩu hỏi bước 2: khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-050", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi là tốc độ khởi đầu (5–7 ml/kg/giờ), mẩu hỏi bước 2: khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-050", "record_id": "F-dengue_hfmd-021", "decision": "no", "note": "bản ghi gắn nhãn người lớn (CDC bước 2, 5–7 mL/kg/giờ), mẩu là trẻ em; chưa có bản ghi trẻ em cùng nguồn"}
+{"atom_id": "A-2760_2023-p001-050", "record_id": "F-dengue_hfmd-020", "decision": "no", "note": "bản ghi gắn nhãn người lớn; cùng đoạn nguồn với bản ghi trẻ em F-dengue_hfmd-019 đã xét"}
+{"atom_id": "A-2760_2023-p001-051", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải thời gian truyền bước 2"}
+{"atom_id": "A-2760_2023-p001-051", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước 2 nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-051", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước 2 nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-051", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước 2 nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-051", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước 2 nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-051", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền bước 2 nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-052", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải khoảng cách theo dõi lâm sàng và Hct"}
+{"atom_id": "A-2760_2023-p001-052", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-052", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-052", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-052", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-052", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải khoảng cách theo dõi"}
+{"atom_id": "A-2760_2023-p001-053", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi là tốc độ truyền dịch khởi đầu, mẩu hỏi ngưỡng lượng nước tiểu: khác slot"}
+{"atom_id": "A-2760_2023-p001-053", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi là tốc độ truyền dịch khởi đầu, mẩu hỏi ngưỡng lượng nước tiểu: khác slot"}
+{"atom_id": "A-2760_2023-p001-053", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi là tốc độ truyền dịch khởi đầu, mẩu hỏi ngưỡng lượng nước tiểu: khác slot"}
+{"atom_id": "A-2760_2023-p001-053", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi là tốc độ truyền dịch khởi đầu, mẩu hỏi ngưỡng lượng nước tiểu: khác slot"}
+{"atom_id": "A-2760_2023-p001-053", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi là tốc độ truyền dịch bước 2, mẩu hỏi ngưỡng lượng nước tiểu: khác slot"}
+{"atom_id": "A-2760_2023-p001-053", "record_id": "F-dengue_hfmd-018", "decision": "no", "note": "bản ghi gắn nhãn người lớn, tốc độ truyền dịch; mẩu hỏi ngưỡng lượng nước tiểu: khác slot"}
+{"atom_id": "A-2760_2023-p001-053", "record_id": "F-dengue_hfmd-037", "decision": "no", "note": "bản ghi là tốc độ dịch keo, mẩu hỏi ngưỡng lượng nước tiểu: khác slot"}
+{"atom_id": "A-2760_2023-p001-054", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tốc độ sau khi giảm (3 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-054", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tốc độ sau khi giảm (3 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-054", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tốc độ sau khi giảm (3 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-054", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tốc độ sau khi giảm (3 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-054", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi là tốc độ bước 2 (3–5), mẩu hỏi bước giảm tiếp theo ở nhánh đáp ứng (3): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-054", "record_id": "F-dengue_hfmd-018", "decision": "no", "note": "bản ghi gắn nhãn người lớn và là tốc độ khởi đầu: khác quần thể, khác bước"}
+{"atom_id": "A-2760_2023-p001-054", "record_id": "F-dengue_hfmd-022", "decision": "no", "note": "bản ghi là tăng tốc khi sinh hiệu xấu đi, mẩu là giảm tốc ở nhánh đáp ứng: khác nhánh điều trị"}
+{"atom_id": "A-2760_2023-p001-055", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải thời gian truyền tốc độ đã giảm"}
+{"atom_id": "A-2760_2023-p001-055", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền tốc độ đã giảm"}
+{"atom_id": "A-2760_2023-p001-055", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền tốc độ đã giảm"}
+{"atom_id": "A-2760_2023-p001-055", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền tốc độ đã giảm"}
+{"atom_id": "A-2760_2023-p001-055", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền tốc độ đã giảm"}
+{"atom_id": "A-2760_2023-p001-055", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền tốc độ đã giảm"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-094", "decision": "partial", "note": "WHO nêu tổng thời gian truyền dịch ≤ 48 giờ trong phác đồ sốc còn bù; MoH nêu mốc ngưng dịch ở nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời điểm ngưng dịch"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời điểm ngưng dịch"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời điểm ngưng dịch"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời điểm ngưng dịch"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời điểm ngưng dịch"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thời gian truyền bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-050", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thời gian truyền bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-056", "record_id": "F-dengue_hfmd-051", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thời gian truyền bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-044", "decision": "no", "note": "bản ghi là thể tích bolus đầu trong sốc (10 ml/kg), mẩu hỏi ngưỡng tổng dịch truyền tích lũy (> 60 ml/kg)"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-041", "decision": "no", "note": "bản ghi là thể tích bolus đầu trong sốc (20 ml/kg), mẩu hỏi ngưỡng tổng dịch truyền tích lũy (> 60 ml/kg)"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-039", "decision": "no", "note": "bản ghi là thể tích bolus đầu trong sốc (20 ml/kg), mẩu hỏi ngưỡng tổng dịch truyền tích lũy (> 60 ml/kg)"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-069", "decision": "no", "note": "bản ghi là liều máu toàn phần mỗi lần, mẩu hỏi ngưỡng tổng dịch truyền để chuyển sang cao phân tử"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-067", "decision": "no", "note": "bản ghi là liều máu toàn phần mỗi lần, mẩu hỏi ngưỡng tổng dịch truyền để chuyển sang cao phân tử"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-066", "decision": "no", "note": "bản ghi là liều máu toàn phần mỗi lần, mẩu hỏi ngưỡng tổng dịch truyền để chuyển sang cao phân tử"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-040", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thể tích bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-042", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thể tích bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-057", "record_id": "F-dengue_hfmd-043", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thể tích bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-058", "record_id": "F-dengue_hfmd-061", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo sau > 60 ml/kg ở trẻ em"}
+{"atom_id": "A-2760_2023-p001-058", "record_id": "F-dengue_hfmd-060", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo sau > 60 ml/kg ở trẻ em"}
+{"atom_id": "A-2760_2023-p001-058", "record_id": "F-dengue_hfmd-059", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo sau > 60 ml/kg ở trẻ em"}
+{"atom_id": "A-2760_2023-p001-058", "record_id": "F-pilot-dengue-03-4", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo sau > 60 ml/kg ở trẻ em"}
+{"atom_id": "A-2760_2023-p001-058", "record_id": "F-pilot-dengue-03-3", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo sau > 60 ml/kg ở trẻ em"}
+{"atom_id": "A-2760_2023-p001-058", "record_id": "F-pilot-dengue-03-2", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo sau > 60 ml/kg ở trẻ em"}
+{"atom_id": "A-2760_2023-p001-058", "record_id": "F-pilot-dengue-03-1", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo sau > 60 ml/kg ở trẻ em"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi là tốc độ dịch tinh thể khởi đầu, mẩu hỏi tốc độ dịch cao phân tử: khác loại dịch và khác bước"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi là tốc độ dịch tinh thể khởi đầu, mẩu hỏi tốc độ dịch cao phân tử: khác loại dịch và khác bước"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi là tốc độ dịch tinh thể khởi đầu, mẩu hỏi tốc độ dịch cao phân tử: khác loại dịch và khác bước"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi là tốc độ dịch tinh thể khởi đầu, mẩu hỏi tốc độ dịch cao phân tử: khác loại dịch và khác bước"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi là tốc độ dịch tinh thể bước 2, mẩu hỏi tốc độ dịch cao phân tử: khác loại dịch và khác bước"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-023", "decision": "no", "note": "bản ghi là tăng tốc dịch tinh thể (5–10 ml/kg/giờ), mẩu hỏi dịch cao phân tử: khác loại dịch"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-037", "decision": "partial", "note": "cùng tốc độ dịch keo 10–20 ml/kg/giờ; WHO: sốc dai dẳng, Hct còn cao; MoH: nhóm cảnh báo không đáp ứng, > 60 ml/kg"}
+{"atom_id": "A-2760_2023-p001-059", "record_id": "F-dengue_hfmd-016", "decision": "no", "note": "bản ghi gắn nhãn người lớn và là tốc độ tinh thể khởi đầu: khác quần thể, khác loại dịch"}
+{"atom_id": "A-2760_2023-p001-060", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải thời gian truyền dịch cao phân tử"}
+{"atom_id": "A-2760_2023-p001-060", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc (tinh thể), không phải thời gian truyền dịch cao phân tử"}
+{"atom_id": "A-2760_2023-p001-060", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc (tinh thể), không phải thời gian truyền dịch cao phân tử"}
+{"atom_id": "A-2760_2023-p001-060", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc (tinh thể), không phải thời gian truyền dịch cao phân tử"}
+{"atom_id": "A-2760_2023-p001-060", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc (tinh thể), không phải thời gian truyền dịch cao phân tử"}
+{"atom_id": "A-2760_2023-p001-060", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc (tinh thể), không phải thời gian truyền dịch cao phân tử"}
+{"atom_id": "A-2760_2023-p001-060", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thời gian truyền bolus đầu trong sốc (tinh thể): khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-044", "decision": "no", "note": "bản ghi là thể tích bolus đầu trong sốc (10 ml/kg), mẩu hỏi ngưỡng tổng dịch truyền tích lũy (≤ 60 ml/kg)"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-041", "decision": "no", "note": "bản ghi là thể tích bolus đầu trong sốc (20 ml/kg), mẩu hỏi ngưỡng tổng dịch truyền tích lũy (≤ 60 ml/kg)"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-039", "decision": "no", "note": "bản ghi là thể tích bolus đầu trong sốc (20 ml/kg), mẩu hỏi ngưỡng tổng dịch truyền tích lũy (≤ 60 ml/kg)"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-069", "decision": "no", "note": "bản ghi là liều máu toàn phần mỗi lần, mẩu hỏi ngưỡng tổng dịch truyền để tiếp tục dịch điện giải"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-068", "decision": "no", "note": "bản ghi là liều hồng cầu lắng mỗi lần, mẩu hỏi ngưỡng tổng dịch truyền để tiếp tục dịch điện giải"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-067", "decision": "no", "note": "bản ghi là liều máu toàn phần mỗi lần, mẩu hỏi ngưỡng tổng dịch truyền để tiếp tục dịch điện giải"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-040", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thể tích bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-042", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thể tích bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-061", "record_id": "F-dengue_hfmd-043", "decision": "no", "note": "bản ghi gắn nhãn người lớn, thể tích bolus đầu trong sốc: khác slot và khác quần thể"}
+{"atom_id": "A-2760_2023-p001-062", "record_id": "F-dengue_hfmd-061", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo ở trẻ em nhóm cảnh báo không đáp ứng"}
+{"atom_id": "A-2760_2023-p001-062", "record_id": "F-dengue_hfmd-060", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo ở trẻ em nhóm cảnh báo không đáp ứng"}
+{"atom_id": "A-2760_2023-p001-062", "record_id": "F-dengue_hfmd-059", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo ở trẻ em nhóm cảnh báo không đáp ứng"}
+{"atom_id": "A-2760_2023-p001-062", "record_id": "F-pilot-dengue-03-4", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo ở trẻ em nhóm cảnh báo không đáp ứng"}
+{"atom_id": "A-2760_2023-p001-062", "record_id": "F-pilot-dengue-03-3", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo ở trẻ em nhóm cảnh báo không đáp ứng"}
+{"atom_id": "A-2760_2023-p001-062", "record_id": "F-pilot-dengue-03-2", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo ở trẻ em nhóm cảnh báo không đáp ứng"}
+{"atom_id": "A-2760_2023-p001-062", "record_id": "F-pilot-dengue-03-1", "decision": "no", "note": "bản ghi là loại dịch cho bolus chống sốc đầu ở người lớn; mẩu hỏi dịch tiếp theo ở trẻ em nhóm cảnh báo không đáp ứng"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tăng tốc khi không đáp ứng (10–20 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tăng tốc khi không đáp ứng (10–20 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tăng tốc khi không đáp ứng (10–20 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi là tốc độ khởi đầu, mẩu hỏi tăng tốc khi không đáp ứng (10–20 ml/kg/giờ): khác bước điều trị"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi là tốc độ bước 2 khi cải thiện, mẩu hỏi tăng tốc khi không đáp ứng: khác nhánh điều trị"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-023", "decision": "partial", "note": "WHO 2009 không tách tuổi; nêu khi sinh hiệu xấu đi + Hct tăng nhanh (5–10 ml/kg/giờ, chưa ghi sốc); MoH chỉ trẻ em"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-037", "decision": "no", "note": "bản ghi là dịch keo 10–20 ml/kg/giờ, mẩu hỏi dịch điện giải tăng tốc: khác loại dịch"}
+{"atom_id": "A-2760_2023-p001-063", "record_id": "F-dengue_hfmd-016", "decision": "no", "note": "bản ghi gắn nhãn người lớn và là tốc độ khởi đầu: khác quần thể, khác bước"}
+{"atom_id": "A-2760_2023-p001-064", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải thời gian truyền ở tốc độ tăng lên"}
+{"atom_id": "A-2760_2023-p001-064", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền ở tốc độ tăng lên"}
+{"atom_id": "A-2760_2023-p001-064", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền ở tốc độ tăng lên"}
+{"atom_id": "A-2760_2023-p001-064", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền ở tốc độ tăng lên"}
+{"atom_id": "A-2760_2023-p001-064", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền ở tốc độ tăng lên"}
+{"atom_id": "A-2760_2023-p001-064", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải thời gian truyền ở tốc độ tăng lên"}
+{"atom_id": "A-2760_2023-p001-065", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi là tổng thời gian truyền dịch tối đa, không phải ngưỡng thời gian làm đầy mao mạch"}
+{"atom_id": "A-2760_2023-p001-065", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải ngưỡng thời gian làm đầy mao mạch"}
+{"atom_id": "A-2760_2023-p001-065", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải ngưỡng thời gian làm đầy mao mạch"}
+{"atom_id": "A-2760_2023-p001-065", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải ngưỡng thời gian làm đầy mao mạch"}
+{"atom_id": "A-2760_2023-p001-065", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải ngưỡng thời gian làm đầy mao mạch"}
+{"atom_id": "A-2760_2023-p001-065", "record_id": "F-dengue_hfmd-101", "decision": "no", "note": "bản ghi là thời gian hết sốt tối thiểu để xuất viện, không phải ngưỡng thời gian làm đầy mao mạch"}
+{"atom_id": "A-2760_2023-p001-065", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi là thời gian truyền bolus đầu trong sốc, không phải ngưỡng thời gian làm đầy mao mạch"}
