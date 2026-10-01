@@ -121,25 +121,52 @@ def group_of(root=None) -> dict[str, str]:
     return {doc: g for g, docs in cfg["groups"].items() for doc in docs}
 
 
+def disease_keywords(root=None) -> dict[str, list[str]]:
+    cfg = yaml.safe_load((paths(root).configs / "foreign_groups.yaml").read_text(encoding="utf-8"))
+    return cfg.get("disease_keywords") or {}
+
+
+def groups_for(atom: dict, groups: dict[str, str], keywords: dict[str, list[str]] | None = None) -> list[str]:
+    """The document's group first, then (D35) every other group whose keyword names the atom's disease (whole word)."""
+    out = [groups[atom["guideline"]]] if atom.get("guideline") in groups else []
+    dis = unicodedata.normalize("NFC", atom.get("disease") or "").lower()
+    for g, kws in (keywords or {}).items():
+        if g not in out and any(re.search(r"(?<!\w)" + re.escape(unicodedata.normalize("NFC", k).lower()) + r"(?!\w)", dis)
+                                for k in kws):
+            out.append(g)
+    return out
+
+
+def _select(a: dict, pool: dict, k: int, min_score: float, cos, k_cos: int) -> list[dict]:
+    scored = [(s, rid) for s, rid in sorted(((score(a, r), rid) for rid, r in pool.items() if compatible(a, r)),
+                                            reverse=True) if s >= min_score]
+    if cos is None:
+        return [{"record_id": rid, "score": s} for s, rid in scored[:k]]
+    both = [{"record_id": rid, "score": s, "cos": round(cos(a, pool[rid]), 4)} for s, rid in scored]
+    by_cos = sorted(both, key=lambda x: (-x["cos"], x["record_id"]))[:k_cos]
+    top = both[:k] + [x for x in by_cos if x not in both[:k]]
+    return [x for x in top if x["score"] >= FLOOR_SCORE or x["cos"] >= FLOOR_COS]
+
+
 def candidates(atoms: list[dict], records: dict[str, list[dict]], groups: dict[str, str],
-               k: int = K, min_score: float = MIN_SCORE, cos=None, k_cos: int = K_COS) -> list[dict]:
+               k: int = K, min_score: float = MIN_SCORE, cos=None, k_cos: int = K_COS,
+               keywords: dict[str, list[str]] | None = None) -> list[dict]:
     """Compatible records per atom with score >= min_score: the k best by word overlap; with `cos(atom, record)` also
-    the k_cos best by cosine (D34 union), then the D34 floor; each pair carries its score (and cosine)."""
+    the k_cos best by cosine (D34 union), then the D34 floor; each pair carries its score (and cosine). With
+    `keywords` (D35) the selection is repeated, separately, in each further group naming the atom's disease, and
+    appended (`group` stays the document's group; pairs from another group carry `group`)."""
     out = []
     for a in atoms:
-        g = groups.get(a["guideline"])
-        pool = {r["record_id"]: r for r in (records.get(g, []) if g else [])}
-        scored = [(s, rid) for s, rid in sorted(((score(a, r), rid) for rid, r in pool.items() if compatible(a, r)),
-                                                reverse=True) if s >= min_score]
-        if cos is None:
-            top = [{"record_id": rid, "score": s} for s, rid in scored[:k]]
-        else:
-            both = [{"record_id": rid, "score": s, "cos": round(cos(a, pool[rid]), 4)} for s, rid in scored]
-            by_cos = sorted(both, key=lambda x: (-x["cos"], x["record_id"]))[:k_cos]
-            top = both[:k] + [x for x in by_cos if x not in both[:k]]
-            top = [x for x in top if x["score"] >= FLOOR_SCORE or x["cos"] >= FLOOR_COS]
+        gs = groups_for(a, groups, keywords)
+        top, seen = [], set()
+        for i, g in enumerate(gs):
+            pool = {r["record_id"]: r for r in records.get(g, [])}
+            for x in _select(a, pool, k, min_score, cos, k_cos):
+                if x["record_id"] not in seen:
+                    seen.add(x["record_id"])
+                    top.append(x if i == 0 else dict(x, group=g))
         if top:
-            out.append({"atom_id": a["atom_id"], "group": g, "candidates": top})
+            out.append({"atom_id": a["atom_id"], "group": gs[0], "candidates": top})
     return out
 
 
@@ -156,7 +183,7 @@ def main(argv=None) -> int:
 
     vec = embed_all([atom_text(a) for a in atoms] + [r.get("topic") or "" for rs in recs.values() for r in rs],
                     P.root / "data" / "cache" / "match_embeddings.npz")
-    rows = candidates(atoms, recs, group_of(), cos=cosine_fn(vec))
+    rows = candidates(atoms, recs, group_of(), cos=cosine_fn(vec), keywords=disease_keywords())
     out = P.root / "data" / "interim" / "match_candidates.jsonl"
     out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     print(f"{len(atoms)} mẩu; {len(rows)} mẩu có ứng viên; {sum(len(r['candidates']) for r in rows)} cặp -> {out}")

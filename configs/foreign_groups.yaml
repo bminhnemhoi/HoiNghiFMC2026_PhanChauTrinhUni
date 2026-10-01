@@ -13,3 +13,20 @@ groups:
   cardio_stroke: ["1857/2022", "3312/2024"]
   ckd: ["2388/2024"]
   acute_infect_tox: ["TT51/2017", "5642/2015", "3610/2015"]
+
+# D35 (2/10/2026): a document belongs to ONE group above, but multi-disease documents carry atoms of other groups
+# (HBV in CKD, influenza and malaria in 5642/2015, TB/HIV, diabetes and COPD in 5904/2019). An atom whose `disease`
+# names one of these diseases (whole word, NFC, case-insensitive) also draws candidates from that group's records,
+# ranked within that group's pool (vnsoc.match.candidates.groups_for); the primary group's candidates are unchanged.
+disease_keywords:
+  dengue_hfmd: ["dengue", "sốt xuất huyết", "tay chân miệng"]
+  tb: ["lao"]
+  malaria_whitmore: ["sốt rét", "whitmore", "melioidosis"]
+  hepatitis: ["viêm gan"]
+  hiv_pmtct: ["hiv"]
+  resp_infection: ["cúm", "viêm phổi mắc phải cộng đồng", "sởi"]
+  copd: ["bptnmt", "phổi tắc nghẽn mạn tính"]
+  diabetes_obesity: ["đái tháo đường", "béo phì"]
+  hypertension: ["tăng huyết áp"]
+  cardio_stroke: ["đột quỵ", "suy tim"]
+  ckd: ["bệnh thận mạn"]

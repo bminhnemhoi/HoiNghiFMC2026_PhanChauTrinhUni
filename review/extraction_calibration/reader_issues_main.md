@@ -9,8 +9,9 @@
 | 1/10 | 5904/2019 tr.50 | tên thuốc viết sai 'amoxillin'; nhóm 'kháng betalactamase' | drug_table_gap |
 | 1/10 | 5904/2019 tr.23, 31 | **ƯU TIÊN CAO** — liều/ngày chia N lần ('2000mg/ngày chia làm 2 lần') bị đọc thành 2000 mg mỗi liều | không tạo được mẩu; câu trả lời đúng dạng này bị chấm sai ở mọi văn bản |
 | 1/10 | TT51/2017 tr.10–20 | OCR mất chữ số ('Smg', '1- -Smg', 'Img/kg') | đã skipped; bước phân loại bản cũ có ocr_fix |
+| 2/10 | 1840/2025 mẩu 030–032 | 'N liều' (đếm liều, ví dụ '1 liều duy nhất') bị bộ đọc lấy thành số 1 không đơn vị | đáp án nguyên văn bị chấm nhãn 5 (kiểm toán 1840/2025) |
 
 ## Trạng thái (1/10/2026)
 
 - ĐÃ SỬA ở bộ chấm 1.3.2 (configs/grading.yaml, test trong tests/test_grade_fixes.py): liều/ngày chia N lần; khoảng mở đầu bằng số dạng năm; mIU/mL ↔ IU/L; 'nang'/'viên nang'; 'ngày N viên/ống/nang/gói'.
-- CHƯA SỬA: đơn vị log10 IU/mL (qHBsAg) — giá trị thang log cần quy tắc riêng; số mũ bị lớp chữ làm mất ('10 7') — lỗi PDF, không sửa ở bộ đọc; cat_options P-hbv-04 ('ALT > ULN (ít nhất 2 lần đo…)') — sửa ở mẩu khi kiểm toán; 'amoxillin' (viết sai) và 'kháng betalactamase' — thêm bí danh khi rà bảng thuốc; 'chia N lần' đứng một mình và 'N liều' (đếm liều) — chưa có mẩu cần.
+- CHƯA SỬA: đơn vị log10 IU/mL (qHBsAg) — giá trị thang log cần quy tắc riêng; số mũ bị lớp chữ làm mất ('10 7') — lỗi PDF, không sửa ở bộ đọc; cat_options P-hbv-04 ('ALT > ULN (ít nhất 2 lần đo…)') — sửa ở mẩu khi kiểm toán; 'amoxillin' (viết sai) và 'kháng betalactamase' — thêm bí danh khi rà bảng thuốc; 'chia N lần' đứng một mình — chưa có mẩu cần; 'N liều' (đếm liều) — NAY CÓ mẩu cần (1840/2025 030–032), sửa trước R1.2b.

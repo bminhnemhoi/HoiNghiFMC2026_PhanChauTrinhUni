@@ -94,14 +94,15 @@ def main(argv=None) -> int:
                               if x["record_id"] in records for it in records[x["record_id"]]["values"]]
     att = {a["atom_id"]: [(f["system"], it) for f in a.get("foreign") or [] for it in f["values"]]
            for a in _jsonl(root / "data" / "interim" / "atoms_matched_parts.jsonl")}
-    from vnsoc.match.candidates import compatible, group_of
+    from vnsoc.match.candidates import compatible, disease_keywords, group_of, groups_for
 
     groups, matches = group_of(root), ref.get("matches", {})
     pools: dict[str, list[dict]] = {}
     for f in sorted((root / "data" / "interim" / "foreign_parts").glob("*.jsonl")):   # pilot__<group>: pilot import
         pools.setdefault(f.stem.split("__", 1)[1] if f.stem.startswith("pilot__") else f.stem, []).extend(_jsonl(f))
-    reach = {mid: [(r["system"], it) for r in pools.get(groups.get(mains[mid]["guideline"]), []) if compatible(mains[mid], r)
-                   for it in r["values"]] for mid in set(matches.values()) & set(mains)}
+    kw = disease_keywords(root)
+    reach = {mid: [(r["system"], it) for g in groups_for(mains[mid], groups, kw) for r in pools.get(g, [])
+                   if compatible(mains[mid], r) for it in r["values"]] for mid in set(matches.values()) & set(mains)}
     out = {"candidates": measure(pilots, mains, matches, cand, reach)}
     if att:
         out["attached"] = measure(pilots, mains, matches, att, reach)

@@ -63,3 +63,17 @@ def test_union_adds_records_strong_in_meaning_but_low_in_word_rank():
                        cos=lambda a, r: cosines[r["record_id"]])
     ids = [x["record_id"] for x in out[0]["candidates"]]
     assert ids[:2] != ["F-9"] and "F-9" in ids and len(ids) == 3      # 2 by words + the best by meaning
+
+
+def test_atoms_of_another_disease_also_draw_from_that_group():
+    kw = {"hepatitis": ["viêm gan"], "tb": ["lao"]}
+    hbv = _atom(guideline="2388/2024", disease="Viêm gan virus B ở bệnh nhân bệnh thận mạn",
+                intervention="liều tenofovir", condition="viêm gan B", unit="mg", vn=[{"lo": 300, "hi": 300, "unit": "mg"}])
+    assert c.groups_for(hbv, {"2388/2024": "ckd"}, kw) == ["ckd", "hepatitis"]
+    assert c.groups_for(dict(hbv, disease="Bệnh nhân cao tuổi (lão khoa)"), {"2388/2024": "ckd"}, kw) == ["ckd"]  # 'lão' is not 'lao'
+    recs = {"ckd": [_rec("F-c1", "liều tenofovir ở bệnh thận mạn", [{"lo": 300, "hi": 300, "unit": "mg"}])],
+            "hepatitis": [_rec("F-h1", "liều tenofovir viêm gan B", [{"lo": 300, "hi": 300, "unit": "mg"}])]}
+    out = c.candidates([hbv], recs, {"2388/2024": "ckd"}, min_score=0.0, keywords=kw)
+    assert out[0]["group"] == "ckd"
+    assert [(x["record_id"], x.get("group")) for x in out[0]["candidates"]] == [("F-c1", None), ("F-h1", "hepatitis")]
+    assert [x["record_id"] for x in c.candidates([hbv], recs, {"2388/2024": "ckd"}, min_score=0.0)[0]["candidates"]] == ["F-c1"]
