@@ -140,28 +140,36 @@ kiểm kho nước ngoài, xét bản cũ và xét cặp chạy bằng Sonnet (`
 Sonnet) → xét cặp nước ngoài (lô `foreign`, Sonnet) → `vnsoc.match.review attach` → conflict_status, DR2 (≥ 400 xung
 đột, ≥ 25 nhóm) → mồi + độ hợp lý mồi → đóng băng kho 15/10, mẩu v1 → R1.2b → bộ câu hỏi → tập chạy D30 + dự báo giờ.
 
-## 8. Cập nhật 2/10/2026 (rạng sáng)
+## 8. Cập nhật 2/10/2026 (rạng sáng, đến 01:40)
 
-**Trạng thái tổng** luôn xem bằng `$PY scripts/pipeline_status.py` → `review/pipeline_status.md` (mỗi văn bản: phần đã
-trích, số mẩu, kiểm toán, cần sửa, bản cũ cần xét/đã xét, cặp nước ngoài ứng viên; tổng xung đột và ngưỡng DR2).
+**Trạng thái tổng** luôn xem bằng `$PY scripts/pipeline_status.py` → `review/pipeline_status.md`.
 
-**D34 — ngưỡng ứng viên nước ngoài.** Chẩn đoán trên 67 giá trị nước ngoài của thí điểm: 34 giá trị với tới được
-(cùng kiểu, có trong kho, qua bộ lọc) → cả 34 ở top 8; 29 không so được (mẩu chính khác kiểu giá trị), 4 kho thiếu.
-Thêm ngưỡng chỉ-bỏ: bỏ cặp có trùng từ < 0,4 VÀ cosine bge-m3 < 0,6 (`vnsoc.match.semantic`, bộ nhớ đệm
-`data/cache/match_embeddings.npz`) → 21.820 cặp / 5.016 mẩu (trước 32.499 / 6.171), giữ 34/34. Prereg §3.1 mục 3
-và response.md đã sửa (cả câu cũ "at most three per atom"); ảnh chụp đăng ký 37 file.
+**Ghép nước ngoài — ứng viên (D34, D35; prereg §3.1 mục 3 đã sửa):** trong các bản ghi qua bộ lọc cứng và trùng từ
+≥ 0,25: hợp 6 bản ghi trùng từ cao nhất + 6 bản ghi cosine bge-m3 cao nhất (`vnsoc.match.semantic`, bộ đệm
+`data/cache/match_embeddings.npz`), bỏ cặp yếu cả hai mặt (trùng từ < 0,4 và cosine < 0,6); thêm nhóm phụ theo bệnh của
+từng mẩu (`configs/foreign_groups.yaml` `disease_keywords`, chọn riêng từng nhóm). 23.803 cặp / 5.187 mẩu; độ nhạy
+thí điểm 75/76 giá trị với tới được (`vnsoc.match.sensitivity`: 35 khác kiểu, 13 kho thiếu). Tìm lại mẩu thí điểm
+48/61 (thiếu gần hết ở văn bản chưa trích xong).
 
-**Xét cặp nước ngoài — vòng r1** (6 văn bản đã kiểm toán: 3610, 162, 2388, 5968, 2131, 2760): 86 lô ≤ 200 cặp,
-16.592 cặp, `logs/wf/review/foreign__r1_*.md` (`batches foreign --pairs 200 --tag r1 --docs …`). Bộ sinh lô nay bỏ
-qua cặp đã xét (đọc `data/interim/match_parts/`) và từ chối tên lô trùng → vòng sau dùng `--tag r2`, `r3`…
-Prompt chuẩn: `scripts/workflows/prompts/foreign_pair_review.md` + dòng `LÔ: <nhãn>`; agent counterpart-matcher,
-model sonnet. Lô thử: `foreign__r1_copd__01`.
+**Xét cặp nước ngoài (Sonnet, prompt `scripts/workflows/prompts/foreign_pair_review.md` + dòng `LÔ:`):**
+lô thử `foreign__r1_copd__01` xong (196 cặp: 28 match, 7 partial; 233 nghìn token, 14 phút). Lô đã dựng:
+r2 = 99 lô / 18.731 cặp (10 văn bản), r3 = 21 lô / 3.246 cặp (4 văn bản kiểm sau + nhóm phụ D35). Bộ sinh lô bỏ
+qua cặp đã xét hoặc đã nằm trong tệp lô bất kỳ (`batched_pairs`) → vòng sau dùng nhãn mới (r4…). Đã gọi: r2
+dengue_hfmd 01–02, hiv_pmtct 01, tb 01. Thử lọc bằng Haiku: vô ích (`review/matching/haiku_screen_test.md`).
+Gắn thử (attach) trên lô thử: 59 mẩu → 27 concordant, 3 conflict → DR2 (≥ 400 xung đột) cần theo dõi sát.
 
-**Kiểm toán Sonnet đã xong:** 3610/2015 (39/1/0, không cần sửa), 5968/2021 (37/3/0), 2131/2026 (33/7/0),
-162/2024 (37/3/0; bỏ sót 12%), 2388/2024 (35/5/0; 3 mẩu '>' thay '≥' ở tr.101–102), 2760/2023 (37/3/0) — năm văn bản
-sau cần sửa (Opus, `node scripts/workflows/render_prompts.cjs repair <văn bản> review/extraction_audit/<file>.json`).
-Đang chạy: 1740/2026, 5904/2019, TT51/2017, 1857/2022, 3312/2024, 2892/2022, 1019/2025, 1840/2025; kiểm kho ckd,
-acute_infect_tox.
+**Xét bản cũ (Sonnet, `superseded_review.md`):** r2 có 11 lô × 60 (611 mẩu changed); xong 001 (43/5/12), 003 (45/1/14);
+đang chạy 002, 004, 005, 006, 007. Mẫu not_found: n = 150 (đăng ký), rút SAU khi trích xong mọi văn bản.
 
-**Mẫu 'not_found' của bản cũ**: rút SAU khi trích xong mọi văn bản (khung mẫu phải đủ), `batches superseded
---status not_found --sample <n> --tag nf` (hạt giống 20261001; n ghi vào prereg trước khi rút).
+**Kiểm toán trích (Sonnet) — xong 14/14 văn bản đã trích đủ:** không cần sửa: 3610/2015, 1857/2022, 1840/2025;
+cần sửa (Opus, lúc 5:00): 5968, 2131, 162, 2388, 2760, 5904, TT51, 1740, 3312, 2892, 1019 — prompt sẵn ở
+`logs/wf/prompts/repair__<văn bản>.md` (đã kèm quyết định người điều phối cho TT51 S3 và 1740 HBeAg, DECISIONS 01:27).
+Agent integrity-auditor KHÔNG có công cụ Write: phải dặn ghi báo cáo bằng Bash, nếu không người điều phối ghi lại.
+
+**Kiểm kho nước ngoài (Sonnet):** ckd KHÔNG ĐẠT (96/413 bản ghi thuộc ấn bản đã bị thay; F-ckd-228 sai ấn bản;
+thiếu NICE NG203 — bị chặn, cần người dùng lấy tay); acute_infect_tox ĐẠT (25/25; thiếu nguồn US/EU vài bệnh);
+đang chạy dengue_hfmd, tb; còn 8 nhóm. Sau kiểm: cập nhật kho (thêm bản ghi ấn bản hiện hành, giữ record_id cũ để
+quyết định ghép còn hiệu lực; bản ghi mới → vòng xét cặp sau).
+
+**Opus (sau 5:00):** 12 phần trích còn lại (`logs/wf/prompts/ext__*.md`, danh sách trong §7) + 11 lô sửa ở trên.
+Sau mỗi lô sửa: `atoms_merge --only` 0 loại → chạy lại candidates/superseded → vòng xét mới cho cặp mới.
