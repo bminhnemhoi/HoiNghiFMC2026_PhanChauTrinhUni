@@ -1,0 +1,213 @@
+{
+ "group": "malaria_whitmore",
+ "auditor": "integrity-auditor (AI, Sonnet), 2026-10-02",
+ "sample": {
+  "n": 25,
+  "of": 141,
+  "seed": 20261002,
+  "rule": "random.Random(20261002).sample(range(141), 25), sắp tăng",
+  "ids": [
+   "F-malaria_whitmore-003",
+   "F-malaria_whitmore-004",
+   "F-malaria_whitmore-011",
+   "F-malaria_whitmore-015",
+   "F-malaria_whitmore-024",
+   "F-malaria_whitmore-027",
+   "F-malaria_whitmore-037",
+   "F-malaria_whitmore-042",
+   "F-malaria_whitmore-049",
+   "F-malaria_whitmore-066",
+   "F-malaria_whitmore-067",
+   "F-malaria_whitmore-069",
+   "F-malaria_whitmore-070",
+   "F-malaria_whitmore-082",
+   "F-malaria_whitmore-091",
+   "F-malaria_whitmore-093",
+   "F-malaria_whitmore-095",
+   "F-malaria_whitmore-098",
+   "F-malaria_whitmore-104",
+   "F-malaria_whitmore-116",
+   "F-malaria_whitmore-123",
+   "F-malaria_whitmore-128",
+   "F-malaria_whitmore-133",
+   "F-malaria_whitmore-139",
+   "F-malaria_whitmore-140"
+  ]
+ },
+ "counts": {
+  "ok": 23,
+  "fix": 2,
+  "error": 0,
+  "values_units_correct": "25/25",
+  "error_rate_upper_clopper_pearson": {
+   "two_sided": 0.137,
+   "one_sided": 0.113
+  },
+  "fix_rate": "2/25 = 8% (CI 1,0–26,0%)"
+ },
+ "whole_group_code_checks": [
+  "141/141 qua schema; url và fetched_at khớp chỉ mục bản đệm",
+  "7/7 page_sha256 có trong bản đệm và băm lại đúng; 7/7 URL tải lại ra đúng sha256",
+  "foreign_store --only malaria_whitmore: 160 bản ghi, 0 bị loại",
+  "số và tên thuốc có trên trang trích dẫn; không chép đoạn (chuỗi trùng dài nhất ở note 4 từ)",
+  "đối chiếu giá trị và đơn vị cả 141 bản ghi: không sai"
+ ],
+ "issues": [
+  {
+   "record_id": "F-malaria_whitmore-026",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "WHO 2010 PDF tr.11–12 (Box 1): primaquine 0,75 mg/kg mỗi tuần × 8 tuần 'unchanged from the first edition (2006)' → first_version_date 2006; bỏ câu '2006 chưa mở'."
+  },
+  {
+   "record_id": "F-malaria_whitmore-027",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "in_sample": true,
+   "note": "first_version_date = 2010 trái WHO 2010 Box 1 (đã có từ 2006)."
+  },
+  {
+   "record_id": "F-malaria_whitmore-070",
+   "verdict": "fix",
+   "field": "note",
+   "in_sample": true,
+   "note": "Giá trị WHO 2010 bị bỏ từ 2015/2026 (WHO 2026 tr.179 §5.2.1.2: phác đồ 7 ngày artesunat/quinin + doxycyclin 'no longer generally recommended') mà không có dấu ấn bản cũ; locator §7.5.6 PDF tr.35."
+  },
+  {
+   "record_id": "F-malaria_whitmore-031",
+   "verdict": "fix",
+   "field": "note",
+   "note": "Giá trị đổi/bỏ ở bản mới không dấu; trỏ tới bản ghi hiện hành tương ứng (F-030)."
+  },
+  {
+   "record_id": "F-malaria_whitmore-032",
+   "verdict": "fix",
+   "field": "note",
+   "note": "Không còn ngưỡng 4 tuổi ở WHO 2015/2026; thêm dấu ấn bản cũ."
+  },
+  {
+   "record_id": "F-malaria_whitmore-045",
+   "verdict": "fix",
+   "field": "note",
+   "note": "Giá trị đổi/bỏ ở bản mới không dấu; trỏ tới F-044."
+  },
+  {
+   "record_id": "F-malaria_whitmore-072",
+   "verdict": "fix",
+   "field": "note",
+   "note": "Giá trị đổi/bỏ ở bản mới không dấu; trỏ tới F-007."
+  },
+  {
+   "record_id": "F-malaria_whitmore-076",
+   "verdict": "fix",
+   "field": "note",
+   "note": "Giá trị đổi/bỏ ở bản mới không dấu; trỏ tới F-075."
+  },
+  {
+   "record_id": "F-malaria_whitmore-035",
+   "verdict": "fix",
+   "field": "values.text",
+   "note": "Lịch '0, 12, 24 giờ rồi mỗi ngày' không có trong WHO 2026 (không trang nào của bản đệm); có ở WHO 2010 tr.55, CDC Table 5, UK Box 6 → bỏ lịch hoặc dẫn đúng nguồn."
+  },
+  {
+   "record_id": "F-malaria_whitmore-016",
+   "verdict": "fix",
+   "field": "note",
+   "note": "Note 'không với 0,5 mg/kg/ngày' sai: WHO 2026 tr.201 và 207 vẫn có 0,5 mg/kg/ngày × 7 ngày (tổng 3,5 mg/kg)."
+  },
+  {
+   "record_id": "F-malaria_whitmore-124",
+   "verdict": "fix",
+   "field": "values/split",
+   "note": "Note nhóm viêm phổi sai (nhiều thùy kèm cấy máu dương: 4 tuần, NT Table 1 tr.7); mã hóa lo=2, hi=4, cmp '>=' cho 3 nhóm là mơ hồ → tách 3 bản ghi."
+  },
+  {
+   "record_id": "F-malaria_whitmore-111",
+   "verdict": "fix",
+   "field": "key_drugs",
+   "note": "Đổi 'sulfamethoxazole+trimethoprim' thành 'co-trimoxazole' (khóa có trong configs/grading.yaml, đúng khóa mẩu 6101/2019)."
+  },
+  {
+   "record_id": "F-malaria_whitmore-135",
+   "verdict": "fix",
+   "field": "key_drugs",
+   "note": "Như F-111."
+  }
+ ],
+ "locator_only": [
+  {
+   "record_ids": [
+    "F-malaria_whitmore-040",
+    "F-malaria_whitmore-066",
+    "F-malaria_whitmore-074"
+   ],
+   "note": "thêm 'Box 8' vào locator"
+  },
+  {
+   "record_ids": [
+    "F-malaria_whitmore-008",
+    "F-malaria_whitmore-019",
+    "F-malaria_whitmore-031",
+    "F-malaria_whitmore-072"
+   ],
+   "note": "dùng PDF gốc WHO 2015 (bitstream ca4597bf-647a-4cde-b150-9a4e1e5b991c, sha256 5a15cff8…cf3b) để ghi trang 13, 69, 12, 53"
+  },
+  {
+   "record_ids": [
+    "F-malaria_whitmore-017",
+    "F-malaria_whitmore-018",
+    "F-malaria_whitmore-019"
+   ],
+   "note": "ghi 'giữ nguyên ở 2026'"
+  }
+ ],
+ "systematic_issues": [
+  "first_version_date = năm sớm nhất đã mở (không phải ấn bản đầu tiên chứa giá trị); quy tắc đề xuất: dùng năm mà ấn bản đã mở tự ghi là 'không đổi'; không xác minh được thì để None và ghi 'sớm nhất đã xác minh'",
+  "6 bản ghi WHO cũ có giá trị đã đổi/bỏ ở bản mới mà không có dấu ấn bản cũ",
+  "khóa thuốc 'sulfamethoxazole+trimethoprim' (F-111, F-135) không có trong configs/grading.yaml",
+  "cổng mã foreign_store chỉ kiểm số có trong cả tài liệu, không kiểm đúng trang của locator"
+ ],
+ "superseded_edition_records": [
+  "F-malaria_whitmore-031",
+  "F-malaria_whitmore-032",
+  "F-malaria_whitmore-045",
+  "F-malaria_whitmore-070",
+  "F-malaria_whitmore-072",
+  "F-malaria_whitmore-076"
+ ],
+ "missing_key_sources": [
+  {
+   "id": "M1",
+   "source": "WHO SEARO IMAI District Clinician Manual (16/12/2021), ISBN 9789290228905, IRIS 10665/350624",
+   "where": "§11.23 Melioidosis, PDF tr.322–323; bitstream cd5e5fb1-1094-44ec-a76a-7db488f81581 (sha256 b69df485…47e250, chưa vào bản đệm)",
+   "values_seen": "ceftazidim 2 g mỗi 6–8 giờ hoặc meropenem 1 g mỗi 8 giờ TM ≥ 10 ngày; uống tiếp ≥ 3 tháng (6 tháng nếu thể thần kinh hoặc viêm tủy xương); TMP-SMX 160/800 × 2 viên mỗi 12 giờ (> 60 kg) hoặc 80/400 × 3 viên (40–60 kg); co-amoxiclav 500/125 × 3 viên mỗi 8 giờ (> 60 kg), × 2 viên (< 60 kg); doxycyclin 100 mg mỗi 12 giờ",
+   "note": "sổ nguồn ghi sai 'WHO/WPRO Whitmore not_found'; schema chưa có nhãn SEARO (System: US|EU_UK|WHO_global|WHO_WPRO|OTHER)"
+  },
+  {
+   "id": "M2",
+   "source": "UKHSA 'Management of treatment failure (recrudescence) in falciparum malaria' (gov.uk, 14/11/2024, sửa 6/2/2025)"
+  },
+  {
+   "id": "M3",
+   "source": "WHO 'Malaria case management: P. vivax: a field guide' (IRIS 10665/384936, 25/2/2026); WHO 'Management of severe malaria: a practical handbook' (IRIS 10665/79317, 2012)",
+   "optional": true
+  }
+ ],
+ "slot_gaps": [
+  "bảng liều theo cân nặng của AL, AS-AQ, ASMQ, DHA-PPQ (WHO 2026 tr.175–178; CDC Table 1; UK Box 8) chưa có bản ghi",
+  "thất bại/tái phát điều trị (WHO 2026 §5.2.1.2 tr.179; UKHSA) chưa có bản ghi"
+ ],
+ "newer_editions": [
+  "WHO 2026 (10/9/2026, IRIS 10665/387504) mới nhất",
+  "CDC HTML cập nhật 17/8/2026 khớp các giá trị đã kiểm",
+  "UK 2016 vẫn là bản BIA liệt kê",
+  "NT 10/2/2024 vẫn mới nhất",
+  "WHO 2010 và 2015 đã bị thay"
+ ],
+ "out_of_scope_note": "5 mẩu nêu B. pseudomallei (A-2147_2026-p032-396/402/407; A-5642_2015-p059-291/292) có disease không chứa melioidosis/whitmore nên groups_for không lấy ứng viên từ nhóm này (đã xử lý: D35b + từ khóa 'pseudomallei')",
+ "verdict": "PASS có điều kiện (13/141 bản ghi cần sửa, thêm 1 nguồn)",
+ "pass_rule_by_auditor": "0 error, fix ≤ 10%, không lỗi hệ thống làm sai giá trị",
+ "conditions_to_pass_fully": "sửa 13 bản ghi, thêm SEARO IMAI §11.23, chốt quy tắc first_version_date, đổi khóa co-trimoxazole — trước đóng băng 15/10",
+ "reproduction": "C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__malaria_whitmore/ (g.py, mech.py, pagecheck.py, textcheck.py, ngram.py, sample.json); đối tượng: data/interim/foreign_parts/malaria_whitmore.jsonl sha256 db47539e…18c86d (không đổi trong lúc kiểm)",
+ "injection_lines": "không gặp (đã quét 10 bản đệm và các phản hồi WebFetch/API)"
+}

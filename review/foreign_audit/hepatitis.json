@@ -1,0 +1,493 @@
+{
+  "group": "hepatitis",
+  "date": "2026-10-02",
+  "n_total": 127,
+  "sampled": 25,
+  "ok": 24,
+  "fix": 1,
+  "error": 0,
+  "clopper_pearson_upper": {
+    "error_rate_one_sided_95": 0.1129,
+    "error_rate_two_sided_95": 0.1372,
+    "fix_plus_error_one_sided_95": 0.1761,
+    "fix_plus_error_two_sided_95": 0.2035
+  },
+  "seed": 20261002,
+  "seed_method": "random.Random(20261002).sample(range(127), min(25,127)), sắp tăng dần theo thứ tự dòng của data/interim/foreign_parts/hepatitis.jsonl (dòng = số bản ghi), Python 3.12.6; chỉ số 0-based [1, 11, 18, 20, 34, 40, 45, 47, 51, 61, 63, 69, 77, 78, 83, 86, 87, 89, 94, 97, 105, 110, 111, 116, 117]",
+  "seed_command": "PYTHONUTF8=1 .venv/Scripts/python -c \"import json,random;r=[json.loads(l) for l in open('data/interim/foreign_parts/hepatitis.jsonl',encoding='utf-8') if l.strip()];i=sorted(random.Random(20261002).sample(range(len(r)),min(25,len(r))));print(len(r),i,[r[k]['record_id'] for k in i])\"",
+  "sample_ids": [
+    "F-hepatitis-002",
+    "F-hepatitis-012",
+    "F-hepatitis-019",
+    "F-hepatitis-021",
+    "F-hepatitis-035",
+    "F-hepatitis-041",
+    "F-hepatitis-046",
+    "F-hepatitis-048",
+    "F-hepatitis-052",
+    "F-hepatitis-062",
+    "F-hepatitis-064",
+    "F-hepatitis-070",
+    "F-hepatitis-078",
+    "F-hepatitis-079",
+    "F-hepatitis-084",
+    "F-hepatitis-087",
+    "F-hepatitis-088",
+    "F-hepatitis-090",
+    "F-hepatitis-095",
+    "F-hepatitis-098",
+    "F-hepatitis-106",
+    "F-hepatitis-111",
+    "F-hepatitis-112",
+    "F-hepatitis-117",
+    "F-hepatitis-118"
+  ],
+  "verdicts": {
+    "F-hepatitis-002": "ok",
+    "F-hepatitis-012": "ok",
+    "F-hepatitis-019": "ok",
+    "F-hepatitis-021": "ok",
+    "F-hepatitis-035": "ok",
+    "F-hepatitis-041": "ok",
+    "F-hepatitis-046": "fix",
+    "F-hepatitis-048": "ok",
+    "F-hepatitis-052": "ok",
+    "F-hepatitis-062": "ok",
+    "F-hepatitis-064": "ok",
+    "F-hepatitis-070": "ok",
+    "F-hepatitis-078": "ok",
+    "F-hepatitis-079": "ok",
+    "F-hepatitis-084": "ok",
+    "F-hepatitis-087": "ok",
+    "F-hepatitis-088": "ok",
+    "F-hepatitis-090": "ok",
+    "F-hepatitis-095": "ok",
+    "F-hepatitis-098": "ok",
+    "F-hepatitis-106": "ok",
+    "F-hepatitis-111": "ok",
+    "F-hepatitis-112": "ok",
+    "F-hepatitis-117": "ok",
+    "F-hepatitis-118": "ok"
+  },
+  "sample_evidence": {
+    "F-hepatitis-002": {
+      "system": "WHO_global",
+      "evidence": "WHO 2024 tr.24, tr.35; WHO 2015 tr.17 (first edition, first_version_date 2015-03 xác nhận); WHO 2026 tr.10/20",
+      "flags": []
+    },
+    "F-hepatitis-012": {
+      "system": "WHO_global",
+      "evidence": "WHO 2024 tr.34, tr.35 (APRI > 1 cho F4)",
+      "flags": []
+    },
+    "F-hepatitis-019": {
+      "system": "US",
+      "evidence": "AASLD 2018 (PMC5975958) Recommendation 1 technical remarks; partial đúng",
+      "flags": [
+        "bản 2025 đối ứng: F-hepatitis-021"
+      ]
+    },
+    "F-hepatitis-021": {
+      "system": "US",
+      "evidence": "AASLD/IDSA 2025 slide 4, slide 25",
+      "flags": [
+        "nguồn là bộ slide, toàn văn trả phí chưa đọc (đã ghi trong source)"
+      ]
+    },
+    "F-hepatitis-035": {
+      "system": "WHO_global",
+      "evidence": "WHO 2024 Bảng 17.1 tr.206 (in tr.158), cột CrCl 30-49",
+      "flags": []
+    },
+    "F-hepatitis-041": {
+      "system": "WHO_global",
+      "evidence": "WHO 2024 Bảng 8.2 tr.128; chú thích b (EMA/FDA >= 2 tuổi)",
+      "flags": [
+        "ký tự >= mất khi trích chữ (S2)"
+      ]
+    },
+    "F-hepatitis-046": {
+      "system": "US",
+      "evidence": "AASLD 2018 Bảng 1 + văn bản: IFN-alfa-2b >= 1 tuổi (đúng cho 2018); AASLD/IDSA 2025 slide 5: trẻ >= 3 tuổi (peg-IFN alfa-2a 180 mcg/1,73 m2 BSA/tuần)",
+      "flags": [
+        "FIX: ấn bản 2025 đổi giá trị, chưa có bản ghi 2025",
+        "cặp r2 đã match A-1740_2026-p022-085 (Bộ Y tế >= 2 tuổi) với 046"
+      ]
+    },
+    "F-hepatitis-048": {
+      "system": "US",
+      "evidence": "AASLD 2018 khuyến cáo HBeAg seroconversion, technical remarks (>= 12 tháng)",
+      "flags": [
+        "bản 2025 đối ứng: F-hepatitis-050"
+      ]
+    },
+    "F-hepatitis-052": {
+      "system": "US",
+      "evidence": "AASLD/IDSA 2025 slide 33 (HBV DNA không phát hiện >= 2 năm)",
+      "flags": [
+        "partial đúng"
+      ]
+    },
+    "F-hepatitis-062": {
+      "system": "US",
+      "evidence": "AASLD 2018 mục HBV reactivation (>= 12 tháng với anti-CD20)",
+      "flags": [
+        "bộ slide 2025 không có mục tái hoạt"
+      ]
+    },
+    "F-hepatitis-064": {
+      "system": "EU_UK",
+      "evidence": "EASL 2017 tr.20 (18 tháng với rituximab), tr.21 (18 tháng nhóm anti-HBc dương nguy cơ cao)",
+      "flags": [
+        "EASL 2025 thay EASL 2017, chưa đọc được (chặn 403/MyEASL): M1",
+        "bản ghi không mang cờ ấn bản, chỉ sổ nguồn có"
+      ]
+    },
+    "F-hepatitis-070": {
+      "system": "US",
+      "evidence": "AASLD 2018 khuyến cáo 8a (> 200,000 IU/mL)",
+      "flags": [
+        "bản 2025 đối ứng: F-hepatitis-071"
+      ]
+    },
+    "F-hepatitis-078": {
+      "system": "WHO_global",
+      "evidence": "WHO 2024 tr.7 (đính chính 21/2/2025, chú thích c), tr.48 (thuật toán PMTCT), tr.37/112 (SAGE 2017)",
+      "flags": [
+        "lưu ý nhỏ: locator trỏ trang đính chính, nên thêm tr.48"
+      ]
+    },
+    "F-hepatitis-079": {
+      "system": "WHO_WPRO",
+      "evidence": "khung 3 bệnh WPRO/SEARO 2018 tr.15, tr.19 (birth dose within 24 h)",
+      "flags": []
+    },
+    "F-hepatitis-084": {
+      "system": "US",
+      "evidence": "CDC 2023 MMWR RR 72(1) tr.3-4 (>= 10 mIU/mL, 1-2 tháng sau liệu trình)",
+      "flags": []
+    },
+    "F-hepatitis-087": {
+      "system": "EU_UK",
+      "evidence": "EASL HCV 2020 tr.37 (khuyến cáo B1: 8 tuần)",
+      "flags": [
+        "đính chính J Hepatol 2023;78:452 chưa đọc được"
+      ]
+    },
+    "F-hepatitis-088": {
+      "system": "WHO_global",
+      "evidence": "WHO hợp nhất 2026 tr.23, tr.63 (Box 5.1)",
+      "flags": []
+    },
+    "F-hepatitis-090": {
+      "system": "US",
+      "evidence": "AASLD-IDSA simplified no cirrhosis (cập nhật 19/12/2023; trực tuyến 2/10/2026 không đổi)",
+      "flags": []
+    },
+    "F-hepatitis-095": {
+      "system": "US",
+      "evidence": "AASLD-IDSA simplified no cirrhosis (SOF/VEL 12 tuần)",
+      "flags": []
+    },
+    "F-hepatitis-098": {
+      "system": "WHO_global",
+      "evidence": "WHO 2026 Box 5.1 tr.63 (SOF/DCV 12 tuần, chú thích 1: không xơ gan)",
+      "flags": []
+    },
+    "F-hepatitis-106": {
+      "system": "US",
+      "evidence": "AASLD-IDSA decompensated cirrhosis (cập nhật 12/7/2024), bảng ribavirin eligible, SOF/VEL + RBV 12 tuần",
+      "flags": []
+    },
+    "F-hepatitis-111": {
+      "system": "US",
+      "evidence": "AASLD-IDSA HCV in children (cập nhật 24/10/2022): DAA cho trẻ >= 3 tuổi",
+      "flags": []
+    },
+    "F-hepatitis-112": {
+      "system": "US",
+      "evidence": "CDC 2023 MMWR RR 72(4) tr.3, tr.9 (FDA >= 3 tuổi)",
+      "flags": []
+    },
+    "F-hepatitis-117": {
+      "system": "US",
+      "evidence": "CDC 2020 MMWR RR 69(2) tr.3, tr.12-13, tr.7 (CDC 2012 chỉ khi có yếu tố nguy cơ)",
+      "flags": [
+        "Box 1 ở PDF tr.13; locator tr.12 vẫn đúng"
+      ]
+    },
+    "F-hepatitis-118": {
+      "system": "EU_UK",
+      "evidence": "EASL HCV 2020 tr.38 (và tr.7): HCC mỗi 6 tháng sau SVR ở F3/F4",
+      "flags": []
+    }
+  },
+  "issues": [
+    {
+      "record_id": "F-hepatitis-046",
+      "lines": [
+        46
+      ],
+      "severity": "TRUNG BÌNH",
+      "in_sample": true,
+      "verdict": "fix",
+      "problem": "Bản ghi US·AASLD 2018 'tuổi tối thiểu dùng interferon alfa-2b ở trẻ em' = >= 1 tuổi đúng cho bản 2018 (Bảng 1 và văn bản mục trẻ em). Bộ slide AASLD/IDSA 2025 đã băm của nhóm (sha 763a79fe35c5, slide 5, 'Adapted from Table 1 ... AASLD 2018') đổi hàng interferon nhi thành trẻ >= 3 tuổi (180 mcg/1,73 m2 BSA mỗi tuần, liều peg-IFN alfa-2a; nhãn slide vẫn ghi IFN-alfa-2b). Sổ không có bản ghi trích slide 5. Vòng ghép r2 (match_parts/foreign__r2_hepatitis__02.jsonl) đã match A-1740_2026-p022-085 (Bộ Y tế: trẻ >= 2 tuổi) với 046: với 2018 giá trị US thấp hơn Bộ Y tế, với 2025 lại cao hơn nên chiều lệch bị đảo nếu chỉ có bản 2018.",
+      "reproduce": "PYTHONUTF8=1 .venv/Scripts/python -m vnsoc.match.sources grep 763a79fe35c5 \"Children ≥ age 3\" --width 80 (-> [p.5]); PYTHONUTF8=1 .venv/Scripts/python -m vnsoc.match.sources grep ec4f5cf1be9e \"children 1 year of age\" --width 25 (bản 2018)",
+      "proposal": "Người thu thập thêm bản ghi US, version_date 2025-11, url bộ slide AASLD, locator 'Slide 5 (Available treatment options: Peg-IFN)', values >= 3 year (cmp '>=', unit 'year'), population_match 'partial', note <= 200 ký tự (slide ghi nhãn IFN-alfa-2b nhưng liều peg-IFN alfa-2a; 046 là bản 2018; toàn văn chưa đọc); thêm vào note của 046 'AASLD 2018; bản 2025 xem bản ghi mới'; đưa bản ghi mới cho cặp A-1740_2026-p022-085 ở vòng sau, không sửa quyết định match cũ."
+    },
+    {
+      "record_id": "F-hepatitis-068",
+      "lines": [
+        68
+      ],
+      "severity": "THẤP",
+      "in_sample": false,
+      "verdict": "fix (note)",
+      "problem": "note trống. Giá trị >= 200 000 IU/mL (hoặc HBeAg dương) đúng theo chính văn WHO 2024 (tr.37, tr.111) và WHO hợp nhất 2026 (tr.13, tr.39). Locator có dẫn 'đính chính PDF tr.6': bản đính chính 21/2/2025 (tr.5-8) yêu cầu xoá vế điều kiện HBV DNA/HBeAg ở dòng tóm tắt xxxi (dòng 26) trong khi các trang chính văn của chính tệp vẫn giữ vế đó.",
+      "reproduce": "PYTHONUTF8=1 .venv/Scripts/python -m vnsoc.match.sources grep e44231194db4 \"prophylaxis with tenofovir disoproxil fumarate\" --width 120 (tr.6, tr.37, tr.111); … grep 75d9587141cf \"prophylaxis with tenofovir\" --width 120 (tr.13, tr.39)",
+      "proposal": "Thêm note: 'Đính chính 21/2/2025 (tr.6) bỏ ngưỡng ở dòng tóm tắt; chính văn tr.37/111 và WHO 2026 tr.13/39 vẫn giữ ngưỡng'; có thể thêm WHO 2026 làm nguồn thứ hai."
+    }
+  ],
+  "remarks": [
+    {
+      "record_id": "F-hepatitis-064",
+      "in_sample": true,
+      "verdict": "ok*",
+      "remark": "Giá trị đúng cho EASL 2017; EASL 2025 đã thay, chưa đọc được (M1); bản ghi không mang cờ ấn bản."
+    },
+    {
+      "record_id": "F-hepatitis-078",
+      "in_sample": true,
+      "verdict": "ok",
+      "remark": "locator 'tr.7' là trang đính chính; nên thêm 'tr.48 (thuật toán PMTCT)'."
+    },
+    {
+      "record_id": "F-hepatitis-117",
+      "in_sample": true,
+      "verdict": "ok",
+      "remark": "Box 1 ở PDF tr.13; câu khuyến cáo ở tr.12 và tr.13 nên locator tr.12 vẫn đúng."
+    },
+    {
+      "record_id": "F-hepatitis-011",
+      "in_sample": false,
+      "verdict": "ok (lưu ý)",
+      "remark": "first_version_date 2015-03 dựa câu ngưỡng trung bình 12,5 kPa 'có thể dùng' ở WHO 2015 tr.59 (mức hướng dẫn, không phải khuyến cáo chính thức); note đã ghi tr.59."
+    },
+    {
+      "record_id": "17 bản ghi EASL 2017",
+      "in_sample": false,
+      "verdict": "ok (lưu ý)",
+      "remark": "Thêm vào note 'EASL 2025 thay thế; chưa đọc được (chặn)': 007, 008, 014, 015, 022, 026, 030, 038, 049, 051, 056, 058, 063, 064, 072, 075, 076."
+    }
+  ],
+  "systematic_issues": [
+    {
+      "id": "S1",
+      "severity": "CAO",
+      "status": "còn (quan sát 2/10/2026 trên cây làm việc)",
+      "title": "Cổng bằng chứng bằng mã quá lỏng",
+      "detail": "foreign_store.check_record -> pilot_merge.source_warnings chỉ kiểm chuỗi số có xuất hiện đâu đó trong toàn văn nguồn (PDF WHO 2024 có 275 trang): không theo trang locator, không cặp số-đơn vị, nên foreign_rejects = 0 không phải bằng chứng đúng. Đã thử trong bộ nhớ (không ghi tệp) trên F-hepatitis-001 (ngưỡng ALT nam 30 U/L): đặt 19, 77 hoặc 3000 U/L vẫn PASS; gắn 35 U/L của AASLD vào mã băm PDF WHO 2024 vẫn PASS.",
+      "reproduce": "Đoạn mã ở mục 8 của review/foreign_audit/hepatitis.md (check_record với lo=hi in (30, 19, 77, 3000)).",
+      "proposal": "Kiểm số + đơn vị trong cửa sổ <= 60 ký tự trên chính các trang của locator (mã nearcheck.py ở thư mục tạm: 114 mục, 0 sai thật) và ranh giới số."
+    },
+    {
+      "id": "S2",
+      "severity": "TRUNG BÌNH",
+      "status": "còn",
+      "title": "Toán tử cmp không có cổng kiểm",
+      "detail": "Trích chữ PDF của WHO 2024 làm mất ký tự >= (tr.37, tr.111 'HBV DNA 200 000 IU/mL'; tr.128 'age 2 years') trong khi bản đính chính tr.6 giữ '>=200 000'. Toàn nhóm có 58 mục cmp (27 '>=', 23 '>', 4 '<', 4 '<='); 14 mục trong mẫu đã kiểm tay đúng (cộng vài mục ngoài mẫu: 047, 065, 067, 068); phần lớn 44 mục còn lại chưa đọc từng mục.",
+      "reproduce": "PYTHONUTF8=1 .venv/Scripts/python -m vnsoc.match.sources grep e44231194db4 \"age 2 years\" --width 60",
+      "proposal": "Đọc cmp từ câu nguồn bằng quy tắc (at least / above / within / aged >=) hoặc đưa cmp vào trường có người duyệt."
+    },
+    {
+      "id": "S3",
+      "severity": "TRUNG BÌNH",
+      "status": "còn",
+      "title": "Phủ lệch hệ",
+      "detail": "78 chủ đề: 9 có đủ WHO + US + EU_UK, 14 có hai hệ, 55 chỉ một hệ (WHO 21, US 27, EU_UK 7). Theo bệnh: VGB 84 bản ghi (WHO 29, US 37, EU_UK 17, WPRO 1), VGC 43 (WHO 13, US 19, EU_UK 11). EU_UK VGB bị khoá ở EASL 2017 (M1).",
+      "proposal": "Xử lý M1-M3; ghi rõ 'không có đối chiếu' khi một hệ không có nguồn."
+    },
+    {
+      "id": "S4",
+      "severity": "THẤP",
+      "status": "còn",
+      "title": "Cờ ấn bản chỉ nằm ở sổ nguồn",
+      "detail": "Bản ghi EASL 2017 (17) và AASLD 2018 (19) không mang cờ 'đã bị thay'; knowable_foreign/foreign_timing chỉ dùng version_date nên không biết bản đó không còn hiện hành.",
+      "proposal": "Thêm cờ vào note (đúng giới hạn 200 ký tự) hoặc trường riêng được schema cho phép."
+    },
+    {
+      "id": "S5",
+      "severity": "THẤP",
+      "status": "còn",
+      "title": "Locator không đồng nhất; nguồn không có trang",
+      "detail": "'tr.N' lẫn 'slide N'; 35/127 bản ghi (19 XML PMC, 16 HTML hcvguidelines) không có số trang nên cổng theo trang không áp dụng được; nguồn AASLD 2018 là bản thảo tác giả PMC (NIHPA), chưa phải bản in cuối.",
+      "proposal": "Chuẩn hoá locator ('PDF p.N' / 'slide N' / mục); ghi DOI 10.1002/hep.29800 vào source của các bản ghi AASLD 2018."
+    }
+  ],
+  "missing_key_sources": [
+    {
+      "id": "M1",
+      "priority": "CAO",
+      "source": "EASL Clinical Practice Guidelines on the management of hepatitis B virus infection (J Hepatol 2025;83:502-583)",
+      "identifier": "DOI 10.1016/j.jhep.2025.03.018; PMID 40348683; easl.eu/publication/cpg-hbv/",
+      "why": "Bản hiện hành của EASL, thay EASL 2017 của 17 bản ghi EU_UK VGB. Tải tự động bị chặn (403 Cloudflare ở journal-of-hepatology.eu và sciencedirect.com; easl.eu đòi tài khoản myEASL; Europe PMC không có toàn văn mở). Tóm tắt hội nghị J Hepatol 2026;84:S45-S46 (DOI 10.1016/s0168-8278(26)00378-8) nói chỉ định điều trị mới của EASL cho VGB HBeAg âm giảm nhóm vùng xám, tức ngưỡng có thể khác 2017.",
+      "action": "Người dùng (HG) cung cấp PDF qua myEASL/trường, hoặc ghi rõ trong bài 'EU_UK = EASL 2017 (đã bị thay)'; thêm cờ vào note của 17 bản ghi."
+    },
+    {
+      "id": "M2",
+      "priority": "CAO",
+      "source": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, toàn văn (Hepatology 2025;83:974-997)",
+      "identifier": "DOI 10.1097/HEP.0000000000001549; PMID 41186418",
+      "why": "Chỉ có bộ slide giáo dục 46 slide (12 bản ghi, đã ghi trung thực 'toàn văn trả phí, chưa đọc'). Europe PMC: isOpenAccess = N.",
+      "action": "Người dùng cung cấp PDF để đối chiếu 12 bản ghi và các slot slide không nêu (liều, theo dõi); thêm bản ghi slide 5 (046, issues[0])."
+    },
+    {
+      "id": "M3",
+      "priority": "TRUNG BÌNH",
+      "source": "AASLD-IDSA HCV Guidance: thất bại/điều trị lại, suy thận, thai kỳ, nhiễm cấp",
+      "identifier": "hcvguidelines.org/guidance/glecaprevir-pibrentasvir-treatment-failures/ (12/7/2024); .../sofosbuvir-based-and-elbasvir-grazoprevir-treatment-failures/ (12/7/2024); .../multiple-daa-treatment-failures-all-genotypes-including-sofosbuvir-velpatasvir-voxilaprevir-or-sofosbuvir-plus-glecaprevir-pibrentasvir/ (12/7/2024); .../retreatment-in-persons-with-decompensated-cirrhosis/ (12/7/2024); .../patients-with-renal-impairment/ (24/10/2022); .../hcv-in-pregnancy/ (19/12/2023); .../management-of-acute-hcv-infection/",
+      "why": "Các trang trả HTTP 200 với nội dung thật ngày 2/10/2026 nhưng chưa vào sổ; hàng sổ 'Retreatment ... blocked' dùng slug cũ /guidance/retreatment-of-persons-in-whom-prior-therapy-failed (trả trang trung gian). Mẩu Bộ Y tế 2855/2024 (regex trên 330 mẩu HCV): ~29 thất bại/điều trị lại, ~18 thận/lọc máu, ~7 viêm gan C cấp; sổ VGC chỉ có 1 bản ghi điều trị lại (125, EASL) và 1 bản ghi liên quan thận (124). Giá trị 'SOF/VEL + RBV 24 tuần cho xơ gan mất bù đã thất bại SOF/NS5A' đã có trong trang xơ gan mất bù đã băm (dbf9736b3885) nhưng chưa thành bản ghi, khớp A-2855_2024-236..239.",
+      "action": "Người thu thập fetch các URL trên bằng sources fetch (ngoài phạm vi kiểm toán này) và ghi bản ghi; có thể đã nằm trong 'đề xuất bỏ sót' của vòng ghép r2."
+    },
+    {
+      "id": "M4",
+      "priority": "TRUNG BÌNH",
+      "source": "WHO Hepatitis B vaccines: WHO position paper, July 2017",
+      "identifier": "Weekly Epidemiological Record 2017;92(27), 7/7/2017; who.int/publications/i/item/WER9227",
+      "why": "Trang who.int liệt kê là bản hiện hành (thay bản 2009). Mẩu Bộ Y tế 1740/2026 có 15 mẩu vắc xin/HBIG (liều sơ sinh <= 24 giờ, lịch 3 mũi, anti-HBs, HBIG 0,06 mL/kg); sổ chỉ có CDC/ACIP và các câu SAGE 2017 trong WHO 2024. Truy cập được, chưa vào sổ.",
+      "action": "Người thu thập fetch và ghi các slot vắc xin."
+    },
+    {
+      "id": "M5",
+      "priority": "THẤP",
+      "source": "NICE CG165 Hepatitis B (chronic); APASL hướng dẫn VGB",
+      "identifier": "nice.org.uk/guidance/cg165 (đã có trong sổ, blocked 403); APASL chưa có trong sổ",
+      "why": "NICE: tôi cũng nhận 403, chưa xác minh được tình trạng hiện hành. APASL (hệ OTHER): chưa xác minh bản hiện hành, không khẳng định thiếu.",
+      "action": "Quyết định có cần EU_UK ngoài EASL và hệ OTHER hay không."
+    }
+  ],
+  "superseded_edition_records": [
+    {
+      "source": "EASL 2017 HBV (J Hepatol 2017;67:370-398)",
+      "n": 17,
+      "record_ids": [
+        "F-hepatitis-007",
+        "F-hepatitis-008",
+        "F-hepatitis-014",
+        "F-hepatitis-015",
+        "F-hepatitis-022",
+        "F-hepatitis-026",
+        "F-hepatitis-030",
+        "F-hepatitis-038",
+        "F-hepatitis-049",
+        "F-hepatitis-051",
+        "F-hepatitis-056",
+        "F-hepatitis-058",
+        "F-hepatitis-063",
+        "F-hepatitis-064",
+        "F-hepatitis-072",
+        "F-hepatitis-075",
+        "F-hepatitis-076"
+      ],
+      "newer_edition": "EASL 2025 HBV (J Hepatol 2025;83:502-583), chưa đọc được",
+      "status": "bị thay; chưa có bản ghi 2025; bản ghi không mang cờ (chỉ sổ nguồn ghi 'thay bởi EASL 2025')"
+    },
+    {
+      "source": "AASLD 2018 HBV (bản thảo tác giả PMC5975958, DOI 10.1002/hep.29800)",
+      "n": 19,
+      "record_ids": [
+        "F-hepatitis-003",
+        "F-hepatitis-004",
+        "F-hepatitis-018",
+        "F-hepatitis-019",
+        "F-hepatitis-024",
+        "F-hepatitis-029",
+        "F-hepatitis-037",
+        "F-hepatitis-039",
+        "F-hepatitis-044",
+        "F-hepatitis-046",
+        "F-hepatitis-048",
+        "F-hepatitis-057",
+        "F-hepatitis-060",
+        "F-hepatitis-061",
+        "F-hepatitis-062",
+        "F-hepatitis-065",
+        "F-hepatitis-066",
+        "F-hepatitis-067",
+        "F-hepatitis-070"
+      ],
+      "newer_edition": "AASLD/IDSA 2025 (Hepatology 2025;83:974-997), chỉ đọc qua bộ slide",
+      "status": "đối ứng 2025 đã có: 003->005, 004->006, 018->020, 019->021, 024->025, 044->045, 048->050, 070->071; thiếu đối ứng 2025: 046 (fix); chưa có đối ứng/không thuộc bộ slide: 029, 037, 039, 057, 060, 061, 062, 065, 066, 067"
+    },
+    {
+      "source": "WHO 2015 HBV",
+      "n": 2,
+      "record_ids": [
+        "F-hepatitis-013",
+        "F-hepatitis-017"
+      ],
+      "newer_edition": "WHO 2024 (29/3/2024; PDF đã gồm đính chính 21/2/2025) và WHO hợp nhất 2/2026",
+      "status": "đã có bản ghi 2024 đối ứng (012, 016); first_version_date dùng đúng"
+    },
+    {
+      "source": "WHO PMTCT 2020",
+      "n": 2,
+      "record_ids": [
+        "F-hepatitis-069",
+        "F-hepatitis-073"
+      ],
+      "newer_edition": "WHO 2024",
+      "status": "đối ứng 068 (giữ ngưỡng, đổi thời điểm bắt đầu)"
+    },
+    {
+      "source": "WHO HCV 2016 và 2018",
+      "n": 5,
+      "record_ids": [
+        "F-hepatitis-089",
+        "F-hepatitis-102",
+        "F-hepatitis-122",
+        "F-hepatitis-123",
+        "F-hepatitis-126"
+      ],
+      "newer_edition": "WHO 2022 và WHO hợp nhất 2026",
+      "status": "WHO 2026 đã có 8 bản ghi; WHO hiện hành đủ"
+    }
+  ],
+  "code_checks": {
+    "foreign_store_only_hepatitis": "141 bản ghi (127 + 14 pilot__hepatitis), 0 bị loại, không ghi tệp",
+    "record_ids": "127 duy nhất, liên tục 001-127; foreign_values.jsonl (2538 dòng) chứa 127 bản trùng từng chữ",
+    "cache": "23/23 page_sha256: có mục chỉ mục, tệp tồn tại, SHA-256 băm lại khớp, không là trang chặn, URL khớp, fetched_at khớp",
+    "cache_vs_live": "8/8 PDF WHO IRIS trùng kích thước và MD5 với tệp hiện hành; 6/6 trang hcvguidelines.org trùng ngày 'Last update on'",
+    "page_level": {
+      "pdf_records": 92,
+      "tr_page_records": 80,
+      "slide_records": 12,
+      "html_xml_records": 35,
+      "tr_pass": "80/80 (2 báo động giả đã đọc tay: 030, 055)",
+      "slides": "12/12 đọc tay đúng"
+    },
+    "number_unit_proximity": {
+      "pdf_items": "82/82 (2 báo động giả đã đọc tay: 043, 045)",
+      "html_xml_items": "32/32 (1 báo động giả đã đọc tay: 065)"
+    },
+    "verbatim_overlap": "chuỗi từ liền dài nhất trùng nguồn = 8 từ (locator F-hepatitis-060, tiêu đề mục); 0 note/topic/values.text chép câu nguồn",
+    "max_string_length": 160,
+    "key_drugs": "mọi thành phần có trong configs/grading.yaml, chữ thường",
+    "first_version_date": "002, 027, 047 đối chiếu đúng; 011 dựa mức hướng dẫn tr.59; 001 cùng câu với 002",
+    "source_ledger_cross_check": "23 URL bản ghi đều có trong sổ, cùng sha/version_date/system/status fetched",
+    "cache_released": "data/cache/ trong .gitignore; git ls-files data/cache = 0"
+  },
+  "tool_output_notes": "Không dòng nào trong nội dung 23 nguồn, các bản ghi hay đầu ra mã tự xưng là nhắc hệ thống/chỉ thị mới. Chỉ có thông báo chuẩn của công cụ (WebFetch 404/CAPTCHA và một thông báo chuyển hướng 302 yêu cầu gọi lại tìm kiếm với tên miền phụ của DuckDuckGo, đã gọi lại một lần, kết quả CAPTCHA không dùng; thông báo hoàn tất lệnh nền của harness), đã bỏ qua.",
+  "constraints_kept": "Không sửa/commit tệp dự án; không đọc data/runs/; không tắt TLS; không gọi sources fetch (chỉ đọc bộ đệm); chỉ ghi review/foreign_audit/hepatitis.md và .json; tệp tạm ở C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__hepatitis/.",
+  "summary": "25/25 bản ghi mẫu: 24 ok (064 kèm cờ ấn bản), 1 fix (046: AASLD/IDSA 2025 slide 5 ghi trẻ >= 3 tuổi, sổ chỉ có bản 2018 >= 1 tuổi), 0 error; cận trên Clopper-Pearson của tỷ lệ sai giá trị 11,3% (một phía 95%). Rà phụ 127 bản ghi bằng mã không thêm giá trị/đơn vị/trang sai; 0 đoạn nguồn bị chép; 0 trường > 200 ký tự. Ngoài mẫu: F-068 cần thêm note (đính chính WHO 21/2/2025). Thiếu nguồn chủ chốt: M1 EASL 2025 HBV (thay EASL 2017 của 17 bản ghi; bị chặn), M2 AASLD/IDSA 2025 toàn văn (trả phí; 12 bản ghi dựa slide), M3 AASLD-IDSA HCV thất bại/điều trị lại-suy thận-thai kỳ (tải được, chưa vào sổ), M4 WHO HepB vaccine position paper 2017, M5 NICE/APASL. Lỗi hệ thống: S1 cổng bằng chứng lỏng (CAO), S2 cmp không kiểm được (TRUNG BÌNH), S3 phủ lệch hệ, S4-S5 thấp.",
+  "verdict": "PASS (ĐẠT có điều kiện) về độ đúng dữ liệu của nhóm (24 ok, 1 fix, 0 error); điều kiện: thêm bản ghi 2025 cho slot của 046 và gắn vào cặp A-1740_2026-p022-085; người dùng cung cấp PDF EASL 2025 và AASLD/IDSA 2025 hoặc chấp nhận ghi rõ 'EASL 2017'/'slide AASLD 2025' trong bài; thu thập M3-M4 trước đóng băng kho 15/10 nếu muốn phủ các slot tương ứng.",
+  "conclusion": "PASS (ĐẠT có điều kiện) về độ đúng dữ liệu của nhóm (24 ok, 1 fix, 0 error); điều kiện: thêm bản ghi 2025 cho slot của 046 và gắn vào cặp A-1740_2026-p022-085; người dùng cung cấp PDF EASL 2025 và AASLD/IDSA 2025 hoặc chấp nhận ghi rõ 'EASL 2017'/'slide AASLD 2025' trong bài; thu thập M3-M4 trước đóng băng kho 15/10 nếu muốn phủ các slot tương ứng.",
+  "auditor_model": "claude-sonnet-5-5",
+  "auditor": "AI độc lập (integrity-auditor), không phải bác sĩ hay người",
+  "audited_file": "data/interim/foreign_parts/hepatitis.jsonl",
+  "audited_file_sha256": "42dd77929a83e33c28cc56c4c6e42185f5be51fda6cc300b4ce96764a26538cd",
+  "ledger_file": "data/interim/foreign_sources/hepatitis.jsonl",
+  "ledger_file_sha256": "87ec96f85ad05fee39154e962aa7a371739de77faa919d2a77b853288238cf1d",
+  "report": "review/foreign_audit/hepatitis.md",
+  "temp_dir": "C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__hepatitis/"
+}
