@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-02T02:01:12+07:00",
+ "updated": "2026-10-02T04:44:29+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -1247,12 +1247,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "in_progress",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-02T02:01:12+07:00",
      "event": "start",
      "note": ""
+    },
+    {
+     "t": "2026-10-02T04:44:29+07:00",
+     "event": "done",
+     "note": "Trích xong 25/25 văn bản: 15.486 mẩu, 0 bị loại khi gộp (atoms_merge kiểm span nguyên văn đúng trang + đọc lại giá trị bằng mã, ghi span_verified); 2.043 khuyến cáo không tạo được mẩu có lý do (extraction_rejects.jsonl). Agent AI theo giao thức 1.1 (Opus), không API trả phí (chi phí 0). Bản cũ: vnsoc.match.superseded + agent xét (D31, D36). Kiểm toán độc lập 15/25 xong, 10 chạy lại sau giới hạn phiên; sửa theo kiểm toán giữ atom_id. Văn bản thêm theo DR2 (nếu cần) là task mới."
     }
    ],
    "note": "",
