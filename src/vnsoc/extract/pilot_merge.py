@@ -43,7 +43,7 @@ def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
     """Code-level evidence check of foreign values: hash must not be an anti-bot page; the recorded numbers / drug
     names should occur in the cached source text (a warning, not a rejection: a value may be derived, e.g. mg/kg
     times the weight in context)."""
-    from vnsoc.match.sources import cached_text, fold
+    from vnsoc.match.sources import fold, folded_text
 
     warns = []
     for f in atom.get("foreign") or []:
@@ -54,11 +54,10 @@ def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
         if sha in blocks:
             warns.append(f"{f['source']}: page_sha256 là trang chặn/trung gian, không phải tài liệu")
             continue
-        text = cached_text(sha, root)
-        if text is None:
+        t = folded_text(sha, str(root) if root is not None else None)
+        if t is None:
             warns.append(f"{f['source']}: không có bản đệm với sha {sha[:12]}")
             continue
-        t = fold(text)
         for it in f["values"]:
             toks = []
             if it.get("lo") is not None:

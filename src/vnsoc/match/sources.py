@@ -11,6 +11,7 @@ that the value string it records occurs in the fetched source; their output is f
 from __future__ import annotations
 
 import argparse
+import functools
 import datetime as dt
 import hashlib
 import html
@@ -145,12 +146,25 @@ def block_hashes(root=None) -> set[str]:
 
 
 def cached_text(sha256: str, root=None) -> str | None:
-    """Plain text of a cached source by its SHA-256 (None if not in the cache)."""
+    """Plain text of a cached source by its SHA-256 (None if not in the cache). Memoised per (sha, root): a cached file
+    never changes under its hash, and the store check reads the same large PDFs for hundreds of records."""
+    return _cached_text(sha256, str(root) if root is not None else None)
+
+
+@functools.lru_cache(maxsize=128)
+def _cached_text(sha256: str, root: str | None) -> str | None:
     _, idx = _index(root)
     for meta in idx.values():
         if meta["sha256"] == sha256 and (cache_dir(root) / meta["file"]).exists():
             return _to_text((cache_dir(root) / meta["file"]).read_bytes(), meta.get("content_type") or "")
     return None
+
+
+@functools.lru_cache(maxsize=128)
+def folded_text(sha256: str, root: str | None = None) -> str | None:
+    """fold() of cached_text, memoised (see cached_text)."""
+    t = _cached_text(sha256, root)
+    return None if t is None else fold(t)
 
 
 def fold(s: str) -> str:

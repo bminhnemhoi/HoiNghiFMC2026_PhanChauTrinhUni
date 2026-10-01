@@ -1,0 +1,135 @@
+{
+ "date": "2026-10-02",
+ "n_prompts": 6,
+ "num_ctx": 4096,
+ "models": {
+  "qwen3_8b": {
+   "A1": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 2.14,
+    "sec_max": 2.51,
+    "tokens_in_mean": 163,
+    "tokens_out_mean": 36,
+    "hit_length_limit": 0
+   },
+   "A2": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 3.62,
+    "sec_max": 4.86,
+    "tokens_in_mean": 2554,
+    "tokens_out_mean": 22,
+    "hit_length_limit": 0
+   },
+   "A3": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 3.0,
+    "sec_max": 5.21,
+    "tokens_in_mean": 636,
+    "tokens_out_mean": 47,
+    "hit_length_limit": 0
+   },
+   "A1_max384": {
+    "sec_mean": 2.42
+   }
+  },
+  "llama31_8b": {
+   "A1": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 5.15,
+    "sec_max": 5.84,
+    "tokens_in_mean": 151,
+    "tokens_out_mean": 109,
+    "hit_length_limit": 0
+   },
+   "A2": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 2.32,
+    "sec_max": 3.04,
+    "tokens_in_mean": 2469,
+    "tokens_out_mean": 16,
+    "hit_length_limit": 0
+   },
+   "A3": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 0.76,
+    "sec_max": 1.21,
+    "tokens_in_mean": 615,
+    "tokens_out_mean": 12,
+    "hit_length_limit": 0
+   },
+   "A1_max384": {
+    "sec_mean": 5.25
+   }
+  },
+  "sailor2_8b": {
+   "A1": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 3.03,
+    "sec_max": 3.89,
+    "tokens_in_mean": 252,
+    "tokens_out_mean": 56,
+    "hit_length_limit": 0
+   },
+   "A2": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 7.68,
+    "sec_max": 9.69,
+    "tokens_in_mean": 2643,
+    "tokens_out_mean": 98,
+    "hit_length_limit": 1
+   },
+   "A3": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 3.26,
+    "sec_max": 5.19,
+    "tokens_in_mean": 725,
+    "tokens_out_mean": 56,
+    "hit_length_limit": 0
+   },
+   "A1_max384": {
+    "sec_mean": 3.17
+   }
+  },
+  "vistral_7b": {
+   "A1": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 0.69,
+    "sec_max": 0.76,
+    "tokens_in_mean": 160,
+    "tokens_out_mean": 17,
+    "hit_length_limit": 0
+   },
+   "A2": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 5.78,
+    "sec_max": 7.03,
+    "tokens_in_mean": 2405,
+    "tokens_out_mean": 108,
+    "hit_length_limit": 5
+   },
+   "A3": {
+    "n": 6,
+    "errors": 0,
+    "sec_mean": 4.73,
+    "sec_max": 5.08,
+    "tokens_in_mean": 606,
+    "tokens_out_mean": 128,
+    "hit_length_limit": 6
+   },
+   "A1_max384": {
+    "sec_mean": 0.7
+   }
+  }
+ }
+}
