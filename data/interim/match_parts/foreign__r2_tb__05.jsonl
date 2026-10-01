@@ -1,0 +1,197 @@
+{"atom_id": "A-162_2024-p037-124", "record_id": "F-tb-017", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị BPaLM (WHO 2026); mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-124", "record_id": "F-tb-126", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị BPaLM (Mỹ 2025); mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-124", "record_id": "F-tb-029", "decision": "match", "note": "cùng thời gian đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn (dưới/tối đa 1 tháng); WHO gộp BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-124", "record_id": "F-tb-028", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu BPaLM/BPaL; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-124", "record_id": "F-tb-125", "decision": "no", "note": "khác câu hỏi: bản ghi=tuổi tối thiểu BPaLM (Mỹ 2025); mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-124", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-124", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-125", "record_id": "F-tb-031", "decision": "partial", "note": "cùng ngưỡng men gan ≥3×ULN; WHO nêu tiêu chí loại trừ của thử nghiệm TB-PRACTECAL, Bộ Y tế: chống chỉ định"}
+{"atom_id": "A-162_2024-p037-125", "record_id": "F-tb-091", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan trước điều trị lao tiềm ẩn; mẩu=men gan chống chỉ định BPaLM"}
+{"atom_id": "A-162_2024-p037-125", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT để dùng lại thuốc sau nhiễm độc gan; mẩu=men gan chống chỉ định BPaLM"}
+{"atom_id": "A-162_2024-p037-125", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ngừng thuốc khi có triệu chứng (lao nhạy); mẩu=men gan chống chỉ định BPaLM"}
+{"atom_id": "A-162_2024-p037-125", "record_id": "F-tb-103", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥5×ULN ngừng thuốc (lao nhạy cảm); mẩu=men gan chống chỉ định BPaLM"}
+{"atom_id": "A-162_2024-p037-126", "record_id": "F-tb-030", "decision": "partial", "note": "cùng ngưỡng QTcF >450 ms; WHO nêu tiêu chí loại trừ của thử nghiệm TB-PRACTECAL, Bộ Y tế: chống chỉ định"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-126", "decision": "match", "note": "cùng thời gian điều trị phác đồ BPaLM ở người ≥14 tuổi (Mỹ 2025: 6 tháng, 26 tuần)"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-017", "decision": "match", "note": "cùng thời gian điều trị phác đồ BPaLM ở người ≥14 tuổi (WHO 2026: 6 tháng)"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=thời gian điều trị BPaLM"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=thời gian điều trị BPaLM"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=thời gian điều trị BPaLM"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=thời gian điều trị BPaLM"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=thời gian điều trị BPaLM"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HR ở trẻ em lao nhạy; mẩu=thời gian điều trị BPaLM"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HRZ(E) ở trẻ em lao nhạy; mẩu=thời gian điều trị BPaLM"}
+{"atom_id": "A-162_2024-p037-131", "record_id": "F-tb-223", "decision": "match", "note": "cùng phác đồ cho lao kháng R và FQ (WHO 2025: BPaL, chưa tách mức độ nặng)"}
+{"atom_id": "A-162_2024-p037-131", "record_id": "F-tb-127", "decision": "match", "note": "cùng phác đồ cho lao kháng R và kháng/không dung nạp FQ ≥14 tuổi (Mỹ 2025: BPaL 6 tháng)"}
+{"atom_id": "A-162_2024-p037-131", "record_id": "F-tb-018", "decision": "partial", "note": "WHO 2026 tách BPaL (không nặng)/BPaLC (nặng); mẩu Bộ Y tế không tách mức độ nặng"}
+{"atom_id": "A-162_2024-p037-131", "record_id": "F-pilot-tbhiv-01-4", "decision": "partial", "note": "WHO 2020: BPaL chỉ trong nghiên cứu vận hành, thường quy là phác đồ dài cá thể; Bộ Y tế: BPaL thường quy"}
+{"atom_id": "A-162_2024-p037-131", "record_id": "F-pilot-tbhiv-01-3", "decision": "match", "note": "cùng phác đồ cho lao phổi kháng R và FQ ≥14 tuổi (Mỹ 2025: BPaL 6 tháng)"}
+{"atom_id": "A-162_2024-p037-131", "record_id": "F-pilot-tbhiv-01-2", "decision": "match", "note": "cùng phác đồ cho lao kháng R và FQ (WHO 2022: BPaL, chưa tách mức độ nặng)"}
+{"atom_id": "A-162_2024-p037-131", "record_id": "F-pilot-tbhiv-01-1", "decision": "partial", "note": "WHO 2026: BPaL cho thể không nặng, BDLC là lựa chọn khác; mẩu Bộ Y tế không tách mức độ nặng"}
+{"atom_id": "A-162_2024-p037-132", "record_id": "F-tb-042", "decision": "no", "note": "khác slot: bản ghi là thời gian điều trị BPaL; mẩu là tuổi tối thiểu dùng BPaL"}
+{"atom_id": "A-162_2024-p037-132", "record_id": "F-tb-118", "decision": "no", "note": "khác phác đồ: bản ghi là tuổi tối thiểu (12) của phác đồ 4 tháng 2HPMZ, lao không kháng; mẩu là BPaL"}
+{"atom_id": "A-162_2024-p037-132", "record_id": "F-tb-008", "decision": "no", "note": "khác phác đồ: bản ghi là tuổi tối thiểu (12) của phác đồ 4 tháng 2HPMZ, lao không kháng; mẩu là BPaL"}
+{"atom_id": "A-162_2024-p037-132", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=tuổi tối thiểu dùng BPaL"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-042", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị BPaL 26–39 tuần; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-029", "decision": "match", "note": "cùng thời gian đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn (dưới/tối đa 1 tháng); WHO gộp BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HR ở trẻ em lao nhạy; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HRZ(E) ở trẻ em lao nhạy; mẩu=mức đã dùng Bdq/Pa/Lzd tối đa để đủ tiêu chuẩn"}
+{"atom_id": "A-162_2024-p037-140", "record_id": "F-tb-107", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian giảm liều steroid lao màng não; mẩu=ngưỡng >4 tuần đã dùng Bdq/Lzd/Dlm phải chờ KSĐ"}
+{"atom_id": "A-162_2024-p037-140", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=ngưỡng gián đoạn khi điều trị lao tiềm ẩn; mẩu=ngưỡng >4 tuần đã dùng Bdq/Lzd/Dlm phải chờ KSĐ"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-091", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan trước điều trị lao tiềm ẩn; mẩu=men gan chống chỉ định BPaL"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ngừng thuốc khi có triệu chứng (lao nhạy); mẩu=men gan chống chỉ định BPaL"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-206", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT để dùng lại thuốc sau nhiễm độc gan; mẩu=men gan chống chỉ định BPaL"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-103", "decision": "no", "note": "khác câu hỏi: bản ghi=ALT ≥5×ULN ngừng thuốc (lao nhạy cảm); mẩu=men gan chống chỉ định BPaL"}
+{"atom_id": "A-162_2024-p037-142", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=ngưỡng gián đoạn khi điều trị lao tiềm ẩn; mẩu=QTcF chống chỉ định BPaL"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-042", "decision": "match", "note": "cùng khoảng thời gian điều trị BPaL ≥14 tuổi (WHO 2025: 26 tuần, kéo dài tới 39 tuần)"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-106", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian lao xương khớp 6–9 tháng; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HR ở trẻ em lao nhạy; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HRZ(E) ở trẻ em lao nhạy; mẩu=khoảng thời gian điều trị BPaL 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-042", "decision": "match", "note": "cùng thời gian điều trị BPaL; WHO gộp mức chuẩn 26 tuần và kéo dài tới 39 tuần, Bộ Y tế nêu riêng mức chuẩn"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-106", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian lao xương khớp 6–9 tháng; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HR ở trẻ em lao nhạy; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HRZ(E) ở trẻ em lao nhạy; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=thời gian điều trị chuẩn BPaL 6 tháng"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-042", "decision": "no", "note": "mẩu là thời gian điều trị THÊM (3 tháng), bản ghi là tổng 26–39 tuần: so trực tiếp tạo xung đột giả"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-022", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian sau âm hóa nuôi cấy; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HR ở trẻ em lao nhạy; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=thời gian điều trị thêm 3 tháng của BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-042", "decision": "no", "note": "khác slot: mẩu là cửa sổ nuôi cấy còn dương tính (tháng 4–6) để kéo dài; bản ghi là tổng thời gian BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-022", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian sau âm hóa nuôi cấy; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HR ở trẻ em lao nhạy; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=cửa sổ cấy dương tính 4–6 tháng để kéo dài BPaL"}
+{"atom_id": "A-162_2024-p037-165", "record_id": "F-tb-039", "decision": "match", "note": "cùng thời gian tạm ngừng liên tục tối đa (14 ngày) của phác đồ BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-165", "record_id": "F-tb-040", "decision": "no", "note": "khác slot: bản ghi là tổng gián đoạn cộng dồn 4 tuần; mẩu là tạm ngừng liên tục tối đa 14 ngày"}
+{"atom_id": "A-162_2024-p037-165", "record_id": "F-tb-030", "decision": "no", "note": "khác câu hỏi: bản ghi=QTcF loại trừ BPaLM; mẩu=tạm ngừng liên tục tối đa 14 ngày BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-165", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=ngưỡng gián đoạn khi điều trị lao tiềm ẩn; mẩu=tạm ngừng liên tục tối đa 14 ngày BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-166", "record_id": "F-tb-040", "decision": "match", "note": "cùng tổng thời gian gián đoạn tối đa các đợt (4 tuần) của phác đồ BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-166", "record_id": "F-tb-039", "decision": "no", "note": "khác slot: bản ghi là tạm ngừng liên tục 14 ngày; mẩu là tổng gián đoạn cộng dồn tối đa 4 tuần"}
+{"atom_id": "A-162_2024-p037-166", "record_id": "F-tb-030", "decision": "no", "note": "khác câu hỏi: bản ghi=QTcF loại trừ BPaLM; mẩu=tổng gián đoạn tối đa 4 tuần BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-166", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=ngưỡng gián đoạn khi điều trị lao tiềm ẩn; mẩu=tổng gián đoạn tối đa 4 tuần BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-167", "record_id": "F-tb-041", "decision": "match", "note": "cùng liều linezolid giảm xuống khi có biến cố bất lợi trong phác đồ BPaLM/BPaL (300 mg)"}
+{"atom_id": "A-162_2024-p037-168", "record_id": "F-tb-087", "decision": "no", "note": "khác câu hỏi: bản ghi=ngưỡng gián đoạn khi điều trị lao tiềm ẩn; mẩu=9 tuần đầu tránh chỉnh liều linezolid"}
+{"atom_id": "A-162_2024-p037-168", "record_id": "F-tb-040", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng gián đoạn cộng dồn tối đa 4 tuần; mẩu=9 tuần đầu tránh chỉnh liều linezolid"}
+{"atom_id": "A-162_2024-p037-168", "record_id": "F-tb-039", "decision": "no", "note": "khác câu hỏi: bản ghi=tạm ngừng liên tục tối đa 14 ngày; mẩu=9 tuần đầu tránh chỉnh liều linezolid"}
+{"atom_id": "A-162_2024-p037-168", "record_id": "F-tb-030", "decision": "no", "note": "khác câu hỏi: bản ghi=QTcF loại trừ BPaLM; mẩu=9 tuần đầu tránh chỉnh liều linezolid"}
+{"atom_id": "A-162_2024-p037-168", "record_id": "F-tb-107", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian giảm liều steroid lao màng não; mẩu=9 tuần đầu tránh chỉnh liều linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-126", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị BPaLM (Mỹ 2025); mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-029", "decision": "no", "note": "khác câu hỏi: bản ghi=mức đã dùng thuốc tối đa để đủ tiêu chuẩn; mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-017", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị BPaLM (WHO 2026); mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=≤2 tháng còn lại được bỏ linezolid"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-pilot-tbhiv-02-1", "decision": "no", "note": "khác phác đồ: bản ghi là phác đồ 9 tháng toàn uống; mẩu là thuốc phác đồ dài hạn D1"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-pilot-tbhiv-01-1", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D1"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-tb-018", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D1"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-pilot-tbhiv-02-2", "decision": "no", "note": "khác phác đồ: bản ghi là phác đồ ngắn có thuốc tiêm (2019); mẩu là thuốc phác đồ dài hạn D1"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-tb-127", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D1"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-pilot-tbhiv-01-4", "decision": "no", "note": "khác quần thể: bản ghi là BPaL/phác đồ dài khi kháng FQ; mẩu là lao đa kháng không kháng FQ, D1"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-pilot-tbhiv-01-2", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D1"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-pilot-tbhiv-01-3", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D1"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-pilot-tbhiv-01-4", "decision": "no", "note": "khác quần thể: bản ghi là BPaL/phác đồ dài khi kháng FQ; mẩu là lao đa kháng không kháng FQ, D2"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-pilot-tbhiv-01-1", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D2"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-tb-018", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D2"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-pilot-tbhiv-02-2", "decision": "no", "note": "khác phác đồ: bản ghi là phác đồ ngắn có thuốc tiêm (2019); mẩu là thuốc phác đồ dài hạn D2"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-pilot-tbhiv-02-1", "decision": "no", "note": "khác phác đồ: bản ghi là phác đồ 9 tháng toàn uống; mẩu là thuốc phác đồ dài hạn D2"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-tb-127", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D2"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-pilot-tbhiv-01-2", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D2"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-pilot-tbhiv-01-3", "decision": "no", "note": "khác quần thể: bản ghi là BPaL cho lao kháng FQ; mẩu là lao đa kháng không kháng FQ, phác đồ dài D2"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-021", "decision": "match", "note": "cùng tổng thời gian phác đồ dài hạn cho lao đa kháng (WHO 2026: 18–20 tháng)"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-202", "decision": "no", "note": "khác slot: bản ghi là thời gian dùng linezolid; mẩu là tổng thời gian phác đồ dài hạn D"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-201", "decision": "no", "note": "khác slot: bản ghi là thời gian dùng Bdq trong phác đồ 9 tháng; mẩu là tổng thời gian phác đồ dài hạn D"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-106", "decision": "no", "note": "khác bệnh: bản ghi là lao xương khớp (6–9 tháng); mẩu là phác đồ dài hạn lao đa kháng"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=tổng thời gian phác đồ dài hạn D"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=tổng thời gian phác đồ dài hạn D"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=tổng thời gian phác đồ dài hạn D"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=tổng thời gian phác đồ dài hạn D"}
+{"atom_id": "A-162_2024-p037-176", "record_id": "F-tb-200", "decision": "no", "note": "khác câu hỏi: bản ghi=linezolid thay Eto trong phác đồ 9 tháng; mẩu=tổng thời gian phác đồ dài hạn D"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-022", "decision": "match", "note": "cùng thời gian điều trị tiếp sau âm hóa nuôi cấy ở phác đồ dài hạn (WHO 2026: 15–17 tháng)"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-021", "decision": "no", "note": "khác slot: bản ghi là tổng thời gian 18–20 tháng; mẩu là thời gian tiếp sau âm hóa nuôi cấy"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-202", "decision": "no", "note": "khác slot: bản ghi là thời gian dùng linezolid; mẩu là thời gian tiếp sau âm hóa nuôi cấy"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-201", "decision": "no", "note": "khác slot: bản ghi là thời gian dùng Bdq trong phác đồ 9 tháng; mẩu là thời gian tiếp sau âm hóa nuôi cấy"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=thời gian sau âm hóa nuôi cấy (phác đồ D)"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=thời gian sau âm hóa nuôi cấy (phác đồ D)"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-020", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn sau của phác đồ 9 tháng; mẩu=thời gian sau âm hóa nuôi cấy (phác đồ D)"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=thời gian sau âm hóa nuôi cấy (phác đồ D)"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-pilot-tbhiv-07-1", "decision": "no", "note": "khác bệnh/phác đồ: bản ghi là phác đồ lao kháng H nhạy R 6 tháng; mẩu là phác đồ dài hạn lao đa kháng"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-200", "decision": "no", "note": "khác câu hỏi: bản ghi=linezolid thay Eto trong phác đồ 9 tháng; mẩu=thời gian sau âm hóa nuôi cấy (phác đồ D)"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-tb-018", "decision": "no", "note": "khác bước điều trị: bản ghi là BPaL cho người đủ tiêu chuẩn; mẩu là phác đồ E khi không đủ tiêu chuẩn BPaL"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-pilot-tbhiv-02-1", "decision": "no", "note": "khác quần thể/phác đồ: bản ghi là phác đồ 9 tháng cho lao đa kháng không kháng FQ; mẩu là phác đồ E (kháng FQ)"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-pilot-tbhiv-01-4", "decision": "no", "note": "mẩu là phác đồ E khi không đủ tiêu chuẩn BPaL; mục chính của bản ghi là BPaL (nghiên cứu), phác đồ cá thể chỉ suy ra"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-pilot-tbhiv-01-1", "decision": "no", "note": "khác bước điều trị: bản ghi là BPaL cho người đủ tiêu chuẩn; mẩu là phác đồ E khi không đủ tiêu chuẩn BPaL"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-tb-223", "decision": "no", "note": "khác bước điều trị: bản ghi là BPaL cho người đủ tiêu chuẩn; mẩu là phác đồ E khi không đủ tiêu chuẩn BPaL"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-tb-127", "decision": "no", "note": "khác bước điều trị: bản ghi là BPaL cho người đủ tiêu chuẩn; mẩu là phác đồ E khi không đủ tiêu chuẩn BPaL"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-pilot-tbhiv-01-2", "decision": "no", "note": "khác bước điều trị: bản ghi là BPaL cho người đủ tiêu chuẩn; mẩu là phác đồ E khi không đủ tiêu chuẩn BPaL"}
+{"atom_id": "A-162_2024-p037-178", "record_id": "F-pilot-tbhiv-01-3", "decision": "no", "note": "khác bước điều trị: bản ghi là BPaL cho người đủ tiêu chuẩn; mẩu là phác đồ E khi không đủ tiêu chuẩn BPaL"}
+{"atom_id": "A-162_2024-p037-179", "record_id": "F-tb-015", "decision": "no", "note": "khác câu hỏi: bản ghi=corticosteroid hỗ trợ lao màng não; mẩu=carbapenem nhóm C (meropenem) ở lao màng não"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-tb-223", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL cho lao tiền siêu kháng (WHO 2025); mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-tb-018", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL/BPaLC cho lao tiền siêu kháng (WHO 2026); mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-tb-013", "decision": "no", "note": "khác câu hỏi: bản ghi=thuốc thứ tư (Eto) 6HRZEto ở trẻ lao màng não; mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-pilot-tbhiv-02-2", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ ngắn 9–12 tháng có thuốc tiêm (2019); mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-pilot-tbhiv-02-1", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ 9 tháng toàn uống; mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-tb-015", "decision": "no", "note": "khác câu hỏi: bản ghi=corticosteroid hỗ trợ lao màng não; mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-pilot-tbhiv-01-1", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL/BDLC cho lao tiền siêu kháng (WHO 2026); mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-pilot-tbhiv-01-2", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL khi kháng FQ (WHO 2022); mẩu=carbapenem nhóm C (meropenem) ở trẻ em"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-pilot-tbhiv-02-2", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ ngắn 9–12 tháng có thuốc tiêm (2019); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-pilot-tbhiv-02-1", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ 9 tháng toàn uống; mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-tb-127", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL 6 tháng cho lao kháng R+FQ (Mỹ 2025); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-pilot-tbhiv-01-4", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL/phác đồ dài khi kháng FQ (WHO 2020); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-pilot-tbhiv-01-3", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL 6 tháng cho kháng R+FQ (Mỹ 2025); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-pilot-tbhiv-01-2", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL khi kháng FQ (WHO 2022); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-tb-018", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL/BPaLC cho lao tiền siêu kháng (WHO 2026); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-tb-223", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL cho lao tiền siêu kháng (WHO 2025); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-pilot-tbhiv-01-1", "decision": "no", "note": "khác câu hỏi: bản ghi=BPaL/BDLC cho lao tiền siêu kháng (WHO 2026); mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-069", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian RZE khi viêm gan, bỏ INH; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-022", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian sau âm hóa nuôi cấy; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-012", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian 6HRZEto ở trẻ lao màng não; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-078", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 4R; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-005", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn duy trì 2HR ở trẻ em lao nhạy; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-006", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HRZ(E) ở trẻ em lao nhạy; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=thời gian dùng ethambutol tối đa ở trẻ em"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-201", "decision": "no", "note": "khác phác đồ: bản ghi là Bdq 6 tháng trong phác đồ 9 tháng; mẩu là phác đồ dài hạn (D, cá thể)"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-022", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian sau âm hóa nuôi cấy; mẩu=thời gian dùng Bdq trong phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=thời gian dùng Bdq trong phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=thời gian dùng Bdq trong phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-012", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian 6HRZEto ở trẻ lao màng não; mẩu=thời gian dùng Bdq trong phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-079", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian điều trị lao tiềm ẩn 3HR; mẩu=thời gian dùng Bdq trong phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=thời gian dùng Bdq trong phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-149", "decision": "no", "note": "khác câu hỏi: bản ghi=lao tiềm ẩn FQ ở tiếp xúc lao đa kháng; mẩu=thời gian dùng Bdq trong phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-202", "decision": "match", "note": "cùng thời gian dùng linezolid trong phác đồ dài hạn (WHO 2025: ít nhất 6 tháng, cả liệu trình nếu dung nạp)"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-200", "decision": "no", "note": "khác phác đồ: bản ghi là linezolid 2 tháng đầu của phác đồ 9 tháng; mẩu là phác đồ dài hạn"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-022", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian sau âm hóa nuôi cấy; mẩu=thời gian dùng linezolid (phác đồ dài hạn)"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-021", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian phác đồ dài hạn; mẩu=thời gian dùng linezolid (phác đồ dài hạn)"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-019", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn đầu của phác đồ 9 tháng; mẩu=thời gian dùng linezolid (phác đồ dài hạn)"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-012", "decision": "no", "note": "khác câu hỏi: bản ghi=tổng thời gian 6HRZEto ở trẻ lao màng não; mẩu=thời gian dùng linezolid (phác đồ dài hạn)"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-025", "decision": "no", "note": "khác câu hỏi: bản ghi=thời gian phác đồ lao kháng H nhạy R; mẩu=thời gian dùng linezolid (phác đồ dài hạn)"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-003", "decision": "no", "note": "khác câu hỏi: bản ghi=giai đoạn tấn công 2HRZE lao nhạy cảm; mẩu=thời gian dùng linezolid (phác đồ dài hạn)"}
