@@ -1,0 +1,239 @@
+{
+ "group": "ckd",
+ "audit_date": "2026-10-02",
+ "n_total": 413,
+ "sampled": 25,
+ "ok": 20,
+ "fix": 5,
+ "error": 0,
+ "sample_ids": [
+  "F-ckd-007",
+  "F-ckd-048",
+  "F-ckd-073",
+  "F-ckd-083",
+  "F-ckd-107",
+  "F-ckd-137",
+  "F-ckd-140",
+  "F-ckd-147",
+  "F-ckd-163",
+  "F-ckd-181",
+  "F-ckd-190",
+  "F-ckd-208",
+  "F-ckd-231",
+  "F-ckd-245",
+  "F-ckd-256",
+  "F-ckd-278",
+  "F-ckd-312",
+  "F-ckd-314",
+  "F-ckd-334",
+  "F-ckd-347",
+  "F-ckd-349",
+  "F-ckd-359",
+  "F-ckd-369",
+  "F-ckd-377",
+  "F-ckd-391"
+ ],
+ "sample_distinct_sources": 17,
+ "sample_systems": {
+  "OTHER": 18,
+  "WHO_global": 1,
+  "EU_UK": 4,
+  "US": 2
+ },
+ "ci95_error_rate": [
+  0.0,
+  0.137
+ ],
+ "ci95_fix_or_error_rate": [
+  0.068,
+  0.407
+ ],
+ "verdict": "KHÔNG ĐẠT",
+ "missing_key_sources": [
+  "NICE NG203 (CKD, 2021) cùng NG8 (thiếu máu) và NG107 (điều trị thay thế thận): trang nice.org.uk trả 403 cho công cụ dự án (sổ nguồn dòng 42-44 đã ghi blocked); đây là đối chiếu EU_UK chủ chốt cho các slot BTM lõi (922 mẩu Bộ Y tế). Cần người dùng lấy tay.",
+  "ACR 2024 Lupus Nephritis Guideline (Arthritis Care Res 2025;77:1045-1065, DOI 10.1002/acr.25528; Arthritis Rheumatol 2025;77:1115-1135, DOI 10.1002/art.43212): KHÔNG có trong sổ nguồn; là đối chiếu Mỹ cho 66 mẩu viêm thận lupus (kho chỉ có 22 bản ghi KDIGO LN). Europe PMC ghi không mở truy cập (isOpenAccess=N) nên cần ghi dòng paywalled/blocked.",
+  "EULAR/ERA-EDTA 2019 LN (Ann Rheum Dis 2020, DOI 10.1136/annrheumdis-2020-216924): không có trong sổ nguồn (chỉ có EULAR 2023 SLE và EULAR 2022 AAV ở trạng thái not_found); không mở truy cập tự do.",
+  "EASL 2025 HBV (J Hepatol 2025;83:502-583, DOI 10.1016/j.jhep.2025.03.018) thay EASL 2017: sổ nguồn dòng 32 ghi bị chặn, nhưng 6 bản ghi EASL 2017 (F-ckd-277..282) không có dấu \"bị thay\" ở mức bản ghi; Europe PMC ghi không mở truy cập.",
+  "Ấn bản mới hơn đã tải được nhưng kho chưa có: ESUR Guidelines 2025 (https://www.esur.org/wp-content/uploads/2025/12/Guidelines-2025-ESUR-vf-1.pdf, sha256 d4b39e16542774a93d2a3c3fe9f572d05854092580d2c55bf96feaedc7bed470) và UKKA tăng kali máu bản 7/2026 (trang https://ukkidney.org/health-professionals/guidelines/guidelines-commentaries, tệp PDF có tên chứa UPDATED JULY 2026 trong thư mục sites/default/files/documents của ukkidney.org, sha256 6910acb34f04d145e7828e9bf3c9a55f182def8764caf2a91fbac667215c0eb3). Sha256 do kiểm toán viên tính từ bản tải vào scratchpad; người thu thập cần tải lại bằng fetch để băm vào bản đệm.",
+  "Mục đã có trong bản đệm nhưng chưa được ghi thành bản ghi: KDIGO 2026 Anemia PP 1.2.1/Figure 5 (tần suất đo Hb, tr. PDF 18) và KDIGO 2025 IgAN PP 1.4.3.3 (eGFR <30, tr. PDF 23).",
+  "WHO: không có hướng dẫn BTM riêng của WHO toàn cầu/WPRO (khớp sổ nguồn dòng 41). Nhưng SKILL yêu cầu cả bản WHO hiện hành và bản trước: kho có WHO HBV 2024 mà không có WHO HBV 2015 và WHO 2020 PMTCT (văn bản 2024 tự nhắc hai bản này); WHO 2024 Hb cutoffs cũng không có bản 2011 trước đó.",
+  "Nguồn của nhóm khác không với tới được từ văn bản 2388/2024 vì ghép chỉ trong cùng nhóm: hepatitis (WHO HCV 2018/2022, AASLD-IDSA HCV, EASL HCV 2020, AASLD HBV 2018), hypertension (AHA/ACC 2025, ESC 2024). Xem lỗi hệ thống S3.",
+  "Đã ghi blocked trong sổ nguồn và đúng: ADA Standards 2026 mục 11 (giấy phép), KDOQI HD adequacy 2015 và Nutrition 2020 (Elsevier), ISPD 2022 (SSL EOF, đúng khi không tắt kiểm TLS).",
+  "Theo dõi trước ngày đóng băng 15/10/2026 (trang kdigo.org, truy cập 2/10/2026): KDIGO 2026 AKI/AKD và KDIGO 2026 Diabetes-CKD đang là dự thảo lấy ý kiến công chúng; KDIGO CKD 2024 có cập nhật tập trung chương 3 đang thực hiện; UKKA tăng kali máu có ngày rà soát 19/10/2026."
+ ],
+ "systematic_issues": [
+  "S1 (công cụ/prompt, chặn tái kiểm): lệnh python -m vnsoc.match.sources grep SHA CHUỖI ghi trong prompt (scripts/workflows/foreign_store.js dòng 15; logs/wf/prompts/collect__ckd.md và verify__ckd.md dòng 6) KHÔNG chạy: CLI grep nhận URL, main() gọi fetch(a.url) (src/vnsoc/match/sources.py dòng 201) và lỗi requests.exceptions.MissingSchema khi đưa sha. Tái hiện: PYTHONUTF8=1 .venv/bin/python -m vnsoc.match.sources grep b18db280f7dc889a1a99447b779c0312cd536f939a5180b38894a5d68e4410c0 \"3 months\". Cách tạm đã dùng: from vnsoc.match.sources import cached_text, grep. Đề xuất: cho CLI nhận sha 64 hex qua cached_text, hoặc sửa prompt.",
+  "S2 (ấn bản bị thay, mức hệ thống): 96/413 bản ghi (23%) thuộc ấn bản về sau đã bị thay (KDIGO 2012 CKD 15, 2012 Anemia 5, GN 2012 35, GD 2021 IgAN 9, EASL 2017 6, ESUR v10 10, UKKA tăng kali 10/2023 12, ACIP 2012 3, RA 2017 thiếu máu 1) nhưng chỉ 16 có chữ đánh dấu trong topic/note và ForeignRecord (extra=forbid) không có trường superseded_by. Hai họ có ấn bản mới tải được mà người thu thập bỏ sót: ESUR 2025 (10 bản ghi) và UKKA tăng kali 7/2026 (12 bản ghi; sổ nguồn dòng 21 ghi sai \"hiện hành\"). Đề xuất: dấu \"bị thay bởi ...\" ở note mọi bản ghi thuộc họ này, hoặc tách kho ấn bản cũ, và để candidates.py ưu tiên bản hiện hành.",
+  "S3 (ghép chỉ trong cùng nhóm): src/vnsoc/match/candidates.py (group_of dòng 117-119, dùng ở dòng 128) với configs/foreign_groups.yaml dòng 14 (ckd: 2388/2024) chỉ cho mẩu 2388/2024 ghép với bản ghi nhóm ckd. Văn bản này có 101 mẩu HBV, 43 mẩu HCV, 49 mẩu bệnh thận ĐTĐ và mẩu HA trong BTM, trong khi nhóm ckd chỉ có 15 bản ghi từ nguồn HBV (WHO 2024 5, EASL 2017 6, CDC/ACIP 2018 4) và 15 bản ghi HCV (chỉ KDIGO 2022). Nguồn WHO HCV, AASLD-IDSA, EASL HCV, AHA/ACC 2025, ESC 2024 nằm ở nhóm khác nên \"no_counterpart\" sẽ là sản phẩm phụ của cấu hình. Đề xuất: ánh xạ 2388/2024 sang nhiều nhóm theo bệnh trước khi chạy T3.3.",
+  "S4 (trích từ trang đính chính/bảng thay đổi): F-ckd-272 và F-ckd-273 (WHO HBV 2024) trích tr. PDF 6 là trang CORRIGENDA 21/02/2025, đúng phía \"Delete\"; F-ckd-228 (UKKA) trích bảng thay đổi tr. PDF 5, giá trị là cột phiên bản 2020. Quét 16 bản ghi có locator tr. PDF <=8: ba bản ghi này có vấn đề, 13 bản còn lại là trang tóm tắt/giới thiệu thông thường (chỉ kiểm tiêu đề trang).",
+  "S5 (truy vết first_version_date): 36 bản ghi có first_version_date nhưng chỉ 6 note nêu vị trí/ấn bản đầu; prereg (osf_preregistration.md dòng 448) yêu cầu ghi vị trí hoặc \"unknown\". Kiểm máy của tôi: số của cả 36 bản ghi đều xuất hiện trong ấn bản đầu đã băm (22 trong KDIGO 2012 CKD/Anemia, 11 trong RA 2017, 3 trong GN 2012), nên chưa thấy khẳng định sai nhưng bên thứ ba không truy vết được.",
+  "S6 (locator thiếu chính xác): 5 locator còn chữ giữ chỗ \".x\" (F-ckd-062 và 063 nên là Rec 3.2.3 KDIGO 2012 CKD, tr. PDF 23; F-ckd-078, F-ckd-091, F-ckd-270 chưa xác định); 56 bản ghi nguồn PMC (UKKA thiếu máu 17, ACR-NKF 26, UKKA SGLT2 3, UKKA HA lọc máu 2, ACR gút 5, ACR/VF AAV 2, RA 2017 1) không có số trang và nhiều locator là mô tả tiếng Việt tự do (\"mục dự phòng\", \"mục withholding medications\"). Đề xuất ghi số Guideline/Statement/Table.",
+  "S7 (kiểm máy chỉ kiểm số): foreign_store.check_record xác nhận số ở mức tài liệu, không kiểm dấu so sánh hay trang. Các PDF 2012-2017 mã hóa ≥ ≤ > < bằng ký tự lạ (Z, X, r, o, 4, ‡, $). Tôi kiểm mức trang cho 357 bản ghi có \"tr. PDF N\": 354 đạt, 3 cảnh báo đều là dương tính giả của phép kiểm (F-ckd-131 \"1.50\", F-ckd-132 chú thích \"801\", F-ckd-272 \"200 000\"); quét 33 ngữ cảnh dấu so sánh ở PDF đời cũ không thấy dấu sai. Chưa thấy lỗi hệ thống về dấu, nhưng phép kiểm này chưa nằm trong pipeline.",
+  "S8 (thiết kế, thông tin): KDIGO được gán system OTHER đúng prereg (osf_preregistration.md dòng 90: OTHER cho tổ chức quốc tế khác) nên 291/413 (70%) bản ghi nhóm ckd là OTHER; các phân tích theo hệ thống US/EU_UK (ví dụ H2) sẽ có ít mẩu BTM.",
+  "S9 (quy ước version_date, mức chắc chắn thấp): bản ghi PMC của UKKA dùng ngày đăng BMC Nephrol (2025-04, 2025-09) trong khi trang liệt kê UKKA ghi ngày phát hành 30/9/2024 (thiếu máu) và 31/1/2025 (HA lọc máu); thông tin này lấy từ tóm tắt WebFetch, chưa đối chiếu trong PDF."
+ ],
+ "issues": [
+  "F-ckd-107 [fix, trong mẫu]: thêm bản ghi KDIGO 2026 PP 1.2.1/Figure 5 (tr. PDF 18, sha 5e72c6f6f5f880e5...): G3 >=1 lần/năm, G4 >=2 lần/năm, G5/G5D tối thiểu mỗi 3 tháng (tần suất cao hơn nếu dùng ESA/HIF-PHI hoặc Hb dưới đích); ghi note \"ấn bản 2012, bị thay bởi KDIGO 2026\" cho F-ckd-107 (cũng F-ckd-062, 063). Mẩu BYT p033-123 ghi >=1 lần/tháng nên kết luận xung đột khác nhau theo ấn bản.",
+  "F-ckd-190 [fix, trong mẫu]: ESUR v10.0 (2018) đã bị ESUR Guidelines 2025 thay, giá trị eGFR <45 / <30 không đổi (bản 2025 tr. PDF 16). Đổi nguồn/version_date/url/page_sha256/locator của F-ckd-184, 189-193, 201-204 sang bản 2025 (ngày xuất bản chính xác chưa rõ, URL tải lên 12/2025) hoặc thêm note \"bị thay bởi ESUR 2025\"; tôi mới kiểm số có mặt trong bản 2025, chưa kiểm từng ngữ cảnh.",
+  "F-ckd-231 [fix, trong mẫu]: UKKA tăng kali máu có bản cập nhật 7/2026 (trang đầu bản mới: bản gốc 7/2020, cập nhật 10/2023 và 7/2026, rà soát 10/2026). Guideline 6.1 (<22 mmol/L) không đổi nhưng chuyển sang tr. PDF 12. Cập nhật source/version_date/url/page_sha256/locator của F-ckd-220..231 và sửa sổ nguồn dòng 21.",
+  "F-ckd-278 [fix, trong mẫu]: EASL 2017 đã bị EASL 2025 thay (không mở truy cập; cần người dùng xem tay mục phụ nữ mang thai để xác nhận \"tới 12 tuần sau sinh\"); gắn note \"ấn bản 2017, bị thay\"; đổi topic thành \"thời điểm ngừng điều trị kháng virus dự phòng lây truyền mẹ-con (tính từ khi sinh) — phụ nữ mang thai HBsAg (+) tải lượng cao\" để khớp mẩu BYT p065-141.",
+  "F-ckd-349 [fix, trong mẫu]: thêm bản ghi KDIGO 2025 IgAN PP 1.4.3.3 (tr. PDF 23, sha 6e4458916dd9...): eGFR <30 mL/min/1.73 m2 là yếu tố tăng độc tính glucocorticoid (ngưỡng 2021 là <50); thêm \"(ấn bản 2021)\" vào topic F-ckd-349 như F-ckd-345/347/348. Các bản ghi IgAN 2021 khác (F-ckd-344..346, 348, 350..352) chưa được tái kiểm với bản 2025.",
+  "F-ckd-272 [fix nghiêm trọng, NGOÀI mẫu]: locator \"tr. PDF 6\" là trang CORRIGENDA 21/02/2025 của WHO HBV 2024, đúng phía \"Delete\": lời văn có HBV DNA >=200 000 IU/mL hoặc HBeAg+ bị thay bằng lời văn dự phòng cho mọi phụ nữ mang thai HBsAg+ trong tóm tắt điều hành (tr. in xxxi = tr. PDF 37). Thân văn bản chương 7 (tr. in 63 = tr. PDF 111) vẫn nêu ngưỡng như \"updated recommendation\", và corrigendum không sửa chỗ đó, nên chính văn bản WHO mâu thuẫn nội bộ. Việc cần làm: sửa locator về tr. PDF 111, ghi note về corrigendum, đặt population_match partial hoặc bỏ bản ghi cho tới khi người dùng xác nhận bản nào hiện hành. F-ckd-273 cùng locator sai (TDF vẫn đúng).",
+  "F-ckd-228 [error, NGOÀI mẫu]: giá trị 15 g x 3 lần/ngày uống (30 g x 2 lần thụt) của calcium resonium lấy từ cột phiên bản 2020 trong bảng thay đổi (tr. PDF 5) nhưng gán nguồn \"10/2023\"; bản 10/2023 đã không khuyến cáo thường quy trong cấp cứu và bản 7/2026 Guideline 8.1 không dùng cho tăng kali mạn. Bỏ bản ghi hoặc đổi thành ấn bản 2020 đã bị thay (không có trong kho).",
+  "F-ckd-222, F-ckd-223 [info, NGOÀI mẫu]: bản 7/2026 đổi Guideline 16.2a từ \"recommend\" sang \"suggest\" (liều 30 mL canxi gluconat 10% trong 10 phút không đổi); cập nhật khi đổi nguồn sang bản 7/2026.",
+  "F-ckd-062, F-ckd-063 [fix locator, NGOÀI mẫu]: \"Rec 3.2.x\" nên là Rec 3.2.3 (KDIGO 2012 CKD, tr. PDF 23). F-ckd-078, F-ckd-091, F-ckd-270: locator còn \".x\", cần số cụ thể.",
+  "Nhỏ, trong mẫu (không đổi phán quyết): F-ckd-208 locator nên là \"Table 1\"; F-ckd-359 locator nên nêu Practice Point (giá trị lấy từ phần giải thích); F-ckd-256 nên ghi note \"PCV15 (mẩu BYT là PCV13)\"; F-ckd-048 nên ghi note \"KDIGO 2022 in >=30, KDIGO 2024 in >30\"."
+ ],
+ "per_record": [
+  {
+   "record_id": "F-ckd-007",
+   "verdict": "ok",
+   "note": "Table 2 (tr. PDF 22, S137): G3a 45-59 mL/min/1.73 m2 đúng; first_version_date 2013-01 đúng (KDIGO 2012, tr. PDF 18 có cùng khoảng)."
+  },
+  {
+   "record_id": "F-ckd-048",
+   "verdict": "ok",
+   "note": "Rec 3.8.1 (tr. PDF 44): ảnh trang in \">30 mg/g\" (không phải ≥) nên cmp \">\" đúng nguồn. KDIGO 2022 (tr. PDF 23) in ≥30 và mẩu BYT p129-045/p033-037 dùng ≥30: lệch biên nằm trong chính văn bản KDIGO, nên ghi note."
+  },
+  {
+   "record_id": "F-ckd-073",
+   "verdict": "ok",
+   "note": "PP 3.2.3 (tr. PDF 29): kiểm tra HA, creatinin, kali trong 2-4 tuần sau khởi trị/tăng liều RASi, đúng."
+  },
+  {
+   "record_id": "F-ckd-083",
+   "verdict": "ok",
+   "note": "PP 2.2 (tr. PDF 20): ferritin >700 ng/mL hoặc TSAT >=40% (ký hiệu ≥ hiện thành ‡ trong lớp chữ). PDF là tập bổ sung chính thức 1/2026."
+  },
+  {
+   "record_id": "F-ckd-107",
+   "verdict": "fix",
+   "note": "Giá trị đúng cho ấn bản 2012 (Rec 1.1.2, tr. PDF 12: ít nhất mỗi tháng, CKD 5HD thiếu máu chưa dùng ESA) nhưng đã bị KDIGO 2026 thay: PP 1.2.1/Figure 5 (tr. PDF 18) tối thiểu G3 mỗi năm, G4 hai lần/năm, G5/G5D mỗi 3 tháng. Kho không có bản ghi 2026 cho slot này (cũng thiếu cho F-ckd-062/063). Thêm bản ghi 2026 và ghi note \"ấn bản 2012, bị thay\"."
+  },
+  {
+   "record_id": "F-ckd-137",
+   "verdict": "ok",
+   "note": "Table 4 (tr. PDF 25): pitavastatin 2 mg/ngày, cột G3a-G5/lọc máu/ghép thận."
+  },
+  {
+   "record_id": "F-ckd-140",
+   "verdict": "ok",
+   "note": "Rec 2.3.2 (tr. PDF 14): tiếp tục statin hoặc statin/ezetimib nếu đang dùng khi bắt đầu lọc máu (2C)."
+  },
+  {
+   "record_id": "F-ckd-147",
+   "verdict": "ok",
+   "note": "PP 4.1.3 (tr. PDF 27; Figure 27 tr. PDF 82): chỉnh liều metformin khi eGFR <45 và với một số BN khi 45-59."
+  },
+  {
+   "record_id": "F-ckd-163",
+   "verdict": "ok",
+   "note": "tr. PDF 18: 150-300 phút/tuần cường độ vừa. Danh sách bệnh mạn của WHO (ung thư, THA, ĐTĐ2, HIV) không có BTM nên partial + note đúng."
+  },
+  {
+   "record_id": "F-ckd-181",
+   "verdict": "ok",
+   "note": "Rec 3.5.1 (tr. PDF 12): không dùng dopamin liều thấp (1A). KDIGO 2012 vẫn là bản chính thức; bản 2026 AKI/AKD mới là dự thảo lấy ý kiến."
+  },
+  {
+   "record_id": "F-ckd-190",
+   "verdict": "fix",
+   "note": "Giá trị đúng ở ESUR v10.0 (tr. PDF 19) và không đổi ở ESUR Guidelines 2025 (tr. PDF 16 của bản 2025: eGFR <45 tiêm ĐM first pass/ICU; <30 tiêm TM). Ấn bản trích dẫn đã bị thay; sổ nguồn không nhắc ESUR 2025. Cập nhật 10 bản ghi ESUR hoặc ghi note."
+  },
+  {
+   "record_id": "F-ckd-208",
+   "verdict": "ok",
+   "note": "Table 1 (PMC7873723): gadodiamide thuộc nhóm ACR I. Nên ghi locator \"Table 1\" thay cho mô tả tiếng Việt."
+  },
+  {
+   "record_id": "F-ckd-231",
+   "verdict": "fix",
+   "note": "Giá trị đúng ở bản 10/2023 (Guideline 6.1, tr. PDF 10: bicarbonate <22 mmol/L, 1B) và không đổi ở bản cập nhật 7/2026 (tr. PDF 12), nhưng UKKA đã phát hành bản 7/2026 còn sổ nguồn dòng 21 ghi bản 10/2023 là hiện hành. Cập nhật 12 bản ghi UKKA tăng kali máu."
+  },
+  {
+   "record_id": "F-ckd-245",
+   "verdict": "ok",
+   "note": "Khuyến cáo (không ĐTĐ) 1(a), PMC10598949: UACR >=25 mg/mmol với eGFR >=20, đúng."
+  },
+  {
+   "record_id": "F-ckd-256",
+   "verdict": "ok",
+   "note": "tr. PDF 6: khoảng tối thiểu 8 tuần \"có thể cân nhắc\" cho người suy giảm miễn dịch. Bản CDC \"Pneumococcal Vaccine Timing for Adults\" (3/2025) vẫn giữ. Mẩu BYT p097-383 là PCV13->PPSV23 (sản phẩm khác): nên ghi note."
+  },
+  {
+   "record_id": "F-ckd-278",
+   "verdict": "fix",
+   "note": "Giá trị \"tới 12 tuần sau sinh\" đúng với EASL 2017 (tr. PDF 19) nhưng EASL 2025 (J Hepatol 2025;83:502-583) đã thay và không mở truy cập tự do nên chưa tái kiểm được; topic thiếu bối cảnh phụ nữ mang thai/dự phòng lây truyền mẹ-con (mẩu BYT p065-141)."
+  },
+  {
+   "record_id": "F-ckd-312",
+   "verdict": "ok",
+   "note": "Figure 10 (tr. PDF 18): cyclophosphamid truyền TM giảm theo tuổi 12,5 mg/kg (ký hiệu so sánh tuổi không có trong lớp chữ)."
+  },
+  {
+   "record_id": "F-ckd-314",
+   "verdict": "ok",
+   "note": "Figure 10 (tr. PDF 18): rituximab 375 mg/m2/tuần x 4 tuần."
+  },
+  {
+   "record_id": "F-ckd-334",
+   "verdict": "ok",
+   "note": "PP 9.4.2.1 (tr. PDF 20): trì hoãn ghép đến khi lui bệnh lâm sàng hoàn toàn >=6 tháng."
+  },
+  {
+   "record_id": "F-ckd-347",
+   "verdict": "ok",
+   "note": "PP 2.3.1.2 (tr. PDF 48): <1 g/ngày. Topic đã ghi \"ấn bản 2021\"; bản 2025 đã có F-ckd-339 (<0,5 g/ngày)."
+  },
+  {
+   "record_id": "F-ckd-349",
+   "verdict": "fix",
+   "note": "Giá trị đúng cho KDIGO 2021 (Rec 2.3.1.1, tr. PDF 48: eGFR <50). KDIGO 2025 IgAN thay chương này: PP 1.4.3.3 (tr. PDF 23) nêu eGFR <30 là yếu tố tăng độc tính glucocorticoid; mẩu BYT p129-137 (<50) và p129-138 (<30). Kho thiếu bản ghi 2025; topic thiếu \"(ấn bản 2021)\"."
+  },
+  {
+   "record_id": "F-ckd-359",
+   "verdict": "ok",
+   "note": "tr. PDF 161 (phần giải thích, gần PP 5.3.3-5.3.4): tổng thời gian glucocorticoid khoảng 24 tuần. Locator nên nêu PP thay cho \"mục 5.3\"."
+  },
+  {
+   "record_id": "F-ckd-369",
+   "verdict": "ok",
+   "note": "Rec 6.2.3 (tr. PDF 15): tối thiểu 4 tuần, tối đa 16 tuần. Ấn bản 2012 đã bị KDIGO GD 2021 thay; bản 2021 không còn mốc tối thiểu 4 tuần (chỉ \"đến khi lui bệnh, tối đa 16 tuần\", đã có F-ckd-370)."
+  },
+  {
+   "record_id": "F-ckd-377",
+   "verdict": "ok",
+   "note": "Rec 7.2.2 (tr. PDF 16): thận <8 cm kèm SCr >3,5 mg/dL hoặc eGFR <30 thì không dùng ƯCMD. Ấn bản 2012 đã bị thay; bản 2021 không còn tiêu chí này (không có đối chiếu hiện hành)."
+  },
+  {
+   "record_id": "F-ckd-391",
+   "verdict": "ok",
+   "note": "PP 11.2.3 (tr. PDF 92): glucocorticoid khoảng 6 tháng."
+  }
+ ],
+ "checks_whole_store": {
+  "project_check_record_problems": 0,
+  "records_with_text_field_over_200_chars": 0,
+  "max_text_field_chars": 114,
+  "verbatim_5word_overlaps_with_source": 10,
+  "verbatim_overlaps_are_passages": false,
+  "index_sha_url_file_fetched_at_mismatches": 0,
+  "ledger_lines": 50,
+  "ledger_fetched": 40,
+  "ledger_blocked": 7,
+  "ledger_not_found": 3,
+  "ledger_vs_records_mismatches": 0,
+  "pdf_page_locator_records": 357,
+  "pdf_page_numbers_present_on_cited_page": 354,
+  "pdf_page_flags_false_positive": 3,
+  "first_version_date_records": 36,
+  "first_version_date_numbers_in_earlier_edition": 36,
+  "superseded_edition_records": 96,
+  "superseded_with_marker": 16
+ },
+ "seed": 20261002,
+ "seed_method": "random.Random(20261002).sample(range(413), 25) trên data/interim/foreign_parts/ckd.jsonl theo thứ tự dòng, rồi sắp tăng dần chỉ số",
+ "not_written": "ckd.md không được ghi: công cụ Write bị tắt và ghi chú hệ thống cấm file báo cáo .md; toàn bộ chi tiết nằm trong file JSON này và trong thông điệp trả về.",
+ "auditor_model": "claude-sonnet-5",
+ "summary": "Mẫu 25/413 bản ghi (hạt giống 20261002): 20 ok, 5 fix, 0 error; giá trị số đúng 25/25 so với nguồn đã băm, lỗi nằm ở ấn bản/định vị/ngữ cảnh. Ngoài mẫu: F-ckd-228 sai ấn bản (error) và F-ckd-272 sai locator, mâu thuẫn với corrigendum WHO (fix nghiêm trọng). Hệ thống: 96/413 bản ghi thuộc ấn bản đã bị thay (ESUR 2025, UKKA 7/2026 bị bỏ sót); ghép chỉ trong cùng nhóm làm mẩu HBV/HCV không với tới nguồn nhóm hepatitis; CLI grep nhận URL nên lệnh trong prompt lỗi. Thiếu nguồn: NICE NG203 (bị chặn), ACR 2024 LN, EULAR/ERA 2019 LN, EASL 2025. Kết luận: KHÔNG ĐẠT (sửa được, chưa phải lỗi giá trị), cần sửa trước khi đóng băng."
+}
