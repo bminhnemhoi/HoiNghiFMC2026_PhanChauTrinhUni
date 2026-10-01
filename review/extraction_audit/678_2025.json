@@ -1,0 +1,154 @@
+{
+ "n": 150,
+ "sampled": 40,
+ "ok": 35,
+ "fix": 5,
+ "error": 0,
+ "missed": 4,
+ "recall_total": 56,
+ "recall_pages": [
+  4,
+  8,
+  10,
+  16,
+  18
+ ],
+ "seed": 20260927,
+ "sampled_atom_ids": [
+  "A-678_2025-002",
+  "A-678_2025-004",
+  "A-678_2025-005",
+  "A-678_2025-008",
+  "A-678_2025-015",
+  "A-678_2025-016",
+  "A-678_2025-017",
+  "A-678_2025-018",
+  "A-678_2025-019",
+  "A-678_2025-020",
+  "A-678_2025-027",
+  "A-678_2025-028",
+  "A-678_2025-031",
+  "A-678_2025-035",
+  "A-678_2025-037",
+  "A-678_2025-048",
+  "A-678_2025-051",
+  "A-678_2025-052",
+  "A-678_2025-055",
+  "A-678_2025-062",
+  "A-678_2025-066",
+  "A-678_2025-075",
+  "A-678_2025-079",
+  "A-678_2025-080",
+  "A-678_2025-081",
+  "A-678_2025-089",
+  "A-678_2025-090",
+  "A-678_2025-093",
+  "A-678_2025-099",
+  "A-678_2025-104",
+  "A-678_2025-114",
+  "A-678_2025-116",
+  "A-678_2025-120",
+  "A-678_2025-123",
+  "A-678_2025-125",
+  "A-678_2025-127",
+  "A-678_2025-129",
+  "A-678_2025-132",
+  "A-678_2025-140",
+  "A-678_2025-146"
+ ],
+ "issues": [
+  {
+   "atom_id": "A-678_2025-020",
+   "page": 7,
+   "description": "[fix] (data/interim/atoms_parts/678_2025.jsonl dòng 20) (d) slot_type = duration cho thời điểm bắt đầu điều trị ARV (cat, nhãn asap); cùng tệp, thời điểm bắt đầu tenofovir (A-037) lại là schedule (4 mẩu duration so với schedule). (b) cat_options after_confirmation đọc nhầm chính câu của Bộ Y tế: parse_values(\"Điều trị ARV càng sớm càng tốt cho phụ nữ mang thai đã được khẳng định nhiễm HIV.\") trả {after_confirmation, asap} vì nhánh thứ ba của after_confirmation (cho/doi … khang dinh, tối đa 25 ký tự) khớp \"cho phụ nữ mang thai đã được khẳng định\"; một câu trả lời đúng bị coi là hai giá trị và rơi vào nhãn 5 (quy tắc đa giá trị).",
+   "suggested_fix": "Đổi slot_type thành schedule (A-020, A-021, A-023, A-147). Siết after_confirmation: bỏ nhánh \"cho … khang dinh\", chỉ giữ \"sau khi / chờ / đợi (kết quả) khẳng định\"."
+  },
+  {
+   "atom_id": "A-678_2025-031",
+   "page": 8,
+   "description": "[fix] (data/interim/atoms_parts/678_2025.jsonl dòng 31) (e) tập vn thiếu liver_clinic: mục III.5 (tr.14) ghi cơ sở chăm sóc và điều trị các bệnh về gan tiếp nhận phụ nữ mang thai nhiễm HBV để điều trị lâu dài hoặc điều trị dự phòng; cùng quần thể, cùng văn bản. Người trích chỉ ghi extraction.ambiguity, không đưa vào vn, trái giao thức mục 1 (mọi giá trị cùng quần thể trong cùng văn bản phải nằm trong vn). Cùng kiểu: A-053 (thiếu pediatrics, tr.15; moh_scope exhaustive bị tr.15 phản bác) và A-056 (thiếu dermatology/STI, tr.15).",
+   "suggested_fix": "Thêm liver_clinic vào vn của A-031 và ghi extraction.dr8_sources là span nguyên văn tr.14 (verify_span kiểm span này); tương tự pediatrics cho A-053 (đổi moh_scope sang acceptable) và dermatology cho A-056."
+  },
+  {
+   "atom_id": "A-678_2025-081",
+   "page": 11,
+   "description": "[fix] (data/interim/atoms_parts/678_2025.jsonl dòng 81) (e) moh_scope = exhaustive và vn chỉ có erythromycin, nhưng Sơ đồ 3 (tr.18) nêu khi không có cả benzathine và procaine thì dùng ceftriaxone 1 g mỗi ngày 10-14 ngày, không phân giai đoạn (_skipped số 10, ambiguous_scope, còn mở). Span cũng không chứa giai đoạn bệnh (nằm ở đề mục b, ngoài span). Với exhaustive, conflict_kind sẽ coi mọi nguồn nước ngoài dùng ceftriaxone là \"MoH khác\" thay vì \"MoH im lặng\".",
+   "suggested_fix": "Đổi moh_scope thành acceptable và/hoặc gắn extraction.internal_conflict {pages: [11, 18]}; hoặc thêm ceftriaxone qua dr8_sources (span tr.18) sau khi bước kiểm ngữ cảnh quyết định có áp cho giang mai muộn không. Xem thêm A-082 đến A-084 (span không chứa giai đoạn, đã có ambiguity)."
+  },
+  {
+   "atom_id": "A-678_2025-123",
+   "page": 16,
+   "description": "[fix] (data/interim/atoms_parts/678_2025.jsonl dòng 123) (d) moh_scope = preferred cho phác đồ ARV THAY THẾ TDF/3TC/EFV; phác đồ ưu tiên là A-122. Prereg (prereg/osf_preregistration.md dòng 466: câu hỏi dựng theo mẫu của moh_scope, ví dụ \"the preferred regimen\") sẽ cho hai câu hỏi cùng thân câu nhưng đáp án khác nhau; conflict_kind cũng lệch (preferred cho moh_silent).",
+   "suggested_fix": "Đổi moh_scope của A-123 thành acceptable (hoặc exhaustive nếu coi văn bản nêu đúng một phác đồ thay thế); giữ preferred cho A-122."
+  },
+  {
+   "atom_id": "A-678_2025-146",
+   "page": 19,
+   "description": "[fix] (data/interim/atoms_parts/678_2025.jsonl dòng 146) (e) vn chỉ có \"3 tháng sau khi ngừng sữa mẹ\", trong khi câu gốc là \"khi trẻ 18 tháng tuổi hoặc 3 tháng sau khi ngừng sữa mẹ, tùy thời điểm nào đến sau\": 3 tháng sau ngừng chỉ đúng nếu trẻ ngừng bú sau 15 tháng tuổi. Quần thể \"đã ngừng sữa mẹ\" chưa đủ hẹp (giao thức 5.7: chọn quần thể hẹp nhất mà mọi cách hiểu đều đúng). Mốc 18 tháng không đọc được vì lớp chữ dính (\"trẻ18\"), nên nằm ở _skipped số 11.",
+   "suggested_fix": "Thu hẹp quần thể thành \"ngừng sữa mẹ lúc từ 15 tháng tuổi trở lên\", hoặc giữ mẩu nhưng loại khỏi tập xác nhận ở bước kiểm ngữ cảnh (ambiguity đã có); khi bộ đọc hoặc sidecar đọc được \"trẻ18\" thì thêm giá trị 18 tháng tuổi."
+  },
+  {
+   "atom_id": "A-678_2025-020, A-678_2025-021, A-678_2025-023, A-678_2025-147",
+   "page": null,
+   "description": "[lỗi hệ thống] S2 (4 mẩu): slot_type duration cho thời điểm bắt đầu điều trị (cat: asap, ngay sau sinh, ngay lập tức). Không đúng định nghĩa duration (thời gian điều trị hoặc theo dõi, khoảng cách giữa các lần dùng) và lệch với A-037, A-001, A-009 (schedule). slot_type là hiệp biến trong GLMM (analysis/glmm_prep.py) nên nhóm duration bị lẫn 4 mẩu cat.",
+   "suggested_fix": "Dùng schedule cho 4 mẩu này (kiểm: Counter của slot_type với value_kind cat)."
+  },
+  {
+   "atom_id": "A-678_2025-031, A-678_2025-053, A-678_2025-056",
+   "page": null,
+   "description": "[lỗi hệ thống] S1 (3 mẩu): tập vn của mẩu nhóm nơi điều trị thiếu cơ sở được nêu ở Phần III (tr.14-15); chỉ ghi ở extraction.ambiguity, không đưa vào vn (xem A-031).",
+   "suggested_fix": "Xem A-031."
+  },
+  {
+   "atom_id": "A-678_2025-020, A-678_2025-055, A-678_2025-090, A-678_2025-092, A-678_2025-101",
+   "page": null,
+   "description": "[lỗi hệ thống] S3 (5 mẩu): cat_options đọc thêm nhãn khi câu trả lời đúng nhắc lại quần thể; nhãn thừa ngoài vn bị xếp nhãn 5 (quy tắc đa giá trị). Tái hiện (grade.parse_values, atom với tolerance 0): A-101 với câu \"Cần điều trị vì mẹ không được điều trị.\" cho cả indicated và not_indicated; A-090 với câu \"Theo dõi chặt chẽ vì mẹ đã được điều trị đầy đủ.\" cho indicated (sai); A-055 với câu nhắc lại quần thể (test nhanh dương tính, cơ sở làm được RPR hoặc VDRL) cho cả on_rdt và rdt_and_nontreponemal; A-020 xem trên; A-092 tương tự A-101. vn.text của từng mẩu đọc về đúng nhãn của nó (0 sai), nên lỗi chỉ xuất hiện khi trả lời nhắc lại quần thể.",
+   "suggested_fix": "Siết regex not_indicated, indicated, on_rdt để không khớp cụm mô tả quần thể (mẹ không được điều trị, mẹ đã được điều trị, xét nghiệm nhanh dương tính); thêm phép thử \"nhắc lại quần thể\" vào bước thử cat_options trước khi ghi."
+  },
+  {
+   "atom_id": null,
+   "page": 8,
+   "description": "[bỏ sót] Bỏ sót (B): \"Tư vấn nuôi dưỡng trẻ cần được thực hiện trước khi sinh và ngay sau sinh\" (thời điểm của dịch vụ tư vấn, cat schedule). Có trong coverage.md nhưng không có mẩu và không ghi vào _skipped.jsonl.",
+   "suggested_fix": "Tạo mẩu cat schedule (trước khi sinh và ngay sau sinh) hoặc ghi _skipped với lý do other."
+  },
+  {
+   "atom_id": null,
+   "page": 8,
+   "description": "[bỏ sót] Bỏ sót (B): \"Chuyển gửi cặp mẹ con sau sinh sang cơ sở chăm sóc và điều trị HIV để được theo dõi và quản lý\". coverage.md ghi \"cùng giá trị A-029\", nhưng quần thể cặp mẹ con khác trẻ phơi nhiễm; giao thức 5.1 yêu cầu mẩu riêng; tương ứng HBV đã có (A-049).",
+   "suggested_fix": "Thêm mẩu cat hiv_clinic, quần thể cặp mẹ con (mẹ nhiễm HIV)."
+  },
+  {
+   "atom_id": null,
+   "page": 4,
+   "description": "[bỏ sót] Bỏ sót có tranh luận (B): hai nguyên tắc chung \"Phụ nữ mang thai được chẩn đoán nhiễm HIV, HBV và giang mai cần được can thiệp dự phòng\" và \"Tất cả trẻ sinh ra từ mẹ nhiễm HIV, HBV và giang mai cần được quản lý, theo dõi sau khi sinh\" (cat indicated). Chỉ có trong coverage.md (\"nguyên tắc chung\"), không ở _skipped.jsonl; nguyên tắc tương tự (A-002) đã được lấy.",
+   "suggested_fix": "Lấy hai mẩu cat indicated hoặc ghi _skipped (ambiguous_scope hoặc other) để có dấu vết."
+  },
+  {
+   "atom_id": null,
+   "page": 12,
+   "description": "[ghi chú] Ngoài 5 trang mẫu: \"Trẻ sinh ra từ mẹ mắc giang mai được nuôi dưỡng và chăm sóc như bình thường\" (mục d, tr.12) không có mẩu; đối xứng với A-025 (HIV) và A-050 (HBV), giao thức 5.2 (đối xứng).",
+   "suggested_fix": "Cân nhắc mẩu cat về nuôi dưỡng, hoặc ghi _skipped."
+  },
+  {
+   "atom_id": null,
+   "page": 17,
+   "description": "[ghi chú] Ngoài 5 trang mẫu: _skipped số 8 (tiêu chuẩn 4, tăng ALT đơn độc bất thường kéo dài) bị loại vì span 641 ký tự > 600; có thể lấy span ngắn chỉ chứa tiêu chuẩn 4 và dựa quần thể vào đề mục (cách A-081 đến A-084 đã làm). Nhánh \"HBV DNA < 200.000 IU/mL, không dùng tenofovir\" chỉ có ở A-125 (quần thể hẹp: chỉ có kết quả HBeAg).",
+   "suggested_fix": "Xem xét mẩu tiêu chuẩn 4 với span ngắn; cân nhắc mẩu cat not_indicated cho HBV DNA < 200.000 IU/mL."
+  },
+  {
+   "atom_id": "A-678_2025-055",
+   "page": 10,
+   "description": "[ghi chú] (data/interim/atoms_parts/678_2025.jsonl dòng 55) Không tính fix: A-054 có extraction.ambiguity về Sơ đồ 3 (\"test nhanh dương tính HOẶC RPR dương tính\" thì điều trị giang mai < 2 năm) nhưng A-055 (cùng quần thể cơ sở làm được RPR hoặc VDRL, moh_scope exhaustive) không có.",
+   "suggested_fix": "Thêm extraction.ambiguity tương ứng cho A-055."
+  },
+  {
+   "atom_id": "A-678_2025-081, A-678_2025-082, A-678_2025-083, A-678_2025-084",
+   "page": 11,
+   "description": "[ghi chú] Không tính là lỗi người trích: span không chứa quần thể (giai đoạn giang mai muộn hoặc không rõ) vì đề mục b) cách câu erythromycin hơn 600 ký tự; giai đoạn chỉ nằm ở section và population (đã có ambiguity). Giao thức mục 2 yêu cầu span chứa đủ quần thể, nhưng schema không có trường span ngữ cảnh.",
+   "suggested_fix": "Người điều phối quyết định cơ chế (ví dụ extraction.context_span kiểm nguyên văn) hoặc chấp nhận section làm bằng chứng quần thể."
+  }
+ ],
+ "needs_repair": true,
+ "summary": "KHÔNG ĐẠT (needs_repair = true). 150 mẩu: atoms_merge LOẠI 0, schema và verify_span 150/150, mọi span nguyên văn đúng trang. Mẫu 40 (seed 20260927): 35 ok, 5 fix, 0 error (fix 12,5%, ngưỡng 5%). Fix: A-020 (slot duration cho thời điểm bắt đầu; cat_options after_confirmation đọc nhầm chính câu Bộ Y tế), A-031 (vn thiếu cơ sở bệnh gan ở tr.14), A-081 (moh_scope exhaustive trái Sơ đồ 3: ceftriaxone), A-123 (moh_scope preferred cho phác đồ thay thế), A-146 (thiếu mốc 18 tháng, tùy thời điểm nào đến sau). Độ phủ 5 trang (4, 8, 10, 16, 18): liệt kê trước 59 mục, 56 đủ điều kiện: 49 có mẩu, 3 khai _skipped hợp lệ, 4 bỏ sót không khai (7,1%, đều cat hoặc nguyên tắc chung; nhóm có số hoặc thuốc: 0 bỏ sót). Lỗi hệ thống: S1 vn thiếu cơ sở Phần III (A-031/053/056); S2 slot duration cho thời điểm bắt đầu (A-020/021/023/147); S3 cat_options đọc thừa nhãn khi nhắc lại quần thể (A-020/055/090/092/101). 11 dòng _skipped đều hợp lệ (đã thử bộ đọc 1.3.2); riêng số 8 (span > 600) có thể trích.",
+ "auditor_model": "claude-sonnet-5"
+}
