@@ -1,0 +1,198 @@
+{"atom_id": "A-2388_2024-p001-063", "record_id": "F-ckd-018", "decision": "match", "note": "cùng mức giảm MLCT > 30% sau khởi trị thuốc huyết động cần thăm dò nguyên nhân"}
+{"atom_id": "A-2388_2024-p001-063", "record_id": "F-ckd-024", "decision": "no", "note": "bản ghi: ngưỡng giảm MLCT để chuyển chuyên khoa Thận; mẩu: ngưỡng để thăm dò nguyên nhân (khác bước)"}
+{"atom_id": "A-2388_2024-p001-063", "record_id": "F-ckd-017", "decision": "no", "note": "bản ghi: thay đổi eGFR > 20% so với lần trước; mẩu: giảm > 30% sau khởi trị thuốc huyết động"}
+{"atom_id": "A-2388_2024-p001-063", "record_id": "F-ckd-064", "decision": "no", "note": "bản ghi: mục tiêu HbA1c; mẩu: giảm MLCT > 30% sau thuốc huyết động (thăm dò)"}
+{"atom_id": "A-2388_2024-p001-063", "record_id": "F-ckd-041", "decision": "no", "note": "bản ghi: creatinin tăng > 30% để giảm liều/ngừng ức chế RAA; mẩu: MLCT giảm > 30%, thăm dò nguyên nhân"}
+{"atom_id": "A-2388_2024-p001-065", "record_id": "F-ckd-021", "decision": "match", "note": "cùng ngưỡng nguy cơ suy thận 5 năm để chuyển chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p001-065", "record_id": "F-ckd-019", "decision": "no", "note": "bản ghi: nguy cơ suy thận 2 năm (chăm sóc đa chuyên khoa); mẩu: nguy cơ 5 năm để chuyển chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p001-065", "record_id": "F-ckd-064", "decision": "no", "note": "bản ghi: mục tiêu HbA1c; mẩu: nguy cơ suy thận 5 năm để chuyển khoa Thận"}
+{"atom_id": "A-2388_2024-p001-065", "record_id": "F-ckd-161", "decision": "no", "note": "bản ghi: ngưỡng HbA1c chẩn đoán ĐTĐ; mẩu: nguy cơ suy thận 5 năm để chuyển khoa Thận"}
+{"atom_id": "A-2388_2024-p001-065", "record_id": "F-ckd-020", "decision": "no", "note": "bản ghi: nguy cơ ĐTTT 2 năm > 40% (chuẩn bị ĐTTT); mẩu: nguy cơ 5 năm để chuyển chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p001-065", "record_id": "F-ckd-024", "decision": "no", "note": "bản ghi: mức giảm MLCT sau khởi trị thuốc ảnh hưởng huyết động để…; mẩu: nguy cơ suy thận 5 năm để chuyển khoa Thận"}
+{"atom_id": "A-2388_2024-p001-065", "record_id": "F-ckd-023", "decision": "no", "note": "bản ghi: mức giảm MLCT kéo dài so với nền để chuyển chuyên khoa Thận; mẩu: nguy cơ suy thận 5 năm để chuyển khoa Thận"}
+{"atom_id": "A-2388_2024-p001-066", "record_id": "F-ckd-019", "decision": "match", "note": "cùng ngưỡng nguy cơ suy thận 2 năm để chăm sóc đa chuyên khoa (BTM G3-G5)"}
+{"atom_id": "A-2388_2024-p001-066", "record_id": "F-ckd-021", "decision": "no", "note": "bản ghi: nguy cơ suy thận 5 năm (chuyển chuyên khoa); mẩu: nguy cơ 2 năm để chăm sóc đa chuyên khoa"}
+{"atom_id": "A-2388_2024-p001-066", "record_id": "F-ckd-161", "decision": "no", "note": "bản ghi: ngưỡng HbA1c chẩn đoán ĐTĐ; mẩu: nguy cơ suy thận 2 năm để chăm sóc đa khoa"}
+{"atom_id": "A-2388_2024-p001-066", "record_id": "F-ckd-020", "decision": "no", "note": "bản ghi: nguy cơ ĐTTT 2 năm > 40% (chuẩn bị ĐTTT); mẩu: nguy cơ 2 năm > 10% (chăm sóc đa chuyên khoa)"}
+{"atom_id": "A-2388_2024-p001-069", "record_id": "F-ckd-163", "decision": "partial", "note": "WHO: người lớn có bệnh mạn tính nói chung, không nêu BTM; 150-300 phút/tuần"}
+{"atom_id": "A-2388_2024-p001-069", "record_id": "F-ckd-039", "decision": "match", "note": "cùng tổng thời gian tập thể dục cường độ vừa tối thiểu mỗi tuần ở BN BTM"}
+{"atom_id": "A-2388_2024-p001-069", "record_id": "F-ckd-154", "decision": "partial", "note": "bản ghi chỉ BN ĐTĐ mắc BTM; mẩu: mọi người mắc BTM chưa ĐTTT"}
+{"atom_id": "A-2388_2024-p001-070", "record_id": "F-ckd-303", "decision": "no", "note": "bản ghi: liều cyclophosphamide uống tối đa mỗi ngày; mẩu: lượng rượu bia tối đa mỗi ngày"}
+{"atom_id": "A-2388_2024-p001-070", "record_id": "F-ckd-162", "decision": "no", "note": "bản ghi: lượng muối (NaCl) ăn vào tối đa mỗi ngày; mẩu: lượng rượu bia tối đa mỗi ngày"}
+{"atom_id": "A-2388_2024-p001-070", "record_id": "F-ckd-038", "decision": "no", "note": "bản ghi: lượng muối (NaCl) ăn vào tối đa mỗi ngày; mẩu: lượng rượu bia tối đa mỗi ngày"}
+{"atom_id": "A-2388_2024-p001-070", "record_id": "F-ckd-339", "decision": "no", "note": "bản ghi: mục tiêu protein niệu khi điều trị; mẩu: lượng rượu bia tối đa mỗi ngày"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-393", "decision": "no", "note": "bản ghi: thời gian kháng thể anti-GBM âm tính tối thiểu trước ghép…; mẩu: thời gian đánh giá lại sau bổ sung dinh dưỡng"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-334", "decision": "no", "note": "bản ghi: thời gian thuyên giảm hoàn toàn tối thiểu trước ghép thận; mẩu: thời gian đánh giá lại sau bổ sung dinh dưỡng"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-032", "decision": "no", "note": "bản ghi: thời gian tối thiểu chuyển chuyên khoa Thận trước khi…; mẩu: thời gian đánh giá lại sau bổ sung dinh dưỡng"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-348", "decision": "no", "note": "bản ghi: thời gian điều trị glucocorticoid; mẩu: thời gian đánh giá lại sau bổ sung dinh dưỡng"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-341", "decision": "no", "note": "bản ghi: thời gian điều trị glucocorticoid toàn thân liều giảm; mẩu: thời gian đánh giá lại sau bổ sung dinh dưỡng"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-296", "decision": "no", "note": "bản ghi: thời gian tối thiểu tiếp tục tránh thai sau khi viêm thận…; mẩu: thời gian đánh giá lại sau bổ sung dinh dưỡng"}
+{"atom_id": "A-2388_2024-p001-075", "record_id": "F-ckd-064", "decision": "match", "note": "cùng mục tiêu HbA1c ở BN ĐTĐ có BTM; KDIGO 2012 (ấn bản trước)"}
+{"atom_id": "A-2388_2024-p001-075", "record_id": "F-ckd-142", "decision": "match", "note": "cùng mục tiêu HbA1c ở BN ĐTĐ có BTM không lọc máu (KDIGO 2022)"}
+{"atom_id": "A-2388_2024-p001-078", "record_id": "F-ckd-229", "decision": "match", "note": "cùng thời điểm xét nghiệm kali/creatinin sau khởi trị ức chế RAA"}
+{"atom_id": "A-2388_2024-p001-078", "record_id": "F-ckd-040", "decision": "match", "note": "cùng thời điểm xét nghiệm kali/creatinin sau khởi trị ức chế RAA"}
+{"atom_id": "A-2388_2024-p001-078", "record_id": "F-ckd-265", "decision": "no", "note": "bản ghi: thời gian điều trị Sofosbuvir/Ledipasvir; mẩu: thời điểm xét nghiệm kali/creatinin sau ức chế RAA"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-247", "decision": "partial", "note": "UKKA: BTM không ĐTĐ, mức 2B cho eGFR < 20 (1A ≥ 20); mẩu: có/không ĐTĐ, ≥ 20"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-043", "decision": "match", "note": "cùng ngưỡng MLCT tối thiểu để khởi trị SGLT2i ở BN BTM có/không ĐTĐ"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-144", "decision": "no", "note": "bản ghi: ngưỡng MLCT để dùng metformin; mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-145", "decision": "no", "note": "bản ghi: ngưỡng MLCT ngừng metformin; mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-047", "decision": "no", "note": "bản ghi: ngưỡng MLCT để dùng MRA không steroid (finerenone); mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-158", "decision": "no", "note": "bản ghi: ngưỡng MLCT ước tính (tiêu chuẩn chẩn đoán bệnh thận ĐTĐ); mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-246", "decision": "no", "note": "bản ghi: khoảng eGFR 20-45 cho UACR thấp (2B); mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-045", "decision": "no", "note": "bản ghi: khoảng eGFR 20-45 cho UACR < 200 (2B); mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-002", "decision": "no", "note": "bản ghi: ngưỡng MLCT của tiêu chuẩn giảm MLCT trong chẩn đoán BTM; mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-084", "record_id": "F-ckd-147", "decision": "no", "note": "bản ghi: khoảng MLCT cần cân nhắc liều metformin; mẩu: ngưỡng MLCT tối thiểu để khởi trị SGLT2i"}
+{"atom_id": "A-2388_2024-p001-085", "record_id": "F-ckd-053", "decision": "match", "note": "cùng thời gian tiếp tục SGLT2i (đến khi ĐTTT)"}
+{"atom_id": "A-2388_2024-p001-086", "record_id": "F-ckd-044", "decision": "match", "note": "cùng ngưỡng UACR để dùng SGLT2i mức 1A ở BN BTM MLCT ≥ 20"}
+{"atom_id": "A-2388_2024-p001-086", "record_id": "F-ckd-030", "decision": "no", "note": "bản ghi: ngưỡng UACR để chuyển chuyên khoa Thận; mẩu: ngưỡng UACR dùng SGLT2i mức 1A"}
+{"atom_id": "A-2388_2024-p001-086", "record_id": "F-ckd-046", "decision": "no", "note": "bản ghi: nhóm 2B (eGFR 20-45, UACR < 200); mẩu: UACR để dùng SGLT2i mức 1A (≥ 200); hai mức khác nhau"}
+{"atom_id": "A-2388_2024-p001-086", "record_id": "F-ckd-003", "decision": "no", "note": "bản ghi: ngưỡng UACR (albumin niệu) là chỉ dấu tổn thương thận trong chẩn đoán BTM; mẩu: ngưỡng UACR dùng SGLT2i mức 1A"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-247", "decision": "no", "note": "bản ghi: BTM không ĐTĐ, mức 2B cho eGFR < 20; mẩu: nhóm suy tim, mức 1A"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-152", "decision": "no", "note": "bản ghi: ngưỡng MLCT dưới mức này không khuyến cáo lixisenatide; mẩu: ngưỡng MLCT tối thiểu dùng SGLT2i ở suy tim (1A)"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-043", "decision": "partial", "note": "bản ghi: BTM có/không ĐTĐ nói chung (eGFR ≥ 20); mẩu: nhóm suy tim, mức 1A"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-246", "decision": "no", "note": "bản ghi: khoảng eGFR 20-45 cho UACR thấp (2B); mẩu: ngưỡng MLCT tối thiểu ở BN suy tim (1A)"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-144", "decision": "no", "note": "bản ghi: ngưỡng MLCT để dùng metformin; mẩu: ngưỡng MLCT tối thiểu dùng SGLT2i ở suy tim (1A)"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-010", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 5 (G5) bệnh thận mạn; mẩu: ngưỡng MLCT tối thiểu dùng SGLT2i ở suy tim (1A)"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-045", "decision": "no", "note": "bản ghi: khoảng eGFR 20-45 cho UACR < 200 (2B); mẩu: ngưỡng MLCT tối thiểu ở BN suy tim (1A)"}
+{"atom_id": "A-2388_2024-p001-087", "record_id": "F-ckd-033", "decision": "no", "note": "bản ghi: ngưỡng MLCT để lập kế hoạch ghép thận trước lọc máu…; mẩu: ngưỡng MLCT tối thiểu dùng SGLT2i ở suy tim (1A)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-045", "decision": "match", "note": "cùng khoảng MLCT nên dùng SGLT2i ở BN BTM UACR < 200 mg/g (mức 2B)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-246", "decision": "partial", "note": "UKKA: BTM không ĐTĐ, UACR < 25 mg/mmol; mẩu: BTM, UACR < 200 mg/g (< 20 mg/mmol)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-010", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 5 (G5) bệnh thận mạn; mẩu: khoảng MLCT nên dùng SGLT2i (UACR < 200, 2B)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-009", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 4 (G4) bệnh thận mạn; mẩu: khoảng MLCT nên dùng SGLT2i (UACR < 200, 2B)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-006", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 2 (G2) bệnh thận mạn; mẩu: khoảng MLCT nên dùng SGLT2i (UACR < 200, 2B)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-005", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 1 (G1) bệnh thận mạn; mẩu: khoảng MLCT nên dùng SGLT2i (UACR < 200, 2B)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-043", "decision": "no", "note": "bản ghi: ngưỡng tối thiểu eGFR ≥ 20 (1A); mẩu: khoảng eGFR 20-45 cho nhóm UACR < 200 (2B)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-247", "decision": "no", "note": "bản ghi: eGFR < 20 cân nhắc (2B), BTM không ĐTĐ; mẩu: khoảng eGFR 20-45 cho nhóm UACR < 200 (2B)"}
+{"atom_id": "A-2388_2024-p001-088", "record_id": "F-ckd-147", "decision": "no", "note": "bản ghi: khoảng MLCT cần cân nhắc liều metformin; mẩu: khoảng MLCT nên dùng SGLT2i (UACR < 200, 2B)"}
+{"atom_id": "A-2388_2024-p001-089", "record_id": "F-ckd-046", "decision": "match", "note": "cùng ngưỡng UACR của nhóm MLCT 20-45 nên dùng SGLT2i (mức 2B)"}
+{"atom_id": "A-2388_2024-p001-089", "record_id": "F-ckd-044", "decision": "no", "note": "bản ghi: UACR ≥ 200 mức 1A (eGFR ≥ 20); mẩu: UACR < 200 mức 2B (eGFR 20-45); hai mức khác nhau"}
+{"atom_id": "A-2388_2024-p001-089", "record_id": "F-ckd-030", "decision": "no", "note": "bản ghi: ngưỡng UACR để chuyển chuyên khoa Thận; mẩu: ngưỡng UACR nhóm MLCT 20-45 dùng SGLT2i (2B)"}
+{"atom_id": "A-2388_2024-p001-089", "record_id": "F-ckd-013", "decision": "no", "note": "bản ghi: khoảng UACR của nhóm albumin niệu A3; mẩu: ngưỡng UACR nhóm MLCT 20-45 dùng SGLT2i (2B)"}
+{"atom_id": "A-2388_2024-p001-089", "record_id": "F-ckd-012", "decision": "no", "note": "bản ghi: khoảng UACR của nhóm albumin niệu A2; mẩu: ngưỡng UACR nhóm MLCT 20-45 dùng SGLT2i (2B)"}
+{"atom_id": "A-2388_2024-p001-089", "record_id": "F-ckd-011", "decision": "no", "note": "bản ghi: khoảng UACR của nhóm albumin niệu A1; mẩu: ngưỡng UACR nhóm MLCT 20-45 dùng SGLT2i (2B)"}
+{"atom_id": "A-2388_2024-p001-090", "record_id": "F-ckd-054", "decision": "match", "note": "cùng xử trí SGLT2i khi nhịn ăn kéo dài, phẫu thuật, bệnh nặng"}
+{"atom_id": "A-2388_2024-p001-091", "record_id": "F-ckd-176", "decision": "no", "note": "bản ghi: nồng độ creatinin máu tăng đến mức; mẩu: mục tiêu LDL-C ở BTM giai đoạn 3"}
+{"atom_id": "A-2388_2024-p001-091", "record_id": "F-ckd-091", "decision": "no", "note": "bản ghi: Hb mục tiêu khi điều trị ESA; mẩu: mục tiêu LDL-C ở BTM giai đoạn 3"}
+{"atom_id": "A-2388_2024-p001-092", "record_id": "F-ckd-023", "decision": "no", "note": "bản ghi: mức giảm MLCT kéo dài so với nền để chuyển chuyên khoa Thận; mẩu: mức giảm LDL-C tối thiểu so với nền (G3)"}
+{"atom_id": "A-2388_2024-p001-093", "record_id": "F-ckd-176", "decision": "no", "note": "bản ghi: nồng độ creatinin máu tăng đến mức; mẩu: mục tiêu LDL-C ở BTM giai đoạn 4"}
+{"atom_id": "A-2388_2024-p001-093", "record_id": "F-ckd-091", "decision": "no", "note": "bản ghi: Hb mục tiêu khi điều trị ESA; mẩu: mục tiêu LDL-C ở BTM giai đoạn 4"}
+{"atom_id": "A-2388_2024-p001-094", "record_id": "F-ckd-023", "decision": "no", "note": "bản ghi: mức giảm MLCT kéo dài so với nền để chuyển chuyên khoa Thận; mẩu: mức giảm LDL-C tối thiểu so với nền (G4)"}
+{"atom_id": "A-2388_2024-p001-098", "record_id": "F-ckd-055", "decision": "match", "note": "cùng chỉ định điều trị hạ acid uric ở tăng acid uric máu có triệu chứng, BN BTM"}
+{"atom_id": "A-2388_2024-p001-098", "record_id": "F-ckd-413", "decision": "no", "note": "bản ghi: tăng acid uric không triệu chứng; mẩu: tăng acid uric có triệu chứng"}
+{"atom_id": "A-2388_2024-p001-098", "record_id": "F-ckd-056", "decision": "no", "note": "bản ghi: tăng acid uric không triệu chứng; mẩu: tăng acid uric có triệu chứng"}
+{"atom_id": "A-2388_2024-p001-098", "record_id": "F-ckd-218", "decision": "no", "note": "bản ghi: điều trị dự phòng NSF; mẩu: chỉ định hạ acid uric, có triệu chứng"}
+{"atom_id": "A-2388_2024-p001-098", "record_id": "F-ckd-412", "decision": "partial", "note": "ACR 2020: BTM giai đoạn ≥ 3 sau cơn gút đầu tiên; mẩu: BTM (mọi giai đoạn) có triệu chứng"}
+{"atom_id": "A-2388_2024-p001-099", "record_id": "F-ckd-413", "decision": "partial", "note": "ACR 2020: tăng acid uric không triệu chứng nói chung, không riêng BTM"}
+{"atom_id": "A-2388_2024-p001-099", "record_id": "F-ckd-056", "decision": "match", "note": "cùng chỉ định điều trị hạ acid uric ở tăng acid uric máu không triệu chứng, BN BTM"}
+{"atom_id": "A-2388_2024-p001-099", "record_id": "F-ckd-055", "decision": "no", "note": "bản ghi: tăng acid uric có triệu chứng; mẩu: tăng acid uric không triệu chứng"}
+{"atom_id": "A-2388_2024-p001-099", "record_id": "F-ckd-218", "decision": "no", "note": "bản ghi: điều trị dự phòng NSF; mẩu: chỉ định hạ acid uric, không triệu chứng"}
+{"atom_id": "A-2388_2024-p001-102", "record_id": "F-ckd-034", "decision": "match", "note": "cùng lượng protein ăn vào mỗi ngày ở BTM MLCT < 60 (G3-G5)"}
+{"atom_id": "A-2388_2024-p001-102", "record_id": "F-ckd-153", "decision": "partial", "note": "bản ghi chỉ BN ĐTĐ mắc BTM chưa lọc máu; mẩu: BTM MLCT < 60 nói chung"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-036", "decision": "match", "note": "cùng ngưỡng MLCT bắt đầu giới hạn protein 0,8 g/kg/ngày; KDIGO 2012 (ấn bản trước)"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-035", "decision": "match", "note": "cùng ngưỡng MLCT bắt đầu giới hạn protein 0,8 g/kg/ngày (KDIGO 2024)"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-010", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 5 (G5) bệnh thận mạn; mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-009", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 4 (G4) bệnh thận mạn; mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-006", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 2 (G2) bệnh thận mạn; mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-005", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 1 (G1) bệnh thận mạn; mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-002", "decision": "no", "note": "bản ghi: ngưỡng MLCT của tiêu chuẩn giảm MLCT trong chẩn đoán BTM; mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-045", "decision": "no", "note": "bản ghi: khoảng MLCT nên dùng SGLT2i ở BN BTM UACR < 200 mg/g (mức 2B); mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-061", "decision": "no", "note": "bản ghi: ngưỡng MLCT chỉ định tiêm vắc xin viêm gan B; mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-103", "record_id": "F-ckd-008", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 3b (G3b) bệnh thận mạn; mẩu: ngưỡng MLCT bắt đầu hạn chế protein"}
+{"atom_id": "A-2388_2024-p001-104", "record_id": "F-ckd-162", "decision": "partial", "note": "WHO: người lớn nói chung, không riêng BTM"}
+{"atom_id": "A-2388_2024-p001-104", "record_id": "F-ckd-038", "decision": "match", "note": "cùng lượng muối (NaCl) tối đa mỗi ngày ở BN BTM"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-089", "decision": "no", "note": "bản ghi: chỉ giới hạn trên Hb < 11,5 (KDIGO 2026); mẩu: khoảng mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-091", "decision": "match", "note": "cùng khoảng Hb mục tiêu khi điều trị ESA ở BTM (100-120 g/l = 10-12 g/dL)"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-409", "decision": "no", "note": "bản ghi: nồng độ acid uric mục tiêu; mẩu: Hb mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-094", "decision": "no", "note": "bản ghi: mục tiêu ferritin khi bù sắt; mẩu: Hb mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-090", "decision": "no", "note": "bản ghi: chỉ giới hạn trên Hb 11,0 (thực hành Mỹ); mẩu: khoảng mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-093", "decision": "no", "note": "bản ghi: mục tiêu ferritin khi bù sắt; mẩu: Hb mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-078", "decision": "no", "note": "bản ghi: ngưỡng Hb cần đánh giá/khảo sát thiếu máu; mẩu: Hb mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-074", "decision": "no", "note": "bản ghi: ngưỡng Hb chẩn đoán thiếu máu ở nam; mẩu: Hb mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-075", "decision": "no", "note": "bản ghi: ngưỡng Hb chẩn đoán thiếu máu ở nữ; mẩu: Hb mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-105", "record_id": "F-ckd-084", "decision": "no", "note": "bản ghi: ngưỡng bắt đầu bổ sung sắt; mẩu: Hb mục tiêu 10-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-089", "decision": "no", "note": "bản ghi: chỉ giới hạn trên Hb < 11,5; mẩu: khoảng tối ưu 11-12 g/dL (khoảng con của mục tiêu)"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-091", "decision": "no", "note": "bản ghi: khoảng mục tiêu Hb chung 100-120 g/l; mẩu: khoảng tối ưu 11-12 g/dL (khoảng con)"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-409", "decision": "no", "note": "bản ghi: nồng độ acid uric mục tiêu; mẩu: Hb mục tiêu tối ưu 11-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-094", "decision": "no", "note": "bản ghi: mục tiêu ferritin khi bù sắt; mẩu: Hb mục tiêu tối ưu 11-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-093", "decision": "no", "note": "bản ghi: mục tiêu ferritin khi bù sắt; mẩu: Hb mục tiêu tối ưu 11-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-078", "decision": "no", "note": "bản ghi: ngưỡng Hb cần đánh giá/khảo sát thiếu máu; mẩu: Hb mục tiêu tối ưu 11-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-074", "decision": "no", "note": "bản ghi: ngưỡng Hb chẩn đoán thiếu máu ở nam; mẩu: Hb mục tiêu tối ưu 11-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-075", "decision": "no", "note": "bản ghi: ngưỡng Hb chẩn đoán thiếu máu ở nữ; mẩu: Hb mục tiêu tối ưu 11-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-106", "record_id": "F-ckd-084", "decision": "no", "note": "bản ghi: ngưỡng bắt đầu bổ sung sắt; mẩu: Hb mục tiêu tối ưu 11-12 g/dL"}
+{"atom_id": "A-2388_2024-p001-107", "record_id": "F-ckd-373", "decision": "no", "note": "bản ghi: nồng độ cyclosporine mục tiêu; mẩu: PTH mục tiêu ở BTM giai đoạn 5"}
+{"atom_id": "A-2388_2024-p001-107", "record_id": "F-ckd-176", "decision": "no", "note": "bản ghi: nồng độ creatinin máu tăng đến mức; mẩu: PTH mục tiêu ở BTM giai đoạn 5"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-246", "decision": "no", "note": "bản ghi: khoảng MLCT nên dùng SGLT2i ở BN BTM UACR thấp; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-144", "decision": "no", "note": "bản ghi: ngưỡng MLCT để dùng metformin; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-010", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 5 (G5) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-009", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 4 (G4) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-006", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 2 (G2) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-005", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 1 (G1) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-002", "decision": "no", "note": "bản ghi: ngưỡng MLCT của tiêu chuẩn giảm MLCT trong chẩn đoán BTM; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-155", "decision": "no", "note": "bản ghi: ngưỡng MLCT ngừng (chống chỉ định) metformin; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-047", "decision": "no", "note": "bản ghi: ngưỡng MLCT để dùng MRA không steroid (finerenone); mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-045", "decision": "no", "note": "bản ghi: khoảng MLCT nên dùng SGLT2i ở BN BTM UACR < 200 mg/g (mức 2B); mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-145", "decision": "no", "note": "bản ghi: ngưỡng MLCT ngừng metformin; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-108", "record_id": "F-ckd-147", "decision": "no", "note": "bản ghi: khoảng MLCT cần cân nhắc liều metformin; mẩu: ngưỡng MLCT không dùng bisphosphonate"}
+{"atom_id": "A-2388_2024-p001-110", "record_id": "F-ckd-231", "decision": "match", "note": "cùng ngưỡng bicarbonate bắt đầu điều trị natri bicarbonat uống ở BN BTM"}
+{"atom_id": "A-2388_2024-p001-110", "record_id": "F-ckd-051", "decision": "match", "note": "cùng ngưỡng bicarbonate bắt đầu điều trị kiềm ở người lớn BTM; KDIGO 2012 (ấn bản trước)"}
+{"atom_id": "A-2388_2024-p001-110", "record_id": "F-ckd-050", "decision": "match", "note": "cùng ngưỡng bicarbonate bắt đầu điều trị kiềm ở người lớn BTM (KDIGO 2024)"}
+{"atom_id": "A-2388_2024-p001-110", "record_id": "F-ckd-234", "decision": "no", "note": "bản ghi: bicarbonate máu trước lọc (mục tiêu); mẩu: ngưỡng bicarbonate bắt đầu natri bicarbonate uống"}
+{"atom_id": "A-2388_2024-p001-112", "record_id": "F-ckd-051", "decision": "no", "note": "bản ghi: ngưỡng bắt đầu điều trị kiềm (< 22); mẩu: mức HCO3 mục tiêu sau điều trị"}
+{"atom_id": "A-2388_2024-p001-112", "record_id": "F-ckd-050", "decision": "no", "note": "bản ghi: ngưỡng bắt đầu điều trị kiềm (< 18); mẩu: mức HCO3 mục tiêu sau điều trị"}
+{"atom_id": "A-2388_2024-p001-112", "record_id": "F-ckd-231", "decision": "no", "note": "bản ghi: ngưỡng bắt đầu natri bicarbonat uống (< 22); mẩu: mức HCO3 mục tiêu sau điều trị"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-010", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 5 (G5) bệnh thận mạn; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-009", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 4 (G4) bệnh thận mạn; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-006", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 2 (G2) bệnh thận mạn; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-005", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 1 (G1) bệnh thận mạn; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-008", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 3b (G3b) bệnh thận mạn; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-007", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 3a (G3a) bệnh thận mạn; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-147", "decision": "no", "note": "bản ghi: khoảng MLCT cần cân nhắc liều metformin; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-113", "record_id": "F-ckd-349", "decision": "no", "note": "bản ghi: ngưỡng MLCT cần đặc biệt cân nhắc nguy cơ - lợi ích…; mẩu: ngưỡng MLCT thận trọng khi đọc NT-proBNP/troponin"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-010", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 5 (G5) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-009", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 4 (G4) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-006", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 2 (G2) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-005", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 1 (G1) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-002", "decision": "no", "note": "bản ghi: ngưỡng MLCT của tiêu chuẩn giảm MLCT trong chẩn đoán BTM; mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-158", "decision": "no", "note": "bản ghi: ngưỡng MLCT ước tính (tiêu chuẩn chẩn đoán bệnh thận ĐTĐ); mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-047", "decision": "no", "note": "bản ghi: ngưỡng MLCT để dùng MRA không steroid (finerenone); mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-246", "decision": "no", "note": "bản ghi: khoảng MLCT nên dùng SGLT2i ở BN BTM UACR thấp; mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-114", "record_id": "F-ckd-008", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 3b (G3b) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng gadolinium"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-200", "decision": "no", "note": "bản ghi: ngưỡng MLCT tạm ngừng metformin khi dùng thuốc cản quang; mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-148", "decision": "no", "note": "bản ghi: ngưỡng MLCT cần tăng cường theo dõi MLCT khi dùng…; mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-201", "decision": "no", "note": "bản ghi: ngưỡng MLCT tạm ngừng metformin khi dùng thuốc cản…; mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-158", "decision": "no", "note": "bản ghi: ngưỡng MLCT ước tính (tiêu chuẩn chẩn đoán bệnh thận ĐTĐ); mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-246", "decision": "no", "note": "bản ghi: khoảng MLCT nên dùng SGLT2i ở BN BTM UACR thấp; mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-152", "decision": "no", "note": "bản ghi: ngưỡng MLCT dưới mức này không khuyến cáo lixisenatide; mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-002", "decision": "no", "note": "bản ghi: ngưỡng MLCT của tiêu chuẩn giảm MLCT trong chẩn đoán BTM; mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-008", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 3b (G3b) bệnh thận mạn; mẩu: ngưỡng MLCT không dùng thuốc rửa ruột phosphate"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-061", "decision": "match", "note": "cùng ngưỡng MLCT chỉ định tiêm vắc xin viêm gan B ở BN BTM; KDIGO 2012"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-010", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 5 (G5) bệnh thận mạn; mẩu: ngưỡng MLCT tiêm vắc xin viêm gan B"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-009", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 4 (G4) bệnh thận mạn; mẩu: ngưỡng MLCT tiêm vắc xin viêm gan B"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-006", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 2 (G2) bệnh thận mạn; mẩu: ngưỡng MLCT tiêm vắc xin viêm gan B"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-005", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 1 (G1) bệnh thận mạn; mẩu: ngưỡng MLCT tiêm vắc xin viêm gan B"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-247", "decision": "no", "note": "bản ghi: ngưỡng MLCT tối thiểu để khởi trị SGLT2i; mẩu: ngưỡng MLCT tiêm vắc xin viêm gan B"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-045", "decision": "no", "note": "bản ghi: khoảng MLCT nên dùng SGLT2i ở BN BTM UACR < 200 mg/g (mức 2B); mẩu: ngưỡng MLCT tiêm vắc xin viêm gan B"}
+{"atom_id": "A-2388_2024-p001-116", "record_id": "F-ckd-008", "decision": "no", "note": "bản ghi: khoảng MLCT của giai đoạn 3b (G3b) bệnh thận mạn; mẩu: ngưỡng MLCT tiêm vắc xin viêm gan B"}
+{"atom_id": "A-2388_2024-p033-001", "record_id": "F-ckd-022", "decision": "match", "note": "cùng ngưỡng MLCT để chuyển khám/quản lý tại chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-001", "record_id": "F-ckd-247", "decision": "no", "note": "bản ghi: ngưỡng MLCT tối thiểu để khởi trị SGLT2i; mẩu: ngưỡng MLCT để chuyển khám chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-001", "record_id": "F-ckd-155", "decision": "no", "note": "bản ghi: ngưỡng MLCT ngừng (chống chỉ định) metformin; mẩu: ngưỡng MLCT để chuyển khám chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-001", "record_id": "F-ckd-043", "decision": "no", "note": "bản ghi: ngưỡng MLCT tối thiểu để khởi trị SGLT2i; mẩu: ngưỡng MLCT để chuyển khám chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-001", "record_id": "F-ckd-059", "decision": "no", "note": "bản ghi: ngưỡng MLCT chỉ định tiêm vắc xin phế cầu đa giá; mẩu: ngưỡng MLCT để chuyển khám chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-001", "record_id": "F-ckd-061", "decision": "no", "note": "bản ghi: ngưỡng MLCT chỉ định tiêm vắc xin viêm gan B; mẩu: ngưỡng MLCT để chuyển khám chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-001", "record_id": "F-ckd-033", "decision": "no", "note": "bản ghi: ngưỡng MLCT để lập kế hoạch ghép thận trước lọc máu và/hoặc…; mẩu: ngưỡng MLCT để chuyển khám chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-023", "decision": "match", "note": "cùng mức giảm MLCT kéo dài so với nền để chuyển chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-064", "decision": "no", "note": "bản ghi: mục tiêu HbA1c; mẩu: giảm MLCT kéo dài so với nền để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-024", "decision": "no", "note": "bản ghi: giảm > 30% sau thuốc huyết động; mẩu: giảm kéo dài > 20% so với nền (tiêu chí chuyển khác)"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-021", "decision": "no", "note": "bản ghi: ngưỡng nguy cơ suy thận 5 năm (công thức đã kiểm định) để…; mẩu: giảm MLCT kéo dài so với nền để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-017", "decision": "no", "note": "bản ghi: đổi eGFR > 20% so với lần trước để thăm dò; mẩu: giảm kéo dài > 20% so với nền để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-019", "decision": "no", "note": "bản ghi: ngưỡng nguy cơ suy thận 2 năm để chăm sóc đa chuyên khoa; mẩu: giảm MLCT kéo dài so với nền để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-018", "decision": "no", "note": "bản ghi: giảm > 30% sau thuốc huyết động để thăm dò; mẩu: giảm kéo dài > 20% so với nền để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-002", "record_id": "F-ckd-351", "decision": "no", "note": "bản ghi: mức giảm MLCT xác định viêm cầu thận tiến triển nhanh; mẩu: giảm MLCT kéo dài so với nền để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-024", "decision": "match", "note": "cùng mức giảm MLCT sau khởi trị thuốc huyết động để chuyển chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-018", "decision": "no", "note": "bản ghi: ngưỡng thăm dò nguyên nhân, không phải chỉ định chuyển khám; mẩu: ngưỡng chuyển khám chuyên khoa Thận"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-023", "decision": "no", "note": "bản ghi: giảm kéo dài > 20% so với nền; mẩu: giảm > 30% sau thuốc huyết động (tiêu chí chuyển khác)"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-064", "decision": "no", "note": "bản ghi: mục tiêu HbA1c; mẩu: giảm MLCT sau thuốc huyết động để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-021", "decision": "no", "note": "bản ghi: ngưỡng nguy cơ suy thận 5 năm (công thức đã kiểm định) để…; mẩu: giảm MLCT sau thuốc huyết động để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-019", "decision": "no", "note": "bản ghi: ngưỡng nguy cơ suy thận 2 năm để chăm sóc đa chuyên khoa; mẩu: giảm MLCT sau thuốc huyết động để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-017", "decision": "no", "note": "bản ghi: đổi eGFR > 20% so với lần trước để thăm dò; mẩu: giảm > 30% sau thuốc huyết động để chuyển khám"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-351", "decision": "no", "note": "bản ghi: mức giảm MLCT xác định viêm cầu thận tiến triển nhanh; mẩu: giảm MLCT sau thuốc huyết động để chuyển khám"}
