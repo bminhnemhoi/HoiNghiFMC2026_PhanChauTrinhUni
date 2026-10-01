@@ -195,3 +195,16 @@ ghi (ckd, tb cập nhật; acute, hiv thu thập có mục tiêu); còn kiểm �
 hepatitis, copd, diabetes_obesity, hypertension, cardio_stroke. Ứng viên toàn kho 33.229 cặp; hàng đợi
 `$PY scripts/workflows/review_queue.py` (r2/r3/r5 cặp; r4 + nf bản cũ). Đề xuất cặp bỏ sót: `data/interim/match_suggest/`
 (vào vòng sau). DR2: gắn thử 6,7% xung đột trên 612 mẩu đã xét.
+
+**Cập nhật 06:50 2/10 — bộ chấm 1.3.3 (D39) và sửa theo kiểm toán.** Bộ chấm 1.3.3: tháng/năm ↔ ngày/tuần quy đổi theo
+KHOẢNG (1 tháng = 28–31 ngày; `normalize_vi.convert_range`, không tạo xung đột giả), 'N tuần M ngày' = N + M/7 tuần,
+'gấp đôi'/'2-fold' = 2 times, U+F0A7 → '▪'; toàn bộ test xanh, atoms_merge toàn kho loại 0, thí điểm không đổi (vẫn chấm
+1.2.0). Sửa theo kiểm toán XONG 17/19 văn bản cần sửa (thêm 2892, 1019, 1154 — 6 mẩu tuần+ngày khôi phục, 678, 292, 3192);
+đang chạy 5642, 5481, 2147, 6101 và trích bổ sung 3192 tr.6/11 (OCR văn bản thứ 10, DECISIONS 06:43) + Bảng 3. Kiểm kho:
+hiv_pmtct KHÔNG ĐẠT → đang cập nhật (Opus); đang kiểm malaria_whitmore, hepatitis, copd, diabetes_obesity, hypertension,
+cardio_stroke. Xét cặp r2: 62/184 lô xong (hàng đợi `$PY scripts/workflows/review_queue.py`). VIỆC KẾ TIẾP khi các lô sửa
+xong: (1) `$PY -m vnsoc.match.candidates` (D39 thêm cặp đơn vị lịch; embeddings có bộ đệm) và `$PY -m vnsoc.match.superseded`;
+(2) `$PY -m vnsoc.match.review batches --tag r6 ...` (gồm match_suggest và cặp bị vô hiệu hóa); (3) kiểm mẩu đã đổi quần thể
+có quyết định cũ: `scratchpad changed_decided.py` (logic: so atoms_parts với HEAD trước khi commit lô sửa) → `review invalidate`;
+(4) xét hết hàng đợi → attach → đếm DR2 trước 15/10. Prereg: gói băm đổi do 1.3.3 — chạy lại
+`$PY scripts/prereg_snapshot.py --pdf` NGAY TRƯỚC khi người dùng nộp HG2.9 (hạn 7/10).
