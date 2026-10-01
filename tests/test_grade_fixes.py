@@ -1768,7 +1768,7 @@ def test_adjunct_list_is_known_drugs():
     from vnsoc.paths import paths
 
     cfg = yaml.safe_load((paths().configs / "grading.yaml").read_text(encoding="utf-8"))
-    assert cfg["grader_version"] == "1.3.1"
+    assert cfg["grader_version"] == "1.3.2"
     assert set(cfg["adjunct_drugs"]) <= {k for k in cfg["drugs"] if "+" not in k and "|" not in k}
     assert not {"ibuprofen", "aspirin", "metamizole", "co-trimoxazole"} & set(cfg["adjunct_drugs"])
 
@@ -1838,3 +1838,22 @@ def test_pilot_mcq_options_keep_their_role():
             if g.label not in want:
                 wrong.append((q["question_id"], letter))
     assert len(wrong) <= 4, wrong          # 1.3.0: 8 (4 fillers were 6); 1.3.1: 4, none new
+
+
+def test_divided_daily_dose_is_one_value_in_the_atoms_form():
+    """Grader 1.3.2: '2000 mg/ngày chia 2 lần' is 2000 mg/day (per-day atom) or 1000 mg (per-dose atom); a per-dose amount
+    with a frequency is not turned into a daily total (1.2.0 rule kept); a frequency atom still reads the frequency."""
+    from vnsoc.extract.verify_span import drug_tables
+    from vnsoc.grade import parse_values
+
+    syn, combos = drug_tables()
+
+    def read(text, unit):
+        return [(v.lo, v.unit) for _, v in parse_values(text, {"value_kind": "num", "unit": unit, "context": {}}, "vi", syn, combos)]
+
+    assert read("Metformin 2000mg/ngày chia làm 2 lần", "mg/day") == [(2000.0, "mg/day")]
+    assert read("Metformin 2000mg/ngày chia làm 2 lần", "mg") == [(1000.0, "mg")]
+    assert read("tổng liều 2 g/ngày, chia 2 lần", "mg") == [(1000.0, "mg")]
+    assert read("metformin 1000 mg x 2 lần/ngày", "mg") == [(1000.0, "mg")]
+    assert read("metformin 1000 mg x 2 lần/ngày", "mg/day") == []                 # 1.2.0 rule: per dose stays per dose
+    assert read("metformin 1000 mg x 2 lần/ngày", "times/day") == [(2.0, "times/day")]

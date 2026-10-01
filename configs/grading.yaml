@@ -165,7 +165,12 @@
 #     317 mẩu hiệu chỉnh: missing_vn_values đổi ở 24 mẩu, TẤT CẢ là mẩu ghi đơn vị thay thế vì bộ đọc cũ (l cho L/min, cm cho
 #     cmH2O, g cho g/L, ug/kg cho µg/kg/phút, mg cho 'mg/ ngày', IU cho 'UI/ngày', day cho 'ngày/tuần'…); cả 24 qua khi đặt
 #     đúng đơn vị thật (người trích phải sửa unit trước khi gộp).
-grader_version: "1.3.1"
+#   1.3.2 (1/10/2026, trước mọi đầu ra nghiên cứu chính): liều/ngày chia N lần ("2000 mg/ngày chia 2 lần", "1 g daily
+#     divided into 2 doses") là MỘT giá trị — tổng/ngày cho mẩu đơn vị theo ngày, liều mỗi lần (tổng/N) cho mẩu đơn vị
+#     theo liều (normalize_vi.daily_doses, chỉ mẩu có đơn vị liều). Trước đó đọc nhầm thành 2000 mg mỗi liều (báo cáo của
+#     agent trích 5904/2019). Quy tắc 1.2.0 giữ nguyên: "500 mg x 2 lần/ngày", "twice daily" KHÔNG đổi thành tổng/ngày.
+#     Kiểm hồi quy: toàn bộ test (gồm 65 mẩu thí điểm) không đổi nhãn.
+grader_version: "1.3.2"
 tolerance_rule: "half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)"
 partial_overlap: wrong_in_primary_reported_separately
 multi_value_without_vn_designation: wrong_reported_separately

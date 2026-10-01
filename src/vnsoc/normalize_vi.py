@@ -777,6 +777,39 @@ def _pow_value(m: re.Match, lang: str) -> float:
     return (parse_number(mant, lang) if mant else 1.0) * 10.0 ** int(m.group("e"))
 
 
+# Grader 1.3.2: a divided daily dose ("2000 mg/ngày chia 2 lần", "2 g/ngày, chia làm 2 lần", "1 g daily divided into 2
+# doses") is one stated value: the daily total for an atom whose unit is per day, the single dose (total / N) for a
+# per-dose atom (daily_doses, called by vnsoc.grade.parse_values for dose-unit atoms only). Before, the frequency rewrite
+# glued "2 times/day" to "mg/" and the phrase was read as 2000 mg per dose, or not at all for a per-day atom (reported by
+# the main-study extraction, 5904/2019 metformin). A per-dose amount with a frequency ("500 mg x 2 lần/ngày", "twice
+# daily") is NOT turned into a daily total: grader 1.2.0 rule kept (the per-dose value stays per dose).
+_DOSE_UNIT = r"(?:mg/kg|µg/kg|mcg/kg|ug/kg|g/kg|ml/kg|mg|µg|mcg|ug|g|gam|ml|viên|ống|iu|ui)"
+_N_WORD = {"một": 1, "hai": 2, "ba": 3, "bốn": 4, "năm": 5, "sáu": 6, "one": 1, "two": 2, "three": 3, "four": 4}
+_DAY = r"(?:ngày|24\s*(?:giờ|gio|h)|day)"
+DIVIDED_RE = re.compile(
+    rf"(?P<x>{NUM_RE})\s*(?P<u>{_DOSE_UNIT})\s*(?:/\s*{_DAY}|\s+(?:mỗi|một|hàng)\s+ngày|\s+(?:per|a|each)\s+day|\s+daily)"
+    r"\s*[,;(]?\s*(?:chia(?:\s+(?:làm|thành|đều))?|divided\s+(?:into|in))\s+"
+    r"(?P<n>\d|một|hai|ba|bốn|năm|sáu|one|two|three|four)\s*(?:lần|liều|doses?|times|parts?)(?![^\W\d_])", re.I)
+DOSE_BASES = frozenset({"mg", "g", "ug", "ml", "mg/kg", "ug/kg", "g/kg", "ml/kg", "tablet", "ampoule", "IU", "IU/kg"})
+
+
+def daily_doses(t: str, per_day: bool, lang: str = "vi") -> str:
+    """Divided daily doses as one value: 'X u/ngày' when per_day, else the single dose 'X/N u'."""
+    def fmt(v: float) -> str:
+        out = f"{v:g}"
+        return out.replace(".", ",") if lang == "vi" else out
+
+    def div(m: re.Match) -> str:
+        x, u = parse_number(m.group("x"), lang), m.group("u")
+        n = m.group("n")
+        n = int(n) if n.isdigit() else _N_WORD[n.lower()]
+        if per_day:
+            return f"{fmt(x)} {u}/ngày" if lang == "vi" else f"{fmt(x)} {u}/day"
+        return f"{fmt(x / n)} {u}"
+
+    return DIVIDED_RE.sub(div, t)
+
+
 def parse_nums(text: str, lang: str = "vi", drop_concentrations: bool = False) -> list[Num]:
     """All numeric values in reading order: powers of ten ('2 x 10^3'), compound ages ('3 tuổi 4 tháng', and ranges
     with such an end), halves ('3 tuổi rưỡi'), fractions of a dose form ('1/5-1/3 ống'), ranges, then singles.

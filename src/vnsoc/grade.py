@@ -154,6 +154,9 @@ def parse_values(text: str, atom: dict, lang: str, synonyms=None, combos=None, r
     kind = atom["value_kind"]
     if kind == "num":
         unit, ctx = atom.get("unit"), atom.get("context") or {}
+        base = (unit or "").removesuffix("/day")
+        if base in nv.DOSE_BASES:                    # grader 1.3.2: divided/repeated daily doses in the atom's form
+            text = nv.daily_doses(text, per_day=(unit or "").endswith("/day"), lang=lang)
         vals = []
         for n in nv.parse_nums(text, lang, drop_concentrations=True):
             if n.unit is None:
