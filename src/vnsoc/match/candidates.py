@@ -7,8 +7,12 @@ For every atom, the ForeignRecords of the same disease group (configs/foreign_gr
     dose is not the counterpart of an N-acetylcysteine dose);
   * score: word overlap between the atom's condition/intervention/population text and the record's topic (Vietnamese
     folded, stop words removed), plus a bonus for shared drugs.
-The top candidates (score >= MIN_SCORE, at most K per atom) are written for the matching agents to accept or reject;
-nothing is attached to an atom here. Matching sensitivity is measured afterwards on the pilot's recorded pairs.
+The top candidates (score >= MIN_SCORE, at most K per atom) then pass a floor (decision D34): a candidate weak on BOTH
+word overlap (score < FLOOR_SCORE) and meaning (bge-m3 cosine < FLOOR_COS, vnsoc.match.semantic) is dropped; the floor
+only removes pairs. On the pilot's recorded pairs every value reachable by the filters ranked in the top 8 (worst rank
+7), with word overlap >= 0.438 and cosine >= 0.704, so the floor keeps all of them while removing a third of the pairs.
+What remains is written for the matching agents to accept or reject; nothing is attached to an atom here. Matching
+sensitivity is measured afterwards on the pilot's recorded pairs (vnsoc.match.sensitivity).
 
   $PY -m vnsoc.match.candidates                     # -> data/interim/match_candidates.jsonl
 """
@@ -26,6 +30,7 @@ from vnsoc.paths import paths
 
 K = 8
 MIN_SCORE = 0.25
+FLOOR_SCORE, FLOOR_COS = 0.4, 0.6     # D34: drop a candidate only when weak on both measures
 STOP = set("và hoặc của cho có không là với trong theo các những một người bệnh nhân mỗi lần ngày liều khi từ đến "
            "the of and or for in with to a an per dose patients patient adults adult".split())
 
@@ -115,13 +120,19 @@ def group_of(root=None) -> dict[str, str]:
 
 
 def candidates(atoms: list[dict], records: dict[str, list[dict]], groups: dict[str, str],
-               k: int = K, min_score: float = MIN_SCORE) -> list[dict]:
+               k: int = K, min_score: float = MIN_SCORE, cos=None) -> list[dict]:
+    """Top-k compatible records per atom by word overlap; with `cos(atom, record)` the D34 floor is applied after the
+    top-k cut (so it never brings in a lower-ranked record) and each pair carries its cosine."""
     out = []
     for a in atoms:
         g = groups.get(a["guideline"])
-        pool = records.get(g, []) if g else []
-        scored = sorted(((score(a, r), r["record_id"]) for r in pool if compatible(a, r)), reverse=True)
+        pool = {r["record_id"]: r for r in (records.get(g, []) if g else [])}
+        scored = sorted(((score(a, r), rid) for rid, r in pool.items() if compatible(a, r)), reverse=True)
         top = [{"record_id": rid, "score": s} for s, rid in scored if s >= min_score][:k]
+        if cos is not None:
+            for x in top:
+                x["cos"] = round(cos(a, pool[x["record_id"]]), 4)
+            top = [x for x in top if x["score"] >= FLOOR_SCORE or x["cos"] >= FLOOR_COS]
         if top:
             out.append({"atom_id": a["atom_id"], "group": g, "candidates": top})
     return out
@@ -136,7 +147,11 @@ def main(argv=None) -> int:
     for f in sorted((P.root / "data" / "interim" / "foreign_parts").glob("*.jsonl")):
         g = f.stem.split("__", 1)[1] if f.stem.startswith("pilot__") else f.stem   # pilot__<group>: pilot import
         recs.setdefault(g, []).extend(json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip())
-    rows = candidates(atoms, recs, group_of())
+    from vnsoc.match.semantic import cosine_fn, embed_all
+
+    vec = embed_all([atom_text(a) for a in atoms] + [r.get("topic") or "" for rs in recs.values() for r in rs],
+                    P.root / "data" / "cache" / "match_embeddings.npz")
+    rows = candidates(atoms, recs, group_of(), cos=cosine_fn(vec))
     out = P.root / "data" / "interim" / "match_candidates.jsonl"
     out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     print(f"{len(atoms)} mẩu; {len(rows)} mẩu có ứng viên; {sum(len(r['candidates']) for r in rows)} cặp -> {out}")

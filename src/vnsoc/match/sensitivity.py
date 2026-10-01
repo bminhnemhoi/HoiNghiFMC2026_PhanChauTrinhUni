@@ -3,8 +3,13 @@
 Pilot atoms (data/interim/pilot_atoms.jsonl) carry foreign values recorded and audited during the pilot. Each pilot
 atom re-found in the main extraction (review/extraction_audit/pilot_refind.json, `matches`) is compared with its main
 counterpart: a pilot foreign value item counts as recovered when the main atom offers an item of the SAME system with
-gap 0 (vnsoc.grade._gap, the conflict-status definition). Two stages are measured:
-  candidates  records proposed by code for the main atom (data/interim/match_candidates.jsonl) — upper bound
+gap 0 (vnsoc.grade._gap, the conflict-status definition). Items are first split by what the stages can reach:
+  other_kind   the main atom has another value kind than the pilot atom (the same recommendation represented
+               differently by the main extraction): no record of the pilot's kind can be its counterpart
+  reachable    a record of the atom's disease group passing the hard filters (vnsoc.match.candidates.compatible)
+               carries the value — anything else is a store gap
+and two stages are measured, overall and over reachable items:
+  candidates  records proposed by code for the main atom (data/interim/match_candidates.jsonl)
   attached    foreign values attached after AI review and code checks (data/interim/atoms_matched_parts.jsonl)
 
   $PY -m vnsoc.match.sensitivity           # -> review/matching/pilot_sensitivity.json
@@ -42,20 +47,35 @@ def recovered(pilot: dict, offered: list[tuple[str, dict]], main: dict) -> tuple
     return hit, len(items)
 
 
-def measure(pilots: list[dict], mains: dict, matches: dict, offered_by_atom: dict) -> dict:
-    tot = hit = atoms = atoms_any = 0
+def measure(pilots: list[dict], mains: dict, matches: dict, offered_by_atom: dict,
+            reachable_by_atom: dict | None = None) -> dict:
+    """Recovery of the pilot's foreign items; with `reachable_by_atom` (all compatible store values of each main
+    atom) items are split into other_kind / store gap / reachable, and recall is also given over reachable items.
+    An item counts as recovered only if reachable (a recovered item is always reachable)."""
+    tot = hit = atoms = atoms_any = other_kind = reach = 0
     rows = []
     for p in pilots:
         mid = matches.get(p["atom_id"])
         if not mid or mid not in mains or not p.get("foreign"):
             continue
         h, n = recovered(p, offered_by_atom.get(mid, []), mains[mid])
+        row = {"pilot": p["atom_id"], "main": mid, "recovered": h, "items": n}
+        if p.get("value_kind") != mains[mid].get("value_kind"):
+            row["other_kind"] = f"{p.get('value_kind')} -> {mains[mid].get('value_kind')}"
+            other_kind += n
+        elif reachable_by_atom is not None:
+            row["reachable"] = recovered(p, reachable_by_atom.get(mid, []), mains[mid])[0]
+            reach += row["reachable"]
         atoms += 1
         atoms_any += h > 0
         hit, tot = hit + h, tot + n
-        rows.append({"pilot": p["atom_id"], "main": mid, "recovered": h, "items": n})
-    return {"pilot_atoms_with_foreign": atoms, "atoms_with_any_recovered": atoms_any, "items": tot,
-            "items_recovered": hit, "item_recall": (hit / tot) if tot else None, "rows": rows}
+        rows.append(row)
+    out = {"pilot_atoms_with_foreign": atoms, "atoms_with_any_recovered": atoms_any, "items": tot,
+           "items_recovered": hit, "item_recall": (hit / tot) if tot else None, "items_other_kind": other_kind}
+    if reachable_by_atom is not None:
+        out.update({"items_store_gap": tot - other_kind - reach, "items_reachable": reach,
+                    "recall_reachable": (hit / reach) if reach else None})
+    return out | {"rows": rows}
 
 
 def main(argv=None) -> int:
@@ -74,16 +94,25 @@ def main(argv=None) -> int:
                               if x["record_id"] in records for it in records[x["record_id"]]["values"]]
     att = {a["atom_id"]: [(f["system"], it) for f in a.get("foreign") or [] for it in f["values"]]
            for a in _jsonl(root / "data" / "interim" / "atoms_matched_parts.jsonl")}
-    out = {"candidates": measure(pilots, mains, ref.get("matches", {}), cand)}
+    from vnsoc.match.candidates import compatible, group_of
+
+    groups, matches = group_of(root), ref.get("matches", {})
+    pools: dict[str, list[dict]] = {}
+    for f in sorted((root / "data" / "interim" / "foreign_parts").glob("*.jsonl")):   # pilot__<group>: pilot import
+        pools.setdefault(f.stem.split("__", 1)[1] if f.stem.startswith("pilot__") else f.stem, []).extend(_jsonl(f))
+    reach = {mid: [(r["system"], it) for r in pools.get(groups.get(mains[mid]["guideline"]), []) if compatible(mains[mid], r)
+                   for it in r["values"]] for mid in set(matches.values()) & set(mains)}
+    out = {"candidates": measure(pilots, mains, matches, cand, reach)}
     if att:
-        out["attached"] = measure(pilots, mains, ref.get("matches", {}), att)
+        out["attached"] = measure(pilots, mains, matches, att, reach)
     d = root / "review" / "matching"
     d.mkdir(parents=True, exist_ok=True)
     (d / "pilot_sensitivity.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     for k, v in out.items():
-        r = v["item_recall"]
-        print(f"{k}: {v['items_recovered']}/{v['items']} giá trị nước ngoài của thí điểm tìm lại"
-              f" ({'—' if r is None else f'{r:.1%}'}); mẩu có ít nhất một: {v['atoms_with_any_recovered']}/{v['pilot_atoms_with_foreign']}")
+        r = v["recall_reachable"]
+        print(f"{k}: {v['items_recovered']}/{v['items']} giá trị nước ngoài của thí điểm tìm lại; trong số với tới được"
+              f" (cùng kiểu, có trong kho, qua bộ lọc): {v['items_recovered']}/{v['items_reachable']}"
+              f" ({'—' if r is None else f'{r:.1%}'}); khác kiểu: {v['items_other_kind']}; kho thiếu: {v['items_store_gap']}")
     return 0
 
 

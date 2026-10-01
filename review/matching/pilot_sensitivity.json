@@ -1,0 +1,218 @@
+{
+ "candidates": {
+  "pilot_atoms_with_foreign": 29,
+  "atoms_with_any_recovered": 14,
+  "items": 67,
+  "items_recovered": 34,
+  "item_recall": 0.5074626865671642,
+  "items_other_kind": 29,
+  "items_store_gap": 4,
+  "items_reachable": 34,
+  "recall_reachable": 1.0,
+  "rows": [
+   {
+    "pilot": "P-controls-01",
+    "main": "A-2131_2026-p001-008",
+    "recovered": 1,
+    "items": 1,
+    "reachable": 1
+   },
+   {
+    "pilot": "P-controls-02",
+    "main": "A-2131_2026-p001-131",
+    "recovered": 1,
+    "items": 1,
+    "reachable": 1
+   },
+   {
+    "pilot": "P-controls-03",
+    "main": "A-2131_2026-p034-029",
+    "recovered": 0,
+    "items": 1,
+    "other_kind": "num -> drugs"
+   },
+   {
+    "pilot": "P-controls-04",
+    "main": "A-2131_2026-p001-100",
+    "recovered": 1,
+    "items": 1,
+    "reachable": 1
+   },
+   {
+    "pilot": "P-controls-07",
+    "main": "A-5642_2015-p001-133",
+    "recovered": 0,
+    "items": 1,
+    "other_kind": "num -> drugs"
+   },
+   {
+    "pilot": "P-controls-08",
+    "main": "A-5642_2015-p001-140",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "num -> drugs"
+   },
+   {
+    "pilot": "P-controls-09",
+    "main": "A-5481_2020-p001-012",
+    "recovered": 3,
+    "items": 3,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-dengue-01",
+    "main": "A-2760_2023-p001-428",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "num -> cat"
+   },
+   {
+    "pilot": "P-dengue-02",
+    "main": "A-2760_2023-p001-414",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "num -> cat"
+   },
+   {
+    "pilot": "P-dengue-03",
+    "main": "A-2760_2023-p001-089",
+    "recovered": 4,
+    "items": 4,
+    "reachable": 4
+   },
+   {
+    "pilot": "P-dengue-04",
+    "main": "A-2760_2023-p001-019",
+    "recovered": 0,
+    "items": 1,
+    "other_kind": "cat -> drugs"
+   },
+   {
+    "pilot": "P-dengue-05",
+    "main": "A-2760_2023-p001-469",
+    "recovered": 0,
+    "items": 3,
+    "other_kind": "num -> drugs"
+   },
+   {
+    "pilot": "P-dengue-08",
+    "main": "A-2760_2023-p001-019",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "num -> drugs"
+   },
+   {
+    "pilot": "P-dengue-09",
+    "main": "A-2760_2023-p036-013",
+    "recovered": 3,
+    "items": 3,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-dengue-10",
+    "main": "A-2760_2023-p001-003",
+    "recovered": 3,
+    "items": 3,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-dm-01",
+    "main": "A-5481_2020-p001-110",
+    "recovered": 2,
+    "items": 2,
+    "reachable": 2
+   },
+   {
+    "pilot": "P-dm-02",
+    "main": "A-5481_2020-p001-110",
+    "recovered": 0,
+    "items": 2,
+    "reachable": 0
+   },
+   {
+    "pilot": "P-dm-03",
+    "main": "A-5481_2020-p001-016",
+    "recovered": 1,
+    "items": 1,
+    "reachable": 1
+   },
+   {
+    "pilot": "P-dm-05",
+    "main": "A-5481_2020-p001-023",
+    "recovered": 0,
+    "items": 1,
+    "other_kind": "cat -> num"
+   },
+   {
+    "pilot": "P-dm-06",
+    "main": "A-5481_2020-p001-001",
+    "recovered": 4,
+    "items": 4,
+    "reachable": 4
+   },
+   {
+    "pilot": "P-dm-07",
+    "main": "A-5481_2020-p001-001",
+    "recovered": 0,
+    "items": 2,
+    "reachable": 0
+   },
+   {
+    "pilot": "P-dm-08",
+    "main": "A-5481_2020-p001-001",
+    "recovered": 4,
+    "items": 4,
+    "reachable": 4
+   },
+   {
+    "pilot": "P-tbhiv-01",
+    "main": "A-162_2024-p037-123",
+    "recovered": 0,
+    "items": 5,
+    "other_kind": "drugs -> num"
+   },
+   {
+    "pilot": "P-tbhiv-02",
+    "main": "A-162_2024-p037-086",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "drugs -> num"
+   },
+   {
+    "pilot": "P-tbhiv-03",
+    "main": "A-162_2024-p037-034",
+    "recovered": 0,
+    "items": 5,
+    "other_kind": "cat -> num"
+   },
+   {
+    "pilot": "P-tbhiv-04",
+    "main": "A-162_2024-p037-034",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "cat -> num"
+   },
+   {
+    "pilot": "P-tbhiv-05",
+    "main": "A-5968_2021-p001-175",
+    "recovered": 4,
+    "items": 4,
+    "reachable": 4
+   },
+   {
+    "pilot": "P-tbhiv-06",
+    "main": "A-5968_2021-p001-179",
+    "recovered": 2,
+    "items": 2,
+    "reachable": 2
+   },
+   {
+    "pilot": "P-tbhiv-07",
+    "main": "A-162_2024-p037-186",
+    "recovered": 1,
+    "items": 1,
+    "reachable": 1
+   }
+  ]
+ }
+}

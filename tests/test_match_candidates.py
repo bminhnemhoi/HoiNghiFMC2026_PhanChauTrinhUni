@@ -36,3 +36,19 @@ def test_different_named_drugs_are_not_counterparts():
     assert not c.compatible(a, _rec("F-1", "Liều paracetamol mỗi lần – trẻ em", [{"lo": 10, "hi": 15, "unit": "mg/kg"}]))
     assert c.compatible(a, _rec("F-2", "Liều acetylcysteine duy trì – suy gan", [{"lo": 50, "hi": 50, "unit": "mg/kg"}]))
     assert c.compatible(a, _rec("F-3", "Liều duy trì – suy gan cấp", [{"lo": 50, "hi": 50, "unit": "mg/kg"}]))   # record names no drug
+
+
+def test_floor_drops_only_pairs_weak_on_both_measures():
+    recs = {"dengue_hfmd": [
+        _rec("F-1", "tốc độ truyền dịch tinh thể giờ đầu, sốc dengue, người lớn", [{"lo": 5, "hi": 7, "unit": "ml/kg/h"}]),
+        _rec("F-4", "bolus ban đầu, trẻ em tụt huyết áp nặng, theo dõi lâm sàng", [{"lo": 10, "hi": 10, "unit": "ml/kg/h"}]),
+        _rec("F-5", "kháng sinh dự phòng, theo dõi chức năng thận, sốc", [{"lo": 20, "hi": 20, "unit": "ml/kg/h"}])]}
+    cosines = {"F-1": 0.30, "F-4": 0.75, "F-5": 0.20}
+    plain = c.candidates([_atom()], recs, {"2760/2023": "dengue_hfmd"}, min_score=0.0)
+    floored = c.candidates([_atom()], recs, {"2760/2023": "dengue_hfmd"}, min_score=0.0,
+                           cos=lambda a, r: cosines[r["record_id"]])
+    sc = {x["record_id"]: x["score"] for x in plain[0]["candidates"]}
+    assert sc["F-1"] >= c.FLOOR_SCORE and sc["F-4"] < c.FLOOR_SCORE and sc["F-5"] < c.FLOOR_SCORE
+    kept = {x["record_id"]: x["cos"] for x in floored[0]["candidates"]}
+    assert kept == {"F-1": 0.30, "F-4": 0.75}           # strong words OR strong meaning; F-5 weak on both
+    assert {x["record_id"] for x in floored[0]["candidates"]} <= {x["record_id"] for x in plain[0]["candidates"]}
