@@ -1,0 +1,101 @@
+{"atom_id": "A-1857_2022-001", "record_id": "F-cardio_stroke-087", "decision": "match", "note": "cùng ngưỡng PSTM xếp loại suy tim PSTM giảm (HFrEF), người lớn"}
+{"atom_id": "A-1857_2022-001", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: ngưỡng PSTM xếp loại HFrEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-001", "record_id": "F-cardio_stroke-088", "decision": "no", "note": "bản ghi: khoảng PSTM xếp loại HFmrEF (41–49%); mẩu: ngưỡng PSTM xếp loại HFrEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-001", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: ngưỡng PSTM xếp loại HFrEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-001", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: EF cấy ICD (NYHA I, ≤ 30%); mẩu: ngưỡng PSTM xếp loại HFrEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-002", "record_id": "F-cardio_stroke-088", "decision": "match", "note": "cùng khoảng PSTM xếp loại suy tim PSTM giảm nhẹ (HFmrEF), người lớn"}
+{"atom_id": "A-1857_2022-002", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: khoảng PSTM xếp loại HFmrEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-002", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: khoảng PSTM xếp loại HFmrEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-002", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: khoảng PSTM xếp loại HFmrEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-003", "record_id": "F-cardio_stroke-089", "decision": "match", "note": "cùng ngưỡng PSTM xếp loại suy tim PSTM bảo tồn (HFpEF), người lớn"}
+{"atom_id": "A-1857_2022-003", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: ngưỡng PSTM xếp loại HFpEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-003", "record_id": "F-cardio_stroke-088", "decision": "no", "note": "bản ghi: khoảng PSTM xếp loại HFmrEF (41–49%); mẩu: ngưỡng PSTM xếp loại HFpEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-003", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: EF cấy ICD (NYHA I, ≤ 30%); mẩu: ngưỡng PSTM xếp loại HFpEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-003", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: ngưỡng PSTM xếp loại HFpEF (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-006", "record_id": "F-cardio_stroke-090", "decision": "match", "note": "cùng mức NYHA chọn ARNI ở suy tim mạn PSTM giảm"}
+{"atom_id": "A-1857_2022-007", "record_id": "F-cardio_stroke-090", "decision": "no", "note": "bản ghi: NYHA chọn ARNI; mẩu: NYHA chỉ định ACE-I/ARB (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-007", "record_id": "F-cardio_stroke-091", "decision": "no", "note": "bản ghi: NYHA chỉ định hydralazine+ISDN; mẩu: NYHA chỉ định ACE-I/ARB (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-009", "record_id": "F-cardio_stroke-100", "decision": "match", "note": "cùng liều digoxin uống mỗi ngày trong suy tim mạn (liều thấp ↔ liều duy trì)"}
+{"atom_id": "A-1857_2022-010", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: EF chỉ định ivabradine (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-010", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: EF chỉ định ivabradine (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-010", "record_id": "F-cardio_stroke-033", "decision": "no", "note": "bản ghi: mức hẹp động mạch cảnh để bóc nội mạc; mẩu: EF chỉ định ivabradine (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-010", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: EF cấy ICD (NYHA I, ≤ 30%); mẩu: EF chỉ định ivabradine (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-010", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: EF chỉ định ivabradine (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-010", "record_id": "F-cardio_stroke-088", "decision": "no", "note": "bản ghi: khoảng PSTM xếp loại HFmrEF (41–49%); mẩu: EF chỉ định ivabradine (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-013", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: EF chỉ định hydralazine+ISDN (không giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-013", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: EF chỉ định hydralazine+ISDN (không giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-013", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: EF chỉ định hydralazine+ISDN (không giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-013", "record_id": "F-cardio_stroke-088", "decision": "no", "note": "bản ghi: khoảng PSTM xếp loại HFmrEF (41–49%); mẩu: EF chỉ định hydralazine+ISDN (không giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-013", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: EF cấy ICD (NYHA I, ≤ 30%); mẩu: EF chỉ định hydralazine+ISDN (không giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-014", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: EF chỉ định hydralazine+ISDN (có giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-014", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: EF chỉ định hydralazine+ISDN (có giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-014", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: EF cấy ICD (NYHA I, ≤ 30%); mẩu: EF chỉ định hydralazine+ISDN (có giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-014", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: EF chỉ định hydralazine+ISDN (có giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-014", "record_id": "F-cardio_stroke-088", "decision": "no", "note": "bản ghi: khoảng PSTM xếp loại HFmrEF (41–49%); mẩu: EF chỉ định hydralazine+ISDN (có giãn thất) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-015", "record_id": "F-cardio_stroke-091", "decision": "match", "note": "cùng mức NYHA chỉ định hydralazine+ISDN: người da đen/gốc Phi, PSTM giảm, đã tối ưu thuốc nền"}
+{"atom_id": "A-1857_2022-018", "record_id": "F-cardio_stroke-097", "decision": "match", "note": "cùng liều khởi đầu enalapril trong suy tim mạn"}
+{"atom_id": "A-1857_2022-018", "record_id": "F-cardio_stroke-098", "decision": "no", "note": "bản ghi: enalapril liều duy trì; mẩu: liều khởi đầu (khác giai đoạn liều)"}
+{"atom_id": "A-1857_2022-019", "record_id": "F-cardio_stroke-098", "decision": "match", "note": "cùng liều dài hạn enalapril trong suy tim mạn (liều đích ↔ liều duy trì)"}
+{"atom_id": "A-1857_2022-019", "record_id": "F-cardio_stroke-097", "decision": "no", "note": "bản ghi: enalapril liều khởi đầu; mẩu: liều đích (khác giai đoạn liều)"}
+{"atom_id": "A-1857_2022-035", "record_id": "F-cardio_stroke-099", "decision": "partial", "note": "bản ghi: suy tim nặng, liều thường dùng, không nêu giai đoạn; mẩu: PSTM giảm nói chung, liều khởi đầu"}
+{"atom_id": "A-1857_2022-036", "record_id": "F-cardio_stroke-099", "decision": "no", "note": "bản ghi: liều thường dùng 25 mg/ngày, không nêu liều đích; mẩu: liều đích 50 mg (dễ tạo xung đột giả)"}
+{"atom_id": "A-1857_2022-047", "record_id": "F-cardio_stroke-100", "decision": "no", "note": "bản ghi: digoxin liều duy trì 125–250 µg/ngày; mẩu: liều khởi đầu 62,5 µg (khác giai đoạn liều)"}
+{"atom_id": "A-1857_2022-047", "record_id": "F-cardio_stroke-101", "decision": "no", "note": "bản ghi: digoxin TM liều nạp cấp cứu; mẩu: liều khởi đầu uống, suy tim mạn (khác đường dùng/bối cảnh)"}
+{"atom_id": "A-1857_2022-048", "record_id": "F-cardio_stroke-100", "decision": "match", "note": "cùng liều digoxin uống dài hạn trong suy tim (liều đích ↔ liều duy trì)"}
+{"atom_id": "A-1857_2022-048", "record_id": "F-cardio_stroke-101", "decision": "no", "note": "bản ghi: digoxin TM liều nạp cấp cứu; mẩu: liều đích uống, suy tim mạn (khác đường dùng/bối cảnh)"}
+{"atom_id": "A-1857_2022-051", "record_id": "F-cardio_stroke-102", "decision": "no", "note": "bản ghi: furosemid TM trong phù phổi cấp; mẩu: liều khởi đầu thường quy (uống) trong suy tim mạn"}
+{"atom_id": "A-1857_2022-067", "record_id": "F-cardio_stroke-092", "decision": "match", "note": "cùng ngưỡng EF chỉ định CRT: suy tim PSTM giảm, nhịp xoang, block nhánh trái"}
+{"atom_id": "A-1857_2022-067", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: EF chỉ định CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-067", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: EF chỉ định CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-067", "record_id": "F-cardio_stroke-088", "decision": "no", "note": "bản ghi: khoảng PSTM xếp loại HFmrEF (41–49%); mẩu: EF chỉ định CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-067", "record_id": "F-cardio_stroke-033", "decision": "no", "note": "bản ghi: mức hẹp động mạch cảnh để bóc nội mạc; mẩu: EF chỉ định CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-067", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: EF cấy ICD (NYHA I, ≤ 30%); mẩu: EF chỉ định CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-068", "record_id": "F-cardio_stroke-093", "decision": "match", "note": "cùng ngưỡng QRS chỉ định CRT: block nhánh trái, nhịp xoang"}
+{"atom_id": "A-1857_2022-069", "record_id": "F-cardio_stroke-091", "decision": "no", "note": "bản ghi: NYHA chỉ định hydralazine+ISDN; mẩu: NYHA chỉ định CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-069", "record_id": "F-cardio_stroke-090", "decision": "no", "note": "bản ghi: NYHA chọn ARNI; mẩu: NYHA chỉ định CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-070", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: NYHA I, EF ≤ 30% sau NMCT (giai đoạn B); mẩu: NYHA II–III, EF ≤ 35% (khác phân tầng NYHA)"}
+{"atom_id": "A-1857_2022-070", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: EF cấy ICD tiên phát (NYHA II–III) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-070", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: EF cấy ICD tiên phát (NYHA II–III) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-070", "record_id": "F-cardio_stroke-039", "decision": "no", "note": "bản ghi: SpO2 để bổ sung oxy trong đột quỵ cấp; mẩu: EF cấy ICD tiên phát (NYHA II–III) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-071", "record_id": "F-cardio_stroke-095", "decision": "partial", "note": "cùng tiêu chí sống thêm > 1 năm; bản ghi: giai đoạn B, NYHA I, EF ≤ 30%; mẩu: NYHA II–III, EF ≤ 35%"}
+{"atom_id": "A-1857_2022-072", "record_id": "F-cardio_stroke-090", "decision": "no", "note": "bản ghi: NYHA chọn ARNI; mẩu: NYHA cấy ICD tiên phát (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-072", "record_id": "F-cardio_stroke-091", "decision": "no", "note": "bản ghi: NYHA chỉ định hydralazine+ISDN; mẩu: NYHA cấy ICD tiên phát (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-073", "record_id": "F-cardio_stroke-094", "decision": "partial", "note": "cùng thời gian chờ sau NMCT trước ICD; bản ghi: giai đoạn B, NYHA I, EF ≤ 30%; mẩu: NYHA II–III, EF ≤ 35%"}
+{"atom_id": "A-1857_2022-073", "record_id": "F-cardio_stroke-070", "decision": "no", "note": "bản ghi: thời gian bắt đầu hạ áp trong chảy máu não; mẩu: thời gian chờ sau NMCT trước ICD (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-073", "record_id": "F-cardio_stroke-081", "decision": "no", "note": "bản ghi: cửa sổ tiêu huyết khối (3 giờ, ESO 2008); mẩu: thời gian chờ sau NMCT trước ICD (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-073", "record_id": "F-cardio_stroke-068", "decision": "no", "note": "bản ghi: cửa sổ tiêu huyết khối (< 4,5 giờ, ESO 2023); mẩu: thời gian chờ sau NMCT trước ICD (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-073", "record_id": "F-cardio_stroke-001", "decision": "no", "note": "bản ghi: cửa sổ tiêu huyết khối (4,5 giờ, RCP 2023); mẩu: thời gian chờ sau NMCT trước ICD (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-074", "record_id": "F-cardio_stroke-095", "decision": "no", "note": "bản ghi: sống thêm tối thiểu cho ICD dự phòng tiên phát; mẩu: dự phòng thứ phát (khác chỉ định ICD)"}
+{"atom_id": "A-1857_2022-077", "record_id": "F-cardio_stroke-088", "decision": "no", "note": "bản ghi: khoảng PSTM xếp loại HFmrEF (41–49%); mẩu: tỉ lệ tạo nhịp thất để xem xét CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-077", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: tỉ lệ tạo nhịp thất để xem xét CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-077", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: tỉ lệ tạo nhịp thất để xem xét CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-077", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: tỉ lệ tạo nhịp thất để xem xét CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-077", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: EF cấy ICD (NYHA I, ≤ 30%); mẩu: tỉ lệ tạo nhịp thất để xem xét CRT (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-086", "record_id": "F-cardio_stroke-086", "decision": "no", "note": "bản ghi: HATT đích ở THA kèm bệnh tim mạch; mẩu: HATT chuyển hồi sức (suy tim cấp) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-087", "record_id": "F-cardio_stroke-039", "decision": "no", "note": "bản ghi: SpO2 < 95% để bổ sung oxy trong đột quỵ cấp; mẩu: SpO2 thở oxy trong suy tim cấp (khác bệnh)"}
+{"atom_id": "A-1857_2022-087", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: SpO2 thở oxy (suy tim cấp) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-090", "record_id": "F-cardio_stroke-102", "decision": "partial", "note": "bản ghi: phù phổi cấp (không riêng suy tim); mẩu: suy tim cấp sung huyết, chưa dùng furosemid"}
+{"atom_id": "A-1857_2022-095", "record_id": "F-cardio_stroke-086", "decision": "no", "note": "bản ghi: HATT đích ở THA kèm bệnh tim mạch; mẩu: HATT dùng dãn mạch TM (suy tim cấp) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-095", "record_id": "F-cardio_stroke-049", "decision": "no", "note": "bản ghi: HATT đích trong chảy máu não cấp; mẩu: HATT dùng dãn mạch TM (suy tim cấp) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-097", "record_id": "F-cardio_stroke-107", "decision": "partial", "note": "bản ghi: tốc độ khởi đầu trong sốc tim; mẩu: khoảng liều tăng co bóp (beta) trong suy tim cấp"}
+{"atom_id": "A-1857_2022-097", "record_id": "F-cardio_stroke-106", "decision": "no", "note": "bản ghi: ngưỡng liều tác dụng alpha (> 5); mẩu: khoảng liều tăng co bóp beta 3–5 (khác tác dụng)"}
+{"atom_id": "A-1857_2022-098", "record_id": "F-cardio_stroke-106", "decision": "match", "note": "cùng ngưỡng liều dopamine bắt đầu có tác dụng co mạch (alpha): > 5 µg/kg/phút"}
+{"atom_id": "A-1857_2022-098", "record_id": "F-cardio_stroke-107", "decision": "no", "note": "bản ghi: tốc độ khởi đầu trong sốc tim; mẩu: ngưỡng liều có tác dụng alpha (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-103", "record_id": "F-cardio_stroke-101", "decision": "partial", "note": "bản ghi: liều nạp cấp cứu truyền ≥ 2 giờ (suy tim); mẩu: liều tiêm ban đầu, suy tim cấp + rung nhĩ nhanh"}
+{"atom_id": "A-1857_2022-142", "record_id": "F-cardio_stroke-108", "decision": "match", "note": "cùng thuốc ƯC hệ RAS chọn đầu ở suy tim mạn (WHO 2008, trước thời ARNI)"}
+{"atom_id": "A-1857_2022-143", "record_id": "F-cardio_stroke-108", "decision": "no", "note": "bản ghi: thuốc ƯC hệ RAS chọn đầu (ACE-I); mẩu: thuốc ức chế SGLT2 (khác nhóm thuốc)"}
+{"atom_id": "A-1857_2022-143", "record_id": "F-cardio_stroke-067", "decision": "no", "note": "bản ghi: tenecteplase trong đột quỵ; mẩu: thuốc ức chế SGLT2 trong suy tim (khác bệnh và thuốc)"}
+{"atom_id": "A-1857_2022-149", "record_id": "F-cardio_stroke-109", "decision": "match", "note": "cùng danh mục chẹn beta dùng được trong suy tim mạn"}
+{"atom_id": "A-1857_2022-149", "record_id": "F-cardio_stroke-108", "decision": "no", "note": "bản ghi: thuốc ƯC hệ RAS chọn đầu (ACE-I); mẩu: thuốc chẹn beta (khác nhóm thuốc)"}
+{"atom_id": "A-1857_2022-158", "record_id": "F-cardio_stroke-108", "decision": "no", "note": "bản ghi: thuốc ƯC RAS chọn đầu (ACE-I); mẩu: thuốc thay thế ACE-I/ARB (khác câu hỏi, dễ xung đột giả)"}
+{"atom_id": "A-1857_2022-179", "record_id": "F-cardio_stroke-096", "decision": "no", "note": "bản ghi: NYHA I, EF ≤ 30% sau NMCT; mẩu: bệnh cơ tim giãn, NYHA II–III, EF ≤ 35% (khác quần thể)"}
+{"atom_id": "A-1857_2022-179", "record_id": "F-cardio_stroke-087", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFrEF (≤ 40%); mẩu: EF cấy ICD tiên phát (bệnh cơ tim giãn) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-179", "record_id": "F-cardio_stroke-092", "decision": "no", "note": "bản ghi: EF chỉ định CRT; mẩu: EF cấy ICD tiên phát (bệnh cơ tim giãn) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-179", "record_id": "F-cardio_stroke-089", "decision": "no", "note": "bản ghi: ngưỡng PSTM xếp loại HFpEF (≥ 50%); mẩu: EF cấy ICD tiên phát (bệnh cơ tim giãn) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-180", "record_id": "F-cardio_stroke-095", "decision": "partial", "note": "cùng tiêu chí sống thêm > 1 năm; bản ghi: giai đoạn B, NYHA I, EF ≤ 30%; mẩu: bệnh cơ tim giãn, NYHA II–III"}
+{"atom_id": "A-1857_2022-181", "record_id": "F-cardio_stroke-090", "decision": "no", "note": "bản ghi: NYHA chọn ARNI; mẩu: NYHA cấy ICD tiên phát (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-181", "record_id": "F-cardio_stroke-091", "decision": "no", "note": "bản ghi: NYHA chỉ định hydralazine+ISDN; mẩu: NYHA cấy ICD tiên phát (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-187", "record_id": "F-cardio_stroke-108", "decision": "no", "note": "bản ghi: thuốc ƯC hệ RAS chọn đầu (ACE-I); mẩu: thuốc ức chế SGLT2 (HFmrEF) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-197", "record_id": "F-cardio_stroke-108", "decision": "no", "note": "bản ghi: thuốc ƯC hệ RAS chọn đầu (ACE-I); mẩu: thuốc ức chế SGLT2 (HFpEF) (khác câu hỏi)"}
+{"atom_id": "A-1857_2022-206", "record_id": "F-cardio_stroke-067", "decision": "no", "note": "bản ghi: tenecteplase trong đột quỵ; mẩu: SGLT2 phòng nhập viện suy tim (khác bệnh và thuốc)"}
+{"atom_id": "A-1857_2022-207", "record_id": "F-cardio_stroke-067", "decision": "no", "note": "bản ghi: tenecteplase trong đột quỵ; mẩu: SGLT2 phòng nhập viện suy tim (khác bệnh và thuốc)"}

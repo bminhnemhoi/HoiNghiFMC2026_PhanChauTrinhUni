@@ -1,0 +1,200 @@
+{"atom_id": "A-3610_2015-p001-239", "record_id": "F-acute_infect_tox-139", "decision": "match", "note": "cùng túi 3 (liều cuối): thể tích glucose 5%; WHO người lớn/trẻ > 12 tuổi ↔ quy trình chung MoH"}
+{"atom_id": "A-3610_2015-p001-239", "record_id": "F-acute_infect_tox-138", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-239", "record_id": "F-acute_infect_tox-137", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-240", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-240", "record_id": "F-acute_infect_tox-136", "decision": "match", "note": "cùng túi 3 (liều cuối): thời gian truyền 16 giờ"}
+{"atom_id": "A-3610_2015-p001-240", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-240", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "bản ghi chỉ trẻ < 20 kg (liều khởi đầu/túi 1); mẩu là quy trình chung, túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-240", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-241", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "mẩu là liều mg/kg tổng cả quy trình; bản ghi chỉ một bước: túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-241", "record_id": "F-acute_infect_tox-133", "decision": "no", "note": "mẩu là liều mg/kg tổng cả quy trình; bản ghi chỉ một bước: liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-241", "record_id": "F-acute_infect_tox-131", "decision": "no", "note": "mẩu là liều mg/kg tổng cả quy trình; bản ghi chỉ một bước: liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-241", "record_id": "F-acute_infect_tox-140", "decision": "no", "note": "mẩu là liều mg/kg tổng cả quy trình; bản ghi chỉ một bước: liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-241", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-241", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp ở trẻ (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-242", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "mẩu là thời gian truyền tổng cả quy trình; bản ghi chỉ một bước: liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-242", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "mẩu là thời gian truyền tổng cả quy trình; bản ghi chỉ một bước: liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-242", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "mẩu là thời gian truyền tổng cả quy trình; bản ghi chỉ một bước: liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-242", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "mẩu là thời gian truyền tổng cả quy trình; bản ghi chỉ một bước: túi 3 (liều cuối)"}
+{"atom_id": "A-3610_2015-p001-242", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "mẩu là thời gian truyền tổng cả quy trình; bản ghi chỉ một bước: liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-243", "record_id": "F-acute_infect_tox-143", "decision": "no", "note": "than hoạt đơn liều trong ngộ độc paracetamol, khác thuốc/slot của mẩu"}
+{"atom_id": "A-3610_2015-p001-244", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-244", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-244", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-244", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-244", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-245", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-245", "record_id": "F-acute_infect_tox-133", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-245", "record_id": "F-acute_infect_tox-131", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-245", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-246", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-246", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-246", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-246", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-246", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "mẩu thuộc quy trình NAC 12 giờ; bản ghi thuộc quy trình 20–21 giờ (khác bước và khác phác đồ)"}
+{"atom_id": "A-3610_2015-p001-248", "record_id": "F-acute_infect_tox-140", "decision": "match", "note": "cùng liều khởi đầu NAC TM, trẻ < 20 kg (WHO) ↔ ≤ 20 kg (MoH)"}
+{"atom_id": "A-3610_2015-p001-248", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-248", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp ở trẻ (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-248", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-248", "record_id": "F-acute_infect_tox-133", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-248", "record_id": "F-acute_infect_tox-131", "decision": "partial", "note": "WHO MF liều túi 1 chung mọi cân nặng; MoH mục trẻ ≤ 20 kg"}
+{"atom_id": "A-3610_2015-p001-249", "record_id": "F-acute_infect_tox-142", "decision": "match", "note": "cùng thể tích glucose 5% (ml/kg) pha liều khởi đầu, trẻ < 20 kg ↔ ≤ 20 kg"}
+{"atom_id": "A-3610_2015-p001-249", "record_id": "F-acute_infect_tox-011", "decision": "no", "note": "phản vệ (dịch tinh thể), khác bệnh và khác thuốc"}
+{"atom_id": "A-3610_2015-p001-249", "record_id": "F-acute_infect_tox-010", "decision": "no", "note": "phản vệ (dịch tinh thể), khác bệnh và khác thuốc"}
+{"atom_id": "A-3610_2015-p001-250", "record_id": "F-acute_infect_tox-141", "decision": "match", "note": "cùng thời gian truyền liều khởi đầu, trẻ < 20 kg ↔ ≤ 20 kg"}
+{"atom_id": "A-3610_2015-p001-250", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-250", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-250", "record_id": "F-acute_infect_tox-130", "decision": "partial", "note": "MHRA 2012 liều đầu chung (60 phút); MoH trẻ ≤ 20 kg (15–60 phút)"}
+{"atom_id": "A-3610_2015-p001-250", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "thương hàn, khác bệnh"}
+{"atom_id": "A-3610_2015-p001-250", "record_id": "F-acute_infect_tox-132", "decision": "partial", "note": "WHO MF túi 1 chung mọi cân nặng (15 phút); MoH trẻ ≤ 20 kg (15–60 phút)"}
+{"atom_id": "A-3610_2015-p001-251", "record_id": "F-acute_infect_tox-140", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-251", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-251", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp ở trẻ (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-251", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-251", "record_id": "F-acute_infect_tox-133", "decision": "partial", "note": "WHO MF liều túi 2 chung mọi cân nặng; MoH trẻ ≤ 20 kg, liều thứ hai"}
+{"atom_id": "A-3610_2015-p001-251", "record_id": "F-acute_infect_tox-131", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-252", "record_id": "F-acute_infect_tox-142", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-252", "record_id": "F-acute_infect_tox-011", "decision": "no", "note": "phản vệ (dịch tinh thể), khác bệnh và khác thuốc"}
+{"atom_id": "A-3610_2015-p001-252", "record_id": "F-acute_infect_tox-010", "decision": "no", "note": "phản vệ (dịch tinh thể), khác bệnh và khác thuốc"}
+{"atom_id": "A-3610_2015-p001-253", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-253", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-253", "record_id": "F-acute_infect_tox-134", "decision": "partial", "note": "WHO MF túi 2 chung mọi cân nặng (4 giờ); MoH trẻ ≤ 20 kg, liều thứ hai"}
+{"atom_id": "A-3610_2015-p001-253", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-253", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-253", "record_id": "F-acute_infect_tox-128", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất, khác slot của mẩu"}
+{"atom_id": "A-3610_2015-p001-253", "record_id": "F-acute_infect_tox-127", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất, khác slot của mẩu"}
+{"atom_id": "A-3610_2015-p001-254", "record_id": "F-acute_infect_tox-140", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-254", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-254", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp ở trẻ (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-254", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "MoH chia liều 3–4 (50 mg/kg, 8 giờ mỗi liều); WHO gộp túi 3 (100 mg/kg, 16 giờ): ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-3610_2015-p001-254", "record_id": "F-acute_infect_tox-133", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-254", "record_id": "F-acute_infect_tox-131", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-255", "record_id": "F-acute_infect_tox-142", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-255", "record_id": "F-acute_infect_tox-011", "decision": "no", "note": "phản vệ (dịch tinh thể), khác bệnh và khác thuốc"}
+{"atom_id": "A-3610_2015-p001-255", "record_id": "F-acute_infect_tox-010", "decision": "no", "note": "phản vệ (dịch tinh thể), khác bệnh và khác thuốc"}
+{"atom_id": "A-3610_2015-p001-256", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-256", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "MoH chia liều 3–4 (50 mg/kg, 8 giờ mỗi liều); WHO gộp túi 3 (100 mg/kg, 16 giờ): ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-3610_2015-p001-256", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-256", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-256", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-256", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "thương hàn, khác bệnh"}
+{"atom_id": "A-3610_2015-p001-257", "record_id": "F-acute_infect_tox-140", "decision": "no", "note": "bản ghi WHO Pocket Book chỉ trẻ < 20 kg; mẩu là dải cân nặng 20–40 kg"}
+{"atom_id": "A-3610_2015-p001-257", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-257", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp ở trẻ (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-257", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-257", "record_id": "F-acute_infect_tox-133", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-257", "record_id": "F-acute_infect_tox-131", "decision": "partial", "note": "WHO MF liều túi 1 chung mọi cân nặng; MoH mục trẻ 20–40 kg"}
+{"atom_id": "A-3610_2015-p001-258", "record_id": "F-acute_infect_tox-139", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-258", "record_id": "F-acute_infect_tox-138", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-258", "record_id": "F-acute_infect_tox-137", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-259", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "bản ghi WHO Pocket Book chỉ trẻ < 20 kg; mẩu là dải cân nặng 20–40 kg"}
+{"atom_id": "A-3610_2015-p001-259", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-259", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều khởi đầu/túi 1"}
+{"atom_id": "A-3610_2015-p001-259", "record_id": "F-acute_infect_tox-130", "decision": "partial", "note": "MHRA 2012 liều đầu chung (60 phút); MoH trẻ 20–40 kg (15–60 phút)"}
+{"atom_id": "A-3610_2015-p001-259", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "thương hàn, khác bệnh"}
+{"atom_id": "A-3610_2015-p001-259", "record_id": "F-acute_infect_tox-132", "decision": "partial", "note": "WHO MF túi 1 chung mọi cân nặng (15 phút); MoH trẻ 20–40 kg (15–60 phút)"}
+{"atom_id": "A-3610_2015-p001-260", "record_id": "F-acute_infect_tox-140", "decision": "no", "note": "bản ghi WHO Pocket Book chỉ trẻ < 20 kg; mẩu là dải cân nặng 20–40 kg"}
+{"atom_id": "A-3610_2015-p001-260", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-260", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp ở trẻ (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-260", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-260", "record_id": "F-acute_infect_tox-133", "decision": "partial", "note": "WHO MF liều túi 2 chung mọi cân nặng; MoH trẻ 20–40 kg, liều thứ hai"}
+{"atom_id": "A-3610_2015-p001-260", "record_id": "F-acute_infect_tox-131", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-261", "record_id": "F-acute_infect_tox-139", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-261", "record_id": "F-acute_infect_tox-138", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-261", "record_id": "F-acute_infect_tox-137", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-262", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "bản ghi WHO Pocket Book chỉ trẻ < 20 kg; mẩu là dải cân nặng 20–40 kg"}
+{"atom_id": "A-3610_2015-p001-262", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "khác bước điều trị: bản ghi túi 3 (liều cuối); mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-262", "record_id": "F-acute_infect_tox-134", "decision": "partial", "note": "WHO MF túi 2 chung mọi cân nặng (4 giờ); MoH trẻ 20–40 kg, liều thứ hai"}
+{"atom_id": "A-3610_2015-p001-262", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-262", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ hai/túi 2"}
+{"atom_id": "A-3610_2015-p001-262", "record_id": "F-acute_infect_tox-128", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất, khác slot của mẩu"}
+{"atom_id": "A-3610_2015-p001-262", "record_id": "F-acute_infect_tox-127", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất, khác slot của mẩu"}
+{"atom_id": "A-3610_2015-p001-263", "record_id": "F-acute_infect_tox-140", "decision": "no", "note": "bản ghi WHO Pocket Book chỉ trẻ < 20 kg; mẩu là dải cân nặng 20–40 kg"}
+{"atom_id": "A-3610_2015-p001-263", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-263", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng liều uống gây ngộ độc cấp ở trẻ (một lần), không phải câu hỏi của mẩu"}
+{"atom_id": "A-3610_2015-p001-263", "record_id": "F-acute_infect_tox-135", "decision": "no", "note": "MoH chia liều 3–4 (50 mg/kg, 8 giờ mỗi liều); WHO gộp túi 3 (100 mg/kg, 16 giờ): ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-3610_2015-p001-263", "record_id": "F-acute_infect_tox-133", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-263", "record_id": "F-acute_infect_tox-131", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-264", "record_id": "F-acute_infect_tox-139", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-264", "record_id": "F-acute_infect_tox-138", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-264", "record_id": "F-acute_infect_tox-137", "decision": "no", "note": "bản ghi là thể tích cho người lớn/trẻ > 12 tuổi; mẩu là trẻ 20–40 kg (thể tích theo cân nặng)"}
+{"atom_id": "A-3610_2015-p001-265", "record_id": "F-acute_infect_tox-141", "decision": "no", "note": "bản ghi WHO Pocket Book chỉ trẻ < 20 kg; mẩu là dải cân nặng 20–40 kg"}
+{"atom_id": "A-3610_2015-p001-265", "record_id": "F-acute_infect_tox-136", "decision": "no", "note": "MoH chia liều 3–4 (50 mg/kg, 8 giờ mỗi liều); WHO gộp túi 3 (100 mg/kg, 16 giờ): ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-3610_2015-p001-265", "record_id": "F-acute_infect_tox-134", "decision": "no", "note": "khác bước điều trị: bản ghi liều thứ hai/túi 2; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-265", "record_id": "F-acute_infect_tox-132", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-265", "record_id": "F-acute_infect_tox-130", "decision": "no", "note": "khác bước điều trị: bản ghi liều khởi đầu/túi 1; mẩu liều thứ ba và thứ tư"}
+{"atom_id": "A-3610_2015-p001-265", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "thương hàn, khác bệnh"}
+{"atom_id": "A-3610_2015-p001-266", "record_id": "F-acute_infect_tox-128", "decision": "match", "note": "cùng câu hỏi: NAC hiệu quả nhất khi dùng trong 8 giờ sau uống (MHRA)"}
+{"atom_id": "A-3610_2015-p001-266", "record_id": "F-acute_infect_tox-127", "decision": "match", "note": "cùng câu hỏi: NAC hiệu quả nhất trong 8 giờ sau uống (WHO MF)"}
+{"atom_id": "A-3610_2015-p001-266", "record_id": "F-acute_infect_tox-161", "decision": "no", "note": "thời hạn chỉ định rửa dạ dày, khác slot của mẩu"}
+{"atom_id": "A-3610_2015-p001-274", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-274", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-276", "record_id": "F-acute_infect_tox-143", "decision": "no", "note": "than hoạt trong ngộ độc paracetamol, khác slot của mẩu (ngưỡng liều lặp lại)"}
+{"atom_id": "A-3610_2015-p001-278", "record_id": "F-acute_infect_tox-143", "decision": "no", "note": "than hoạt trong ngộ độc paracetamol, khác slot của mẩu (ngưỡng liều lặp lại)"}
+{"atom_id": "A-3610_2015-p001-279", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-279", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-281", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-281", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-282", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-282", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-283", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-283", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-284", "record_id": "F-acute_infect_tox-125", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-284", "record_id": "F-acute_infect_tox-126", "decision": "no", "note": "ngưỡng uống gây ngộ độc cấp (một lần); mẩu là ngưỡng khi uống lặp lại nhiều lần/nhóm nguy cơ"}
+{"atom_id": "A-3610_2015-p001-287", "record_id": "F-acute_infect_tox-129", "decision": "no", "note": "MHRA: đường điều trị tại 4 giờ sau uống một lần; mẩu: ngưỡng tiên lượng tốt khi uống lặp lại"}
+{"atom_id": "A-3610_2015-p001-290", "record_id": "F-acute_infect_tox-119", "decision": "no", "note": "lỵ trực khuẩn, khác bệnh"}
+{"atom_id": "A-3610_2015-p001-290", "record_id": "F-acute_infect_tox-128", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất; mẩu là khoảng thời gian uống rượu trước đó"}
+{"atom_id": "A-3610_2015-p001-290", "record_id": "F-acute_infect_tox-127", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất; mẩu là khoảng thời gian uống rượu trước đó"}
+{"atom_id": "A-3610_2015-p034-002", "record_id": "F-acute_infect_tox-143", "decision": "no", "note": "than hoạt trong ngộ độc paracetamol, khác slot của mẩu (ngưỡng liều lặp lại)"}
+{"atom_id": "A-3610_2015-p034-006", "record_id": "F-acute_infect_tox-202", "decision": "no", "note": "oxy 100% trong ngộ độc CO, khác độc chất và slot"}
+{"atom_id": "A-3610_2015-p034-008", "record_id": "F-acute_infect_tox-148", "decision": "no", "note": "mục tiêu mạch > 80 khi chuẩn atropin; mẩu là dấu hiệu chẩn đoán nhịp chậm < 60"}
+{"atom_id": "A-3610_2015-p034-010", "record_id": "F-acute_infect_tox-202", "decision": "no", "note": "oxy 100% trong ngộ độc CO, khác độc chất và slot"}
+{"atom_id": "A-3610_2015-p034-011", "record_id": "F-acute_infect_tox-202", "decision": "no", "note": "oxy 100% trong ngộ độc CO, khác độc chất và slot"}
+{"atom_id": "A-3610_2015-p034-012", "record_id": "F-acute_infect_tox-202", "decision": "no", "note": "oxy 100% trong ngộ độc CO, khác độc chất và slot"}
+{"atom_id": "A-3610_2015-p034-013", "record_id": "F-acute_infect_tox-144", "decision": "match", "note": "cùng liều atropin TM mỗi lần, giai đoạn tấn công, ngộ độc phospho hữu cơ người lớn"}
+{"atom_id": "A-3610_2015-p034-013", "record_id": "F-acute_infect_tox-153", "decision": "no", "note": "ngộ độc carbamat; mẩu là phospho hữu cơ (bản ghi OP: F-144)"}
+{"atom_id": "A-3610_2015-p034-013", "record_id": "F-acute_infect_tox-146", "decision": "partial", "note": "WHO 2008 (IMAI, tuyến ban đầu): khởi đầu 1,2–3 mg rồi gấp đôi mỗi 5 phút; MoH 2–5 mg mỗi lần"}
+{"atom_id": "A-3610_2015-p034-014", "record_id": "F-acute_infect_tox-145", "decision": "match", "note": "cùng khoảng cách giữa các lần tiêm atropin TM đến khi ngấm"}
+{"atom_id": "A-3610_2015-p034-014", "record_id": "F-acute_infect_tox-147", "decision": "partial", "note": "WHO 2008 (IMAI, tuyến ban đầu): phác đồ nhân đôi liều; MoH nhắc lại liều cố định"}
+{"atom_id": "A-3610_2015-p034-016", "record_id": "F-acute_infect_tox-166", "decision": "no", "note": "thuốc giải độc cyanide; mẩu là thuốc cho kích thích do quá liều atropin"}
+{"atom_id": "A-3610_2015-p034-020", "record_id": "F-acute_infect_tox-148", "decision": "partial", "note": "WHO: mục tiêu mạch > 80 kèm phổi sạch, HATT > 80; MoH: khoảng mạch 70–100 trong bảng điểm atropin"}
+{"atom_id": "A-3610_2015-p034-021", "record_id": "F-acute_infect_tox-148", "decision": "no", "note": "mục tiêu mạch > 80 khi chuẩn atropin; mẩu là ngưỡng mạch quá liều > 100 (khác câu hỏi)"}
+{"atom_id": "A-3610_2015-p034-026", "record_id": "F-acute_infect_tox-149", "decision": "partial", "note": "WHO 1–2 g/20 phút không phân độ nặng; MoH theo độ nặng (nặng: M+N+TKTƯ)"}
+{"atom_id": "A-3610_2015-p034-027", "record_id": "F-acute_infect_tox-150", "decision": "partial", "note": "WHO 500 mg/giờ duy trì không phân độ nặng; MoH theo độ nặng (nặng)"}
+{"atom_id": "A-3610_2015-p034-028", "record_id": "F-acute_infect_tox-149", "decision": "partial", "note": "WHO 1–2 g/20 phút không phân độ nặng; MoH theo độ nặng (trung bình: 2 hội chứng)"}
+{"atom_id": "A-3610_2015-p034-029", "record_id": "F-acute_infect_tox-150", "decision": "partial", "note": "WHO 500 mg/giờ duy trì không phân độ nặng; MoH theo độ nặng (trung bình)"}
+{"atom_id": "A-3610_2015-p034-030", "record_id": "F-acute_infect_tox-149", "decision": "partial", "note": "WHO 1–2 g/20 phút không phân độ nặng; MoH theo độ nặng (nhẹ: chỉ có M)"}
+{"atom_id": "A-3610_2015-p034-031", "record_id": "F-acute_infect_tox-150", "decision": "partial", "note": "WHO 500 mg/giờ duy trì không phân độ nặng; MoH theo độ nặng (nhẹ)"}
+{"atom_id": "A-3610_2015-p034-032", "record_id": "F-acute_infect_tox-150", "decision": "partial", "note": "WHO một tốc độ duy trì, không chia bậc theo atropin/pChE; MoH bậc atropin > 5 mg/giờ"}
+{"atom_id": "A-3610_2015-p034-033", "record_id": "F-acute_infect_tox-150", "decision": "partial", "note": "WHO một tốc độ duy trì, không chia bậc theo atropin/pChE; MoH bậc atropin 2–5 mg/giờ"}
+{"atom_id": "A-3610_2015-p034-034", "record_id": "F-acute_infect_tox-150", "decision": "partial", "note": "WHO một tốc độ duy trì, không chia bậc theo atropin/pChE; MoH bậc atropin 0,5–2 mg/giờ"}
+{"atom_id": "A-3610_2015-p034-035", "record_id": "F-acute_infect_tox-202", "decision": "no", "note": "oxy 100% trong ngộ độc CO, khác độc chất và slot"}
+{"atom_id": "A-3610_2015-p034-036", "record_id": "F-acute_infect_tox-150", "decision": "no", "note": "bản ghi là tốc độ duy trì; mẩu là ngưỡng atropin/24 giờ để ngừng PAM"}
+{"atom_id": "A-3610_2015-p034-038", "record_id": "F-acute_infect_tox-150", "decision": "no", "note": "bản ghi là tốc độ duy trì khuyến cáo; mẩu là tiêu chuẩn chẩn đoán quá liều PAM"}
+{"atom_id": "A-3610_2015-p034-039", "record_id": "F-acute_infect_tox-119", "decision": "no", "note": "lỵ trực khuẩn, khác bệnh"}
+{"atom_id": "A-3610_2015-p034-039", "record_id": "F-acute_infect_tox-128", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất; mẩu là thời gian tạm ngừng PAM khi quá liều"}
+{"atom_id": "A-3610_2015-p034-039", "record_id": "F-acute_infect_tox-127", "decision": "no", "note": "thời gian sau uống NAC hiệu quả nhất; mẩu là thời gian tạm ngừng PAM khi quá liều"}
+{"atom_id": "A-3610_2015-p034-041", "record_id": "F-acute_infect_tox-158", "decision": "partial", "note": "WHO MF than hoạt đơn liều, ngộ độc đường uống nói chung; MoH phospho hữu cơ, bơm rồi tháo ra"}
+{"atom_id": "A-3610_2015-p034-041", "record_id": "F-acute_infect_tox-143", "decision": "no", "note": "bản ghi nêu cho ngộ độc paracetamol; bản ghi chung ngộ độc đường uống là F-158"}
+{"atom_id": "A-3610_2015-p034-041", "record_id": "F-acute_infect_tox-162", "decision": "no", "note": "than hoạt đa liều cho barbiturat; mẩu là đơn liều phospho hữu cơ"}
+{"atom_id": "A-3610_2015-p034-042", "record_id": "F-acute_infect_tox-161", "decision": "no", "note": "thời hạn rửa dạ dày; mẩu là thời gian ngâm than hoạt 3 phút"}
+{"atom_id": "A-3610_2015-p034-046", "record_id": "F-acute_infect_tox-160", "decision": "no", "note": "mẩu là tổng liều than hoạt đa liều (2 g/kg chia 4 lần); bản ghi là liều mỗi lần cho trẻ nhỏ"}
+{"atom_id": "A-3610_2015-p034-046", "record_id": "F-acute_infect_tox-159", "decision": "no", "note": "mẩu là tổng liều than hoạt đa liều (2 g/kg chia 4 lần); bản ghi là đơn liều cho nhũ nhi"}
+{"atom_id": "A-3610_2015-p034-047", "record_id": "F-acute_infect_tox-160", "decision": "no", "note": "than hoạt mỗi liều (đơn liều) cho trẻ, khác quần thể và slot của mẩu"}
+{"atom_id": "A-3610_2015-p034-047", "record_id": "F-acute_infect_tox-159", "decision": "no", "note": "than hoạt đơn liều cho nhũ nhi, khác quần thể và slot của mẩu"}
+{"atom_id": "A-3610_2015-p034-049", "record_id": "F-acute_infect_tox-163", "decision": "no", "note": "đa liều cho barbiturat (q4 giờ); mẩu là phospho hữu cơ (q2 giờ), khác độc chất"}
+{"atom_id": "A-3610_2015-p034-049", "record_id": "F-acute_infect_tox-161", "decision": "no", "note": "thời hạn rửa dạ dày; mẩu là khoảng cách các lần than hoạt đa liều"}
+{"atom_id": "A-3610_2015-p034-050", "record_id": "F-acute_infect_tox-160", "decision": "no", "note": "than hoạt mỗi liều (đơn liều) cho trẻ, khác quần thể và slot của mẩu"}
+{"atom_id": "A-3610_2015-p034-050", "record_id": "F-acute_infect_tox-159", "decision": "no", "note": "than hoạt đơn liều cho nhũ nhi, khác quần thể và slot của mẩu"}
+{"atom_id": "A-3610_2015-p034-056", "record_id": "F-acute_infect_tox-202", "decision": "no", "note": "oxy 100% trong ngộ độc CO, khác độc chất và slot"}
+{"atom_id": "A-3610_2015-p034-057", "record_id": "F-acute_infect_tox-158", "decision": "partial", "note": "WHO MF ngộ độc đường uống nói chung; MoH nereistoxin, cấp cứu ban đầu tuyến cơ sở, BN tỉnh"}
+{"atom_id": "A-3610_2015-p034-057", "record_id": "F-acute_infect_tox-143", "decision": "no", "note": "bản ghi nêu cho ngộ độc paracetamol; bản ghi chung ngộ độc đường uống là F-158"}
+{"atom_id": "A-3610_2015-p034-057", "record_id": "F-acute_infect_tox-162", "decision": "no", "note": "than hoạt đa liều cho barbiturat; mẩu là đơn liều nereistoxin cấp cứu ban đầu"}
+{"atom_id": "A-3610_2015-p034-058", "record_id": "F-acute_infect_tox-166", "decision": "no", "note": "thuốc giải độc cyanide; mẩu là thuốc cắt cơn co giật nereistoxin"}
+{"atom_id": "A-3610_2015-p034-059", "record_id": "F-acute_infect_tox-055", "decision": "no", "note": "diazepam trong uốn ván (chỉnh dần 5 mg); mẩu là cắt cơn co giật nereistoxin 10 mg"}
+{"atom_id": "A-3610_2015-p034-061", "record_id": "F-acute_infect_tox-202", "decision": "no", "note": "oxy 100% trong ngộ độc CO, khác độc chất và slot"}
+{"atom_id": "A-3610_2015-p034-063", "record_id": "F-acute_infect_tox-162", "decision": "no", "note": "đa liều cho barbiturat (thải trừ tích cực); mẩu là nereistoxin, khác độc chất"}
+{"atom_id": "A-3610_2015-p034-063", "record_id": "F-acute_infect_tox-158", "decision": "no", "note": "mẩu là liều mỗi lần của than hoạt đa liều (nereistoxin); bản ghi là đơn liều nói chung"}
+{"atom_id": "A-3610_2015-p034-063", "record_id": "F-acute_infect_tox-143", "decision": "no", "note": "mẩu là liều mỗi lần của than hoạt đa liều; bản ghi là đơn liều trong ngộ độc paracetamol"}
+{"atom_id": "A-3610_2015-p034-065", "record_id": "F-acute_infect_tox-163", "decision": "no", "note": "đa liều cho barbiturat (q4 giờ); mẩu là nereistoxin (q2 giờ), khác độc chất"}
+{"atom_id": "A-3610_2015-p034-069", "record_id": "F-acute_infect_tox-166", "decision": "no", "note": "thuốc giải độc cyanide; mẩu là thuốc vận mạch trong sốc nereistoxin"}

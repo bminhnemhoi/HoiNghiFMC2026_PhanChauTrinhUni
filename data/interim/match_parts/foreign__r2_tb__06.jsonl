@@ -1,0 +1,198 @@
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-023", "decision": "match", "note": "cùng thời gian dùng thuốc tiêm (Am/S) trong phác đồ dài hạn lao kháng thuốc: 6–7 tháng (WHO 2026)"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh và phác đồ"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh và phác đồ"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, không phải thời gian dùng thuốc tiêm"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-022", "decision": "no", "note": "thời gian điều trị sau âm hóa nuôi cấy, khác slot"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-053", "decision": "no", "note": "tuổi dùng streptomycin, khác slot"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-024", "decision": "no", "note": "tuổi tối thiểu dùng amikacin, khác slot"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-019", "decision": "no", "note": "phác đồ 9 tháng toàn uống không có thuốc tiêm, khác phác đồ"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-025", "decision": "no", "note": "Hr-TB 6 tháng không dùng thuốc tiêm, khác phác đồ/quần thể"}
+{"atom_id": "A-162_2024-p037-191", "record_id": "F-tb-160", "decision": "no", "note": "pyridoxine 10 mg kèm isoniazid ở bệnh phổi NTM, khác thuốc đi kèm và bệnh"}
+{"atom_id": "A-162_2024-p037-191", "record_id": "F-tb-159", "decision": "no", "note": "liều isoniazid bệnh phổi NTM, khác thuốc"}
+{"atom_id": "A-162_2024-p037-192", "record_id": "F-tb-072", "decision": "no", "note": "liều pyridoxine dự phòng khi dùng INH, không phải ngưỡng liều gây bệnh thần kinh"}
+{"atom_id": "A-162_2024-p037-192", "record_id": "F-tb-116", "decision": "no", "note": "liều pyridoxine dự phòng khi dùng INH, không phải ngưỡng liều gây bệnh thần kinh"}
+{"atom_id": "A-162_2024-p037-193", "record_id": "F-tb-024", "decision": "match", "note": "cùng tuổi tối thiểu dùng amikacin/streptomycin: từ 18 tuổi (WHO 2026)"}
+{"atom_id": "A-162_2024-p037-193", "record_id": "F-tb-053", "decision": "match", "note": "cùng mốc tuổi 18 dùng streptomycin ở lao kháng thuốc (sổ tay WHO 2025, ghi > 18)"}
+{"atom_id": "A-162_2024-p037-193", "record_id": "F-tb-052", "decision": "match", "note": "cùng mốc tuổi 18 dùng amikacin ở lao kháng thuốc (sổ tay WHO 2025, ghi > 18)"}
+{"atom_id": "A-162_2024-p037-193", "record_id": "F-tb-118", "decision": "no", "note": "tuổi tối thiểu phác đồ 4 tháng 2HPMZ, khác thuốc và bệnh"}
+{"atom_id": "A-162_2024-p037-193", "record_id": "F-tb-008", "decision": "no", "note": "tuổi tối thiểu phác đồ 4 tháng 2HPMZ, khác thuốc và bệnh"}
+{"atom_id": "A-162_2024-p037-193", "record_id": "F-tb-023", "decision": "no", "note": "thời gian dùng thuốc tiêm, khác slot (không phải tuổi)"}
+{"atom_id": "A-162_2024-p037-195", "record_id": "F-tb-026", "decision": "match", "note": "cùng phác đồ điều trị Hr-TB: 6 tháng R-E-Z-Lfx (WHO 2026, B4.1)"}
+{"atom_id": "A-162_2024-p037-198", "record_id": "F-tb-205", "decision": "match", "note": "cùng liều isoniazid liều cao (Hh) khi chỉ kháng inhA (WHO 15–20 mg/kg; VN tối đa 15)"}
+{"atom_id": "A-162_2024-p037-199", "record_id": "F-tb-026", "decision": "no", "note": "phác đồ chuẩn có Lfx; mẩu hỏi phác đồ thay thế khi nghi/kháng Lfx"}
+{"atom_id": "A-162_2024-p037-200", "record_id": "F-tb-026", "decision": "no", "note": "phác đồ chuẩn có Lfx; mẩu hỏi phác đồ thay thế khi không dung nạp FQ"}
+{"atom_id": "A-162_2024-p037-201", "record_id": "F-tb-026", "decision": "no", "note": "phác đồ chuẩn có Lfx; mẩu hỏi phác đồ thay thế khi nguy cơ kéo dài QT"}
+{"atom_id": "A-162_2024-p037-202", "record_id": "F-tb-026", "decision": "no", "note": "phác đồ chuẩn có Lfx; mẩu hỏi phác đồ thay thế ở phụ nữ có thai"}
+{"atom_id": "A-162_2024-p037-203", "record_id": "F-tb-026", "decision": "no", "note": "phác đồ chuẩn có Lfx; mẩu hỏi phác đồ thay thế ở phụ nữ cho con bú"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, không phải mốc xét nghiệm lại GeneXpert"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-022", "decision": "no", "note": "thời gian điều trị sau âm hóa nuôi cấy ở lao đa kháng, khác slot"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-141", "decision": "no", "note": "lao tiềm ẩn bằng isoniazid, khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-077", "decision": "no", "note": "lao tiềm ẩn 1HP, khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-025", "decision": "match", "note": "cùng thời gian điều trị phác đồ Hr-TB: 6 tháng R-E-Z-Lfx (WHO 2026, B4.1)"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-077", "decision": "no", "note": "lao tiềm ẩn 1HP, khác bệnh"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-pilot-tbhiv-07-1", "decision": "match", "note": "cùng khuyến cáo B4.1: Hr-TB 6 tháng R-E-Z-Lfx (bản ghi thí điểm, cùng nguồn F-tb-025)"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-076", "decision": "no", "note": "lao tiềm ẩn 6L (levofloxacin), khác bệnh"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-042", "decision": "no", "note": "phác đồ BPaL cho lao kháng R và FQ, khác phác đồ và quần thể"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-017", "decision": "no", "note": "phác đồ BPaLM cho lao kháng R, khác phác đồ và quần thể"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-019", "decision": "no", "note": "phác đồ 9 tháng lao đa kháng, khác phác đồ và quần thể"}
+{"atom_id": "A-162_2024-p037-209", "record_id": "F-tb-109", "decision": "no", "note": "lao màng não nhạy thuốc (hoãn ARV ≥ 8 tuần), khác quần thể; mẩu: Hr-TB"}
+{"atom_id": "A-162_2024-p037-209", "record_id": "F-tb-027", "decision": "partial", "note": "cùng mốc ARV trong 8 tuần; WHO: lao kháng thuốc dùng thuốc hàng hai (RR/MDR), VN: Hr-TB"}
+{"atom_id": "A-162_2024-p037-209", "record_id": "F-tb-108", "decision": "no", "note": "lao nhạy thuốc, phân theo CD4; mẩu: Hr-TB, khác quần thể"}
+{"atom_id": "A-162_2024-p037-209", "record_id": "F-tb-016", "decision": "no", "note": "lao nhạy thuốc, ARV trong 2 tuần; mẩu: Hr-TB, khác quần thể"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-201", "decision": "no", "note": "thời gian dùng bedaquiline trong phác đồ, không phải mốc đã dùng trước đó"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-202", "decision": "no", "note": "thời gian dùng linezolid phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-029", "decision": "no", "note": "mốc đã dùng trước cho BPaLM/BPaL (≥ 14 tuổi); mẩu: phác đồ ngắn C1b/C2b trẻ em, khác phác đồ"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-200", "decision": "no", "note": "thời gian dùng linezolid thay Eto, khác slot"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-125", "decision": "no", "note": "tuổi tối thiểu BPaLM, khác slot"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-042", "decision": "no", "note": "khoảng thời gian điều trị BPaL, khác slot và phác đồ"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-019", "decision": "no", "note": "thời gian giai đoạn đầu phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-017", "decision": "no", "note": "thời gian điều trị BPaLM, khác slot và phác đồ"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-tb-005", "decision": "no", "note": "lao nhạy thuốc trẻ thể nhẹ, khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-210", "record_id": "F-pilot-tbhiv-07-1", "decision": "no", "note": "thời gian điều trị Hr-TB, khác slot và quần thể"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-201", "decision": "no", "note": "thời gian dùng bedaquiline (6 tháng), không phải thời gian giai đoạn đầu"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-202", "decision": "no", "note": "thời gian dùng linezolid phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-058", "decision": "no", "note": "giai đoạn tấn công phác đồ 4 tháng lao nhạy thuốc (HPMZ), khác bệnh"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc trẻ thể nhẹ, khác bệnh"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-019", "decision": "partial", "note": "cùng giai đoạn đầu phác đồ 9 tháng toàn uống (4–6 tháng); bản ghi ghi người lớn, mẩu trẻ em C1b"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-042", "decision": "no", "note": "thời gian điều trị BPaL, khác phác đồ"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-200", "decision": "no", "note": "thời gian dùng linezolid thay Eto, khác slot"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-010", "decision": "no", "note": "giai đoạn tấn công lao màng não/xương khớp nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-020", "decision": "partial", "note": "cùng giai đoạn sau phác đồ 9 tháng toàn uống (5 tháng); bản ghi ghi người lớn, mẩu trẻ em C1b"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-019", "decision": "no", "note": "giai đoạn đầu (4–6 tháng); mẩu hỏi giai đoạn sau"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc trẻ thể nhẹ, khác bệnh"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-010", "decision": "no", "note": "giai đoạn tấn công lao màng não/xương khớp nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-201", "decision": "no", "note": "thời gian dùng bedaquiline (6 tháng), không phải thời gian giai đoạn đầu"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-202", "decision": "no", "note": "thời gian dùng linezolid phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-058", "decision": "no", "note": "giai đoạn tấn công phác đồ 4 tháng lao nhạy thuốc (HPMZ), khác bệnh"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc trẻ thể nhẹ, khác bệnh"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-019", "decision": "partial", "note": "cùng giai đoạn đầu phác đồ 9 tháng toàn uống (4–6 tháng); bản ghi ghi người lớn, mẩu trẻ em C2b"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-042", "decision": "no", "note": "thời gian điều trị BPaL, khác phác đồ"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-200", "decision": "no", "note": "thời gian dùng linezolid thay Eto, khác slot"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-010", "decision": "no", "note": "giai đoạn tấn công lao màng não/xương khớp nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-020", "decision": "partial", "note": "cùng giai đoạn sau phác đồ 9 tháng toàn uống (5 tháng); bản ghi ghi người lớn, mẩu trẻ em C2b"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-019", "decision": "no", "note": "giai đoạn đầu (4–6 tháng); mẩu hỏi giai đoạn sau"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc trẻ thể nhẹ, khác bệnh"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-010", "decision": "no", "note": "giai đoạn tấn công lao màng não/xương khớp nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-215", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc, khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, không phải thời gian dùng ethambutol"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc (Eto thay E), khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-069", "decision": "no", "note": "tổng thời gian RZE khi viêm gan do thuốc lao, khác bệnh và slot"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-020", "decision": "no", "note": "thời gian giai đoạn sau phác đồ 9 tháng, không phải thời gian dùng E"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-019", "decision": "no", "note": "thời gian giai đoạn đầu phác đồ 9 tháng, không phải thời gian dùng E"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-202", "decision": "no", "note": "Lzd phác đồ dài (≥ 6 tháng); mẩu: Lzd 2 tháng thay Eto trong phác đồ ngắn C2b"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-200", "decision": "match", "note": "cùng thời gian dùng linezolid thay ethionamide trong phác đồ 9 tháng C2a/C2b: 2 tháng (WHO 2025)"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-020", "decision": "no", "note": "thời gian giai đoạn sau phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-019", "decision": "no", "note": "thời gian giai đoạn đầu phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-217", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-201", "decision": "no", "note": "thời gian dùng bedaquiline 6 tháng, không phải thời gian kéo dài thêm"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-022", "decision": "no", "note": "thời gian sau âm hóa nuôi cấy ở phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-202", "decision": "no", "note": "thời gian dùng linezolid phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-020", "decision": "no", "note": "thời gian giai đoạn sau phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, khác quần thể và slot"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-200", "decision": "no", "note": "thời gian dùng linezolid thay Eto, khác slot"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-042", "decision": "no", "note": "thời gian điều trị BPaL, khác phác đồ"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-019", "decision": "no", "note": "giai đoạn đầu 4–6 tháng, không mã hóa mức kéo dài thêm 2 tháng; dễ tạo xung đột giả"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-201", "decision": "no", "note": "thời gian dùng bedaquiline 6 tháng, không phải thời gian kéo dài thêm"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-022", "decision": "no", "note": "thời gian sau âm hóa nuôi cấy ở phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-202", "decision": "no", "note": "thời gian dùng linezolid phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-200", "decision": "no", "note": "thời gian dùng linezolid thay Eto, khác slot"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-020", "decision": "no", "note": "thời gian giai đoạn sau phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-042", "decision": "no", "note": "thời gian điều trị BPaL, khác phác đồ"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-019", "decision": "no", "note": "giai đoạn đầu 4–6 tháng, không mã hóa mức kéo dài thêm 2 tháng; dễ tạo xung đột giả"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-021", "decision": "partial", "note": "cùng tổng thời gian phác đồ dài (WHO 18–20 tháng, mọi mức độ); VN: trẻ em thể nhẹ, dưới 18 tháng"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-077", "decision": "no", "note": "lao tiềm ẩn 1HP, khác bệnh"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-202", "decision": "no", "note": "thời gian dùng linezolid, khác slot"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, khác quần thể"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-042", "decision": "no", "note": "thời gian điều trị BPaL (≥ 14 tuổi), khác phác đồ và quần thể"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-021", "decision": "partial", "note": "cùng tổng thời gian phác đồ dài (WHO 18–20 tháng, chung); VN: trẻ em lao xương khớp, ít nhất 18 tháng"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-077", "decision": "no", "note": "lao tiềm ẩn 1HP, khác bệnh"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-202", "decision": "no", "note": "thời gian dùng linezolid, khác slot"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, khác quần thể"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-010", "decision": "no", "note": "giai đoạn tấn công lao xương khớp trẻ em nhạy thuốc, khác bệnh (nhạy/kháng) và slot"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-009", "decision": "no", "note": "giai đoạn duy trì lao xương khớp trẻ em nhạy thuốc (tổng 12 tháng); mẩu: lao kháng thuốc"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-067", "decision": "no", "note": "lao xương khớp người lớn nhạy thuốc (9 tháng), khác quần thể (tuổi, kháng thuốc)"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-042", "decision": "no", "note": "thời gian điều trị BPaL (≥ 14 tuổi), khác phác đồ và quần thể"}
+{"atom_id": "A-162_2024-p037-224", "record_id": "F-tb-018", "decision": "no", "note": "phác đồ lao kháng R và FQ (tiền siêu kháng); mẩu: trẻ em kháng R nhạy FQ"}
+{"atom_id": "A-162_2024-p037-224", "record_id": "F-pilot-tbhiv-02-1", "decision": "no", "note": "phác đồ ngắn 9 tháng người lớn; mẩu: phác đồ dài trẻ em kháng R nhạy FQ"}
+{"atom_id": "A-162_2024-p037-224", "record_id": "F-pilot-tbhiv-01-1", "decision": "no", "note": "phác đồ tiền siêu kháng người lớn ≥ 14 tuổi; mẩu: trẻ em nhạy FQ"}
+{"atom_id": "A-162_2024-p037-224", "record_id": "F-tb-223", "decision": "no", "note": "phác đồ BPaL cho tiền siêu kháng; mẩu: trẻ em kháng R nhạy FQ"}
+{"atom_id": "A-162_2024-p037-224", "record_id": "F-tb-127", "decision": "no", "note": "phác đồ BPaL cho kháng R và FQ (≥ 14 tuổi); mẩu: trẻ em nhạy FQ"}
+{"atom_id": "A-162_2024-p037-224", "record_id": "F-tb-013", "decision": "no", "note": "thuốc thứ tư phác đồ 6 tháng lao màng não nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-201", "decision": "no", "note": "Bdq 6 tháng trong phác đồ 9 tháng; mẩu: trẻ dưới 5 tuổi, phác đồ cá thể dài, khác phác đồ và tuổi"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc, khác bệnh và thuốc"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, khác thuốc và quần thể"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-019", "decision": "no", "note": "thời gian giai đoạn đầu phác đồ 9 tháng người lớn, khác slot"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-202", "decision": "partial", "note": "cùng thời gian dùng linezolid phác đồ dài (WHO ≥ 6 tháng); VN: trẻ em ít lựa chọn, kéo dài tới 6–9 tháng"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, khác thuốc và quần thể"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc, khác bệnh và thuốc"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-200", "decision": "no", "note": "linezolid 2 tháng thay Eto trong phác đồ 9 tháng, khác phác đồ"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-010", "decision": "no", "note": "giai đoạn tấn công lao màng não/xương khớp nhạy thuốc, khác bệnh và thuốc"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-019", "decision": "no", "note": "thời gian giai đoạn đầu phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, không phải thời gian dùng delamanid"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc, khác bệnh và thuốc"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-022", "decision": "no", "note": "thời gian sau âm hóa nuôi cấy ở phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, khác thuốc và quần thể"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-006", "decision": "no", "note": "giai đoạn tấn công lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-019", "decision": "no", "note": "thời gian giai đoạn đầu phác đồ 9 tháng, không có delamanid"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-201", "decision": "no", "note": "Bdq 6 tháng chuẩn trong phác đồ 9 tháng; mẩu: kéo dài > 6 tháng ở trẻ kháng FQ/ít lựa chọn"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-021", "decision": "no", "note": "tổng thời gian phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-079", "decision": "no", "note": "lao tiềm ẩn 3HR, khác bệnh"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-078", "decision": "no", "note": "lao tiềm ẩn 4R, khác bệnh"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-025", "decision": "no", "note": "thời gian điều trị Hr-TB, khác thuốc và quần thể"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-022", "decision": "no", "note": "thời gian sau âm hóa nuôi cấy ở phác đồ dài, khác slot"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-019", "decision": "no", "note": "thời gian giai đoạn đầu phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-005", "decision": "no", "note": "giai đoạn duy trì lao nhạy thuốc, khác bệnh"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-012", "decision": "no", "note": "tổng thời gian 6HRZEto lao màng não nhạy thuốc, khác bệnh và thuốc"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-020", "decision": "no", "note": "thời gian giai đoạn sau phác đồ 9 tháng, khác slot"}
+{"atom_id": "A-162_2024-p037-231", "record_id": "F-tb-223", "decision": "match", "note": "cùng phác đồ cho lao kháng R và FQ: BPaL (WHO 2025, bỏ moxifloxacin)"}
+{"atom_id": "A-162_2024-p037-231", "record_id": "F-tb-018", "decision": "partial", "note": "WHO 2026 tách thể nặng: BPaL (không nặng)/BPaLC (nặng); VN: BPaL nếu đủ điều kiện, không tách"}
+{"atom_id": "A-162_2024-p037-231", "record_id": "F-tb-127", "decision": "match", "note": "cùng phác đồ BPaL 6 tháng cho lao kháng R và kháng FQ (ATS/CDC/ERS/IDSA 2025)"}
+{"atom_id": "A-162_2024-p037-231", "record_id": "F-pilot-tbhiv-01-4", "decision": "match", "note": "cùng câu hỏi phác đồ khi kháng FQ; WHO 2020: BPaL chỉ trong nghiên cứu vận hành, thường dùng phác đồ dài cá thể"}
+{"atom_id": "A-162_2024-p037-231", "record_id": "F-pilot-tbhiv-01-3", "decision": "match", "note": "cùng phác đồ BPaL 6 tháng cho kháng R và FQ (ATS/CDC/ERS/IDSA 2025, ≥ 14 tuổi)"}
+{"atom_id": "A-162_2024-p037-231", "record_id": "F-pilot-tbhiv-01-2", "decision": "match", "note": "cùng phác đồ BPaL khi kháng FQ (WHO 2022: BPaLM bỏ moxifloxacin)"}
+{"atom_id": "A-162_2024-p037-231", "record_id": "F-pilot-tbhiv-01-1", "decision": "partial", "note": "WHO 2026: BPaL hoặc BDLC cho thể phổi không nặng; VN: BPaL nếu đủ điều kiện, không tách mức nặng"}
