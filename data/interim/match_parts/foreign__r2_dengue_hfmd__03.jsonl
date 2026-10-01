@@ -47,15 +47,6 @@
 {"atom_id": "A-2760_2023-p001-108", "record_id": "F-pilot-dengue-02-2", "decision": "no", "note": "bản ghi người lớn, bước giảm 5–7 ml/kg/giờ (WHO 2012); mẩu là ngưỡng nước tiểu khi ra sốc"}
 {"atom_id": "A-2760_2023-p001-108", "record_id": "F-pilot-dengue-01-1", "decision": "no", "note": "bản ghi người lớn, tốc độ giờ đầu (WHO 2009); mẩu là ngưỡng nước tiểu khi ra sốc"}
 {"atom_id": "A-2760_2023-p001-108", "record_id": "F-pilot-dengue-01-2", "decision": "no", "note": "bản ghi người lớn, tốc độ giờ đầu (WHO 2012); mẩu là ngưỡng nước tiểu khi ra sốc"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "thời gian bolus đầu ở sốc (SEARO); mẩu là thời điểm xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "thời gian bolus đầu ở sốc (CDC); mẩu là thời điểm xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "thời gian bolus đầu ở sốc (WHO 2012); mẩu là thời điểm xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "thời gian bolus đầu ở sốc (WHO 2009); mẩu là thời điểm xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "thời gian bolus đầu ở sốc (CDC); mẩu là thời điểm xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-094", "decision": "partial", "note": "WHO: tổng thời gian truyền dịch tối đa ≤ 48 giờ (sốc còn bù); MoH: mốc xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "bản ghi người lớn, thời gian bolus đầu; mẩu trẻ em, thời điểm xét ngưng dịch"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-050", "decision": "no", "note": "bản ghi người lớn, thời gian bolus đầu; mẩu trẻ em, thời điểm xét ngưng dịch"}
-{"atom_id": "A-2760_2023-p001-109", "record_id": "F-dengue_hfmd-051", "decision": "no", "note": "bản ghi người lớn, thời gian bolus đầu; mẩu trẻ em, thời điểm xét ngưng dịch"}
 {"atom_id": "A-2760_2023-p001-110", "record_id": "F-dengue_hfmd-081", "decision": "match", "note": "cùng ngưỡng hiệu áp kẹt ở sốc SXHD trẻ em (mốc 20 mmHg; SEARO ≤ 20 là tiêu chuẩn sốc)"}
 {"atom_id": "A-2760_2023-p001-110", "record_id": "F-dengue_hfmd-080", "decision": "match", "note": "cùng ngưỡng hiệu áp kẹt ở sốc SXHD trẻ em (mốc 20 mmHg; WPRO ≤ 20)"}
 {"atom_id": "A-2760_2023-p001-110", "record_id": "F-dengue_hfmd-079", "decision": "match", "note": "cùng ngưỡng hiệu áp kẹt ở sốc SXHD trẻ em (mốc 20 mmHg; CDC < 20, MoH < 20 cùng mốc)"}

@@ -125,16 +125,6 @@
 {"atom_id": "A-1740_2026-p001-073", "record_id": "F-pilot-hbv-09-1", "decision": "match", "note": "WHO 2024: FibroScan > 12,5 kPa cho xơ gan F4"}
 {"atom_id": "A-1740_2026-p001-073", "record_id": "F-hepatitis-009", "decision": "no", "note": "FibroScan > 7 kPa cho xơ hóa ≥ F2; mẩu là xơ gan F4, bản ghi là xơ hóa đáng kể ≥ F2"}
 {"atom_id": "A-1740_2026-p001-073", "record_id": "F-pilot-hbv-05-1", "decision": "no", "note": "FibroScan > 7 kPa cho xơ hóa ≥ F2; mẩu là xơ gan F4, bản ghi là xơ hóa đáng kể ≥ F2"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-020", "decision": "partial", "note": "AASLD 2025 HBeAg+: ≥ 20.000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-018", "decision": "partial", "note": "AASLD 2018 HBeAg+: > 20.000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-017", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-016", "decision": "match", "note": "WHO 2024: HBV DNA > 2000 kèm ALT > ULN, không phân biệt HBeAg"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-022", "decision": "match", "note": "EASL 2017: HBV DNA > 2000 kèm ALT > ULN (hoặc tổn thương mô học), mọi HBeAg"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-021", "decision": "no", "note": "ngưỡng cho HBeAg âm tính; mẩu ghi quần thể HBeAg dương tính"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-1", "decision": "partial", "note": "AASLD 2025 HBeAg+: ≥ 20.000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-2", "decision": "match", "note": "WHO 2024: HBV DNA > 2000, không phân biệt HBeAg (locator ghi rõ)"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-3", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài"}
-{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-08-1", "decision": "no", "note": "ngưỡng cho HBeAg âm tính; mẩu ghi quần thể HBeAg dương tính"}
 {"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-021", "decision": "partial", "note": "AASLD 2025 HBeAg−: ≥ 2000 kèm ALT ≥ 2×ULN, MoH ALT > ULN (1–2×ULN: cân nhắc)"}
 {"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-019", "decision": "partial", "note": "AASLD 2018 HBeAg−: > 2000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"}
 {"atom_id": "A-1740_2026-p001-075", "record_id": "F-hepatitis-017", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài"}

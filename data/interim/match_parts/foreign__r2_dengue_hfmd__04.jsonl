@@ -12,13 +12,6 @@
 {"atom_id": "A-2760_2023-p001-132", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian truyền liều đầu 15–30 phút (CDC); mẩu là đo lại Hct mỗi 4–6 giờ"}
 {"atom_id": "A-2760_2023-p001-132", "record_id": "F-dengue_hfmd-008", "decision": "no", "note": "khác câu hỏi: bản ghi là liều paracetamol cách nhau ≥ 6 giờ (SEARO); mẩu là đo lại Hct mỗi 4–6 giờ"}
 {"atom_id": "A-2760_2023-p001-132", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu, người lớn (WHO 2009); mẩu là đo lại Hct mỗi 4–6 giờ"}
-{"atom_id": "A-2760_2023-p001-133", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc độ IV (SEARO); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-133", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc nặng (CDC); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-133", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc nặng (WHO 2012); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-133", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc nặng (WHO 2009); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-133", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian truyền liều đầu 15–30 phút (CDC); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-133", "record_id": "F-dengue_hfmd-094", "decision": "partial", "note": "WHO: tổng thời gian truyền dịch ≤ 48 giờ (sốc còn bù); MoH: mốc xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-133", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu, người lớn (WHO 2009); mẩu là mốc xét ngưng dịch 24–48 giờ"}
 {"atom_id": "A-2760_2023-p001-134", "record_id": "F-dengue_hfmd-037", "decision": "partial", "note": "cùng tốc độ keo 10–20 ml/kg/giờ; WHO: liều keo khi Hct còn cao, MoH: lặp lại CPT sau liều keo trước"}
 {"atom_id": "A-2760_2023-p001-134", "record_id": "F-dengue_hfmd-036", "decision": "no", "note": "khác câu hỏi: bản ghi là giảm còn 10 ml/kg/giờ sau giờ đầu (WHO 2012); mẩu là CPT lặp lại 10–20 ml/kg/giờ"}
 {"atom_id": "A-2760_2023-p001-134", "record_id": "F-dengue_hfmd-026", "decision": "no", "note": "khác câu hỏi: bản ghi là tinh thể giờ đầu sốc còn bù (SEARO); mẩu là CPT lặp lại 10–20 ml/kg/giờ"}
@@ -184,13 +177,6 @@
 {"atom_id": "A-2760_2023-p001-179", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian truyền liều đầu 15–30 phút (CDC); mẩu là thời gian điện giải 3 ml/kg/giờ (4–6 giờ)"}
 {"atom_id": "A-2760_2023-p001-179", "record_id": "F-dengue_hfmd-051", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu, người lớn (CDC); mẩu là thời gian điện giải 3 ml/kg/giờ (4–6 giờ)"}
 {"atom_id": "A-2760_2023-p001-179", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu, người lớn (WHO 2009); mẩu là thời gian điện giải 3 ml/kg/giờ (4–6 giờ)"}
-{"atom_id": "A-2760_2023-p001-180", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc độ IV (SEARO); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-180", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc nặng (CDC); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-180", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc nặng (WHO 2012); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-180", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu sốc nặng (WHO 2009); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-180", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian truyền liều đầu 15–30 phút (CDC); mẩu là mốc xét ngưng dịch 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-180", "record_id": "F-dengue_hfmd-094", "decision": "partial", "note": "WHO: tổng thời gian truyền dịch ≤ 48 giờ (sốc còn bù); MoH: mốc xét ngưng dịch sau 24–48 giờ"}
-{"atom_id": "A-2760_2023-p001-180", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "khác câu hỏi: bản ghi là thời gian bolus đầu, người lớn (WHO 2009); mẩu là mốc xét ngưng dịch 24–48 giờ"}
 {"atom_id": "A-2760_2023-p001-181", "record_id": "F-dengue_hfmd-037", "decision": "no", "note": "WHO: keo khi sốc dai dẳng, Hct còn cao; mẩu: CPT lặp lại sau truyền máu (nhánh Hct thấp/xuất huyết)"}
 {"atom_id": "A-2760_2023-p001-181", "record_id": "F-dengue_hfmd-026", "decision": "no", "note": "khác câu hỏi: bản ghi là tinh thể giờ đầu sốc còn bù (SEARO); mẩu là CPT lặp lại 10–20 ml/kg/giờ sau truyền máu"}
 {"atom_id": "A-2760_2023-p001-181", "record_id": "F-dengue_hfmd-025", "decision": "no", "note": "khác câu hỏi: bản ghi là tinh thể giờ đầu sốc còn bù (WHO 2009); mẩu là CPT lặp lại 10–20 ml/kg/giờ sau truyền máu"}
