@@ -7,10 +7,12 @@ For every atom, the ForeignRecords of the same disease group (configs/foreign_gr
     dose is not the counterpart of an N-acetylcysteine dose);
   * score: word overlap between the atom's condition/intervention/population text and the record's topic (Vietnamese
     folded, stop words removed), plus a bonus for shared drugs.
-The top candidates (score >= MIN_SCORE, at most K per atom) then pass a floor (decision D34): a candidate weak on BOTH
-word overlap (score < FLOOR_SCORE) and meaning (bge-m3 cosine < FLOOR_COS, vnsoc.match.semantic) is dropped; the floor
-only removes pairs. On the pilot's recorded pairs every value reachable by the filters ranked in the top 8 (worst rank
-7), with word overlap >= 0.438 and cosine >= 0.704, so the floor keeps all of them while removing a third of the pairs.
+Selection (decision D34): among compatible records with score >= MIN_SCORE, the K best by word overlap and the K_COS best
+by meaning (bge-m3 cosine of atom description and record topic, vnsoc.match.semantic) are united, then a floor drops a
+candidate weak on BOTH measures (score < FLOOR_SCORE and cosine < FLOOR_COS). On the pilot's recorded foreign values
+(76 reachable by the hard filters once the pilot atoms were re-found, 2/10/2026) word overlap alone at K = 8 recovered
+70 (lists of near-identical anaphylaxis records pushed the right one to rank 10-20), cosine alone at K = 8 72, the
+union 6 + 6 75 with about as many pairs (22,156 vs 21,799); the floor removed no recovered value.
 What remains is written for the matching agents to accept or reject; nothing is attached to an atom here. Matching
 sensitivity is measured afterwards on the pilot's recorded pairs (vnsoc.match.sensitivity).
 
@@ -28,7 +30,7 @@ import yaml
 
 from vnsoc.paths import paths
 
-K = 8
+K, K_COS = 6, 6                       # D34: top 6 by word overlap united with top 6 by cosine
 MIN_SCORE = 0.25
 FLOOR_SCORE, FLOOR_COS = 0.4, 0.6     # D34: drop a candidate only when weak on both measures
 STOP = set("và hoặc của cho có không là với trong theo các những một người bệnh nhân mỗi lần ngày liều khi từ đến "
@@ -120,18 +122,21 @@ def group_of(root=None) -> dict[str, str]:
 
 
 def candidates(atoms: list[dict], records: dict[str, list[dict]], groups: dict[str, str],
-               k: int = K, min_score: float = MIN_SCORE, cos=None) -> list[dict]:
-    """Top-k compatible records per atom by word overlap; with `cos(atom, record)` the D34 floor is applied after the
-    top-k cut (so it never brings in a lower-ranked record) and each pair carries its cosine."""
+               k: int = K, min_score: float = MIN_SCORE, cos=None, k_cos: int = K_COS) -> list[dict]:
+    """Compatible records per atom with score >= min_score: the k best by word overlap; with `cos(atom, record)` also
+    the k_cos best by cosine (D34 union), then the D34 floor; each pair carries its score (and cosine)."""
     out = []
     for a in atoms:
         g = groups.get(a["guideline"])
         pool = {r["record_id"]: r for r in (records.get(g, []) if g else [])}
-        scored = sorted(((score(a, r), rid) for rid, r in pool.items() if compatible(a, r)), reverse=True)
-        top = [{"record_id": rid, "score": s} for s, rid in scored if s >= min_score][:k]
-        if cos is not None:
-            for x in top:
-                x["cos"] = round(cos(a, pool[x["record_id"]]), 4)
+        scored = [(s, rid) for s, rid in sorted(((score(a, r), rid) for rid, r in pool.items() if compatible(a, r)),
+                                                reverse=True) if s >= min_score]
+        if cos is None:
+            top = [{"record_id": rid, "score": s} for s, rid in scored[:k]]
+        else:
+            both = [{"record_id": rid, "score": s, "cos": round(cos(a, pool[rid]), 4)} for s, rid in scored]
+            by_cos = sorted(both, key=lambda x: (-x["cos"], x["record_id"]))[:k_cos]
+            top = both[:k] + [x for x in by_cos if x not in both[:k]]
             top = [x for x in top if x["score"] >= FLOOR_SCORE or x["cos"] >= FLOOR_COS]
         if top:
             out.append({"atom_id": a["atom_id"], "group": g, "candidates": top})

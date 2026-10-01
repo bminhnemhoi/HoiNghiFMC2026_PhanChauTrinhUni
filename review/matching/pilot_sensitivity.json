@@ -1,15 +1,57 @@
 {
  "candidates": {
-  "pilot_atoms_with_foreign": 29,
-  "atoms_with_any_recovered": 14,
-  "items": 67,
-  "items_recovered": 34,
-  "item_recall": 0.5074626865671642,
-  "items_other_kind": 29,
-  "items_store_gap": 4,
-  "items_reachable": 34,
-  "recall_reachable": 1.0,
+  "pilot_atoms_with_foreign": 47,
+  "atoms_with_any_recovered": 28,
+  "items": 124,
+  "items_recovered": 75,
+  "item_recall": 0.6048387096774194,
+  "items_other_kind": 35,
+  "items_store_gap": 13,
+  "items_reachable": 76,
+  "recall_reachable": 0.9868421052631579,
   "rows": [
+   {
+    "pilot": "P-anaphylaxis-03",
+    "main": "A-TT51_2017-031",
+    "recovered": 2,
+    "items": 4,
+    "reachable": 2
+   },
+   {
+    "pilot": "P-anaphylaxis_ocr-01",
+    "main": "A-TT51_2017-031",
+    "recovered": 3,
+    "items": 5,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-anaphylaxis_ocr-02",
+    "main": "A-TT51_2017-031",
+    "recovered": 3,
+    "items": 5,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-anaphylaxis_ocr-03",
+    "main": "A-TT51_2017-034",
+    "recovered": 3,
+    "items": 3,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-anaphylaxis_ocr-05",
+    "main": "A-TT51_2017-031",
+    "recovered": 3,
+    "items": 5,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-anaphylaxis_ocr-06",
+    "main": "A-TT51_2017-031",
+    "recovered": 3,
+    "items": 5,
+    "reachable": 4
+   },
    {
     "pilot": "P-controls-01",
     "main": "A-2131_2026-p001-008",
@@ -163,6 +205,90 @@
     "recovered": 4,
     "items": 4,
     "reachable": 4
+   },
+   {
+    "pilot": "P-hbv-01",
+    "main": "A-1740_2026-p001-053",
+    "recovered": 2,
+    "items": 2,
+    "reachable": 2
+   },
+   {
+    "pilot": "P-hbv-02",
+    "main": "A-1740_2026-p001-053",
+    "recovered": 2,
+    "items": 2,
+    "reachable": 2
+   },
+   {
+    "pilot": "P-hbv-03",
+    "main": "A-1740_2026-p001-074",
+    "recovered": 3,
+    "items": 3,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-hbv-04",
+    "main": "A-1740_2026-p001-074",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "cat -> num"
+   },
+   {
+    "pilot": "P-hbv-05",
+    "main": "A-1740_2026-p001-056",
+    "recovered": 0,
+    "items": 1,
+    "other_kind": "num -> cat"
+   },
+   {
+    "pilot": "P-hbv-06",
+    "main": "A-1740_2026-p022-219",
+    "recovered": 2,
+    "items": 2,
+    "reachable": 2
+   },
+   {
+    "pilot": "P-hbv-07",
+    "main": "A-1740_2026-p022-025",
+    "recovered": 1,
+    "items": 1,
+    "reachable": 1
+   },
+   {
+    "pilot": "P-hbv-08",
+    "main": "A-1740_2026-p001-074",
+    "recovered": 3,
+    "items": 3,
+    "reachable": 3
+   },
+   {
+    "pilot": "P-hbv-09",
+    "main": "A-1740_2026-p001-056",
+    "recovered": 0,
+    "items": 1,
+    "other_kind": "num -> cat"
+   },
+   {
+    "pilot": "P-hbv-10",
+    "main": "A-1740_2026-p001-056",
+    "recovered": 0,
+    "items": 2,
+    "other_kind": "num -> cat"
+   },
+   {
+    "pilot": "P-htn-03",
+    "main": "A-5904_2019-p001-039",
+    "recovered": 4,
+    "items": 4,
+    "reachable": 4
+   },
+   {
+    "pilot": "P-htn-04",
+    "main": "A-5904_2019-p001-008",
+    "recovered": 7,
+    "items": 7,
+    "reachable": 7
    },
    {
     "pilot": "P-tbhiv-01",

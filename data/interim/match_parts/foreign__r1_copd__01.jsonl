@@ -1,0 +1,196 @@
+{"atom_id": "A-2131_2026-p001-005", "record_id": "F-copd-100", "decision": "no", "note": "CT liều thấp sàng lọc ung thư phổi (USPSTF 2013): khác bệnh và công cụ với tầm soát BPTNMT bằng bảng câu hỏi"}
+{"atom_id": "A-2131_2026-p001-005", "record_id": "F-copd-097", "decision": "no", "note": "CT liều thấp sàng lọc ung thư phổi (USPSTF 2021): khác bệnh và công cụ với tầm soát BPTNMT bằng bảng câu hỏi"}
+{"atom_id": "A-2131_2026-p001-006", "record_id": "F-copd-059", "decision": "match", "note": "cùng định nghĩa viêm phế quản mạn: ho khạc đờm ít nhất 3 tháng mỗi năm"}
+{"atom_id": "A-2131_2026-p001-007", "record_id": "F-copd-059", "decision": "no", "note": "ô cấu trúc của bản ghi là 3 tháng/năm, '2 năm liên tiếp' chỉ nằm trong chữ: ghép sẽ quy đổi 0,25 năm -> xung đột giả"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-001", "decision": "match", "note": "cùng tiêu chuẩn chẩn đoán: FEV1/FVC sau giãn phế quản < 0,7 (= 70%)"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3 là mức độ theo FEV1, khác ngưỡng tỉ số FEV1/FVC chẩn đoán"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4 là mức độ theo FEV1, khác ngưỡng tỉ số FEV1/FVC chẩn đoán"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1 là mức độ theo FEV1, khác ngưỡng tỉ số FEV1/FVC chẩn đoán"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2 là mức độ theo FEV1, khác ngưỡng tỉ số FEV1/FVC chẩn đoán"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-pilot-controls-01-1", "decision": "match", "note": "cùng tiêu chuẩn chẩn đoán tắc nghẽn: FEV1/FVC sau giãn phế quản < 0,7 (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-018", "decision": "no", "note": "ngưỡng SaO2 chỉ định thở oxy dài hạn, khác slot"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-084", "decision": "no", "note": "ngưỡng SpO2 chỉ định thở oxy dài hạn (ATS), khác slot"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ theo FEV1, không phải mức thay đổi FEV1 của test đáp ứng giãn phế quản"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: mức độ theo FEV1, không phải mức thay đổi FEV1 của test đáp ứng giãn phế quản"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-055", "decision": "no", "note": "ngưỡng chuyển đánh giá ghép phổi, khác slot"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: mức độ theo FEV1, không phải mức thay đổi FEV1 của test đáp ứng giãn phế quản"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ theo FEV1, không phải mức thay đổi FEV1 của test đáp ứng giãn phế quản"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, không phải mức thay đổi FEV1 của test đáp ứng giãn phế quản"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, không phải mức thay đổi FEV1 của test đáp ứng giãn phế quản"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-013", "decision": "no", "note": "ngưỡng FEV1 thêm roflumilast, khác slot"}
+{"atom_id": "A-2131_2026-p001-018", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: mức độ tắc nghẽn (tỉ số < 0,7), khác nhóm giảm FEV1 bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-018", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: mức độ tắc nghẽn (tỉ số < 0,7), khác nhóm giảm FEV1 bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-018", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ tắc nghẽn (tỉ số < 0,7), khác nhóm giảm FEV1 bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-018", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ tắc nghẽn (tỉ số < 0,7), khác nhóm giảm FEV1 bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-018", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số chẩn đoán tắc nghẽn, khác nhóm giảm FEV1 bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-018", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số chẩn đoán tắc nghẽn, khác nhóm giảm FEV1 bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-019", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: mức độ theo FEV1, khác slot (MoH: tỉ số của nhóm PRISm)"}
+{"atom_id": "A-2131_2026-p001-019", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: mức độ theo FEV1, khác slot (MoH: tỉ số của nhóm PRISm)"}
+{"atom_id": "A-2131_2026-p001-019", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ theo FEV1, khác slot (MoH: tỉ số của nhóm PRISm)"}
+{"atom_id": "A-2131_2026-p001-019", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng chẩn đoán tắc nghẽn (< 0,7), không phải tiêu chí nhóm bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-019", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ theo FEV1, khác slot (MoH: tỉ số của nhóm PRISm)"}
+{"atom_id": "A-2131_2026-p001-019", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng chẩn đoán tắc nghẽn (< 0,7), không phải tiêu chí nhóm bảo tồn tỉ số (PRISm)"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: mức độ theo FEV1, không phải mức tăng FEV1 của test hồi phục (hen)"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: mức độ theo FEV1, không phải mức tăng FEV1 của test hồi phục (hen)"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ theo FEV1, không phải mức tăng FEV1 của test hồi phục (hen)"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ theo FEV1, không phải mức tăng FEV1 của test hồi phục (hen)"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số chẩn đoán BPTNMT, không phải mức tăng FEV1 của test hồi phục (hen)"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số chẩn đoán BPTNMT, không phải mức tăng FEV1 của test hồi phục (hen)"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "cùng mốc 0,7 nhưng phía đối lập: MoH là hồi phục hoàn toàn (hen), bản ghi là chẩn đoán BPTNMT"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-copd-001", "decision": "no", "note": "cùng mốc 0,7 nhưng phía đối lập: MoH là hồi phục hoàn toàn (hen), bản ghi là chẩn đoán BPTNMT"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: mức độ theo FEV1, khác slot với tỉ số của chẩn đoán phân biệt hen"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ theo FEV1, khác slot với tỉ số của chẩn đoán phân biệt hen"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: mức độ theo FEV1, khác slot với tỉ số của chẩn đoán phân biệt hen"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ theo FEV1, khác slot với tỉ số của chẩn đoán phân biệt hen"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-copd-002", "decision": "match", "note": "cùng mức GOLD 1: FEV1 sau giãn phế quản ≥ 80% trị số dự đoán"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: khác mức độ (MoH hỏi GOLD 1)"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: khác mức độ (MoH hỏi GOLD 1)"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: khác mức độ (MoH hỏi GOLD 1)"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-copd-055", "decision": "no", "note": "ngưỡng chuyển đánh giá ghép phổi, khác slot"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-023", "record_id": "F-copd-013", "decision": "no", "note": "ngưỡng FEV1 thêm roflumilast, khác slot"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: khác mức độ (MoH hỏi GOLD 2)"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: khác mức độ (MoH hỏi GOLD 2)"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: khác mức độ (MoH hỏi GOLD 2)"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-copd-003", "decision": "match", "note": "cùng mức GOLD 2: 50% ≤ FEV1 < 80% trị số dự đoán"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-copd-055", "decision": "no", "note": "ngưỡng chuyển đánh giá ghép phổi, khác slot"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-024", "record_id": "F-copd-013", "decision": "no", "note": "ngưỡng FEV1 thêm roflumilast, khác slot"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: khác mức độ (MoH hỏi GOLD 3)"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-copd-004", "decision": "match", "note": "cùng mức GOLD 3: 30% ≤ FEV1 < 50% trị số dự đoán"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: khác mức độ (MoH hỏi GOLD 3)"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: khác mức độ (MoH hỏi GOLD 3)"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-copd-055", "decision": "no", "note": "ngưỡng chuyển đánh giá ghép phổi, khác slot"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-025", "record_id": "F-copd-013", "decision": "no", "note": "ngưỡng FEV1 thêm roflumilast, khác slot"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: khác mức độ (MoH hỏi GOLD 4)"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: khác mức độ (MoH hỏi GOLD 4)"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-copd-005", "decision": "match", "note": "cùng mức GOLD 4: FEV1 sau giãn phế quản < 30% trị số dự đoán"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: khác mức độ (MoH hỏi GOLD 4)"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-copd-055", "decision": "no", "note": "ngưỡng chuyển đánh giá ghép phổi, khác slot"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-026", "record_id": "F-copd-013", "decision": "no", "note": "ngưỡng FEV1 thêm roflumilast, khác slot"}
+{"atom_id": "A-2131_2026-p001-027", "record_id": "F-copd-006", "decision": "match", "note": "cùng ngưỡng mMRC 2 phân đôi ít/nhiều triệu chứng; MoH ghi phía ít (< 2), bản ghi ghi phía nhiều (≥ 2)"}
+{"atom_id": "A-2131_2026-p001-027", "record_id": "F-copd-007", "decision": "no", "note": "thang CAT, khác công cụ với mMRC"}
+{"atom_id": "A-2131_2026-p001-028", "record_id": "F-copd-006", "decision": "match", "note": "cùng ngưỡng mMRC ≥ 2 định nghĩa nhiều triệu chứng"}
+{"atom_id": "A-2131_2026-p001-028", "record_id": "F-copd-007", "decision": "no", "note": "thang CAT, khác công cụ với mMRC"}
+{"atom_id": "A-2131_2026-p001-029", "record_id": "F-copd-007", "decision": "match", "note": "cùng ngưỡng CAT 10 phân đôi ít/nhiều triệu chứng; MoH ghi phía ít (< 10), bản ghi ghi phía nhiều (≥ 10)"}
+{"atom_id": "A-2131_2026-p001-029", "record_id": "F-copd-006", "decision": "no", "note": "thang mMRC, khác công cụ với CAT"}
+{"atom_id": "A-2131_2026-p001-030", "record_id": "F-copd-007", "decision": "match", "note": "cùng ngưỡng CAT ≥ 10 định nghĩa nhiều triệu chứng"}
+{"atom_id": "A-2131_2026-p001-030", "record_id": "F-copd-006", "decision": "no", "note": "thang mMRC, khác công cụ với CAT"}
+{"atom_id": "A-2131_2026-p001-031", "record_id": "F-copd-007", "decision": "no", "note": "ngưỡng CAT ≥ 10 (nhiều triệu chứng, nhóm B); MoH hỏi mức 'rất nhiều triệu chứng' CAT ≥ 20: khác mức"}
+{"atom_id": "A-2131_2026-p001-031", "record_id": "F-copd-006", "decision": "no", "note": "thang mMRC, khác công cụ với CAT"}
+{"atom_id": "A-2131_2026-p001-033", "record_id": "F-copd-035", "decision": "no", "note": "thang VAS khó thở trong phân loại Rome (đợt cấp), khác công cụ và bối cảnh"}
+{"atom_id": "A-2131_2026-p001-033", "record_id": "F-copd-006", "decision": "no", "note": "cùng ranh giới A/B (mMRC 2) nhưng MoH ghi khoảng 0–1, bản ghi ghi ≥ 2 của nhóm B: ghép sẽ ra khoảng cách giả"}
+{"atom_id": "A-2131_2026-p001-034", "record_id": "F-copd-035", "decision": "no", "note": "thang VAS khó thở trong phân loại Rome (đợt cấp), khác công cụ và bối cảnh"}
+{"atom_id": "A-2131_2026-p001-034", "record_id": "F-copd-007", "decision": "match", "note": "cùng ranh giới CAT 10 giữa nhóm A và B; MoH ghi phía nhóm A (< 10), bản ghi ghi phía nhóm B (≥ 10)"}
+{"atom_id": "A-2131_2026-p001-034", "record_id": "F-copd-006", "decision": "no", "note": "thang mMRC, khác công cụ với CAT"}
+{"atom_id": "A-2131_2026-p001-035", "record_id": "F-copd-035", "decision": "no", "note": "thang VAS khó thở trong phân loại Rome (đợt cấp), khác công cụ và bối cảnh"}
+{"atom_id": "A-2131_2026-p001-035", "record_id": "F-copd-006", "decision": "match", "note": "cùng ngưỡng mMRC ≥ 2 của phân nhóm ABE (nhóm B)"}
+{"atom_id": "A-2131_2026-p001-035", "record_id": "F-copd-007", "decision": "no", "note": "thang CAT, khác công cụ với mMRC"}
+{"atom_id": "A-2131_2026-p001-036", "record_id": "F-copd-035", "decision": "no", "note": "thang VAS khó thở trong phân loại Rome (đợt cấp), khác công cụ và bối cảnh"}
+{"atom_id": "A-2131_2026-p001-036", "record_id": "F-copd-007", "decision": "match", "note": "cùng ngưỡng CAT ≥ 10 của phân nhóm ABE (nhóm B)"}
+{"atom_id": "A-2131_2026-p001-036", "record_id": "F-copd-006", "decision": "no", "note": "thang mMRC, khác công cụ với CAT"}
+{"atom_id": "A-2131_2026-p001-068", "record_id": "F-copd-089", "decision": "no", "note": "thuốc duy trì khởi trị (LAMA), khác thuốc cắt cơn kê cho mọi người bệnh"}
+{"atom_id": "A-2131_2026-p001-070", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không phân nhóm ABE (BN có triệu chứng), ưu tiên LAMA; MoH nhóm A: chọn một trong nhiều thuốc giãn phế quản"}
+{"atom_id": "A-2131_2026-p001-073", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không phân nhóm ABE (BN có triệu chứng): LAMA đơn trị, thêm LABA nếu còn khó thở; MoH nhóm B khởi đầu LABA+LAMA"}
+{"atom_id": "A-2131_2026-p001-074", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không phân nhóm ABE (BN có triệu chứng), không xét sẵn có LABA+LAMA; ưu tiên LAMA, LABA khi không dung nạp"}
+{"atom_id": "A-2131_2026-p001-075", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi không có nhóm con hen/đáp ứng ICS, chỉ nêu LAMA chung cho BN có triệu chứng"}
+{"atom_id": "A-2131_2026-p001-076", "record_id": "F-copd-011", "decision": "partial", "note": "cùng ngưỡng BCAT 300 khi khởi trị cân nhắc ICS; GOLD áp cho nhóm E, MoH cho nhóm B có đặc điểm hen/đáp ứng ICS"}
+{"atom_id": "A-2131_2026-p001-076", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "áp cho người đang đơn trị LABA/LAMA còn đợt cấp (bước theo dõi), MoH là khởi trị"}
+{"atom_id": "A-2131_2026-p001-076", "record_id": "F-copd-080", "decision": "no", "note": "ATS: 150/µL là định nghĩa PICO khi thêm ICS vào thuốc đang dùng, không phải ngưỡng khởi trị"}
+{"atom_id": "A-2131_2026-p001-076", "record_id": "F-copd-014", "decision": "no", "note": "ngưỡng khi ngừng ICS, khác quyết định"}
+{"atom_id": "A-2131_2026-p001-076", "record_id": "F-copd-012", "decision": "no", "note": "ngưỡng 100 cho người đang LABA+LAMA còn đợt cấp, khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-078", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không tách nhóm E (tiền sử đợt cấp), khởi trị LAMA đơn trị cho BN có triệu chứng; MoH nhóm E: LABA+LAMA"}
+{"atom_id": "A-2131_2026-p001-079", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi không có nhóm con BCAT cao (cân nhắc ICS), chỉ nêu LAMA khởi trị chung"}
+{"atom_id": "A-2131_2026-p001-080", "record_id": "F-copd-011", "decision": "match", "note": "cùng ngưỡng BCAT ≥ 300 để cân nhắc khởi trị ICS+LABA+LAMA ở nhóm E"}
+{"atom_id": "A-2131_2026-p001-080", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "áp cho người đang đơn trị LABA/LAMA còn đợt cấp (bước theo dõi), MoH là khởi trị nhóm E"}
+{"atom_id": "A-2131_2026-p001-080", "record_id": "F-copd-012", "decision": "no", "note": "ngưỡng 100 cho người đang LABA+LAMA còn đợt cấp, khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-080", "record_id": "F-copd-014", "decision": "no", "note": "ngưỡng khi ngừng ICS, khác quyết định"}
+{"atom_id": "A-2131_2026-p001-080", "record_id": "F-copd-080", "decision": "no", "note": "ATS: 150/µL là định nghĩa PICO khi thêm ICS vào thuốc đang dùng, không phải ngưỡng khởi trị"}
+{"atom_id": "A-2131_2026-p001-082", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi chỉ nêu LAMA khởi trị, không nêu phác đồ chứa ICS hay dụng cụ hít đơn"}
+{"atom_id": "A-2131_2026-p001-088", "record_id": "F-copd-018", "decision": "no", "note": "ngưỡng SaO2 chỉ định thở oxy dài hạn, khác slot (MoH: mức di chứng lao khi xét ICS)"}
+{"atom_id": "A-2131_2026-p001-088", "record_id": "F-copd-091", "decision": "no", "note": "ngưỡng SaO2 chỉ định thở oxy dài hạn (VA/DoD), khác slot (MoH: mức di chứng lao khi xét ICS)"}
+{"atom_id": "A-2131_2026-p001-088", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot (MoH: mức di chứng lao khi xét ICS)"}
+{"atom_id": "A-2131_2026-p001-089", "record_id": "F-copd-015", "decision": "match", "note": "cùng yếu tố nguy cơ viêm phổi khi dùng ICS: tuổi (GOLD ≥ 55, MoH > 55)"}
+{"atom_id": "A-2131_2026-p001-090", "record_id": "F-copd-016", "decision": "match", "note": "cùng yếu tố nguy cơ viêm phổi khi dùng ICS: BMI < 25 kg/m²"}
+{"atom_id": "A-2131_2026-p001-091", "record_id": "F-copd-018", "decision": "no", "note": "ngưỡng SaO2 chỉ định thở oxy dài hạn, khác slot"}
+{"atom_id": "A-2131_2026-p001-091", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-091", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ theo FEV1, không phải yếu tố nguy cơ viêm phổi khi dùng ICS"}
+{"atom_id": "A-2131_2026-p001-091", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ theo FEV1, không phải yếu tố nguy cơ viêm phổi khi dùng ICS"}
+{"atom_id": "A-2131_2026-p001-092", "record_id": "F-copd-018", "decision": "no", "note": "ngưỡng SaO2 chỉ định thở oxy dài hạn, khác slot"}
+{"atom_id": "A-2131_2026-p001-092", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-100", "record_id": "F-copd-012", "decision": "no", "note": "ngưỡng 100 cho người đang LABA+LAMA; MoH hỏi người đang đơn trị LABA hoặc LAMA (ngưỡng 300)"}
+{"atom_id": "A-2131_2026-p001-100", "record_id": "F-pilot-controls-04-1", "decision": "match", "note": "cùng ngưỡng BCAT 300 ở người đang đơn trị LABA/LAMA còn đợt cấp; MoH ghi phía dưới ngưỡng (< 300)"}
+{"atom_id": "A-2131_2026-p001-100", "record_id": "F-copd-011", "decision": "no", "note": "ngưỡng khởi trị nhóm E; MoH hỏi bước nâng bậc ở người đang đơn trị còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-102", "record_id": "F-pilot-controls-04-1", "decision": "match", "note": "cùng ngưỡng BCAT ≥ 300 nâng bậc lên ICS+LABA+LAMA ở người đang đơn trị LABA/LAMA còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-102", "record_id": "F-copd-012", "decision": "no", "note": "ngưỡng 100 cho người đang LABA+LAMA, khác nền điều trị"}
+{"atom_id": "A-2131_2026-p001-102", "record_id": "F-copd-011", "decision": "no", "note": "ngưỡng khởi trị nhóm E, khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-102", "record_id": "F-copd-014", "decision": "no", "note": "ngưỡng khi ngừng ICS, khác quyết định"}
+{"atom_id": "A-2131_2026-p001-104", "record_id": "F-copd-012", "decision": "match", "note": "cùng ngưỡng BCAT ≥ 100 nâng bậc lên ICS+LABA+LAMA ở người đang LABA+LAMA còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-104", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "ngưỡng 300 cho người đang đơn trị LABA/LAMA, khác nền điều trị"}
+{"atom_id": "A-2131_2026-p001-104", "record_id": "F-copd-011", "decision": "no", "note": "ngưỡng khởi trị nhóm E, khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-104", "record_id": "F-copd-014", "decision": "no", "note": "ngưỡng khi ngừng ICS, khác quyết định"}
+{"atom_id": "A-2131_2026-p001-105", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi nêu khởi trị LAMA; MoH là nâng bậc ở người đang LABA+LAMA còn đợt cấp: khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-106", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "ngưỡng 300 cho người đang đơn trị LABA/LAMA, khác nền điều trị"}
+{"atom_id": "A-2131_2026-p001-106", "record_id": "F-copd-012", "decision": "match", "note": "cùng ngưỡng BCAT 100 ở người đang LABA+LAMA còn đợt cấp; MoH ghi phía dưới ngưỡng (< 100)"}
+{"atom_id": "A-2131_2026-p001-106", "record_id": "F-copd-011", "decision": "no", "note": "ngưỡng khởi trị nhóm E, khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-073", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (baloxavir cúm không nặng); MoH: roflumilast"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-077", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (oseltamivir cúm nặng, WHO 2022); MoH: roflumilast"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-074", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (oseltamivir cúm nặng, WHO 2024); MoH: roflumilast"}
+{"atom_id": "A-2131_2026-p001-108", "record_id": "F-copd-013", "decision": "match", "note": "cùng ngưỡng FEV1 < 50% dự đoán để thêm roflumilast ở người còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-108", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-108", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-108", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-108", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-094", "decision": "no", "note": "kháng sinh điều trị đợt cấp (VA/DoD), khác azithromycin dài hạn phòng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-073", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (baloxavir cúm không nặng); MoH: azithromycin"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-077", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (oseltamivir cúm nặng, WHO 2022); MoH: azithromycin"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-074", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (oseltamivir cúm nặng, WHO 2024); MoH: azithromycin"}
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-073", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (baloxavir cúm không nặng); MoH: roflumilast"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-055", "decision": "no", "note": "ngưỡng chuyển đánh giá ghép phổi, khác slot"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-004", "decision": "no", "note": "GOLD 3: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-002", "decision": "no", "note": "GOLD 1: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-005", "decision": "no", "note": "GOLD 4: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-003", "decision": "no", "note": "GOLD 2: mức độ theo FEV1, không phải ngưỡng thêm roflumilast"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-013", "decision": "match", "note": "cùng ngưỡng FEV1 < 50% dự đoán để thêm roflumilast ở người còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-001", "decision": "no", "note": "ngưỡng tỉ số FEV1/FVC chẩn đoán, khác slot"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-094", "decision": "no", "note": "kháng sinh điều trị đợt cấp (VA/DoD), khác azithromycin dài hạn phòng đợt cấp"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-073", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (baloxavir cúm không nặng); MoH: azithromycin"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-077", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (oseltamivir cúm nặng, WHO 2022); MoH: azithromycin"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-074", "decision": "no", "note": "thuốc kháng vi rút cúm (WHO), khác chỉ định và khác thuốc (oseltamivir cúm nặng, WHO 2024); MoH: azithromycin"}
+{"atom_id": "A-2131_2026-p001-115", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticosteroid uống trong đợt cấp, khác slot (MoH: thời điểm làm lại ECG)"}
+{"atom_id": "A-2131_2026-p001-115", "record_id": "F-copd-023", "decision": "no", "note": "thời điểm đánh giá lại khí máu sau bắt đầu thở oxy dài hạn, khác slot (MoH: làm lại ECG)"}
+{"atom_id": "A-2131_2026-p001-115", "record_id": "F-copd-103", "decision": "no", "note": "thời điểm kiểm tra khí máu sau chỉnh oxy (BTS), khác slot (MoH: làm lại ECG)"}
+{"atom_id": "A-2131_2026-p001-116", "record_id": "F-copd-109", "decision": "partial", "note": "BTS tách theo giới: nữ QTc > 470 ms; MoH một ngưỡng chung > 450 ms, không tách giới"}
+{"atom_id": "A-2131_2026-p001-116", "record_id": "F-copd-108", "decision": "partial", "note": "BTS tách theo giới: nam QTc > 450 ms; MoH một ngưỡng chung > 450 ms, không tách giới"}
+{"atom_id": "A-2131_2026-p001-116", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticosteroid uống trong đợt cấp, khác slot (MoH: ngưỡng QTc)"}
+{"atom_id": "A-2131_2026-p001-117", "record_id": "F-copd-088", "decision": "no", "note": "thời gian dùng corticosteroid uống trong đợt cấp, khác slot (MoH: ngưỡng QTc)"}
+{"atom_id": "A-2131_2026-p001-120", "record_id": "F-copd-014", "decision": "match", "note": "cùng ngưỡng BCAT ≥ 300 khi cân nhắc ngừng ICS (ngừng dễ tăng đợt cấp)"}
+{"atom_id": "A-2131_2026-p001-120", "record_id": "F-copd-011", "decision": "no", "note": "ngưỡng khởi trị ICS ở nhóm E, khác quyết định (MoH: ngừng ICS)"}
+{"atom_id": "A-2131_2026-p001-120", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "ngưỡng thêm ICS ở người đang đơn trị, khác quyết định (MoH: ngừng ICS)"}
+{"atom_id": "A-2131_2026-p001-120", "record_id": "F-copd-012", "decision": "no", "note": "ngưỡng 100 để thêm ICS, khác quyết định (MoH: ngừng ICS)"}
+{"atom_id": "A-2131_2026-p001-124", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi nêu khởi trị LAMA; MoH là tiếp tục ICS+LABA ở người đã dùng và ổn định: khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-125", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi nêu thêm LABA vào LAMA; MoH thêm LAMA vào ICS+LABA đang dùng: khác nền điều trị"}
+{"atom_id": "A-2131_2026-p001-126", "record_id": "F-copd-012", "decision": "no", "note": "bản ghi áp cho người đang LABA+LAMA (thêm ICS); MoH hỏi người đang ICS+LABA (thêm LAMA): khác nền"}
+{"atom_id": "A-2131_2026-p001-126", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "ngưỡng 300 cho người đang đơn trị LABA/LAMA, khác nền điều trị"}
+{"atom_id": "A-2131_2026-p001-126", "record_id": "F-copd-011", "decision": "no", "note": "ngưỡng khởi trị nhóm E, khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-126", "record_id": "F-copd-014", "decision": "no", "note": "ngưỡng khi ngừng ICS, khác quyết định"}
+{"atom_id": "A-2131_2026-p001-127", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi nêu khởi trị LAMA; MoH là nâng bậc ở người đang ICS+LABA còn đợt cấp: khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-128", "record_id": "F-copd-012", "decision": "no", "note": "bản ghi áp cho người đang LABA+LAMA (thêm ICS); MoH hỏi người đang ICS+LABA (bỏ ICS): khác nền"}
+{"atom_id": "A-2131_2026-p001-128", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "ngưỡng 300 cho người đang đơn trị LABA/LAMA, khác nền điều trị"}
+{"atom_id": "A-2131_2026-p001-128", "record_id": "F-copd-011", "decision": "no", "note": "ngưỡng khởi trị nhóm E, khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-128", "record_id": "F-copd-014", "decision": "no", "note": "ngưỡng khi ngừng ICS, khác quyết định"}
+{"atom_id": "A-2131_2026-p001-129", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi nêu khởi trị LAMA; MoH là chuyển đổi ở người đang ICS+LABA còn đợt cấp: khác bước điều trị"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-017", "decision": "match", "note": "cùng chỉ định thở oxy dài hạn: PaO2 lúc nghỉ ≤ 55 mmHg, giai đoạn ổn định"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-090", "decision": "match", "note": "cùng chỉ định thở oxy dài hạn: PaO2 lúc nghỉ, thiếu oxy máu nặng ổn định (VA/DoD ghi < 55)"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-083", "decision": "match", "note": "cùng chỉ định thở oxy dài hạn: PaO2 lúc nghỉ ≤ 55 mmHg (ATS 2020)"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-pilot-controls-02-1", "decision": "match", "note": "cùng chỉ định thở oxy dài hạn của GOLD 2026: PaO2 ≤ 55 mmHg khi nghỉ, ổn định"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-081", "decision": "no", "note": "chỉ định thông khí không xâm nhập dài hạn theo PaCO2, khác chỉ định và khác slot"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-025", "decision": "no", "note": "chỉ định thông khí không xâm nhập sau nhập viện theo PaCO2, khác chỉ định và khác slot"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-092", "decision": "no", "note": "PaO2 56–59 kèm dấu thiếu oxy mô là nhóm chỉ định riêng, khác ngưỡng PaO2 ≤ 55 của MoH"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 trong phân loại đợt cấp nhập viện, khác slot"}

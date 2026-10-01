@@ -52,3 +52,14 @@ def test_floor_drops_only_pairs_weak_on_both_measures():
     kept = {x["record_id"]: x["cos"] for x in floored[0]["candidates"]}
     assert kept == {"F-1": 0.30, "F-4": 0.75}           # strong words OR strong meaning; F-5 weak on both
     assert {x["record_id"] for x in floored[0]["candidates"]} <= {x["record_id"] for x in plain[0]["candidates"]}
+
+
+def test_union_adds_records_strong_in_meaning_but_low_in_word_rank():
+    recs = {"dengue_hfmd": [_rec(f"F-{i}", "tốc độ truyền dịch tinh thể giờ đầu, sốc dengue, người lớn",
+                                 [{"lo": 5, "hi": 7, "unit": "ml/kg/h"}]) for i in range(3)]
+            + [_rec("F-9", "dịch truyền chống sốc ban đầu ở người lớn bị dengue", [{"lo": 10, "hi": 10, "unit": "ml/kg/h"}])]}
+    cosines = {"F-0": 0.70, "F-1": 0.70, "F-2": 0.70, "F-9": 0.95}
+    out = c.candidates([_atom()], recs, {"2760/2023": "dengue_hfmd"}, k=2, min_score=0.0, k_cos=1,
+                       cos=lambda a, r: cosines[r["record_id"]])
+    ids = [x["record_id"] for x in out[0]["candidates"]]
+    assert ids[:2] != ["F-9"] and "F-9" in ids and len(ids) == 3      # 2 by words + the best by meaning
