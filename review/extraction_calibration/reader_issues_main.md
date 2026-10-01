@@ -10,6 +10,7 @@
 | 1/10 | 5904/2019 tr.23, 31 | **ƯU TIÊN CAO** — liều/ngày chia N lần ('2000mg/ngày chia làm 2 lần') bị đọc thành 2000 mg mỗi liều | không tạo được mẩu; câu trả lời đúng dạng này bị chấm sai ở mọi văn bản |
 | 1/10 | TT51/2017 tr.10–20 | OCR mất chữ số ('Smg', '1- -Smg', 'Img/kg') | đã skipped; bước phân loại bản cũ có ocr_fix |
 | 2/10 | 1840/2025 mẩu 030–032 | 'N liều' (đếm liều, ví dụ '1 liều duy nhất') bị bộ đọc lấy thành số 1 không đơn vị | đáp án nguyên văn bị chấm nhãn 5 (kiểm toán 1840/2025) |
+| 2/10 | xét cặp nước ngoài (HIV F-hiv_pmtct-045, acute, cardio) | không quy đổi tháng ↔ ngày/tuần (tháng không cố định độ dài); 'mg' (mỗi liều) ↔ 'mg/ngày' chặn khi không biết số lần/ngày | cặp đối chiếu thật bị bộ lọc tương thích loại → mất xung đột; quyết định ở R1.2b: thêm quy đổi xấp xỉ (30,44 ngày/tháng) KÈM quy tắc coi bằng nhau khi lệch ≤ 5% để không tạo xung đột giả, hay giữ chặn |
 
 ## Trạng thái (1/10/2026)
 
