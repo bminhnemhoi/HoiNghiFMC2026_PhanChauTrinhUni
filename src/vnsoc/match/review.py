@@ -100,6 +100,11 @@ def batched_pairs(review_dir: Path) -> set[tuple[str, str]]:
     return out
 
 
+def batched_superseded(review_dir: Path) -> set[tuple[str, str]]:
+    """(atom_id, old_doc) of every row already written into a superseded batch file (logs/wf/review/superseded__*.jsonl)."""
+    return {(r["atom_id"], r.get("old_doc")) for f in sorted(review_dir.glob("superseded__*.jsonl")) for r in _jsonl(f)}
+
+
 def superseded_batches(rows: list[dict], atoms: dict, size: int, tag: str = "") -> dict[str, str]:
     rows = sorted(rows, key=lambda r: (r["guideline"], r["atom_id"]))
     out = {}
@@ -298,7 +303,7 @@ def main(argv=None) -> int:
                 return 1
         else:
             done = {(x["atom_id"], x.get("old_doc")) for f in (P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")
-                    for x in _jsonl(f)}                 # a review against another predecessor is stale (D36)
+                    for x in _jsonl(f)} | batched_superseded(out)   # stale if against another predecessor (D36)
             rows = [r for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")
                     if r["status"] == args.status and r["atom_id"] in by_id and (r["atom_id"], r["old_doc"]) not in done]
             if args.sample:

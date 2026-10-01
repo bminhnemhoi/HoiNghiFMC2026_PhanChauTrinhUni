@@ -148,3 +148,12 @@ def test_same_cell_recorded_twice_is_attached_once():
     pairs = [{"atom_id": "A-1", "record_id": "F-1", "decision": "match"}, {"atom_id": "A-1", "record_id": "F-pilot-1", "decision": "match"}]
     out, _, n = attach([atom], records, pairs, [])
     assert n["foreign_attached"] == 1 and n["foreign_duplicate"] == 1 and len(out[0]["foreign"]) == 1
+
+
+def test_batched_superseded_reads_batch_rows(tmp_path):
+    from vnsoc.match.review import batched_superseded
+
+    (tmp_path / "superseded__r2_x__001.jsonl").write_text(
+        '{"atom_id": "A-1", "old_doc": "1314/2020"}\n{"atom_id": "A-2", "old_doc": "2760/2021"}\n', encoding="utf-8")
+    (tmp_path / "foreign__r2_g__01.md").write_text("### A-9 (x)\n- F-1: t\n", encoding="utf-8")
+    assert batched_superseded(tmp_path) == {("A-1", "1314/2020"), ("A-2", "2760/2021")}
