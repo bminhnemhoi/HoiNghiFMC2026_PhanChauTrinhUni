@@ -80,10 +80,28 @@ def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int, do
                 for x in c["candidates"]:
                     r = records[x["record_id"]]
                     lines.append(f"- {x['record_id']}: {r['topic']} · {_vals(r['values'])} · {r['source']}"
-                                 f" ({r['version_date']}; {r.get('population_match', 'full')})")
+                                 f" ({r['version_date']}; {r.get('population_match', 'full')})"
+                                 + (" · [do agent xét cặp đề xuất]" if x.get("suggested") else ""))
                 lines.append("")
             out[f"foreign__{tag + '_' if tag else ''}{g}__{k + 1:02d}"] = "\n".join(lines)
     return out
+
+
+def with_suggestions(cands: list[dict], suggest_dir: Path, atoms: dict, groups: dict | None = None) -> list[dict]:
+    """Candidate rows plus the pairs that matching agents proposed because code missed them
+    (data/interim/match_suggest/*.jsonl rows {atom_id, record_id, why}): such a pair is reviewed like any other
+    (it carries `suggested`), and attach applies the same code checks. Unknown atoms are ignored."""
+    by = {c["atom_id"]: dict(c, candidates=list(c["candidates"])) for c in cands}
+    for f in sorted(suggest_dir.glob("*.jsonl")) if suggest_dir.exists() else []:
+        for r in _jsonl(f):
+            aid, rid = r.get("atom_id"), r.get("record_id")
+            if aid not in atoms or not rid:
+                continue
+            row = by.setdefault(aid, {"atom_id": aid, "group": (groups or {}).get(atoms[aid]["guideline"], "suggested"),
+                                      "candidates": []})
+            if all(x["record_id"] != rid for x in row["candidates"]):
+                row["candidates"].append({"record_id": rid, "suggested": True})
+    return list(by.values())
 
 
 def batched_pairs(review_dir: Path) -> set[tuple[str, str]]:
@@ -296,8 +314,12 @@ def main(argv=None) -> int:
             docs = set(args.docs.split(",")) if args.docs else None
             parts = sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl"))
             done = {(x["atom_id"], x["record_id"]) for f in parts for x in _jsonl(f)} | batched_pairs(out)
-            files = foreign_batches(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"), by_id, records,
-                                    args.size, docs, done, args.tag, args.pairs)
+            from vnsoc.match.candidates import group_of
+
+            cands = with_suggestions(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"),
+                                     P.root / "data" / "interim" / "match_suggest", by_id, group_of())
+            cands = [dict(c, candidates=[x for x in c["candidates"] if x["record_id"] in records]) for c in cands]
+            files = foreign_batches(cands, by_id, records, args.size, docs, done, args.tag, args.pairs)
             clash = sorted({f.stem for f in parts} & set(files))
             if clash:
                 print(f"tên lô đã có đầu ra, cần --tag mới: {clash[:5]}")

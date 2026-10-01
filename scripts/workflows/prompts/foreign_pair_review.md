@@ -33,6 +33,11 @@ Ghi `data/interim/match_parts/<LÔ>.jsonl` — MỖI cặp đúng MỘT dòng:
 Nhiều bản ghi của cùng một mẩu có thể cùng là `match` (ví dụ WHO và Mỹ cùng nêu giá trị cho cùng câu hỏi); một bản ghi
 cũng có thể khớp nhiều mẩu.
 
+## Cặp mã bỏ sót (tùy chọn)
+Nếu trong lúc xét bạn thấy một bản ghi KHÁC của kho (không có trong khối của mẩu) là đối ứng thật của mẩu, ĐỪNG ghi vào
+tệp đầu ra của lô; ghi vào `data/interim/match_suggest/<LÔ>.jsonl` mỗi dòng `{"atom_id", "record_id", "why"}`
+(why ≤ 120 ký tự). Cặp này sẽ được xét ở vòng sau như mọi cặp khác.
+
 ## Tự kiểm (bắt buộc trước khi trả lời)
 `$PY -m vnsoc.match.review check data/interim/match_parts/<LÔ>.jsonl` → 0 dòng có vấn đề; số dòng đầu ra = tổng số
 dòng `- ` của file lô (đếm bằng `grep -c "^- " logs/wf/review/<LÔ>.md`).

@@ -171,3 +171,19 @@ def test_partial_pair_decision_is_recorded_on_the_attached_value():
     f = out[0]["foreign"][0]
     assert f["population_match"] == "partial"
     ForeignValue.model_validate(f)
+
+
+def test_suggested_pairs_join_the_candidates(tmp_path):
+    from vnsoc.match.review import with_suggestions
+
+    d = tmp_path / "match_suggest"
+    d.mkdir()
+    (d / "x.jsonl").write_text('{"atom_id": "A-1", "record_id": "F-9", "why": "missed"}\n'
+                               '{"atom_id": "A-2", "record_id": "F-8", "why": "missed"}\n'
+                               '{"atom_id": "A-404", "record_id": "F-7"}\n', encoding="utf-8")
+    atoms = {"A-1": {"guideline": "162/2024"}, "A-2": {"guideline": "162/2024"}}
+    cands = [{"atom_id": "A-1", "group": "tb", "candidates": [{"record_id": "F-1"}]}]
+    out = {c["atom_id"]: c for c in with_suggestions(cands, d, atoms, {"162/2024": "tb"})}
+    assert [x["record_id"] for x in out["A-1"]["candidates"]] == ["F-1", "F-9"]
+    assert out["A-2"]["group"] == "tb" and out["A-2"]["candidates"] == [{"record_id": "F-8", "suggested": True}]
+    assert "A-404" not in out

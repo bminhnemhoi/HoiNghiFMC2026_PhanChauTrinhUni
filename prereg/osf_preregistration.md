@@ -869,7 +869,7 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-02T01:57:56+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-02T02:49:01+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
@@ -891,12 +891,12 @@ Snapshot 2026-10-02T01:57:56+07:00. SHA-256 of the registered analysis package (
 | `src/vnsoc/schemas.py` | `36e40752af79d588f179a073c371d3a32ffb0f14cad9e72acf26bdf0fe82d75e` |
 | `src/vnsoc/match/candidates.py` | `74095a86b3f1e58ffd3eb176daaf47f977b396e7a552bba7538b391d1078b334` |
 | `src/vnsoc/match/superseded.py` | `c7719c4c9ff72b86aa012bbb11f05deee64ca8885b17c22ac244a756a9fca9c8` |
-| `src/vnsoc/match/review.py` | `98b988bc2cd43c4dae0224a87a356822b6fb6b0b97c52444116f75673a6c7058` |
+| `src/vnsoc/match/review.py` | `72b420bc983e82cedc1d9d681e318f112d79ee32dcaaa80644d3c2516644e318` |
 | `src/vnsoc/match/semantic.py` | `db9470da3cfe2110f07af777e7ceafb37d542e364d68f7a847f761126e0f9e4e` |
 | `src/vnsoc/match/sensitivity.py` | `66c38b4b2836e3f168311c230130c843b164b3ea3a2be3a142e0d645bfbfdac4` |
 | `configs/foreign_groups.yaml` | `538cbf4d63d45a72a168e2414303fcf17ffb4379ad4bfe5db7da8bb0d612c53b` |
 | `tests/test_match_candidates.py` | `5013f0dd57779ef987bbabe12c602941a6f3de6748d14163647da40fa937996d` |
-| `tests/test_match_review.py` | `494688da31d925d01064e9823d017062a24135ebe845b662be741d27d5a6c7a7` |
+| `tests/test_match_review.py` | `55e8d708e519351f2bbb1d02b38cc4b04d0acc6242d32edb3895e40ab378618c` |
 | `configs/project.yaml` | `3df7f295eac02c03abf5d834d5d0c024caac27d599b562f5478b9592590560df` |
 | `configs/conditions.yaml` | `9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597` |
 | `configs/grading.yaml` | `60a6c627ed0f3d312b9d5ef7457a83422ebd0fa4f24bf219bff839735150f708` |
