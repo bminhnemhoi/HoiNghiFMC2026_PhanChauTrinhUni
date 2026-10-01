@@ -39,10 +39,15 @@ _GLYPH = str.maketrans({"\u01a3": "\u01b0", "\u01a2": "\u01af",   # ƣ/Ƣ -> ư/
                         "\u04df": "\u1edb", "\u04af": "\u1eab"})  # Cyrillic look-alikes in 162/2024 -> Vietnamese o-horn-acute, a-circumflex-tilde
 
 
+# A glyph lost by the text layer of 5968/2021 (no ToUnicode entry for "\u1ea7"): "u\u1ed1ng 3 l n/ng\u00e0y", "1 l n trong ng\u00e0y" \u2014 the
+# only reading in the corpus is "l\u1ea7n" (160/160 occurrences, all in 5968/2021; extraction audit 1/10/2026).
+_LOST_LAN = re.compile(r"(?<![^\W\d_])l n(?![^\W\d_])")
+
+
 def norm(s: str | None) -> str:
     """NFC + NBSP->space + drop invisible characters + common glyph fixes + collapse whitespace."""
     s = unicodedata.normalize("NFC", s or "").replace("\u00a0", " ").translate(_INVISIBLE).translate(_GLYPH)
-    return _WS.sub(" ", s).strip()
+    return _LOST_LAN.sub("l\u1ea7n", _WS.sub(" ", s).strip())
 
 
 def pdf_choice(root=None) -> dict[str, str]:

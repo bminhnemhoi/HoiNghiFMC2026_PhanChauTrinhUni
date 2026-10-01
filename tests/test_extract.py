@@ -21,3 +21,8 @@ def test_refind_by_value_or_span():
     r = atomize.refind_rate(pilot, mains, in_corpus={"2760/2023"})
     assert r["n"] == 2 and r["refound"] == 1 and r["missing"] == ["P-2"] and r["matches"] == {"P-1": "A-1"}
     assert atomize.span_overlap("a b c d", "b c d e f") == 0.75
+
+
+def test_lost_glyph_lan_is_restored():
+    assert norm("Cefixim 400 mg uống 2 l n/ngày trong 7 ngày") == "Cefixim 400 mg uống 2 lần/ngày trong 7 ngày"
+    assert norm("lần l nh") == "lần l nh"                     # only the bare 'l n' token
