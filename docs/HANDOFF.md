@@ -139,3 +139,29 @@ kiểm kho nước ngoài, xét bản cũ và xét cặp chạy bằng Sonnet (`
 **Thứ tự tiếp** (sau khi kiểm toán xong từng văn bản): sửa theo kiểm toán (Opus) → xét bản cũ (lô `superseded`,
 Sonnet) → xét cặp nước ngoài (lô `foreign`, Sonnet) → `vnsoc.match.review attach` → conflict_status, DR2 (≥ 400 xung
 đột, ≥ 25 nhóm) → mồi + độ hợp lý mồi → đóng băng kho 15/10, mẩu v1 → R1.2b → bộ câu hỏi → tập chạy D30 + dự báo giờ.
+
+## 8. Cập nhật 2/10/2026 (rạng sáng)
+
+**Trạng thái tổng** luôn xem bằng `$PY scripts/pipeline_status.py` → `review/pipeline_status.md` (mỗi văn bản: phần đã
+trích, số mẩu, kiểm toán, cần sửa, bản cũ cần xét/đã xét, cặp nước ngoài ứng viên; tổng xung đột và ngưỡng DR2).
+
+**D34 — ngưỡng ứng viên nước ngoài.** Chẩn đoán trên 67 giá trị nước ngoài của thí điểm: 34 giá trị với tới được
+(cùng kiểu, có trong kho, qua bộ lọc) → cả 34 ở top 8; 29 không so được (mẩu chính khác kiểu giá trị), 4 kho thiếu.
+Thêm ngưỡng chỉ-bỏ: bỏ cặp có trùng từ < 0,4 VÀ cosine bge-m3 < 0,6 (`vnsoc.match.semantic`, bộ nhớ đệm
+`data/cache/match_embeddings.npz`) → 21.820 cặp / 5.016 mẩu (trước 32.499 / 6.171), giữ 34/34. Prereg §3.1 mục 3
+và response.md đã sửa (cả câu cũ "at most three per atom"); ảnh chụp đăng ký 37 file.
+
+**Xét cặp nước ngoài — vòng r1** (6 văn bản đã kiểm toán: 3610, 162, 2388, 5968, 2131, 2760): 86 lô ≤ 200 cặp,
+16.592 cặp, `logs/wf/review/foreign__r1_*.md` (`batches foreign --pairs 200 --tag r1 --docs …`). Bộ sinh lô nay bỏ
+qua cặp đã xét (đọc `data/interim/match_parts/`) và từ chối tên lô trùng → vòng sau dùng `--tag r2`, `r3`…
+Prompt chuẩn: `scripts/workflows/prompts/foreign_pair_review.md` + dòng `LÔ: <nhãn>`; agent counterpart-matcher,
+model sonnet. Lô thử: `foreign__r1_copd__01`.
+
+**Kiểm toán Sonnet đã xong:** 3610/2015 (39/1/0, không cần sửa), 5968/2021 (37/3/0), 2131/2026 (33/7/0),
+162/2024 (37/3/0; bỏ sót 12%), 2388/2024 (35/5/0; 3 mẩu '>' thay '≥' ở tr.101–102), 2760/2023 (37/3/0) — năm văn bản
+sau cần sửa (Opus, `node scripts/workflows/render_prompts.cjs repair <văn bản> review/extraction_audit/<file>.json`).
+Đang chạy: 1740/2026, 5904/2019, TT51/2017, 1857/2022, 3312/2024, 2892/2022, 1019/2025, 1840/2025; kiểm kho ckd,
+acute_infect_tox.
+
+**Mẫu 'not_found' của bản cũ**: rút SAU khi trích xong mọi văn bản (khung mẫu phải đủ), `batches superseded
+--status not_found --sample <n> --tag nf` (hạt giống 20261001; n ghi vào prereg trước khi rút).

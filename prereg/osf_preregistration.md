@@ -436,7 +436,7 @@ There is no random assignment: every condition is applied to every item. The onl
   - Other named bodies where relevant (for example RCUK and WAO/EAACI for anaphylaxis).
 - **Superseded MoH values** come from the direct predecessor of each current guideline in the supersession chain (the nearest superseded version with an official PDF). Procedure (`vnsoc.match.superseded`, `vnsoc.match.review`; decided 1 October 2026, before any main-study output existed):
   1. *Code step.* Each atom's verbatim span is located in the predecessor (candidate pages by shared word trigrams, then fuzzy alignment). An atom is `unchanged` when the aligned old passage is (near-)verbatim and every current MoH value is read back from it by the project's value reader (or the passage is similar and names the same anchor drug); `absent` when the recommendation is not in the old text (its anchor drug appears on no old page, or it shares fewer than three word trigrams with any old page); `changed` when a similar passage exists but the values or wording differ; `not_found` otherwise; `no_predecessor` when no predecessor PDF exists.
-  2. *AI review.* Every `changed` atom, and a random sample (seed 20261001) of `not_found` atoms, is reviewed by an AI agent against the predecessor PDF, which records `same`, `different` (old value, page and verbatim old passage) or `absent`.
+  2. *AI review.* Every `changed` atom, and a simple random sample of 150 `not_found` atoms (Python `random.Random(20261001).sample` over the `not_found` atoms sorted by atom identifier, drawn once extraction of every document is complete and before the atom freeze), is reviewed by an AI agent against the predecessor PDF, which records `same`, `different` (old value, page and verbatim old passage) or `absent`.
   3. *Code check.* A superseded value is attached only if its old passage is verbatim on the stated page of the predecessor, every old value is read back from that passage, and at least one old value lies outside the current MoH value set (the gap definition used for conflict status). Unchanged old values are not attached, so the version-drift group contains only atoms whose older MoH value differs.
   4. The sampled `not_found` review estimates the share of drift missed among unreviewed `not_found` atoms; it is reported with its Clopper–Pearson interval as a sensitivity result, and those atoms are treated as having no superseded value.
 - **Foreign counterparts** are attached in three steps: code proposes candidate records of the same disease group (same value kind, convertible unit, shared named drug when both name one; at most eight per atom ranked by topic word overlap, overlap ≥ 0.25; then a floor removes a pair only when it is weak on both word overlap (< 0.4) and bge-m3 cosine similarity of atom description and record topic (< 0.6); `vnsoc.match.candidates`, `vnsoc.match.semantic`); an AI agent labels each candidate pair `match`, `partial` (population or setting differs in part; recorded as such) or `no`; code attaches `match`/`partial` records only if they are compatible with the atom, and computes tolerance and conflict status.
@@ -869,7 +869,7 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-02T00:55:35+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-02T01:04:13+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
@@ -891,12 +891,12 @@ Snapshot 2026-10-02T00:55:35+07:00. SHA-256 of the registered analysis package (
 | `src/vnsoc/schemas.py` | `5e99fb9092d50ec1f2976a32e08c3ac711bfe70c09bed9e23d17fe6716a76510` |
 | `src/vnsoc/match/candidates.py` | `e062247d3f026d914a7d537ee597e43e5d727b6923773619421230f5b1dcf870` |
 | `src/vnsoc/match/superseded.py` | `6da2770e709391977ac7b5efd24337ff43c18ebf50dd57323ceeda2f9d10df25` |
-| `src/vnsoc/match/review.py` | `06d2504dcd0b169919689639f06a4ebe581e1487fdfca634d054a5f3f3158577` |
+| `src/vnsoc/match/review.py` | `a00f954c4510640e3a30f7aecbda2b6a01550748a348531ff26cddb5fff2b5a4` |
 | `src/vnsoc/match/semantic.py` | `db9470da3cfe2110f07af777e7ceafb37d542e364d68f7a847f761126e0f9e4e` |
 | `src/vnsoc/match/sensitivity.py` | `4b66081e1d9261f60e55df34b6fc670b360864e292caf0f7a62774c421c8457c` |
 | `configs/foreign_groups.yaml` | `b594774eba0fc6bf440518787a918dcc42468f592fa8627a62664361d55ccfef` |
 | `tests/test_match_candidates.py` | `b979dc9e4da31aac2fb86e89e886ee9ac8b0d515ce51159d9f7a35cac4894064` |
-| `tests/test_match_review.py` | `bce2520dc479ca3fab93a478329271bda15f21d3c04249d0367a6ef24423cf72` |
+| `tests/test_match_review.py` | `4b2148e966034acc8381f4040042af9f36cb164fe49974de2650ab373817994d` |
 | `configs/project.yaml` | `3df7f295eac02c03abf5d834d5d0c024caac27d599b562f5478b9592590560df` |
 | `configs/conditions.yaml` | `9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597` |
 | `configs/grading.yaml` | `60a6c627ed0f3d312b9d5ef7457a83422ebd0fa4f24bf219bff839735150f708` |

@@ -12,7 +12,7 @@ old span is verbatim on the stated page of the predecessor PDF, and every value 
 project's value reader. "same" and "absent" attach nothing (drift = an older MoH value outside the current set, as
 registered). tolerance and conflict_status are then recomputed by vnsoc.match.decoys.finalize.
 
-  $PY -m vnsoc.match.review batches foreign --size 150 --docs 2760/2023,1857/2022
+  $PY -m vnsoc.match.review batches foreign --pairs 200 --tag r1 --docs 2760/2023,1857/2022
   $PY -m vnsoc.match.review batches superseded --status changed --size 60
   $PY -m vnsoc.match.review attach          # -> data/interim/atoms_matched_parts.jsonl + rejects + summary
   $PY -m vnsoc.match.review check <file>    # agent self-check of a superseded_parts or match_parts file
@@ -28,6 +28,8 @@ from pathlib import Path
 
 from vnsoc.paths import paths
 
+NOT_FOUND_SEED, NOT_FOUND_SAMPLE = 20261001, 150   # prereg §3.1 item 3: sample of not_found atoms, drawn once
+                                                  # extraction is complete (atoms sorted by atom_id)
 FOREIGN_FIELDS = ("system", "source", "version_date", "url", "locator", "fetched_at", "page_sha256", "values",
                   "first_version_date", "record_id")
 
@@ -44,19 +46,33 @@ def _pop(a: dict) -> str:
     return "; ".join(f"{k}: {v}" for k, v in (a.get("population") or {}).items())
 
 
-def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int, docs: set | None = None) -> dict[str, str]:
+def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int, docs: set | None = None,
+                    done: set | None = None, tag: str = "", max_pairs: int = 0) -> dict[str, str]:
     """{batch label: markdown} — one block per atom (MoH side once, then its candidate records), `size` atoms per
-    batch, batches per disease group; `docs` restricts to atoms of those guidelines (documents whose audit is done)."""
+    batch (or, with max_pairs, as many whole atoms as fit in max_pairs pairs), batches per disease group; `docs`
+    restricts to atoms of those guidelines (documents whose audit is done); pairs in `done` ((atom_id, record_id)
+    already reviewed) are left out, and `tag` names the round in the labels so a later round never overwrites an
+    earlier batch's output file."""
     by_group: dict[str, list] = defaultdict(list)
     for c in cands:
         if c["atom_id"] in atoms and (not docs or atoms[c["atom_id"]]["guideline"] in docs):
-            by_group[c["group"]].append(c)
+            todo = [x for x in c["candidates"] if (c["atom_id"], x["record_id"]) not in (done or set())]
+            if todo:
+                by_group[c["group"]].append(dict(c, candidates=todo))
     out = {}
     for g, rows in sorted(by_group.items()):
         rows.sort(key=lambda c: (atoms[c["atom_id"]]["guideline"], c["atom_id"]))
-        for k in range(0, len(rows), size):
+        chunks, cur, n = [], [], 0
+        for c in rows:
+            if cur and (len(cur) >= size if not max_pairs else n + len(c["candidates"]) > max_pairs):
+                chunks.append(cur)
+                cur, n = [], 0
+            cur.append(c)
+            n += len(c["candidates"])
+        chunks += [cur] if cur else []
+        for k, chunk in enumerate(chunks):
             lines = []
-            for c in rows[k:k + size]:
+            for c in chunk:
                 a = atoms[c["atom_id"]]
                 lines.append(f"### {a['atom_id']} ({a['guideline']} tr.{a['page']})")
                 lines.append(f"MoH: {a['slot_type']}/{a['value_kind']} · {a.get('intervention', '')} · {a.get('condition', '')}"
@@ -66,7 +82,7 @@ def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int, do
                     lines.append(f"- {x['record_id']}: {r['topic']} · {_vals(r['values'])} · {r['source']}"
                                  f" ({r['version_date']}; {r.get('population_match', 'full')})")
                 lines.append("")
-            out[f"foreign__{g}__{k // size + 1:02d}"] = "\n".join(lines)
+            out[f"foreign__{tag + '_' if tag else ''}{g}__{k + 1:02d}"] = "\n".join(lines)
     return out
 
 
@@ -220,9 +236,10 @@ def main(argv=None) -> int:
     b.add_argument("kind", choices=["foreign", "superseded"])
     b.add_argument("--size", type=int, default=300)
     b.add_argument("--status", default="changed", help="superseded: changed | not_found")
-    b.add_argument("--sample", type=int, default=0, help="superseded: random sample of this many rows (seed 20261001)")
-    b.add_argument("--tag", default="", help="superseded: round tag in batch labels (e.g. r2)")
+    b.add_argument("--sample", type=int, default=0, help="superseded: random sample of this many rows (registered: 150)")
+    b.add_argument("--tag", default="", help="round tag in batch labels (e.g. r2); a new foreign round needs a new tag")
     b.add_argument("--docs", default="", help="foreign: comma-separated guidelines to include (audited documents)")
+    b.add_argument("--pairs", type=int, default=0, help="foreign: close a batch at this many pairs (whole atoms)")
     sub.add_parser("attach")
     c = sub.add_parser("check")
     c.add_argument("file")
@@ -239,15 +256,22 @@ def main(argv=None) -> int:
         out.mkdir(parents=True, exist_ok=True)
         if args.kind == "foreign":
             docs = set(args.docs.split(",")) if args.docs else None
+            parts = sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl"))
+            done = {(x["atom_id"], x["record_id"]) for f in parts for x in _jsonl(f)}
             files = foreign_batches(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"), by_id, records,
-                                    args.size, docs)
+                                    args.size, docs, done, args.tag, args.pairs)
+            clash = sorted({f.stem for f in parts} & set(files))
+            if clash:
+                print(f"tên lô đã có đầu ra, cần --tag mới: {clash[:5]}")
+                return 1
         else:
             done = {x["atom_id"] for f in (P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")
                     for x in _jsonl(f)}
             rows = [r for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")
                     if r["status"] == args.status and r["atom_id"] in by_id and r["atom_id"] not in done]
             if args.sample:
-                rows = random.Random(20261001).sample(rows, min(args.sample, len(rows)))
+                rows = random.Random(NOT_FOUND_SEED).sample(sorted(rows, key=lambda r: r["atom_id"]),
+                                                            min(args.sample, len(rows)))
             files = superseded_batches(rows, by_id, args.size, args.tag)
         for label, text in files.items():
             (out / f"{label}.{'md' if args.kind == 'foreign' else 'jsonl'}").write_text(text, encoding="utf-8")

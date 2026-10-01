@@ -10,7 +10,7 @@ File `logs/wf/review/<LÔ>.md` (tên lô ghi trong lời gọi) gồm các KHỐ
 - dòng `MoH:` slot/kiểu · can thiệp · tình trạng · quần thể · giá trị hiện hành;
 - các dòng `- <record_id>: chủ đề · giá trị · nguồn (phiên bản; population_match của người thu thập)` = các bản ghi
   nước ngoài ứng viên do mã đề xuất cho mẩu đó (0–8 dòng). Mỗi dòng `- ` là một CẶP cần quyết định.
-Bản ghi nước ngoài đã được kiểm giá trị với nguồn gốc; bạn KHÔNG cần mở nguồn ngoài. Nếu cần chi tiết: tìm dòng mẩu
+Giá trị của bản ghi nước ngoài được kiểm riêng với nguồn gốc (bước kiểm kho, agent khác); việc của bạn chỉ là quyết định hai bên có trả lời cùng một câu hỏi lâm sàng không — KHÔNG mở nguồn ngoài. Nếu cần chi tiết: tìm dòng mẩu
 trong `data/interim/atoms_parts/*.jsonl` (grep atom_id) và dòng bản ghi trong `data/interim/foreign_parts/<nhóm>.jsonl`.
 
 ## Quyết định cho TỪNG cặp (mỗi dòng `- ` của mỗi khối)

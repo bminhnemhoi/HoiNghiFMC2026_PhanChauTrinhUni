@@ -73,3 +73,35 @@ def test_attach_applies_the_registered_decoy_rule():
     m = out[0]
     assert m["conflict_status"] == "conflict" and m["decoy_rule"] == "mirror_arith"
     assert [(d["lo"], d["hi"]) for d in m["decoy"]] == [(20.0, 20.0)]          # 2·15 − 10, registered rule (§6.4)
+
+
+def test_foreign_batches_skip_reviewed_pairs_and_tag_labels():
+    from vnsoc.match.review import foreign_batches
+
+    atoms = {"A-1": {"atom_id": "A-1", "guideline": "2760/2023", "page": 5, "slot_type": "dose", "value_kind": "num",
+                     "intervention": "x", "condition": "y", "vn": [{"lo": 1, "hi": 1, "unit": "mg"}]}}
+    rec = {"topic": "t", "values": [{"lo": 2, "hi": 2, "unit": "mg"}], "source": "S", "version_date": "2020"}
+    records = {"F-1": dict(rec, record_id="F-1"), "F-2": dict(rec, record_id="F-2")}
+    cands = [{"atom_id": "A-1", "group": "dengue_hfmd", "candidates": [{"record_id": "F-1"}, {"record_id": "F-2"}]}]
+    out = foreign_batches(cands, atoms, records, 60, done={("A-1", "F-1")}, tag="r2")
+    assert list(out) == ["foreign__r2_dengue_hfmd__01"]
+    body = out["foreign__r2_dengue_hfmd__01"]
+    assert "- F-2:" in body and "- F-1:" not in body
+    assert foreign_batches(cands, atoms, records, 60, done={("A-1", "F-1"), ("A-1", "F-2")}) == {}
+
+
+def test_foreign_batches_by_pairs_keep_atoms_whole():
+    from vnsoc.match.review import foreign_batches
+
+    rec = {"topic": "t", "values": [{"lo": 2, "hi": 2, "unit": "mg"}], "source": "S", "version_date": "2020"}
+    records = {f"F-{i}": dict(rec, record_id=f"F-{i}") for i in range(4)}
+    atoms, cands = {}, []
+    for j in range(3):
+        aid = f"A-{j}"
+        atoms[aid] = {"atom_id": aid, "guideline": "2760/2023", "page": 5, "slot_type": "dose", "value_kind": "num",
+                      "intervention": "x", "condition": "y", "vn": [{"lo": 1, "hi": 1, "unit": "mg"}]}
+        cands.append({"atom_id": aid, "group": "g", "candidates": [{"record_id": f"F-{i}"} for i in range(3)]})
+    out = foreign_batches(cands, atoms, records, 99, max_pairs=5, tag="r1")
+    assert [b.count("\n- ") + b.startswith("- ") for b in out.values()] == [3, 3, 3]   # 3 pairs/atom, 5 max -> 1 atom each
+    out = foreign_batches(cands, atoms, records, 99, max_pairs=6, tag="r1")
+    assert list(out) == ["foreign__r1_g__01", "foreign__r1_g__02"]
