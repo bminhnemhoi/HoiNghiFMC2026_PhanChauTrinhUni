@@ -1857,3 +1857,16 @@ def test_divided_daily_dose_is_one_value_in_the_atoms_form():
     assert read("metformin 1000 mg x 2 lần/ngày", "mg") == [(1000.0, "mg")]
     assert read("metformin 1000 mg x 2 lần/ngày", "mg/day") == []                 # 1.2.0 rule: per dose stays per dose
     assert read("metformin 1000 mg x 2 lần/ngày", "times/day") == [(2.0, "times/day")]
+
+
+def test_reader_fixes_from_main_extraction_reports():
+    """Grader 1.3.2: a year-like number opening a range with a unit is a value; capsules and per-day dose-form counts;
+    IU/L (read as U/L) = mIU/mL."""
+    from vnsoc import normalize_vi as nv
+
+    assert [(n.lo, n.hi, n.unit) for n in nv.parse_nums("HBV DNA 2000 - 20000 IU/mL")] == [(2000.0, 20000.0, "IU/mL")]
+    assert [(n.lo, n.unit, n.cmp) for n in nv.parse_nums("theo ADA 2025 HbA1c < 7%")] == [(7.0, "%", "<")]
+    assert nv.parse_nums("WHO 2009 - 2010") == []
+    assert [(n.lo, n.unit) for n in nv.parse_nums("ngày 2 viên")] == [(2.0, "tablet/day")]
+    assert [(n.lo, n.unit) for n in nv.parse_nums("mỗi ngày uống 3 nang")] == [(3.0, "capsule/day")]
+    assert nv.Num(10, 10, "mIU/mL").to("U/L", {}) == nv.Num(10.0, 10.0, "U/L")

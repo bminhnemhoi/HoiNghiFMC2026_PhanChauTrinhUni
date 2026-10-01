@@ -256,6 +256,9 @@ UNIT_ALIASES.update({
     "‰": "‰",
     "nhát": "puff", "nhát xịt": "puff", "lần xịt": "puff", "xịt": "puff", "puff": "puff", "puffs": "puff",
     "gói": "sachet", "sachet": "sachet", "sachets": "sachet",
+    # grader 1.3.2 (main-study extraction reports, 1/10/2026): capsules and per-day counts of dose forms
+    "nang": "capsule", "viên nang": "capsule", "capsule": "capsule", "capsules": "capsule",
+    "nang/ngày": "capsule/day", "ống/ngày": "ampoule/day", "gói/ngày": "sachet/day",
     "ngay": "day", "tuan": "week", "thang": "month", "tuoi": "year", "phut": "min", "wk": "week", "wks": "week",
     "yr": "year", "yrs": "year", "mos": "month", "mins": "min", "tuần tuổi": "week", "ngày tuổi": "day",
     "năm tuổi": "year", "tiếng đồng hồ": "h",
@@ -312,6 +315,7 @@ STATIC_EDGES = {
     ("g/L", "mg/L"): 1e3, ("g/dL", "g/L"): 10.0, ("mg/dL", "mg/L"): 10.0, ("ug/mL", "mg/L"): 1.0,
     ("mg/L", "ug/L"): 1e3, ("ug/dL", "ug/L"): 10.0, ("ng/mL", "ug/L"): 1.0, ("ug/L", "ng/L"): 1e3,
     ("pg/mL", "ng/L"): 1.0, ("mIU/mL", "mIU/L"): 1e3, ("g/g", "mg/g"): 1e3,
+    ("mIU/L", "U/L"): 1e-3,     # grader 1.3.2: IU/L is read as U/L, so 10 mIU/mL = 10 IU/L (anti-HBs, 1740/2026)
     ("umol/L", "mmol/L"): 1e-3, ("mmol/L/day", "mmol/L/h"): 1 / 24, ("mEq/L/day", "mEq/L/h"): 1 / 24,
     ("s", "min"): 1 / 60, ("ms", "s"): 1e-3, ("mm", "cm"): 0.1, ("‰", "%"): 0.1, ("°", "°C"): 1.0,
     ("MIU", "IU"): 1e6, ("MIU/day", "IU/day"): 1e6,
@@ -601,7 +605,9 @@ CITATION_RE = re.compile(
 def strip_citations(text: str) -> str:
     """Remove decision numbers ('QĐ 2760/QĐ-BYT', '1740/2026') and bare years ('ADA 2025')."""
     t = CITATION_RE.sub(" ", clean(text))
-    return re.sub(rf"(?<![\d.,])(?:19|20)\d{{2}}(?![\d.,])(?!\s*{UNIT_RE})", " ", t, flags=re.I)
+    # grader 1.3.2: not when it opens a range ending in a number with a unit ("HBV DNA 2000 - 20000 IU/mL", 1740/2026)
+    return re.sub(rf"(?<![\d.,])(?:19|20)\d{{2}}(?![\d.,])(?!\s*{UNIT_RE})"
+                  rf"(?!\s*(?:-|–|—|đến|tới|to)\s*\d[\d.,]*\s*{UNIT_RE})", " ", t, flags=re.I)
 
 
 # ------------------------------------------------------------------ numbers written in words (grader 1.2.0)
@@ -793,6 +799,16 @@ DIVIDED_RE = re.compile(
 DOSE_BASES = frozenset({"mg", "g", "ug", "ml", "mg/kg", "ug/kg", "g/kg", "ml/kg", "tablet", "ampoule", "IU", "IU/kg"})
 
 
+FORM_PER_DAY_RE = re.compile(
+    rf"(?<![^\W\d_])(?:(?:mỗi|hàng)\s+)?ngày\s+(?:uống\s+|dùng\s+)?(?P<x>{NUM_RE})\s*(?P<u>viên|ống|nang|gói)(?![^\W\d_/])",
+    re.I)
+
+
+def form_per_day(t: str) -> str:
+    """'ngày 2 viên', 'mỗi ngày uống 3 nang' -> '2 viên/ngày', '3 nang/ngày' (grader 1.3.2; 5904/2019 reports)."""
+    return FORM_PER_DAY_RE.sub(lambda m: f"{m.group('x')} {m.group('u')}/ngày", t)
+
+
 def daily_doses(t: str, per_day: bool, lang: str = "vi") -> str:
     """Divided daily doses as one value: 'X u/ngày' when per_day, else the single dose 'X/N u'."""
     def fmt(v: float) -> str:
@@ -820,6 +836,7 @@ def parse_nums(text: str, lang: str = "vi", drop_concentrations: bool = False) -
     if drop_concentrations:
         t = CONC_RE.sub(" ", t)
     t = number_words(HALF_WORD_RE.sub("½ ", t))
+    t = form_per_day(t)
     masked = frequencies(_unit_phrases(mask_labels(t)))
     found = _parse_nums(masked, lang)
     if all(n.unit in FREQ_UNITS for n in found):   # nothing else: read the labels and the weak "một/one/a" too

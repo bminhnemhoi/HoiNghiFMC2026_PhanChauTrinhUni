@@ -869,14 +869,14 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-01T23:48:23+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-01T23:54:41+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
 | `src/vnsoc/analysis/confirmatory.py` | `143b878523885d301dede96e837b74b5d6d7e8e36a079cbe03944fa9c0d45b32` |
 | `src/vnsoc/ltt.py` | `53ba2d23021ad1c13f043881a94da806414711770eabb4437eefb880dadee38c` |
 | `src/vnsoc/grade.py` | `fcc9096e4bcd2c4c50f8b0831498e662031ee9f888c450febe17cb6ea66202a3` |
-| `src/vnsoc/normalize_vi.py` | `426d6452d47638aa9f8b283145805dd37249b6a664caf0774c6720d48c19623c` |
+| `src/vnsoc/normalize_vi.py` | `27b084f6c3dc76664775bd68794f97e1ae2bafe9b92f5fa343ff036ccba74221` |
 | `src/vnsoc/match/decoys.py` | `6f10c554bc1dd8212c11de6ca4951ba1d6357ab16c777a28baa550be631c3bd8` |
 | `src/vnsoc/match/atom_flags.py` | `3122128e8cc7b0e2f3ad56d0b75ddbb0fa4167f25750460e4e53b13891d56d1d` |
 | `src/vnsoc/qgen/mcq.py` | `21e2dfc6a01c59564a9a6c32c67649f66ba247f17099d7379e9a79c815787af9` |
@@ -897,7 +897,7 @@ Snapshot 2026-10-01T23:48:23+07:00. SHA-256 of the registered analysis package (
 | `tests/test_match_review.py` | `6ab2859e9165c8dcf4f155d548419ad68ab8a15af3faf1f38edb8c9411b94953` |
 | `configs/project.yaml` | `3df7f295eac02c03abf5d834d5d0c024caac27d599b562f5478b9592590560df` |
 | `configs/conditions.yaml` | `9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597` |
-| `configs/grading.yaml` | `9d43a3441ea9328160856fe2ffbb6e8bb12dac490b9c78467e2dee6149a81dd9` |
+| `configs/grading.yaml` | `60a6c627ed0f3d312b9d5ef7457a83422ebd0fa4f24bf219bff839735150f708` |
 | `configs/models.yaml` | `a6df01228f85880a8138aea37746708a7aebd1029e3f5d7160b2fd446e88182b` |
 | `tests/test_prereg_code.py` | `a6f8d4b05d1a21a1e9b52ca301180ecb07f35add2f0cccb5a3c3161fe18a159a` |
 | `tests/test_atom_flags.py` | `871ce75caf1d451a60abda861582fe51a22b31af81bc4e7b00aed0d9b2b994ad` |

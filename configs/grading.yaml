@@ -169,6 +169,9 @@
 #     divided into 2 doses") là MỘT giá trị — tổng/ngày cho mẩu đơn vị theo ngày, liều mỗi lần (tổng/N) cho mẩu đơn vị
 #     theo liều (normalize_vi.daily_doses, chỉ mẩu có đơn vị liều). Trước đó đọc nhầm thành 2000 mg mỗi liều (báo cáo của
 #     agent trích 5904/2019). Quy tắc 1.2.0 giữ nguyên: "500 mg x 2 lần/ngày", "twice daily" KHÔNG đổi thành tổng/ngày.
+#     Cũng trong 1.3.2: số dạng năm mở đầu một khoảng có đơn vị là giá trị ("HBV DNA 2000 - 20000 IU/mL"; trước đó bị
+#     xóa như năm trích dẫn); IU/L (đọc là U/L) = mIU/mL; "nang"/"viên nang" = capsule; "ngày 2 viên/ống/nang/gói" =
+#     số đơn vị dạng thuốc mỗi ngày.
 #     Kiểm hồi quy: toàn bộ test (gồm 65 mẩu thí điểm) không đổi nhãn.
 grader_version: "1.3.2"
 tolerance_rule: "half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)"
