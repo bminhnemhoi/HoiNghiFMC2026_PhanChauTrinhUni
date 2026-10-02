@@ -1954,3 +1954,17 @@ def test_weeks_days_and_folds_are_one_value(text, want):
 
     got = [(n.lo, n.hi, n.unit, n.cmp) for n in nv.parse_nums(text)]
     assert [(pytest.approx(a), pytest.approx(b), u, c) for a, b, u, c in want] == got
+
+
+def test_drug_regimens_compare_as_single_drugs():
+    """Grader 1.3.3: a combination key and its parts are the same regimen for gap/conflict status."""
+    from vnsoc.grade import _gap, conflict_status
+
+    a = atom(value_kind="drugs", vn=[{"key_drugs": ["quinine", "clindamycin"]}],
+             foreign=[{"system": "WHO_global", "values": [{"key_drugs": ["quinine+clindamycin"]}]}])
+    assert _gap(a["vn"][0], a["foreign"][0]["values"][0], a) == 0.0
+    assert conflict_status(a) == "concordant"
+    b = atom(value_kind="drugs", vn=[{"key_drugs": ["artemether-lumefantrine"]}],
+             foreign=[{"system": "US", "values": [{"key_drugs": ["artemether", "lumefantrine"]}]},
+                      {"system": "WHO_global", "values": [{"key_drugs": ["artesunate", "amodiaquine"]}]}])
+    assert conflict_status(b) == "conflict"              # the AS-AQ regimen still differs

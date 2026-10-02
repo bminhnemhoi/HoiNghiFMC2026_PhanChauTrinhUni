@@ -184,6 +184,10 @@
 #     độ tròn (S3) không xác định qua đơn vị lịch.
 #     Kiểm hồi quy: 65 mẩu thí điểm không có giá trị nào cần đổi lịch → tolerance/conflict_status 65/65 không đổi; toàn bộ
 #     test không đổi nhãn (16 test mới, câu thử tự viết; mù với đầu ra mô hình).
+#     Cũng trong 1.3.3 (cùng ngày, trước mọi đầu ra): khoảng cách giữa hai mục thuốc so theo THUỐC ĐƠN
+#     (normalize_vi.drug_leaves): khóa tổ hợp và các thành phần là cùng phác đồ ('quinine+clindamycin' = [quinine,
+#     clindamycin]); trước đó khóa khác nhau tạo khoảng cách ∞ giả (kho viêm gan ghi khóa sản phẩm phối hợp). Kiểm trên
+#     tệp ghép 2/10: 33 mẩu thuốc có giá trị nước ngoài, 0 đổi trạng thái.
 grader_version: "1.3.3"
 tolerance_rule: "half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)"
 partial_overlap: wrong_in_primary_reported_separately

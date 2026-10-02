@@ -816,7 +816,12 @@ def _gap(a: dict, b: dict, atom: dict) -> float:
     if kind == "schedule":
         return 0.0 if list(a["seq"]) == list(b["seq"]) else float("inf")
     if kind == "drugs":   # a regimen that differs by any drug lies outside the other (value-set definition, §1.2)
-        return 0.0 if set(a["key_drugs"]) == set(b["key_drugs"]) else float("inf")
+        # grader 1.3.3: compared as single drugs, so a combination key and its parts are the same regimen
+        # ('quinine+clindamycin' = [quinine, clindamycin]; a store record keyed by the fixed-dose product vs an atom
+        # listing its parts — 2855/2024 store update, 2/10/2026); before, the raw keys differed and gave a spurious gap
+        combos = _config_drug_tables()[1]
+        same = nv.drug_leaves(a["key_drugs"], combos) == nv.drug_leaves(b["key_drugs"], combos)
+        return 0.0 if same else float("inf")
     if kind == "cat":
         return 0.0 if a["label"] == b["label"] else float("inf")
     raise ValueError(kind)
