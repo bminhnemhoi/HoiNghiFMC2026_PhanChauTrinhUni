@@ -1,0 +1,198 @@
+{"atom_id": "A-3312_2024-p001-001", "record_id": "F-cardio_stroke-052", "decision": "no", "note": "bản ghi: NIHSS ≤3 chỉ định DAPT clopidogrel; mẩu: định nghĩa đột quỵ nhẹ ≤5 (định nghĩa ≠ chỉ định)"}
+{"atom_id": "A-3312_2024-p001-002", "record_id": "F-cardio_stroke-081", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết 3 giờ (ESO 2008); mẩu: định nghĩa TIA (≤24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-002", "record_id": "F-cardio_stroke-068", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết <4,5 giờ (ESO); mẩu: định nghĩa TIA (≤24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-002", "record_id": "F-cardio_stroke-001", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết 4,5 giờ (UK); mẩu: định nghĩa TIA (≤24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-002", "record_id": "F-cardio_stroke-070", "decision": "no", "note": "bản ghi: bắt đầu hạ HA trong 2 giờ, chảy máu não (ESO); mẩu: định nghĩa TIA (≤24 giờ) (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-002", "record_id": "F-cardio_stroke-080", "decision": "no", "note": "bản ghi: thời gian truyền alteplase (ESO 2008); mẩu: định nghĩa TIA (≤24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-005", "record_id": "F-cardio_stroke-058", "decision": "no", "note": "bản ghi: ABCD2 ≥6 cho DAPT ticagrelor; mẩu: mốc ABCD2 <4 nguy cơ thấp (khác ngưỡng/phác đồ)"}
+{"atom_id": "A-3312_2024-p001-005", "record_id": "F-cardio_stroke-053", "decision": "match", "note": "cùng mốc ABCD2 = 4: nguy cơ thấp <4 ↔ nguy cơ cao ≥4 chỉ định DAPT clopidogrel"}
+{"atom_id": "A-3312_2024-p001-005", "record_id": "F-cardio_stroke-052", "decision": "no", "note": "bản ghi: NIHSS ≤3 chỉ định DAPT clopidogrel (ESO); mẩu: ABCD2 <4 = TIA nguy cơ thấp (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-005", "record_id": "F-cardio_stroke-057", "decision": "no", "note": "bản ghi: NIHSS ≤5 chỉ định DAPT ticagrelor (ESO); mẩu: ABCD2 <4 = TIA nguy cơ thấp (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-006", "record_id": "F-cardio_stroke-058", "decision": "no", "note": "bản ghi: ABCD2 ≥6 chỉ định DAPT ticagrelor (ESO); mẩu: ABCD2 chỉ định DAPT clopidogrel (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-006", "record_id": "F-cardio_stroke-052", "decision": "no", "note": "bản ghi: NIHSS ≤3 chỉ định DAPT clopidogrel (ESO); mẩu: ABCD2 chỉ định DAPT clopidogrel (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-006", "record_id": "F-cardio_stroke-057", "decision": "no", "note": "bản ghi: NIHSS ≤5 chỉ định DAPT ticagrelor (ESO); mẩu: ABCD2 chỉ định DAPT clopidogrel (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-006", "record_id": "F-cardio_stroke-053", "decision": "match", "note": "cùng ngưỡng ABCD2 chỉ định DAPT aspirin+clopidogrel sau TIA nguy cơ cao"}
+{"atom_id": "A-3312_2024-p001-007", "record_id": "F-cardio_stroke-052", "decision": "match", "note": "cùng ngưỡng NIHSS chỉ định DAPT aspirin+clopidogrel sau đột quỵ nhẹ"}
+{"atom_id": "A-3312_2024-p001-007", "record_id": "F-cardio_stroke-057", "decision": "no", "note": "bản ghi: NIHSS ≤5 chỉ định DAPT ticagrelor (ESO); mẩu: NIHSS chỉ định DAPT clopidogrel (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-007", "record_id": "F-cardio_stroke-058", "decision": "no", "note": "bản ghi: ABCD2 ≥6 chỉ định DAPT ticagrelor (ESO); mẩu: NIHSS chỉ định DAPT clopidogrel (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-007", "record_id": "F-cardio_stroke-053", "decision": "no", "note": "bản ghi: ABCD2 ≥4 chỉ định DAPT clopidogrel (ESO); mẩu: NIHSS chỉ định DAPT clopidogrel (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-007", "record_id": "F-cardio_stroke-035", "decision": "no", "note": "bản ghi: INR đích van cơ học/rung nhĩ do van (UK); mẩu: NIHSS chỉ định DAPT clopidogrel (khác slot)"}
+{"atom_id": "A-3312_2024-p001-008", "record_id": "F-cardio_stroke-055", "decision": "match", "note": "cùng thời điểm bắt đầu DAPT tính từ khởi phát (≤24 giờ); bản ghi không tách theo phác đồ"}
+{"atom_id": "A-3312_2024-p001-008", "record_id": "F-cardio_stroke-024", "decision": "match", "note": "cùng thời điểm bắt đầu DAPT tính từ khởi phát (≤24 giờ); bản ghi không tách theo phác đồ"}
+{"atom_id": "A-3312_2024-p001-008", "record_id": "F-cardio_stroke-054", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (ESO); mẩu: thời điểm tối ưu bắt đầu DAPT clopidogrel (khác slot)"}
+{"atom_id": "A-3312_2024-p001-008", "record_id": "F-cardio_stroke-023", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (UK); mẩu: thời điểm tối ưu bắt đầu DAPT clopidogrel (khác slot)"}
+{"atom_id": "A-3312_2024-p001-008", "record_id": "F-cardio_stroke-059", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (ESO); mẩu: thời điểm tối ưu bắt đầu DAPT clopidogrel (khác slot)"}
+{"atom_id": "A-3312_2024-p001-008", "record_id": "F-cardio_stroke-028", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (UK); mẩu: thời điểm tối ưu bắt đầu DAPT clopidogrel (khác slot)"}
+{"atom_id": "A-3312_2024-p001-008", "record_id": "F-cardio_stroke-070", "decision": "no", "note": "bản ghi: bắt đầu hạ HA trong 2 giờ, chảy máu não (ESO); mẩu: thời điểm tối ưu bắt đầu DAPT clopidogrel (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-009", "record_id": "F-cardio_stroke-055", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT; mẩu: hạn tối đa bắt đầu DAPT clopidogrel (7 ngày) (khác vai trò)"}
+{"atom_id": "A-3312_2024-p001-009", "record_id": "F-cardio_stroke-024", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT; mẩu: hạn tối đa bắt đầu DAPT clopidogrel (7 ngày) (khác vai trò)"}
+{"atom_id": "A-3312_2024-p001-009", "record_id": "F-cardio_stroke-054", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (ESO); mẩu: hạn tối đa bắt đầu DAPT clopidogrel (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-009", "record_id": "F-cardio_stroke-023", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (UK); mẩu: hạn tối đa bắt đầu DAPT clopidogrel (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-009", "record_id": "F-cardio_stroke-059", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (ESO); mẩu: hạn tối đa bắt đầu DAPT clopidogrel (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-009", "record_id": "F-cardio_stroke-028", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (UK); mẩu: hạn tối đa bắt đầu DAPT clopidogrel (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-009", "record_id": "F-cardio_stroke-070", "decision": "no", "note": "bản ghi: bắt đầu hạ HA trong 2 giờ, chảy máu não (ESO); mẩu: hạn tối đa bắt đầu DAPT clopidogrel (7 ngày) (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-021", "decision": "match", "note": "cùng liều aspirin ban đầu trong DAPT aspirin+clopidogrel (UK 300 mg ↔ 81–325 mg)"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-062", "decision": "partial", "note": "cùng liều aspirin ban đầu trong DAPT; bản ghi: phối hợp ticagrelor (ESO 300/325 mg); mẩu: phối hợp clopidogrel"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-056", "decision": "no", "note": "bản ghi: liều nạp clopidogrel (ESO); mẩu: aspirin ban đầu, DAPT clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-060", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (ESO); mẩu: aspirin ban đầu, DAPT clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-025", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (UK); mẩu: aspirin ban đầu, DAPT clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-019", "decision": "no", "note": "bản ghi: liều nạp clopidogrel (UK); mẩu: aspirin ban đầu, DAPT clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-026", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (UK); mẩu: aspirin ban đầu, DAPT clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-010", "record_id": "F-cardio_stroke-061", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (ESO); mẩu: aspirin ban đầu, DAPT clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-011", "record_id": "F-cardio_stroke-022", "decision": "match", "note": "cùng liều aspirin duy trì trong DAPT aspirin+clopidogrel (UK 75 ↔ 81–100 mg/ngày)"}
+{"atom_id": "A-3312_2024-p001-011", "record_id": "F-cardio_stroke-020", "decision": "no", "note": "bản ghi: liều duy trì clopidogrel (UK); mẩu: aspirin duy trì, DAPT clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-011", "record_id": "F-cardio_stroke-063", "decision": "partial", "note": "cùng liều aspirin duy trì trong DAPT; bản ghi: phối hợp ticagrelor (ESO 75–100 mg); mẩu: phối hợp clopidogrel"}
+{"atom_id": "A-3312_2024-p001-011", "record_id": "F-cardio_stroke-084", "decision": "no", "note": "bản ghi: aspirin duy trì dài hạn sau nhồi máu não; mẩu: aspirin duy trì, DAPT clopidogrel (khác giai đoạn điều trị)"}
+{"atom_id": "A-3312_2024-p001-012", "record_id": "F-cardio_stroke-056", "decision": "match", "note": "cùng liều nạp clopidogrel trong DAPT sau đột quỵ nhẹ/TIA (ESO gợi ý 300 mg)"}
+{"atom_id": "A-3312_2024-p001-012", "record_id": "F-cardio_stroke-060", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (ESO); mẩu: liều nạp clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-012", "record_id": "F-cardio_stroke-025", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (UK); mẩu: liều nạp clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-012", "record_id": "F-cardio_stroke-019", "decision": "match", "note": "cùng liều nạp clopidogrel trong DAPT sau đột quỵ nhẹ/TIA (UK 300 mg)"}
+{"atom_id": "A-3312_2024-p001-012", "record_id": "F-cardio_stroke-021", "decision": "no", "note": "bản ghi: aspirin ban đầu, DAPT clopidogrel (UK); mẩu: liều nạp clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-012", "record_id": "F-cardio_stroke-061", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (ESO); mẩu: liều nạp clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-012", "record_id": "F-cardio_stroke-026", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (UK); mẩu: liều nạp clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-013", "record_id": "F-cardio_stroke-020", "decision": "match", "note": "cùng liều duy trì clopidogrel 75 mg/ngày trong DAPT sau đột quỵ nhẹ/TIA (UK)"}
+{"atom_id": "A-3312_2024-p001-013", "record_id": "F-cardio_stroke-022", "decision": "no", "note": "bản ghi: aspirin duy trì, DAPT clopidogrel (UK); mẩu: liều duy trì clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-013", "record_id": "F-cardio_stroke-063", "decision": "no", "note": "bản ghi: aspirin duy trì, DAPT ticagrelor (ESO); mẩu: liều duy trì clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-013", "record_id": "F-cardio_stroke-084", "decision": "no", "note": "bản ghi: aspirin duy trì dài hạn sau nhồi máu não (WHO); mẩu: liều duy trì clopidogrel (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-014", "record_id": "F-cardio_stroke-054", "decision": "match", "note": "cùng thời gian dùng DAPT aspirin+clopidogrel (ESO 21 ngày ↔ 21–90 ngày)"}
+{"atom_id": "A-3312_2024-p001-014", "record_id": "F-cardio_stroke-023", "decision": "match", "note": "cùng thời gian dùng DAPT aspirin+clopidogrel (UK 21 ngày ↔ 21–90 ngày)"}
+{"atom_id": "A-3312_2024-p001-014", "record_id": "F-cardio_stroke-059", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (ESO); mẩu: thời gian DAPT clopidogrel (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-014", "record_id": "F-cardio_stroke-028", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (UK); mẩu: thời gian DAPT clopidogrel (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-014", "record_id": "F-cardio_stroke-055", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT (ESO); mẩu: thời gian DAPT clopidogrel (khác slot)"}
+{"atom_id": "A-3312_2024-p001-014", "record_id": "F-cardio_stroke-024", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT (UK); mẩu: thời gian DAPT clopidogrel (khác slot)"}
+{"atom_id": "A-3312_2024-p001-015", "record_id": "F-cardio_stroke-058", "decision": "match", "note": "cùng ngưỡng ABCD2 chỉ định DAPT aspirin+ticagrelor; bản ghi thêm 'hoặc đặc điểm nguy cơ cao khác'"}
+{"atom_id": "A-3312_2024-p001-015", "record_id": "F-cardio_stroke-057", "decision": "no", "note": "bản ghi: NIHSS ≤5 chỉ định DAPT ticagrelor (ESO); mẩu: ABCD2 chỉ định DAPT ticagrelor (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-015", "record_id": "F-cardio_stroke-052", "decision": "no", "note": "bản ghi: NIHSS ≤3 chỉ định DAPT clopidogrel (ESO); mẩu: ABCD2 chỉ định DAPT ticagrelor (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-015", "record_id": "F-cardio_stroke-053", "decision": "no", "note": "bản ghi: ABCD2 ≥4 chỉ định DAPT clopidogrel (ESO); mẩu: ABCD2 chỉ định DAPT ticagrelor (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-016", "record_id": "F-cardio_stroke-057", "decision": "match", "note": "cùng ngưỡng NIHSS chỉ định DAPT aspirin+ticagrelor sau đột quỵ nhẹ"}
+{"atom_id": "A-3312_2024-p001-016", "record_id": "F-cardio_stroke-052", "decision": "no", "note": "bản ghi: NIHSS ≤3 chỉ định DAPT clopidogrel (ESO); mẩu: NIHSS chỉ định DAPT ticagrelor (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-016", "record_id": "F-cardio_stroke-058", "decision": "no", "note": "bản ghi: ABCD2 ≥6 chỉ định DAPT ticagrelor (ESO); mẩu: NIHSS chỉ định DAPT ticagrelor (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-016", "record_id": "F-cardio_stroke-053", "decision": "no", "note": "bản ghi: ABCD2 ≥4 chỉ định DAPT clopidogrel (ESO); mẩu: NIHSS chỉ định DAPT ticagrelor (khác thang điểm)"}
+{"atom_id": "A-3312_2024-p001-016", "record_id": "F-cardio_stroke-035", "decision": "no", "note": "bản ghi: INR đích van cơ học/rung nhĩ do van (UK); mẩu: NIHSS chỉ định DAPT ticagrelor (khác slot)"}
+{"atom_id": "A-3312_2024-p001-017", "record_id": "F-cardio_stroke-055", "decision": "match", "note": "cùng thời điểm bắt đầu DAPT tính từ khởi phát (≤24 giờ); bản ghi không tách theo phác đồ"}
+{"atom_id": "A-3312_2024-p001-017", "record_id": "F-cardio_stroke-024", "decision": "match", "note": "cùng thời điểm bắt đầu DAPT tính từ khởi phát (≤24 giờ); bản ghi không tách theo phác đồ"}
+{"atom_id": "A-3312_2024-p001-017", "record_id": "F-cardio_stroke-059", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (ESO); mẩu: thời điểm tối ưu bắt đầu DAPT ticagrelor (khác slot)"}
+{"atom_id": "A-3312_2024-p001-017", "record_id": "F-cardio_stroke-028", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (UK); mẩu: thời điểm tối ưu bắt đầu DAPT ticagrelor (khác slot)"}
+{"atom_id": "A-3312_2024-p001-017", "record_id": "F-cardio_stroke-054", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (ESO); mẩu: thời điểm tối ưu bắt đầu DAPT ticagrelor (khác slot)"}
+{"atom_id": "A-3312_2024-p001-017", "record_id": "F-cardio_stroke-023", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (UK); mẩu: thời điểm tối ưu bắt đầu DAPT ticagrelor (khác slot)"}
+{"atom_id": "A-3312_2024-p001-018", "record_id": "F-cardio_stroke-055", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT; mẩu: hạn tối đa bắt đầu DAPT ticagrelor (7 ngày) (khác vai trò)"}
+{"atom_id": "A-3312_2024-p001-018", "record_id": "F-cardio_stroke-024", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT; mẩu: hạn tối đa bắt đầu DAPT ticagrelor (7 ngày) (khác vai trò)"}
+{"atom_id": "A-3312_2024-p001-018", "record_id": "F-cardio_stroke-059", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (ESO); mẩu: hạn tối đa bắt đầu DAPT ticagrelor (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-018", "record_id": "F-cardio_stroke-028", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (UK); mẩu: hạn tối đa bắt đầu DAPT ticagrelor (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-018", "record_id": "F-cardio_stroke-054", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (ESO); mẩu: hạn tối đa bắt đầu DAPT ticagrelor (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-018", "record_id": "F-cardio_stroke-023", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (UK); mẩu: hạn tối đa bắt đầu DAPT ticagrelor (7 ngày) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-019", "record_id": "F-cardio_stroke-062", "decision": "match", "note": "cùng liều aspirin ban đầu trong DAPT aspirin+ticagrelor (ESO 300/325 mg ↔ 81–325 mg)"}
+{"atom_id": "A-3312_2024-p001-019", "record_id": "F-cardio_stroke-060", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (ESO); mẩu: aspirin ban đầu, DAPT ticagrelor (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-019", "record_id": "F-cardio_stroke-025", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (UK); mẩu: aspirin ban đầu, DAPT ticagrelor (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-019", "record_id": "F-cardio_stroke-021", "decision": "partial", "note": "cùng liều aspirin ban đầu trong DAPT; bản ghi: phối hợp clopidogrel (UK 300 mg); mẩu: phối hợp ticagrelor"}
+{"atom_id": "A-3312_2024-p001-019", "record_id": "F-cardio_stroke-061", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (ESO); mẩu: aspirin ban đầu, DAPT ticagrelor (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-019", "record_id": "F-cardio_stroke-026", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (UK); mẩu: aspirin ban đầu, DAPT ticagrelor (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-020", "record_id": "F-cardio_stroke-063", "decision": "match", "note": "cùng liều aspirin duy trì trong DAPT aspirin+ticagrelor (ESO 75–100 ↔ 81–100 mg/ngày)"}
+{"atom_id": "A-3312_2024-p001-020", "record_id": "F-cardio_stroke-022", "decision": "partial", "note": "cùng liều aspirin duy trì trong DAPT; bản ghi: phối hợp clopidogrel (UK 75 mg); mẩu: phối hợp ticagrelor"}
+{"atom_id": "A-3312_2024-p001-020", "record_id": "F-cardio_stroke-084", "decision": "no", "note": "bản ghi: aspirin duy trì dài hạn sau nhồi máu não (WHO); mẩu: aspirin duy trì, DAPT ticagrelor (khác giai đoạn điều trị)"}
+{"atom_id": "A-3312_2024-p001-021", "record_id": "F-cardio_stroke-060", "decision": "match", "note": "cùng liều nạp ticagrelor 180 mg trong DAPT (ESO)"}
+{"atom_id": "A-3312_2024-p001-021", "record_id": "F-cardio_stroke-025", "decision": "match", "note": "cùng liều nạp ticagrelor 180 mg trong DAPT (UK)"}
+{"atom_id": "A-3312_2024-p001-021", "record_id": "F-cardio_stroke-061", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (ESO); mẩu: liều nạp ticagrelor (khác giai đoạn liều: nạp ↔ duy trì)"}
+{"atom_id": "A-3312_2024-p001-021", "record_id": "F-cardio_stroke-026", "decision": "no", "note": "bản ghi: liều duy trì ticagrelor (UK); mẩu: liều nạp ticagrelor (khác giai đoạn liều: nạp ↔ duy trì)"}
+{"atom_id": "A-3312_2024-p001-021", "record_id": "F-cardio_stroke-062", "decision": "no", "note": "bản ghi: aspirin ban đầu, DAPT ticagrelor (ESO); mẩu: liều nạp ticagrelor (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-021", "record_id": "F-cardio_stroke-021", "decision": "no", "note": "bản ghi: aspirin ban đầu, DAPT clopidogrel (UK); mẩu: liều nạp ticagrelor (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-022", "record_id": "F-cardio_stroke-059", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (ESO); mẩu: khoảng cách nạp ticagrelor → liều kế (12 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-022", "record_id": "F-cardio_stroke-028", "decision": "no", "note": "bản ghi: thời gian DAPT ticagrelor (UK); mẩu: khoảng cách nạp ticagrelor → liều kế (12 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-022", "record_id": "F-cardio_stroke-054", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (ESO); mẩu: khoảng cách nạp ticagrelor → liều kế (12 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-022", "record_id": "F-cardio_stroke-023", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (UK); mẩu: khoảng cách nạp ticagrelor → liều kế (12 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-022", "record_id": "F-cardio_stroke-055", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT (ESO); mẩu: khoảng cách nạp ticagrelor → liều kế (12 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-022", "record_id": "F-cardio_stroke-024", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT (UK); mẩu: khoảng cách nạp ticagrelor → liều kế (12 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-023", "record_id": "F-cardio_stroke-061", "decision": "match", "note": "cùng liều duy trì ticagrelor mỗi lần (90 mg, ngày 2 lần) trong DAPT (ESO)"}
+{"atom_id": "A-3312_2024-p001-023", "record_id": "F-cardio_stroke-026", "decision": "match", "note": "cùng liều duy trì ticagrelor mỗi lần (90 mg, ngày 2 lần) trong DAPT (UK)"}
+{"atom_id": "A-3312_2024-p001-023", "record_id": "F-cardio_stroke-060", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (ESO); mẩu: liều duy trì ticagrelor mỗi lần (khác giai đoạn liều: nạp ↔ duy trì)"}
+{"atom_id": "A-3312_2024-p001-023", "record_id": "F-cardio_stroke-025", "decision": "no", "note": "bản ghi: liều nạp ticagrelor (UK); mẩu: liều duy trì ticagrelor mỗi lần (khác giai đoạn liều: nạp ↔ duy trì)"}
+{"atom_id": "A-3312_2024-p001-023", "record_id": "F-cardio_stroke-062", "decision": "no", "note": "bản ghi: aspirin ban đầu, DAPT ticagrelor (ESO); mẩu: liều duy trì ticagrelor mỗi lần (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-023", "record_id": "F-cardio_stroke-021", "decision": "no", "note": "bản ghi: aspirin ban đầu, DAPT clopidogrel (UK); mẩu: liều duy trì ticagrelor mỗi lần (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-023", "record_id": "F-cardio_stroke-018", "decision": "no", "note": "bản ghi: aspirin 300 mg ngay khi nghi TIA (UK); mẩu: liều duy trì ticagrelor mỗi lần (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-024", "record_id": "F-cardio_stroke-027", "decision": "match", "note": "cùng số lần dùng ticagrelor duy trì mỗi ngày (2 lần) trong DAPT"}
+{"atom_id": "A-3312_2024-p001-025", "record_id": "F-cardio_stroke-059", "decision": "match", "note": "cùng thời gian dùng DAPT aspirin+ticagrelor 30 ngày (ESO)"}
+{"atom_id": "A-3312_2024-p001-025", "record_id": "F-cardio_stroke-028", "decision": "match", "note": "cùng thời gian dùng DAPT aspirin+ticagrelor 30 ngày (UK)"}
+{"atom_id": "A-3312_2024-p001-025", "record_id": "F-cardio_stroke-054", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (ESO); mẩu: thời gian DAPT ticagrelor (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-025", "record_id": "F-cardio_stroke-023", "decision": "no", "note": "bản ghi: thời gian DAPT clopidogrel (UK); mẩu: thời gian DAPT ticagrelor (khác phác đồ)"}
+{"atom_id": "A-3312_2024-p001-025", "record_id": "F-cardio_stroke-055", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT (ESO); mẩu: thời gian DAPT ticagrelor (khác slot)"}
+{"atom_id": "A-3312_2024-p001-025", "record_id": "F-cardio_stroke-024", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT (UK); mẩu: thời gian DAPT ticagrelor (khác slot)"}
+{"atom_id": "A-3312_2024-p001-027", "record_id": "F-cardio_stroke-035", "decision": "partial", "note": "cùng INR đích VKA; bản ghi: van cơ học/rung nhĩ do van gộp; mẩu: van hai lá cơ học/hẹp hai lá vừa-nặng"}
+{"atom_id": "A-3312_2024-p001-027", "record_id": "F-cardio_stroke-042", "decision": "no", "note": "bản ghi: INR 2–3 trong huyết khối TM não (UK); mẩu: INR đích, van hai lá cơ học/hẹp hai lá (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-028", "record_id": "F-cardio_stroke-042", "decision": "no", "note": "bản ghi: INR 2–3 trong huyết khối TM não (UK); mẩu: INR đích, van sinh học 3–6 tháng đầu (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-028", "record_id": "F-cardio_stroke-035", "decision": "no", "note": "bản ghi: INR đích van cơ học/rung nhĩ do van; mẩu: van sinh học 3–6 tháng đầu (khác quần thể cơ bản)"}
+{"atom_id": "A-3312_2024-p001-028", "record_id": "F-cardio_stroke-016", "decision": "no", "note": "bản ghi: NIHSS ≥10 lấy huyết khối thân nền (UK); mẩu: INR đích, van sinh học 3–6 tháng đầu (khác slot)"}
+{"atom_id": "A-3312_2024-p001-028", "record_id": "F-cardio_stroke-013", "decision": "no", "note": "bản ghi: mRS ≤1 khi lấy huyết khối 6–24 giờ (UK); mẩu: INR đích, van sinh học 3–6 tháng đầu (khác slot)"}
+{"atom_id": "A-3312_2024-p001-028", "record_id": "F-cardio_stroke-065", "decision": "no", "note": "bản ghi: NIHSS ≥10 lấy huyết khối thân nền (ESO); mẩu: INR đích, van sinh học 3–6 tháng đầu (khác slot)"}
+{"atom_id": "A-3312_2024-p001-028", "record_id": "F-cardio_stroke-006", "decision": "no", "note": "bản ghi: tỷ số bất tương xứng tưới máu (UK); mẩu: INR đích, van sinh học 3–6 tháng đầu (khác slot)"}
+{"atom_id": "A-3312_2024-p001-029", "record_id": "F-cardio_stroke-043", "decision": "no", "note": "bản ghi: thời gian kháng đông, huyết khối TM não (UK); mẩu: thời gian VKA sau thay van sinh học (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-030", "record_id": "F-cardio_stroke-084", "decision": "partial", "note": "cùng liều aspirin duy trì dài hạn; bản ghi: sau nhồi máu não nói chung (tuyến cơ sở); mẩu: sau thay van sinh học"}
+{"atom_id": "A-3312_2024-p001-030", "record_id": "F-cardio_stroke-063", "decision": "no", "note": "bản ghi: aspirin duy trì, DAPT ticagrelor (ESO); mẩu: aspirin duy trì sau VKA, van sinh học (khác giai đoạn điều trị)"}
+{"atom_id": "A-3312_2024-p001-030", "record_id": "F-cardio_stroke-022", "decision": "no", "note": "bản ghi: aspirin duy trì, DAPT clopidogrel (UK); mẩu: aspirin duy trì sau VKA, van sinh học (khác giai đoạn điều trị)"}
+{"atom_id": "A-3312_2024-p001-031", "record_id": "F-cardio_stroke-002", "decision": "no", "note": "bản ghi: thuốc tiêu sợi huyết (UK); mẩu: thuốc duy trì sau VKA, van sinh học (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-031", "record_id": "F-cardio_stroke-067", "decision": "no", "note": "bản ghi: tenecteplase trước lấy huyết khối cơ học (ESO); mẩu: thuốc duy trì sau VKA, van sinh học (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-032", "record_id": "F-cardio_stroke-074", "decision": "match", "note": "cùng HA đích dự phòng thứ phát sau TIA/nhồi máu não (<130/80)"}
+{"atom_id": "A-3312_2024-p001-032", "record_id": "F-cardio_stroke-083", "decision": "partial", "note": "cùng HA đích <130/80; bản ghi: THA nguy cơ cao gồm đột quỵ (tuyến cơ sở); mẩu: sau TIA/đột quỵ nhẹ có THA"}
+{"atom_id": "A-3312_2024-p001-032", "record_id": "F-cardio_stroke-044", "decision": "no", "note": "bản ghi: HA <185/110 trước tiêu sợi huyết (ESO); mẩu: HA đích sau TIA/đột quỵ nhẹ có THA (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-032", "record_id": "F-cardio_stroke-008", "decision": "no", "note": "bản ghi: HA <185/110 trước tiêu sợi huyết (UK); mẩu: HA đích sau TIA/đột quỵ nhẹ có THA (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-032", "record_id": "F-cardio_stroke-045", "decision": "no", "note": "bản ghi: HA <180/105 trong/24 giờ sau tiêu sợi huyết (ESO); mẩu: HA đích sau TIA/đột quỵ nhẹ có THA (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-032", "record_id": "F-cardio_stroke-050", "decision": "no", "note": "bản ghi: ngưỡng hạ áp HA >220/120 khi không tái tưới máu (ESO); mẩu: HA đích sau TIA/đột quỵ nhẹ có THA (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-033", "record_id": "F-cardio_stroke-075", "decision": "match", "note": "cùng LDL-C đích dự phòng thứ phát sau TIA/nhồi máu não (<1,8 mmol/L ≈ <70 mg/dL)"}
+{"atom_id": "A-3312_2024-p001-033", "record_id": "F-cardio_stroke-038", "decision": "no", "note": "bản ghi: đích glucose máu đột quỵ cấp (UK); mẩu: LDL-C đích sau TIA/đột quỵ nhẹ (khác slot)"}
+{"atom_id": "A-3312_2024-p001-033", "record_id": "F-cardio_stroke-031", "decision": "match", "note": "cùng LDL-C đích dự phòng thứ phát sau TIA/nhồi máu não (UK <1,8 mmol/L)"}
+{"atom_id": "A-3312_2024-p001-039", "record_id": "F-cardio_stroke-033", "decision": "match", "note": "cùng mức hẹp ĐM cảnh có triệu chứng chỉ định can thiệp (50–99%); bản ghi chỉ nêu bóc nội mạc"}
+{"atom_id": "A-3312_2024-p001-041", "record_id": "F-cardio_stroke-043", "decision": "no", "note": "bản ghi: thời gian kháng đông, huyết khối TM não (UK); mẩu: thời gian tối thiểu aspirin/VKA, lóc tách nội sọ (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-041", "record_id": "F-cardio_stroke-095", "decision": "no", "note": "bản ghi: ICD tiên phát: sống thêm tối thiểu (AHA); mẩu: thời gian tối thiểu aspirin/VKA, lóc tách nội sọ (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-043", "record_id": "F-cardio_stroke-035", "decision": "partial", "note": "cùng INR đích VKA; bản ghi: van cơ học + rung nhĩ do van gộp; mẩu: rung nhĩ có bệnh van tim"}
+{"atom_id": "A-3312_2024-p001-043", "record_id": "F-cardio_stroke-042", "decision": "no", "note": "bản ghi: INR 2–3 trong huyết khối TM não (UK); mẩu: INR đích, rung nhĩ có bệnh van (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-044", "record_id": "F-cardio_stroke-042", "decision": "no", "note": "bản ghi: INR 2–3 trong huyết khối TM não (UK); mẩu: INR đích, bệnh van nặng/van cơ học (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-044", "record_id": "F-cardio_stroke-035", "decision": "partial", "note": "cùng INR đích VKA; bản ghi: van cơ học + rung nhĩ do van gộp; mẩu: hẹp/hở nặng van hai lá hoặc van cơ học"}
+{"atom_id": "A-3312_2024-p001-046", "record_id": "F-cardio_stroke-043", "decision": "no", "note": "bản ghi: thời gian kháng đông, huyết khối TM não (UK); mẩu: thời gian tối thiểu VKA, huyết khối nhĩ trái (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-046", "record_id": "F-cardio_stroke-095", "decision": "no", "note": "bản ghi: ICD tiên phát: sống thêm tối thiểu (AHA); mẩu: thời gian tối thiểu VKA, huyết khối nhĩ trái (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-055", "record_id": "F-cardio_stroke-030", "decision": "no", "note": "bản ghi: HATT phòng khám <130, dự phòng thứ phát; mẩu: điểm ABCD2: ngưỡng HATT (khác câu hỏi)"}
+{"atom_id": "A-3312_2024-p001-055", "record_id": "F-cardio_stroke-086", "decision": "no", "note": "bản ghi: HATT <130 ở THA có bệnh tim mạch; mẩu: điểm ABCD2: ngưỡng HATT (khác câu hỏi: mục điểm ABCD2 ↔ đích điều trị)"}
+{"atom_id": "A-3312_2024-p001-055", "record_id": "F-cardio_stroke-071", "decision": "no", "note": "bản ghi: mức giảm HATT tối đa, chảy máu não; mẩu: điểm ABCD2: ngưỡng HATT (khác câu hỏi: mục điểm ABCD2 ↔ đích điều trị)"}
+{"atom_id": "A-3312_2024-p001-055", "record_id": "F-cardio_stroke-049", "decision": "no", "note": "bản ghi: HATT <140 trong chảy máu não (ESO); mẩu: điểm ABCD2: ngưỡng HATT (khác câu hỏi: mục điểm ABCD2 ↔ đích điều trị)"}
+{"atom_id": "A-3312_2024-p001-055", "record_id": "F-cardio_stroke-069", "decision": "no", "note": "bản ghi: HATT <140 trong chảy máu não <30 mL; mẩu: điểm ABCD2: ngưỡng HATT (khác câu hỏi)"}
+{"atom_id": "A-3312_2024-p001-055", "record_id": "F-cardio_stroke-036", "decision": "no", "note": "bản ghi: HATT đích trong chảy máu não (UK); mẩu: điểm ABCD2: ngưỡng HATT (khác câu hỏi: mục điểm ABCD2 ↔ đích điều trị)"}
+{"atom_id": "A-3312_2024-p001-056", "record_id": "F-cardio_stroke-030", "decision": "no", "note": "bản ghi: HATT phòng khám <130, dự phòng thứ phát; mẩu: điểm ABCD2: ngưỡng HATTr (khác câu hỏi)"}
+{"atom_id": "A-3312_2024-p001-056", "record_id": "F-cardio_stroke-086", "decision": "no", "note": "bản ghi: HATT <130 ở THA có bệnh tim mạch; mẩu: điểm ABCD2: ngưỡng HATTr (khác câu hỏi: mục điểm ABCD2 ↔ đích điều trị)"}
+{"atom_id": "A-3312_2024-p001-056", "record_id": "F-cardio_stroke-049", "decision": "no", "note": "bản ghi: HATT <140 trong chảy máu não; mẩu: điểm ABCD2: ngưỡng HATTr (khác câu hỏi: mục điểm ABCD2 ↔ đích điều trị)"}
+{"atom_id": "A-3312_2024-p001-056", "record_id": "F-cardio_stroke-069", "decision": "no", "note": "bản ghi: HATT <140 trong chảy máu não <30 mL; mẩu: điểm ABCD2: ngưỡng HATTr (khác câu hỏi)"}
+{"atom_id": "A-3312_2024-p001-056", "record_id": "F-cardio_stroke-036", "decision": "no", "note": "bản ghi: HATT đích trong chảy máu não (UK); mẩu: điểm ABCD2: ngưỡng HATTr (khác câu hỏi: mục điểm ABCD2 ↔ đích điều trị)"}
+{"atom_id": "A-3312_2024-p001-076", "record_id": "F-cardio_stroke-039", "decision": "match", "note": "cùng ngưỡng SpO2 bổ sung oxy: ≤94 ≡ <95 với SpO2 nguyên (mã sẽ thấy lệch 1)"}
+{"atom_id": "A-3312_2024-p001-077", "record_id": "F-cardio_stroke-039", "decision": "no", "note": "bản ghi: ngưỡng bắt đầu bổ sung oxy (<95%); mẩu: mức cần duy trì (>94%) (khác vai trò, dễ tạo xung đột giả)"}
+{"atom_id": "A-3312_2024-p001-079", "record_id": "F-cardio_stroke-002", "decision": "no", "note": "bản ghi: thuốc tiêu sợi huyết (UK); mẩu: thuốc hạ sốt, nhồi máu não cấp (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-080", "record_id": "F-cardio_stroke-081", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết 3 giờ (ESO 2008); mẩu: thời gian theo dõi HA sát (24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-080", "record_id": "F-cardio_stroke-068", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết <4,5 giờ (ESO); mẩu: thời gian theo dõi HA sát (24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-080", "record_id": "F-cardio_stroke-001", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết 4,5 giờ (UK); mẩu: thời gian theo dõi HA sát (24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-080", "record_id": "F-cardio_stroke-070", "decision": "no", "note": "bản ghi: bắt đầu hạ HA trong 2 giờ, chảy máu não (ESO); mẩu: thời gian theo dõi HA sát (24 giờ) (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-080", "record_id": "F-cardio_stroke-037", "decision": "no", "note": "bản ghi: thời gian duy trì HATT đích, chảy máu não (UK); mẩu: thời gian theo dõi HA sát (24 giờ) (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-080", "record_id": "F-cardio_stroke-055", "decision": "no", "note": "bản ghi: thời điểm bắt đầu DAPT (ESO); mẩu: thời gian theo dõi HA sát (24 giờ) (khác slot)"}
+{"atom_id": "A-3312_2024-p001-082", "record_id": "F-cardio_stroke-002", "decision": "no", "note": "bản ghi: thuốc tiêu sợi huyết (UK); mẩu: thuốc vận mạch khi tụt HA, nhồi máu não (khác thuốc)"}
+{"atom_id": "A-3312_2024-p001-082", "record_id": "F-cardio_stroke-073", "decision": "no", "note": "bản ghi: nimodipin, chảy máu dưới nhện (ESO); mẩu: thuốc vận mạch khi tụt HA, nhồi máu não (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-083", "record_id": "F-cardio_stroke-044", "decision": "match", "note": "cùng HA đích trước tiêu sợi huyết TM (<185/110) (ESO)"}
+{"atom_id": "A-3312_2024-p001-083", "record_id": "F-cardio_stroke-008", "decision": "match", "note": "cùng HA đích trước tiêu sợi huyết TM (<185/110) (UK)"}
+{"atom_id": "A-3312_2024-p001-083", "record_id": "F-cardio_stroke-045", "decision": "no", "note": "bản ghi: HA <180/105 trong/24 giờ sau tiêu sợi huyết; mẩu: HA đích trước tiêu sợi huyết (khác giai đoạn)"}
+{"atom_id": "A-3312_2024-p001-083", "record_id": "F-cardio_stroke-050", "decision": "no", "note": "bản ghi: ngưỡng hạ áp HA >220/120 khi không tái tưới máu (ESO); mẩu: HA đích trước tiêu sợi huyết TM (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-083", "record_id": "F-cardio_stroke-074", "decision": "no", "note": "bản ghi: HA đích <130/80 dự phòng thứ phát (ESO); mẩu: HA đích trước tiêu sợi huyết TM (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-083", "record_id": "F-cardio_stroke-046", "decision": "no", "note": "bản ghi: HA <180/105 sau lấy huyết khối cơ học (ESO); mẩu: HA đích trước tiêu sợi huyết TM (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-083", "record_id": "F-cardio_stroke-083", "decision": "no", "note": "bản ghi: HA đích <130/80 người nguy cơ cao (WHO HEARTS); mẩu: HA đích trước tiêu sợi huyết TM (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-084", "record_id": "F-cardio_stroke-044", "decision": "no", "note": "bản ghi: HA <185/110 trước tiêu sợi huyết; mẩu: HA duy trì sau tiêu sợi huyết TM (khác thời điểm)"}
+{"atom_id": "A-3312_2024-p001-084", "record_id": "F-cardio_stroke-008", "decision": "no", "note": "bản ghi: HA <185/110 trước tiêu sợi huyết; mẩu: HA duy trì sau tiêu sợi huyết TM (khác thời điểm)"}
+{"atom_id": "A-3312_2024-p001-084", "record_id": "F-cardio_stroke-045", "decision": "match", "note": "cùng HA duy trì trong 24 giờ sau tiêu sợi huyết TM (<180/105)"}
+{"atom_id": "A-3312_2024-p001-084", "record_id": "F-cardio_stroke-046", "decision": "no", "note": "bản ghi: HA <180/105 sau lấy huyết khối cơ học; mẩu: sau tiêu sợi huyết TM (khác can thiệp tái tưới máu)"}
+{"atom_id": "A-3312_2024-p001-084", "record_id": "F-cardio_stroke-074", "decision": "no", "note": "bản ghi: HA đích <130/80 dự phòng thứ phát (ESO); mẩu: HA duy trì sau tiêu sợi huyết TM (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-084", "record_id": "F-cardio_stroke-050", "decision": "no", "note": "bản ghi: ngưỡng hạ áp HA >220/120 khi không tái tưới máu (ESO); mẩu: HA duy trì sau tiêu sợi huyết TM (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-084", "record_id": "F-cardio_stroke-083", "decision": "no", "note": "bản ghi: HA đích <130/80 người nguy cơ cao (WHO HEARTS); mẩu: HA duy trì sau tiêu sợi huyết TM (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-085", "record_id": "F-cardio_stroke-037", "decision": "no", "note": "bản ghi: thời gian duy trì HATT đích, chảy máu não; mẩu: thời gian duy trì HA <180/105 sau tiêu sợi huyết (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-085", "record_id": "F-cardio_stroke-081", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết 3 giờ (ESO 2008); mẩu: thời gian duy trì HA <180/105 sau tiêu sợi huyết (khác slot)"}
+{"atom_id": "A-3312_2024-p001-085", "record_id": "F-cardio_stroke-068", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết <4,5 giờ (ESO); mẩu: thời gian duy trì HA <180/105 sau tiêu sợi huyết (khác slot)"}
+{"atom_id": "A-3312_2024-p001-085", "record_id": "F-cardio_stroke-001", "decision": "no", "note": "bản ghi: cửa sổ tiêu sợi huyết 4,5 giờ (UK); mẩu: thời gian duy trì HA <180/105 sau tiêu sợi huyết (khác slot)"}
+{"atom_id": "A-3312_2024-p001-085", "record_id": "F-cardio_stroke-070", "decision": "no", "note": "bản ghi: bắt đầu hạ HA trong 2 giờ, chảy máu não; mẩu: thời gian duy trì HA <180/105 sau tiêu sợi huyết (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-085", "record_id": "F-cardio_stroke-094", "decision": "no", "note": "bản ghi: ICD tiên phát: chờ sau NMCT (AHA); mẩu: thời gian duy trì HA <180/105 sau tiêu sợi huyết (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-086", "record_id": "F-cardio_stroke-030", "decision": "no", "note": "bản ghi: HATT phòng khám <130, dự phòng thứ phát; mẩu: HATT không hạ xuống, 72 giờ sau tiêu sợi huyết (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-086", "record_id": "F-cardio_stroke-069", "decision": "no", "note": "bản ghi: HATT <140 trong chảy máu não <30 mL (ESO); mẩu: HATT không hạ xuống, 72 giờ sau tiêu sợi huyết (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-086", "record_id": "F-cardio_stroke-049", "decision": "no", "note": "bản ghi: HATT <140 trong chảy máu não (ESO); mẩu: HATT không hạ xuống, 72 giờ sau tiêu sợi huyết (khác bệnh)"}
+{"atom_id": "A-3312_2024-p001-086", "record_id": "F-cardio_stroke-047", "decision": "no", "note": "bản ghi: HATT đích <180 sau lấy huyết khối (không hạ <140); mẩu: không hạ 130–140 sau tiêu sợi huyết TM, 72 giờ"}
+{"atom_id": "A-3312_2024-p001-086", "record_id": "F-cardio_stroke-086", "decision": "no", "note": "bản ghi: HATT <130 ở THA có bệnh tim mạch; mẩu: HATT không hạ xuống, 72 giờ sau tiêu sợi huyết (khác bối cảnh)"}
+{"atom_id": "A-3312_2024-p001-086", "record_id": "F-cardio_stroke-048", "decision": "no", "note": "bản ghi: không hạ HATT <140 trong 24 giờ sau lấy huyết khối; mẩu: sau tiêu sợi huyết TM, 72 giờ (khác can thiệp)"}
