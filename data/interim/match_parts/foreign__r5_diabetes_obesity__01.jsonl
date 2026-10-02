@@ -24,7 +24,7 @@
 {"atom_id": "A-1470_2024-019", "record_id": "F-diabetes_obesity-087", "decision": "no", "note": "khác câu hỏi: ngưỡng glucose đói chẩn đoán ĐTĐTK (NPDNG 75 g) ↔ khoảng glucose đói 'bình thường' lần khám đầu"}
 {"atom_id": "A-1470_2024-019", "record_id": "F-pilot-dm-08-1", "decision": "no", "note": "khác câu hỏi: ngưỡng glucose đói chẩn đoán ĐTĐTK (NPDNG 75 g) ↔ khoảng glucose đói 'bình thường' lần khám đầu"}
 {"atom_id": "A-1470_2024-019", "record_id": "F-pilot-dm-08-2", "decision": "no", "note": "khác câu hỏi: ngưỡng glucose đói chẩn đoán ĐTĐTK (NPDNG 75 g) ↔ khoảng glucose đói 'bình thường' lần khám đầu"}
-{"atom_id": "A-1470_2024-020", "record_id": "F-diabetes_obesity-109", "decision": "partial", "note": "hai phía một mốc 200 mg/dL; mẩu: giới hạn 'bình thường' (≤199), bản ghi: ngưỡng ĐTĐ rõ ≥200 cần xác nhận"}
+{"atom_id": "A-1470_2024-020", "record_id": "F-diabetes_obesity-109", "decision": "no", "note": "khác phân loại: giới hạn 'bình thường' (≤199) ↔ ngưỡng ĐTĐ rõ (≥200); ghép sẽ tạo xung đột giả 199 so với 200"}
 {"atom_id": "A-1470_2024-020", "record_id": "F-diabetes_obesity-107", "decision": "no", "note": "khác câu hỏi: ngưỡng glucose đói chẩn đoán ĐTĐ rõ ở thai phụ ↔ giới hạn glucose bất kỳ 'bình thường' lần khám đầu"}
 {"atom_id": "A-1470_2024-020", "record_id": "F-pilot-dm-06-2", "decision": "no", "note": "khác câu hỏi: ngưỡng FPG chẩn đoán ĐTĐ (người lớn không mang thai) ↔ giới hạn glucose bất kỳ 'bình thường' lần khám đầu"}
 {"atom_id": "A-1470_2024-020", "record_id": "F-pilot-dm-06-1", "decision": "no", "note": "khác câu hỏi: ngưỡng FPG chẩn đoán ĐTĐ (người lớn không mang thai) ↔ giới hạn glucose bất kỳ 'bình thường' lần khám đầu"}
