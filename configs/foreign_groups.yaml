@@ -29,4 +29,4 @@ disease_keywords:
   diabetes_obesity: ["đái tháo đường", "béo phì"]
   hypertension: ["tăng huyết áp"]
   cardio_stroke: ["đột quỵ", "suy tim"]
-  ckd: ["bệnh thận mạn"]
+  ckd: ["bệnh thận mạn", "tổn thương thận cấp", "suy thận cấp"]   # AKI: KDIGO AKI records are in the ckd store (D35b, 2/10)
