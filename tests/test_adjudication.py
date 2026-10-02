@@ -9,7 +9,7 @@ spec.loader.exec_module(adj)
 
 
 def _row(aid, verdict, **checks):
-    r = {"atom_id": aid, "verdict": verdict, "reason": ""}
+    r = {"atom_id": aid, "verdict": verdict, "reason": "", "decoy_plausible": checks.pop("decoy", "true")}
     r.update({c: checks.get(c, "pass" if verdict == "pass" else "fail") for c in adj.CHECKS})
     return r
 
@@ -40,3 +40,12 @@ def test_batches_hold_only_conflict_atoms(tmp_path):
     assert len(files) == 3 and files[0].name == "conf__01.jsonl"
     ids = [l.split('"atom_id": "')[1].split('"')[0] for f in files for l in f.read_text(encoding="utf-8").splitlines()]
     assert ids == ["A-1", "A-3", "A-5", "A-7", "A-9"]
+
+
+def test_decoy_plausibility_disagreement_goes_to_the_referee():
+    A = {"a1": _row("a1", "pass", decoy="true"), "a2": _row("a2", "pass", decoy="na")}
+    B = {"a1": _row("a1", "pass", decoy="false"), "a2": _row("a2", "pass", decoy="na")}
+    rep, to_ref = adj.agreement(A, B)
+    assert to_ref == ["a1"] and rep["kappa_decoy_plausible"] == 0.3333     # po 0.5, pe 0.25
+    rows, missing = adj.final(A, B, {})
+    assert missing == ["a1"] and [r["atom_id"] for r in rows] == ["a2"]

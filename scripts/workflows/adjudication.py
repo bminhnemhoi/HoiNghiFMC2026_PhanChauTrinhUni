@@ -22,7 +22,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 CHECKS = ("disease", "population", "intervention", "conditions", "foreign_population")
-CSV_COLS = ("atom_id",) + CHECKS + ("verdict", "reason")
+DECOY = ("decoy_tc1", "decoy_tc2", "decoy_tc3", "decoy_plausible")   # prereg §3.1 item 3; 'na' when the atom has no decoy
+CSV_COLS = ("atom_id",) + CHECKS + ("verdict", "reason") + DECOY
 VALUES = ("pass", "fail", "unsure")
 
 
@@ -71,9 +72,11 @@ def agreement(A: dict[str, dict], B: dict[str, dict]) -> tuple[dict, list[str]]:
            "agree_verdict": sum(A[i]["verdict"] == B[i]["verdict"] for i in ids)}
     for c in CHECKS:
         rep[f"kappa_{c}"] = kappa([A[i][c] for i in ids], [B[i][c] for i in ids])
+    rep["kappa_decoy_plausible"] = kappa([A[i]["decoy_plausible"] for i in ids], [B[i]["decoy_plausible"] for i in ids])
     rep["verdicts_A"] = dict(Counter(A[i]["verdict"] for i in ids))
     rep["verdicts_B"] = dict(Counter(B[i]["verdict"] for i in ids))
-    to_ref = [i for i in ids if A[i]["verdict"] != B[i]["verdict"] or "unsure" in (A[i]["verdict"], B[i]["verdict"])]
+    to_ref = [i for i in ids if A[i]["verdict"] != B[i]["verdict"] or "unsure" in (A[i]["verdict"], B[i]["verdict"])
+              or A[i]["decoy_plausible"] != B[i]["decoy_plausible"]]
     return rep, to_ref
 
 
@@ -81,7 +84,7 @@ def final(A: dict, B: dict, R: dict) -> tuple[list[dict], list[str]]:
     rows, missing = [], []
     for i in sorted(set(A) | set(B)):
         a, b = A.get(i), B.get(i)
-        if a and b and a["verdict"] == b["verdict"] and a["verdict"] != "unsure":
+        if a and b and a["verdict"] == b["verdict"] and a["verdict"] != "unsure"                 and a["decoy_plausible"] == b["decoy_plausible"]:
             rows.append(dict(a, source="A=B"))
         elif i in R:
             rows.append(dict(R[i], source="referee"))
