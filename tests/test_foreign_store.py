@@ -69,3 +69,13 @@ def test_noncanonical_units_are_flagged():
                       {"key_drugs": ["aspirin"]}]}
     assert noncanonical_units(rec) == ["'hour' (chuẩn: 'h')", "'mg/24h' (chuẩn: 'mg/day')"]
     assert noncanonical_units({"values": [{"lo": 1, "hi": 1, "unit": "mmHg"}]}) == []
+
+
+
+def test_first_version_date_cannot_follow_the_version_date():
+    from vnsoc.match.foreign_store import first_version_after
+
+    assert first_version_after({"version_date": "2023-05-04", "first_version_date": "2016"}) is None
+    assert first_version_after({"version_date": "2012-11-12", "first_version_date": "2012"}) is None   # same year
+    assert first_version_after({"version_date": "2021"}) is None
+    assert "sau version_date" in first_version_after({"version_date": "2021-05-11", "first_version_date": "2023"})

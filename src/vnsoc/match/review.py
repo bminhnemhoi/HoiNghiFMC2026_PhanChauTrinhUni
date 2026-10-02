@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import json
 import random
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -87,20 +88,39 @@ def foreign_batches(cands: list[dict], atoms: dict, records: dict, size: int, do
     return out
 
 
-def with_suggestions(cands: list[dict], suggest_dir: Path, atoms: dict, groups: dict | None = None) -> list[dict]:
+ATOM_ID_RE = re.compile(r"\bA-[0-9A-Za-z_]+-(?:p\d{3}-)?\d{3}(?!\d)")
+
+
+def targeted_pairs(records: dict, atoms: dict) -> list[dict]:
+    """(atom, record) pairs named by a targeted collection (T2.6b, D37): the collector wrote the record for the
+    question of these atoms and listed their atom_ids in `note`. The candidate scorer can still rank such a record low
+    (other wording), so the pair is batched for review like an agent suggestion — reviewed blind to why it is there,
+    and attach applies the same code checks. Unknown atoms are ignored."""
+    out = []
+    for rid, r in sorted(records.items()):
+        for aid in dict.fromkeys(ATOM_ID_RE.findall(r.get("note") or "")):
+            if aid in atoms:
+                out.append({"atom_id": aid, "record_id": rid})
+    return out
+
+
+def with_suggestions(cands: list[dict], suggest_dir: Path, atoms: dict, groups: dict | None = None,
+                     extra: list[dict] | None = None) -> list[dict]:
     """Candidate rows plus the pairs that matching agents proposed because code missed them
-    (data/interim/match_suggest/*.jsonl rows {atom_id, record_id, why}): such a pair is reviewed like any other
-    (it carries `suggested`), and attach applies the same code checks. Unknown atoms are ignored."""
+    (data/interim/match_suggest/*.jsonl rows {atom_id, record_id, why}) and the `extra` pairs (targeted_pairs): such
+    a pair is reviewed like any other (it carries `suggested` or `targeted`), and attach applies the same code checks.
+    Unknown atoms are ignored."""
     by = {c["atom_id"]: dict(c, candidates=list(c["candidates"])) for c in cands}
-    for f in sorted(suggest_dir.glob("*.jsonl")) if suggest_dir.exists() else []:
-        for r in _jsonl(f):
-            aid, rid = r.get("atom_id"), r.get("record_id")
-            if aid not in atoms or not rid:
-                continue
-            row = by.setdefault(aid, {"atom_id": aid, "group": (groups or {}).get(atoms[aid]["guideline"], "suggested"),
-                                      "candidates": []})
-            if all(x["record_id"] != rid for x in row["candidates"]):
-                row["candidates"].append({"record_id": rid, "suggested": True})
+    rows = [(r, "suggested") for f in (sorted(suggest_dir.glob("*.jsonl")) if suggest_dir.exists() else [])
+            for r in _jsonl(f)] + [(r, "targeted") for r in extra or []]
+    for r, why in rows:
+        aid, rid = r.get("atom_id"), r.get("record_id")
+        if aid not in atoms or not rid:
+            continue
+        row = by.setdefault(aid, {"atom_id": aid, "group": (groups or {}).get(atoms[aid]["guideline"], "suggested"),
+                                  "candidates": []})
+        if all(x["record_id"] != rid for x in row["candidates"]):
+            row["candidates"].append({"record_id": rid, why: True})
     return list(by.values())
 
 
@@ -348,7 +368,8 @@ def main(argv=None) -> int:
             from vnsoc.match.candidates import group_of
 
             cands = with_suggestions(_jsonl(P.root / "data" / "interim" / "match_candidates.jsonl"),
-                                     P.root / "data" / "interim" / "match_suggest", by_id, group_of())
+                                     P.root / "data" / "interim" / "match_suggest", by_id, group_of(),
+                                     extra=targeted_pairs(records, by_id))
             cands = [dict(c, candidates=[x for x in c["candidates"] if x["record_id"] in records]) for c in cands]
             files = foreign_batches(cands, by_id, records, args.size, docs, done, args.tag, args.pairs)
             clash = sorted({f.stem for f in parts} & set(files))

@@ -204,3 +204,20 @@ def test_invalidate_moves_decisions_to_archive(tmp_path):
     assert [r["atom_id"] for r in left] == ["A-2"]
     moved = _json.loads(arch.read_text(encoding="utf-8").splitlines()[0])
     assert moved["atom_id"] == "A-1" and moved["invalidated_from"] == "b1.jsonl" and moved["invalidated_reason"]
+
+
+def test_targeted_pairs_come_from_record_notes_and_join_the_batches(tmp_path):
+    """T2.6b: a record written by a targeted collection names its atoms in `note`; the pair is batched for review
+    (flag `targeted`) even if the candidate scorer missed it; unknown atoms and 4-digit look-alikes are ignored."""
+    atoms = {"A-5968_2021-p133-344": {"guideline": "5968/2021"}, "A-1840_2025-005": {"guideline": "1840/2025"}}
+    records = {"F-hiv_pmtct-500": {"note": "cho A-5968_2021-p133-344, A-5968_2021-p133-344; A-9999_2020-p001-001"},
+               "F-x-1": {"note": "A-1840_2025-0051 không phải mã mẩu"}, "F-x-2": {"note": "A-1840_2025-005"}}
+    tp = review.targeted_pairs(records, atoms)
+    assert tp == [{"atom_id": "A-5968_2021-p133-344", "record_id": "F-hiv_pmtct-500"},
+                  {"atom_id": "A-1840_2025-005", "record_id": "F-x-2"}]
+    cands = [{"atom_id": "A-1840_2025-005", "group": "acute", "candidates": [{"record_id": "F-x-2"}]}]
+    rows = {r["atom_id"]: r for r in review.with_suggestions(cands, tmp_path / "none", atoms, {"5968/2021": "hiv"},
+                                                             extra=tp)}
+    assert rows["A-5968_2021-p133-344"]["candidates"] == [{"record_id": "F-hiv_pmtct-500", "targeted": True}]
+    assert rows["A-5968_2021-p133-344"]["group"] == "hiv"
+    assert rows["A-1840_2025-005"]["candidates"] == [{"record_id": "F-x-2"}]      # already a candidate: kept once

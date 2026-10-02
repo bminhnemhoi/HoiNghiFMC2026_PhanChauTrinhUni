@@ -445,7 +445,7 @@ There is no random assignment: every condition is applied to every item. The onl
 - **A3 passages.** Code flags every oracle passage that itself states a foreign, superseded, decoy or neighbouring MoH value (`vnsoc.qgen.qc.passage_alt_values`; QC-table column `passage_has_alt_value`). Flagged passages are re-checked by the AI audit before the freeze; H3 is reported with and without them (Section 5.6 B.22).
 - **Tolerance and conflict status** are computed by `vnsoc.match.decoys.finalize`, which calls `vnsoc.grade`.
 - **Matching quality.** Sensitivity is measured on the seed table and on the pilot atoms' recorded counterparts (`vnsoc.match.sensitivity`), split into items the pipeline can reach (same value kind in the main extraction, value present in the store, record passing the hard filters), store gaps, and items whose main atom has another value kind; recall is reported over all items and over reachable items, at the candidate and attached stages. Precision is measured on 100 randomly chosen attached pairs, re-checked by an independent AI audit, with a Clopper–Pearson interval.
-- **First version of each conflicting foreign value.** During counterpart matching, each conflicting foreign value item records `first_version_date`, the earliest dated version of that system's guidance known to contain the value. It is recorded with a verbatim quote or table cell and its location, or as "unknown". It is used only for the knowable-value analysis (Section 4.3). [pending author confirmation, see review/prereg/response.md D23]
+- **First version of each conflicting foreign value.** During counterpart matching, each conflicting foreign value item records `first_version_date`, the earliest dated version of that system's guidance known to contain the value. It is recorded with the citation and location (section, table or page) of that version, checked against an opened and hashed copy of it; a year label printed with the recommendation in the current edition (for example "[2016]") counts as such a location. No passage of a copyrighted foreign guideline is stored (Section 6.8). Otherwise the field stays empty ("unknown"). It is used only for the knowable-value analysis (Section 4.3). [pending author confirmation, see review/prereg/response.md D23]
 
 **4. No clinician review (DR12 applies from the start).** The protocol planned a clinician review of all conflict atoms (human gate HG3.9), with three variables:
 
@@ -786,10 +786,10 @@ The losses are computed from the label inside the analysis code, never supplied 
 
 - **Cutoff.** For model m, c_m is `cutoff_used` (Section 4.2).
 - **Knowable item.** A conflicting foreign value item is *knowable* for m if the last day denoted by its date is on or before the first day of c_m.
-  - The date is `first_version_date` when it is recorded with a quote and a location; otherwise it is the version date of the item's recorded source.
+  - The date is `first_version_date` when it is recorded with its citation and location (Section 3.1 item 3); otherwise it is the version date of the item's recorded source. When both are given, the earlier date counts.
   - A year or month denotes its last day ("2025" → 31 December 2025; "2025-07" → 31 July 2025).
   - An undated item is never knowable.
-  - The code currently implements this for version dates (`version_end`, `cutoff_start`); the use of `first_version_date` is added before the atom freeze.
+  - The code implements this rule, including `first_version_date` (`value_date_end`, `version_end`, `cutoff_start`; added on 2 October 2026, before the atom freeze).
 - **Knowable pair.** `foreign_knowable` = 1 for the pair (atom i, model m) if atom i has at least one knowable conflicting item for m.
 - **Reading.** For the three models whose c_m is an upper bound (Section 4.2), the knowable sets are upper bounds. "Not knowable" means only that no recorded version is dated on or before c_m: the value may have appeared in an earlier edition that was not recorded.
 

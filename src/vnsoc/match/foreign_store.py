@@ -39,6 +39,17 @@ def noncanonical_units(rec: dict) -> list[str]:
             if it.get("unit") and canon_unit(it["unit"]) != it["unit"]]
 
 
+def first_version_after(rec: dict) -> str | None:
+    """A first_version_date (earliest edition containing the value) that can only fall AFTER the record's own version
+    date is an entry error: 'first' is compared at its first day, the version at its last day."""
+    from vnsoc.match.atom_flags import cutoff_start, version_end
+
+    first, ver = cutoff_start(rec.get("first_version_date")), version_end(rec.get("version_date"))
+    if first and ver and first > ver:
+        return f"first_version_date {rec['first_version_date']} sau version_date {rec['version_date']}"
+    return None
+
+
 def check_record(rec: dict, blocks: set[str], root=None) -> list[str]:
     from vnsoc.extract.pilot_merge import source_warnings
 
@@ -51,6 +62,9 @@ def check_record(rec: dict, blocks: set[str], root=None) -> list[str]:
     bad_units = noncanonical_units(rec)
     if bad_units:
         probs.append("đơn vị không chuẩn: " + "; ".join(bad_units))
+    late = first_version_after(rec)
+    if late:
+        probs.append(late)
     long = long_text_fields(rec)
     if long:
         probs.append(f"trường chữ > {MAX_TEXT} ký tự (có thể là đoạn văn nguồn): {long}")

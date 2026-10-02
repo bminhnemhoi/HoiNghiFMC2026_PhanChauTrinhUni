@@ -324,17 +324,28 @@ def _has_conflicting(rec: dict, atom: dict) -> bool:
     return any(not it.get("derived") and all(_gap(v, it, atom) > 0 for v in vn) for it in rec.get("values") or [])
 
 
+def value_date_end(f: dict) -> date | None:
+    """The date a foreign value counts from in the knowable-value analysis (prereg §4.3): its `first_version_date`
+    (earliest verified edition of the same body containing the value, recorded with that edition's citation and
+    location; §3.1 item 3) when recorded, else the version date of the recorded source — each at the LAST day it can
+    denote; when both are given the earlier counts (a year-only first version of the same edition, '2012' next to
+    '2012-11-12', must not postpone the value). None when neither is a date."""
+    ends = [e for e in (version_end(f.get("first_version_date")), version_end(f.get("version_date"))) if e]
+    return min(ends) if ends else None
+
+
 def foreign_timing(atom: dict, cutoff) -> list[dict]:
-    """One row per foreign record: system, source, version_date, version_end (ISO or None), conflicting (has a
-    verbatim value outside the MoH set — the conflicting_items rule), knowable (version_end <= cutoff_start; None when
-    the version date is unknown)."""
+    """One row per foreign record: system, source, version_date, first_version_date, version_end (ISO or None: the
+    value_date_end of the record), conflicting (has a verbatim value outside the MoH set — the conflicting_items rule),
+    knowable (version_end <= cutoff_start; None when no date is known)."""
     c = cutoff_start(cutoff)
     if c is None:
         raise ValueError(f"ngày cắt dữ liệu không hợp lệ: {cutoff!r}")
     rows = []
     for f in atom.get("foreign") or []:
-        end = version_end(f.get("version_date"))
+        end = value_date_end(f)
         rows.append({"system": f["system"], "source": f.get("source"), "version_date": f.get("version_date"),
+                     "first_version_date": f.get("first_version_date"),
                      "version_end": end.isoformat() if end else None, "conflicting": _has_conflicting(f, atom),
                      "knowable": None if end is None else end <= c})
     return rows

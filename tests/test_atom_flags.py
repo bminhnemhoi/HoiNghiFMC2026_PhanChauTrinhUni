@@ -296,3 +296,22 @@ def test_knowable_foreign_ignores_agreeing_derived_and_undated_values():
     assert rows["undated"]["knowable"] is None and rows["undated"]["version_end"] is None
     assert rows["new"]["knowable"] is False and rows["new"]["version_end"] == "2026-09-10"
     assert rows["derived"]["conflicting"] is False
+
+
+
+def test_knowable_foreign_counts_from_the_first_version_when_recorded():
+    """Prereg §4.3: the date is first_version_date when recorded, else the version date; the earlier of the two counts."""
+    from datetime import date
+
+    def one(**f):
+        return atom(value_kind="num", unit="mg", vn=[{"lo": 10, "hi": 10}],
+                    foreign=[dict({"system": "EU_UK", "source": "s", "values": [{"lo": 5, "hi": 5}]}, **f)])
+
+    later_edition = one(version_date="2023-05-04", first_version_date="2016")
+    assert af.knowable_foreign(later_edition, "2020-01") == ["EU_UK"]          # in the 2016 edition already
+    assert af.knowable_foreign(one(version_date="2023-05-04"), "2020-01") == []
+    same_edition = one(version_date="2012-11-12", first_version_date="2012")   # year-only first: not postponed
+    assert af.value_date_end(same_edition["foreign"][0]) == date(2012, 11, 12)
+    assert af.knowable_foreign(one(version_date="chưa rõ", first_version_date="2019-03"), "2019-04") == ["EU_UK"]
+    row = af.foreign_timing(later_edition, "2020-01")[0]
+    assert row["first_version_date"] == "2016" and row["version_end"] == "2016-12-31"
