@@ -652,7 +652,7 @@
    "severity": "THẤP",
    "title": "version_date '2026-01-01' của ADA là ngày quy ước, và ADA 2026 là chuẩn 'sống'",
    "detail": "36 bản ghi ADA 2026 ghi '2026-01-01' (số báo tháng 1/2026). Siêu dữ liệu PMC ghi online 8/12/2025 (citation_publication_date '2025 Dec 8'). ADA 2026 cập nhật trực tuyến trong năm (living standards): trang professional.diabetes.org/standards-of-care/living-standards-update (2/10/2026) không liệt kê cập nhật nào và PMC12690183 không có thông báo sửa; diabetesjournals.org trả 403 nên chưa đối chiếu trực tiếp.",
-   "records": "36 bản ghi ADA (F-006..F-018, 031-040, 043-044, 048, 052-054, 070-072, 084-086, 093, 132-135)",
+   "records": "36 bản ghi ADA (F-006..009, 012..014, 016, 018, 031..040, 043, 044, 048, 052..054, 070..072, 084..086, 093, 132..135)",
    "proposed_fix": "Ghi note 'online 2025-12-08; chuẩn sống' hoặc đặt version_date '2025-12-08'; kiểm lại 'Living Standards Updates' trước ngày đóng băng 15/10."
   },
   {
@@ -1308,7 +1308,7 @@
    "id": "M2",
    "priority": "CAO",
    "system": "EU_UK",
-   "source": "NICE NG3 'Diabetes in pregnancy: management from preconception to the postnatal period' (rà soát 30/4/2025; bản cập nhật đang dự thảo)",
+   "source": "NICE NG3 'Diabetes in pregnancy: management from preconception to the postnatal period' (rà soát 30/4/2025 và có bản cập nhật dự thảo, theo kết quả tìm kiếm)",
    "identifier": "https://www.nice.org.uk/guidance/ng3",
    "access": "403 như M1",
    "why": "Tiêu chuẩn Anh chẩn đoán ĐTĐ thai kỳ khác IADPSG/WHO 2013 của Bộ Y tế: đường huyết lúc đói >=5,6 hoặc 2 giờ >=7,8 mmol/L (khuyến cáo 1.2.8 theo kết quả tìm kiếm trích trang NICE; chưa đọc trực tiếp); metformin đề nghị khi chế độ ăn/vận động chưa đạt mục tiêu sau 1-2 tuần. Kho EU_UK hiện chỉ có SIGN 116 (dùng tiêu chí quốc tế 5,1/10,0/8,5). Ảnh hưởng 1470/2024 (233 mẩu GDM) - chẩn đoán, thuốc đầu tay, mục tiêu."
@@ -1317,7 +1317,7 @@
    "id": "M3",
    "priority": "CAO",
    "system": "EU_UK",
-   "source": "NICE NG246 'Overweight and obesity management' (14/1/2025; thay CG189)",
+   "source": "NICE NG246 'Overweight and obesity management' (14/1/2025; thay CG189 theo kết quả tìm kiếm)",
    "identifier": "https://www.nice.org.uk/guidance/ng246",
    "access": "403 như M1",
    "why": "Nguồn Anh hiện hành cho béo phì: dùng ngưỡng BMI thấp hơn 2,5 kg/m2 cho người gốc Nam Á, Trung Quốc, châu Á khác...: thừa cân 23-27,4, béo phì >=27,5 (theo kết quả tìm kiếm trích trang NICE; chưa đọc trực tiếp); tiêu chí dùng thuốc GLP-1/tirzepatide. Liên quan 2892/2022: 5 mẩu 'BMI người lớn châu Á' (A-2892_2022-001..005) và chỉ định thuốc."
@@ -1338,7 +1338,7 @@
    "source": "WHO WPRO/IASO/IOTF 'The Asia-Pacific perspective: redefining obesity and its treatment' (2000)",
    "identifier": "https://iris.who.int/handle/10665/206936 (bitstream 53228dc6-9520-421b-b5a2-f826967090cb; sha256 b1188634...d211d92; PDF quét 56 trang)",
    "access": "tải được; PDF không có lớp chữ; kiểm toán viên OCR trong thư mục tạm (Tesseract) để đọc, cần kiểm ảnh trang",
-   "why": "Là nguồn gốc của 7 mẩu 2892/2022: BMI châu Á (bình thường 18,5-22,9; thừa cân >=23 gồm 'nguy cơ' 23-24,9; béo phì I 25-29,9; II >=30: Bảng 2.2, tr. PDF 19) và vòng bụng nam >=90 cm, nữ >=80 cm (Bảng 2.3, tr. PDF 21; vị trí đo giữa bờ dưới xương sườn cuối và mào chậu). Chỉ có một bản ghi ở tệp pilot__diabetes_obesity.jsonl (F-pilot-controls-09-2: BMI >=23); tệp nhóm không có, nên các mẩu này chỉ gặp TRS 894 toàn cầu (18,5-24,99; 25; 30) và EASO/IDF vòng bụng Europid (94/80). Thêm WHO expert consultation 2004 (Lancet 2004;363:157-163, doi 10.1016/s0140-6736(03)15268-3; điểm hành động BMI 23 và 27,5 theo kết quả tìm kiếm)."
+   "why": "Khớp từng giá trị với 7 mẩu 2892/2022 (Bộ Y tế ghi 'tiêu chuẩn WHO cho người châu Á'): BMI châu Á (bình thường 18,5-22,9; thừa cân >=23 gồm 'nguy cơ' 23-24,9; béo phì I 25-29,9; II >=30: Bảng 2.2, tr. PDF 19) và vòng bụng nam >=90 cm, nữ >=80 cm (Bảng 2.3, tr. PDF 21; vị trí đo giữa bờ dưới xương sườn cuối và mào chậu). Chỉ có một bản ghi ở tệp pilot__diabetes_obesity.jsonl (F-pilot-controls-09-2: BMI >=23); tệp nhóm không có, nên các mẩu này chỉ gặp TRS 894 toàn cầu (18,5-24,99; 25; 30) và EASO/IDF vòng bụng Europid (94/80). Thêm WHO expert consultation 2004 (Lancet 2004;363:157-163, doi 10.1016/s0140-6736(03)15268-3; điểm hành động BMI 23 và 27,5 theo kết quả tìm kiếm)."
   },
   {
    "id": "M6",
@@ -1353,7 +1353,7 @@
    "id": "M7",
    "priority": "TRUNG BÌNH",
    "system": "WHO_global",
-   "source": "WHO Model List of Essential Medicines, 25th list (5/9/2025): thêm semaglutide, dulaglutide, liraglutide, tirzepatide",
+   "source": "WHO Model List of Essential Medicines (cập nhật 5/9/2025, Ủy ban chuyên gia lần thứ 25): thêm semaglutide, dulaglutide, liraglutide, tirzepatide",
    "identifier": "https://www.who.int/news/item/05-09-2025-who-updates-list-of-essential-medicines-to-include-key-cancer--diabetes-treatments",
    "access": "trang tin tải được; danh mục đầy đủ chưa mở",
    "why": "Tin WHO 5/9/2025: GLP-1 RA được thêm cho ĐTĐ típ 2 kèm bệnh tim mạch hoặc thận mạn và béo phì (BMI >=30). Mẩu 5481/2020 có nhóm 'bậc điều trị theo danh mục thuốc thiết yếu' (A-5481_2020-p053-242). Kho WHO nhóm chưa có Model List."
@@ -1408,7 +1408,7 @@
   "Không gặp dòng chỉ thị nào khác trong kết quả của Crossref, Europe PMC, Nature, WHO, EMA, IDF, USPSTF; nice.org.uk trả 403 (không có nội dung)."
  ],
  "verdict": "FAIL (KHÔNG ĐẠT, sửa được)",
- "verdict_note": "0 error; giá trị và đơn vị đúng 135/135 (đối chiếu số-đơn vị-trang). FAIL vì: (1) 25/135 bản ghi (18,5%; mẫu 3/25 = 12%) cần sửa, trong đó 3 bản ghi sai chiều so sánh ở biên (F-121, F-136, F-138) và 2 bản ghi EASO 2015 có khung EASO 2024 mới hơn đổi ngưỡng dùng thuốc (F-128, F-129);(2) sổ nguồn của nhóm không tồn tại; (3) thiếu nguồn chủ chốt cho các slot lõi: NICE NG28, NG3, NG246 (nice.org.uk trả 403), ADA 2026 §6/10/11/15/16, WPRO 2000 cho 7 mẩu BMI và vòng bụng châu Á, IDF 2025; (4) cổng bằng chứng của dự án vẫn lỏng. Tất cả sửa được; áp 25 sửa + dựng sổ nguồn + thêm M1-M5 thì nhóm đạt.",
+ "verdict_note": "0 error; giá trị và đơn vị đúng 135/135 (đối chiếu số-đơn vị-trang). FAIL vì: (1) 25/135 bản ghi (18,5%; mẫu 3/25 = 12%) cần sửa, trong đó 3 bản ghi sai chiều so sánh ở biên (F-121, F-136, F-138) và 2 bản ghi EASO 2015 có khung EASO 2024 mới hơn đổi ngưỡng dùng thuốc (F-128, F-129); (2) sổ nguồn của nhóm không tồn tại; (3) thiếu nguồn chủ chốt cho các slot lõi: NICE NG28, NG3, NG246 (nice.org.uk trả 403), ADA 2026 §6/10/11/15/16, WPRO 2000 cho 7 mẩu BMI và vòng bụng châu Á, IDF 2025; (4) cổng bằng chứng của dự án vẫn lỏng. Tất cả sửa được; áp 25 sửa + dựng sổ nguồn + thêm M1-M5 thì nhóm đạt.",
  "pass_rule_by_auditor": "PASS khi: 0 error; số bản ghi cần sửa <= 10%; không lỗi hệ thống làm sai giá trị; sổ nguồn có mặt và không thiếu nguồn chủ chốt cho các slot lõi (cùng ngưỡng đã dùng ở các nhóm malaria_whitmore, hepatitis).",
  "conditions_to_pass_fully": [
   "Áp 25 sửa ở mục 'Bản ghi cần sửa' (cmp của F-121/136/138; locator USPSTF 2018; version_date HEARTS-D; note F-156; ấn bản EASO F-128/129).",
