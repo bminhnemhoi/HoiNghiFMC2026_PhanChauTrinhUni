@@ -1,0 +1,82 @@
+{"atom_id": "A-2131_2026-p001-006", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: thời gian ho kéo dài trong 1 năm (viêm phế quản mạn)"}
+{"atom_id": "A-2131_2026-p001-007", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: số năm liên tiếp ho kéo dài (viêm phế quản mạn)"}
+{"atom_id": "A-2131_2026-p001-115", "record_id": "F-copd-110", "decision": "match", "note": "cùng thời điểm làm lại ECG sau khi bắt đầu macrolide dài hạn (BTS: 1 tháng; mẩu azithromycin: 2–3 tuần)"}
+{"atom_id": "A-2131_2026-p001-115", "record_id": "F-copd-015", "decision": "no", "note": "bản ghi: tuổi ≥ 55 tăng nguy cơ viêm phổi khi dùng ICS; mẩu: thời điểm làm lại ECG sau azithromycin"}
+{"atom_id": "A-2131_2026-p001-133", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp; mẩu: khoảng lấy 2 mẫu máu xác nhận thiếu oxy (cặp đúng F-copd-024)"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-085", "decision": "match", "note": "cùng khoảng PaO2 56–59 mmHg chỉ định LTOT khi kèm phù/Hct cao/P phế (ATS 2020); mẩu: suy tim phải/đa hồng cầu/THA phổi"}
+{"atom_id": "A-2131_2026-p001-142", "record_id": "F-copd-110", "decision": "no", "note": "bản ghi: làm lại ECG sau macrolide dài hạn; mẩu: thời điểm làm lại khí máu sau thở oxy dài hạn"}
+{"atom_id": "A-2131_2026-p001-160", "record_id": "F-copd-076", "decision": "no", "note": "bản ghi: thời gian oseltamivir điều trị cúm; mẩu: khoảng cách tái khám định kỳ BPTNMT ổn định"}
+{"atom_id": "A-2131_2026-p001-161", "record_id": "F-copd-076", "decision": "no", "note": "bản ghi: thời gian oseltamivir điều trị cúm; mẩu: khoảng cách đo chức năng hô hấp khi theo dõi (cặp đúng F-copd-052)"}
+{"atom_id": "A-2131_2026-p001-162", "record_id": "F-copd-029", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp ngoại trú; mẩu: khoảng cách chụp X-quang tim phổi khi theo dõi"}
+{"atom_id": "A-2131_2026-p001-162", "record_id": "F-copd-076", "decision": "no", "note": "bản ghi: thời gian oseltamivir điều trị cúm; mẩu: khoảng cách chụp X-quang tim phổi khi theo dõi"}
+{"atom_id": "A-2131_2026-p001-162", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: khoảng cách chụp X-quang tim phổi khi theo dõi"}
+{"atom_id": "A-2131_2026-p001-187", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p001-187", "record_id": "F-copd-030", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp nặng; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p001-187", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p001-187", "record_id": "F-copd-049", "decision": "no", "note": "bản ghi: tái khám muộn sau xuất viện; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p001-187", "record_id": "F-copd-048", "decision": "no", "note": "bản ghi: tái khám sớm sau xuất viện; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p001-190", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: ngưỡng tuổi là yếu tố nguy cơ kết cục xấu"}
+{"atom_id": "A-2131_2026-p001-190", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: ngưỡng tuổi là yếu tố nguy cơ kết cục xấu"}
+{"atom_id": "A-2131_2026-p001-192", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: cửa sổ đã phân lập Pseudomonas trong đờm"}
+{"atom_id": "A-2131_2026-p001-192", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: cửa sổ đã phân lập Pseudomonas trong đờm"}
+{"atom_id": "A-2131_2026-p001-193", "record_id": "F-copd-030", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp nặng; mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p001-193", "record_id": "F-copd-029", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp ngoại trú; mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p001-193", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p001-193", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p034-031", "record_id": "F-copd-028", "decision": "match", "note": "cùng thời gian corticosteroid toàn thân trong đợt cấp (GOLD: 5 ngày); mẩu: corticosteroid uống ngoại trú 5 ngày"}
+{"atom_id": "A-2131_2026-p034-078", "record_id": "F-copd-029", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp ngoại trú; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p034-078", "record_id": "F-copd-030", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp nặng; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p034-078", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p034-078", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p034-078", "record_id": "F-copd-049", "decision": "no", "note": "bản ghi: tái khám muộn sau xuất viện; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p034-078", "record_id": "F-copd-048", "decision": "no", "note": "bản ghi: tái khám sớm sau xuất viện; mẩu: cửa sổ nhập viện vì đợt cấp trước đó (yếu tố nguy cơ)"}
+{"atom_id": "A-2131_2026-p034-084", "record_id": "F-copd-029", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp ngoại trú; mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p034-084", "record_id": "F-copd-030", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp nặng; mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p034-084", "record_id": "F-pilot-controls-03-1", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống 5 ngày; mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p034-084", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p034-084", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: cửa sổ dùng kháng sinh phổ rộng trước đó (nguy cơ Pseudomonas)"}
+{"atom_id": "A-2131_2026-p034-085", "record_id": "F-copd-110", "decision": "no", "note": "bản ghi: làm lại ECG sau macrolide dài hạn; mẩu: thời điểm đánh giá đáp ứng sau khi bắt đầu kháng sinh"}
+{"atom_id": "A-2131_2026-p034-087", "record_id": "F-copd-029", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp ngoại trú; mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-087", "record_id": "F-pilot-controls-03-1", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống 5 ngày; mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-087", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-087", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-087", "record_id": "F-copd-030", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp nặng; mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-resp_infection-120", "decision": "no", "note": "bản ghi: thời gian kháng sinh VPMPCĐ (WHO AWaRe); mẩu: cửa sổ từ khởi phát để chỉ định điều trị cúm — khác bệnh/slot"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-resp_infection-112", "decision": "no", "note": "bản ghi: thời gian kháng sinh VPMPCĐ (BTS 2009); mẩu: cửa sổ từ khởi phát để chỉ định điều trị cúm — khác bệnh/slot"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-resp_infection-095", "decision": "no", "note": "bản ghi: thời gian kháng sinh VPMPCĐ (ATS/IDSA); mẩu: cửa sổ từ khởi phát để chỉ định điều trị cúm — khác bệnh/slot"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-resp_infection-053", "decision": "no", "note": "bản ghi: oseltamivir điều trị 5 ngày (UKHSA); mẩu: cửa sổ từ khởi phát để chỉ định điều trị cúm — khác slot"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-resp_infection-032", "decision": "no", "note": "bản ghi: oseltamivir điều trị 5 ngày (IDSA); mẩu: cửa sổ từ khởi phát để chỉ định điều trị cúm — khác slot"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-resp_infection-002", "decision": "no", "note": "bản ghi: oseltamivir điều trị 5 ngày (WHO); mẩu: cửa sổ từ khởi phát để chỉ định điều trị cúm — khác slot"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-resp_infection-106", "decision": "no", "note": "bản ghi: oseltamivir tối đa 10 ngày ở suy giảm miễn dịch; mẩu: cửa sổ từ khởi phát để chỉ định điều trị cúm — khác slot"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-081", "decision": "match", "note": "cùng thuốc kháng vi rút đầu tay (UKHSA: oseltamivir bậc 1, cúm nặng và cúm nhẹ có nguy cơ)"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-026", "decision": "partial", "note": "cùng thuốc đầu tay; WHO 2024 chỉ nêu cúm nặng (oseltamivir); mẩu: đợt cấp BPTNMT nghi cúm, mục nội trú"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-097", "decision": "partial", "note": "cùng thuốc kháng vi rút; ATS/IDSA: VPMPCĐ nội trú có cúm dương tính; mẩu: đợt cấp BPTNMT nghi cúm"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-109", "decision": "partial", "note": "cùng thuốc kháng vi rút; ERS: VPMPCĐ nặng có cúm xác định; mẩu: đợt cấp BPTNMT nghi cúm"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-082", "decision": "no", "note": "khác bước: UKHSA zanamivir bậc 2 (thay thế); mẩu hỏi thuốc kháng vi rút lựa chọn đầu tay"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-027", "decision": "no", "note": "WHO: baloxavir đầu tay cho cúm không nặng nguy cơ cao; mẩu thuộc mục điều trị nội trú (khác mức nặng/bối cảnh)"}
+{"atom_id": "A-2131_2026-p034-129", "record_id": "F-resp_infection-052", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho người lớn (UKHSA: 75 mg bd, ≥ 13 tuổi ≥ 41 kg)"}
+{"atom_id": "A-2131_2026-p034-129", "record_id": "F-resp_infection-031", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho người lớn (IDSA: 75 mg x 2 lần/ngày)"}
+{"atom_id": "A-2131_2026-p034-129", "record_id": "F-resp_infection-001", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho người lớn (WHO 2024: 75 mg x 2 lần/ngày, > 40 kg)"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-149", "decision": "no", "note": "bản ghi: thời gian ở chung phòng tính là phơi nhiễm sởi; mẩu: thời gian oseltamivir điều trị — khác bệnh/câu hỏi"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-066", "decision": "no", "note": "khác chỉ định: bản ghi dự phòng sau phơi nhiễm (10 ngày); mẩu: thời gian oseltamivir điều trị"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-046", "decision": "no", "note": "khác chỉ định: bản ghi dự phòng sau phơi nhiễm (7 ngày sau lần cuối); mẩu: thời gian oseltamivir điều trị"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-013", "decision": "no", "note": "khác chỉ định: bản ghi dự phòng sau phơi nhiễm (10 ngày); mẩu: thời gian oseltamivir điều trị"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-053", "decision": "match", "note": "cùng thời gian oseltamivir điều trị ở người lớn (UKHSA: 5 ngày)"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-032", "decision": "partial", "note": "cùng thời gian oseltamivir 5 ngày; IDSA: cúm không biến chứng ngoại trú, người khỏe mạnh; mẩu: đợt cấp BPTNMT nội trú"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-106", "decision": "no", "note": "khác quần thể: UKHSA tối đa 10 ngày ở viêm phổi cúm suy giảm miễn dịch; mẩu: thời gian chuẩn"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-060", "decision": "no", "note": "khác quần thể: UKHSA tối đa 10 ngày ở cúm nặng suy giảm miễn dịch; mẩu: thời gian chuẩn"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-002", "decision": "match", "note": "cùng thời gian oseltamivir điều trị ở người lớn (WHO 2024: 5 ngày)"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-copd-076", "decision": "match", "note": "cùng thời gian oseltamivir điều trị ở người lớn (WHO 2024: 5 ngày); trùng nguồn F-resp_infection-002"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-copd-096", "decision": "partial", "note": "cùng thời gian oseltamivir 5 ngày; IDSA: cúm không biến chứng ngoại trú; trùng nguồn F-resp_infection-032"}
+{"atom_id": "A-2131_2026-p034-144", "record_id": "F-copd-029", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp ngoại trú; mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-144", "record_id": "F-copd-030", "decision": "no", "note": "bản ghi: thời gian kháng sinh đợt cấp nặng; mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-144", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: định nghĩa đợt cấp (xấu đi ≤ 14 ngày); mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-144", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian corticosteroid uống đợt cấp; mẩu: cửa sổ đã dùng kháng sinh trước đó (chọn kháng sinh khác nhóm)"}
+{"atom_id": "A-2131_2026-p034-162", "record_id": "F-copd-107", "decision": "match", "note": "cùng ngưỡng pH < 7,25 cân nhắc/chỉ định thở máy xâm nhập trong suy hô hấp tăng CO2 cấp (BTS/ICS)"}
+{"atom_id": "A-2131_2026-p034-234", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp; mẩu: thời gian chương trình PHCN hô hấp ngoại trú (cặp đúng F-copd-050)"}
+{"atom_id": "A-2131_2026-p067-090", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp; mẩu: khoảng cách chụp X-quang phổi khi thở máy không xâm nhập"}
+{"atom_id": "A-2131_2026-p067-107", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp; mẩu: thời gian chương trình PHCN hô hấp (cặp đúng F-copd-050)"}
+{"atom_id": "A-2131_2026-p067-115", "record_id": "F-copd-024", "decision": "no", "note": "bản ghi: 2 lần xác nhận thiếu oxy trong 3 tuần trước LTOT; mẩu: ECG trong 6 tháng trước đi bộ 6 phút — khác"}
+{"atom_id": "A-2131_2026-p100-225", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp; mẩu: khoảng cách đến liều colchicin kế tiếp khi phối hợp macrolid"}
+{"atom_id": "A-2131_2026-p100-281", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp; mẩu: mốc sau nhồi máu cơ tim cấp khi đo hô hấp ký"}
+{"atom_id": "A-2131_2026-p100-293", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "bản ghi: ngưỡng FEV1/FVC chẩn đoán tắc nghẽn (GOLD); mẩu: tỉ lệ chu vi cánh tay băng quấn khi đo HA — khác bệnh/slot"}
