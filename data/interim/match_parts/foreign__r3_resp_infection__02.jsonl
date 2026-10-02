@@ -1,0 +1,197 @@
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác câu hỏi: BTS: thời điểm bắt đầu kháng sinh; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-132", "decision": "no", "note": "khác câu hỏi: WHO: khoảng cách liều vitamin A; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác câu hỏi: WHO AWaRe: thời gian kháng sinh VPMPCĐ; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác câu hỏi: BTS: thời gian kháng sinh VPMPCĐ; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác câu hỏi: ATS/IDSA: thời gian kháng sinh VPMPCĐ; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: ACIP: thời gian ủ bệnh sởi; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: UKHSA: thời gian ủ bệnh sởi; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-083", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: WPRO: cửa sổ phơi nhiễm sởi; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau 6 giờ đầu"}
+{"atom_id": "A-1019_2025-084", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác câu hỏi: BTS: thời điểm bắt đầu kháng sinh; mẩu hỏi khoảng cách theo dõi DHST/SpO2 trong giờ đầu"}
+{"atom_id": "A-1019_2025-085", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác câu hỏi: BTS: thời điểm bắt đầu kháng sinh; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau giờ đầu"}
+{"atom_id": "A-1019_2025-085", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: ACIP: thời gian ủ bệnh sởi; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau giờ đầu"}
+{"atom_id": "A-1019_2025-085", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: UKHSA: thời gian ủ bệnh sởi; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau giờ đầu"}
+{"atom_id": "A-1019_2025-085", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: WPRO: cửa sổ phơi nhiễm sởi; mẩu hỏi khoảng cách theo dõi DHST/SpO2 sau giờ đầu"}
+{"atom_id": "A-1019_2025-086", "record_id": "F-resp_infection-131", "decision": "match", "note": "cùng số liều vitamin A cho trẻ mắc sởi (WHO: hai liều, nêu trẻ < 5 tuổi; mẩu < 6 tháng nằm trong khoảng)"}
+{"atom_id": "A-1019_2025-087", "record_id": "F-resp_infection-132", "decision": "match", "note": "cùng khoảng cách liều vitamin A 1–2 (WHO: liều 2 vào ngày hôm sau ≈ 24 giờ; nêu trẻ < 5 tuổi)"}
+{"atom_id": "A-1019_2025-088", "record_id": "F-resp_infection-131", "decision": "match", "note": "cùng số liều vitamin A cho trẻ mắc sởi (WHO: hai liều, nêu trẻ < 5 tuổi; mẩu 6–11 tháng nằm trong khoảng)"}
+{"atom_id": "A-1019_2025-089", "record_id": "F-resp_infection-132", "decision": "match", "note": "cùng khoảng cách liều vitamin A 1–2 (WHO: liều 2 vào ngày hôm sau ≈ 24 giờ; nêu trẻ < 5 tuổi)"}
+{"atom_id": "A-1019_2025-090", "record_id": "F-resp_infection-131", "decision": "partial", "note": "cùng số liều vitamin A; WHO nêu trẻ < 5 tuổi, mẩu Bộ Y tế ≥ 12 tháng (gồm cả trẻ lớn hơn)"}
+{"atom_id": "A-1019_2025-091", "record_id": "F-resp_infection-132", "decision": "partial", "note": "cùng khoảng cách liều vitamin A 1–2; WHO nêu trẻ < 5 tuổi, mẩu Bộ Y tế ≥ 12 tháng"}
+{"atom_id": "A-1019_2025-096", "record_id": "F-resp_infection-139", "decision": "match", "note": "cùng thuốc hạ sốt trong sởi có sốt (WHO 2020 chỉ nêu paracetamol)"}
+{"atom_id": "A-1019_2025-096", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác câu hỏi: WHO AWaRe: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu hỏi thuốc hạ sốt ở sởi có sốt"}
+{"atom_id": "A-1019_2025-096", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác câu hỏi: ATS/IDSA: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu hỏi thuốc hạ sốt ở sởi có sốt"}
+{"atom_id": "A-1019_2025-098", "record_id": "F-resp_infection-139", "decision": "partial", "note": "cùng thuốc hạ sốt trong sởi; mẩu: biến chứng viêm tai giữa (giảm đau + hạ sốt), WHO: sởi có sốt nói chung"}
+{"atom_id": "A-1019_2025-099", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh ban đầu cho viêm tai giữa do sởi"}
+{"atom_id": "A-1019_2025-099", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh ban đầu cho viêm tai giữa do sởi"}
+{"atom_id": "A-1019_2025-099", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh ban đầu cho viêm tai giữa do sởi"}
+{"atom_id": "A-1019_2025-099", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: kháng sinh ban đầu cho viêm tai giữa do sởi"}
+{"atom_id": "A-1019_2025-099", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh ban đầu cho viêm tai giữa do sởi"}
+{"atom_id": "A-1019_2025-099", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh ban đầu cho viêm tai giữa do sởi"}
+{"atom_id": "A-1019_2025-100", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh nhỏ mắt cho viêm kết mạc mủ do sởi"}
+{"atom_id": "A-1019_2025-100", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh nhỏ mắt cho viêm kết mạc mủ do sởi"}
+{"atom_id": "A-1019_2025-100", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nội trú không nặng; mẩu: kháng sinh nhỏ mắt cho viêm kết mạc mủ do sởi"}
+{"atom_id": "A-1019_2025-100", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh nhỏ mắt cho viêm kết mạc mủ do sởi"}
+{"atom_id": "A-1019_2025-102", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh toàn thân cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-102", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: kháng sinh toàn thân cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-102", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh toàn thân cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-102", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nội trú không nặng; mẩu: kháng sinh toàn thân cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-102", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh toàn thân cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-103", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh nhỏ mắt cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-103", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh nhỏ mắt cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-103", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nội trú không nặng; mẩu: kháng sinh nhỏ mắt cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-103", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh nhỏ mắt cho loét giác mạc do sởi"}
+{"atom_id": "A-1019_2025-104", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh cho loét miệng do sởi"}
+{"atom_id": "A-1019_2025-104", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh cho loét miệng do sởi"}
+{"atom_id": "A-1019_2025-104", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh cho loét miệng do sởi"}
+{"atom_id": "A-1019_2025-105", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi thuốc kháng nấm cho viêm miệng nấm do sởi"}
+{"atom_id": "A-1019_2025-109", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: kháng sinh ban đầu cho viêm phổi sau sởi"}
+{"atom_id": "A-1019_2025-109", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh ban đầu cho viêm phổi sau sởi"}
+{"atom_id": "A-1019_2025-109", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh ban đầu cho viêm phổi sau sởi"}
+{"atom_id": "A-1019_2025-109", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nội trú không nặng; mẩu: kháng sinh ban đầu cho viêm phổi sau sởi"}
+{"atom_id": "A-1019_2025-109", "record_id": "F-resp_infection-082", "decision": "no", "note": "khác câu hỏi: UKHSA: zanamivir khi không dùng oseltamivir; mẩu hỏi kháng sinh ban đầu cho viêm phổi sau sởi"}
+{"atom_id": "A-1019_2025-109", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh ban đầu cho viêm phổi sau sởi"}
+{"atom_id": "A-1019_2025-109", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh ban đầu cho viêm phổi sau sởi"}
+{"atom_id": "A-1019_2025-110", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: kháng sinh thêm khi thất bại oxy cannula (MSSA)"}
+{"atom_id": "A-1019_2025-110", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh thêm khi thất bại oxy cannula (MSSA)"}
+{"atom_id": "A-1019_2025-110", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh thêm khi thất bại oxy cannula (MSSA)"}
+{"atom_id": "A-1019_2025-110", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh thêm khi thất bại oxy cannula (MSSA)"}
+{"atom_id": "A-1019_2025-111", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: kháng sinh thêm khi thất bại oxy cannula (MRSA)"}
+{"atom_id": "A-1019_2025-111", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh thêm khi thất bại oxy cannula (MRSA)"}
+{"atom_id": "A-1019_2025-111", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh thêm khi thất bại oxy cannula (MRSA)"}
+{"atom_id": "A-1019_2025-111", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh thêm khi thất bại oxy cannula (MRSA)"}
+{"atom_id": "A-1019_2025-112", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: kháng sinh thay thế sau 48 giờ ở sởi viêm phổi"}
+{"atom_id": "A-1019_2025-112", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh thay thế sau 48 giờ ở sởi viêm phổi"}
+{"atom_id": "A-1019_2025-112", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh thay thế sau 48 giờ ở sởi viêm phổi"}
+{"atom_id": "A-1019_2025-112", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nội trú không nặng; mẩu: kháng sinh thay thế sau 48 giờ ở sởi viêm phổi"}
+{"atom_id": "A-1019_2025-112", "record_id": "F-resp_infection-082", "decision": "no", "note": "khác câu hỏi: UKHSA: zanamivir khi không dùng oseltamivir; mẩu hỏi kháng sinh thay thế sau 48 giờ ở sởi viêm phổi"}
+{"atom_id": "A-1019_2025-112", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh thay thế sau 48 giờ ở sởi viêm phổi"}
+{"atom_id": "A-1019_2025-112", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu: kháng sinh thay thế sau 48 giờ ở sởi viêm phổi"}
+{"atom_id": "A-1019_2025-113", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: kháng sinh ban đầu cho viêm phổi BV đa kháng"}
+{"atom_id": "A-1019_2025-113", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: kháng sinh ban đầu cho viêm phổi BV đa kháng"}
+{"atom_id": "A-1019_2025-113", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: kháng sinh ban đầu cho viêm phổi BV đa kháng"}
+{"atom_id": "A-1019_2025-113", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nội trú không nặng; mẩu: kháng sinh ban đầu cho viêm phổi BV đa kháng"}
+{"atom_id": "A-1019_2025-113", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi kháng sinh ban đầu cho viêm phổi BV đa kháng"}
+{"atom_id": "A-1019_2025-114", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: thêm colistin khi xấu hơn sau 48 giờ"}
+{"atom_id": "A-1019_2025-114", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: thêm colistin khi xấu hơn sau 48 giờ"}
+{"atom_id": "A-1019_2025-114", "record_id": "F-resp_infection-097", "decision": "no", "note": "khác câu hỏi: ATS/IDSA: oseltamivir cho VPMPCĐ có cúm; mẩu hỏi thêm colistin khi xấu hơn sau 48 giờ"}
+{"atom_id": "A-1019_2025-114", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: thêm colistin khi xấu hơn sau 48 giờ"}
+{"atom_id": "A-1019_2025-114", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi thêm colistin khi xấu hơn sau 48 giờ"}
+{"atom_id": "A-1019_2025-115", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bệnh cảnh: WHO AWaRe: kháng sinh VPMPCĐ nặng người lớn; mẩu: đổi linezolid sau 48 giờ (đã dùng vancomycin)"}
+{"atom_id": "A-1019_2025-115", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ ngoại trú có bệnh kèm; mẩu: đổi linezolid sau 48 giờ (đã dùng vancomycin)"}
+{"atom_id": "A-1019_2025-115", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bệnh cảnh: ATS/IDSA: kháng sinh VPMPCĐ nặng (ICU); mẩu: đổi linezolid sau 48 giờ (đã dùng vancomycin)"}
+{"atom_id": "A-1019_2025-115", "record_id": "F-resp_infection-097", "decision": "no", "note": "khác câu hỏi: ATS/IDSA: oseltamivir cho VPMPCĐ có cúm; mẩu hỏi đổi linezolid sau 48 giờ (đã dùng vancomycin)"}
+{"atom_id": "A-1019_2025-115", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi đổi linezolid sau 48 giờ (đã dùng vancomycin)"}
+{"atom_id": "A-1019_2025-117", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi thuốc chống co giật ở viêm não do sởi"}
+{"atom_id": "A-1019_2025-142", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác câu hỏi: WHO: thuốc hạ sốt (paracetamol) trong sởi; mẩu hỏi bù nước oresol cho tiêu chảy do sởi"}
+{"atom_id": "A-1019_2025-143", "record_id": "F-resp_infection-139", "decision": "partial", "note": "cùng thuốc hạ sốt (paracetamol) trong sởi; mẩu: viêm não, đường hậu môn/TM; WHO: sởi có sốt nói chung"}
+{"atom_id": "A-1019_2025-144", "record_id": "F-resp_infection-108", "decision": "no", "note": "khác quần thể: ERS người lớn VPMPCĐ nặng giảm oxy (HFNC); mẩu: trẻ sởi viêm phổi SpO2 < 94%, oxy gọng kính"}
+{"atom_id": "A-1840_2025-004", "record_id": "F-resp_infection-078", "decision": "match", "note": "cùng ngưỡng tuổi người cao tuổi nguy cơ cúm nặng (UKHSA: trên 65 tuổi)"}
+{"atom_id": "A-1840_2025-004", "record_id": "F-resp_infection-048", "decision": "match", "note": "cùng ngưỡng tuổi người cao tuổi nguy cơ cúm nặng (IDSA: ≥ 65 tuổi; cùng mốc 65, khác chiều so sánh)"}
+{"atom_id": "A-1840_2025-004", "record_id": "F-resp_infection-022", "decision": "match", "note": "cùng ngưỡng tuổi người cao tuổi nguy cơ cúm nặng (WHO 2024: ≥ 65 tuổi; cùng mốc 65, khác chiều so sánh)"}
+{"atom_id": "A-1840_2025-004", "record_id": "F-resp_infection-079", "decision": "no", "note": "khác nhóm: UKHSA trẻ dưới 6 tháng; mẩu hỏi ngưỡng tuổi người cao tuổi"}
+{"atom_id": "A-1840_2025-004", "record_id": "F-resp_infection-049", "decision": "no", "note": "khác nhóm: IDSA trẻ < 5 tuổi; mẩu hỏi ngưỡng tuổi người cao tuổi"}
+{"atom_id": "A-1840_2025-004", "record_id": "F-resp_infection-024", "decision": "no", "note": "khác nhóm: WHO trẻ dưới 59 tháng; mẩu hỏi ngưỡng tuổi người cao tuổi"}
+{"atom_id": "A-1840_2025-005", "record_id": "F-resp_infection-079", "decision": "match", "note": "cùng ngưỡng tuổi trẻ em nguy cơ cúm nặng (UKHSA: dưới 6 tháng; mốc khác Bộ Y tế)"}
+{"atom_id": "A-1840_2025-005", "record_id": "F-resp_infection-049", "decision": "match", "note": "cùng ngưỡng tuổi trẻ em nguy cơ cúm nặng (IDSA: < 5 tuổi, nhất là < 2 tuổi)"}
+{"atom_id": "A-1840_2025-005", "record_id": "F-resp_infection-024", "decision": "match", "note": "cùng ngưỡng tuổi trẻ em nguy cơ cúm nặng (WHO 2022: < 59 tháng ≈ 5 tuổi, nhất là < 2 tuổi)"}
+{"atom_id": "A-1840_2025-005", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác nhóm: UKHSA người cao tuổi trên 65; mẩu hỏi ngưỡng tuổi trẻ em"}
+{"atom_id": "A-1840_2025-005", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác nhóm: IDSA người cao tuổi ≥ 65; mẩu hỏi ngưỡng tuổi trẻ em"}
+{"atom_id": "A-1840_2025-005", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác nhóm: WHO 2024 người cao tuổi ≥ 65; mẩu hỏi ngưỡng tuổi trẻ em"}
+{"atom_id": "A-1840_2025-006", "record_id": "F-resp_infection-080", "decision": "match", "note": "cùng khoảng sau sinh xếp nhóm nguy cơ cúm nặng (UKHSA: đến 2 tuần sau sinh)"}
+{"atom_id": "A-1840_2025-006", "record_id": "F-resp_infection-050", "decision": "match", "note": "cùng khoảng sau sinh xếp nhóm nguy cơ cúm nặng (IDSA: trong 2 tuần sau sinh)"}
+{"atom_id": "A-1840_2025-006", "record_id": "F-resp_infection-023", "decision": "match", "note": "cùng khoảng sau sinh xếp nhóm nguy cơ cúm nặng (WHO 2022: đến 2 tuần sau sinh)"}
+{"atom_id": "A-1840_2025-008", "record_id": "F-resp_infection-025", "decision": "no", "note": "khác câu hỏi: WHO 2022: không dùng zanamivir/peramivir (thuốc thay thế); mẩu hỏi chỉ định kháng vi rút ở cúm nặng"}
+{"atom_id": "A-1840_2025-008", "record_id": "F-resp_infection-030", "decision": "no", "note": "khác quần thể: WHO 2024 cúm nhẹ không có yếu tố nguy cơ (không dùng); mẩu hỏi cúm nặng"}
+{"atom_id": "A-1840_2025-008", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác câu hỏi: WHO 2024: kháng sinh cho cúm nhẹ; mẩu hỏi chỉ định kháng vi rút ở cúm nặng"}
+{"atom_id": "A-1840_2025-008", "record_id": "F-resp_infection-051", "decision": "no", "note": "khác câu hỏi: IDSA: corticosteroid trong cúm nặng; mẩu hỏi chỉ định kháng vi rút"}
+{"atom_id": "A-1840_2025-008", "record_id": "F-resp_infection-028", "decision": "no", "note": "khác câu hỏi: WHO 2024: corticosteroid trong cúm nặng; mẩu hỏi chỉ định kháng vi rút"}
+{"atom_id": "A-1840_2025-008", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác câu hỏi: BTS: corticosteroid trong VPMPCĐ nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nặng"}
+{"atom_id": "A-1840_2025-008", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác câu hỏi: ATS/IDSA: corticosteroid trong VPMPCĐ nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nặng"}
+{"atom_id": "A-1840_2025-009", "record_id": "F-resp_infection-030", "decision": "no", "note": "khác quần thể: WHO 2024 cúm nhẹ KHÔNG có yếu tố nguy cơ (không dùng); mẩu: cúm nhẹ CÓ yếu tố nguy cơ"}
+{"atom_id": "A-1840_2025-009", "record_id": "F-resp_infection-025", "decision": "no", "note": "khác câu hỏi: WHO 2022: không dùng zanamivir/peramivir (thuốc thay thế); mẩu hỏi chỉ định ở cúm nhẹ có nguy cơ"}
+{"atom_id": "A-1840_2025-009", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác câu hỏi: WHO 2024: kháng sinh cho cúm nhẹ; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ có nguy cơ"}
+{"atom_id": "A-1840_2025-009", "record_id": "F-resp_infection-051", "decision": "no", "note": "khác câu hỏi: IDSA: corticosteroid trong cúm nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-009", "record_id": "F-resp_infection-028", "decision": "no", "note": "khác câu hỏi: WHO 2024: corticosteroid trong cúm nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-009", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác câu hỏi: BTS: corticosteroid trong VPMPCĐ nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-009", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác câu hỏi: ATS/IDSA: corticosteroid trong VPMPCĐ nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-010", "record_id": "F-resp_infection-081", "decision": "match", "note": "cùng thuốc kháng vi rút đầu tay (UKHSA: oseltamivir bậc 1, cúm nặng và cúm nhẹ có nguy cơ)"}
+{"atom_id": "A-1840_2025-010", "record_id": "F-resp_infection-026", "decision": "partial", "note": "cùng thuốc đầu tay; WHO 2024 chỉ nêu cúm nặng, mẩu gồm cả cúm nhẹ có yếu tố nguy cơ"}
+{"atom_id": "A-1840_2025-010", "record_id": "F-resp_infection-109", "decision": "partial", "note": "cùng thuốc kháng vi rút; ERS: VPMPCĐ nặng có cúm xác định, mẩu: mọi cúm có chỉ định kháng vi rút"}
+{"atom_id": "A-1840_2025-010", "record_id": "F-resp_infection-027", "decision": "partial", "note": "cùng thuốc đầu tay; WHO 2024 chỉ nêu cúm nhẹ nguy cơ cao (baloxavir), mẩu gồm cả cúm nặng"}
+{"atom_id": "A-1840_2025-010", "record_id": "F-resp_infection-097", "decision": "partial", "note": "cùng thuốc kháng vi rút; ATS/IDSA: VPMPCĐ có cúm dương tính (nội trú), mẩu: mọi cúm có chỉ định"}
+{"atom_id": "A-1840_2025-010", "record_id": "F-resp_infection-082", "decision": "no", "note": "khác bước: UKHSA zanamivir bậc 2 (thay thế); mẩu hỏi thuốc kháng vi rút đầu tay"}
+{"atom_id": "A-1840_2025-010", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác câu hỏi: ATS/IDSA: kháng sinh VPMPCĐ nhẹ ngoại trú; mẩu hỏi kháng vi rút đầu tay"}
+{"atom_id": "A-1840_2025-011", "record_id": "F-resp_infection-082", "decision": "match", "note": "cùng thuốc kháng vi rút thay oseltamivir (UKHSA: zanamivir hít, bậc 2)"}
+{"atom_id": "A-1840_2025-011", "record_id": "F-resp_infection-027", "decision": "no", "note": "khác bước: WHO baloxavir là thuốc đầu tay (cúm nhẹ nguy cơ cao); mẩu hỏi thuốc thay oseltamivir"}
+{"atom_id": "A-1840_2025-011", "record_id": "F-resp_infection-109", "decision": "no", "note": "khác bước: ERS oseltamivir là thuốc đầu tay (VPMPCĐ nặng có cúm); mẩu hỏi thuốc thay oseltamivir"}
+{"atom_id": "A-1840_2025-011", "record_id": "F-resp_infection-097", "decision": "no", "note": "khác bước: ATS/IDSA oseltamivir là thuốc đầu tay (VPMPCĐ có cúm); mẩu hỏi thuốc thay oseltamivir"}
+{"atom_id": "A-1840_2025-011", "record_id": "F-resp_infection-081", "decision": "no", "note": "khác bước: UKHSA oseltamivir bậc 1 (đầu tay); mẩu hỏi thuốc thay oseltamivir"}
+{"atom_id": "A-1840_2025-011", "record_id": "F-resp_infection-026", "decision": "no", "note": "khác bước: WHO 2024 oseltamivir đầu tay ở cúm nặng; mẩu hỏi thuốc thay oseltamivir"}
+{"atom_id": "A-1840_2025-012", "record_id": "F-resp_infection-052", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho người lớn (UKHSA: 75 mg bd, ≥ 13 tuổi ≥ 41 kg)"}
+{"atom_id": "A-1840_2025-012", "record_id": "F-resp_infection-031", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho người lớn (IDSA: 75 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-012", "record_id": "F-resp_infection-001", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho người lớn (WHO 2024: 75 mg x 2 lần/ngày, ≥ 13 tuổi > 40 kg)"}
+{"atom_id": "A-1840_2025-012", "record_id": "F-resp_infection-057", "decision": "no", "note": "khác quần thể: UKHSA trẻ 1–12 tuổi > 40 kg; mẩu: người lớn"}
+{"atom_id": "A-1840_2025-012", "record_id": "F-resp_infection-054", "decision": "no", "note": "khác quần thể: UKHSA trẻ 1–12 tuổi ≤ 15 kg; mẩu: người lớn"}
+{"atom_id": "A-1840_2025-012", "record_id": "F-resp_infection-036", "decision": "no", "note": "khác quần thể: IDSA trẻ 1–12 tuổi > 40 kg; mẩu: người lớn"}
+{"atom_id": "A-1840_2025-012", "record_id": "F-resp_infection-006", "decision": "no", "note": "khác quần thể: WHO trẻ 1–12 tuổi > 40 kg; mẩu: người lớn"}
+{"atom_id": "A-1840_2025-013", "record_id": "F-resp_infection-053", "decision": "match", "note": "cùng thời gian oseltamivir điều trị ở người lớn (UKHSA: 5 ngày)"}
+{"atom_id": "A-1840_2025-013", "record_id": "F-resp_infection-032", "decision": "partial", "note": "cùng thời gian oseltamivir 5 ngày; IDSA: cúm không biến chứng ngoại trú, người khỏe mạnh"}
+{"atom_id": "A-1840_2025-013", "record_id": "F-resp_infection-002", "decision": "match", "note": "cùng thời gian oseltamivir điều trị ở người lớn (WHO 2024: 5 ngày)"}
+{"atom_id": "A-1840_2025-013", "record_id": "F-resp_infection-060", "decision": "no", "note": "khác quần thể: UKHSA kéo dài ≤ 10 ngày ở cúm nặng suy giảm miễn dịch; mẩu loại nhóm này"}
+{"atom_id": "A-1840_2025-013", "record_id": "F-resp_infection-106", "decision": "no", "note": "khác quần thể: UKHSA ≤ 10 ngày ở viêm phổi do cúm suy giảm miễn dịch; mẩu loại nhóm này"}
+{"atom_id": "A-1840_2025-013", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác thuốc: WHO AWaRe thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian oseltamivir"}
+{"atom_id": "A-1840_2025-014", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác câu hỏi: ERS corticosteroid cho VPMPCĐ nặng; mẩu hỏi dùng oseltamivir ở phụ nữ mang thai"}
+{"atom_id": "A-1840_2025-015", "record_id": "F-resp_infection-054", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi ≤ 15 kg (UKHSA: 30 mg bd)"}
+{"atom_id": "A-1840_2025-015", "record_id": "F-resp_infection-033", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi ≤ 15 kg (IDSA: 30 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-015", "record_id": "F-resp_infection-003", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi ≤ 15 kg (WHO: 30 mg x 2 lần/ngày, 10–15 kg)"}
+{"atom_id": "A-1840_2025-015", "record_id": "F-resp_infection-055", "decision": "no", "note": "khác nhóm cân nặng: UKHSA 15–23 kg; mẩu ≤ 15 kg"}
+{"atom_id": "A-1840_2025-015", "record_id": "F-resp_infection-034", "decision": "no", "note": "khác nhóm cân nặng: IDSA 15–23 kg; mẩu ≤ 15 kg"}
+{"atom_id": "A-1840_2025-015", "record_id": "F-resp_infection-004", "decision": "no", "note": "khác nhóm cân nặng: WHO 15–23 kg; mẩu ≤ 15 kg"}
+{"atom_id": "A-1840_2025-016", "record_id": "F-resp_infection-055", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi 15–23 kg (UKHSA: 45 mg bd)"}
+{"atom_id": "A-1840_2025-016", "record_id": "F-resp_infection-054", "decision": "no", "note": "khác nhóm cân nặng: UKHSA ≤ 15 kg; mẩu 15–23 kg"}
+{"atom_id": "A-1840_2025-016", "record_id": "F-resp_infection-034", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi 15–23 kg (IDSA: 45 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-016", "record_id": "F-resp_infection-033", "decision": "no", "note": "khác nhóm cân nặng: IDSA ≤ 15 kg; mẩu 15–23 kg"}
+{"atom_id": "A-1840_2025-016", "record_id": "F-resp_infection-004", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi 15–23 kg (WHO: 45 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-016", "record_id": "F-resp_infection-003", "decision": "no", "note": "khác nhóm cân nặng: WHO ≤ 15 kg; mẩu 15–23 kg"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-057", "decision": "no", "note": "khác nhóm cân nặng: UKHSA > 40 kg; mẩu 23–40 kg"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-056", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi 23–40 kg (UKHSA: 60 mg bd)"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-036", "decision": "no", "note": "khác nhóm cân nặng: IDSA > 40 kg; mẩu 23–40 kg"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-035", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi 23–40 kg (IDSA: 60 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-006", "decision": "no", "note": "khác nhóm cân nặng: WHO > 40 kg; mẩu 23–40 kg"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-005", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi 23–40 kg (WHO: 60 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-004", "decision": "no", "note": "khác nhóm cân nặng: WHO 15–23 kg; mẩu 23–40 kg"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-034", "decision": "no", "note": "khác nhóm cân nặng: IDSA 15–23 kg; mẩu 23–40 kg"}
+{"atom_id": "A-1840_2025-017", "record_id": "F-resp_infection-055", "decision": "no", "note": "khác nhóm cân nặng: UKHSA 15–23 kg; mẩu 23–40 kg"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-057", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi > 40 kg (UKHSA: 75 mg bd)"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-036", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi > 40 kg (IDSA: 75 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-006", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 1–12 tuổi > 40 kg (WHO: 75 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-056", "decision": "no", "note": "khác nhóm cân nặng: UKHSA 23–40 kg; mẩu > 40 kg"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-035", "decision": "no", "note": "khác nhóm cân nặng: IDSA 23–40 kg; mẩu > 40 kg"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-005", "decision": "no", "note": "khác nhóm cân nặng: WHO 23–40 kg; mẩu > 40 kg"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-003", "decision": "no", "note": "khác nhóm cân nặng: WHO ≤ 15 kg; mẩu > 40 kg"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-033", "decision": "no", "note": "khác nhóm cân nặng: IDSA ≤ 15 kg; mẩu > 40 kg"}
+{"atom_id": "A-1840_2025-018", "record_id": "F-resp_infection-054", "decision": "no", "note": "khác nhóm cân nặng: UKHSA ≤ 15 kg; mẩu > 40 kg"}
+{"atom_id": "A-1840_2025-019", "record_id": "F-resp_infection-060", "decision": "no", "note": "khác quần thể: UKHSA ≤ 10 ngày ở cúm nặng suy giảm miễn dịch; mẩu loại nhóm này (trẻ ≤ 15 kg)"}
+{"atom_id": "A-1840_2025-019", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác quần thể: UKHSA 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi ≤ 15 kg"}
+{"atom_id": "A-1840_2025-019", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác quần thể: IDSA 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi ≤ 15 kg"}
+{"atom_id": "A-1840_2025-019", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác quần thể: WHO 2024 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi ≤ 15 kg"}
+{"atom_id": "A-1840_2025-019", "record_id": "F-resp_infection-106", "decision": "no", "note": "khác quần thể: UKHSA ≤ 10 ngày ở viêm phổi do cúm suy giảm miễn dịch; mẩu loại nhóm này"}
+{"atom_id": "A-1840_2025-019", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác thuốc: WHO AWaRe thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian oseltamivir ở trẻ ≤ 15 kg"}
+{"atom_id": "A-1840_2025-020", "record_id": "F-resp_infection-075", "decision": "no", "note": "khác nhóm tuổi: bản ghi UKHSA dành cho trẻ 0–8 tháng; mẩu 9–11 tháng (đã có bản ghi 9–11 tháng)"}
+{"atom_id": "A-1840_2025-020", "record_id": "F-resp_infection-058", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 9–11 tháng (UKHSA: 3 mg/kg bd, < 12 tháng)"}
+{"atom_id": "A-1840_2025-020", "record_id": "F-resp_infection-038", "decision": "no", "note": "khác nhóm tuổi: IDSA 0–8 tháng; mẩu 9–11 tháng"}
+{"atom_id": "A-1840_2025-020", "record_id": "F-resp_infection-037", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 9–11 tháng (IDSA: 3,5 mg/kg theo AAP; 3 mg/kg theo CDC/FDA)"}
+{"atom_id": "A-1840_2025-020", "record_id": "F-resp_infection-008", "decision": "no", "note": "khác nhóm tuổi: WHO 2024 0–8 tháng; mẩu 9–11 tháng"}
+{"atom_id": "A-1840_2025-020", "record_id": "F-resp_infection-007", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 9–11 tháng (WHO 2024: 3 mg/kg x 2 lần/ngày, trẻ < 1 tuổi)"}
+{"atom_id": "A-1840_2025-021", "record_id": "F-resp_infection-075", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 0–8 tháng (UKHSA: 3 mg/kg bd, < 12 tháng)"}
+{"atom_id": "A-1840_2025-021", "record_id": "F-resp_infection-038", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 0–8 tháng (IDSA: 3 mg/kg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-021", "record_id": "F-resp_infection-008", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ 0–8 tháng (WHO 2024: 3 mg/kg x 2 lần/ngày, trẻ < 1 tuổi)"}
+{"atom_id": "A-1840_2025-021", "record_id": "F-resp_infection-058", "decision": "no", "note": "khác nhóm tuổi: bản ghi UKHSA dành cho trẻ 9–11 tháng; mẩu 0–8 tháng (đã có bản ghi 0–8 tháng)"}
+{"atom_id": "A-1840_2025-021", "record_id": "F-resp_infection-037", "decision": "no", "note": "khác nhóm tuổi: IDSA 9–11 tháng; mẩu 0–8 tháng"}
+{"atom_id": "A-1840_2025-021", "record_id": "F-resp_infection-007", "decision": "no", "note": "khác nhóm tuổi: WHO 2024 9–11 tháng; mẩu 0–8 tháng"}
+{"atom_id": "A-1840_2025-022", "record_id": "F-resp_infection-059", "decision": "partial", "note": "cùng liều nhóm sinh non nhỏ nhất; UKHSA chia mốc < 36 tuần tuổi sau thụ thai, mẩu Bộ Y tế < 38 tuần"}
+{"atom_id": "A-1840_2025-022", "record_id": "F-resp_infection-039", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho trẻ sinh non < 38 tuần (IDSA: 1,0 mg/kg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-022", "record_id": "F-resp_infection-076", "decision": "no", "note": "khác nhóm tuổi thai: bản ghi UKHSA dành cho sinh non 38–40 tuần; mẩu < 38 tuần"}
+{"atom_id": "A-1840_2025-022", "record_id": "F-resp_infection-040", "decision": "no", "note": "khác nhóm tuổi thai: IDSA 38–40 tuần; mẩu sinh non < 38 tuần"}
+{"atom_id": "A-1840_2025-022", "record_id": "F-resp_infection-077", "decision": "no", "note": "khác nhóm tuổi thai: bản ghi UKHSA dành cho sinh non > 40 tuần; mẩu < 38 tuần"}
+{"atom_id": "A-1840_2025-022", "record_id": "F-resp_infection-041", "decision": "no", "note": "khác nhóm tuổi thai: IDSA > 40 tuần; mẩu sinh non < 38 tuần"}
