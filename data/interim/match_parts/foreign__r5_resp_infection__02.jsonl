@@ -1,0 +1,198 @@
+{"atom_id": "A-2147_2026-p001-068", "record_id": "F-resp_infection-125", "decision": "match", "note": "cùng ngưỡng ure máu tính 1 điểm CURB-65 (WHO AWaRe: > 7 mmol/l)"}
+{"atom_id": "A-2147_2026-p001-068", "record_id": "F-resp_infection-113", "decision": "match", "note": "cùng ngưỡng ure máu tính 1 điểm CURB-65 (BTS 2009: > 7 mmol/l)"}
+{"atom_id": "A-2147_2026-p001-069", "record_id": "F-resp_infection-126", "decision": "match", "note": "cùng ngưỡng tần số thở tính 1 điểm CURB-65 (WHO AWaRe: > 30; mẩu ≥ 30, cùng mốc 30)"}
+{"atom_id": "A-2147_2026-p001-069", "record_id": "F-resp_infection-114", "decision": "match", "note": "cùng ngưỡng tần số thở tính 1 điểm CURB-65 (BTS 2009: ≥ 30/phút)"}
+{"atom_id": "A-2147_2026-p001-072", "record_id": "F-resp_infection-127", "decision": "match", "note": "cùng ngưỡng tuổi tính 1 điểm CURB-65 (WHO AWaRe: ≥ 65 tuổi)"}
+{"atom_id": "A-2147_2026-p001-072", "record_id": "F-resp_infection-115", "decision": "match", "note": "cùng ngưỡng tuổi tính 1 điểm CURB-65 (BTS 2009: ≥ 65 tuổi)"}
+{"atom_id": "A-2147_2026-p001-072", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi ngưỡng tuổi tính điểm CURB-65"}
+{"atom_id": "A-2147_2026-p001-072", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi ngưỡng tuổi tính điểm CURB-65"}
+{"atom_id": "A-2147_2026-p001-072", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi ngưỡng tuổi tính điểm CURB-65"}
+{"atom_id": "A-2147_2026-p001-078", "record_id": "F-resp_infection-126", "decision": "no", "note": "khác thang điểm: CURB-65 (WHO); mẩu hỏi tần số thở được cộng điểm PSI"}
+{"atom_id": "A-2147_2026-p001-078", "record_id": "F-resp_infection-114", "decision": "no", "note": "khác thang điểm: CURB-65 (BTS); mẩu hỏi tần số thở được cộng điểm PSI"}
+{"atom_id": "A-2147_2026-p001-085", "record_id": "F-resp_infection-125", "decision": "no", "note": "khác tiêu chí và thang điểm: ure máu CURB-65 (WHO); mẩu hỏi natri máu cộng điểm PSI"}
+{"atom_id": "A-2147_2026-p001-085", "record_id": "F-resp_infection-113", "decision": "no", "note": "khác tiêu chí và thang điểm: ure máu CURB-65 (BTS); mẩu hỏi natri máu cộng điểm PSI"}
+{"atom_id": "A-2147_2026-p001-086", "record_id": "F-resp_infection-125", "decision": "no", "note": "khác tiêu chí và thang điểm: ure máu CURB-65 (WHO); mẩu hỏi đường máu cộng điểm PSI"}
+{"atom_id": "A-2147_2026-p001-086", "record_id": "F-resp_infection-113", "decision": "no", "note": "khác tiêu chí và thang điểm: ure máu CURB-65 (BTS); mẩu hỏi đường máu cộng điểm PSI"}
+{"atom_id": "A-2147_2026-p001-093", "record_id": "F-resp_infection-098", "decision": "match", "note": "cùng ngưỡng tần số thở của tiêu chuẩn phụ nhập ICU ATS/IDSA 2019 (≥ 30 lần/phút)"}
+{"atom_id": "A-2147_2026-p001-093", "record_id": "F-resp_infection-126", "decision": "no", "note": "khác thang điểm: CURB-65 (WHO); mẩu hỏi tiêu chuẩn phụ nhập ICU của ATS"}
+{"atom_id": "A-2147_2026-p001-093", "record_id": "F-resp_infection-114", "decision": "no", "note": "khác thang điểm: CURB-65 (BTS); mẩu hỏi tiêu chuẩn phụ nhập ICU của ATS"}
+{"atom_id": "A-2147_2026-p001-094", "record_id": "F-resp_infection-100", "decision": "match", "note": "cùng ngưỡng BUN của tiêu chuẩn phụ nhập ICU ATS/IDSA 2019 (≥ 20 mg/dl)"}
+{"atom_id": "A-2147_2026-p001-095", "record_id": "F-resp_infection-102", "decision": "no", "note": "khác tiêu chí: tiểu cầu; mẩu hỏi bạch cầu máu của tiêu chuẩn phụ ATS"}
+{"atom_id": "A-2147_2026-p001-095", "record_id": "F-resp_infection-101", "decision": "match", "note": "cùng ngưỡng bạch cầu máu của tiêu chuẩn phụ nhập ICU ATS/IDSA 2019 (< 4.000/µl)"}
+{"atom_id": "A-2147_2026-p001-096", "record_id": "F-resp_infection-102", "decision": "match", "note": "cùng ngưỡng tiểu cầu của tiêu chuẩn phụ nhập ICU ATS/IDSA 2019 (< 100.000/µl)"}
+{"atom_id": "A-2147_2026-p001-096", "record_id": "F-resp_infection-101", "decision": "no", "note": "khác tiêu chí: bạch cầu máu; mẩu hỏi tiểu cầu của tiêu chuẩn phụ ATS"}
+{"atom_id": "A-2147_2026-p001-097", "record_id": "F-resp_infection-103", "decision": "match", "note": "cùng ngưỡng hạ thân nhiệt của tiêu chuẩn phụ nhập ICU ATS/IDSA 2019 (< 36°C)"}
+{"atom_id": "A-2147_2026-p032-001", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi tuổi là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-001", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi tuổi là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-001", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi tuổi là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-001", "record_id": "F-resp_infection-079", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-001", "record_id": "F-resp_infection-049", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-001", "record_id": "F-resp_infection-024", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-002", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi tuổi < 2 là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-002", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi tuổi < 2 là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-002", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi tuổi < 2 là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-002", "record_id": "F-resp_infection-079", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi < 2 là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-002", "record_id": "F-resp_infection-049", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi < 2 là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-002", "record_id": "F-resp_infection-024", "decision": "no", "note": "khác câu hỏi: ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi < 2 là yếu tố nguy cơ nhiễm phế cầu"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác câu hỏi: thời gian điều trị oseltamivir; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác câu hỏi: thời gian điều trị oseltamivir; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác câu hỏi: thời gian điều trị oseltamivir; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-149", "decision": "no", "note": "khác câu hỏi: thời gian ở chung phòng để tính phơi nhiễm sởi; mẩu hỏi mốc 90 ngày nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-080", "decision": "no", "note": "khác câu hỏi: khoảng sau sinh xếp nguy cơ cúm nặng; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-050", "decision": "no", "note": "khác câu hỏi: khoảng sau sinh xếp nguy cơ cúm nặng; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác câu hỏi: thời điểm bắt đầu kháng sinh sau nhập viện; mẩu hỏi mốc 90 ngày nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-003", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác câu hỏi: cửa sổ lây quanh phát ban (sởi); mẩu hỏi mốc 90 ngày nguy cơ MRSA"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác câu hỏi: thời gian điều trị oseltamivir; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác câu hỏi: thời gian điều trị oseltamivir; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác câu hỏi: thời gian điều trị oseltamivir; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-149", "decision": "no", "note": "khác câu hỏi: thời gian ở chung phòng để tính phơi nhiễm sởi; mẩu hỏi mốc 90 ngày nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-080", "decision": "no", "note": "khác câu hỏi: khoảng sau sinh xếp nguy cơ cúm nặng; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-050", "decision": "no", "note": "khác câu hỏi: khoảng sau sinh xếp nguy cơ cúm nặng; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ; mẩu hỏi mốc 90 ngày nằm viện + kháng sinh TM nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác câu hỏi: thời điểm bắt đầu kháng sinh sau nhập viện; mẩu hỏi mốc 90 ngày nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-004", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác câu hỏi: cửa sổ lây quanh phát ban (sởi); mẩu hỏi mốc 90 ngày nguy cơ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-012", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác quần thể và câu hỏi: ngoại trú có bệnh đồng mắc, phác đồ kinh nghiệm (ATS); mẩu hỏi thuốc khi nghi vi khuẩn nội bào"}
+{"atom_id": "A-2147_2026-p032-012", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác quần thể: VPMPCĐ nặng (WHO); mẩu: nhẹ ngoại trú, nghi vi khuẩn nội bào"}
+{"atom_id": "A-2147_2026-p032-012", "record_id": "F-resp_infection-087", "decision": "no", "note": "ATS: phác đồ kinh nghiệm chung, có amoxicillin, không riêng nghi vi khuẩn nội bào; ghép sẽ tạo xung đột giả"}
+{"atom_id": "A-2147_2026-p032-012", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác quần thể: nội trú không nặng (ATS); mẩu: nhẹ ngoại trú, nghi vi khuẩn nội bào"}
+{"atom_id": "A-2147_2026-p032-012", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác quần thể: ICU (ATS); mẩu: nhẹ ngoại trú, nghi vi khuẩn nội bào"}
+{"atom_id": "A-2147_2026-p032-012", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác câu hỏi: β-lactam đầu tay (WHO); mẩu hỏi thuốc khi nghi vi khuẩn nội bào"}
+{"atom_id": "A-2147_2026-p032-012", "record_id": "F-resp_infection-109", "decision": "no", "note": "khác câu hỏi: oseltamivir cho VPMPCĐ nặng có cúm (ERS); mẩu hỏi kháng sinh khi nghi vi khuẩn nội bào"}
+{"atom_id": "A-2147_2026-p032-013", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác câu hỏi: kháng sinh cho cúm mùa nhẹ (WHO); mẩu hỏi penicilin phổ hẹp cho VPMPCĐ ngoại trú có bệnh đồng mắc"}
+{"atom_id": "A-2147_2026-p032-014", "record_id": "F-resp_infection-030", "decision": "no", "note": "khác câu hỏi: kháng vi rút cho cúm nhẹ (WHO); mẩu hỏi penicilin phổ hẹp cho VPMPCĐ có yếu tố nguy cơ kháng thuốc"}
+{"atom_id": "A-2147_2026-p032-014", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác câu hỏi: kháng sinh cho cúm mùa nhẹ (WHO); mẩu hỏi penicilin phổ hẹp cho VPMPCĐ có yếu tố nguy cơ kháng thuốc"}
+{"atom_id": "A-2147_2026-p032-015", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác câu hỏi: corticosteroid cho VPMPCĐ nặng (BTS); mẩu hỏi fluoroquinolon hô hấp làm lựa chọn ban đầu ngoại trú"}
+{"atom_id": "A-2147_2026-p032-015", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác câu hỏi: corticosteroid cho VPMPCĐ nặng (ERS); mẩu hỏi fluoroquinolon hô hấp làm lựa chọn ban đầu ngoại trú"}
+{"atom_id": "A-2147_2026-p032-015", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác câu hỏi: corticosteroid cho VPMPCĐ nặng (ATS); mẩu hỏi fluoroquinolon hô hấp làm lựa chọn ban đầu ngoại trú"}
+{"atom_id": "A-2147_2026-p032-015", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác câu hỏi: kháng sinh cho cúm mùa nhẹ; mẩu hỏi fluoroquinolon hô hấp làm lựa chọn ban đầu cho VPMPCĐ ngoại trú"}
+{"atom_id": "A-2147_2026-p032-015", "record_id": "F-resp_infection-030", "decision": "no", "note": "khác câu hỏi: kháng vi rút cho cúm nhẹ; mẩu hỏi fluoroquinolon hô hấp làm lựa chọn ban đầu cho VPMPCĐ ngoại trú"}
+{"atom_id": "A-2147_2026-p032-016", "record_id": "F-resp_infection-127", "decision": "no", "note": "khác thang điểm: CURB-65 (≥ 65 tuổi = 1 điểm, WHO); mẩu hỏi khoảng tuổi 0 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-016", "record_id": "F-resp_infection-115", "decision": "no", "note": "khác thang điểm: CURB-65 (≥ 65 tuổi = 1 điểm, BTS); mẩu hỏi khoảng tuổi 0 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-016", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 0 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-016", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 0 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-016", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 0 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-017", "record_id": "F-resp_infection-127", "decision": "no", "note": "khác thang điểm: CURB-65 (≥ 65 tuổi = 1 điểm, WHO); mẩu hỏi khoảng tuổi 1 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-017", "record_id": "F-resp_infection-115", "decision": "no", "note": "khác thang điểm: CURB-65 (≥ 65 tuổi = 1 điểm, BTS); mẩu hỏi khoảng tuổi 1 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-017", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 1 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-017", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 1 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-017", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 1 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-018", "record_id": "F-resp_infection-127", "decision": "no", "note": "khác thang điểm: CURB-65 (≥ 65 tuổi = 1 điểm, WHO); mẩu hỏi khoảng tuổi 2 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-018", "record_id": "F-resp_infection-115", "decision": "no", "note": "khác thang điểm: CURB-65 (≥ 65 tuổi = 1 điểm, BTS); mẩu hỏi khoảng tuổi 2 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-018", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 2 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-018", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 2 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-018", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác câu hỏi: tuổi người cao tuổi nguy cơ cúm nặng; mẩu hỏi khoảng tuổi 2 điểm của thang PES"}
+{"atom_id": "A-2147_2026-p032-019", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác câu hỏi: phác đồ nền VPMPCĐ nặng (WHO); mẩu hỏi thuốc phủ MRSA bổ sung cho nhóm nguy cơ đa kháng"}
+{"atom_id": "A-2147_2026-p032-019", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác quần thể: ICU không nguy cơ Pseudomonas/MRSA (ATS); mẩu: ICU nguy cơ đa kháng, bổ sung thuốc phủ MRSA"}
+{"atom_id": "A-2147_2026-p032-019", "record_id": "F-resp_infection-109", "decision": "no", "note": "khác câu hỏi: oseltamivir cho VPMPCĐ nặng có cúm (ERS); mẩu hỏi kháng sinh phủ MRSA bổ sung"}
+{"atom_id": "A-2147_2026-p032-019", "record_id": "F-resp_infection-097", "decision": "no", "note": "khác câu hỏi: oseltamivir cho VPMPCĐ có cúm dương tính (ATS); mẩu hỏi kháng sinh phủ MRSA bổ sung"}
+{"atom_id": "A-2147_2026-p032-019", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác quần thể và câu hỏi: ngoại trú có bệnh đồng mắc (ATS); mẩu: ICU nguy cơ đa kháng, thuốc phủ MRSA"}
+{"atom_id": "A-2147_2026-p032-019", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác quần thể: ngoại trú nhẹ (WHO); mẩu: VPMPCĐ nặng ICU nguy cơ đa kháng, thuốc phủ MRSA bổ sung"}
+{"atom_id": "A-2147_2026-p032-019", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác quần thể: ngoại trú nhẹ (ATS); mẩu: VPMPCĐ nặng ICU nguy cơ đa kháng, thuốc phủ MRSA bổ sung"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác câu hỏi: phác đồ nền VPMPCĐ nặng (WHO); mẩu hỏi β-lactam phủ P. aeruginosa cho nhóm nguy cơ đa kháng"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-097", "decision": "no", "note": "khác câu hỏi: oseltamivir cho VPMPCĐ có cúm (ATS); mẩu hỏi β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-109", "decision": "no", "note": "khác câu hỏi: oseltamivir cho VPMPCĐ nặng có cúm (ERS); mẩu hỏi β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác quần thể: ICU không nguy cơ Pseudomonas/MRSA (ATS); mẩu: ICU nguy cơ đa kháng, β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác quần thể và câu hỏi: ngoại trú có bệnh đồng mắc (ATS); mẩu: ICU nguy cơ đa kháng, β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác quần thể: ngoại trú nhẹ (WHO); mẩu: ICU nguy cơ đa kháng, β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-026", "decision": "no", "note": "khác câu hỏi: kháng vi rút đầu tay cho cúm nặng (WHO); mẩu hỏi β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-020", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác quần thể: ngoại trú nhẹ (ATS); mẩu: ICU nguy cơ đa kháng, β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác quần thể: ICU không nguy cơ Pseudomonas/MRSA (ATS); mẩu: ICU nguy cơ đa kháng, thuốc phối hợp phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác quần thể và câu hỏi: ngoại trú có bệnh đồng mắc (ATS); mẩu: ICU nguy cơ đa kháng, thuốc phối hợp phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác câu hỏi: phác đồ nền VPMPCĐ nặng (WHO); mẩu hỏi thuốc nhóm khác phối hợp β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-097", "decision": "no", "note": "khác câu hỏi: oseltamivir cho VPMPCĐ có cúm (ATS); mẩu hỏi thuốc phối hợp β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác quần thể: nội trú không nặng (ATS); mẩu: ICU nguy cơ đa kháng, thuốc phối hợp β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-109", "decision": "no", "note": "khác câu hỏi: oseltamivir cho VPMPCĐ nặng có cúm (ERS); mẩu hỏi thuốc phối hợp β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-026", "decision": "no", "note": "khác câu hỏi: kháng vi rút đầu tay cho cúm nặng (WHO); mẩu hỏi thuốc phối hợp β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-021", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác quần thể: ngoại trú nhẹ (ATS); mẩu: ICU nguy cơ đa kháng, thuốc phối hợp β-lactam phủ P. aeruginosa"}
+{"atom_id": "A-2147_2026-p032-033", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (WHO); mẩu hỏi thuốc uống thay penicilin G TM"}
+{"atom_id": "A-2147_2026-p032-033", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (ATS); mẩu hỏi thuốc uống thay penicilin G TM"}
+{"atom_id": "A-2147_2026-p032-033", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay penicilin G TM"}
+{"atom_id": "A-2147_2026-p032-033", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay penicilin G TM"}
+{"atom_id": "A-2147_2026-p032-037", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay amoxicilin/acid clavulanic TM"}
+{"atom_id": "A-2147_2026-p032-037", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay amoxicilin/acid clavulanic TM"}
+{"atom_id": "A-2147_2026-p032-041", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay ampicillin TM"}
+{"atom_id": "A-2147_2026-p032-041", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (WHO); mẩu hỏi thuốc uống thay ampicillin TM"}
+{"atom_id": "A-2147_2026-p032-041", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (ATS); mẩu hỏi thuốc uống thay ampicillin TM"}
+{"atom_id": "A-2147_2026-p032-041", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay ampicillin TM"}
+{"atom_id": "A-2147_2026-p032-042", "record_id": "F-resp_infection-117", "decision": "partial", "note": "cùng liều amoxicillin uống/lần (1 g mỗi 8 giờ); WHO: nhẹ ngoại trú, mẩu: bước chuyển từ ampicillin TM"}
+{"atom_id": "A-2147_2026-p032-042", "record_id": "F-resp_infection-111", "decision": "partial", "note": "cùng liều amoxicillin uống/lần; BTS: nhẹ điều trị tại nhà (500 mg tds), mẩu: chuyển từ ampicillin TM"}
+{"atom_id": "A-2147_2026-p032-042", "record_id": "F-resp_infection-083", "decision": "partial", "note": "cùng liều amoxicillin uống/lần; ATS: ngoại trú nhẹ < 65 tuổi không bệnh đồng mắc; mẩu: chuyển từ ampicillin TM"}
+{"atom_id": "A-2147_2026-p032-045", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay ampicillin/sulbactam TM"}
+{"atom_id": "A-2147_2026-p032-045", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (WHO); mẩu hỏi thuốc uống thay ampicillin/sulbactam TM"}
+{"atom_id": "A-2147_2026-p032-045", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (ATS); mẩu hỏi thuốc uống thay ampicillin/sulbactam TM"}
+{"atom_id": "A-2147_2026-p032-045", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay ampicillin/sulbactam TM"}
+{"atom_id": "A-2147_2026-p032-046", "record_id": "F-resp_infection-117", "decision": "partial", "note": "cùng liều amoxicillin uống/lần (1 g mỗi 8 giờ); WHO: nhẹ ngoại trú, mẩu: bước chuyển từ ampicillin/sulbactam TM"}
+{"atom_id": "A-2147_2026-p032-046", "record_id": "F-resp_infection-111", "decision": "partial", "note": "cùng liều amoxicillin uống/lần; BTS: nhẹ điều trị tại nhà (500 mg tds), mẩu: chuyển từ ampicillin/sulbactam TM"}
+{"atom_id": "A-2147_2026-p032-046", "record_id": "F-resp_infection-083", "decision": "partial", "note": "cùng liều amoxicillin uống/lần; ATS: ngoại trú nhẹ < 65 tuổi không bệnh đồng mắc; mẩu: chuyển từ ampicillin/sulbactam TM"}
+{"atom_id": "A-2147_2026-p032-051", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay cloxacillin TM"}
+{"atom_id": "A-2147_2026-p032-051", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay cloxacillin TM"}
+{"atom_id": "A-2147_2026-p032-056", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay cefazolin TM"}
+{"atom_id": "A-2147_2026-p032-056", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay cefazolin TM"}
+{"atom_id": "A-2147_2026-p032-059", "record_id": "F-resp_infection-123", "decision": "partial", "note": "cùng liều cefotaxim TM/lần (2 g mỗi 8 giờ); WHO chỉ nêu VPMPCĐ nặng, mẩu Bộ Y tế không giới hạn mức độ"}
+{"atom_id": "A-2147_2026-p032-059", "record_id": "F-resp_infection-094", "decision": "match", "note": "cùng liều cefotaxim TM mỗi lần cho người lớn VPMPCĐ (ATS/IDSA 2019: 1–2 g mỗi 8 giờ)"}
+{"atom_id": "A-2147_2026-p032-061", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay cefotaxim TM"}
+{"atom_id": "A-2147_2026-p032-061", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (WHO); mẩu hỏi thuốc uống thay cefotaxim TM"}
+{"atom_id": "A-2147_2026-p032-061", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (ATS); mẩu hỏi thuốc uống thay cefotaxim TM"}
+{"atom_id": "A-2147_2026-p032-061", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay cefotaxim TM"}
+{"atom_id": "A-2147_2026-p032-062", "record_id": "F-resp_infection-123", "decision": "no", "note": "khác thuốc: liều cefotaxim TM (WHO); mẩu hỏi liều amoxicillin uống khi chuyển từ cefotaxim"}
+{"atom_id": "A-2147_2026-p032-062", "record_id": "F-resp_infection-094", "decision": "no", "note": "khác thuốc: liều cefotaxim TM (ATS); mẩu hỏi liều amoxicillin uống khi chuyển từ cefotaxim"}
+{"atom_id": "A-2147_2026-p032-065", "record_id": "F-resp_infection-123", "decision": "no", "note": "khác thuốc: liều cefotaxim TM (WHO); mẩu hỏi liều cefpodoxim uống khi chuyển từ cefotaxim"}
+{"atom_id": "A-2147_2026-p032-065", "record_id": "F-resp_infection-094", "decision": "no", "note": "khác thuốc: liều cefotaxim TM (ATS); mẩu hỏi liều cefpodoxim uống khi chuyển từ cefotaxim"}
+{"atom_id": "A-2147_2026-p032-067", "record_id": "F-resp_infection-123", "decision": "no", "note": "khác thuốc: liều cefotaxim TM (WHO); mẩu hỏi liều cefditoren uống khi chuyển từ cefotaxim"}
+{"atom_id": "A-2147_2026-p032-067", "record_id": "F-resp_infection-094", "decision": "no", "note": "khác thuốc: liều cefotaxim TM (ATS); mẩu hỏi liều cefditoren uống khi chuyển từ cefotaxim"}
+{"atom_id": "A-2147_2026-p032-069", "record_id": "F-resp_infection-122", "decision": "partial", "note": "cùng liều ceftriaxon TM/lần (2 g/ngày); WHO chỉ nêu VPMPCĐ nặng, mẩu Bộ Y tế không giới hạn mức độ"}
+{"atom_id": "A-2147_2026-p032-069", "record_id": "F-resp_infection-093", "decision": "match", "note": "cùng liều ceftriaxon TM mỗi lần cho người lớn VPMPCĐ (ATS/IDSA 2019: 1–2 g/ngày)"}
+{"atom_id": "A-2147_2026-p032-071", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay ceftriaxon TM"}
+{"atom_id": "A-2147_2026-p032-071", "record_id": "F-resp_infection-119", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (WHO); mẩu hỏi thuốc uống thay ceftriaxon TM"}
+{"atom_id": "A-2147_2026-p032-071", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (ATS); mẩu hỏi thuốc uống thay ceftriaxon TM"}
+{"atom_id": "A-2147_2026-p032-071", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay ceftriaxon TM"}
+{"atom_id": "A-2147_2026-p032-072", "record_id": "F-resp_infection-122", "decision": "no", "note": "khác thuốc: liều ceftriaxon TM (WHO); mẩu hỏi liều amoxicillin uống khi chuyển từ ceftriaxon"}
+{"atom_id": "A-2147_2026-p032-072", "record_id": "F-resp_infection-093", "decision": "no", "note": "khác thuốc: liều ceftriaxon TM (ATS); mẩu hỏi liều amoxicillin uống khi chuyển từ ceftriaxon"}
+{"atom_id": "A-2147_2026-p032-075", "record_id": "F-resp_infection-122", "decision": "no", "note": "khác thuốc: liều ceftriaxon TM (WHO); mẩu hỏi liều cefpodoxim uống khi chuyển từ ceftriaxon"}
+{"atom_id": "A-2147_2026-p032-075", "record_id": "F-resp_infection-093", "decision": "no", "note": "khác thuốc: liều ceftriaxon TM (ATS); mẩu hỏi liều cefpodoxim uống khi chuyển từ ceftriaxon"}
+{"atom_id": "A-2147_2026-p032-077", "record_id": "F-resp_infection-122", "decision": "no", "note": "khác thuốc: liều ceftriaxon TM (WHO); mẩu hỏi liều cefditoren uống khi chuyển từ ceftriaxon"}
+{"atom_id": "A-2147_2026-p032-077", "record_id": "F-resp_infection-093", "decision": "no", "note": "khác thuốc: liều ceftriaxon TM (ATS); mẩu hỏi liều cefditoren uống khi chuyển từ ceftriaxon"}
+{"atom_id": "A-2147_2026-p032-081", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay ceftazidim TM"}
+{"atom_id": "A-2147_2026-p032-081", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bước điều trị: ban đầu, ICU (ATS); mẩu hỏi thuốc uống thay ceftazidim TM"}
+{"atom_id": "A-2147_2026-p032-081", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bước điều trị: ban đầu, nội trú không nặng (ATS); mẩu hỏi thuốc uống thay ceftazidim TM"}
+{"atom_id": "A-2147_2026-p032-081", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay ceftazidim TM"}
+{"atom_id": "A-2147_2026-p032-084", "record_id": "F-resp_infection-091", "decision": "match", "note": "cùng liều levofloxacin mỗi lần cho người lớn VPMPCĐ (ATS/IDSA 2019: 750 mg/ngày); liều không đổi theo thuốc TM trước"}
+{"atom_id": "A-2147_2026-p032-088", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay cefepim TM"}
+{"atom_id": "A-2147_2026-p032-088", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bước điều trị: ban đầu, ICU (ATS); mẩu hỏi thuốc uống thay cefepim TM"}
+{"atom_id": "A-2147_2026-p032-088", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bước điều trị: ban đầu, nội trú không nặng (ATS); mẩu hỏi thuốc uống thay cefepim TM"}
+{"atom_id": "A-2147_2026-p032-088", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay cefepim TM"}
+{"atom_id": "A-2147_2026-p032-091", "record_id": "F-resp_infection-091", "decision": "match", "note": "cùng liều levofloxacin mỗi lần cho người lớn VPMPCĐ (ATS/IDSA 2019: 750 mg/ngày); liều không đổi theo thuốc TM trước"}
+{"atom_id": "A-2147_2026-p032-093", "record_id": "F-resp_infection-085", "decision": "no", "note": "khác đường dùng và bản ghi chỉ có liều uống ngày đầu (500 mg rồi 250 mg/ngày); mẩu hỏi liều azithromycin TM"}
+{"atom_id": "A-2147_2026-p032-095", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay azithromycin TM"}
+{"atom_id": "A-2147_2026-p032-095", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (ATS); mẩu hỏi thuốc uống thay azithromycin TM"}
+{"atom_id": "A-2147_2026-p032-095", "record_id": "F-resp_infection-090", "decision": "no", "note": "khác bước điều trị: ban đầu, ICU (ATS); mẩu hỏi thuốc uống thay azithromycin TM"}
+{"atom_id": "A-2147_2026-p032-095", "record_id": "F-resp_infection-089", "decision": "no", "note": "khác bước điều trị: ban đầu, nội trú không nặng (ATS); mẩu hỏi thuốc uống thay azithromycin TM"}
+{"atom_id": "A-2147_2026-p032-095", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay azithromycin TM"}
+{"atom_id": "A-2147_2026-p032-096", "record_id": "F-resp_infection-085", "decision": "no", "note": "bản ghi chỉ mã hóa liều ngày đầu (rồi 250 mg/ngày); mẩu hỏi liều uống mỗi 24 giờ khi chuyển từ azithromycin TM"}
+{"atom_id": "A-2147_2026-p032-098", "record_id": "F-resp_infection-124", "decision": "match", "note": "cùng liều clarithromycin mỗi lần cho người lớn VPMPCĐ (WHO AWaRe: 500 mg mỗi 12 giờ)"}
+{"atom_id": "A-2147_2026-p032-098", "record_id": "F-resp_infection-086", "decision": "no", "note": "khác đường dùng: ATS nêu clarithromycin uống ngoại trú nhẹ; mẩu hỏi liều clarithromycin đường tĩnh mạch"}
+{"atom_id": "A-2147_2026-p032-100", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay clarithromycin TM"}
+{"atom_id": "A-2147_2026-p032-100", "record_id": "F-resp_infection-087", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú nhẹ (ATS); mẩu hỏi thuốc uống thay clarithromycin TM"}
+{"atom_id": "A-2147_2026-p032-100", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay clarithromycin TM"}
+{"atom_id": "A-2147_2026-p032-101", "record_id": "F-resp_infection-124", "decision": "match", "note": "cùng liều clarithromycin mỗi lần cho người lớn VPMPCĐ (WHO AWaRe: 500 mg mỗi 12 giờ), dạng thường"}
+{"atom_id": "A-2147_2026-p032-101", "record_id": "F-resp_infection-086", "decision": "partial", "note": "cùng liều clarithromycin uống/lần (500 mg x 2/ngày); ATS: ngoại trú nhẹ, mẩu: bước chuyển từ clarithromycin TM"}
+{"atom_id": "A-2147_2026-p032-102", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ (WHO); mẩu hỏi khoảng cách giữa các liều clarithromycin uống"}
+{"atom_id": "A-2147_2026-p032-102", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ (BTS); mẩu hỏi khoảng cách giữa các liều clarithromycin uống"}
+{"atom_id": "A-2147_2026-p032-102", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ (ATS); mẩu hỏi khoảng cách giữa các liều clarithromycin uống"}
+{"atom_id": "A-2147_2026-p032-103", "record_id": "F-resp_infection-124", "decision": "no", "note": "khác dạng bào chế: WHO 500 mg mỗi 12 giờ (dạng thường); mẩu hỏi dạng giải phóng kéo dài 500 mg mỗi 24 giờ"}
+{"atom_id": "A-2147_2026-p032-103", "record_id": "F-resp_infection-086", "decision": "no", "note": "khác dạng bào chế: ATS 500 mg x 2/ngày (dạng thường); mẩu hỏi dạng giải phóng kéo dài 500 mg mỗi 24 giờ"}
+{"atom_id": "A-2147_2026-p032-106", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay gentamicin TM"}
+{"atom_id": "A-2147_2026-p032-106", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay gentamicin TM"}
+{"atom_id": "A-2147_2026-p032-108", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ (WHO); mẩu hỏi khoảng cách giữa các liều ciprofloxacin uống"}
+{"atom_id": "A-2147_2026-p032-108", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ (BTS); mẩu hỏi khoảng cách giữa các liều ciprofloxacin uống"}
+{"atom_id": "A-2147_2026-p032-108", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác câu hỏi: thời gian điều trị kháng sinh VPMPCĐ (ATS); mẩu hỏi khoảng cách giữa các liều ciprofloxacin uống"}
+{"atom_id": "A-2147_2026-p032-112", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay tobramycin TM"}
+{"atom_id": "A-2147_2026-p032-112", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay tobramycin TM"}
+{"atom_id": "A-2147_2026-p032-117", "record_id": "F-resp_infection-121", "decision": "no", "note": "khác bước điều trị: ban đầu, VPMPCĐ nặng (WHO); mẩu hỏi thuốc uống thay ciprofloxacin TM"}
+{"atom_id": "A-2147_2026-p032-117", "record_id": "F-resp_infection-088", "decision": "no", "note": "khác bước điều trị: ban đầu, ngoại trú có bệnh đồng mắc (ATS); mẩu hỏi thuốc uống thay ciprofloxacin TM"}
+{"atom_id": "A-2147_2026-p032-120", "record_id": "F-resp_infection-091", "decision": "match", "note": "cùng liều levofloxacin mỗi lần cho người lớn VPMPCĐ (ATS/IDSA 2019: 750 mg/ngày)"}
