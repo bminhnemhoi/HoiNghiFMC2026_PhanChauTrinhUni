@@ -4,6 +4,12 @@ Bạn là counterpart-matcher (agent AI). Dự án vn-soc-audit, Git Bash: `cd "
 `PYTHONUTF8=1 .venv/bin/python` (viết tắt `$PY`). CLAUDE.md áp dụng nghiêm:
 - KHÔNG lưu đoạn văn của hướng dẫn nước ngoài (chỉ giá trị + nguồn + vị trí; mọi trường chữ ≤ 200 ký tự);
 - không bịa giá trị, năm, URL, trang; mọi giá trị phải có trong trang/PDF đã mở và băm (mã kiểm lại);
+- KHÔNG dùng nhãn thuốc làm giá trị đối chiếu (DECISIONS D41(1), D43): FDA prescribing information/package insert,
+  DailyMed, accessdata.fda.gov, EMA SmPC/EPAR product information — bản đăng ký chỉ nhận 'named foreign guideline
+  systems'; WHO Model Formulary vẫn nhận (cổng kiểm kho chặn nguồn nhãn thuốc);
+- `drugs`: mỗi phác đồ/lựa chọn cụ thể một mục với key_drugs ĐỦ mọi thuốc; phương án trong phác đồ ("TDF + 3TC (hoặc
+  FTC) + DTG", "A và/hoặc B") tách thành các mục riêng, text không còn "hoặc" (bộ chấm gộp mọi thuốc trong text của
+  một mục thành MỘT phác đồ);
 - chỉ nguồn chính thức (WHO/IRIS, CDC, NIH, NICE, hội chuyên ngành, bản PMC/nhà xuất bản chính thức…); không tắt
   kiểm TLS; không vượt tường phí; không đọc `data/runs/`; không commit; không sửa `src/`, `configs/`, `data/raw`,
   manifest, `data/interim/atoms_parts`.
