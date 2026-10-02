@@ -1,0 +1,200 @@
+{"atom_id": "A-2388_2024-p001-001", "record_id": "F-ckd-369", "decision": "no", "note": "bản ghi: thời gian khởi đầu tối thiểu; mẩu: Thời gian tồn tại tối thiểu của… — khác bệnh/bước (FSGS, thời điểm khởi trị)"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-121", "decision": "match", "note": "cùng ngưỡng BMI béo phì ở người châu Á (ASMBS/IFSO; nêu trong bối cảnh phẫu thuật chuyển hóa)"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-118", "decision": "partial", "note": "USPSTF: béo phì ≥30 chung, không tách châu Á; mẩu: béo phì ≥25 (ngang mốc người châu Á)"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-116", "decision": "partial", "note": "WHO toàn cầu: béo phì ≥30 chung, không tách châu Á; mẩu: béo phì ≥25 (ngang mốc người châu Á)"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-150", "decision": "no", "note": "khác câu hỏi — chỉ định orlistat, khác ngưỡng định nghĩa béo phì"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-149", "decision": "no", "note": "khác câu hỏi — chỉ định orlistat, khác ngưỡng định nghĩa béo phì"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-140", "decision": "no", "note": "bản ghi: Ngưỡng BMI chỉ định…; mẩu: Ngưỡng BMI xác định béo… — chỉ định liraglutide, khác ngưỡng định nghĩa béo phì"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-pilot-controls-09-1", "decision": "no", "note": "khác câu hỏi — ngưỡng BMI chỉ định tầm soát ĐTĐ, khác định nghĩa béo phì"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-pilot-controls-09-2", "decision": "no", "note": "khác câu hỏi — chỉ mã hóa mốc thừa cân ≥23 cho tầm soát ĐTĐ, không phải mốc béo phì"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-pilot-controls-09-3", "decision": "no", "note": "khác câu hỏi — ngưỡng BMI chỉ định tầm soát ĐTĐ, khác định nghĩa béo phì"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-129", "decision": "no", "note": "khác câu hỏi — chỉ định thuốc giảm cân, khác ngưỡng định nghĩa béo phì"}
+{"atom_id": "A-2388_2024-p001-002", "record_id": "F-diabetes_obesity-133", "decision": "no", "note": "khác câu hỏi — chỉ định thuốc giảm cân, khác ngưỡng định nghĩa béo phì"}
+{"atom_id": "A-2388_2024-p001-004", "record_id": "F-ckd-108", "decision": "no", "note": "bản ghi: khoảng cách tối thiểu giữa các lần…; mẩu: Khoảng cách giữa hai lần tầm… — khác slot (chỉnh liều ESA)"}
+{"atom_id": "A-2388_2024-p001-005", "record_id": "F-ckd-369", "decision": "no", "note": "bản ghi: thời gian khởi đầu tối thiểu; mẩu: Thời gian tối thiểu theo dõi MLCT và UACR sau… — khác bệnh/slot (FSGS)"}
+{"atom_id": "A-2388_2024-p001-005", "record_id": "F-ckd-244", "decision": "no", "note": "khác câu hỏi — khác slot (độ trưởng thành lỗ thông động tĩnh mạch)"}
+{"atom_id": "A-2388_2024-p001-005", "record_id": "F-ckd-394", "decision": "no", "note": "bản ghi: thời gian thay huyết tương…; mẩu: Thời gian tối thiểu theo… — khác bệnh/slot (thay huyết tương anti-GBM)"}
+{"atom_id": "A-2388_2024-p001-005", "record_id": "F-ckd-256", "decision": "no", "note": "bản ghi: khoảng cách tối thiểu từ liều PCV15…; mẩu: Thời gian tối thiểu theo dõi… — khác slot (vắc xin PCV15–PPSV23)"}
+{"atom_id": "A-2388_2024-p001-028", "record_id": "F-ckd-157", "decision": "no", "note": "WHO: khẳng định bệnh thận ĐTĐ, các XN cách 1–3 tháng; mẩu: làm lại MLCT <60 trong 2 tuần — khác đối tượng và bước"}
+{"atom_id": "A-2388_2024-p001-028", "record_id": "F-ckd-443", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng giảm MLCT định nghĩa RPGN ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p001-028", "record_id": "F-ckd-352", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng giảm MLCT định nghĩa RPGN ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p001-061", "record_id": "F-ckd-369", "decision": "no", "note": "bản ghi: thời gian khởi đầu tối thiểu; mẩu: Thời gian tối thiểu theo dõi chức năng thận và… — khác bệnh/slot (FSGS)"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-369", "decision": "no", "note": "bản ghi: thời gian khởi đầu tối thiểu; mẩu: Thời gian tối thiểu trước khi đánh giá lại sau… — khác bệnh/slot (FSGS)"}
+{"atom_id": "A-2388_2024-p001-072", "record_id": "F-ckd-346", "decision": "no", "note": "khác câu hỏi — khác slot (liệu pháp hỗ trợ trước ƯCMD ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p001-075", "record_id": "F-pilot-dm-01-2", "decision": "no", "note": "bản ghi: ngưỡng HbA1c khởi insulin sớm; mẩu: Mục tiêu HbA1c — ngưỡng HbA1c khởi insulin sớm, khác đích HbA1c"}
+{"atom_id": "A-2388_2024-p001-075", "record_id": "F-pilot-dm-01-1", "decision": "no", "note": "bản ghi: ngưỡng HbA1c khởi insulin sớm; mẩu: Mục tiêu HbA1c — ngưỡng HbA1c khởi insulin sớm, khác đích HbA1c"}
+{"atom_id": "A-2388_2024-p001-078", "record_id": "F-ckd-376", "decision": "no", "note": "khác câu hỏi — khác thuốc/bệnh (ức chế calcineurin ở bệnh cầu thận màng)"}
+{"atom_id": "A-2388_2024-p001-078", "record_id": "F-ckd-271", "decision": "no", "note": "bản ghi: thời điểm xét nghiệm lại HCV…; mẩu: Thời điểm xét nghiệm kali… — khác slot (xét nghiệm HCV sau ghép thận)"}
+{"atom_id": "A-2388_2024-p001-078", "record_id": "F-ckd-125", "decision": "no", "note": "bản ghi: khoảng cách xét nghiệm PTH máu; mẩu: Thời điểm xét nghiệm kali và… — khác slot (xét nghiệm PTH, BTM G4)"}
+{"atom_id": "A-2388_2024-p033-023", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng chẩn đoán THA"}
+{"atom_id": "A-2388_2024-p033-023", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng chẩn đoán THA"}
+{"atom_id": "A-2388_2024-p033-023", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng chẩn đoán THA"}
+{"atom_id": "A-2388_2024-p033-023", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng chẩn đoán THA"}
+{"atom_id": "A-2388_2024-p033-023", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng chẩn đoán THA"}
+{"atom_id": "A-2388_2024-p033-023", "record_id": "F-hypertension-012", "decision": "no", "note": "khác câu hỏi — phân độ THA giai đoạn 2, khác ngưỡng chẩn đoán THA"}
+{"atom_id": "A-2388_2024-p033-023", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: HA mục tiêu; mẩu: Ngưỡng HA tâm thu chẩn đoán tăng huyết áp — đích HATT điều trị, khác ngưỡng chẩn đoán THA"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-hypertension-012", "decision": "no", "note": "khác câu hỏi — phân độ THA giai đoạn 2 (HATT), khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-hypertension-011", "decision": "no", "note": "khác câu hỏi — phân độ THA giai đoạn 2 (HATT), khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: HA mục tiêu; mẩu: Ngưỡng HA tâm trương chẩn đoán tăng… — đích HATT điều trị, khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-024", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr chẩn đoán"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-hypertension-012", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-hypertension-011", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-hypertension-010", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-hypertension-009", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: HA mục tiêu; mẩu: Ngưỡng HA tâm thu chẩn đoán cơn THA — đích HATT điều trị, khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-029", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATT cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-hypertension-012", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-hypertension-011", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-hypertension-010", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-hypertension-009", "decision": "no", "note": "khác câu hỏi — phân độ THA (giai đoạn/độ), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: HA mục tiêu; mẩu: Ngưỡng HA tâm trương chẩn đoán cơn THA — đích HATT điều trị, khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-030", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "khác câu hỏi — đích HATT điều trị (quần thể không BTM), khác ngưỡng HATTr cơn THA"}
+{"atom_id": "A-2388_2024-p033-038", "record_id": "F-ckd-049", "decision": "no", "note": "khác câu hỏi — khác thuốc/slot (theo dõi kali khi dùng MRA không steroid)"}
+{"atom_id": "A-2388_2024-p033-038", "record_id": "F-ckd-125", "decision": "no", "note": "bản ghi: khoảng cách xét nghiệm PTH máu; mẩu: Khoảng cách theo dõi HA… — khác slot (xét nghiệm PTH, BTM G4)"}
+{"atom_id": "A-2388_2024-p033-038", "record_id": "F-ckd-122", "decision": "no", "note": "bản ghi: khoảng cách xét nghiệm phosphate máu; mẩu: Khoảng cách theo dõi HA… — khác slot (xét nghiệm phosphate, BTM G4)"}
+{"atom_id": "A-2388_2024-p033-040", "record_id": "F-ckd-325", "decision": "no", "note": "bản ghi: thời điểm bắt đầu giảm liều…; mẩu: Khoảng thời gian sau bắt… — khác bệnh/slot (giảm liều azathioprin ở AAV)"}
+{"atom_id": "A-2388_2024-p033-040", "record_id": "F-ckd-341", "decision": "no", "note": "khác câu hỏi — khác bệnh/slot (tổng thời gian glucocorticoid ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p033-112", "record_id": "F-ckd-073", "decision": "no", "note": "khác câu hỏi — khác thuốc (theo dõi sau RASi 2–4 tuần), mẩu: kali sau tháng đầu MRA không steroid"}
+{"atom_id": "A-2388_2024-p033-137", "record_id": "F-ckd-101", "decision": "no", "note": "cùng câu hỏi (UKKA 2025, BN HD) nhưng bản ghi gộp ferritin+TSAT (khác đơn vị), mã chặn: cần tách bản ghi"}
+{"atom_id": "A-2388_2024-p033-137", "record_id": "F-ckd-083", "decision": "no", "note": "cùng câu hỏi (KDIGO 2026, partial) nhưng bản ghi gộp ferritin+TSAT (khác đơn vị), mã chặn: cần tách bản ghi"}
+{"atom_id": "A-2388_2024-p033-138", "record_id": "F-ckd-101", "decision": "no", "note": "cùng câu hỏi (UKKA 2025, BN HD) nhưng bản ghi gộp ferritin+TSAT (khác đơn vị), mã chặn: cần tách bản ghi"}
+{"atom_id": "A-2388_2024-p033-138", "record_id": "F-ckd-083", "decision": "no", "note": "cùng câu hỏi (KDIGO 2026, partial) nhưng bản ghi gộp ferritin+TSAT (khác đơn vị), mã chặn: cần tách bản ghi"}
+{"atom_id": "A-2388_2024-p033-160", "record_id": "F-ckd-118", "decision": "no", "note": "bản ghi: BN chưa lọc máu; mẩu: thận nhân tạo — đối ứng cùng quần thể là F-ckd-117 (đã match)"}
+{"atom_id": "A-2388_2024-p033-160", "record_id": "F-ckd-257", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần xét…; mẩu: Khoảng cách giữa các liều… — khác slot (xét nghiệm HCV ở BN thận nhân tạo)"}
+{"atom_id": "A-2388_2024-p033-160", "record_id": "F-ckd-129", "decision": "no", "note": "bản ghi: khoảng cách xét nghiệm định kỳ PTH; mẩu: Khoảng cách giữa các liều methoxy… — khác slot (xét nghiệm PTH, G5D)"}
+{"atom_id": "A-2388_2024-p033-160", "record_id": "F-ckd-128", "decision": "no", "note": "bản ghi: khoảng cách xét nghiệm định kỳ canxi…; mẩu: Khoảng cách giữa các liều… — khác slot (xét nghiệm Ca, P, G5D)"}
+{"atom_id": "A-2388_2024-p033-162", "record_id": "F-ckd-118", "decision": "match", "note": "cùng khoảng cách giữa các liều khởi đầu mPEG-epoetin beta ở BN chưa lọc máu (KDIGO 2026: 2 tuần hoặc 1 tháng)"}
+{"atom_id": "A-2388_2024-p033-162", "record_id": "F-ckd-257", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần xét…; mẩu: Khoảng cách giữa các liều… — khác slot (xét nghiệm HCV ở BN thận nhân tạo)"}
+{"atom_id": "A-2388_2024-p033-164", "record_id": "F-ckd-110", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách theo dõi Hb, không phải khoảng giữa các lần tăng liều ESA)"}
+{"atom_id": "A-2388_2024-p033-164", "record_id": "F-ckd-103", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách theo dõi Hb, không phải khoảng giữa các lần tăng liều ESA)"}
+{"atom_id": "A-2388_2024-p033-164", "record_id": "F-ckd-437", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách tối đa giữa các lần đo Hb, G5/G5D)"}
+{"atom_id": "A-2388_2024-p033-164", "record_id": "F-ckd-118", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách liều khởi đầu mPEG-epoetin beta)"}
+{"atom_id": "A-2388_2024-p033-166", "record_id": "F-ckd-110", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách theo dõi Hb, không phải khoảng giữa các lần giảm liều ESA)"}
+{"atom_id": "A-2388_2024-p033-166", "record_id": "F-ckd-103", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách theo dõi Hb, không phải khoảng giữa các lần giảm liều ESA)"}
+{"atom_id": "A-2388_2024-p033-166", "record_id": "F-ckd-437", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách tối đa giữa các lần đo Hb, G5/G5D)"}
+{"atom_id": "A-2388_2024-p033-166", "record_id": "F-ckd-257", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần xét…; mẩu: Khoảng cách giữa các lần… — khác slot (xét nghiệm HCV ở BN thận nhân tạo)"}
+{"atom_id": "A-2388_2024-p033-166", "record_id": "F-ckd-118", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng cách liều khởi đầu mPEG-epoetin beta)"}
+{"atom_id": "A-2388_2024-p033-167", "record_id": "F-ckd-108", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng tối thiểu giữa các lần chỉnh liều ESA, không phải theo dõi Hb)"}
+{"atom_id": "A-2388_2024-p033-169", "record_id": "F-ckd-376", "decision": "no", "note": "khác câu hỏi — khác thuốc/bệnh (ức chế calcineurin ở bệnh cầu thận màng)"}
+{"atom_id": "A-2388_2024-p033-169", "record_id": "F-ckd-328", "decision": "no", "note": "bản ghi: thời gian duy trì MMF; mẩu: Thời gian điều trị ESA (dài hạn) để chẩn… — khác thuốc/bệnh (duy trì MMF ở AAV)"}
+{"atom_id": "A-2388_2024-p033-169", "record_id": "F-ckd-001", "decision": "no", "note": "khác câu hỏi — khác slot (thời gian bất thường thận để chẩn đoán BTM)"}
+{"atom_id": "A-2388_2024-p033-169", "record_id": "F-ckd-032", "decision": "no", "note": "khác câu hỏi — khác slot (chuyển chuyên khoa Thận muộn trước điều trị thay thế)"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-diabetes_obesity-006", "decision": "match", "note": "cùng ngưỡng glucose đói chẩn đoán ĐTĐ (ADA 2026; tiêu chuẩn chung người lớn, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-diabetes_obesity-004", "decision": "match", "note": "cùng ngưỡng glucose đói chẩn đoán ĐTĐ (WHO HEARTS-D 2020; tiêu chuẩn chung, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-diabetes_obesity-001", "decision": "match", "note": "cùng ngưỡng glucose đói chẩn đoán ĐTĐ (WHO/IDF 2006; tiêu chuẩn chung, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-diabetes_obesity-090", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương lúc… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-diabetes_obesity-087", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương lúc… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-diabetes_obesity-084", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương lúc… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-pilot-dm-06-1", "decision": "match", "note": "cùng ngưỡng glucose đói chẩn đoán ĐTĐ (WHO/IDF 2006, bản ghi thí điểm; tiêu chuẩn chung, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-pilot-dm-06-2", "decision": "match", "note": "cùng ngưỡng glucose đói chẩn đoán ĐTĐ (ADA 2026 bộ slide, bản ghi thí điểm; tiêu chuẩn chung)"}
+{"atom_id": "A-2388_2024-p033-179", "record_id": "F-diabetes_obesity-010", "decision": "no", "note": "khác câu hỏi — khoảng IFG (tiền ĐTĐ), khác ngưỡng chẩn đoán ĐTĐ"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-092", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương 2 giờ sau… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-091", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương 2 giờ sau… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-089", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương 2 giờ sau… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-088", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương 2 giờ sau… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-086", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương 2 giờ sau… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-085", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương 2 giờ sau… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-002", "decision": "match", "note": "cùng ngưỡng glucose 2 giờ sau NPDNG 75 g chẩn đoán ĐTĐ (WHO/IDF 2006; tiêu chuẩn chung, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-007", "decision": "match", "note": "cùng ngưỡng glucose 2 giờ sau NPDNG 75 g chẩn đoán ĐTĐ (ADA 2026; tiêu chuẩn chung, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-pilot-dm-06-1", "decision": "no", "note": "khác câu hỏi — glucose lúc đói, khác glucose 2 giờ sau NPDNG"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-pilot-dm-06-2", "decision": "no", "note": "khác câu hỏi — glucose lúc đói, khác glucose 2 giờ sau NPDNG"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-053", "decision": "no", "note": "khác câu hỏi — ngưỡng glucose khởi insulin sớm, khác ngưỡng chẩn đoán ĐTĐ"}
+{"atom_id": "A-2388_2024-p033-180", "record_id": "F-diabetes_obesity-011", "decision": "no", "note": "khác câu hỏi — khoảng IGT (tiền ĐTĐ), khác ngưỡng chẩn đoán ĐTĐ"}
+{"atom_id": "A-2388_2024-p033-182", "record_id": "F-diabetes_obesity-148", "decision": "no", "note": "bản ghi: Orlistat; mẩu: Thời điểm đo glucose sau uống glucose… — orlistat, khác slot (thời điểm đo glucose trong NPDNG)"}
+{"atom_id": "A-2388_2024-p033-182", "record_id": "F-diabetes_obesity-152", "decision": "no", "note": "khác câu hỏi — orlistat, khác slot (thời điểm đo glucose trong NPDNG)"}
+{"atom_id": "A-2388_2024-p033-183", "record_id": "F-diabetes_obesity-008", "decision": "match", "note": "cùng ngưỡng HbA1c chẩn đoán ĐTĐ 6,5% (ADA 2026; tiêu chuẩn chung người lớn, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-183", "record_id": "F-diabetes_obesity-005", "decision": "match", "note": "cùng ngưỡng HbA1c chẩn đoán ĐTĐ 6,5% (WHO HEARTS-D 2020; tiêu chuẩn chung, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-183", "record_id": "F-diabetes_obesity-003", "decision": "match", "note": "cùng ngưỡng HbA1c chẩn đoán ĐTĐ 6,5% (WHO 2011; tiêu chuẩn chung, áp dụng BN BTM)"}
+{"atom_id": "A-2388_2024-p033-183", "record_id": "F-diabetes_obesity-108", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ rõ (ĐTĐ…; mẩu: Ngưỡng HbA1c chẩn đoán ĐTĐ — thai kỳ (ĐTĐ rõ khi mang thai), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-183", "record_id": "F-pilot-dm-07-2", "decision": "match", "note": "cùng ngưỡng HbA1c chẩn đoán ĐTĐ 6,5% (ADA 2026 bộ slide, bản ghi thí điểm; tiêu chuẩn chung)"}
+{"atom_id": "A-2388_2024-p033-183", "record_id": "F-diabetes_obesity-052", "decision": "no", "note": "khác câu hỏi — ngưỡng HbA1c khởi insulin sớm, khác ngưỡng chẩn đoán ĐTĐ"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-092", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương bất… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-091", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương bất… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-089", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương bất… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-088", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương bất… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-086", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương bất… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-085", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Ngưỡng glucose huyết tương bất… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-pilot-dm-06-1", "decision": "no", "note": "khác câu hỏi — glucose lúc đói, khác glucose bất kỳ kèm triệu chứng"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-pilot-dm-06-2", "decision": "no", "note": "khác câu hỏi — glucose lúc đói, khác glucose bất kỳ kèm triệu chứng"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-001", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ; mẩu: Ngưỡng glucose huyết tương… — glucose lúc đói, khác glucose bất kỳ kèm triệu chứng"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-004", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ; mẩu: Ngưỡng glucose huyết tương… — glucose lúc đói, khác glucose bất kỳ kèm triệu chứng"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-006", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ; mẩu: Ngưỡng glucose huyết tương… — glucose lúc đói, khác glucose bất kỳ kèm triệu chứng"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-diabetes_obesity-053", "decision": "no", "note": "khác câu hỏi — ngưỡng glucose khởi insulin sớm, khác ngưỡng chẩn đoán ĐTĐ"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-012", "decision": "match", "note": "cùng khoảng glucose đói của IFG (ADA 2026: 100–125 mg/dL)"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-010", "decision": "match", "note": "cùng khoảng glucose đói của IFG (WHO/IDF 2006: cận dưới 110 mg/dL, mẩu 100)"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-013", "decision": "no", "note": "khác câu hỏi — khoảng IGT (glucose 2 giờ), khác khoảng IFG (glucose đói)"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-011", "decision": "no", "note": "khác câu hỏi — khoảng IGT (glucose 2 giờ), khác khoảng IFG (glucose đói)"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-090", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Khoảng glucose máu đói của rối loạn… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-087", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Khoảng glucose máu đói của rối loạn… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-pilot-dm-06-1", "decision": "no", "note": "khác câu hỏi — ngưỡng chẩn đoán ĐTĐ (≥7,0), khác khoảng IFG (tiền ĐTĐ)"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-pilot-dm-06-2", "decision": "no", "note": "khác câu hỏi — ngưỡng chẩn đoán ĐTĐ (≥7,0), khác khoảng IFG (tiền ĐTĐ)"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-001", "decision": "no", "note": "khác câu hỏi — ngưỡng chẩn đoán ĐTĐ (≥7,0), khác khoảng IFG (tiền ĐTĐ)"}
+{"atom_id": "A-2388_2024-p033-185", "record_id": "F-diabetes_obesity-004", "decision": "no", "note": "khác câu hỏi — ngưỡng chẩn đoán ĐTĐ (≥7,0), khác khoảng IFG (tiền ĐTĐ)"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-diabetes_obesity-013", "decision": "match", "note": "cùng khoảng glucose 2 giờ của IGT (ADA 2026: 140–199 mg/dL)"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-diabetes_obesity-011", "decision": "match", "note": "cùng khoảng glucose 2 giờ của IGT (WHO/IDF 2006: ≥140 và <200 mg/dL)"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-diabetes_obesity-012", "decision": "no", "note": "khác câu hỏi — khoảng IFG (glucose đói), khác khoảng IGT (glucose 2 giờ)"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-diabetes_obesity-010", "decision": "no", "note": "khác câu hỏi — khoảng IFG (glucose đói), khác khoảng IGT (glucose 2 giờ)"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-diabetes_obesity-092", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Khoảng glucose của rối loạn dung nạp… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-diabetes_obesity-091", "decision": "no", "note": "bản ghi: Ngưỡng chẩn đoán ĐTĐ thai kỳ; mẩu: Khoảng glucose của rối loạn dung nạp… — thai kỳ (ĐTĐ thai kỳ), khác quần thể"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-pilot-dm-06-1", "decision": "no", "note": "khác câu hỏi — ngưỡng glucose đói chẩn đoán ĐTĐ, khác khoảng IGT (2 giờ)"}
+{"atom_id": "A-2388_2024-p033-186", "record_id": "F-pilot-dm-06-2", "decision": "no", "note": "khác câu hỏi — ngưỡng glucose đói chẩn đoán ĐTĐ, khác khoảng IGT (2 giờ)"}
+{"atom_id": "A-2388_2024-p033-187", "record_id": "F-diabetes_obesity-008", "decision": "no", "note": "khác câu hỏi — ngưỡng HbA1c chẩn đoán ĐTĐ (6,5%), khác khoảng tiền ĐTĐ (5,7–6,4%)"}
+{"atom_id": "A-2388_2024-p033-187", "record_id": "F-diabetes_obesity-005", "decision": "no", "note": "khác câu hỏi — ngưỡng HbA1c chẩn đoán ĐTĐ (6,5%), khác khoảng tiền ĐTĐ (5,7–6,4%)"}
+{"atom_id": "A-2388_2024-p033-187", "record_id": "F-diabetes_obesity-003", "decision": "no", "note": "khác câu hỏi — ngưỡng HbA1c chẩn đoán ĐTĐ (6,5%), khác khoảng tiền ĐTĐ (5,7–6,4%)"}
+{"atom_id": "A-2388_2024-p033-187", "record_id": "F-pilot-dm-07-2", "decision": "no", "note": "khác câu hỏi — ngưỡng HbA1c chẩn đoán ĐTĐ (6,5%), khác khoảng tiền ĐTĐ (5,7–6,4%)"}
+{"atom_id": "A-2388_2024-p033-191", "record_id": "F-diabetes_obesity-046", "decision": "match", "note": "cùng ngưỡng MLCT tối thiểu để dùng SGLT2i ở ĐTĐ típ 2 và BTM (KDIGO 2022: ≥20)"}
+{"atom_id": "A-2388_2024-p033-193", "record_id": "F-diabetes_obesity-043", "decision": "match", "note": "cùng mốc MLCT 30 của metformin (ADA 2026 ghi phía ngừng/chống chỉ định khi <30)"}
+{"atom_id": "A-2388_2024-p033-196", "record_id": "F-diabetes_obesity-044", "decision": "partial", "note": "ADA: <45 không khởi trị và giảm liều (không nêu 'một nửa'); mẩu: giảm nửa liều tối đa ở MLCT 30–45"}
+{"atom_id": "A-2388_2024-p033-197", "record_id": "F-diabetes_obesity-043", "decision": "match", "note": "cùng ngưỡng MLCT ngừng metformin (ADA 2026: ngừng/chống chỉ định khi <30)"}
+{"atom_id": "A-2388_2024-p033-199", "record_id": "F-ckd-405", "decision": "no", "note": "bản ghi: thời gian điều trị kháng sinh; mẩu: Thời gian điều trị… — khác slot (kháng sinh nhiễm trùng nang thận)"}
+{"atom_id": "A-2388_2024-p033-199", "record_id": "F-ckd-359", "decision": "no", "note": "khác câu hỏi — khác bệnh/slot (glucocorticoid ở bệnh cầu thận thay đổi tối thiểu)"}
+{"atom_id": "A-2388_2024-p033-199", "record_id": "F-ckd-346", "decision": "no", "note": "khác câu hỏi — khác slot (liệu pháp hỗ trợ trước ƯCMD ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p033-200", "record_id": "F-diabetes_obesity-046", "decision": "match", "note": "cùng ngưỡng MLCT tối thiểu để dùng SGLT2i ở ĐTĐ típ 2 và BTM (KDIGO 2022: ≥20)"}
+{"atom_id": "A-2388_2024-p033-286", "record_id": "F-ckd-257", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần xét…; mẩu: Khoảng cách giữa các lần… — khác slot (xét nghiệm HCV ở BN thận nhân tạo)"}
+{"atom_id": "A-2388_2024-p033-286", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách tối đa giữa các…; mẩu: Khoảng cách giữa các lần… — khác slot (khoảng cách đo Hb, G5/G5D)"}
+{"atom_id": "A-2388_2024-p033-286", "record_id": "F-ckd-157", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm khẳng định bệnh thận ĐTĐ)"}
+{"atom_id": "A-2388_2024-p033-286", "record_id": "F-ckd-129", "decision": "no", "note": "bản ghi: khoảng cách xét nghiệm định kỳ PTH; mẩu: Khoảng cách giữa các lần tăng liều… — khác slot (xét nghiệm PTH, G5D)"}
+{"atom_id": "A-2388_2024-p033-299", "record_id": "F-ckd-341", "decision": "no", "note": "khác câu hỏi — tổng thời gian glucocorticoid ở bệnh thận IgA, khác bước giảm liều trong cơn gút"}
+{"atom_id": "A-2388_2024-p033-299", "record_id": "F-ckd-157", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm khẳng định bệnh thận ĐTĐ)"}
+{"atom_id": "A-2388_2024-p033-299", "record_id": "F-ckd-257", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần xét…; mẩu: Khoảng cách giữa các bước… — khác slot (xét nghiệm HCV ở BN thận nhân tạo)"}
+{"atom_id": "A-2388_2024-p033-299", "record_id": "F-ckd-348", "decision": "no", "note": "khác câu hỏi — tổng thời gian glucocorticoid ở bệnh thận IgA, khác bước giảm liều trong cơn gút"}
+{"atom_id": "A-2388_2024-p033-302", "record_id": "F-ckd-341", "decision": "no", "note": "khác câu hỏi — tổng thời gian glucocorticoid ở bệnh thận IgA, khác bước giảm liều trong cơn gút"}
+{"atom_id": "A-2388_2024-p033-302", "record_id": "F-ckd-157", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm khẳng định bệnh thận ĐTĐ)"}
+{"atom_id": "A-2388_2024-p033-302", "record_id": "F-ckd-257", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần xét…; mẩu: Khoảng cách giữa các bước… — khác slot (xét nghiệm HCV ở BN thận nhân tạo)"}
+{"atom_id": "A-2388_2024-p033-302", "record_id": "F-ckd-348", "decision": "no", "note": "khác câu hỏi — tổng thời gian glucocorticoid ở bệnh thận IgA, khác bước giảm liều trong cơn gút"}
+{"atom_id": "A-2388_2024-p033-305", "record_id": "F-ckd-341", "decision": "no", "note": "khác câu hỏi — tổng thời gian glucocorticoid ở bệnh thận IgA, khác bước giảm liều trong cơn gút"}
+{"atom_id": "A-2388_2024-p033-305", "record_id": "F-ckd-118", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều methoxy…; mẩu: Khoảng cách giữa các bước giảm… — khác thuốc/slot (mPEG-epoetin beta)"}
+{"atom_id": "A-2388_2024-p033-305", "record_id": "F-ckd-348", "decision": "no", "note": "khác câu hỏi — tổng thời gian glucocorticoid ở bệnh thận IgA, khác bước giảm liều trong cơn gút"}
+{"atom_id": "A-2388_2024-p033-401", "record_id": "F-ckd-445", "decision": "no", "note": "khác câu hỏi — khác thuốc/bệnh (hydroxychloroquine ở viêm thận lupus)"}
+{"atom_id": "A-2388_2024-p065-025", "record_id": "F-ckd-348", "decision": "no", "note": "bản ghi: thời gian điều trị…; mẩu: Khoảng thời gian tăng… — khác slot (glucocorticoid ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p065-025", "record_id": "F-ckd-001", "decision": "no", "note": "khác câu hỏi — khác slot (thời gian bất thường thận để chẩn đoán BTM)"}
+{"atom_id": "A-2388_2024-p065-031", "record_id": "F-ckd-443", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng giảm MLCT định nghĩa RPGN ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p065-031", "record_id": "F-ckd-352", "decision": "no", "note": "khác câu hỏi — khác slot (khoảng giảm MLCT định nghĩa RPGN ở bệnh thận IgA)"}
+{"atom_id": "A-2388_2024-p065-031", "record_id": "F-ckd-304", "decision": "no", "note": "khác câu hỏi — khác slot (cyclophosphamide uống ở viêm thận lupus)"}
+{"atom_id": "A-2388_2024-p065-031", "record_id": "F-ckd-001", "decision": "no", "note": "khác câu hỏi — khác slot (thời gian bất thường thận để chẩn đoán BTM)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-125", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm CKD-MBD định kỳ ở BTM giai đoạn muộn)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-122", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm CKD-MBD định kỳ ở BTM giai đoạn muộn)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-121", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm CKD-MBD định kỳ ở BTM giai đoạn muộn)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-127", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm CKD-MBD định kỳ ở BTM giai đoạn muộn)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-257", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần xét…; mẩu: Khoảng cách giữa hai lần… — khác slot (xét nghiệm HCV ở BN thận nhân tạo)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-129", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm CKD-MBD định kỳ ở BTM giai đoạn muộn)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-123", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm CKD-MBD định kỳ ở BTM giai đoạn muộn)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-157", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm khẳng định bệnh thận ĐTĐ)"}
+{"atom_id": "A-2388_2024-p065-032", "record_id": "F-ckd-128", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm CKD-MBD định kỳ ở BTM giai đoạn muộn)"}
+{"atom_id": "A-2388_2024-p065-045", "record_id": "F-ckd-157", "decision": "no", "note": "khác câu hỏi — khác slot (xét nghiệm khẳng định bệnh thận ĐTĐ)"}
+{"atom_id": "A-2388_2024-p065-045", "record_id": "F-ckd-233", "decision": "no", "note": "bản ghi: thời gian mỗi buổi lọc máu; mẩu: Khoảng thời gian của mức tăng… — khác slot (thời gian mỗi buổi lọc máu)"}
+{"atom_id": "A-2388_2024-p065-045", "record_id": "F-ckd-394", "decision": "no", "note": "bản ghi: thời gian thay huyết tương…; mẩu: Khoảng thời gian của mức… — khác bệnh/slot (thay huyết tương anti-GBM)"}
+{"atom_id": "A-2388_2024-p065-081", "record_id": "F-ckd-405", "decision": "no", "note": "bản ghi: thời gian điều trị kháng sinh; mẩu: Thời gian HBsAg (+) để… — khác slot (kháng sinh nhiễm trùng nang thận)"}
+{"atom_id": "A-2388_2024-p065-081", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD: VGB cấp kéo dài >4 tuần (INR, vàng da); mẩu: HBsAg (+) ≥6 tháng định nghĩa VGB mạn — khác câu hỏi"}
