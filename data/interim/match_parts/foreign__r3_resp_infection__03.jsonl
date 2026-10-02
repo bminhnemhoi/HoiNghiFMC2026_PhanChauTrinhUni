@@ -1,0 +1,194 @@
+{"atom_id": "A-1840_2025-023", "record_id": "F-resp_infection-077", "decision": "no", "note": "khác nhóm: bản ghi cho sinh non > 40 tuần (UKHSA đã ghép qua F-076); mẩu hỏi 38–40 tuần"}
+{"atom_id": "A-1840_2025-023", "record_id": "F-resp_infection-076", "decision": "partial", "note": "UKHSA chỉ chia mốc 36 tuần PMA (≥ 36 tuần: 3 mg/kg); dải 38–40 tuần thuộc nhóm ≥ 36 tuần"}
+{"atom_id": "A-1840_2025-023", "record_id": "F-resp_infection-059", "decision": "no", "note": "khác nhóm: UKHSA oseltamivir điều trị sinh non < 36 tuần PMA; mẩu hỏi liều oseltamivir điều trị sinh non 38–40 tuần"}
+{"atom_id": "A-1840_2025-023", "record_id": "F-resp_infection-041", "decision": "no", "note": "khác nhóm: IDSA oseltamivir điều trị sinh non > 40 tuần; mẩu hỏi liều oseltamivir điều trị sinh non 38–40 tuần"}
+{"atom_id": "A-1840_2025-023", "record_id": "F-resp_infection-040", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho sinh non 38–40 tuần (IDSA: 1,5 mg/kg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-023", "record_id": "F-resp_infection-039", "decision": "no", "note": "khác nhóm: IDSA oseltamivir điều trị sinh non < 38 tuần; mẩu hỏi liều oseltamivir điều trị sinh non 38–40 tuần"}
+{"atom_id": "A-1840_2025-024", "record_id": "F-resp_infection-077", "decision": "partial", "note": "UKHSA chỉ chia mốc 36 tuần PMA (≥ 36 tuần: 3 mg/kg); nhóm > 40 tuần thuộc nhóm ≥ 36 tuần"}
+{"atom_id": "A-1840_2025-024", "record_id": "F-resp_infection-041", "decision": "match", "note": "cùng liều oseltamivir mỗi lần cho sinh non > 40 tuần (IDSA: 3,0 mg/kg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-024", "record_id": "F-resp_infection-076", "decision": "no", "note": "khác nhóm: bản ghi cho sinh non 38–40 tuần (UKHSA đã ghép qua F-077); mẩu hỏi > 40 tuần"}
+{"atom_id": "A-1840_2025-024", "record_id": "F-resp_infection-040", "decision": "no", "note": "khác nhóm: IDSA oseltamivir điều trị sinh non 38–40 tuần; mẩu hỏi liều oseltamivir điều trị sinh non > 40 tuần"}
+{"atom_id": "A-1840_2025-024", "record_id": "F-resp_infection-059", "decision": "no", "note": "khác nhóm: UKHSA oseltamivir điều trị sinh non < 36 tuần PMA; mẩu hỏi liều oseltamivir điều trị sinh non > 40 tuần"}
+{"atom_id": "A-1840_2025-024", "record_id": "F-resp_infection-039", "decision": "no", "note": "khác nhóm: IDSA oseltamivir điều trị sinh non < 38 tuần; mẩu hỏi liều oseltamivir điều trị sinh non > 40 tuần"}
+{"atom_id": "A-1840_2025-025", "record_id": "F-resp_infection-061", "decision": "match", "note": "cùng liều zanamivir hít điều trị cho người lớn (UKHSA: 10 mg bd)"}
+{"atom_id": "A-1840_2025-025", "record_id": "F-resp_infection-042", "decision": "match", "note": "cùng liều zanamivir hít điều trị cho người lớn (IDSA: 10 mg = 2 hít 5 mg x 2 lần/ngày)"}
+{"atom_id": "A-1840_2025-025", "record_id": "F-resp_infection-070", "decision": "no", "note": "khác chỉ định: UKHSA zanamivir dự phòng người lớn; mẩu hỏi liều zanamivir điều trị người lớn"}
+{"atom_id": "A-1840_2025-025", "record_id": "F-resp_infection-044", "decision": "no", "note": "khác chỉ định: IDSA zanamivir dự phòng người lớn; mẩu hỏi liều zanamivir điều trị người lớn"}
+{"atom_id": "A-1840_2025-026", "record_id": "F-resp_infection-061", "decision": "no", "note": "khác quần thể: UKHSA bản ghi cho người lớn; mẩu hỏi trẻ từ 7 tuổi"}
+{"atom_id": "A-1840_2025-026", "record_id": "F-resp_infection-042", "decision": "no", "note": "khác quần thể: IDSA bản ghi cho người lớn; mẩu hỏi trẻ từ 7 tuổi"}
+{"atom_id": "A-1840_2025-027", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác thuốc: WHO AWaRe thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian zanamivir điều trị người lớn"}
+{"atom_id": "A-1840_2025-027", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác thuốc: BTS thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian zanamivir điều trị người lớn"}
+{"atom_id": "A-1840_2025-027", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác thuốc: ATS/IDSA thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian zanamivir điều trị người lớn"}
+{"atom_id": "A-1840_2025-028", "record_id": "F-resp_infection-062", "decision": "match", "note": "cùng tuổi tối thiểu dùng zanamivir điều trị (UKHSA: từ 5 tuổi; mốc khác Bộ Y tế)"}
+{"atom_id": "A-1840_2025-028", "record_id": "F-resp_infection-043", "decision": "match", "note": "cùng tuổi tối thiểu dùng zanamivir điều trị (IDSA: ≥ 7 tuổi)"}
+{"atom_id": "A-1840_2025-028", "record_id": "F-resp_infection-069", "decision": "no", "note": "khác chỉ định: UKHSA tuổi tối thiểu zanamivir dự phòng; mẩu hỏi tuổi tối thiểu zanamivir điều trị"}
+{"atom_id": "A-1840_2025-028", "record_id": "F-resp_infection-045", "decision": "no", "note": "khác chỉ định: IDSA tuổi tối thiểu zanamivir dự phòng; mẩu hỏi tuổi tối thiểu zanamivir điều trị"}
+{"atom_id": "A-1840_2025-028", "record_id": "F-resp_infection-079", "decision": "no", "note": "khác câu hỏi: UKHSA ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi tối thiểu zanamivir điều trị"}
+{"atom_id": "A-1840_2025-028", "record_id": "F-resp_infection-049", "decision": "no", "note": "khác câu hỏi: IDSA ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi tối thiểu zanamivir điều trị"}
+{"atom_id": "A-1840_2025-028", "record_id": "F-resp_infection-024", "decision": "no", "note": "khác câu hỏi: WHO 2022 ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi tối thiểu zanamivir điều trị"}
+{"atom_id": "A-1840_2025-029", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác thuốc và bệnh: BTS corticosteroid ở VPMPCĐ nặng; mẩu hỏi zanamivir hít ở người có bệnh lý hô hấp nặng"}
+{"atom_id": "A-1840_2025-029", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác thuốc và bệnh: ERS corticosteroid ở VPMPCĐ nặng; mẩu hỏi zanamivir hít ở người có bệnh lý hô hấp nặng"}
+{"atom_id": "A-1840_2025-029", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác thuốc và bệnh: ATS/IDSA corticosteroid ở VPMPCĐ nặng; mẩu hỏi zanamivir hít ở người có bệnh lý hô hấp nặng"}
+{"atom_id": "A-1840_2025-029", "record_id": "F-resp_infection-051", "decision": "no", "note": "khác câu hỏi: IDSA corticosteroid ở cúm nặng; mẩu hỏi zanamivir hít ở người có bệnh lý hô hấp nặng"}
+{"atom_id": "A-1840_2025-029", "record_id": "F-resp_infection-028", "decision": "no", "note": "khác câu hỏi: WHO 2024 corticosteroid ở cúm nặng; mẩu hỏi zanamivir hít ở người có bệnh lý hô hấp nặng"}
+{"atom_id": "A-1840_2025-029", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác câu hỏi: WHO 2024 kháng sinh cho cúm nhẹ; mẩu hỏi zanamivir hít ở người có bệnh lý hô hấp nặng"}
+{"atom_id": "A-1840_2025-030", "record_id": "F-resp_infection-063", "decision": "partial", "note": "cùng liều baloxavir điều trị < 20 kg; UKHSA xếp baloxavir bậc 2–3, không phải thuốc đầu tay"}
+{"atom_id": "A-1840_2025-030", "record_id": "F-resp_infection-009", "decision": "partial", "note": "cùng liều baloxavir điều trị < 20 kg; WHO chỉ cho cúm không nặng nguy cơ cao (có điều kiện)"}
+{"atom_id": "A-1840_2025-030", "record_id": "F-resp_infection-018", "decision": "no", "note": "khác chỉ định: WHO baloxavir dự phòng < 20 kg; mẩu hỏi liều baloxavir điều trị < 20 kg"}
+{"atom_id": "A-1840_2025-031", "record_id": "F-resp_infection-065", "decision": "no", "note": "khác dải cân nặng: UKHSA baloxavir điều trị ≥ 80 kg; mẩu hỏi liều baloxavir điều trị 20–80 kg"}
+{"atom_id": "A-1840_2025-031", "record_id": "F-resp_infection-064", "decision": "partial", "note": "cùng liều baloxavir điều trị 20–80 kg; UKHSA dải 20–79 kg, baloxavir bậc 2–3 không đầu tay"}
+{"atom_id": "A-1840_2025-031", "record_id": "F-resp_infection-011", "decision": "no", "note": "khác dải cân nặng: WHO baloxavir điều trị ≥ 80 kg; mẩu hỏi liều baloxavir điều trị 20–80 kg"}
+{"atom_id": "A-1840_2025-031", "record_id": "F-resp_infection-010", "decision": "partial", "note": "cùng liều baloxavir điều trị 20–80 kg; WHO dải 20–79 kg, chỉ cúm không nặng nguy cơ cao"}
+{"atom_id": "A-1840_2025-031", "record_id": "F-resp_infection-020", "decision": "no", "note": "khác chỉ định và dải cân nặng: WHO baloxavir dự phòng ≥ 80 kg; mẩu hỏi liều baloxavir điều trị 20–80 kg"}
+{"atom_id": "A-1840_2025-031", "record_id": "F-resp_infection-019", "decision": "no", "note": "khác chỉ định: WHO baloxavir dự phòng 20–79 kg; mẩu hỏi liều baloxavir điều trị 20–80 kg"}
+{"atom_id": "A-1840_2025-032", "record_id": "F-resp_infection-065", "decision": "partial", "note": "cùng liều baloxavir điều trị > 80 kg; UKHSA ≥ 80 kg, baloxavir bậc 2–3 không đầu tay"}
+{"atom_id": "A-1840_2025-032", "record_id": "F-resp_infection-011", "decision": "partial", "note": "cùng liều baloxavir điều trị > 80 kg; WHO ≥ 80 kg, chỉ cúm không nặng nguy cơ cao"}
+{"atom_id": "A-1840_2025-032", "record_id": "F-resp_infection-064", "decision": "no", "note": "khác dải cân nặng: UKHSA baloxavir điều trị 20–79 kg; mẩu hỏi liều baloxavir điều trị > 80 kg"}
+{"atom_id": "A-1840_2025-032", "record_id": "F-resp_infection-010", "decision": "no", "note": "khác dải cân nặng: WHO baloxavir điều trị 20–79 kg; mẩu hỏi liều baloxavir điều trị > 80 kg"}
+{"atom_id": "A-1840_2025-032", "record_id": "F-resp_infection-020", "decision": "no", "note": "khác chỉ định: WHO baloxavir dự phòng ≥ 80 kg; mẩu hỏi liều baloxavir điều trị > 80 kg"}
+{"atom_id": "A-1840_2025-032", "record_id": "F-resp_infection-019", "decision": "no", "note": "khác chỉ định và dải cân nặng: WHO baloxavir dự phòng 20–79 kg; mẩu hỏi liều baloxavir điều trị > 80 kg"}
+{"atom_id": "A-1840_2025-034", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác câu hỏi: ERS corticosteroid ở VPMPCĐ nặng; mẩu hỏi baloxavir ở phụ nữ mang thai"}
+{"atom_id": "A-1840_2025-035", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác câu hỏi: ERS corticosteroid ở VPMPCĐ nặng; mẩu hỏi baloxavir ở phụ nữ đang cho con bú"}
+{"atom_id": "A-1840_2025-036", "record_id": "F-resp_infection-060", "decision": "partial", "note": "cùng thời gian oseltamivir tối đa 10 ngày; UKHSA: người suy giảm miễn dịch, không giới hạn cúm nặng"}
+{"atom_id": "A-1840_2025-036", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác quần thể/slot: UKHSA 5 ngày chuẩn ở người lớn; mẩu hỏi tối đa ở cúm nặng + suy giảm miễn dịch"}
+{"atom_id": "A-1840_2025-036", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác quần thể/slot: IDSA 5 ngày chuẩn ở người lớn; mẩu hỏi tối đa ở cúm nặng + suy giảm miễn dịch"}
+{"atom_id": "A-1840_2025-036", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác quần thể/slot: WHO 5 ngày chuẩn ở người lớn; mẩu hỏi tối đa ở cúm nặng + suy giảm miễn dịch"}
+{"atom_id": "A-1840_2025-036", "record_id": "F-resp_infection-106", "decision": "partial", "note": "cùng thời gian oseltamivir tối đa 10 ngày; UKHSA: viêm phổi do cúm ở người suy giảm miễn dịch"}
+{"atom_id": "A-1840_2025-036", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác thuốc: WHO AWaRe thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian oseltamivir tối đa ở cúm nặng suy giảm miễn dịch"}
+{"atom_id": "A-1840_2025-037", "record_id": "F-resp_infection-030", "decision": "match", "note": "cùng chỉ định kháng vi rút ở cúm nhẹ không có yếu tố nguy cơ (WHO 2024: không dùng)"}
+{"atom_id": "A-1840_2025-037", "record_id": "F-resp_infection-025", "decision": "no", "note": "khác câu hỏi: WHO 2022 thuốc kháng vi rút thay thế ở cúm nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ không nguy cơ"}
+{"atom_id": "A-1840_2025-037", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác thuốc: WHO 2024 kháng sinh cho cúm nhẹ; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ không nguy cơ"}
+{"atom_id": "A-1840_2025-037", "record_id": "F-resp_infection-051", "decision": "no", "note": "khác thuốc: IDSA corticosteroid ở cúm nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ không nguy cơ"}
+{"atom_id": "A-1840_2025-037", "record_id": "F-resp_infection-028", "decision": "no", "note": "khác thuốc: WHO 2024 corticosteroid ở cúm nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ không nguy cơ"}
+{"atom_id": "A-1840_2025-037", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác thuốc: BTS corticosteroid ở VPMPCĐ nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ không nguy cơ"}
+{"atom_id": "A-1840_2025-037", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác thuốc: ATS/IDSA corticosteroid ở VPMPCĐ nặng; mẩu hỏi chỉ định kháng vi rút ở cúm nhẹ không nguy cơ"}
+{"atom_id": "A-1840_2025-038", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác câu hỏi: ERS corticosteroid ở VPMPCĐ nặng; mẩu hỏi thuốc hạ sốt chứa aspirin ở người bệnh cúm"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-029", "decision": "partial", "note": "cùng câu hỏi kháng sinh ở cúm nhẹ (không dùng); WHO chỉ khi khả năng đồng nhiễm vi khuẩn thấp"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-051", "decision": "no", "note": "khác thuốc: IDSA corticosteroid ở cúm nặng; mẩu hỏi kháng sinh ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-028", "decision": "no", "note": "khác thuốc: WHO 2024 corticosteroid ở cúm nặng; mẩu hỏi kháng sinh ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-030", "decision": "no", "note": "khác thuốc: WHO 2024 chỉ định kháng vi rút ở cúm nhẹ không nguy cơ; mẩu hỏi kháng sinh ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác thuốc: BTS corticosteroid ở VPMPCĐ nặng; mẩu hỏi kháng sinh ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác thuốc: ERS corticosteroid ở VPMPCĐ nặng; mẩu hỏi kháng sinh ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-025", "decision": "no", "note": "khác thuốc: WHO 2022 thuốc kháng vi rút thay thế ở cúm nặng; mẩu hỏi kháng sinh ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-039", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác thuốc: ATS/IDSA corticosteroid ở VPMPCĐ nặng; mẩu hỏi kháng sinh ở cúm nhẹ"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác quần thể: WHO 2024 kháng sinh ở cúm nhẹ; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác thuốc: BTS corticosteroid ở VPMPCĐ nặng; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác thuốc: ERS corticosteroid ở VPMPCĐ nặng; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác thuốc: ATS/IDSA corticosteroid ở VPMPCĐ nặng; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-051", "decision": "no", "note": "khác thuốc: IDSA corticosteroid ở cúm nặng; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-028", "decision": "no", "note": "khác thuốc: WHO 2024 corticosteroid ở cúm nặng; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-030", "decision": "no", "note": "khác thuốc: WHO 2024 chỉ định kháng vi rút ở cúm nhẹ không nguy cơ; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-040", "record_id": "F-resp_infection-025", "decision": "no", "note": "khác thuốc: WHO 2022 thuốc kháng vi rút thay thế ở cúm nặng; mẩu hỏi kháng sinh theo kinh nghiệm ở cúm nặng"}
+{"atom_id": "A-1840_2025-041", "record_id": "F-resp_infection-051", "decision": "match", "note": "cùng câu hỏi corticosteroid thường quy ở cúm nặng (IDSA: không dùng)"}
+{"atom_id": "A-1840_2025-041", "record_id": "F-resp_infection-028", "decision": "match", "note": "cùng câu hỏi corticosteroid thường quy ở cúm nặng (WHO 2024: không dùng, có điều kiện)"}
+{"atom_id": "A-1840_2025-041", "record_id": "F-resp_infection-116", "decision": "no", "note": "khác bệnh: BTS corticosteroid ở VPMPCĐ nặng; mẩu hỏi corticosteroid thường quy ở cúm nặng"}
+{"atom_id": "A-1840_2025-041", "record_id": "F-resp_infection-107", "decision": "no", "note": "khác bệnh: ERS corticosteroid ở VPMPCĐ nặng; mẩu hỏi corticosteroid thường quy ở cúm nặng"}
+{"atom_id": "A-1840_2025-041", "record_id": "F-resp_infection-096", "decision": "no", "note": "khác bệnh: ATS/IDSA corticosteroid ở VPMPCĐ nặng; mẩu hỏi corticosteroid thường quy ở cúm nặng"}
+{"atom_id": "A-1840_2025-041", "record_id": "F-resp_infection-029", "decision": "no", "note": "khác thuốc: WHO 2024 kháng sinh cho cúm nhẹ; mẩu hỏi corticosteroid thường quy ở cúm nặng"}
+{"atom_id": "A-1840_2025-042", "record_id": "F-resp_infection-068", "decision": "partial", "note": "cùng cửa sổ tối đa 48 giờ; UKHSA: nhóm nguy cơ nói chung, không riêng nội trú (zanamivir 36 giờ)"}
+{"atom_id": "A-1840_2025-042", "record_id": "F-resp_infection-047", "decision": "partial", "note": "cùng cửa sổ tối đa 48 giờ; IDSA: mọi người có chỉ định dự phòng, không riêng nội trú"}
+{"atom_id": "A-1840_2025-042", "record_id": "F-resp_infection-021", "decision": "partial", "note": "cùng cửa sổ 48 giờ; WHO: người phơi nhiễm nguy cơ cao, không giới hạn người bệnh nội trú"}
+{"atom_id": "A-1840_2025-042", "record_id": "F-resp_infection-066", "decision": "no", "note": "khác slot: UKHSA thời gian oseltamivir dự phòng > 40 kg; mẩu hỏi cửa sổ tối đa từ phơi nhiễm (kháng vi rút dự phòng)"}
+{"atom_id": "A-1840_2025-042", "record_id": "F-resp_infection-046", "decision": "no", "note": "khác slot: IDSA thời gian oseltamivir dự phòng > 40 kg; mẩu hỏi cửa sổ tối đa từ phơi nhiễm (kháng vi rút dự phòng)"}
+{"atom_id": "A-1840_2025-042", "record_id": "F-resp_infection-013", "decision": "no", "note": "khác slot: WHO thời gian oseltamivir dự phòng > 40 kg; mẩu hỏi cửa sổ tối đa từ phơi nhiễm (kháng vi rút dự phòng)"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-066", "decision": "partial", "note": "cùng thời gian oseltamivir dự phòng > 40 kg (10 ngày); UKHSA: nhóm nguy cơ, không riêng nội trú"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-046", "decision": "partial", "note": "cùng thời gian oseltamivir dự phòng > 40 kg; IDSA: 7 ngày sau lần phơi nhiễm cuối (ổ dịch cơ sở: 14 ngày)"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-013", "decision": "partial", "note": "cùng thời gian oseltamivir dự phòng > 40 kg (10 ngày); WHO: người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-152", "decision": "no", "note": "khác bệnh: UKHSA thời hạn tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi thời gian oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-140", "decision": "no", "note": "khác bệnh: ACIP thời hạn tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi thời gian oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-137", "decision": "no", "note": "khác bệnh: WHO thời hạn tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi thời gian oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-060", "decision": "no", "note": "khác chỉ định: UKHSA thời gian oseltamivir điều trị (cúm nặng suy giảm miễn dịch); mẩu hỏi thời gian dự phòng"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-106", "decision": "no", "note": "khác chỉ định: UKHSA thời gian oseltamivir điều trị (viêm phổi do cúm suy giảm miễn dịch); mẩu hỏi dự phòng"}
+{"atom_id": "A-1840_2025-043", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác chỉ định: WHO 2024 oseltamivir điều trị người lớn 5 ngày; mẩu hỏi thời gian oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-044", "record_id": "F-resp_infection-071", "decision": "partial", "note": "cùng liều oseltamivir dự phòng > 40 kg (75 mg/ngày); UKHSA: nhóm nguy cơ, không riêng nội trú"}
+{"atom_id": "A-1840_2025-044", "record_id": "F-resp_infection-012", "decision": "partial", "note": "cùng liều oseltamivir dự phòng > 40 kg (75 mg/ngày); WHO: chỉ người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-044", "record_id": "F-resp_infection-072", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng 23–40 kg; mẩu hỏi liều oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-044", "record_id": "F-resp_infection-014", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 23–40 kg; mẩu hỏi liều oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-044", "record_id": "F-resp_infection-074", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng ≤ 15 kg; mẩu hỏi liều oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-044", "record_id": "F-resp_infection-073", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng 15–23 kg; mẩu hỏi liều oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-044", "record_id": "F-resp_infection-016", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 10–15 kg; mẩu hỏi liều oseltamivir dự phòng > 40 kg"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-072", "decision": "match", "note": "cùng liều oseltamivir dự phòng 23–40 kg (UKHSA: 60 mg/ngày)"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-071", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng > 40 kg; mẩu hỏi liều oseltamivir dự phòng 23–40 kg"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-014", "decision": "partial", "note": "cùng liều oseltamivir dự phòng 23–40 kg (60 mg/ngày); WHO: chỉ người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-012", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng > 40 kg; mẩu hỏi liều oseltamivir dự phòng 23–40 kg"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-073", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng 15–23 kg; mẩu hỏi liều oseltamivir dự phòng 23–40 kg"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-015", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 15–23 kg; mẩu hỏi liều oseltamivir dự phòng 23–40 kg"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-016", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 10–15 kg; mẩu hỏi liều oseltamivir dự phòng 23–40 kg"}
+{"atom_id": "A-1840_2025-045", "record_id": "F-resp_infection-074", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng ≤ 15 kg; mẩu hỏi liều oseltamivir dự phòng 23–40 kg"}
+{"atom_id": "A-1840_2025-046", "record_id": "F-resp_infection-073", "decision": "match", "note": "cùng liều oseltamivir dự phòng 15–23 kg (UKHSA: 45 mg/ngày)"}
+{"atom_id": "A-1840_2025-046", "record_id": "F-resp_infection-015", "decision": "partial", "note": "cùng liều oseltamivir dự phòng 15–23 kg (45 mg/ngày); WHO: chỉ người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-046", "record_id": "F-resp_infection-074", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng ≤ 15 kg; mẩu hỏi liều oseltamivir dự phòng 15–23 kg"}
+{"atom_id": "A-1840_2025-046", "record_id": "F-resp_infection-072", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng 23–40 kg; mẩu hỏi liều oseltamivir dự phòng 15–23 kg"}
+{"atom_id": "A-1840_2025-046", "record_id": "F-resp_infection-016", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 10–15 kg; mẩu hỏi liều oseltamivir dự phòng 15–23 kg"}
+{"atom_id": "A-1840_2025-046", "record_id": "F-resp_infection-014", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 23–40 kg; mẩu hỏi liều oseltamivir dự phòng 15–23 kg"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-074", "decision": "partial", "note": "cùng liều oseltamivir dự phòng 10–15 kg (30 mg/ngày); UKHSA ghi ≤ 15 kg, không có cận dưới 10 kg"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-016", "decision": "partial", "note": "cùng liều oseltamivir dự phòng 10–15 kg (30 mg/ngày); WHO: chỉ người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-073", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng 15–23 kg; mẩu hỏi liều oseltamivir dự phòng 10–15 kg"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-015", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 15–23 kg; mẩu hỏi liều oseltamivir dự phòng 10–15 kg"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-071", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng > 40 kg; mẩu hỏi liều oseltamivir dự phòng 10–15 kg"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-012", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng > 40 kg; mẩu hỏi liều oseltamivir dự phòng 10–15 kg"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-014", "decision": "no", "note": "khác dải cân nặng: WHO oseltamivir dự phòng 23–40 kg; mẩu hỏi liều oseltamivir dự phòng 10–15 kg"}
+{"atom_id": "A-1840_2025-047", "record_id": "F-resp_infection-072", "decision": "no", "note": "khác dải cân nặng: UKHSA oseltamivir dự phòng 23–40 kg; mẩu hỏi liều oseltamivir dự phòng 10–15 kg"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-067", "decision": "match", "note": "cùng liều oseltamivir dự phòng trẻ < 12 tháng (UKHSA: 3 mg/kg/ngày, ≥ 36 tuần PMA)"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-017", "decision": "partial", "note": "cùng liều oseltamivir dự phòng trẻ < 12 tháng (3 mg/kg/ngày); WHO: chỉ nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-075", "decision": "no", "note": "khác chỉ định: UKHSA oseltamivir điều trị trẻ 0–8 tháng; mẩu hỏi liều oseltamivir dự phòng trẻ < 12 tháng"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-038", "decision": "no", "note": "khác chỉ định: IDSA oseltamivir điều trị trẻ 0–8 tháng; mẩu hỏi liều oseltamivir dự phòng trẻ < 12 tháng"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-008", "decision": "no", "note": "khác chỉ định: WHO oseltamivir điều trị trẻ 0–8 tháng; mẩu hỏi liều oseltamivir dự phòng trẻ < 12 tháng"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-058", "decision": "no", "note": "khác chỉ định: UKHSA oseltamivir điều trị trẻ 9–11 tháng; mẩu hỏi liều oseltamivir dự phòng trẻ < 12 tháng"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-007", "decision": "no", "note": "khác chỉ định: WHO oseltamivir điều trị trẻ 9–11 tháng; mẩu hỏi liều oseltamivir dự phòng trẻ < 12 tháng"}
+{"atom_id": "A-1840_2025-048", "record_id": "F-resp_infection-037", "decision": "no", "note": "khác chỉ định: IDSA oseltamivir điều trị trẻ 9–11 tháng; mẩu hỏi liều oseltamivir dự phòng trẻ < 12 tháng"}
+{"atom_id": "A-1840_2025-049", "record_id": "F-resp_infection-070", "decision": "match", "note": "cùng liều zanamivir dự phòng cho người lớn (UKHSA: 10 mg 1 lần/ngày)"}
+{"atom_id": "A-1840_2025-049", "record_id": "F-resp_infection-044", "decision": "match", "note": "cùng liều zanamivir dự phòng cho người lớn (IDSA: 10 mg x 1 lần/ngày)"}
+{"atom_id": "A-1840_2025-049", "record_id": "F-resp_infection-061", "decision": "no", "note": "khác chỉ định: UKHSA zanamivir điều trị người lớn; mẩu hỏi liều zanamivir dự phòng người lớn"}
+{"atom_id": "A-1840_2025-049", "record_id": "F-resp_infection-042", "decision": "no", "note": "khác chỉ định: IDSA zanamivir điều trị người lớn; mẩu hỏi liều zanamivir dự phòng người lớn"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-152", "decision": "no", "note": "khác bệnh: UKHSA thời hạn tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-140", "decision": "no", "note": "khác bệnh: ACIP thời hạn tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-137", "decision": "no", "note": "khác bệnh: WHO thời hạn tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-080", "decision": "no", "note": "khác câu hỏi: UKHSA khoảng sau sinh xếp nhóm nguy cơ cúm nặng; mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-050", "decision": "no", "note": "khác câu hỏi: IDSA khoảng sau sinh xếp nhóm nguy cơ cúm nặng; mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-023", "decision": "no", "note": "khác câu hỏi: WHO 2022 khoảng sau sinh xếp nhóm nguy cơ cúm nặng; mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-021", "decision": "no", "note": "khác slot: WHO cửa sổ tối đa từ phơi nhiễm (48 giờ); mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-047", "decision": "no", "note": "khác slot: IDSA cửa sổ tối đa từ phơi nhiễm (48 giờ); mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-050", "record_id": "F-resp_infection-068", "decision": "no", "note": "khác slot: UKHSA cửa sổ tối đa từ phơi nhiễm (48 giờ); mẩu hỏi thời gian zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-051", "record_id": "F-resp_infection-069", "decision": "match", "note": "cùng tuổi tối thiểu dùng zanamivir dự phòng (UKHSA: từ 5 tuổi)"}
+{"atom_id": "A-1840_2025-051", "record_id": "F-resp_infection-045", "decision": "match", "note": "cùng tuổi tối thiểu dùng zanamivir dự phòng (IDSA: ≥ 5 tuổi)"}
+{"atom_id": "A-1840_2025-051", "record_id": "F-resp_infection-062", "decision": "no", "note": "khác chỉ định: UKHSA tuổi tối thiểu zanamivir điều trị; mẩu hỏi tuổi tối thiểu zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-051", "record_id": "F-resp_infection-043", "decision": "no", "note": "khác chỉ định: IDSA tuổi tối thiểu zanamivir điều trị; mẩu hỏi tuổi tối thiểu zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-051", "record_id": "F-resp_infection-167", "decision": "no", "note": "khác bệnh: WPRO tuổi tiêm vắc xin sởi khi có dịch; mẩu hỏi tuổi tối thiểu zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-051", "record_id": "F-resp_infection-153", "decision": "no", "note": "khác bệnh: UKHSA tuổi tối thiểu tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi tuổi tối thiểu zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-051", "record_id": "F-resp_infection-141", "decision": "no", "note": "khác bệnh: ACIP tuổi tối thiểu tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi tuổi tối thiểu zanamivir dự phòng"}
+{"atom_id": "A-1840_2025-052", "record_id": "F-resp_infection-018", "decision": "partial", "note": "cùng liều baloxavir dự phòng < 20 kg (2 mg/kg, một liều); WHO: chỉ người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-052", "record_id": "F-resp_infection-063", "decision": "no", "note": "khác chỉ định: UKHSA baloxavir điều trị < 20 kg; mẩu hỏi liều baloxavir dự phòng < 20 kg"}
+{"atom_id": "A-1840_2025-052", "record_id": "F-resp_infection-009", "decision": "no", "note": "khác chỉ định: WHO baloxavir điều trị < 20 kg; mẩu hỏi liều baloxavir dự phòng < 20 kg"}
+{"atom_id": "A-1840_2025-053", "record_id": "F-resp_infection-019", "decision": "partial", "note": "cùng liều baloxavir dự phòng 20–79 kg (40 mg); WHO: chỉ người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-053", "record_id": "F-resp_infection-020", "decision": "no", "note": "khác dải cân nặng: WHO baloxavir dự phòng ≥ 80 kg; mẩu hỏi liều baloxavir dự phòng 20–79 kg"}
+{"atom_id": "A-1840_2025-053", "record_id": "F-resp_infection-064", "decision": "no", "note": "khác chỉ định: UKHSA baloxavir điều trị 20–79 kg; mẩu hỏi liều baloxavir dự phòng 20–79 kg"}
+{"atom_id": "A-1840_2025-053", "record_id": "F-resp_infection-010", "decision": "no", "note": "khác chỉ định: WHO baloxavir điều trị 20–79 kg; mẩu hỏi liều baloxavir dự phòng 20–79 kg"}
+{"atom_id": "A-1840_2025-053", "record_id": "F-resp_infection-065", "decision": "no", "note": "khác chỉ định và dải cân nặng: UKHSA baloxavir điều trị ≥ 80 kg; mẩu hỏi liều baloxavir dự phòng 20–79 kg"}
+{"atom_id": "A-1840_2025-053", "record_id": "F-resp_infection-011", "decision": "no", "note": "khác chỉ định và dải cân nặng: WHO baloxavir điều trị ≥ 80 kg; mẩu hỏi liều baloxavir dự phòng 20–79 kg"}
+{"atom_id": "A-1840_2025-054", "record_id": "F-resp_infection-020", "decision": "partial", "note": "cùng liều baloxavir dự phòng > 80 kg (80 mg); WHO ≥ 80 kg, chỉ người phơi nhiễm nguy cơ nhập viện cực cao"}
+{"atom_id": "A-1840_2025-054", "record_id": "F-resp_infection-019", "decision": "no", "note": "khác dải cân nặng: WHO baloxavir dự phòng 20–79 kg; mẩu hỏi liều baloxavir dự phòng > 80 kg"}
+{"atom_id": "A-1840_2025-054", "record_id": "F-resp_infection-065", "decision": "no", "note": "khác chỉ định: UKHSA baloxavir điều trị ≥ 80 kg; mẩu hỏi liều baloxavir dự phòng > 80 kg"}
+{"atom_id": "A-1840_2025-054", "record_id": "F-resp_infection-011", "decision": "no", "note": "khác chỉ định: WHO baloxavir điều trị ≥ 80 kg; mẩu hỏi liều baloxavir dự phòng > 80 kg"}
+{"atom_id": "A-1840_2025-054", "record_id": "F-resp_infection-064", "decision": "no", "note": "khác chỉ định và dải cân nặng: UKHSA baloxavir điều trị 20–79 kg; mẩu hỏi liều baloxavir dự phòng > 80 kg"}
+{"atom_id": "A-1840_2025-054", "record_id": "F-resp_infection-010", "decision": "no", "note": "khác chỉ định và dải cân nặng: WHO baloxavir điều trị 20–79 kg; mẩu hỏi liều baloxavir dự phòng > 80 kg"}
+{"atom_id": "A-1840_2025-055", "record_id": "F-resp_infection-167", "decision": "no", "note": "khác bệnh: WPRO tuổi tiêm vắc xin sởi khi có dịch; mẩu hỏi tuổi tối thiểu baloxavir dự phòng"}
+{"atom_id": "A-1840_2025-055", "record_id": "F-resp_infection-153", "decision": "no", "note": "khác bệnh: UKHSA tuổi tối thiểu tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi tuổi tối thiểu baloxavir dự phòng"}
+{"atom_id": "A-1840_2025-055", "record_id": "F-resp_infection-141", "decision": "no", "note": "khác bệnh: ACIP tuổi tối thiểu tiêm vắc xin sởi sau phơi nhiễm; mẩu hỏi tuổi tối thiểu baloxavir dự phòng"}
+{"atom_id": "A-1840_2025-055", "record_id": "F-resp_infection-158", "decision": "no", "note": "khác bệnh: UKHSA ngưỡng tuổi dùng IG sau phơi nhiễm sởi; mẩu hỏi tuổi tối thiểu baloxavir dự phòng"}
+{"atom_id": "A-1840_2025-055", "record_id": "F-resp_infection-148", "decision": "no", "note": "khác bệnh: ACIP ngưỡng tuổi dùng IG sau phơi nhiễm sởi; mẩu hỏi tuổi tối thiểu baloxavir dự phòng"}
+{"atom_id": "A-1840_2025-055", "record_id": "F-resp_infection-079", "decision": "no", "note": "khác câu hỏi: UKHSA ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi tối thiểu baloxavir dự phòng"}
+{"atom_id": "A-1840_2025-055", "record_id": "F-resp_infection-024", "decision": "no", "note": "khác câu hỏi: WHO 2022 ngưỡng tuổi trẻ em nguy cơ cúm nặng; mẩu hỏi tuổi tối thiểu baloxavir dự phòng"}
+{"atom_id": "A-1840_2025-062", "record_id": "F-resp_infection-060", "decision": "no", "note": "khác quần thể: UKHSA tối đa 10 ngày ở cúm nặng suy giảm miễn dịch; mẩu loại nhóm này (trẻ 15–23 kg)"}
+{"atom_id": "A-1840_2025-062", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác quần thể: UKHSA 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi 15–23 kg"}
+{"atom_id": "A-1840_2025-062", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác quần thể: IDSA 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi 15–23 kg"}
+{"atom_id": "A-1840_2025-062", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác quần thể: WHO 2024 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi 15–23 kg"}
+{"atom_id": "A-1840_2025-062", "record_id": "F-resp_infection-106", "decision": "no", "note": "khác quần thể: UKHSA ≤ 10 ngày ở viêm phổi do cúm suy giảm miễn dịch; mẩu loại nhóm này"}
+{"atom_id": "A-1840_2025-062", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác thuốc: WHO AWaRe thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian oseltamivir điều trị trẻ 1–12 tuổi 15–23 kg"}
+{"atom_id": "A-1840_2025-064", "record_id": "F-resp_infection-060", "decision": "no", "note": "khác quần thể: UKHSA tối đa 10 ngày ở cúm nặng suy giảm miễn dịch; mẩu loại nhóm này (trẻ 23–40 kg)"}
+{"atom_id": "A-1840_2025-064", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác quần thể: UKHSA 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi 23–40 kg"}
+{"atom_id": "A-1840_2025-064", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác quần thể: IDSA 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi 23–40 kg"}
+{"atom_id": "A-1840_2025-064", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác quần thể: WHO 2024 5 ngày nêu cho người lớn; mẩu: trẻ 1–12 tuổi 23–40 kg"}
+{"atom_id": "A-1840_2025-064", "record_id": "F-resp_infection-106", "decision": "no", "note": "khác quần thể: UKHSA ≤ 10 ngày ở viêm phổi do cúm suy giảm miễn dịch; mẩu loại nhóm này"}
+{"atom_id": "A-1840_2025-064", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác thuốc: WHO AWaRe thời gian kháng sinh VPMPCĐ; mẩu hỏi thời gian oseltamivir điều trị trẻ 1–12 tuổi 23–40 kg"}
+{"atom_id": "A-1840_2025-064", "record_id": "F-resp_infection-013", "decision": "no", "note": "khác chỉ định: WHO thời gian oseltamivir dự phòng > 40 kg; mẩu hỏi thời gian oseltamivir điều trị trẻ 1–12 tuổi 23–40 kg"}
