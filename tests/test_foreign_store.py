@@ -60,3 +60,12 @@ def test_repair_index_restores_lost_entries_from_file_hashes(tmp_path):
     idx = _json.loads((d / "index.json").read_text(encoding="utf-8"))
     assert idx["https://who.int/x.pdf"]["sha256"] == sha and not (d / "index.lock").exists()
     assert sources.repair_index(recs, root=tmp_path) == (0, 1)          # idempotent
+
+
+def test_noncanonical_units_are_flagged():
+    from vnsoc.match.foreign_store import noncanonical_units
+
+    rec = {"values": [{"lo": 1, "hi": 1, "unit": "hour"}, {"lo": 2, "hi": 2, "unit": "mg/24h"}, {"lo": 3, "hi": 3, "unit": "h"},
+                      {"key_drugs": ["aspirin"]}]}
+    assert noncanonical_units(rec) == ["'hour' (chuẩn: 'h')", "'mg/24h' (chuẩn: 'mg/day')"]
+    assert noncanonical_units({"values": [{"lo": 1, "hi": 1, "unit": "mmHg"}]}) == []

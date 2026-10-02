@@ -29,6 +29,16 @@ def long_text_fields(rec: dict) -> list[str]:
     return out
 
 
+def noncanonical_units(rec: dict) -> list[str]:
+    """Value units the reader would not convert because they are not written in canonical form ('hour' for 'h',
+    'mg/24h' for 'mg/day'): unit conversion works on canonical names, so such a record silently fails the
+    compatibility filter (pair review r5 hypertension 01, 2/10/2026)."""
+    from vnsoc.normalize_vi import canon_unit
+
+    return [f"{it['unit']!r} (chuẩn: {canon_unit(it['unit'])!r})" for it in rec.get("values") or []
+            if it.get("unit") and canon_unit(it["unit"]) != it["unit"]]
+
+
 def check_record(rec: dict, blocks: set[str], root=None) -> list[str]:
     from vnsoc.extract.pilot_merge import source_warnings
 
@@ -38,6 +48,9 @@ def check_record(rec: dict, blocks: set[str], root=None) -> list[str]:
     except Exception as e:  # noqa: BLE001
         probs.append(f"schema: {str(e)[:200]}")
         return probs
+    bad_units = noncanonical_units(rec)
+    if bad_units:
+        probs.append("đơn vị không chuẩn: " + "; ".join(bad_units))
     long = long_text_fields(rec)
     if long:
         probs.append(f"trường chữ > {MAX_TEXT} ký tự (có thể là đoạn văn nguồn): {long}")
