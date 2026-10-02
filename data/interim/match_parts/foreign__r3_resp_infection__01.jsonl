@@ -1,0 +1,200 @@
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-159", "decision": "no", "note": "khác xét nghiệm: PCR (≤ 6 ngày sau phát ban); mẩu hỏi thời điểm làm IgM huyết thanh"}
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-150", "decision": "no", "note": "khác câu hỏi: cửa sổ lây ±4 ngày quanh phát ban, không phải thời điểm làm IgM"}
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác câu hỏi: cửa sổ lây ±4 ngày quanh phát ban, không phải thời điểm làm IgM"}
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: cửa sổ phơi nhiễm 7–21 ngày trước phát ban, không phải thời điểm làm IgM"}
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: thời gian ủ bệnh 7–21 ngày, không phải thời điểm làm IgM"}
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: thời gian ủ bệnh 7–21 ngày, không phải thời điểm làm IgM"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-159", "decision": "match", "note": "cùng cửa sổ chỉ định PCR sởi tính từ phát ban (UKHSA ≤ 6 ngày, phết miệng/dịch tỵ hầu)"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-151", "decision": "no", "note": "khác câu hỏi: thời gian nghỉ học/làm sau phát ban, không phải cửa sổ làm PCR"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-136", "decision": "no", "note": "khác câu hỏi: thời gian cách ly sau phát ban, không phải cửa sổ làm PCR"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác câu hỏi: cửa sổ lây ±4 ngày quanh phát ban, không phải cửa sổ làm PCR"}
+{"atom_id": "A-1019_2025-003", "record_id": "F-resp_infection-150", "decision": "no", "note": "khác câu hỏi: cửa sổ lây ±4 ngày quanh phát ban, không phải cửa sổ làm PCR"}
+{"atom_id": "A-1019_2025-004", "record_id": "F-resp_infection-079", "decision": "no", "note": "khác bệnh: ngưỡng tuổi trẻ nguy cơ cúm nặng (UKHSA < 6 tháng); mẩu là nguy cơ sởi nặng"}
+{"atom_id": "A-1019_2025-004", "record_id": "F-resp_infection-049", "decision": "no", "note": "khác bệnh: ngưỡng tuổi trẻ nguy cơ cúm nặng (IDSA < 5 tuổi); mẩu là nguy cơ sởi nặng"}
+{"atom_id": "A-1019_2025-004", "record_id": "F-resp_infection-024", "decision": "no", "note": "khác bệnh: ngưỡng tuổi trẻ nguy cơ cúm nặng (WHO < 59 tháng); mẩu là nguy cơ sởi nặng"}
+{"atom_id": "A-1019_2025-004", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác bệnh và quần thể: người cao tuổi nguy cơ cúm nặng (> 65 tuổi)"}
+{"atom_id": "A-1019_2025-004", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác bệnh và quần thể: người cao tuổi nguy cơ cúm nặng (≥ 65 tuổi)"}
+{"atom_id": "A-1019_2025-004", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác bệnh và quần thể: người cao tuổi nguy cơ cúm nặng (≥ 65 tuổi)"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-166", "decision": "partial", "note": "cùng cửa sổ 7–21 ngày trước phát ban; WPRO dùng cho định nghĩa ca xâm nhập, MoH cho ca nghi ngờ"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-160", "decision": "match", "note": "cùng cửa sổ tiếp xúc 7–21 ngày trước khởi bệnh (UKHSA nêu dưới dạng thời gian ủ bệnh)"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-145", "decision": "match", "note": "cùng cửa sổ tiếp xúc 7–21 ngày trước khởi bệnh (ACIP nêu dưới dạng thời gian ủ bệnh)"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác câu hỏi: thời kỳ lây ±4 ngày quanh phát ban, không phải cửa sổ tiếp xúc trước khởi bệnh"}
+{"atom_id": "A-1019_2025-005", "record_id": "F-resp_infection-150", "decision": "no", "note": "khác câu hỏi: thời kỳ lây ±4 ngày quanh phát ban, không phải cửa sổ tiếp xúc trước khởi bệnh"}
+{"atom_id": "A-1019_2025-009", "record_id": "F-resp_infection-132", "decision": "match", "note": "cùng khoảng cách liều vitamin A thứ 1–2 (WHO: liều 2 vào ngày hôm sau ≈ 24 giờ; nêu trẻ < 5 tuổi)"}
+{"atom_id": "A-1019_2025-010", "record_id": "F-resp_infection-131", "decision": "match", "note": "cùng số liều vitamin A liều cao cho trẻ mắc sởi (WHO: hai liều; nêu trẻ < 5 tuổi)"}
+{"atom_id": "A-1019_2025-011", "record_id": "F-resp_infection-128", "decision": "match", "note": "cùng liều vitamin A uống mỗi lần cho trẻ < 6 tháng mắc sởi (WHO 2020: 50 000 IU)"}
+{"atom_id": "A-1019_2025-011", "record_id": "F-resp_infection-165", "decision": "no", "note": "khác nhóm tuổi: 12–59 tháng (200 000 IU); mẩu là trẻ < 6 tháng"}
+{"atom_id": "A-1019_2025-011", "record_id": "F-resp_infection-164", "decision": "no", "note": "khác nhóm tuổi: 6–11 tháng (100 000 IU); mẩu là trẻ < 6 tháng"}
+{"atom_id": "A-1019_2025-011", "record_id": "F-resp_infection-161", "decision": "no", "note": "khác nhóm tuổi: ≥ 12 tháng (200 000 IU); mẩu là trẻ < 6 tháng"}
+{"atom_id": "A-1019_2025-011", "record_id": "F-resp_infection-130", "decision": "no", "note": "khác nhóm tuổi: 12–59 tháng (200 000 IU); mẩu là trẻ < 6 tháng"}
+{"atom_id": "A-1019_2025-011", "record_id": "F-resp_infection-129", "decision": "no", "note": "khác nhóm tuổi: 6–11 tháng (100 000 IU); mẩu là trẻ < 6 tháng"}
+{"atom_id": "A-1019_2025-012", "record_id": "F-resp_infection-164", "decision": "partial", "note": "cùng liều 6–11 tháng; WPRO: bổ sung trong đáp ứng ổ dịch, MoH: điều trị ca sởi"}
+{"atom_id": "A-1019_2025-012", "record_id": "F-resp_infection-129", "decision": "match", "note": "cùng liều vitamin A uống mỗi lần cho trẻ 6–11 tháng mắc sởi (WHO 2020: 100 000 IU)"}
+{"atom_id": "A-1019_2025-012", "record_id": "F-resp_infection-128", "decision": "no", "note": "khác nhóm tuổi: < 6 tháng (50 000 IU); mẩu là trẻ 6–11 tháng"}
+{"atom_id": "A-1019_2025-012", "record_id": "F-resp_infection-165", "decision": "no", "note": "khác nhóm tuổi: 12–59 tháng (200 000 IU); mẩu là trẻ 6–11 tháng"}
+{"atom_id": "A-1019_2025-012", "record_id": "F-resp_infection-161", "decision": "no", "note": "khác nhóm tuổi: ≥ 12 tháng (200 000 IU); mẩu là trẻ 6–11 tháng"}
+{"atom_id": "A-1019_2025-012", "record_id": "F-resp_infection-130", "decision": "no", "note": "khác nhóm tuổi: 12–59 tháng (200 000 IU); mẩu là trẻ 6–11 tháng"}
+{"atom_id": "A-1019_2025-013", "record_id": "F-resp_infection-165", "decision": "partial", "note": "cùng liều 200 000 IU; WPRO: 12–59 tháng, bối cảnh đáp ứng ổ dịch; MoH: trẻ ≥ 12 tháng điều trị"}
+{"atom_id": "A-1019_2025-013", "record_id": "F-resp_infection-161", "decision": "match", "note": "cùng liều vitamin A uống mỗi lần cho trẻ ≥ 12 tháng mắc sởi (WHO 2004: 200 000 IU)"}
+{"atom_id": "A-1019_2025-013", "record_id": "F-resp_infection-130", "decision": "partial", "note": "cùng liều 200 000 IU; WHO 2020 nêu trẻ 12–59 tháng, MoH nêu trẻ ≥ 12 tháng"}
+{"atom_id": "A-1019_2025-013", "record_id": "F-resp_infection-128", "decision": "no", "note": "khác nhóm tuổi: < 6 tháng (50 000 IU); mẩu là trẻ ≥ 12 tháng"}
+{"atom_id": "A-1019_2025-013", "record_id": "F-resp_infection-164", "decision": "no", "note": "khác nhóm tuổi: 6–11 tháng (100 000 IU); mẩu là trẻ ≥ 12 tháng"}
+{"atom_id": "A-1019_2025-013", "record_id": "F-resp_infection-129", "decision": "no", "note": "khác nhóm tuổi: 6–11 tháng (100 000 IU); mẩu là trẻ ≥ 12 tháng"}
+{"atom_id": "A-1019_2025-014", "record_id": "F-resp_infection-162", "decision": "match", "note": "cùng thời điểm liều vitamin A thứ 3 khi có dấu hiệu thiếu vitamin A ở mắt (WHO 2004: 2–4 tuần)"}
+{"atom_id": "A-1019_2025-014", "record_id": "F-resp_infection-133", "decision": "match", "note": "cùng thời điểm liều vitamin A thứ 3 khi có dấu hiệu thiếu vitamin A (WHO 2020: 4–6 tuần)"}
+{"atom_id": "A-1019_2025-014", "record_id": "F-resp_infection-132", "decision": "no", "note": "khác câu hỏi: khoảng cách liều 1–2 (ngày hôm sau); mẩu là thời điểm liều thứ 3"}
+{"atom_id": "A-1019_2025-015", "record_id": "F-resp_infection-134", "decision": "match", "note": "cùng liều vitamin A uống hằng ngày cho phụ nữ tuổi sinh sản (WHO 2020: 5000–10000 IU/ngày)"}
+{"atom_id": "A-1019_2025-016", "record_id": "F-resp_infection-135", "decision": "match", "note": "cùng thời gian dùng vitamin A liều thấp hằng ngày ở phụ nữ tuổi sinh sản (WHO 2020: ≥ 4 tuần)"}
+{"atom_id": "A-1019_2025-016", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác bệnh và thuốc: thời gian kháng sinh VPMPCĐ (WHO AWaRe 5 ngày)"}
+{"atom_id": "A-1019_2025-016", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác bệnh và thuốc: thời gian kháng sinh VPMPCĐ (BTS 7 ngày)"}
+{"atom_id": "A-1019_2025-016", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác bệnh và thuốc: thời gian kháng sinh VPMPCĐ (ATS/IDSA ≥ 5 ngày)"}
+{"atom_id": "A-1019_2025-018", "record_id": "F-resp_infection-163", "decision": "match", "note": "cùng số lần paracetamol hạ sốt mỗi ngày trong sởi (WHO 2004: 4 lần/ngày; nêu trẻ em)"}
+{"atom_id": "A-1019_2025-022", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh VPMPCĐ, không phải khoảng cách tái khám sởi"}
+{"atom_id": "A-1019_2025-022", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh VPMPCĐ, không phải khoảng cách tái khám sởi"}
+{"atom_id": "A-1019_2025-022", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh VPMPCĐ, không phải khoảng cách tái khám sởi"}
+{"atom_id": "A-1019_2025-022", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày, không phải khoảng cách tái khám sởi"}
+{"atom_id": "A-1019_2025-022", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày, không phải khoảng cách tái khám sởi"}
+{"atom_id": "A-1019_2025-022", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày, không phải khoảng cách tái khám sởi"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác bệnh và thuốc: thời gian kháng sinh VPMPCĐ"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác bệnh và thuốc: thời gian kháng sinh VPMPCĐ"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác bệnh và thuốc: thời gian kháng sinh VPMPCĐ"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-053", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-032", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-002", "decision": "no", "note": "khác bệnh: oseltamivir điều trị cúm 5 ngày"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-159", "decision": "no", "note": "khác câu hỏi: cửa sổ làm PCR sởi (≤ 6 ngày sau phát ban), không phải thời gian nghỉ học"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-136", "decision": "partial", "note": "cùng mốc 4 ngày sau phát ban; WHO: cách ly trong cơ sở y tế (hoặc đến khi ra viện), MoH: nghỉ học ngoại trú"}
+{"atom_id": "A-1019_2025-023", "record_id": "F-resp_infection-151", "decision": "match", "note": "cùng thời gian nghỉ học/làm tính từ phát ban (UKHSA: 4 ngày)"}
+{"atom_id": "A-1019_2025-027", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác chỉ định: thời gian kháng sinh VPMPCĐ, không phải điều trị loét miệng do sởi"}
+{"atom_id": "A-1019_2025-027", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác chỉ định: thời gian kháng sinh VPMPCĐ, không phải điều trị loét miệng do sởi"}
+{"atom_id": "A-1019_2025-027", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác chỉ định: thời gian kháng sinh VPMPCĐ, không phải điều trị loét miệng do sởi"}
+{"atom_id": "A-1019_2025-028", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác chỉ định và thuốc: kháng sinh VPMPCĐ, không phải nystatin điều trị nấm Candida miệng"}
+{"atom_id": "A-1019_2025-028", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác chỉ định và thuốc: kháng sinh VPMPCĐ, không phải nystatin điều trị nấm Candida miệng"}
+{"atom_id": "A-1019_2025-028", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác chỉ định và thuốc: kháng sinh VPMPCĐ, không phải nystatin điều trị nấm Candida miệng"}
+{"atom_id": "A-1019_2025-030", "record_id": "F-resp_infection-139", "decision": "no", "note": "khác slot và thuốc: paracetamol hạ sốt trong sởi, không phải thuốc khí dung cho viêm thanh khí quản"}
+{"atom_id": "A-1019_2025-031", "record_id": "F-resp_infection-138", "decision": "no", "note": "khác slot: đích SpO2 khi đang thở oxy gọng kính; mẩu hỏi ngưỡng SpO2 để bắt đầu thở oxy"}
+{"atom_id": "A-1019_2025-032", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác slot: thời điểm bắt đầu kháng sinh sau nhập viện (4 giờ); mẩu hỏi thời điểm đánh giá để đổi kháng sinh"}
+{"atom_id": "A-1019_2025-032", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác slot: thời gian điều trị kháng sinh VPMPCĐ, không phải thời điểm đánh giá để đổi kháng sinh"}
+{"atom_id": "A-1019_2025-032", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác slot: thời gian điều trị kháng sinh VPMPCĐ, không phải thời điểm đánh giá để đổi kháng sinh"}
+{"atom_id": "A-1019_2025-032", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác slot: thời gian điều trị kháng sinh VPMPCĐ, không phải thời điểm đánh giá để đổi kháng sinh"}
+{"atom_id": "A-1019_2025-032", "record_id": "F-resp_infection-068", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-032", "record_id": "F-resp_infection-047", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-033", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác slot: thời điểm bắt đầu kháng sinh sau nhập viện (4 giờ); mẩu hỏi thời điểm đánh giá lại để đổi kháng sinh"}
+{"atom_id": "A-1019_2025-033", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: cửa sổ phơi nhiễm sởi 7–21 ngày, không liên quan đánh giá lại kháng sinh"}
+{"atom_id": "A-1019_2025-033", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: thời gian ủ bệnh sởi 7–21 ngày, không liên quan đánh giá lại kháng sinh"}
+{"atom_id": "A-1019_2025-033", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: thời gian ủ bệnh sởi 7–21 ngày, không liên quan đánh giá lại kháng sinh"}
+{"atom_id": "A-1019_2025-033", "record_id": "F-resp_infection-068", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-033", "record_id": "F-resp_infection-047", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-038", "record_id": "F-resp_infection-104", "decision": "no", "note": "khác câu hỏi: số tiêu chuẩn phụ ATS để nhập ICU (viêm phổi), không phải ngưỡng Glasgow đặt nội khí quản"}
+{"atom_id": "A-1019_2025-043", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác slot và thuốc: thời gian kháng sinh VPMPCĐ, không phải thời gian truyền NaCl 3%"}
+{"atom_id": "A-1019_2025-043", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác slot và thuốc: thời gian kháng sinh VPMPCĐ, không phải thời gian truyền NaCl 3%"}
+{"atom_id": "A-1019_2025-043", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác slot và thuốc: thời gian kháng sinh VPMPCĐ, không phải thời gian truyền NaCl 3%"}
+{"atom_id": "A-1019_2025-049", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác slot và thuốc: thời gian kháng sinh VPMPCĐ, không phải thời gian truyền mannitol 20%"}
+{"atom_id": "A-1019_2025-049", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác slot và thuốc: thời gian kháng sinh VPMPCĐ, không phải thời gian truyền mannitol 20%"}
+{"atom_id": "A-1019_2025-049", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác slot và thuốc: thời gian kháng sinh VPMPCĐ, không phải thời gian truyền mannitol 20%"}
+{"atom_id": "A-1019_2025-053", "record_id": "F-resp_infection-149", "decision": "no", "note": "khác câu hỏi: thời gian ở chung phòng để tính phơi nhiễm sởi, không phải thời gian truyền IVIG"}
+{"atom_id": "A-1019_2025-053", "record_id": "F-resp_infection-159", "decision": "no", "note": "khác câu hỏi: cửa sổ làm PCR sởi, không phải thời gian truyền IVIG"}
+{"atom_id": "A-1019_2025-053", "record_id": "F-resp_infection-150", "decision": "no", "note": "khác câu hỏi: cửa sổ lây ±4 ngày quanh phát ban, không phải thời gian truyền IVIG"}
+{"atom_id": "A-1019_2025-053", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác câu hỏi: cửa sổ lây ±4 ngày quanh phát ban, không phải thời gian truyền IVIG"}
+{"atom_id": "A-1019_2025-054", "record_id": "F-resp_infection-151", "decision": "match", "note": "cùng thời gian hạn chế tiếp xúc tính từ phát ban (UKHSA: nghỉ học/làm 4 ngày)"}
+{"atom_id": "A-1019_2025-054", "record_id": "F-resp_infection-136", "decision": "match", "note": "cùng thời gian cách ly tính từ phát ban (WHO: 4 ngày hoặc đến khi ra viện, trong cơ sở y tế)"}
+{"atom_id": "A-1019_2025-054", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: cửa sổ phơi nhiễm 7–21 ngày trước phát ban, không phải thời gian cách ly sau phát ban"}
+{"atom_id": "A-1019_2025-054", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: thời gian ủ bệnh 7–21 ngày, không phải thời gian cách ly sau phát ban"}
+{"atom_id": "A-1019_2025-054", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: thời gian ủ bệnh 7–21 ngày, không phải thời gian cách ly sau phát ban"}
+{"atom_id": "A-1019_2025-054", "record_id": "F-resp_infection-060", "decision": "no", "note": "khác bệnh: oseltamivir tối đa 10 ngày ở cúm nặng suy giảm miễn dịch, không phải cách ly sởi"}
+{"atom_id": "A-1019_2025-054", "record_id": "F-resp_infection-159", "decision": "no", "note": "khác câu hỏi: cửa sổ làm PCR sởi (≤ 6 ngày sau phát ban), không phải thời gian cách ly"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-150", "decision": "match", "note": "cùng cửa sổ quanh phát ban của ca nguồn để tính phơi nhiễm (UKHSA: 4 ngày trước đến 4 ngày sau)"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-144", "decision": "match", "note": "cùng cửa sổ lây 4 ngày trước đến 4 ngày sau phát ban để tính phơi nhiễm (ACIP)"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-149", "decision": "no", "note": "khác slot: thời gian ở chung phòng tối thiểu (> 15 phút); mẩu hỏi cửa sổ quanh phát ban của ca nguồn"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-159", "decision": "no", "note": "khác câu hỏi: cửa sổ làm PCR sởi, không phải cửa sổ quanh phát ban để tính phơi nhiễm"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: cửa sổ phơi nhiễm 7–21 ngày trước phát ban, không phải thời kỳ lây của ca nguồn"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: thời gian ủ bệnh 7–21 ngày, không phải thời kỳ lây của ca nguồn quanh phát ban"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-137", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải định nghĩa phơi nhiễm"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-140", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải định nghĩa phơi nhiễm"}
+{"atom_id": "A-1019_2025-056", "record_id": "F-resp_infection-152", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải định nghĩa phơi nhiễm"}
+{"atom_id": "A-1019_2025-057", "record_id": "F-resp_infection-149", "decision": "match", "note": "cùng thời gian ở chung phòng tối thiểu để tính phơi nhiễm (UKHSA: > 15 phút, không gian nhỏ kín)"}
+{"atom_id": "A-1019_2025-057", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày trước khởi bệnh, không phải thời gian ở chung phòng"}
+{"atom_id": "A-1019_2025-057", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày trước khởi bệnh, không phải thời gian ở chung phòng"}
+{"atom_id": "A-1019_2025-057", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày trước khởi bệnh, không phải thời gian ở chung phòng"}
+{"atom_id": "A-1019_2025-057", "record_id": "F-resp_infection-106", "decision": "no", "note": "khác bệnh: oseltamivir tối đa 10 ngày ở viêm phổi cúm suy giảm miễn dịch"}
+{"atom_id": "A-1019_2025-057", "record_id": "F-resp_infection-150", "decision": "no", "note": "khác slot: cửa sổ lây ±4 ngày quanh phát ban, không phải thời gian ở chung phòng"}
+{"atom_id": "A-1019_2025-057", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác slot: cửa sổ lây ±4 ngày quanh phát ban, không phải thời gian ở chung phòng"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-149", "decision": "no", "note": "khác slot: thời gian ở chung phòng tối thiểu (> 15 phút); mẩu hỏi khoảng sau khi ca nguồn rời phòng (2 giờ)"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-150", "decision": "no", "note": "khác slot: cửa sổ lây ±4 ngày quanh phát ban, không phải khoảng sau khi người bệnh rời phòng"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-144", "decision": "no", "note": "khác slot: cửa sổ lây ±4 ngày quanh phát ban, không phải khoảng sau khi người bệnh rời phòng"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày, không phải khoảng sau khi người bệnh rời phòng"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày, không phải khoảng sau khi người bệnh rời phòng"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày, không phải khoảng sau khi người bệnh rời phòng"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-137", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải định nghĩa phơi nhiễm"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-140", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải định nghĩa phơi nhiễm"}
+{"atom_id": "A-1019_2025-058", "record_id": "F-resp_infection-152", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải định nghĩa phơi nhiễm"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-152", "decision": "match", "note": "cùng hạn tiêm vắc xin sởi sau phơi nhiễm (UKHSA: MMR, tốt nhất trong 72 giờ)"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-140", "decision": "match", "note": "cùng hạn tiêm vắc xin sởi sau phơi nhiễm (ACIP: MMR trong 72 giờ)"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-137", "decision": "match", "note": "cùng hạn tiêm vắc xin sởi sau phơi nhiễm (WHO 2020: trong 72 giờ)"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-154", "decision": "no", "note": "khác can thiệp: hạn dùng Immune Globulin (tối đa 6 ngày), không phải hạn tiêm vắc xin"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-142", "decision": "no", "note": "khác can thiệp: hạn dùng Immune Globulin (6 ngày), không phải hạn tiêm vắc xin"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-146", "decision": "no", "note": "khác slot: khoảng cách tối thiểu giữa 2 mũi vắc xin (28 ngày); mẩu hỏi hạn tiêm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-021", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-059", "record_id": "F-resp_infection-047", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-167", "decision": "partial", "note": "cùng tuổi tối thiểu tiêm vắc xin sởi; WPRO: hạ xuống 6 tháng khi đáp ứng ổ dịch, không phải dự phòng cá nhân"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-153", "decision": "partial", "note": "cùng tuổi tối thiểu MMR sau phơi nhiễm (≥ 9 tháng); UKHSA: 6–8 tháng khi phơi nhiễm ngoài hộ gia đình"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-141", "decision": "partial", "note": "cùng tuổi tối thiểu vắc xin sởi sau phơi nhiễm; ACIP: trẻ 6–11 tháng có thể tiêm MMR thay IG"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-069", "decision": "no", "note": "khác bệnh và thuốc: tuổi tối thiểu zanamivir dự phòng cúm"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-045", "decision": "no", "note": "khác bệnh và thuốc: tuổi tối thiểu zanamivir dự phòng cúm"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-062", "decision": "no", "note": "khác bệnh và thuốc: tuổi tối thiểu zanamivir điều trị cúm"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-148", "decision": "no", "note": "khác can thiệp: ngưỡng tuổi chỉ định IG (ACIP < 12 tháng); mẩu hỏi tuổi tối thiểu tiêm vắc xin"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-158", "decision": "no", "note": "khác can thiệp: ngưỡng tuổi chỉ định HNIG (UKHSA < 6 tháng); mẩu hỏi tuổi tối thiểu tiêm vắc xin"}
+{"atom_id": "A-1019_2025-061", "record_id": "F-resp_infection-146", "decision": "match", "note": "cùng khoảng cách tối thiểu giữa hai mũi vắc xin sởi (ACIP: ≥ 28 ngày); ACIP nêu chung, không riêng PEP"}
+{"atom_id": "A-1019_2025-061", "record_id": "F-resp_infection-152", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải khoảng cách từ mũi thứ nhất"}
+{"atom_id": "A-1019_2025-061", "record_id": "F-resp_infection-140", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải khoảng cách từ mũi thứ nhất"}
+{"atom_id": "A-1019_2025-061", "record_id": "F-resp_infection-137", "decision": "no", "note": "khác slot: hạn tiêm vắc xin sởi sau phơi nhiễm (72 giờ), không phải khoảng cách từ mũi thứ nhất"}
+{"atom_id": "A-1019_2025-061", "record_id": "F-resp_infection-068", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-061", "record_id": "F-resp_infection-047", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-061", "record_id": "F-resp_infection-021", "decision": "no", "note": "khác bệnh: cửa sổ 48 giờ dùng kháng vi rút dự phòng cúm sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-062", "record_id": "F-resp_infection-155", "decision": "match", "note": "cùng khoảng sau ghép tế bào gốc xếp suy giảm miễn dịch nặng chỉ định IG (UKHSA: trong 12 tháng qua)"}
+{"atom_id": "A-1019_2025-062", "record_id": "F-resp_infection-147", "decision": "partial", "note": "cùng câu hỏi sau ghép TBG; ACIP: 12 tháng tính từ khi ngừng ức chế miễn dịch, MoH: trong 12 tháng từ ghép"}
+{"atom_id": "A-1019_2025-062", "record_id": "F-resp_infection-158", "decision": "no", "note": "khác slot: ngưỡng tuổi trẻ chỉ định IG, không phải khoảng sau ghép tế bào gốc"}
+{"atom_id": "A-1019_2025-062", "record_id": "F-resp_infection-148", "decision": "no", "note": "khác slot: ngưỡng tuổi trẻ chỉ định IG, không phải khoảng sau ghép tế bào gốc"}
+{"atom_id": "A-1019_2025-062", "record_id": "F-resp_infection-167", "decision": "no", "note": "khác slot: tuổi tối thiểu tiêm vắc xin sởi sau phơi nhiễm, không phải khoảng sau ghép tế bào gốc"}
+{"atom_id": "A-1019_2025-062", "record_id": "F-resp_infection-153", "decision": "no", "note": "khác slot: tuổi tối thiểu tiêm vắc xin sởi sau phơi nhiễm, không phải khoảng sau ghép tế bào gốc"}
+{"atom_id": "A-1019_2025-062", "record_id": "F-resp_infection-141", "decision": "no", "note": "khác slot: tuổi tối thiểu tiêm vắc xin sởi sau phơi nhiễm, không phải khoảng sau ghép tế bào gốc"}
+{"atom_id": "A-1019_2025-063", "record_id": "F-resp_infection-156", "decision": "match", "note": "cùng ngưỡng IgG xếp giảm gammaglobulin nặng chỉ định IG (UKHSA: < 3 g/L)"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-158", "decision": "partial", "note": "cùng ngưỡng tuổi chỉ định IG; UKHSA < 6 tháng không cần bệnh nền, MoH < 9 tháng có bệnh nền nặng"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-148", "decision": "partial", "note": "cùng ngưỡng tuổi chỉ định IG; ACIP: mọi trẻ < 12 tháng, MoH: < 9 tháng có bệnh nền nặng"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-079", "decision": "no", "note": "khác bệnh: ngưỡng tuổi trẻ nguy cơ cúm nặng, không phải chỉ định IG sau phơi nhiễm sởi"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-049", "decision": "no", "note": "khác bệnh: ngưỡng tuổi trẻ nguy cơ cúm nặng, không phải chỉ định IG sau phơi nhiễm sởi"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-024", "decision": "no", "note": "khác bệnh: ngưỡng tuổi trẻ nguy cơ cúm nặng, không phải chỉ định IG sau phơi nhiễm sởi"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-167", "decision": "no", "note": "khác can thiệp: tuổi tối thiểu tiêm vắc xin sởi; mẩu hỏi ngưỡng tuổi chỉ định IG"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-141", "decision": "no", "note": "khác can thiệp: tuổi tối thiểu tiêm vắc xin sởi; mẩu hỏi ngưỡng tuổi chỉ định IG"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-153", "decision": "no", "note": "khác can thiệp: tuổi tối thiểu tiêm vắc xin sởi; mẩu hỏi ngưỡng tuổi chỉ định IG"}
+{"atom_id": "A-1019_2025-065", "record_id": "F-resp_infection-154", "decision": "match", "note": "cùng hạn dùng IG sau phơi nhiễm (UKHSA: tốt nhất 72 giờ, tối đa 6 ngày)"}
+{"atom_id": "A-1019_2025-065", "record_id": "F-resp_infection-142", "decision": "match", "note": "cùng hạn dùng IG sau phơi nhiễm (ACIP: trong 6 ngày)"}
+{"atom_id": "A-1019_2025-065", "record_id": "F-resp_infection-152", "decision": "no", "note": "khác can thiệp: hạn tiêm vắc xin sởi (72 giờ), không phải hạn dùng IG"}
+{"atom_id": "A-1019_2025-065", "record_id": "F-resp_infection-140", "decision": "no", "note": "khác can thiệp: hạn tiêm vắc xin sởi (72 giờ), không phải hạn dùng IG"}
+{"atom_id": "A-1019_2025-065", "record_id": "F-resp_infection-137", "decision": "no", "note": "khác can thiệp: hạn tiêm vắc xin sởi (72 giờ), không phải hạn dùng IG"}
+{"atom_id": "A-1019_2025-065", "record_id": "F-resp_infection-159", "decision": "no", "note": "khác câu hỏi: cửa sổ làm PCR sởi, không phải hạn dùng IG sau phơi nhiễm"}
+{"atom_id": "A-1019_2025-066", "record_id": "F-resp_infection-158", "decision": "no", "note": "khác slot: ngưỡng tuổi chỉ định IG, không phải khoảng từ lần IVIG trước"}
+{"atom_id": "A-1019_2025-066", "record_id": "F-resp_infection-148", "decision": "no", "note": "khác slot: ngưỡng tuổi chỉ định IG, không phải khoảng từ lần IVIG trước"}
+{"atom_id": "A-1019_2025-066", "record_id": "F-resp_infection-167", "decision": "no", "note": "khác slot: tuổi tối thiểu tiêm vắc xin sởi, không phải khoảng từ lần IVIG trước"}
+{"atom_id": "A-1019_2025-066", "record_id": "F-resp_infection-153", "decision": "no", "note": "khác slot: tuổi tối thiểu tiêm vắc xin sởi, không phải khoảng từ lần IVIG trước"}
+{"atom_id": "A-1019_2025-066", "record_id": "F-resp_infection-141", "decision": "no", "note": "khác slot: tuổi tối thiểu tiêm vắc xin sởi, không phải khoảng từ lần IVIG trước"}
+{"atom_id": "A-1019_2025-066", "record_id": "F-resp_infection-155", "decision": "no", "note": "khác slot: khoảng sau ghép tế bào gốc, không phải khoảng từ lần IVIG trước"}
+{"atom_id": "A-1019_2025-066", "record_id": "F-resp_infection-147", "decision": "no", "note": "khác slot: khoảng sau ghép tế bào gốc, không phải khoảng từ lần IVIG trước"}
+{"atom_id": "A-1019_2025-070", "record_id": "F-resp_infection-138", "decision": "partial", "note": "cùng đích SpO2 khi thở oxy gọng kính ở trẻ sởi viêm phổi; WHO: > 90% (> 94% nếu sốc), MoH: 94–98%"}
+{"atom_id": "A-1019_2025-076", "record_id": "F-resp_infection-138", "decision": "no", "note": "khác slot và bước: đích SpO2 khi thở oxy gọng kính; mẩu hỏi FiO2 ban đầu khi thở NCPAP"}
+{"atom_id": "A-1019_2025-077", "record_id": "F-resp_infection-138", "decision": "no", "note": "khác slot và bước: đích SpO2 khi thở oxy gọng kính; mẩu hỏi FiO2 100% khi tím tái thở NCPAP"}
+{"atom_id": "A-1019_2025-078", "record_id": "F-resp_infection-132", "decision": "no", "note": "khác câu hỏi: khoảng cách liều vitamin A thứ 1–2, không liên quan chỉnh áp lực/FiO2 khi thở NCPAP"}
+{"atom_id": "A-1019_2025-079", "record_id": "F-resp_infection-138", "decision": "no", "note": "khác bước điều trị: đích SpO2 khi thở oxy gọng kính; mẩu hỏi đích SpO2 khi thở NCPAP"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-110", "decision": "no", "note": "khác slot: thời điểm bắt đầu kháng sinh sau nhập viện (4 giờ), không phải khoảng theo dõi dấu hiệu sinh tồn"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-132", "decision": "no", "note": "khác câu hỏi: khoảng cách liều vitamin A thứ 1–2, không phải khoảng theo dõi dấu hiệu sinh tồn"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-120", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh VPMPCĐ, không phải khoảng theo dõi dấu hiệu sinh tồn"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-112", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh VPMPCĐ, không phải khoảng theo dõi dấu hiệu sinh tồn"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-095", "decision": "no", "note": "khác câu hỏi: thời gian kháng sinh VPMPCĐ, không phải khoảng theo dõi dấu hiệu sinh tồn"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-145", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày, không phải khoảng theo dõi dấu hiệu sinh tồn"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-160", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày, không phải khoảng theo dõi dấu hiệu sinh tồn"}
+{"atom_id": "A-1019_2025-082", "record_id": "F-resp_infection-166", "decision": "no", "note": "khác câu hỏi: cửa sổ ủ bệnh/phơi nhiễm 7–21 ngày, không phải khoảng theo dõi dấu hiệu sinh tồn"}
