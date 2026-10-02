@@ -1,0 +1,90 @@
+{"atom_id": "A-1740_2026-p022-250", "record_id": "F-hepatitis-043", "decision": "partial", "note": "AASLD 2025: ≥ 6 tuổi và ≥ 25 kg (trẻ em nói chung); mẩu chỉ nhóm vị thành niên, không nêu cân nặng"}
+{"atom_id": "A-1740_2026-p022-250", "record_id": "F-hepatitis-042", "decision": "match", "note": "WHO 2024: TAF 25 mg từ ≥ 12 tuổi ở trẻ em/vị thành niên; cùng slot tuổi tối thiểu dùng TAF"}
+{"atom_id": "A-1740_2026-p022-250", "record_id": "F-hepatitis-112", "decision": "no", "note": "CDC 2023: tuổi tối thiểu DAA ở trẻ nhiễm HCV; khác bệnh (VGC) và khác thuốc (DAA, không phải TAF)"}
+{"atom_id": "A-1740_2026-p022-250", "record_id": "F-hepatitis-111", "decision": "no", "note": "AASLD-IDSA 2022: tuổi tối thiểu DAA ở trẻ nhiễm HCV; khác bệnh (VGC) và khác thuốc (DAA, không phải TAF)"}
+{"atom_id": "A-1740_2026-p022-250", "record_id": "F-hepatitis-110", "decision": "no", "note": "WHO 2026: tuổi tối thiểu DAA ở trẻ nhiễm HCV; khác bệnh (VGC) và khác thuốc (DAA, không phải TAF)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-hepatitis-020", "decision": "no", "note": "AASLD 2025 HBeAg+: khởi trị ≥ 20.000 kèm ALT ≥ 2×ULN; mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-hepatitis-018", "decision": "no", "note": "AASLD 2018 HBeAg+: khởi trị > 20.000 kèm ALT ≥ 2×ULN; mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-hepatitis-021", "decision": "no", "note": "AASLD 2025 HBeAg−: khởi trị ≥ 2000 kèm ALT ≥ 2×ULN; mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-hepatitis-019", "decision": "no", "note": "AASLD 2018 HBeAg−: khởi trị > 2000 kèm ALT ≥ 2×ULN; mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-hepatitis-017", "decision": "no", "note": "WHO 2015: khởi trị > 20.000 ở người > 30 tuổi, ALT bất thường kéo dài; mẩu: ALT luôn bình thường, nhánh trì hoãn"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-hepatitis-016", "decision": "no", "note": "WHO 2024: khởi trị khi HBV DNA > 2000 kèm ALT > ULN; mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-pilot-hbv-03-1", "decision": "no", "note": "AASLD 2025 HBeAg+: khởi trị ≥ 20.000 kèm ALT ≥ 2×ULN; mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-pilot-hbv-03-2", "decision": "no", "note": "WHO 2024: khởi trị > 2000 (mẩu thí điểm ALT ≥ 2×ULN); mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-pilot-hbv-03-3", "decision": "no", "note": "WHO 2015: khởi trị > 20.000 ở người > 30 tuổi, ALT bất thường kéo dài; mẩu: ALT luôn bình thường, nhánh trì hoãn"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-pilot-hbv-08-1", "decision": "no", "note": "AASLD 2025 HBeAg−: khởi trị ≥ 2000 kèm ALT ≥ 2×ULN; mẩu: ALT luôn bình thường, nhánh trì hoãn (khác nhóm ALT)"}
+{"atom_id": "A-1740_2026-p022-251", "record_id": "F-hepatitis-022", "decision": "no", "note": "EASL 2017: khởi trị > 2000 kèm ALT > ULN hoặc tổn thương mô học; mẩu: ALT luôn bình thường, nhánh trì hoãn"}
+{"atom_id": "A-1740_2026-p022-259", "record_id": "F-hepatitis-069", "decision": "match", "note": "WHO 2020 (bản trước): ≥ 200.000 để dự phòng tenofovir ở thai phụ HBsAg+; cùng ngưỡng bắt đầu dự phòng"}
+{"atom_id": "A-1740_2026-p022-259", "record_id": "F-hepatitis-068", "decision": "match", "note": "WHO 2024: ≥ 200.000 (hoặc HBeAg+) để dự phòng tenofovir ở thai phụ HBsAg+; cùng ngưỡng bắt đầu"}
+{"atom_id": "A-1740_2026-p022-259", "record_id": "F-hepatitis-072", "decision": "match", "note": "EASL 2017: > 200.000 (hoặc HBsAg > 4 log10) để dự phòng kháng vi rút ở thai phụ; cùng ngưỡng bắt đầu"}
+{"atom_id": "A-1740_2026-p022-259", "record_id": "F-hepatitis-071", "decision": "match", "note": "AASLD/IDSA 2025: > 200.000 để dự phòng kháng vi rút ở thai phụ, bất kể HBeAg; cùng ngưỡng bắt đầu"}
+{"atom_id": "A-1740_2026-p022-259", "record_id": "F-hepatitis-070", "decision": "match", "note": "AASLD 2018: > 200.000 để dự phòng kháng vi rút ở thai phụ HBsAg+; cùng ngưỡng bắt đầu dự phòng"}
+{"atom_id": "A-1740_2026-p022-259", "record_id": "F-hepatitis-020", "decision": "no", "note": "AASLD 2025: ngưỡng khởi trị lâu dài HBeAg+ (20.000, ALT ≥ 2×ULN) ở người lớn; khác quần thể và mục đích"}
+{"atom_id": "A-1740_2026-p022-259", "record_id": "F-pilot-hbv-08-1", "decision": "no", "note": "AASLD 2025 HBeAg−: ngưỡng khởi trị lâu dài (2000) ở người lớn; khác quần thể, không phải dự phòng mẹ con"}
+{"atom_id": "A-1740_2026-p022-260", "record_id": "F-hepatitis-069", "decision": "match", "note": "WHO 2020 (bản trước): cùng mốc 200.000 (WHO dự phòng từ mốc; mẩu không cần dự phòng dưới mốc)"}
+{"atom_id": "A-1740_2026-p022-260", "record_id": "F-hepatitis-068", "decision": "match", "note": "WHO 2024: cùng mốc 200.000 (WHO dự phòng từ mốc, hoặc HBeAg+; mẩu không cần dự phòng dưới mốc)"}
+{"atom_id": "A-1740_2026-p022-260", "record_id": "F-hepatitis-072", "decision": "match", "note": "EASL 2017: cùng mốc 200.000 (EASL dự phòng khi > mốc; mẩu không cần dự phòng dưới mốc)"}
+{"atom_id": "A-1740_2026-p022-260", "record_id": "F-hepatitis-071", "decision": "match", "note": "AASLD/IDSA 2025: cùng mốc 200.000 (dự phòng khi > mốc; mẩu không cần dự phòng dưới mốc)"}
+{"atom_id": "A-1740_2026-p022-260", "record_id": "F-hepatitis-070", "decision": "match", "note": "AASLD 2018: cùng mốc 200.000 (dự phòng khi > mốc; mẩu không cần dự phòng dưới mốc)"}
+{"atom_id": "A-1740_2026-p022-260", "record_id": "F-hepatitis-020", "decision": "no", "note": "AASLD 2025: ngưỡng khởi trị lâu dài HBeAg+ (20.000, ALT ≥ 2×ULN) ở người lớn; khác quần thể và mục đích"}
+{"atom_id": "A-1740_2026-p022-260", "record_id": "F-pilot-hbv-08-1", "decision": "no", "note": "AASLD 2025 HBeAg−: ngưỡng khởi trị lâu dài (2000) ở người lớn; khác quần thể, không phải dự phòng mẹ con"}
+{"atom_id": "A-1740_2026-p022-263", "record_id": "F-hepatitis-075", "decision": "match", "note": "EASL 2017: bắt đầu tenofovir ở tuần thai 24-28 khi tải lượng cao; cùng slot tuần thai bắt đầu dự phòng"}
+{"atom_id": "A-1740_2026-p022-263", "record_id": "F-hepatitis-074", "decision": "match", "note": "AASLD/IDSA 2025: bắt đầu ở tuần thai 28 khi tải lượng cao; cùng slot tuần thai bắt đầu dự phòng"}
+{"atom_id": "A-1740_2026-p022-263", "record_id": "F-hepatitis-073", "decision": "match", "note": "WHO 2020 (bản trước): bắt đầu tenofovir từ tuần thai 28; cùng slot tuần thai bắt đầu dự phòng"}
+{"atom_id": "A-1740_2026-p022-263", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần cần điều trị; khác bối cảnh và slot (không phải dự phòng mẹ con)"}
+{"atom_id": "A-1740_2026-p022-263", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần cho VGC cấp; khác bệnh và khác slot"}
+{"atom_id": "A-1740_2026-p022-263", "record_id": "F-hepatitis-076", "decision": "no", "note": "EASL 2017: thời điểm kết thúc dự phòng sau sinh (12 tuần); khác slot với tuần thai bắt đầu"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-063", "decision": "no", "note": "EASL 2017: duy trì ≥ 12 tháng sau ngừng ức chế miễn dịch/hóa trị; khác bối cảnh (tái hoạt HBV), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-061", "decision": "no", "note": "AASLD 2018: duy trì ≥ 6 tháng sau ngừng ức chế miễn dịch/hóa trị; khác bối cảnh (tái hoạt HBV), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-050", "decision": "no", "note": "AASLD 2025: củng cố ≥ 1 năm sau chuyển đổi HBeAg trước ngừng NA; khác bối cảnh (điều trị lâu dài), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-049", "decision": "no", "note": "EASL 2017: củng cố ≥ 12 tháng sau chuyển đổi HBeAg trước ngừng NA; khác bối cảnh (điều trị lâu dài), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-048", "decision": "no", "note": "AASLD 2018: củng cố ≥ 12 tháng sau chuyển đổi HBeAg trước ngừng NA; khác bối cảnh (điều trị lâu dài), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-047", "decision": "no", "note": "WHO 2024: củng cố ≥ 1 năm sau chuyển đổi HBeAg trước ngừng NA; khác bối cảnh (điều trị lâu dài), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "AASLD 2025: HBV DNA không phát hiện ≥ 2 năm trước ngừng NA; khác bối cảnh (điều trị lâu dài), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-082", "decision": "no", "note": "CDC 2013: xét nghiệm anti-HBs 1-2 tháng sau liều vắc xin cuối; khác slot (xét nghiệm, không phải dự phòng sau sinh)"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-062", "decision": "no", "note": "AASLD 2018: duy trì ≥ 12 tháng sau ngừng anti-CD20; khác bối cảnh (tái hoạt HBV), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-264", "record_id": "F-hepatitis-064", "decision": "no", "note": "EASL 2017: duy trì ≥ 18 tháng sau phác đồ có rituximab; khác bối cảnh (tái hoạt HBV), không phải mẹ con"}
+{"atom_id": "A-1740_2026-p022-266", "record_id": "F-hepatitis-030", "decision": "no", "note": "EASL 2017: NA đầu tay ETV/TDF/TAF cho người lớn cần điều trị; mẩu: dự phòng mẹ con ở thai phụ bệnh thận"}
+{"atom_id": "A-1740_2026-p022-266", "record_id": "F-hepatitis-029", "decision": "no", "note": "AASLD 2018: đầu tay Peg-IFN/ETV/TDF/TAF cho người lớn VGB hoạt động; mẩu: dự phòng mẹ con, thai phụ bệnh thận"}
+{"atom_id": "A-1740_2026-p022-266", "record_id": "F-hepatitis-028", "decision": "no", "note": "WHO 2026: NA đầu tay TDF/ETV cho người lớn cần điều trị; mẩu: dự phòng mẹ con ở thai phụ bệnh thận"}
+{"atom_id": "A-1740_2026-p022-266", "record_id": "F-hepatitis-027", "decision": "no", "note": "WHO 2024: NA đầu tay TDF/ETV cho người lớn cần điều trị; mẩu: dự phòng mẹ con ở thai phụ bệnh thận"}
+{"atom_id": "A-1740_2026-p022-267", "record_id": "F-hepatitis-030", "decision": "no", "note": "EASL 2017: NA đầu tay ETV/TDF/TAF cho người lớn cần điều trị; mẩu: dự phòng mẹ con ở thai phụ loãng xương"}
+{"atom_id": "A-1740_2026-p022-267", "record_id": "F-hepatitis-029", "decision": "no", "note": "AASLD 2018: đầu tay Peg-IFN/ETV/TDF/TAF cho người lớn VGB hoạt động; mẩu: dự phòng mẹ con, thai phụ loãng xương"}
+{"atom_id": "A-1740_2026-p022-267", "record_id": "F-hepatitis-028", "decision": "no", "note": "WHO 2026: NA đầu tay TDF/ETV cho người lớn cần điều trị; mẩu: dự phòng mẹ con ở thai phụ loãng xương"}
+{"atom_id": "A-1740_2026-p022-267", "record_id": "F-hepatitis-027", "decision": "no", "note": "WHO 2024: NA đầu tay TDF/ETV cho người lớn cần điều trị; mẩu: dự phòng mẹ con ở thai phụ loãng xương"}
+{"atom_id": "A-1740_2026-p022-269", "record_id": "F-hepatitis-010", "decision": "match", "note": "WHO 2024: APRI > 0,5 xác định xơ hóa đáng kể (≥ F2) để chỉ định điều trị; cùng ngưỡng (WHO nêu người lớn/vị thành niên)"}
+{"atom_id": "A-1740_2026-p022-269", "record_id": "F-hepatitis-065", "decision": "no", "note": "AASLD 2018: INR > 1,5 xác định VGB cấp nặng cần điều trị; khác bệnh cảnh và khác chỉ số"}
+{"atom_id": "A-1740_2026-p022-269", "record_id": "F-hepatitis-013", "decision": "no", "note": "WHO 2015: APRI > 2 cho xơ gan (F4); mẩu là ngưỡng APRI cho xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-269", "record_id": "F-hepatitis-012", "decision": "no", "note": "WHO 2024: APRI > 1 cho xơ gan (F4); mẩu là ngưỡng APRI cho xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-269", "record_id": "F-pilot-hbv-10-2", "decision": "no", "note": "WHO 2015: APRI > 2 cho xơ gan (F4); mẩu là ngưỡng APRI cho xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-269", "record_id": "F-pilot-hbv-10-1", "decision": "no", "note": "WHO 2024: APRI > 1 cho xơ gan (F4); mẩu là ngưỡng APRI cho xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-hepatitis-015", "decision": "no", "note": "EASL 2017: > 9 kPa (ALT bình thường) cho xơ hóa nặng/xơ gan F3-F4; mẩu là ngưỡng xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-hepatitis-014", "decision": "no", "note": "EASL 2017: > 12 kPa (ALT tăng < 5×ULN) cho xơ hóa nặng/xơ gan F3-F4; mẩu là ngưỡng xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-hepatitis-011", "decision": "no", "note": "WHO 2024: > 12,5 kPa cho xơ gan (F4); mẩu là ngưỡng độ đàn hồi gan cho xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-hepatitis-121", "decision": "no", "note": "AASLD-IDSA: FibroScan > 12,5 kPa chẩn đoán xơ gan trước điều trị VGC; khác bệnh (VGC) và khác mức xơ hóa"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-hepatitis-009", "decision": "match", "note": "WHO 2024: FibroScan > 7 kPa cho xơ hóa đáng kể (≥ F2) để chỉ định điều trị; cùng ngưỡng"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-pilot-hbv-09-1", "decision": "no", "note": "WHO 2024: > 12,5 kPa cho xơ gan (F4); mẩu là ngưỡng độ đàn hồi gan cho xơ hóa đáng kể (≥ F2)"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-pilot-hbv-05-1", "decision": "match", "note": "WHO 2024: FibroScan > 7 kPa cho xơ hóa đáng kể (≥ F2); cùng ngưỡng (bản ghi nêu người lớn ≥ 18 tuổi)"}
+{"atom_id": "A-1740_2026-p022-270", "record_id": "F-hepatitis-123", "decision": "no", "note": "WHO 2016: 11-14 kPa cho xơ gan (F4) ở VGC; khác bệnh (VGC) và khác mức xơ hóa"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-072", "decision": "no", "note": "EASL 2017: ngưỡng dự phòng lây mẹ con (> 200.000); mẩu là ngưỡng điều trị lâu dài (2000), khác bước điều trị"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-071", "decision": "no", "note": "AASLD/IDSA 2025: ngưỡng dự phòng lây mẹ con (> 200.000); mẩu là ngưỡng điều trị lâu dài (2000), khác bước điều trị"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-070", "decision": "no", "note": "AASLD 2018: ngưỡng dự phòng lây mẹ con (> 200.000); mẩu là ngưỡng điều trị lâu dài (2000), khác bước điều trị"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-069", "decision": "no", "note": "WHO 2020 (bản trước): ngưỡng dự phòng lây mẹ con (≥ 200.000); mẩu là ngưỡng điều trị lâu dài (2000), khác bước điều trị"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-068", "decision": "no", "note": "WHO 2024: ngưỡng dự phòng lây mẹ con (≥ 200.000); mẩu là ngưỡng điều trị lâu dài (2000), khác bước điều trị"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-020", "decision": "partial", "note": "AASLD 2025: HBeAg+ ≥ 20.000 kèm ALT ≥ 2×ULN, người lớn; mẩu thai phụ ALT > ULN, không phân HBeAg"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-016", "decision": "match", "note": "WHO 2024: khởi trị khi HBV DNA > 2000 kèm ALT > ULN, mọi HBeAg; cùng ngưỡng (WHO nêu người lớn nói chung)"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-017", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ ở người > 30 tuổi, ALT bất thường kéo dài; mẩu thai phụ mọi tuổi, ALT > ULN"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-pilot-hbv-03-1", "decision": "partial", "note": "AASLD 2025: HBeAg+ ≥ 20.000 kèm ALT ≥ 2×ULN, người lớn ≥ 18; mẩu thai phụ ALT > ULN, không phân HBeAg"}
+{"atom_id": "A-1740_2026-p022-280", "record_id": "F-hepatitis-079", "decision": "match", "note": "WHO WPRO 2018: liều vắc xin sơ sinh trong vòng 24 giờ ở trẻ mẹ HBsAg+; cùng mốc thời gian tiêm vắc xin"}
+{"atom_id": "A-1740_2026-p022-280", "record_id": "F-hepatitis-078", "decision": "match", "note": "WHO 2024: vắc xin liều sơ sinh trong vòng 24 giờ (kèm HBIG nếu có) ở trẻ mẹ HBsAg+; cùng mốc thời gian"}
+{"atom_id": "A-1740_2026-p022-280", "record_id": "F-hepatitis-077", "decision": "match", "note": "CDC/ACIP 2018: vắc xin + HBIG trong vòng 12 giờ sau sinh ở trẻ mẹ HBsAg+; cùng mốc thời gian tiêm vắc xin"}
+{"atom_id": "A-1740_2026-p022-280", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần cho VGC cấp; khác bệnh và khác slot"}
+{"atom_id": "A-1740_2026-p022-280", "record_id": "F-hepatitis-076", "decision": "no", "note": "EASL 2017: dự phòng tenofovir ở mẹ tới 12 tuần sau sinh; khác can thiệp (thuốc cho mẹ, không phải vắc xin cho trẻ)"}
+{"atom_id": "A-1740_2026-p022-280", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần cần điều trị; khác bệnh cảnh và khác slot"}
+{"atom_id": "A-1740_2026-p022-281", "record_id": "F-hepatitis-077", "decision": "match", "note": "CDC/ACIP 2018: vắc xin + HBIG trong vòng 12 giờ sau sinh ở trẻ mẹ HBsAg+; cùng mốc thời gian tiêm HBIG"}
+{"atom_id": "A-1740_2026-p022-281", "record_id": "F-hepatitis-079", "decision": "no", "note": "WHO WPRO 2018: chỉ nêu thời hạn vắc xin sơ sinh (24 giờ), không nêu HBIG; khác can thiệp với mẩu HBIG"}
+{"atom_id": "A-1740_2026-p022-281", "record_id": "F-hepatitis-078", "decision": "no", "note": "WHO 2024: nêu thời hạn vắc xin sơ sinh 24 giờ, HBIG 'nếu có', không mốc riêng cho HBIG; khác can thiệp"}
+{"atom_id": "A-1740_2026-p022-281", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần cho VGC cấp; khác bệnh và khác slot"}
+{"atom_id": "A-1740_2026-p022-281", "record_id": "F-hepatitis-076", "decision": "no", "note": "EASL 2017: dự phòng tenofovir ở mẹ tới 12 tuần sau sinh; khác can thiệp (thuốc cho mẹ, không phải HBIG cho trẻ)"}
+{"atom_id": "A-1740_2026-p022-281", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần cần điều trị; khác bệnh cảnh và khác slot"}
+{"atom_id": "A-1740_2026-p022-282", "record_id": "F-hepatitis-080", "decision": "partial", "note": "CDC/ACIP 2018: sơ sinh + 2, 4, 6 tháng (vắc xin phối hợp, trẻ ≥ 2000 g); mẩu: 3 mũi sau liều sơ sinh, mọi cân nặng"}
