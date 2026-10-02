@@ -1,0 +1,198 @@
+{"atom_id": "A-2855_2024-003", "record_id": "F-hepatitis-116", "decision": "no", "note": "AASLD 2022: tuổi XN HCV RNA khẳng định ở trẻ; khác slot và quần thể (mẩu: chu kỳ HCV RNA ở lọc máu chu kỳ)"}
+{"atom_id": "A-2855_2024-003", "record_id": "F-hepatitis-114", "decision": "no", "note": "AASLD 2022: tuổi XN anti-HCV ở trẻ phơi nhiễm quanh sinh; khác slot và quần thể (mẩu: lọc máu chu kỳ)"}
+{"atom_id": "A-2855_2024-003", "record_id": "F-hepatitis-115", "decision": "no", "note": "CDC 2023: tuổi XN HCV RNA ở trẻ phơi nhiễm quanh sinh; khác slot và quần thể (mẩu: lọc máu chu kỳ)"}
+{"atom_id": "A-2855_2024-003", "record_id": "F-hepatitis-113", "decision": "no", "note": "EASL 2020: tuổi XN HCV ở trẻ phơi nhiễm quanh sinh; khác slot và quần thể (mẩu: lọc máu chu kỳ)"}
+{"atom_id": "A-2855_2024-003", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "AASLD 2025: thời gian HBV DNA âm trước ngừng NA (VGB); khác bệnh và slot (mẩu: HCV RNA ở lọc máu)"}
+{"atom_id": "A-2855_2024-003", "record_id": "F-hepatitis-082", "decision": "no", "note": "CDC 2013: mốc XN anti-HBs sau vắc xin VGB; khác bệnh và slot (mẩu: HCV RNA định kỳ ở lọc máu)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-087", "decision": "match", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; bản ghi nêu DAA chung, mẩu SOF/VEL (cùng câu hỏi, cùng giai đoạn)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần; khác bệnh (VGB ↔ VGC) và slot (mẩu: SOF/VEL ở VGC cấp)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: SOF/VEL ở VGC cấp)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: SOF/VEL ở VGC cấp)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: SOF/VEL ở VGC cấp)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: SOF/VEL ở VGC cấp)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: SOF/VEL ở VGC cấp)"}
+{"atom_id": "A-2855_2024-012", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác thuốc và giai đoạn (VGC mạn ↔ cấp) (mẩu: SOF/VEL ở VGC cấp)"}
+{"atom_id": "A-2855_2024-013", "record_id": "F-hepatitis-087", "decision": "match", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; bản ghi nêu DAA chung, mẩu G/P (cùng câu hỏi, cùng giai đoạn)"}
+{"atom_id": "A-2855_2024-013", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần; khác bệnh (VGB ↔ VGC) và slot (mẩu: G/P ở VGC cấp)"}
+{"atom_id": "A-2855_2024-013", "record_id": "F-hepatitis-096", "decision": "no", "note": "EASL 2020: G/P người lớn không xơ gan; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: G/P ở VGC cấp)"}
+{"atom_id": "A-2855_2024-013", "record_id": "F-hepatitis-094", "decision": "no", "note": "AASLD 2023: G/P người lớn không xơ gan; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: G/P ở VGC cấp)"}
+{"atom_id": "A-2855_2024-013", "record_id": "F-hepatitis-092", "decision": "no", "note": "WHO 2026: G/P người lớn không xơ gan; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: G/P ở VGC cấp)"}
+{"atom_id": "A-2855_2024-013", "record_id": "F-hepatitis-104", "decision": "no", "note": "EASL 2020: G/P người lớn xơ gan còn bù; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: G/P ở VGC cấp)"}
+{"atom_id": "A-2855_2024-013", "record_id": "F-hepatitis-101", "decision": "no", "note": "WHO 2022: G/P người lớn xơ gan còn bù; khác giai đoạn (VGC mạn ↔ cấp) (mẩu: G/P ở VGC cấp)"}
+{"atom_id": "A-2855_2024-014", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác slot (mẩu: mốc đánh giá SVR, VGC cấp)"}
+{"atom_id": "A-2855_2024-014", "record_id": "F-hepatitis-127", "decision": "match", "note": "AASLD 2023: đánh giá SVR ≥ 12 tuần sau hoàn thành điều trị; cùng câu hỏi (bản ghi nêu VGC nói chung)"}
+{"atom_id": "A-2855_2024-014", "record_id": "F-hepatitis-126", "decision": "match", "note": "WHO 2018 (bản trước): SVR12 = 12 tuần sau kết thúc điều trị; cùng mốc (bản ghi nêu VGC nói chung)"}
+{"atom_id": "A-2855_2024-014", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần; khác bệnh và slot (mẩu: mốc đánh giá SVR, VGC cấp)"}
+{"atom_id": "A-2855_2024-015", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác slot (mẩu: SVR 12–24 tuần khi không làm được SVR12, VGC cấp)"}
+{"atom_id": "A-2855_2024-015", "record_id": "F-hepatitis-127", "decision": "partial", "note": "AASLD: mốc SVR chung ≥ 12 tuần; mẩu: cửa sổ 12–24 tuần khi không làm được SVR12"}
+{"atom_id": "A-2855_2024-015", "record_id": "F-hepatitis-126", "decision": "no", "note": "Bản ghi WHO 2018 chỉ mã hóa mốc SVR12 chuẩn (12 tuần), không có nhánh không làm được SVR12; mẩu: cửa sổ 12–24 tuần"}
+{"atom_id": "A-2855_2024-015", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần; khác bệnh và slot (mẩu: SVR 12–24 tuần khi không làm được SVR12, VGC cấp)"}
+{"atom_id": "A-2855_2024-016", "record_id": "F-hepatitis-127", "decision": "match", "note": "AASLD 2023: đánh giá SVR ≥ 12 tuần sau hoàn thành điều trị; cùng câu hỏi (bản ghi nêu VGC nói chung)"}
+{"atom_id": "A-2855_2024-016", "record_id": "F-hepatitis-126", "decision": "match", "note": "WHO 2018 (bản trước): SVR12 = 12 tuần sau kết thúc điều trị; cùng mốc (bản ghi nêu VGC nói chung)"}
+{"atom_id": "A-2855_2024-016", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác slot (mẩu: mốc đánh giá SVR, VGC mạn)"}
+{"atom_id": "A-2855_2024-016", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần; khác bệnh và slot (mẩu: mốc đánh giá SVR, VGC mạn)"}
+{"atom_id": "A-2855_2024-016", "record_id": "F-hepatitis-038", "decision": "no", "note": "EASL 2017: Peg-IFN 48 tuần ở VGB mạn; khác bệnh và slot (mẩu: mốc đánh giá SVR, VGC mạn)"}
+{"atom_id": "A-2855_2024-017", "record_id": "F-hepatitis-127", "decision": "partial", "note": "AASLD: mốc SVR chung ≥ 12 tuần; mẩu: cửa sổ 12–24 tuần khi không làm được SVR12"}
+{"atom_id": "A-2855_2024-017", "record_id": "F-hepatitis-126", "decision": "no", "note": "Bản ghi WHO 2018 chỉ mã hóa mốc SVR12 chuẩn (12 tuần), không có nhánh không làm được SVR12; mẩu: cửa sổ 12–24 tuần"}
+{"atom_id": "A-2855_2024-017", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác slot (mẩu: SVR 12–24 tuần khi không làm được SVR12, VGC mạn)"}
+{"atom_id": "A-2855_2024-017", "record_id": "F-hepatitis-067", "decision": "no", "note": "AASLD 2018: VGB cấp kéo dài > 4 tuần; khác bệnh và slot (mẩu: SVR 12–24 tuần khi không làm được SVR12, VGC mạn)"}
+{"atom_id": "A-2855_2024-017", "record_id": "F-hepatitis-038", "decision": "no", "note": "EASL 2017: Peg-IFN 48 tuần ở VGB mạn; khác bệnh và slot (mẩu: SVR 12–24 tuần khi không làm được SVR12, VGC mạn)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO: SOF/DCV ở xơ gan còn bù (24 tuần); khác quần thể (mẩu: không xơ gan)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-098", "decision": "match", "note": "WHO 2026: SOF/DCV người lớn VGC mạn không xơ gan, chưa điều trị; cùng thuốc và quần thể"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, người lớn không xơ gan)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/DAC, người lớn không xơ gan)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn (VGC cấp ↔ mạn) (mẩu: SOF/DAC, người lớn không xơ gan)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, người lớn không xơ gan)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc (mẩu: SOF/DAC, người lớn không xơ gan)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc (mẩu: SOF/DAC, người lớn không xơ gan)"}
+{"atom_id": "A-2855_2024-027", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc (mẩu: SOF/DAC, người lớn không xơ gan)"}
+{"atom_id": "A-2855_2024-028", "record_id": "F-hepatitis-105", "decision": "partial", "note": "AASLD: chỉ xơ gan còn bù (kiểu gen 3 cần RAS); mẩu gộp không xơ gan + còn bù"}
+{"atom_id": "A-2855_2024-028", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác quần thể (mẩu: không xơ gan/còn bù, người lớn)"}
+{"atom_id": "A-2855_2024-028", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác quần thể (mẩu: không xơ gan/còn bù, người lớn)"}
+{"atom_id": "A-2855_2024-028", "record_id": "F-hepatitis-097", "decision": "partial", "note": "EASL: SOF/VEL chỉ nhóm không xơ gan; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-028", "record_id": "F-hepatitis-095", "decision": "partial", "note": "AASLD: SOF/VEL chỉ nhóm không xơ gan; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-028", "record_id": "F-hepatitis-093", "decision": "partial", "note": "WHO 2026: SOF/VEL chỉ nhóm không xơ gan; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-029", "record_id": "F-hepatitis-104", "decision": "partial", "note": "EASL 2020: G/P chỉ xơ gan còn bù; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-029", "record_id": "F-hepatitis-103", "decision": "partial", "note": "AASLD 2023: G/P chỉ xơ gan còn bù; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-029", "record_id": "F-hepatitis-102", "decision": "partial", "note": "WHO 2018 (bản trước): G/P chỉ xơ gan còn bù (12 tuần); mẩu gộp không xơ gan + còn bù (8 tuần)"}
+{"atom_id": "A-2855_2024-029", "record_id": "F-hepatitis-101", "decision": "partial", "note": "WHO 2022: G/P chỉ xơ gan còn bù; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-029", "record_id": "F-hepatitis-096", "decision": "partial", "note": "EASL 2020: G/P chỉ nhóm không xơ gan; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-029", "record_id": "F-hepatitis-094", "decision": "partial", "note": "AASLD 2023: G/P chỉ nhóm không xơ gan; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-029", "record_id": "F-hepatitis-092", "decision": "partial", "note": "WHO 2026: G/P chỉ nhóm không xơ gan; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-099", "decision": "partial", "note": "WHO 2026: SOF/LED GT 1,4,5,6 chỉ nhóm không xơ gan; mẩu gộp không xơ gan + xơ gan còn bù"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn xơ gan còn bù (24 tuần); khác thuốc (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn (VGC cấp ↔ mạn) (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-030", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác thuốc (mẩu: SOF/LED, người lớn không xơ gan/còn bù)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn xơ gan còn bù (24 tuần); khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn và quần thể (mẩu: SOF/DAC, VGC mạn, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-031", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-032", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-032", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-032", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-032", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-032", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-032", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-033", "record_id": "F-hepatitis-104", "decision": "no", "note": "EASL 2020: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-033", "record_id": "F-hepatitis-103", "decision": "no", "note": "AASLD 2023: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-033", "record_id": "F-hepatitis-102", "decision": "no", "note": "WHO 2018 (bản trước): G/P xơ gan còn bù (12 tuần); khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-033", "record_id": "F-hepatitis-101", "decision": "no", "note": "WHO 2022: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-033", "record_id": "F-hepatitis-096", "decision": "no", "note": "EASL 2020: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-033", "record_id": "F-hepatitis-094", "decision": "no", "note": "AASLD 2023: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-033", "record_id": "F-hepatitis-092", "decision": "no", "note": "WHO 2026: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-099", "decision": "no", "note": "WHO 2026: SOF/LED GT 1,4,5,6 người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn xơ gan còn bù (24 tuần); khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn và quần thể (mẩu: SOF/LED, VGC mạn, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-034", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 12–17 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn xơ gan còn bù (24 tuần); khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn và quần thể (mẩu: SOF/DAC, VGC mạn, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-035", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-036", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-036", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-036", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-036", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-036", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-036", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-037", "record_id": "F-hepatitis-104", "decision": "no", "note": "EASL 2020: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-037", "record_id": "F-hepatitis-103", "decision": "no", "note": "AASLD 2023: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-037", "record_id": "F-hepatitis-102", "decision": "no", "note": "WHO 2018 (bản trước): G/P xơ gan còn bù (12 tuần); khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-037", "record_id": "F-hepatitis-101", "decision": "no", "note": "WHO 2022: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-037", "record_id": "F-hepatitis-096", "decision": "no", "note": "EASL 2020: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-037", "record_id": "F-hepatitis-094", "decision": "no", "note": "AASLD 2023: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-037", "record_id": "F-hepatitis-092", "decision": "no", "note": "WHO 2026: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-099", "decision": "no", "note": "WHO 2026: SOF/LED GT 1,4,5,6 người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn xơ gan còn bù (24 tuần); khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn và quần thể (mẩu: SOF/LED, VGC mạn, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-038", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 6–11 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn xơ gan còn bù (24 tuần); khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn và quần thể (mẩu: SOF/DAC, VGC mạn, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-039", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-040", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-040", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-040", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-040", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-040", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-040", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-041", "record_id": "F-hepatitis-104", "decision": "no", "note": "EASL 2020: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-041", "record_id": "F-hepatitis-103", "decision": "no", "note": "AASLD 2023: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-041", "record_id": "F-hepatitis-102", "decision": "no", "note": "WHO 2018 (bản trước): G/P xơ gan còn bù (12 tuần); khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-041", "record_id": "F-hepatitis-101", "decision": "no", "note": "WHO 2022: G/P người lớn xơ gan còn bù; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-041", "record_id": "F-hepatitis-096", "decision": "no", "note": "EASL 2020: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-041", "record_id": "F-hepatitis-094", "decision": "no", "note": "AASLD 2023: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-041", "record_id": "F-hepatitis-092", "decision": "no", "note": "WHO 2026: G/P người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-099", "decision": "no", "note": "WHO 2026: SOF/LED GT 1,4,5,6 người lớn không xơ gan; khác quần thể (người lớn ↔ trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn xơ gan còn bù (24 tuần); khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn và quần thể (mẩu: SOF/LED, VGC mạn, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-042", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO 2026: SOF/DCV người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/LED, trẻ 3–5 tuổi)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-100", "decision": "match", "note": "WHO 2026: SOF/DCV xơ gan còn bù 24 tuần; cùng thuốc và nhóm xơ gan còn bù (bản ghi: người lớn, chưa điều trị)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO: SOF/DCV ở không xơ gan (12 tuần); khác quần thể (mẩu: xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc (mẩu: SOF/DAC, xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn (VGC cấp ↔ mạn) (mẩu: SOF/DAC, xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-125", "decision": "no", "note": "EASL 2020: tái điều trị SOF/VEL/VOX sau thất bại DAA; khác thuốc (mẩu: SOF/DAC, xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-043", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc và quần thể (mẩu: SOF/DAC, xơ gan còn bù)"}
+{"atom_id": "A-2855_2024-044", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn (VGC cấp ↔ mạn) (mẩu: SOF/DAC, đã điều trị trước đây)"}
+{"atom_id": "A-2855_2024-044", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO: SOF/DCV người lớn không xơ gan, chưa điều trị; khác quần thể (mẩu: đã từng điều trị trước đây)"}
+{"atom_id": "A-2855_2024-044", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, đã điều trị trước đây)"}
+{"atom_id": "A-2855_2024-044", "record_id": "F-hepatitis-095", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, đã điều trị trước đây)"}
+{"atom_id": "A-2855_2024-044", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC, đã điều trị trước đây)"}
+{"atom_id": "A-2855_2024-044", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO: SOF/DCV xơ gan còn bù, chưa điều trị; khác quần thể (mẩu: đã từng điều trị trước đây)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO: SOF/DCV người lớn không xơ gan (12 tuần); khác quần thể (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO: SOF/DCV xơ gan còn bù (24 tuần); khác quần thể (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn (VGC cấp ↔ mạn) (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-045", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC không RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-106", "decision": "no", "note": "AASLD 2024: SOF/VEL + RBV xơ gan mất bù; khác thuốc (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-098", "decision": "no", "note": "WHO: SOF/DCV người lớn không xơ gan (12 tuần); khác quần thể (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-107", "decision": "no", "note": "AASLD 2024: SOF/VEL không RBV xơ gan mất bù; khác thuốc (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-100", "decision": "no", "note": "WHO: SOF/DCV xơ gan còn bù (24 tuần); khác quần thể (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-087", "decision": "no", "note": "EASL 2020: DAA 8 tuần ở VGC cấp; khác giai đoạn (VGC cấp ↔ mạn) (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-097", "decision": "no", "note": "EASL 2020: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-105", "decision": "no", "note": "AASLD 2023: SOF/VEL người lớn xơ gan còn bù; khác thuốc và quần thể (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
+{"atom_id": "A-2855_2024-046", "record_id": "F-hepatitis-093", "decision": "no", "note": "WHO 2026: SOF/VEL người lớn không xơ gan; khác thuốc và quần thể (mẩu: SOF/DAC + RBV, xơ gan mất bù)"}
