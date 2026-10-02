@@ -298,3 +298,20 @@ def test_calendar_items_use_the_mean_month():
     assert render_value(it, a, "vi") == "48 tuần" and render_value(it, a, "en") == "48 weeks"
     assert item_roundness(it, a) is None
     assert item_roundness({"lo": 12, "hi": 12, "unit": "month"}, a) == 2.0
+
+
+def test_agent_proposed_decoys_are_checked_before_use():
+    """schedule/drugs/cat decoys come from agent proposals (data/interim/decoy_proposals.jsonl) and are kept only when
+    check_decoy accepts them on the attached atom; numeric atoms ignore proposals."""
+    from vnsoc.match.decoy_proposals import apply, needing
+
+    atom = {"atom_id": "A-1", "value_kind": "drugs", "conflict_status": "conflict",
+            "vn": [{"key_drugs": ["tenofovir-disoproxil", "dolutegravir"]}],
+            "foreign": [{"system": "US", "values": [{"key_drugs": ["bictegravir"]}]}], "superseded": [], "decoy": []}
+    ok = apply(atom, {"A-1": {"decoy": [{"key_drugs": ["doravirine"], "text": "TDF + 3TC + DOR"}], "rationale": "r"}})
+    assert ok["decoy"] == [{"key_drugs": ["doravirine"], "text": "TDF + 3TC + DOR"}] and ok["decoy_rule"] == "agent_proposed"
+    bad = apply(atom, {"A-1": {"decoy": [{"key_drugs": ["bictegravir"]}], "rationale": "r"}})     # equals a foreign value
+    assert bad["decoy"] == [] and bad["extraction"]["decoy_rule"].startswith("agent_proposed bị loại")
+    num = {"atom_id": "A-2", "value_kind": "num", "decoy": []}
+    assert apply(num, {"A-2": {"decoy": [{"lo": 1, "hi": 1}]}}) is num
+    assert [a["atom_id"] for a in needing([atom, ok, dict(atom, atom_id="A-3", conflict_status="concordant")])] == ["A-1"]

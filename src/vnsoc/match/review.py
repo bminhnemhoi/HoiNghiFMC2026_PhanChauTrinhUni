@@ -238,9 +238,12 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
                                                               "section": s.get("old_section"), "values": s["values"]}]
         n["superseded_attached"] += 1
     from vnsoc.extract.pilot_merge import enforce_decoy_rule
+    from vnsoc.match.decoy_proposals import apply, load
 
-    # num/bp decoys by the registered rule now that the conflicting foreign values are attached (prereg §6.4)
-    return [finalize(enforce_decoy_rule(a)) for a in by_id.values()], rejects, n
+    # num/bp decoys by the registered rule now that the conflicting foreign values are attached (prereg §6.4);
+    # schedule/drugs/cat decoys from agent proposals, kept only if check_decoy accepts them on the attached atom
+    props = load(root)
+    return [finalize(apply(enforce_decoy_rule(a), props)) for a in by_id.values()], rejects, n
 
 
 def _same_value_record(f: dict, r: dict) -> bool:
