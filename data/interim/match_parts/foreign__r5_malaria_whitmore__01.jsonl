@@ -1,0 +1,194 @@
+{"atom_id": "A-3377_2023-006", "record_id": "F-malaria_whitmore-081", "decision": "match", "note": "cùng ngưỡng Glasgow < 11 xác định hôn mê ở người lớn (WHO)"}
+{"atom_id": "A-3377_2023-006", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác thang và quần thể: bản ghi=Blantyre < 3 trẻ em (WHO); mẩu=Glasgow < 11 người lớn (hôn mê)"}
+{"atom_id": "A-3377_2023-007", "record_id": "F-malaria_whitmore-082", "decision": "match", "note": "cùng ngưỡng Blantyre < 3 xác định hôn mê ở trẻ em (WHO)"}
+{"atom_id": "A-3377_2023-007", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác thang và quần thể: bản ghi=Glasgow < 11 người lớn (WHO); mẩu=Blantyre < 3 trẻ em (hôn mê)"}
+{"atom_id": "A-3377_2023-009", "record_id": "F-malaria_whitmore-101", "decision": "match", "note": "cùng ngưỡng SpO2 < 92% cho suy hô hấp/phù phổi; WHO kèm nhịp thở > 30/phút"}
+{"atom_id": "A-3377_2023-009", "record_id": "F-malaria_whitmore-077", "decision": "no", "note": "khác slot: bản ghi=KST ≥ 5% (CDC); mẩu=SpO2 < 92%"}
+{"atom_id": "A-3377_2023-009", "record_id": "F-malaria_whitmore-078", "decision": "no", "note": "khác slot: bản ghi=KST > 10% người lớn (UK); mẩu=SpO2 < 92%"}
+{"atom_id": "A-3377_2023-009", "record_id": "F-malaria_whitmore-080", "decision": "no", "note": "khác slot: bản ghi=KST > 2% trẻ em (UK); mẩu=SpO2 < 92%"}
+{"atom_id": "A-3377_2023-009", "record_id": "F-malaria_whitmore-075", "decision": "no", "note": "khác slot: bản ghi=KST > 10% (WHO 2026); mẩu=SpO2 < 92%"}
+{"atom_id": "A-3377_2023-009", "record_id": "F-malaria_whitmore-076", "decision": "no", "note": "khác slot: bản ghi=KST > 2% vùng lan truyền thấp (WHO 2010); mẩu=SpO2 < 92%"}
+{"atom_id": "A-3377_2023-010", "record_id": "F-malaria_whitmore-057", "decision": "no", "note": "khác slot: bản ghi=quinin TM truyền 4 giờ (UK); mẩu=thời gian đổ đầy mao mạch ≥ 3 giây"}
+{"atom_id": "A-3377_2023-010", "record_id": "F-malaria_whitmore-054", "decision": "no", "note": "khác slot: bản ghi=quinin TM truyền 4 giờ (WHO); mẩu=thời gian đổ đầy mao mạch ≥ 3 giây"}
+{"atom_id": "A-3377_2023-010", "record_id": "F-malaria_whitmore-042", "decision": "no", "note": "khác slot: bản ghi=artesunat TM tối đa 5 ngày (UK); mẩu=thời gian đổ đầy mao mạch ≥ 3 giây"}
+{"atom_id": "A-3377_2023-010", "record_id": "F-malaria_whitmore-041", "decision": "no", "note": "khác slot: bản ghi=artesunat TM tối đa 7 ngày (CDC); mẩu=thời gian đổ đầy mao mạch ≥ 3 giây"}
+{"atom_id": "A-3377_2023-010", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác bệnh: bản ghi=Whitmore: tấn công TM ≥ 2 tuần; mẩu=thời gian đổ đầy mao mạch ≥ 3 giây"}
+{"atom_id": "A-3377_2023-010", "record_id": "F-malaria_whitmore-043", "decision": "no", "note": "khác slot: bản ghi=thuốc tiêm tối thiểu 24 giờ (WHO); mẩu=thời gian đổ đầy mao mạch ≥ 3 giây"}
+{"atom_id": "A-3377_2023-011", "record_id": "F-malaria_whitmore-095", "decision": "match", "note": "cùng ngưỡng HATT < 70 mmHg định nghĩa sốc mất bù ở trẻ em (WHO)"}
+{"atom_id": "A-3377_2023-011", "record_id": "F-malaria_whitmore-094", "decision": "no", "note": "khác quần thể: bản ghi=HATT < 80 mmHg người lớn (WHO); mẩu=HATT sốc mất bù trẻ em"}
+{"atom_id": "A-3377_2023-012", "record_id": "F-malaria_whitmore-094", "decision": "match", "note": "cùng ngưỡng HATT < 80 mmHg định nghĩa sốc mất bù ở người lớn (WHO)"}
+{"atom_id": "A-3377_2023-012", "record_id": "F-malaria_whitmore-095", "decision": "no", "note": "khác quần thể: bản ghi=HATT < 70 mmHg trẻ em (WHO); mẩu=HATT sốc mất bù người lớn"}
+{"atom_id": "A-3377_2023-013", "record_id": "F-malaria_whitmore-089", "decision": "match", "note": "cùng ngưỡng Hb định nghĩa thiếu máu nặng ở trẻ em (UK < 8 g/dL); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-013", "record_id": "F-malaria_whitmore-087", "decision": "match", "note": "cùng ngưỡng Hb định nghĩa thiếu máu nặng ở trẻ < 12 tuổi (WHO ≤ 5 g/dL)"}
+{"atom_id": "A-3377_2023-013", "record_id": "F-malaria_whitmore-088", "decision": "no", "note": "khác quần thể: bản ghi=Hb ≤ 80 g/L người lớn (UK); mẩu=Hb ≤ 5 g/dL trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-013", "record_id": "F-malaria_whitmore-086", "decision": "no", "note": "khác quần thể: bản ghi=Hb < 7 g/dL người lớn (WHO); mẩu=Hb ≤ 5 g/dL trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-014", "record_id": "F-malaria_whitmore-080", "decision": "no", "note": "khác slot: bản ghi=KST > 2% trẻ em (UK); mẩu=hematocrit ≤ 15% trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-014", "record_id": "F-malaria_whitmore-077", "decision": "no", "note": "khác slot: bản ghi=KST ≥ 5% (CDC); mẩu=hematocrit ≤ 15% trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-014", "record_id": "F-malaria_whitmore-078", "decision": "no", "note": "khác slot: bản ghi=KST > 10% người lớn (UK); mẩu=hematocrit ≤ 15% trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-014", "record_id": "F-malaria_whitmore-075", "decision": "no", "note": "khác slot: bản ghi=KST > 10% (WHO 2026); mẩu=hematocrit ≤ 15% trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-014", "record_id": "F-malaria_whitmore-076", "decision": "no", "note": "khác slot: bản ghi=KST > 2% vùng lan truyền thấp (WHO 2010); mẩu=hematocrit ≤ 15% trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-014", "record_id": "F-malaria_whitmore-079", "decision": "no", "note": "khác slot: bản ghi=KST > 2% chỉ định thuốc tiêm (UK); mẩu=hematocrit ≤ 15% trẻ < 12 tuổi"}
+{"atom_id": "A-3377_2023-015", "record_id": "F-malaria_whitmore-088", "decision": "match", "note": "cùng ngưỡng Hb định nghĩa thiếu máu nặng ở người lớn (UK ≤ 80 g/L = 8 g/dL); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-015", "record_id": "F-malaria_whitmore-086", "decision": "match", "note": "cùng ngưỡng Hb định nghĩa thiếu máu nặng ở người lớn (WHO < 7 g/dL)"}
+{"atom_id": "A-3377_2023-015", "record_id": "F-malaria_whitmore-089", "decision": "no", "note": "khác quần thể: bản ghi=Hb < 8 g/dL trẻ em (UK); mẩu=Hb < 7 g/dL người lớn"}
+{"atom_id": "A-3377_2023-015", "record_id": "F-malaria_whitmore-087", "decision": "no", "note": "khác quần thể: bản ghi=Hb ≤ 5 g/dL trẻ < 12 tuổi (WHO); mẩu=Hb < 7 g/dL người lớn"}
+{"atom_id": "A-3377_2023-016", "record_id": "F-malaria_whitmore-078", "decision": "no", "note": "khác slot: bản ghi=KST > 10% người lớn (UK); mẩu=hematocrit < 20% người lớn"}
+{"atom_id": "A-3377_2023-016", "record_id": "F-malaria_whitmore-077", "decision": "no", "note": "khác slot: bản ghi=KST ≥ 5% (CDC); mẩu=hematocrit < 20% người lớn"}
+{"atom_id": "A-3377_2023-016", "record_id": "F-malaria_whitmore-080", "decision": "no", "note": "khác slot: bản ghi=KST > 2% trẻ em (UK); mẩu=hematocrit < 20% người lớn"}
+{"atom_id": "A-3377_2023-016", "record_id": "F-malaria_whitmore-075", "decision": "no", "note": "khác slot: bản ghi=KST > 10% (WHO 2026); mẩu=hematocrit < 20% người lớn"}
+{"atom_id": "A-3377_2023-016", "record_id": "F-malaria_whitmore-076", "decision": "no", "note": "khác slot: bản ghi=KST > 2% vùng lan truyền thấp (WHO 2010); mẩu=hematocrit < 20% người lớn"}
+{"atom_id": "A-3377_2023-016", "record_id": "F-malaria_whitmore-079", "decision": "no", "note": "khác slot: bản ghi=KST > 2% chỉ định thuốc tiêm (UK); mẩu=hematocrit < 20% người lớn"}
+{"atom_id": "A-3377_2023-018", "record_id": "F-malaria_whitmore-091", "decision": "no", "note": "khác chất phân tích: bản ghi=urê > 20 mmol/L (WHO); mẩu=bilirubin > 50 µmol/L"}
+{"atom_id": "A-3377_2023-018", "record_id": "F-malaria_whitmore-085", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L người lớn (UK); mẩu=bilirubin > 50 µmol/L"}
+{"atom_id": "A-3377_2023-018", "record_id": "F-malaria_whitmore-100", "decision": "match", "note": "cùng ngưỡng bilirubin > 50 µmol/L (3 mg/dL); WHO kèm KST > 100 000/µl; bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-018", "record_id": "F-malaria_whitmore-098", "decision": "no", "note": "khác chất phân tích: bản ghi=lactat ≥ 5 mmol/L (WHO); mẩu=bilirubin > 50 µmol/L"}
+{"atom_id": "A-3377_2023-018", "record_id": "F-malaria_whitmore-092", "decision": "no", "note": "khác chất phân tích: bản ghi=creatinin > 265 µmol/L người lớn (UK); mẩu=bilirubin > 50 µmol/L"}
+{"atom_id": "A-3377_2023-018", "record_id": "F-malaria_whitmore-084", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L (WHO); mẩu=bilirubin > 50 µmol/L"}
+{"atom_id": "A-3377_2023-018", "record_id": "F-malaria_whitmore-097", "decision": "no", "note": "khác chất phân tích: bản ghi=bicarbonat < 15 mmol/L (WHO); mẩu=bilirubin > 50 µmol/L"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-092", "decision": "match", "note": "cùng ngưỡng creatinin > 265 µmol/L ở người lớn (UK); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-090", "decision": "match", "note": "cùng ngưỡng creatinin > 265 µmol/L (3 mg/dL) (WHO)"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-091", "decision": "no", "note": "khác chất phân tích: bản ghi=urê > 20 mmol/L (WHO); mẩu=creatinin > 265 µmol/L người lớn"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-088", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb ≤ 80 g/L người lớn (UK); mẩu=creatinin > 265 µmol/L người lớn"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-085", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L người lớn (UK); mẩu=creatinin > 265 µmol/L người lớn"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-100", "decision": "no", "note": "khác chất phân tích: bản ghi=bilirubin > 50 µmol/L (WHO); mẩu=creatinin > 265 µmol/L người lớn"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-086", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb < 7 g/dL người lớn (WHO); mẩu=creatinin > 265 µmol/L người lớn"}
+{"atom_id": "A-3377_2023-021", "record_id": "F-malaria_whitmore-089", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb < 8 g/dL trẻ em (UK); mẩu=creatinin > 265 µmol/L người lớn"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-090", "decision": "match", "note": "cùng ngưỡng creatinin > 265 µmol/L; bản ghi WHO không giới hạn tuổi, mẩu cho trẻ em"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-092", "decision": "no", "note": "khác quần thể: bản ghi=creatinin > 265 µmol/L người lớn (UK); mẩu=creatinin > 265 µmol/L trẻ em"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-091", "decision": "no", "note": "khác chất phân tích: bản ghi=urê > 20 mmol/L (WHO); mẩu=creatinin > 265 µmol/L trẻ em"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-089", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb < 8 g/dL trẻ em (UK); mẩu=creatinin > 265 µmol/L trẻ em"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-100", "decision": "no", "note": "khác chất phân tích: bản ghi=bilirubin > 50 µmol/L (WHO); mẩu=creatinin > 265 µmol/L trẻ em"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-088", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb ≤ 80 g/L người lớn (UK); mẩu=creatinin > 265 µmol/L trẻ em"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-087", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb ≤ 5 g/dL trẻ < 12 tuổi (WHO); mẩu=creatinin > 265 µmol/L trẻ em"}
+{"atom_id": "A-3377_2023-022", "record_id": "F-malaria_whitmore-085", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L người lớn (UK); mẩu=creatinin > 265 µmol/L trẻ em"}
+{"atom_id": "A-3377_2023-023", "record_id": "F-malaria_whitmore-091", "decision": "match", "note": "cùng ngưỡng urê máu > 20 mmol/L (WHO)"}
+{"atom_id": "A-3377_2023-023", "record_id": "F-malaria_whitmore-092", "decision": "no", "note": "khác chất phân tích: bản ghi=creatinin > 265 µmol/L người lớn (UK); mẩu=urê > 20 mmol/L"}
+{"atom_id": "A-3377_2023-023", "record_id": "F-malaria_whitmore-090", "decision": "no", "note": "khác chất phân tích: bản ghi=creatinin > 265 µmol/L (WHO); mẩu=urê > 20 mmol/L"}
+{"atom_id": "A-3377_2023-023", "record_id": "F-malaria_whitmore-085", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L người lớn (UK); mẩu=urê > 20 mmol/L"}
+{"atom_id": "A-3377_2023-023", "record_id": "F-malaria_whitmore-084", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L (WHO); mẩu=urê > 20 mmol/L"}
+{"atom_id": "A-3377_2023-023", "record_id": "F-malaria_whitmore-100", "decision": "no", "note": "khác chất phân tích: bản ghi=bilirubin > 50 µmol/L (WHO); mẩu=urê > 20 mmol/L"}
+{"atom_id": "A-3377_2023-024", "record_id": "F-malaria_whitmore-097", "decision": "match", "note": "cùng ngưỡng bicarbonat huyết tương < 15 mmol/L (WHO)"}
+{"atom_id": "A-3377_2023-024", "record_id": "F-malaria_whitmore-098", "decision": "no", "note": "khác chất phân tích: bản ghi=lactat ≥ 5 mmol/L (WHO); mẩu=bicarbonat < 15 mmol/L"}
+{"atom_id": "A-3377_2023-024", "record_id": "F-malaria_whitmore-084", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L (WHO); mẩu=bicarbonat < 15 mmol/L"}
+{"atom_id": "A-3377_2023-024", "record_id": "F-malaria_whitmore-085", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L người lớn (UK); mẩu=bicarbonat < 15 mmol/L"}
+{"atom_id": "A-3377_2023-024", "record_id": "F-malaria_whitmore-091", "decision": "no", "note": "khác chất phân tích: bản ghi=urê > 20 mmol/L (WHO); mẩu=bicarbonat < 15 mmol/L"}
+{"atom_id": "A-3377_2023-024", "record_id": "F-malaria_whitmore-100", "decision": "no", "note": "khác chất phân tích: bản ghi=bilirubin > 50 µmol/L (WHO); mẩu=bicarbonat < 15 mmol/L"}
+{"atom_id": "A-3377_2023-025", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác chất phân tích: bản ghi=Glasgow < 11 người lớn (WHO); mẩu=pH < 7,35"}
+{"atom_id": "A-3377_2023-026", "record_id": "F-malaria_whitmore-098", "decision": "match", "note": "cùng ngưỡng lactat tĩnh mạch ≥ 5 mmol/L (WHO)"}
+{"atom_id": "A-3377_2023-026", "record_id": "F-malaria_whitmore-097", "decision": "no", "note": "khác chất phân tích: bản ghi=bicarbonat < 15 mmol/L (WHO); mẩu=lactat ≥ 5 mmol/L"}
+{"atom_id": "A-3377_2023-026", "record_id": "F-malaria_whitmore-084", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L (WHO); mẩu=lactat ≥ 5 mmol/L"}
+{"atom_id": "A-3377_2023-026", "record_id": "F-malaria_whitmore-085", "decision": "no", "note": "khác chất phân tích: bản ghi=glucose < 2,2 mmol/L người lớn (UK); mẩu=lactat ≥ 5 mmol/L"}
+{"atom_id": "A-3377_2023-026", "record_id": "F-malaria_whitmore-091", "decision": "no", "note": "khác chất phân tích: bản ghi=urê > 20 mmol/L (WHO); mẩu=lactat ≥ 5 mmol/L"}
+{"atom_id": "A-3377_2023-026", "record_id": "F-malaria_whitmore-100", "decision": "no", "note": "khác chất phân tích: bản ghi=bilirubin > 50 µmol/L (WHO); mẩu=lactat ≥ 5 mmol/L"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-084", "decision": "match", "note": "cùng ngưỡng đường huyết < 2,2 mmol/L (< 40 mg/dL) (WHO)"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-085", "decision": "partial", "note": "cùng ngưỡng glucose < 2,2 mmol/L; UK chỉ nêu người lớn, mẩu không phân tuổi"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-088", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb ≤ 80 g/L người lớn (UK); mẩu=glucose < 2,2 mmol/L"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-091", "decision": "no", "note": "khác chất phân tích: bản ghi=urê > 20 mmol/L (WHO); mẩu=glucose < 2,2 mmol/L"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-100", "decision": "no", "note": "khác chất phân tích: bản ghi=bilirubin > 50 µmol/L (WHO); mẩu=glucose < 2,2 mmol/L"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-092", "decision": "no", "note": "khác chất phân tích: bản ghi=creatinin > 265 µmol/L người lớn (UK); mẩu=glucose < 2,2 mmol/L"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-097", "decision": "no", "note": "khác chất phân tích: bản ghi=bicarbonat < 15 mmol/L (WHO); mẩu=glucose < 2,2 mmol/L"}
+{"atom_id": "A-3377_2023-027", "record_id": "F-malaria_whitmore-089", "decision": "no", "note": "khác chất phân tích: bản ghi=Hb < 8 g/dL trẻ em (UK); mẩu=glucose < 2,2 mmol/L"}
+{"atom_id": "A-3377_2023-028", "record_id": "F-malaria_whitmore-077", "decision": "match", "note": "cùng ngưỡng mật độ KST xác định sốt rét ác tính (CDC ≥ 5%); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-028", "record_id": "F-malaria_whitmore-075", "decision": "match", "note": "cùng ngưỡng mật độ KST xác định sốt rét ác tính (WHO 2026 > 10% hồng cầu nhiễm)"}
+{"atom_id": "A-3377_2023-028", "record_id": "F-malaria_whitmore-078", "decision": "partial", "note": "cùng ngưỡng KST (UK > 10%); UK chỉ nêu người lớn, mẩu không phân tuổi"}
+{"atom_id": "A-3377_2023-028", "record_id": "F-malaria_whitmore-080", "decision": "partial", "note": "cùng ngưỡng KST (UK > 2%); UK chỉ nêu trẻ em, mẩu không phân tuổi"}
+{"atom_id": "A-3377_2023-028", "record_id": "F-malaria_whitmore-076", "decision": "partial", "note": "cùng ngưỡng KST; WHO 2010 phân vùng (> 2% thấp, > 5% cao), bản ghi chỉ vùng lan truyền thấp"}
+{"atom_id": "A-3377_2023-028", "record_id": "F-malaria_whitmore-079", "decision": "no", "note": "khác câu hỏi: bản ghi=KST chỉ định thuốc tiêm; mẩu=KST xác định sốt rét ác tính"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "match", "note": "cùng ACT đầu tay Pf chưa biến chứng (WHO: 6 ACT ngang hàng gồm artesunat–pyronaridin)"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-malaria_whitmore-001", "decision": "match", "note": "cùng ACT đầu tay Pf chưa biến chứng (WHO: 6 ACT ngang hàng gồm artesunat–pyronaridin)"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-pilot-malaria_ocr-02-1", "decision": "match", "note": "cùng ACT ưu tiên số 1 Pf chưa biến chứng (CDC: artemether–lumefantrin)"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-malaria_whitmore-002", "decision": "match", "note": "cùng ACT ưu tiên số 1 Pf chưa biến chứng (CDC: artemether–lumefantrin); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác loài: bản ghi=CQ/HCQ cắt cơn Pv/Po (CDC); mẩu=ACT đầu tay Pf chưa biến chứng"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai trên 3 tháng (CDC); mẩu=ACT đầu tay Pf chưa biến chứng"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai 3 tháng đầu (WHO 2026); mẩu=ACT đầu tay Pf chưa biến chứng"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-pilot-malaria_ocr-01-2", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai mọi tam cá nguyệt (CDC); mẩu=ACT đầu tay Pf chưa biến chứng"}
+{"atom_id": "A-3377_2023-034", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "no", "note": "khác thai kỳ: bản ghi=quinin+clindamycin thai 3 tháng đầu (WHO 2015); mẩu=ACT đầu tay Pf chưa biến chứng"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-malaria_whitmore-001", "decision": "partial", "note": "cùng ACT đầu tay cho Pf (WHO); mẩu là nhiễm phối hợp Pf+Pv/Po, bản ghi chỉ Pf"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "partial", "note": "cùng ACT đầu tay cho Pf (WHO); mẩu là nhiễm phối hợp Pf+Pv/Po, bản ghi chỉ Pf"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác loài: bản ghi=CQ/HCQ cắt cơn Pv/Po đơn thuần (CDC); mẩu=nhiễm phối hợp có Pf"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-malaria_whitmore-002", "decision": "partial", "note": "cùng ACT ưu tiên số 1 cho Pf (CDC); mẩu là nhiễm phối hợp Pf+Pv/Po, bản ghi chỉ Pf; bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai trên 3 tháng (CDC); mẩu=thuốc cắt cơn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-malaria_whitmore-009", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai 3 tháng đầu (CDC); mẩu=thuốc cắt cơn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai 3 tháng đầu (WHO 2026); mẩu=thuốc cắt cơn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-pilot-malaria_ocr-01-2", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai mọi tam cá nguyệt (CDC); mẩu=thuốc cắt cơn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "no", "note": "khác thai kỳ: bản ghi=quinin+clindamycin thai 3 tháng đầu (WHO 2015); mẩu=thuốc cắt cơn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-036", "record_id": "F-malaria_whitmore-003", "decision": "partial", "note": "cùng ACT đầu tay cho Pf (UK: AL); mẩu là nhiễm phối hợp Pf+Pv/Po, bản ghi chỉ Pf; bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác slot: bản ghi=CQ/HCQ cắt cơn Pv/Po (CDC); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-malaria_whitmore-003", "decision": "no", "note": "khác slot: bản ghi=AL đầu tay Pf (UK); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-malaria_whitmore-001", "decision": "no", "note": "khác slot: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-malaria_whitmore-002", "decision": "no", "note": "khác slot: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "no", "note": "khác slot: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-pilot-malaria_ocr-02-1", "decision": "no", "note": "khác slot: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai trên 3 tháng (CDC); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-038", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai 3 tháng đầu (WHO 2026); mẩu=thuốc tiệt căn Pf+Pv/Po"}
+{"atom_id": "A-3377_2023-039", "record_id": "F-pilot-malaria_ocr-05-3", "decision": "partial", "note": "cùng thời gian primaquin; bản ghi Pv/Po, G6PD bình thường; mẩu Pf+Pv/Po, gộp 7/14 ngày theo G6PD"}
+{"atom_id": "A-3377_2023-039", "record_id": "F-pilot-malaria_ocr-05-2", "decision": "partial", "note": "cùng thời gian primaquin; bản ghi Pv/Po, G6PD bình thường; mẩu Pf+Pv/Po, gộp 7/14 ngày theo G6PD"}
+{"atom_id": "A-3377_2023-039", "record_id": "F-pilot-malaria_ocr-05-1", "decision": "partial", "note": "cùng thời gian primaquin; bản ghi Pv/Po, G6PD bình thường; mẩu Pf+Pv/Po, gộp 7/14 ngày theo G6PD"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-malaria_whitmore-060", "decision": "match", "note": "cùng thuốc cắt cơn Pv/Po (CDC vùng nhạy CQ: CQ/HCQ); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-malaria_whitmore-001", "decision": "no", "note": "khác loài: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "no", "note": "khác loài: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-malaria_whitmore-002", "decision": "no", "note": "khác loài: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-pilot-malaria_ocr-02-1", "decision": "no", "note": "khác loài: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác loài: bản ghi=AL thai trên 3 tháng (CDC); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác loài: bản ghi=AL thai 3 tháng đầu (WHO 2026); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-pilot-malaria_ocr-01-2", "decision": "no", "note": "khác loài: bản ghi=AL thai mọi tam cá nguyệt (CDC); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-040", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "no", "note": "khác loài: bản ghi=quinin+clindamycin thai 3 tháng đầu (WHO 2015); mẩu=thuốc cắt cơn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác slot: bản ghi=CQ/HCQ cắt cơn Pv/Po (CDC); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-malaria_whitmore-001", "decision": "no", "note": "khác slot: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-malaria_whitmore-003", "decision": "no", "note": "khác slot: bản ghi=AL đầu tay Pf (UK); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-malaria_whitmore-002", "decision": "no", "note": "khác slot: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "no", "note": "khác slot: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-pilot-malaria_ocr-02-1", "decision": "no", "note": "khác slot: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác slot: bản ghi=AL thai trên 3 tháng (CDC); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-043", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác slot: bản ghi=AL thai 3 tháng đầu (WHO 2026); mẩu=thuốc tiệt căn Pv/Po"}
+{"atom_id": "A-3377_2023-044", "record_id": "F-pilot-malaria_ocr-05-3", "decision": "partial", "note": "cùng thời gian primaquin tiệt căn; bản ghi: G6PD bình thường, người lớn; mẩu gộp 7/14 ngày theo G6PD (Bảng 4)"}
+{"atom_id": "A-3377_2023-044", "record_id": "F-pilot-malaria_ocr-05-2", "decision": "partial", "note": "cùng thời gian primaquin tiệt căn; bản ghi: G6PD bình thường, người lớn; mẩu gộp 7/14 ngày theo G6PD (Bảng 4)"}
+{"atom_id": "A-3377_2023-044", "record_id": "F-pilot-malaria_ocr-05-1", "decision": "partial", "note": "cùng thời gian primaquin tiệt căn; bản ghi: G6PD bình thường, người lớn; mẩu gộp 7/14 ngày theo G6PD (Bảng 4)"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "no", "note": "khác loài: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác loài: bản ghi=CQ/HCQ cắt cơn Pv/Po (CDC); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-malaria_whitmore-001", "decision": "no", "note": "khác loài: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-pilot-malaria_ocr-02-1", "decision": "no", "note": "khác loài: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-malaria_whitmore-002", "decision": "no", "note": "khác loài: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác loài: bản ghi=AL thai trên 3 tháng (CDC); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác loài: bản ghi=AL thai 3 tháng đầu (WHO 2026); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-pilot-malaria_ocr-01-2", "decision": "no", "note": "khác loài: bản ghi=AL thai mọi tam cá nguyệt (CDC); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-045", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "no", "note": "khác loài: bản ghi=quinin+clindamycin thai 3 tháng đầu (WHO 2015); mẩu=thuốc cắt cơn P. malariae/knowlesi"}
+{"atom_id": "A-3377_2023-048", "record_id": "F-malaria_whitmore-032", "decision": "match", "note": "cùng ngưỡng tuổi tối thiểu dùng primaquin (WHO 2010: < 4 tuổi, bản cũ đã bị thay)"}
+{"atom_id": "A-3377_2023-048", "record_id": "F-malaria_whitmore-031", "decision": "match", "note": "cùng ngưỡng tuổi tối thiểu dùng primaquin (WHO 2015: < 6 tháng)"}
+{"atom_id": "A-3377_2023-048", "record_id": "F-malaria_whitmore-030", "decision": "match", "note": "cùng ngưỡng tuổi tối thiểu dùng primaquin (WHO 2026: < 1 tháng)"}
+{"atom_id": "A-3377_2023-051", "record_id": "F-malaria_whitmore-031", "decision": "no", "note": "khác quần thể: bản ghi=tuổi của chính trẻ (WHO 2015), không mã hóa mẹ cho con bú; mẩu=tuổi trẻ bú mẹ"}
+{"atom_id": "A-3377_2023-051", "record_id": "F-malaria_whitmore-030", "decision": "match", "note": "cùng ngưỡng tuổi: locator WHO 2026 nêu cả phụ nữ cho trẻ < 1 tháng bú (mẩu: con < 6 tháng)"}
+{"atom_id": "A-3377_2023-051", "record_id": "F-malaria_whitmore-032", "decision": "no", "note": "khác quần thể: bản ghi=tuổi của chính trẻ (WHO 2010, < 4 tuổi); mẩu=tuổi trẻ bú mẹ của người mẹ"}
+{"atom_id": "A-3377_2023-058", "record_id": "F-malaria_whitmore-002", "decision": "no", "note": "khác bước điều trị: bản ghi=AL ưu tiên số 1 Pf (CDC); mẩu=thuốc thay thế khi không có Pyramax"}
+{"atom_id": "A-3377_2023-058", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai trên 3 tháng (CDC); mẩu=thuốc thay thế khi không có Pyramax"}
+{"atom_id": "A-3377_2023-058", "record_id": "F-malaria_whitmore-009", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai 3 tháng đầu (CDC); mẩu=thuốc thay thế khi không có Pyramax"}
+{"atom_id": "A-3377_2023-058", "record_id": "F-malaria_whitmore-001", "decision": "no", "note": "khác bước điều trị: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc thay thế khi không có Pyramax"}
+{"atom_id": "A-3377_2023-058", "record_id": "F-malaria_whitmore-003", "decision": "no", "note": "khác bước điều trị: bản ghi=AL đầu tay Pf (UK); mẩu=thuốc thay thế khi không có Pyramax"}
+{"atom_id": "A-3377_2023-058", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "no", "note": "khác bước điều trị: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc thay thế khi không có Pyramax"}
+{"atom_id": "A-3377_2023-058", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác loài: bản ghi=CQ/HCQ cắt cơn Pv/Po (CDC); mẩu=thuốc thay thế khi không có Pyramax"}
+{"atom_id": "A-3377_2023-060", "record_id": "F-malaria_whitmore-057", "decision": "no", "note": "khác slot: bản ghi=quinin TM truyền 4 giờ (UK); mẩu=mốc 3 ngày triệu chứng nguy hiểm"}
+{"atom_id": "A-3377_2023-060", "record_id": "F-malaria_whitmore-054", "decision": "no", "note": "khác slot: bản ghi=quinin TM truyền 4 giờ (WHO); mẩu=mốc 3 ngày triệu chứng nguy hiểm"}
+{"atom_id": "A-3377_2023-060", "record_id": "F-malaria_whitmore-043", "decision": "no", "note": "khác slot: bản ghi=thuốc tiêm tối thiểu 24 giờ (WHO); mẩu=mốc 3 ngày triệu chứng nguy hiểm"}
+{"atom_id": "A-3377_2023-060", "record_id": "F-malaria_whitmore-006", "decision": "no", "note": "khác slot: bản ghi=AL 3 ngày (UK); mẩu=mốc 3 ngày triệu chứng nguy hiểm"}
+{"atom_id": "A-3377_2023-060", "record_id": "F-malaria_whitmore-005", "decision": "no", "note": "khác slot: bản ghi=AL 5 ngày (CDC); mẩu=mốc 3 ngày triệu chứng nguy hiểm"}
+{"atom_id": "A-3377_2023-062", "record_id": "F-malaria_whitmore-006", "decision": "no", "note": "khác slot: bản ghi=AL 3 ngày (UK); mẩu=mốc 28 ngày tái phát"}
+{"atom_id": "A-3377_2023-062", "record_id": "F-malaria_whitmore-005", "decision": "no", "note": "khác slot: bản ghi=AL 5 ngày (CDC); mẩu=mốc 28 ngày tái phát"}
+{"atom_id": "A-3377_2023-064", "record_id": "F-malaria_whitmore-001", "decision": "no", "note": "khác bước điều trị: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc tái phát Pv/Po sau CQ"}
+{"atom_id": "A-3377_2023-064", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "no", "note": "khác bước điều trị: bản ghi=6 ACT đầu tay Pf (WHO); mẩu=thuốc tái phát Pv/Po sau CQ"}
+{"atom_id": "A-3377_2023-064", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác bước điều trị: bản ghi=CQ/HCQ cắt cơn Pv/Po (CDC); mẩu=thuốc tái phát Pv/Po sau CQ"}
+{"atom_id": "A-3377_2023-064", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai 3 tháng đầu (WHO 2026); mẩu=thuốc tái phát Pv/Po sau CQ"}
+{"atom_id": "A-3377_2023-064", "record_id": "F-pilot-malaria_ocr-01-2", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai mọi tam cá nguyệt (CDC); mẩu=thuốc tái phát Pv/Po sau CQ"}
+{"atom_id": "A-3377_2023-064", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "no", "note": "khác thai kỳ: bản ghi=quinin+clindamycin thai 3 tháng đầu (WHO 2015); mẩu=thuốc tái phát Pv/Po sau CQ"}
+{"atom_id": "A-3377_2023-065", "record_id": "F-malaria_whitmore-006", "decision": "no", "note": "khác slot: bản ghi=AL 3 ngày (UK); mẩu=mốc 28 ngày tái nhiễm"}
+{"atom_id": "A-3377_2023-065", "record_id": "F-malaria_whitmore-005", "decision": "no", "note": "khác slot: bản ghi=AL 5 ngày (CDC); mẩu=mốc 28 ngày tái nhiễm"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-malaria_whitmore-010", "decision": "match", "note": "cùng thuốc đầu tay Pf chưa biến chứng thai 3 tháng đầu (UK: quinin+clindamycin); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "match", "note": "cùng thuốc đầu tay Pf thai 3 tháng đầu (WHO 2015: quinin+clindamycin 7 ngày)"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-malaria_whitmore-008", "decision": "match", "note": "cùng thuốc đầu tay Pf thai 3 tháng đầu (WHO 2015: quinin+clindamycin 7 ngày)"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-malaria_whitmore-009", "decision": "match", "note": "cùng thuốc đầu tay Pf thai 3 tháng đầu (CDC: AL); bản ghi tự mang cờ partial"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-pilot-malaria_ocr-01-2", "decision": "match", "note": "cùng thuốc đầu tay Pf thai 3 tháng đầu (CDC: AL, mọi tam cá nguyệt)"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "match", "note": "cùng thuốc đầu tay Pf thai 3 tháng đầu (WHO 2026: AL)"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-malaria_whitmore-011", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai trên 3 tháng (CDC); mẩu=thuốc Pf thai 3 tháng đầu"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-malaria_whitmore-007", "decision": "match", "note": "cùng thuốc đầu tay Pf thai 3 tháng đầu (WHO 2026: AL)"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-malaria_whitmore-012", "decision": "no", "note": "khác thai kỳ: bản ghi=AL thai 3 tháng giữa/cuối (UK); mẩu=thuốc Pf thai 3 tháng đầu"}
+{"atom_id": "A-3377_2023-069", "record_id": "F-malaria_whitmore-063", "decision": "partial", "note": "cùng thời gian quinin sulfat (7 ngày); CDC cho Pf chưa biến chứng nói chung, mẩu: thai 3 tháng đầu"}
+{"atom_id": "A-3377_2023-069", "record_id": "F-malaria_whitmore-065", "decision": "partial", "note": "cùng thời gian quinin sulfat (UK 5–7 ngày); UK cho người lớn nói chung, mẩu: thai 3 tháng đầu"}
