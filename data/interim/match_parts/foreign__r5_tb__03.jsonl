@@ -1,0 +1,195 @@
+{"atom_id": "A-162_2024-p037-087", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=TST/IGRA chẩn đoán lao hoạt động; mẩu=phạm vi áp dụng phác đồ C (lao phổi nặng)"}
+{"atom_id": "A-162_2024-p037-087", "record_id": "F-tb-367", "decision": "no", "note": "khác câu hỏi: bản ghi=NAAT vừa phát hiện lao + kháng R/H (WHO); mẩu=Áp dụng phác đồ ngắn hạn C"}
+{"atom_id": "A-162_2024-p037-088", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=TST/IGRA chẩn đoán lao hoạt động; mẩu=phạm vi áp dụng phác đồ C (lao ngoài phổi nặng)"}
+{"atom_id": "A-162_2024-p037-088", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=NAAT thấp là XN ban đầu lao ngoài phổi (WHO); mẩu=Áp dụng phác đồ ngắn hạn C"}
+{"atom_id": "A-162_2024-p037-089", "record_id": "F-tb-377", "decision": "no", "note": "khác đích XN: bản ghi=NAAT phát hiện kháng PZA; mẩu=loại trừ kháng FQ"}
+{"atom_id": "A-162_2024-p037-089", "record_id": "F-tb-376", "decision": "no", "note": "khác đích XN: bản ghi=kháng thuốc tiêm hàng 2 bằng LPA hàng 2; mẩu=loại trừ kháng FQ"}
+{"atom_id": "A-162_2024-p037-089", "record_id": "F-tb-375", "decision": "match", "note": "cùng XN loại trừ kháng FQ bằng LPA hàng 2 ở lao đa kháng (WHO 2025, GenoType MTBDRsl)"}
+{"atom_id": "A-162_2024-p037-089", "record_id": "F-tb-374", "decision": "no", "note": "khác đích XN: bản ghi=LPA hàng 1 phát hiện kháng R và H; mẩu=loại trừ kháng FQ"}
+{"atom_id": "A-162_2024-p037-089", "record_id": "F-tb-371", "decision": "match", "note": "cùng XN phát hiện kháng FQ bằng Xpert XDR (WHO nêu chung lao phổi xác nhận vi khuẩn)"}
+{"atom_id": "A-162_2024-p037-091", "record_id": "F-tb-248", "decision": "no", "note": "khác phác đồ: bản ghi=phác đồ 4 tháng lao nhạy thuốc; mẩu=phác đồ ngắn hạn C1a lao đa kháng"}
+{"atom_id": "A-162_2024-p037-092", "record_id": "F-tb-249", "decision": "no", "note": "khác phác đồ: bản ghi=phác đồ 4 tháng lao nhạy thuốc; mẩu=phác đồ ngắn hạn C1a lao đa kháng"}
+{"atom_id": "A-162_2024-p037-093", "record_id": "F-tb-248", "decision": "no", "note": "khác phác đồ: bản ghi=phác đồ 4 tháng lao nhạy thuốc; mẩu=phác đồ ngắn hạn C2a lao đa kháng"}
+{"atom_id": "A-162_2024-p037-094", "record_id": "F-tb-249", "decision": "no", "note": "khác phác đồ: bản ghi=phác đồ 4 tháng lao nhạy thuốc; mẩu=phác đồ ngắn hạn C2a lao đa kháng"}
+{"atom_id": "A-162_2024-p037-095", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=lao nhạy + gan mạn CTP ≤ 7: H, R, E, loại PZA; mẩu=Các thuốc của phác đồ C2a"}
+{"atom_id": "A-162_2024-p037-105", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức men gan (bội số giới hạn trên bình thường) c…"}
+{"atom_id": "A-162_2024-p037-105", "record_id": "F-tb-253", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 3×ULN + triệu chứng dừng ngay; mẩu=Mức men gan (bội số giới hạn trên bình thườ…"}
+{"atom_id": "A-162_2024-p037-106", "record_id": "F-tb-345", "decision": "no", "note": "khác câu hỏi: bản ghi=TPT bằng FQ 6–12 tháng ở người tiếp xúc lao đa kháng; mẩu=Thời gian dùng bedaquiline"}
+{"atom_id": "A-162_2024-p037-107", "record_id": "F-tb-264", "decision": "no", "note": "khác câu hỏi: bản ghi=lao nhạy + gan mạn: duy trì HR kéo dài tới 7 tháng; mẩu=Thời gian tối đa giai đoạn 7 thuốc"}
+{"atom_id": "A-162_2024-p037-107", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian tối đa giai đoạn 7 thuốc"}
+{"atom_id": "A-162_2024-p037-108", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời điểm đánh giá âm hóa (đờm trực tiếp…"}
+{"atom_id": "A-162_2024-p037-108", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời điểm đánh giá âm hóa (đờm trực tiếp và nuô…"}
+{"atom_id": "A-162_2024-p037-109", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Tháng điều trị mà nhuộm soi trực tiếp chư…"}
+{"atom_id": "A-162_2024-p037-109", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Tháng điều trị mà nhuộm soi trực tiếp chưa âm h…"}
+{"atom_id": "A-162_2024-p037-114", "record_id": "F-tb-259", "decision": "no", "note": "khác câu hỏi: bản ghi=ethambutol an toàn ở bệnh gan mạn; mẩu=chống chỉ định phác đồ C khi kháng ethambutol"}
+{"atom_id": "A-162_2024-p037-115", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian giai đoạn 7 thuốc (Bdq Lfx-Pto-…"}
+{"atom_id": "A-162_2024-p037-115", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian giai đoạn 7 thuốc (Bdq Lfx-Pto-E-Z-Hh…"}
+{"atom_id": "A-162_2024-p037-116", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian kéo dài thêm giai đoạn 7 thuốc"}
+{"atom_id": "A-162_2024-p037-116", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian kéo dài thêm giai đoạn 7 thuốc"}
+{"atom_id": "A-162_2024-p037-117", "record_id": "F-tb-345", "decision": "no", "note": "khác câu hỏi: bản ghi=TPT bằng FQ 6–12 tháng ở người tiếp xúc lao đa kháng; mẩu=Thời gian tối đa có thể kéo dài bedaqui…"}
+{"atom_id": "A-162_2024-p037-119", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian kéo dài thêm (trừ linezolid)"}
+{"atom_id": "A-162_2024-p037-121", "record_id": "F-tb-345", "decision": "no", "note": "khác câu hỏi: bản ghi=TPT bằng FQ 6–12 tháng ở người tiếp xúc lao đa kháng; mẩu=Thời gian tối đa có thể kéo dài bedaqui…"}
+{"atom_id": "A-162_2024-p037-125", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức men gan (bội số giới hạn trên bình thường) c…"}
+{"atom_id": "A-162_2024-p037-125", "record_id": "F-tb-255", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan < 2×ULN mới dùng lại thuốc sau độc gan; mẩu=Mức men gan (bội số giới hạn trên bình thường…"}
+{"atom_id": "A-162_2024-p037-129", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian điều trị"}
+{"atom_id": "A-162_2024-p037-132", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Tuổi tối thiểu để dùng phác đồ BPaL"}
+{"atom_id": "A-162_2024-p037-132", "record_id": "F-tb-028", "decision": "no", "note": "[mã chặn: BPaL≠BPaLM] lâm sàng là match: cùng tuổi tối thiểu 14 của BPaL (WHO nêu chung BPaLM/BPaL)"}
+{"atom_id": "A-162_2024-p037-133", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian đã dùng bedaquiline, pretomanid/delamanid, linezolid t…"}
+{"atom_id": "A-162_2024-p037-140", "record_id": "F-tb-029", "decision": "match", "note": "cùng ngưỡng thời gian đã dùng Bdq/Lzd/Dlm để đủ điều kiện BPaL (4 tuần ≈ 1 tháng); WHO gộp BPaLM/BPaL"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức men gan (bội số giới hạn trên bình thường) c…"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-255", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan < 2×ULN mới dùng lại thuốc sau độc gan; mẩu=Mức men gan (bội số giới hạn trên bình thường…"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-253", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 3×ULN + triệu chứng dừng ngay; mẩu=Mức men gan (bội số giới hạn trên bình thườ…"}
+{"atom_id": "A-162_2024-p037-141", "record_id": "F-tb-031", "decision": "no", "note": "khác phác đồ: bản ghi=BPaLM, tiêu chí loại trừ thử nghiệm; mẩu=chống chỉ định BPaL (mã cũng chặn BPaL≠BPaLM)"}
+{"atom_id": "A-162_2024-p037-142", "record_id": "F-tb-204", "decision": "no", "note": "[mã chặn: BPaL≠bedaquiline] lâm sàng là partial: cùng ngưỡng QTc 500 ms; mẩu: chống chỉ định BPaL, bản ghi: ngừng Bdq"}
+{"atom_id": "A-162_2024-p037-156", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Khoảng thời gian điều trị"}
+{"atom_id": "A-162_2024-p037-157", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian điều trị chuẩn"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian điều trị thêm"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Khoảng thời gian điều trị mà nuôi cấy còn dương tính thì kéo dài…"}
+{"atom_id": "A-162_2024-p037-160", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Khoảng thời gian điều trị mà nuôi cấy còn…"}
+{"atom_id": "A-162_2024-p037-170", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian điều trị còn lại tối đa để hoàn thành liệu trình bằng…"}
+{"atom_id": "A-162_2024-p037-173", "record_id": "F-tb-376", "decision": "no", "note": "khác đích XN: bản ghi=kháng thuốc tiêm hàng 2 bằng LPA hàng 2; mẩu=loại trừ kháng FQ"}
+{"atom_id": "A-162_2024-p037-173", "record_id": "F-tb-375", "decision": "match", "note": "cùng XN loại trừ kháng FQ bằng LPA hàng 2 ở lao đa kháng (WHO 2025, GenoType MTBDRsl)"}
+{"atom_id": "A-162_2024-p037-174", "record_id": "F-tb-344", "decision": "no", "note": "khác slot: bản ghi=thuốc kèm carbapenem (acid clavulanic); mẩu=thành phần phác đồ D1"}
+{"atom_id": "A-162_2024-p037-175", "record_id": "F-tb-344", "decision": "no", "note": "khác slot: bản ghi=thuốc kèm carbapenem (acid clavulanic); mẩu=thành phần phác đồ D2"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-342", "decision": "match", "note": "cùng thời gian điều trị tiếp sau âm hóa nuôi cấy ở phác đồ dài lao đa kháng (ATS 2019: 15–21 tháng)"}
+{"atom_id": "A-162_2024-p037-177", "record_id": "F-tb-343", "decision": "no", "note": "khác slot: bản ghi=giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=thời gian điều trị tiếp sau âm hóa (15–17 tháng)"}
+{"atom_id": "A-162_2024-p037-179", "record_id": "F-tb-344", "decision": "no", "note": "khác slot: bản ghi=thuốc kèm carbapenem (acid clavulanic); mẩu=chọn carbapenem ưu tiên (meropenem)"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-tb-344", "decision": "no", "note": "khác slot: bản ghi=thuốc kèm carbapenem (acid clavulanic); mẩu=chọn carbapenem ưu tiên (meropenem)"}
+{"atom_id": "A-162_2024-p037-180", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ lao nhạy ở gan mạn CTP ≤ 7; mẩu=carbapenem nhóm C ưu tiên ở trẻ em"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-tb-344", "decision": "match", "note": "cùng thuốc luôn dùng kèm carbapenem/meropenem (acid clavulanic); ATS nêu chung nhóm carbapenem"}
+{"atom_id": "A-162_2024-p037-181", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ lao nhạy ở gan mạn CTP ≤ 7; mẩu=thuốc luôn dùng kèm meropenem"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian dùng ethambutol tối đa"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian dùng ethambutol tối đa"}
+{"atom_id": "A-162_2024-p037-182", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian dùng ethambutol tối đa"}
+{"atom_id": "A-162_2024-p037-183", "record_id": "F-tb-268", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn CTP ≥ 11: không dùng thuốc độc gan; mẩu=Dùng prothionamide (Pto)"}
+{"atom_id": "A-162_2024-p037-184", "record_id": "F-tb-268", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn CTP ≥ 11: không dùng thuốc độc gan; mẩu=Dùng thuốc tiêm amikacin/streptomycin (Am/S)"}
+{"atom_id": "A-162_2024-p037-185", "record_id": "F-tb-268", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn CTP ≥ 11: không dùng thuốc độc gan; mẩu=Dùng prothionamide (Pto)"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian dùng bedaquiline"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian dùng bedaquiline"}
+{"atom_id": "A-162_2024-p037-186", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian dùng bedaquiline"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian dùng linezolid"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian dùng linezolid"}
+{"atom_id": "A-162_2024-p037-187", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian dùng linezolid"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-343", "decision": "partial", "note": "cùng slot thời gian giai đoạn tấn công (thuốc tiêm) phác đồ dài; ATS tính từ âm hóa nuôi cấy, mẩu không nêu mốc"}
+{"atom_id": "A-162_2024-p037-188", "record_id": "F-tb-342", "decision": "no", "note": "khác slot: bản ghi=15–21 tháng sau âm hóa nuôi cấy; mẩu=thời gian dùng thuốc tiêm (6–7 tháng)"}
+{"atom_id": "A-162_2024-p037-189", "record_id": "F-tb-268", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn CTP ≥ 11: không dùng thuốc độc gan; mẩu=Dùng clofazimine"}
+{"atom_id": "A-162_2024-p037-190", "record_id": "F-tb-268", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn CTP ≥ 11: không dùng thuốc độc gan; mẩu=Dùng clofazimine"}
+{"atom_id": "A-162_2024-p037-191", "record_id": "F-tb-281", "decision": "no", "note": "khác quần thể: bản ghi=trẻ em (25 mg/ngày); mẩu=phác đồ người lớn có linezolid (ít nhất 50 mg)"}
+{"atom_id": "A-162_2024-p037-191", "record_id": "F-tb-280", "decision": "partial", "note": "cùng liều pyridoxine phòng bệnh thần kinh ở lao kháng thuốc; WHO nêu cho phác đồ có H/Trd/Cs, mẩu: có Lzd"}
+{"atom_id": "A-162_2024-p037-192", "record_id": "F-tb-281", "decision": "no", "note": "khác slot: bản ghi=liều pyridoxine dự phòng (25 mg, trẻ em); mẩu=ngưỡng liều gây bệnh thần kinh (> 100 mg/ngày)"}
+{"atom_id": "A-162_2024-p037-192", "record_id": "F-tb-280", "decision": "no", "note": "khác slot: bản ghi=liều pyridoxine dự phòng (50 mg); mẩu=ngưỡng liều gây bệnh thần kinh (> 100 mg/ngày)"}
+{"atom_id": "A-162_2024-p037-192", "record_id": "F-tb-282", "decision": "match", "note": "cùng ngưỡng pyridoxine 100 mg/ngày gây/làm nặng bệnh thần kinh ngoại biên (WHO nêu người lớn)"}
+{"atom_id": "A-162_2024-p037-192", "record_id": "F-tb-279", "decision": "no", "note": "khác slot: bản ghi=liều pyridoxine dự phòng (10–25 mg); mẩu=ngưỡng liều gây bệnh thần kinh (> 100 mg/ngày)"}
+{"atom_id": "A-162_2024-p037-195", "record_id": "F-tb-346", "decision": "match", "note": "cùng phác đồ Hr-TB: 6 tháng R-E-Z + FQ (ATS 2019; Bộ Y tế ghi H tùy chọn)"}
+{"atom_id": "A-162_2024-p037-199", "record_id": "F-tb-346", "decision": "no", "note": "khác nhánh: bản ghi=Hr-TB dùng FQ (6 R-E-Z + FQ); mẩu=phác đồ thay thế 6 RHZE khi không dùng được FQ"}
+{"atom_id": "A-162_2024-p037-200", "record_id": "F-tb-346", "decision": "no", "note": "khác nhánh: bản ghi=Hr-TB dùng FQ (6 R-E-Z + FQ); mẩu=phác đồ thay thế 6 RHZE khi không dùng được FQ"}
+{"atom_id": "A-162_2024-p037-201", "record_id": "F-tb-346", "decision": "no", "note": "khác nhánh: bản ghi=Hr-TB dùng FQ (6 R-E-Z + FQ); mẩu=phác đồ thay thế 6 RHZE khi không dùng được FQ"}
+{"atom_id": "A-162_2024-p037-202", "record_id": "F-tb-346", "decision": "no", "note": "khác nhánh: bản ghi=Hr-TB dùng FQ (6 R-E-Z + FQ); mẩu=phác đồ thay thế 6 RHZE khi không dùng được FQ"}
+{"atom_id": "A-162_2024-p037-203", "record_id": "F-tb-346", "decision": "no", "note": "khác nhánh: bản ghi=Hr-TB dùng FQ (6 R-E-Z + FQ); mẩu=phác đồ thay thế 6 RHZE khi không dùng được FQ"}
+{"atom_id": "A-162_2024-p037-205", "record_id": "F-tb-377", "decision": "no", "note": "khác đích XN: bản ghi=NAAT phát hiện kháng PZA; mẩu=phát hiện kháng FQ"}
+{"atom_id": "A-162_2024-p037-205", "record_id": "F-tb-376", "decision": "no", "note": "khác đích XN: bản ghi=kháng thuốc tiêm hàng 2 bằng LPA hàng 2; mẩu=phát hiện kháng FQ"}
+{"atom_id": "A-162_2024-p037-205", "record_id": "F-tb-375", "decision": "partial", "note": "cùng XN kháng FQ bằng LPA hàng 2; WHO: lao đa kháng, mẩu: lao kháng H nhạy R"}
+{"atom_id": "A-162_2024-p037-205", "record_id": "F-tb-374", "decision": "no", "note": "khác đích XN: bản ghi=LPA hàng 1 phát hiện kháng R và H; mẩu=phát hiện kháng FQ"}
+{"atom_id": "A-162_2024-p037-205", "record_id": "F-tb-373", "decision": "no", "note": "khác đích XN: bản ghi=Xpert XDR phát hiện kháng amikacin; mẩu=phát hiện kháng FQ"}
+{"atom_id": "A-162_2024-p037-205", "record_id": "F-tb-372", "decision": "no", "note": "khác đích XN: bản ghi=Xpert XDR phát hiện kháng ethionamide; mẩu=phát hiện kháng FQ"}
+{"atom_id": "A-162_2024-p037-205", "record_id": "F-tb-371", "decision": "match", "note": "cùng XN phát hiện kháng FQ bằng Xpert XDR (WHO nêu chung lao phổi xác nhận vi khuẩn)"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời điểm chưa âm hóa (nhuộm soi trực tiếp) thì làm nhắc lại Gen…"}
+{"atom_id": "A-162_2024-p037-207", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời điểm chưa âm hóa (nhuộm soi trực tiế…"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-347", "decision": "match", "note": "cùng thời gian điều trị phác đồ Hr-TB: 6 tháng (ATS 2019)"}
+{"atom_id": "A-162_2024-p037-208", "record_id": "F-tb-264", "decision": "no", "note": "khác câu hỏi: bản ghi=lao nhạy + gan mạn: duy trì HR kéo dài tới 7 tháng; mẩu=Thời gian điều trị phác đồ kháng H (6 R(H…"}
+{"atom_id": "A-162_2024-p037-209", "record_id": "F-tb-353", "decision": "no", "note": "khác quần thể: bản ghi=lao màng não có HIV (mốc riêng); mẩu=Hr-TB có HIV, không nêu lao màng não"}
+{"atom_id": "A-162_2024-p037-212", "record_id": "F-tb-248", "decision": "no", "note": "khác phác đồ/quần thể: bản ghi=phác đồ 4 tháng lao nhạy thuốc; mẩu=C1b lao đa kháng trẻ em"}
+{"atom_id": "A-162_2024-p037-213", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian giai đoạn sau (Lfx-Cfz-Z)"}
+{"atom_id": "A-162_2024-p037-214", "record_id": "F-tb-248", "decision": "no", "note": "khác phác đồ/quần thể: bản ghi=phác đồ 4 tháng lao nhạy thuốc; mẩu=C2b lao đa kháng trẻ em"}
+{"atom_id": "A-162_2024-p037-216", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian dùng ethambutol"}
+{"atom_id": "A-162_2024-p037-218", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian kéo dài thêm"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian kéo dài thêm"}
+{"atom_id": "A-162_2024-p037-219", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian kéo dài thêm"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian điều trị"}
+{"atom_id": "A-162_2024-p037-223", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian điều trị"}
+{"atom_id": "A-162_2024-p037-225", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian dùng bedaquiline"}
+{"atom_id": "A-162_2024-p037-226", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian có thể kéo dài linezolid"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian dùng delamanid"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-342", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: 15–21 tháng sau âm hóa nuôi cấy (phác đồ dài); mẩu=Thời gian dùng delamanid"}
+{"atom_id": "A-162_2024-p037-229", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian dùng delamanid"}
+{"atom_id": "A-162_2024-p037-230", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian có thể kéo dài bedaquiline"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-343", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: giai đoạn tấn công 5–7 tháng sau âm hóa; mẩu=Thời gian đã điều trị phác đồ D tối đa để có th…"}
+{"atom_id": "A-162_2024-p037-234", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=ATS: Hr-TB điều trị 6 tháng; mẩu=Thời gian đã điều trị phác đồ D tối đa để có thể chuyển sang phá…"}
+{"atom_id": "A-162_2024-p037-237", "record_id": "F-tb-253", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 3×ULN + triệu chứng dừng ngay; mẩu=Mức bilirubin toàn phần (bội số bình thường…"}
+{"atom_id": "A-162_2024-p037-237", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức bilirubin toàn phần (bội số bình thường, kèm…"}
+{"atom_id": "A-162_2024-p037-238", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức men gan (bội số bình thường) chống chỉ định…"}
+{"atom_id": "A-162_2024-p037-238", "record_id": "F-tb-253", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 3×ULN + triệu chứng dừng ngay; mẩu=Mức men gan (bội số bình thường) chống chỉ…"}
+{"atom_id": "A-162_2024-p037-238", "record_id": "F-tb-255", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan < 2×ULN mới dùng lại thuốc sau độc gan; mẩu=Mức men gan (bội số bình thường) chống chỉ đị…"}
+{"atom_id": "A-162_2024-p037-249", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức men gan (bội số bình thường) cần cẩn trọng k…"}
+{"atom_id": "A-162_2024-p037-249", "record_id": "F-tb-253", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 3×ULN + triệu chứng dừng ngay; mẩu=Mức men gan (bội số bình thường) cần cẩn tr…"}
+{"atom_id": "A-162_2024-p037-249", "record_id": "F-tb-255", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan < 2×ULN mới dùng lại thuốc sau độc gan; mẩu=Mức men gan (bội số bình thường) cần cẩn trọn…"}
+{"atom_id": "A-162_2024-p037-250", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức creatinine huyết thanh (bội số bình thường)…"}
+{"atom_id": "A-162_2024-p037-251", "record_id": "F-tb-281", "decision": "no", "note": "khác quần thể: bản ghi=trẻ em lao kháng thuốc (25 mg/ngày); mẩu=thai phụ lao nhạy thuốc (25 mg/ngày)"}
+{"atom_id": "A-162_2024-p037-251", "record_id": "F-tb-280", "decision": "no", "note": "khác quần thể: bản ghi=người lớn lao kháng thuốc (50 mg/ngày); mẩu=thai phụ lao nhạy thuốc (25 mg/ngày)"}
+{"atom_id": "A-162_2024-p037-253", "record_id": "F-tb-260", "decision": "no", "note": "khác quần thể: bản ghi=bệnh gan mạn (FQ an toàn); mẩu=phụ nữ có thai dùng FQ (không dùng, trừ đặc biệt)"}
+{"atom_id": "A-162_2024-p037-253", "record_id": "F-tb-268", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn CTP ≥ 11: không dùng thuốc độc gan; mẩu=Dùng levofloxacin/moxifloxacin"}
+{"atom_id": "A-162_2024-p037-254", "record_id": "F-tb-260", "decision": "no", "note": "khác quần thể: bản ghi=bệnh gan mạn (FQ an toàn); mẩu=phụ nữ cho con bú dùng FQ (không dùng, trừ đặc biệt)"}
+{"atom_id": "A-162_2024-p037-254", "record_id": "F-tb-268", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn CTP ≥ 11: không dùng thuốc độc gan; mẩu=Dùng levofloxacin/moxifloxacin"}
+{"atom_id": "A-162_2024-p037-257", "record_id": "F-tb-259", "decision": "match", "note": "cùng thuốc (ethambutol), cùng quần thể (lao + bệnh gan mạn): được coi là an toàn"}
+{"atom_id": "A-162_2024-p037-257", "record_id": "F-tb-260", "decision": "no", "note": "khác thuốc: bản ghi=fluoroquinolon; mẩu=ethambutol"}
+{"atom_id": "A-162_2024-p037-257", "record_id": "F-tb-358", "decision": "no", "note": "khác câu hỏi: bản ghi=vệ sinh hô hấp, khẩu trang ở người bệnh lao; mẩu=Dùng ethambutol"}
+{"atom_id": "A-162_2024-p037-257", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=đánh giá và tư vấn dinh dưỡng ở người bệnh lao; mẩu=Dùng ethambutol"}
+{"atom_id": "A-162_2024-p037-258", "record_id": "F-tb-260", "decision": "match", "note": "cùng thuốc (fluoroquinolon), cùng quần thể (lao + bệnh gan mạn): được coi là an toàn"}
+{"atom_id": "A-162_2024-p037-258", "record_id": "F-tb-259", "decision": "no", "note": "khác thuốc: bản ghi=ethambutol; mẩu=fluoroquinolon"}
+{"atom_id": "A-162_2024-p037-258", "record_id": "F-tb-358", "decision": "no", "note": "khác câu hỏi: bản ghi=vệ sinh hô hấp, khẩu trang ở người bệnh lao; mẩu=Dùng fluoroquinolon"}
+{"atom_id": "A-162_2024-p037-258", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=đánh giá và tư vấn dinh dưỡng ở người bệnh lao; mẩu=Dùng fluoroquinolon"}
+{"atom_id": "A-162_2024-p037-259", "record_id": "F-tb-260", "decision": "no", "note": "khác thuốc: bản ghi=fluoroquinolon an toàn ở gan mạn; mẩu=phối hợp Z + H + R"}
+{"atom_id": "A-162_2024-p037-259", "record_id": "F-tb-263", "decision": "partial", "note": "cùng ý tránh Z+H+R ở bệnh gan mạn; WHO: loại riêng Z ở CTP ≤ 7, mẩu: không phối hợp ba thuốc"}
+{"atom_id": "A-162_2024-p037-259", "record_id": "F-tb-367", "decision": "no", "note": "khác câu hỏi: bản ghi=NAAT vừa phát hiện lao + kháng R/H (WHO); mẩu=Phối hợp pyrazinamide, isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-259", "record_id": "F-tb-268", "decision": "no", "note": "khác mức nặng: bản ghi=CTP ≥ 11 không dùng thuốc độc gan; mẩu=bệnh gan mạn nói chung, không phối hợp Z+H+R"}
+{"atom_id": "A-162_2024-p037-259", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=đánh giá và tư vấn dinh dưỡng ở người bệnh lao; mẩu=Phối hợp pyrazinamide, isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-260", "record_id": "F-tb-260", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: fluoroquinolon được coi là an toàn; mẩu=Dùng isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-260", "record_id": "F-tb-268", "decision": "no", "note": "khác quần thể: bản ghi=gan mạn CTP ≥ 11; mẩu=bệnh gan cấp (chống chỉ định isoniazid + rifampicin)"}
+{"atom_id": "A-162_2024-p037-260", "record_id": "F-tb-367", "decision": "no", "note": "khác câu hỏi: bản ghi=NAAT vừa phát hiện lao + kháng R/H (WHO); mẩu=Dùng isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-260", "record_id": "F-tb-356", "decision": "no", "note": "khác câu hỏi: bản ghi=can thiệp dinh dưỡng ở lao suy dinh dưỡng; mẩu=Dùng isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-261", "record_id": "F-tb-260", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: fluoroquinolon được coi là an toàn; mẩu=Dùng isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-261", "record_id": "F-tb-268", "decision": "no", "note": "khác quần thể: bản ghi=gan mạn CTP ≥ 11; mẩu=tiền sử tổn thương gan do isoniazid/rifampicin"}
+{"atom_id": "A-162_2024-p037-261", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=xét nghiệm HIV cho người nghi lao/đã chẩn đoán; mẩu=Dùng isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-261", "record_id": "F-tb-367", "decision": "no", "note": "khác câu hỏi: bản ghi=NAAT vừa phát hiện lao + kháng R/H (WHO); mẩu=Dùng isoniazid và rifampicin"}
+{"atom_id": "A-162_2024-p037-262", "record_id": "F-tb-260", "decision": "no", "note": "khác thuốc: bản ghi=fluoroquinolon an toàn ở gan mạn; mẩu=pyrazinamide thận trọng ở tiền sử bệnh gan"}
+{"atom_id": "A-162_2024-p037-262", "record_id": "F-tb-368", "decision": "no", "note": "khác câu hỏi: bản ghi=LF-LAM + NAAT ở HIV nghi lao nặng (WHO); mẩu=Dùng pyrazinamide"}
+{"atom_id": "A-162_2024-p037-262", "record_id": "F-tb-358", "decision": "no", "note": "khác câu hỏi: bản ghi=vệ sinh hô hấp, khẩu trang ở người bệnh lao; mẩu=Dùng pyrazinamide"}
+{"atom_id": "A-162_2024-p037-263", "record_id": "F-tb-251", "decision": "match", "note": "cùng khoảng cách xét nghiệm ALT/AST sau tháng điều trị thứ hai ở bệnh gan mạn (2 tuần/lần)"}
+{"atom_id": "A-162_2024-p037-263", "record_id": "F-tb-250", "decision": "no", "note": "khác mốc thời gian: bản ghi=hằng tuần ở giai đoạn đầu; mẩu=sau tháng điều trị thứ hai (2 tuần/lần)"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 5×ULN dừng điều trị ngay; mẩu=Mức men gan (bội số giới hạn trên bình thường) d…"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-253", "decision": "no", "note": "khác câu hỏi: bản ghi=gan mạn: men gan ≥ 3×ULN + triệu chứng dừng ngay; mẩu=Mức men gan (bội số giới hạn trên bình thườ…"}
+{"atom_id": "A-162_2024-p037-264", "record_id": "F-tb-255", "decision": "no", "note": "khác bước: mẩu=ngưỡng bắt đầu điều trị lần đầu ở gan mạn; bản ghi=ngưỡng dùng lại thuốc sau độc gan"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-252", "decision": "no", "note": "khác bậc: mẩu >2×ULN ngừng và quản lý tại viện; bản ghi ≥5×ULN dừng ngay (đã có mẩu riêng p037-266)"}
+{"atom_id": "A-162_2024-p037-265", "record_id": "F-tb-253", "decision": "no", "note": "khác bậc: mẩu >2×ULN ngừng và quản lý tại viện; bản ghi ≥3×ULN kèm triệu chứng (đã có mẩu riêng)"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-252", "decision": "match", "note": "cùng ngưỡng men gan ≥ 5×ULN phải dừng điều trị ngay (có hoặc không triệu chứng) ở bệnh gan mạn"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-253", "decision": "no", "note": "khác nhánh: mẩu ≥5×ULN mọi triệu chứng; bản ghi ≥3×ULN kèm triệu chứng/vàng da (có mẩu riêng p037-267)"}
+{"atom_id": "A-162_2024-p037-266", "record_id": "F-tb-255", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan < 2×ULN mới dùng lại thuốc sau độc gan; mẩu=Mức men gan (bội số giới hạn trên bình thường…"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-252", "decision": "no", "note": "khác nhánh: mẩu ≥3×ULN kèm triệu chứng/vàng da; bản ghi ≥5×ULN mọi triệu chứng (có mẩu riêng p037-266)"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-253", "decision": "match", "note": "cùng ngưỡng men gan ≥ 3×ULN kèm triệu chứng/vàng da phải dừng điều trị ngay ở bệnh gan mạn"}
+{"atom_id": "A-162_2024-p037-267", "record_id": "F-tb-255", "decision": "no", "note": "khác câu hỏi: bản ghi=men gan < 2×ULN mới dùng lại thuốc sau độc gan; mẩu=Mức men gan (bội số giới hạn trên bình thường…"}
+{"atom_id": "A-162_2024-p037-268", "record_id": "F-tb-254", "decision": "match", "note": "cùng ngưỡng bilirubin > 3 mg/dL xác định vàng da (tiêu chí dừng điều trị) ở bệnh gan mạn"}
+{"atom_id": "A-162_2024-p037-268", "record_id": "F-tb-274", "decision": "no", "note": "khác slot: bản ghi=bilirubin > 3 mg/dL tính 3 điểm CTP; mẩu=bilirubin xác định vàng da/dừng thuốc"}
+{"atom_id": "A-162_2024-p037-268", "record_id": "F-tb-273", "decision": "no", "note": "khác slot: bản ghi=bilirubin 2–3 mg/dL tính 2 điểm CTP; mẩu=bilirubin xác định vàng da/dừng thuốc"}
+{"atom_id": "A-162_2024-p037-268", "record_id": "F-tb-272", "decision": "no", "note": "khác slot: bản ghi=bilirubin < 2 mg/dL tính 1 điểm CTP; mẩu=bilirubin xác định vàng da/dừng thuốc"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-255", "decision": "match", "note": "cùng ngưỡng men gan phải về dưới 2×ULN trước khi tái điều trị sau nhiễm độc gan"}
+{"atom_id": "A-162_2024-p037-269", "record_id": "F-tb-252", "decision": "no", "note": "khác câu hỏi: bản ghi=ngưỡng dừng ngay (≥ 5×ULN); mẩu=ngưỡng men gan phải về dưới đó để tái điều trị"}
+{"atom_id": "A-162_2024-p037-270", "record_id": "F-tb-256", "decision": "match", "note": "cùng thuốc dùng lại đầu tiên sau nhiễm độc gan khi men gan < 2×ULN (rifampicin + ethambutol)"}
+{"atom_id": "A-162_2024-p037-270", "record_id": "F-tb-266", "decision": "no", "note": "khác quần thể: bản ghi=gan mạn CTP 8–10 chỉ dùng rifampicin; mẩu=dùng lại sau độc gan (R + E)"}
+{"atom_id": "A-162_2024-p037-270", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=phác đồ lao nhạy ở gan mạn CTP ≤ 7; mẩu=thuốc dùng lại đầu tiên sau độc gan"}
+{"atom_id": "A-162_2024-p037-270", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=carbapenem kèm acid clavulanic (lao kháng thuốc); mẩu=thuốc dùng lại đầu tiên sau độc gan"}
+{"atom_id": "A-162_2024-p037-271", "record_id": "F-tb-257", "decision": "match", "note": "cùng khoảng thời gian trước khi dùng lại isoniazid sau R + E (3–7 ngày)"}
+{"atom_id": "A-162_2024-p037-271", "record_id": "F-tb-353", "decision": "no", "note": "khác câu hỏi: bản ghi=thời điểm ARV ở lao màng não có HIV; mẩu=thời gian trước khi dùng lại INH"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-258", "decision": "match", "note": "cùng tổng thời gian khi bỏ vĩnh viễn pyrazinamide vì độc gan, giữ H và R: tới 9 tháng"}
+{"atom_id": "A-162_2024-p037-272", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=Hr-TB 6 tháng (ATS); mẩu=tổng thời gian khi bỏ vĩnh viễn pyrazinamide vì độc gan"}
+{"atom_id": "A-162_2024-p037-273", "record_id": "F-tb-271", "decision": "no", "note": "khác mục điểm CTP: bản ghi=albumin < 2,8 g/dL = 3 điểm; mẩu=albumin 1 điểm"}
+{"atom_id": "A-162_2024-p037-273", "record_id": "F-tb-270", "decision": "no", "note": "khác mục điểm CTP: bản ghi=albumin 2,8–3,5 g/dL = 2 điểm; mẩu=albumin 1 điểm"}
+{"atom_id": "A-162_2024-p037-273", "record_id": "F-tb-269", "decision": "match", "note": "cùng mức albumin tương ứng 1 điểm CTP (> 3,5 g/dL)"}
+{"atom_id": "A-162_2024-p037-273", "record_id": "F-tb-274", "decision": "no", "note": "khác mục điểm CTP: bản ghi=bilirubin > 3 mg/dL = 3 điểm; mẩu=albumin 1 điểm"}
+{"atom_id": "A-162_2024-p037-273", "record_id": "F-tb-273", "decision": "no", "note": "khác mục điểm CTP: bản ghi=bilirubin 2–3 mg/dL = 2 điểm; mẩu=albumin 1 điểm"}
+{"atom_id": "A-162_2024-p037-273", "record_id": "F-tb-272", "decision": "no", "note": "khác mục điểm CTP: bản ghi=bilirubin < 2 mg/dL = 1 điểm; mẩu=albumin 1 điểm"}
+{"atom_id": "A-162_2024-p037-274", "record_id": "F-tb-271", "decision": "no", "note": "khác mục điểm CTP: bản ghi=albumin < 2,8 g/dL = 3 điểm; mẩu=albumin 2 điểm"}
+{"atom_id": "A-162_2024-p037-274", "record_id": "F-tb-270", "decision": "match", "note": "cùng mức albumin tương ứng 2 điểm CTP (2,8–3,5 g/dL)"}
+{"atom_id": "A-162_2024-p037-274", "record_id": "F-tb-269", "decision": "no", "note": "khác mục điểm CTP: bản ghi=albumin > 3,5 g/dL = 1 điểm; mẩu=albumin 2 điểm"}
+{"atom_id": "A-162_2024-p037-274", "record_id": "F-tb-274", "decision": "no", "note": "khác mục điểm CTP: bản ghi=bilirubin > 3 mg/dL = 3 điểm; mẩu=albumin 2 điểm"}
+{"atom_id": "A-162_2024-p037-274", "record_id": "F-tb-273", "decision": "no", "note": "khác mục điểm CTP: bản ghi=bilirubin 2–3 mg/dL = 2 điểm; mẩu=albumin 2 điểm"}
+{"atom_id": "A-162_2024-p037-274", "record_id": "F-tb-272", "decision": "no", "note": "khác mục điểm CTP: bản ghi=bilirubin < 2 mg/dL = 1 điểm; mẩu=albumin 2 điểm"}
