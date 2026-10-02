@@ -245,3 +245,37 @@ tb 15–16, hypertension 04 + r6 copd 01, r5 hepatitis 03, resp 03, malaria 03, 
    `review/adjudication_rubric.md`); mẫu QC (`$PY -m vnsoc.review_ui qc`) sau khi ghép xong.
 6. Việc tiếp theo kho (đầu vào cho lần cập nhật sau): `review/foreign_audit/*_followup.md` (ckd, acute, hiv, tb, hypertension).
 7. Prereg: ảnh chụp băm mới nhất 34b2f19; chạy lại `$PY scripts/prereg_snapshot.py --pdf` ngay trước khi người dùng nộp HG2.9.
+
+## 10. TẠM DỪNG 2/10/2026 ~14:10 theo yêu cầu người dùng — cách làm tiếp hôm sau
+
+- `state/PAUSE` đã đặt (`scripts/vs pause`); chỉ chạy tiếp khi người dùng bảo → `scripts/vs resume` (`/resume`).
+- Mọi agent đã dừng. Mọi đầu ra đã kiểm bằng mã đều đã commit (commit cuối của phiên: xem `git log -1`); ngoài git chỉ
+  còn `logs/` (bị .gitignore): danh sách đích `logs/wf/collect/*_targets_u.md`, `hiv_pmtct_targets_sti.md`, lô mồi
+  `logs/wf/decoys/decoy__01|02.jsonl`, lô xét `logs/wf/review/`.
+- **Số đo:** attach tạm 13:12 — 363 mẩu xung đột (333 đủ điều kiện), 261 nhóm, DR2 (≥ 400) chưa đạt. Xét cặp: 139/213 lô
+  xong, còn 74 lô (12.900 cặp) — `$PY scripts/workflows/review_queue.py`. Task: 35/100 xong, 6 bỏ qua, T2.6b đang làm.
+- **Bị ngắt, làm lại/làm tiếp (prompt giữ nguyên như §9 và lời gọi trong DECISIONS D42):**
+  1. Thu thập có đích vòng 2 (Opus, `scripts/workflows/prompts/foreign_targeted_collect.md` + đầu vào `<nhóm>_targets_u.md`):
+     acute_infect_tox (đã +44 bản ghi, chưa có báo cáo), ckd (+21, báo cáo dở `ckd_targeted_u.md`), hypertension (+45, báo
+     cáo `hypertension_targeted_u.md`) → gọi lại với lời dặn "làm tiếp các câu hỏi chưa có trong báo cáo, không chép lại bản
+     ghi đã thêm (note có atom_id)"; STI (`hiv_pmtct_targets_sti.md`), cardio_stroke, resp_infection, copd, tb → chưa có đầu
+     ra, gọi lại từ đầu. Báo cáo hypertension ghi: `match_candidates.jsonl` (07:00) cũ hơn các lần cập nhật kho → cần vòng r7.
+  2. Đề xuất mồi `decoy__01`, `decoy__02` (prompt `decoy_proposal.md`, Opus) — chưa có đầu ra, gọi lại.
+  3. Lô xét cặp bị ngắt, chưa có đầu ra: r2 dengue 16, r2 tb 18, r5 diabetes 02, r5 hepatitis 04, r5 resp 04, r5 malaria
+     04+05 → gọi lại (Sonnet, `foreign_pair_review.md`; dặn bỏ dòng của mẩu đã gỡ / bản ghi đã loại).
+- **Thứ tự việc hôm sau:**
+  a. Gọi lại các việc trên (≤ 16 agent; ưu tiên thu thập có đích và lô r2/r5).
+  b. Agent acute xong → `$PY scripts/workflows/exclude_drug_labels.py acute_infect_tox` (3 bản ghi nhãn thuốc), nối
+     `drug_label_source` vào `foreign_store.check_record` (D43 mục 2) + test.
+  c. Agent STI xong → mã hóa lại phương án trong phác đồ (`review/foreign_audit/hiv_pmtct_followup.md` mục 6; cả
+     F-hypertension-122, F-dengue_hfmd-123).
+  d. Sửa cổng kiểm giá trị (D43 mục 4): đọc chữ pptx/docx, bỏ dấu `[[page N]]` trước khi tìm số, cờ PDF quét (có Tesseract:
+     `vnsoc.extract.ocr`); đo trước khi sửa bằng `scratchpad/gate2_measure.py` (lần quét đầu: chỉ 9 bản ghi thí điểm bị ảnh
+     hưởng — 1 PDF quét WPRO 2000, 2 tệp pptx).
+  e. `$PY -m vnsoc.match.foreign_store` (0 loại) → `scripts/vs done T2.6b`.
+  f. `$PY -m vnsoc.match.candidates` → `$PY -m vnsoc.match.review batches foreign --pairs 200 --tag r7` (gồm match_suggest
+     và cặp có đích) → xét r7 cùng phần còn lại.
+  g. attach + summary → DR2; nếu vẫn < 400 trước đóng băng kho 15/10: áp DR2 (thêm văn bản giàu xung đột theo
+     `results/tables/corpus_triage.csv`) và báo người dùng.
+  h. Mồi cho mẩu xung đột mới; T3.4 kiểm kép AI (`review/adjudication_rubric.md`, có mục 4b/4c); mẫu QC.
+  i. Trước khi người dùng nộp HG2.9: `$PY scripts/prereg_snapshot.py --pdf`.
