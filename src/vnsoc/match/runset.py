@@ -6,7 +6,9 @@ random sample, stratified by guideline in proportion to its share, of the remain
 atoms, of size max(300, number of conflict atoms), drawn by numpy.random.default_rng(20261015) from the frozen atom
 list sorted by atom_id. Descriptive rates over all atoms are weighted by the inverse sampling fraction of the stratum.
 Proportional allocation: each guideline gets round(size x share) atoms by the largest-remainder method (shares of the
-remaining atoms), capped at its stratum size.
+remaining atoms), capped at its stratum size. Atoms that only restate another atom (extraction.restates, D38) or carry
+an internal MoH contradiction (extraction.internal_conflict, protocol §5.8) are outside the universe (D40) and counted
+in `excluded`.
 
   $PY -m vnsoc.match.runset data/frozen/atoms_v1.jsonl     # -> data/interim/runset_v1.json (list + fractions)
 """
@@ -21,6 +23,19 @@ from vnsoc.paths import paths
 
 SEED = 20261015
 MIN_SAMPLE = 300
+
+
+def excluded_reason(atom: dict) -> str | None:
+    """Why an atom is not part of the question/run universe (D40, decided before the atom freeze): it only restates
+    another atom's value for the same population (extraction.restates, D38: one recommendation counted once), or its
+    own guideline gives two irreconcilable values for the same population (extraction.internal_conflict, protocol §5.8:
+    no single MoH answer)."""
+    ex = atom.get("extraction") or {}
+    if ex.get("restates"):
+        return "restates"
+    if ex.get("internal_conflict"):
+        return "internal_conflict"
+    return None
 
 
 def group(atom: dict) -> str:
@@ -58,7 +73,8 @@ def allocate(counts: dict[str, int], size: int) -> dict[str, int]:
 def runset(atoms: list[dict], seed: int = SEED) -> dict:
     import numpy as np
 
-    atoms = sorted(atoms, key=lambda a: a["atom_id"])
+    excluded = Counter(r for r in (excluded_reason(a) for a in atoms) if r)
+    atoms = sorted((a for a in atoms if not excluded_reason(a)), key=lambda a: a["atom_id"])
     g = {a["atom_id"]: group(a) for a in atoms}
     n_conflict = sum(1 for a in atoms if g[a["atom_id"]] == "conflict")
     always = [a["atom_id"] for a in atoms if g[a["atom_id"]] != "rest"]
@@ -77,6 +93,7 @@ def runset(atoms: list[dict], seed: int = SEED) -> dict:
         sampled += [ids[i] for i in pick]
         fractions[doc] = (k / len(ids)) if ids else 0.0
     return {"seed": seed, "size_rule": f"max({MIN_SAMPLE}, n_conflict)", "n_conflict": n_conflict,
+            "excluded": dict(excluded),
             "groups": dict(Counter(g.values())), "always": always, "sampled": sampled,
             "sample_size": len(sampled), "fractions": fractions, "atoms": sorted(always + sampled)}
 

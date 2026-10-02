@@ -26,3 +26,16 @@ def test_runset_rule_and_reproducibility():
     assert rs == R.runset(list(reversed(_atoms())))   # input order does not matter (sorted by atom_id)
     small = R.runset(_atoms() + [{"atom_id": f"A-4_{i:04d}", "guideline": "4/2023", "conflict_status": "concordant"} for i in range(1000)])
     assert small["sample_size"] == 300 and 0 < small["fractions"]["4/2023"] < 1
+
+
+def test_restates_and_internal_conflict_atoms_leave_the_universe():
+    """D40: duplicates (extraction.restates, D38) and internal MoH contradictions (protocol §5.8) are not run."""
+    from vnsoc.match.runset import excluded_reason, runset
+
+    base = {"guideline": "1/2026", "conflict_status": "conflict"}
+    atoms = [dict(base, atom_id="A-1"), dict(base, atom_id="A-2", extraction={"restates": {"atom_id": "A-1"}}),
+             dict(base, atom_id="A-3", extraction={"internal_conflict": {"pages": [1, 2]}})]
+    rs = runset(atoms)
+    assert rs["atoms"] == ["A-1"] and rs["n_conflict"] == 1
+    assert rs["excluded"] == {"restates": 1, "internal_conflict": 1}
+    assert excluded_reason(atoms[0]) is None

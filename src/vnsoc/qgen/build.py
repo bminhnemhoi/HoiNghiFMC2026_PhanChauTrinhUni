@@ -53,7 +53,14 @@ def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tupl
         if not issues:
             questions.append(Question.model_validate(q).model_dump())
 
+    from vnsoc.match.runset import excluded_reason
+
     for a in atoms:
+        why_out = excluded_reason(a)
+        if why_out:                                    # D40: not part of the question universe; counted, not silent
+            qc_rows.append({"question_id": f"{a['atom_id']}|*", "ok": True, "issues": "",
+                            "note": f"D40: không sinh câu hỏi ({why_out})"})
+            continue
         d = drafts.get(a["atom_id"])
         if not d:
             qc_rows.append({"question_id": f"{a['atom_id']}|*", "ok": False, "issues": "thiếu bản nháp câu hỏi"})
