@@ -1,0 +1,42 @@
+"""AI double adjudication helpers (scripts/workflows/adjudication.py): kappa, referee routing, final verdicts."""
+import importlib.util
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("adjudication", ROOT / "scripts" / "workflows" / "adjudication.py")
+adj = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(adj)
+
+
+def _row(aid, verdict, **checks):
+    r = {"atom_id": aid, "verdict": verdict, "reason": ""}
+    r.update({c: checks.get(c, "pass" if verdict == "pass" else "fail") for c in adj.CHECKS})
+    return r
+
+
+def test_kappa_matches_hand_computation():
+    assert adj.kappa(["pass", "pass", "fail", "fail"], ["pass", "pass", "fail", "fail"]) == 1.0
+    # po = 0.5, pe = 0.5 -> 0
+    assert adj.kappa(["pass", "pass", "fail", "fail"], ["pass", "fail", "pass", "fail"]) == 0.0
+    assert adj.kappa(["pass", "pass"], ["pass", "pass"]) is None          # pe = 1: undefined
+    assert adj.kappa([], []) is None
+
+
+def test_disagreements_and_unsure_go_to_the_referee():
+    A = {"a1": _row("a1", "pass"), "a2": _row("a2", "fail"), "a3": _row("a3", "unsure"), "a4": _row("a4", "pass")}
+    B = {"a1": _row("a1", "pass"), "a2": _row("a2", "pass"), "a3": _row("a3", "unsure"), "a4": _row("a4", "pass")}
+    rep, to_ref = adj.agreement(A, B)
+    assert to_ref == ["a2", "a3"] and rep["agree_verdict"] == 3 and rep["n_both"] == 4
+    rows, missing = adj.final(A, B, {"a2": _row("a2", "fail")})
+    assert missing == ["a3"]
+    got = {r["atom_id"]: (r["verdict"], r["source"]) for r in rows}
+    assert got == {"a1": ("pass", "A=B"), "a2": ("fail", "referee"), "a4": ("pass", "A=B")}
+
+
+def test_batches_hold_only_conflict_atoms(tmp_path):
+    atoms = [{"atom_id": f"A-{i}", "conflict_status": "conflict" if i % 2 else "concordant", "vn": [], "foreign": []}
+             for i in range(10)]
+    files = adj.write_batches(atoms, tmp_path, size=2)
+    assert len(files) == 3 and files[0].name == "conf__01.jsonl"
+    ids = [l.split('"atom_id": "')[1].split('"')[0] for f in files for l in f.read_text(encoding="utf-8").splitlines()]
+    assert ids == ["A-1", "A-3", "A-5", "A-7", "A-9"]
