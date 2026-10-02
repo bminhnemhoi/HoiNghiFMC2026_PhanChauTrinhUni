@@ -41,3 +41,5 @@ data/interim/atoms_raw.jsonl
 data/interim/atoms_raw_rejects.jsonl
 data/interim/atoms_matched_parts.jsonl
 data/interim/atoms_matched_rejects.jsonl
+# Bộ mẩu đã ghép (40 MB) dựng lại bằng: $PY -m vnsoc.match.review attach && $PY -m vnsoc.match.summary
+data/interim/atoms_matched.jsonl
