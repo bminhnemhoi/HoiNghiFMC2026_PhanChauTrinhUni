@@ -1,0 +1,6 @@
+{"atom_id": "A-1154_2024-216", "record_id": "F-hypertension-135", "why": "đối ứng thật (WHO MCPC: duy trì 24 giờ sau sinh/cơn giật cuối); mã bỏ sót vì đơn vị cũ 'hour', nay đã sửa thành 'h'"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-112", "why": "đối ứng thật (ESC/ESH 2018: HATT ≥170 hoặc HATTr ≥110 là cấp cứu ở thai phụ); bản ghi mã hóa num, mẩu là bp nên bị lọc"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-112", "why": "đối ứng thật (ESC/ESH 2018: ≥170/110 là cấp cứu ở thai phụ THA nặng); bản ghi mã hóa num, mẩu là bp nên bị lọc"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-116", "why": "đối ứng một phần: WHO MCPC dùng thuốc khi ≥160/110 ở TSG nặng/sản giật; mẩu: THA mạn thai kỳ ≥170/110; mã bỏ sót"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-hypertension-115", "why": "đối ứng thật (WHO 2020: nên điều trị thuốc khi 140–159/90–109 ở thai phụ); bản ghi mã hóa num, mẩu là bp nên bị lọc"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-hypertension-114", "why": "đối ứng một phần: ESC/ESH 2018 ≥140/90 (THA thai kỳ/tổn thương cơ quan), còn lại ≥150/95; bản ghi mã hóa num nên bị lọc"}

@@ -1,0 +1,200 @@
+{"atom_id": "A-1154_2024-204", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: mốc <20 tuần của co giật — khác can thiệp và câu hỏi (aspirin)"}
+{"atom_id": "A-1154_2024-204", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: mốc <20 tuần của co giật — khác can thiệp và câu hỏi (aspirin)"}
+{"atom_id": "A-1154_2024-204", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: mốc <20 tuần của co giật — khác can thiệp và câu hỏi (aspirin)"}
+{"atom_id": "A-1154_2024-204", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: mốc <20 tuần của co giật — khác can thiệp và câu hỏi (aspirin)"}
+{"atom_id": "A-1154_2024-216", "record_id": "F-hypertension-131", "decision": "no", "note": "bản ghi: thời gian tiêm liều tấn công (5 phút); mẩu: tổng thời gian duy trì (24 giờ) — khác slot"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-116", "decision": "match", "note": "cùng ngưỡng HA nặng cần dùng thuốc hạ áp ở sản giật (WHO MCPC: ≥160/110; mẩu: ≥170/110)"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-107", "decision": "no", "note": "bản ghi: chẩn đoán THA/TSG ≥140/90 sau 20 tuần; mẩu: ngưỡng HA hạ khẩn ở sản giật — khác câu hỏi (chẩn đoán THA)"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-124", "decision": "no", "note": "bản ghi: chuyển thuốc tiêm sang uống <160/110; mẩu: ngưỡng HA hạ khẩn ở sản giật — khác bước điều trị"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-074", "decision": "no", "note": "bản ghi: JNC 7: >180/110 đánh giá/điều trị ngay; mẩu: ngưỡng HA hạ khẩn ở sản giật — khác quần thể (không mang thai)"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-072", "decision": "no", "note": "bản ghi: chuyển tuyến khẩn >180/110; mẩu: ngưỡng HA hạ khẩn ở sản giật — khác quần thể (không mang thai)"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-073", "decision": "no", "note": "bản ghi: ≥180/120 có thể gây triệu chứng; mẩu: ngưỡng HA hạ khẩn ở sản giật — khác quần thể (không mang thai)"}
+{"atom_id": "A-1154_2024-218", "record_id": "F-hypertension-123", "decision": "match", "note": "cùng đích hạ HATT cấp ở sản giật (ESC/ESH: <160, ngay lập tức; mẩu: <160 trong 2 giờ)"}
+{"atom_id": "A-1154_2024-218", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: đích HATT <130 ở nguy cơ cao; mẩu: đích hạ HATT cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-218", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: đích HATT <140, người lớn; mẩu: đích hạ HATT cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-218", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: đích HATT <140, <60 tuổi; mẩu: đích hạ HATT cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-218", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: đích HATT <130, người lớn; mẩu: đích hạ HATT cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-218", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: đích HATT, 18–59 tuổi (ESC/ESH); mẩu: đích hạ HATT cấp ở sản giật — khác quần thể"}
+{"atom_id": "A-1154_2024-218", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: đích HATT 120–129, 18–59 tuổi; mẩu: đích hạ HATT cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-219", "record_id": "F-hypertension-123", "decision": "no", "note": "bản ghi chỉ mã hóa HATT <160; mẩu hỏi HATTr <105 (chưa có giá trị mã hóa) — ghép tạo xung đột giả"}
+{"atom_id": "A-1154_2024-219", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: đích HATT <130 ở nguy cơ cao; mẩu: đích hạ HATTr cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-219", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: đích HATT <140, người lớn; mẩu: đích hạ HATTr cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-219", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: đích HATT <140, <60 tuổi; mẩu: đích hạ HATTr cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-219", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: đích HATT 120–129, 18–59 tuổi; mẩu: đích hạ HATTr cấp ở sản giật — khác quần thể"}
+{"atom_id": "A-1154_2024-219", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: đích HATT, 18–59 tuổi (ESC/ESH); mẩu: đích hạ HATTr cấp ở sản giật — khác quần thể"}
+{"atom_id": "A-1154_2024-219", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: đích HATT <130, người lớn; mẩu: đích hạ HATTr cấp ở sản giật — khác quần thể (không mang thai, đích dài hạn)"}
+{"atom_id": "A-1154_2024-220", "record_id": "F-hypertension-155", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: thời gian hạ HA (2 giờ) — khác câu hỏi (mốc hậu sản)"}
+{"atom_id": "A-1154_2024-220", "record_id": "F-hypertension-154", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: thời gian hạ HA (2 giờ) — khác câu hỏi (mốc hậu sản)"}
+{"atom_id": "A-1154_2024-220", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: thời gian hạ HA (2 giờ) — khác câu hỏi (aspirin)"}
+{"atom_id": "A-1154_2024-220", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: thời gian hạ HA (2 giờ) — khác câu hỏi (aspirin)"}
+{"atom_id": "A-1154_2024-220", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: thời gian hạ HA (2 giờ) — khác câu hỏi (aspirin)"}
+{"atom_id": "A-1154_2024-222", "record_id": "F-hypertension-130", "decision": "match", "note": "cùng liều tấn công magie sulfat TM ở sản giật (WHO MCPC: 4 g; mẩu: 6 g dung dịch 15%)"}
+{"atom_id": "A-1154_2024-222", "record_id": "F-hypertension-136", "decision": "no", "note": "bản ghi: liều bổ sung 2 g khi tái phát; mẩu: liều tấn công TM 6 g — khác bước điều trị"}
+{"atom_id": "A-1154_2024-222", "record_id": "F-hypertension-133", "decision": "no", "note": "bản ghi: liều TB 10 g trong phác đồ TB; mẩu: liều tấn công TM 6 g — khác đường dùng"}
+{"atom_id": "A-1154_2024-222", "record_id": "F-hypertension-134", "decision": "no", "note": "bản ghi: duy trì tiêm bắp 5 g mỗi 4 giờ; mẩu: liều tấn công TM 6 g — khác bước và đường dùng"}
+{"atom_id": "A-1154_2024-223", "record_id": "F-hypertension-131", "decision": "match", "note": "cùng thời gian tiêm/truyền liều tấn công TM (WHO MCPC: 5 phút; mẩu: truyền chậm 20 phút)"}
+{"atom_id": "A-1154_2024-224", "record_id": "F-hypertension-132", "decision": "match", "note": "cùng tốc độ truyền duy trì magie sulfat TM (WHO: 1 g/giờ; mẩu: 2 g/giờ trong 4 giờ đầu)"}
+{"atom_id": "A-1154_2024-225", "record_id": "F-hypertension-131", "decision": "no", "note": "bản ghi: thời gian tiêm liều tấn công (5 phút); mẩu: thời gian duy trì 2 g/giờ — khác bước điều trị"}
+{"atom_id": "A-1154_2024-226", "record_id": "F-hypertension-132", "decision": "match", "note": "cùng tốc độ truyền duy trì magie sulfat TM (WHO: 1 g/giờ; mẩu: giảm còn 1 g/giờ sau 4 giờ)"}
+{"atom_id": "A-1154_2024-230", "record_id": "F-hypertension-136", "decision": "match", "note": "cùng liều magie sulfat bổ sung khi sản giật tái phát (WHO: 2 g TM; mẩu: lặp lại 2–4 g)"}
+{"atom_id": "A-1154_2024-230", "record_id": "F-hypertension-134", "decision": "no", "note": "bản ghi: duy trì tiêm bắp 5 g mỗi 4 giờ; mẩu: liều lặp lại khi tái phát — khác bước và đường dùng"}
+{"atom_id": "A-1154_2024-230", "record_id": "F-hypertension-130", "decision": "no", "note": "bản ghi: liều tấn công TM 4 g; mẩu: liều lặp lại khi sản giật tái phát — khác bước điều trị"}
+{"atom_id": "A-1154_2024-231", "record_id": "F-hypertension-131", "decision": "no", "note": "bản ghi: thời gian tiêm liều tấn công TM (5 phút); mẩu: liều lặp lại khi tái phát — khác bước điều trị"}
+{"atom_id": "A-1154_2024-232", "record_id": "F-hypertension-131", "decision": "no", "note": "bản ghi: thời gian tiêm liều tấn công (5 phút); mẩu: mốc co giật 20 phút để đổi thuốc — khác câu hỏi"}
+{"atom_id": "A-1154_2024-235", "record_id": "F-hypertension-130", "decision": "no", "note": "bản ghi: liều tấn công magie sulfat TM 4 g; mẩu: amobarbital 250 mg — khác thuốc (magie sulfat ≠ amobarbital)"}
+{"atom_id": "A-1154_2024-235", "record_id": "F-hypertension-136", "decision": "no", "note": "bản ghi: liều bổ sung magie sulfat 2 g; mẩu: amobarbital 250 mg — khác thuốc (magie sulfat ≠ amobarbital)"}
+{"atom_id": "A-1154_2024-235", "record_id": "F-hypertension-133", "decision": "no", "note": "bản ghi: liều TB 10 g trong phác đồ TB (sau 4 g TM); mẩu: amobarbital 250 mg — khác thuốc (magie sulfat ≠ amobarbital)"}
+{"atom_id": "A-1154_2024-236", "record_id": "F-hypertension-131", "decision": "no", "note": "bản ghi: tiêm magie sulfat (5 phút); mẩu: tiêm amobarbital (3 phút) — khác thuốc"}
+{"atom_id": "A-1154_2024-237", "record_id": "F-hypertension-130", "decision": "no", "note": "bản ghi: liều tấn công magie sulfat TM 4 g; mẩu: phenytoin 1250 mg — khác thuốc (magie sulfat ≠ phenytoin)"}
+{"atom_id": "A-1154_2024-237", "record_id": "F-hypertension-136", "decision": "no", "note": "bản ghi: liều bổ sung magie sulfat 2 g; mẩu: phenytoin 1250 mg — khác thuốc (magie sulfat ≠ phenytoin)"}
+{"atom_id": "A-1154_2024-237", "record_id": "F-hypertension-133", "decision": "no", "note": "bản ghi: liều TB 10 g trong phác đồ TB (sau 4 g TM); mẩu: phenytoin 1250 mg — khác thuốc (magie sulfat ≠ phenytoin)"}
+{"atom_id": "A-1154_2024-237", "record_id": "F-hypertension-134", "decision": "no", "note": "bản ghi: duy trì magie sulfat TB 5 g/4 giờ; mẩu: phenytoin 1250 mg — khác thuốc (magie sulfat ≠ phenytoin)"}
+{"atom_id": "A-1154_2024-238", "record_id": "F-hypertension-132", "decision": "no", "note": "bản ghi: truyền magie sulfat 1 g/giờ; mẩu: truyền phenytoin 50 mg/phút — khác thuốc"}
+{"atom_id": "A-1154_2024-246", "record_id": "F-hypertension-143", "decision": "match", "note": "cùng khoảng tuổi thai dùng corticoid trưởng thành phổi (WHO MCPC: 24–34; mẩu: 28–34 tuần)"}
+{"atom_id": "A-1154_2024-246", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: tuổi thai dùng corticoid — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-246", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: tuổi thai dùng corticoid — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-246", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: tuổi thai dùng corticoid — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-246", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: tuổi thai dùng corticoid — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-248", "record_id": "F-hypertension-141", "decision": "match", "note": "cùng liều dexamethasone TB mỗi lần để trưởng thành phổi thai (WHO MCPC: 6 mg)"}
+{"atom_id": "A-1154_2024-250", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: khoảng cách tiêm dexamethasone — khác slot"}
+{"atom_id": "A-1154_2024-250", "record_id": "F-hypertension-066", "decision": "no", "note": "bản ghi: khoảng cách 1–2 phút giữa lần đo HA; mẩu: khoảng cách tiêm dexamethasone — khác câu hỏi (đo HA)"}
+{"atom_id": "A-1154_2024-251", "record_id": "F-hypertension-142", "decision": "match", "note": "cùng liều betamethasone TB mỗi lần để trưởng thành phổi thai (WHO MCPC: 12 mg)"}
+{"atom_id": "A-1154_2024-253", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: khoảng cách tiêm betamethasone — khác slot"}
+{"atom_id": "A-1154_2024-253", "record_id": "F-hypertension-066", "decision": "no", "note": "bản ghi: khoảng cách 1–2 phút giữa lần đo HA; mẩu: khoảng cách tiêm betamethasone — khác câu hỏi (đo HA)"}
+{"atom_id": "A-1154_2024-255", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: mốc tuổi thai chấm dứt thai kỳ — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-255", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: mốc tuổi thai chấm dứt thai kỳ — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-255", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: mốc tuổi thai chấm dứt thai kỳ — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-255", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: mốc tuổi thai chấm dứt thai kỳ — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-255", "record_id": "F-hypertension-144", "decision": "no", "note": "bản ghi: chấm dứt thai kỳ ≥37+0 (TSG không nặng); mẩu: mốc tuổi thai chấm dứt thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-255", "record_id": "F-hypertension-145", "decision": "no", "note": "bản ghi: sinh ở tuần 37 (TSG không nặng); mẩu: mốc tuổi thai chấm dứt thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-262", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: mốc <20 tuần của động kinh — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-262", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: mốc <20 tuần của động kinh — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-262", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: mốc <20 tuần của động kinh — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-262", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: mốc <20 tuần của động kinh — khác can thiệp (aspirin)"}
+{"atom_id": "A-1154_2024-263", "record_id": "F-hypertension-155", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: mốc 20 tuần định nghĩa THA mạn — khác tiêu chí"}
+{"atom_id": "A-1154_2024-263", "record_id": "F-hypertension-154", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: mốc 20 tuần định nghĩa THA mạn — khác tiêu chí"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-hypertension-124", "decision": "no", "note": "bản ghi: chuyển thuốc tiêm sang uống <160/110; mẩu: ngưỡng khởi trị THA mạn thai kỳ — khác bước điều trị"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-hypertension-113", "decision": "match", "note": "cùng ngưỡng bắt đầu thuốc ở THA mạn khi mang thai (AHA 2025: ≥140/90; mẩu: ≥140/90)"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-hypertension-110", "decision": "no", "note": "bản ghi: ngưỡng THA nặng ≥160/110 ở TSG; mẩu: ngưỡng khởi trị THA mạn thai kỳ — khác câu hỏi (ngưỡng THA nặng)"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-hypertension-018", "decision": "no", "note": "bản ghi: khởi trị ≥150/90 ở ≥60 tuổi; mẩu: ngưỡng khởi trị THA mạn thai kỳ — khác quần thể (không mang thai)"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-hypertension-017", "decision": "no", "note": "bản ghi: khởi trị ≥160/90 ở ≥80 tuổi; mẩu: ngưỡng khởi trị THA mạn thai kỳ — khác quần thể (không mang thai)"}
+{"atom_id": "A-1154_2024-265", "record_id": "F-pilot-htn-03-4", "decision": "no", "note": "bản ghi: khởi trị ≥140/90, 41–59 tuổi; mẩu: ngưỡng khởi trị THA mạn thai kỳ — khác quần thể (không mang thai)"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-124", "decision": "no", "note": "bản ghi: chuyển thuốc tiêm sang uống <160/110; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác bước điều trị"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-032", "decision": "no", "note": "bản ghi: đích <140/90 ở ĐTĐ/BTM; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác quần thể (đích dài hạn ở bệnh kèm)"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-031", "decision": "no", "note": "bản ghi: đích <130/80 ở ĐTĐ/BTM; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác quần thể (đích dài hạn ở bệnh kèm)"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-029", "decision": "no", "note": "bản ghi: đích <130/80 ở ĐTĐ/BMV/đột quỵ/BTM; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-005", "decision": "no", "note": "bản ghi: HA lưu động 24 giờ ≥130/80; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác câu hỏi (chẩn đoán)"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-074", "decision": "no", "note": "bản ghi: JNC 7: >180/110 đánh giá/điều trị ngay; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-hypertension-113", "decision": "no", "note": "bản ghi: khởi trị THA mạn khi mang thai ≥140/90; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác câu hỏi (khởi trị)"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-pilot-htn-01-1", "decision": "no", "note": "bản ghi: chẩn đoán THA ≥130/80 (AHA 2025); mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác câu hỏi và quần thể"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-pilot-htn-01-3", "decision": "no", "note": "bản ghi: chẩn đoán THA ≥140/90 (WHO); mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác câu hỏi và quần thể (chẩn đoán)"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-pilot-htn-03-1", "decision": "no", "note": "bản ghi: khởi trị ≥130/80, 41–59 tuổi; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác câu hỏi và quần thể (khởi trị)"}
+{"atom_id": "A-1154_2024-267", "record_id": "F-pilot-htn-03-2", "decision": "no", "note": "bản ghi: khởi trị ≥140/90, <60 tuổi; mẩu: ngưỡng hạ HA khẩn ở THA mạn thai kỳ — khác câu hỏi và quần thể (khởi trị)"}
+{"atom_id": "A-1154_2024-269", "record_id": "F-hypertension-155", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: thời gian hạ HA ở THA mạn thai kỳ — khác câu hỏi (mốc hậu sản)"}
+{"atom_id": "A-1154_2024-269", "record_id": "F-hypertension-154", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: thời gian hạ HA ở THA mạn thai kỳ — khác câu hỏi (mốc hậu sản)"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: đích HATT <130 ở nguy cơ cao; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-hypertension-115", "decision": "no", "note": "bản ghi: khởi trị THA không nặng thai kỳ; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác slot (ngưỡng ≠ đích duy trì)"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-hypertension-114", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở thai phụ; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác slot (ngưỡng ≠ đích duy trì)"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: đích HATT <140, người lớn; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: đích HATT <140, <60 tuổi; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: đích HATT <130, người lớn; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-hypertension-112", "decision": "no", "note": "bản ghi: cấp cứu HATT ≥170 ở thai phụ; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác slot (ngưỡng ≠ đích duy trì)"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: đích HATT 120–129, 18–59 tuổi; mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-270", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: đích HATT, 18–59 tuổi (ESC/ESH); mẩu: HATT cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-271", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: đích HATT <130 ở nguy cơ cao; mẩu: HATTr cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-271", "record_id": "F-hypertension-115", "decision": "no", "note": "bản ghi: khởi trị THA không nặng thai kỳ; mẩu: HATTr cần duy trì ở THA mạn thai kỳ — khác slot (ngưỡng ≠ đích duy trì)"}
+{"atom_id": "A-1154_2024-271", "record_id": "F-hypertension-114", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở thai phụ; mẩu: HATTr cần duy trì ở THA mạn thai kỳ — khác slot (ngưỡng ≠ đích duy trì)"}
+{"atom_id": "A-1154_2024-271", "record_id": "F-hypertension-020", "decision": "no", "note": "bản ghi: HA 130–139 cân nhắc thuốc (tim mạch); mẩu: HATTr cần duy trì ở THA mạn thai kỳ — khác slot"}
+{"atom_id": "A-1154_2024-271", "record_id": "F-hypertension-019", "decision": "no", "note": "bản ghi: HATT ≥130 dùng thuốc ở bệnh tim mạch; mẩu: HATTr cần duy trì ở THA mạn thai kỳ — khác slot"}
+{"atom_id": "A-1154_2024-271", "record_id": "F-hypertension-112", "decision": "no", "note": "bản ghi: cấp cứu HATT ≥170 ở thai phụ; mẩu: HATTr cần duy trì ở THA mạn thai kỳ — khác slot (ngưỡng ≠ đích duy trì)"}
+{"atom_id": "A-1154_2024-271", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: đích HATT 120–129, 18–59 tuổi; mẩu: HATTr cần duy trì ở THA mạn thai kỳ — khác quần thể"}
+{"atom_id": "A-1154_2024-276", "record_id": "F-hypertension-155", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: tần suất đo HA 2 ngày đầu sau sinh — khác câu hỏi (mốc hậu sản)"}
+{"atom_id": "A-1154_2024-276", "record_id": "F-hypertension-154", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: tần suất đo HA 2 ngày đầu sau sinh — khác câu hỏi (mốc hậu sản)"}
+{"atom_id": "A-1154_2024-279", "record_id": "F-hypertension-124", "decision": "no", "note": "bản ghi: chuyển thuốc tiêm sang uống <160/110; mẩu: HA mục tiêu sau sinh ở THA mạn — khác câu hỏi (chuyển thuốc uống)"}
+{"atom_id": "A-1154_2024-279", "record_id": "F-hypertension-113", "decision": "no", "note": "bản ghi: khởi trị THA mạn khi mang thai ≥140/90; mẩu: HA mục tiêu sau sinh ở THA mạn — khác slot"}
+{"atom_id": "A-1154_2024-279", "record_id": "F-hypertension-029", "decision": "no", "note": "bản ghi: đích <130/80 ở ĐTĐ/BMV/đột quỵ/BTM; mẩu: HA mục tiêu sau sinh ở THA mạn — khác quần thể"}
+{"atom_id": "A-1154_2024-279", "record_id": "F-hypertension-031", "decision": "no", "note": "bản ghi: đích <130/80 ở ĐTĐ/BTM; mẩu: HA mục tiêu sau sinh ở THA mạn — khác quần thể (bệnh kèm, không mang thai)"}
+{"atom_id": "A-1154_2024-279", "record_id": "F-hypertension-032", "decision": "no", "note": "bản ghi: đích <140/90 ở ĐTĐ/BTM; mẩu: HA mục tiêu sau sinh ở THA mạn — khác quần thể (bệnh kèm, không mang thai)"}
+{"atom_id": "A-1154_2024-280", "record_id": "F-hypertension-155", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: thời điểm đánh giá lại HA sau sinh — khác câu hỏi (mốc xác định THA mạn)"}
+{"atom_id": "A-1154_2024-280", "record_id": "F-hypertension-154", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: thời điểm đánh giá lại HA sau sinh — khác câu hỏi (mốc xác định THA mạn)"}
+{"atom_id": "A-1154_2024-281", "record_id": "F-hypertension-124", "decision": "no", "note": "bản ghi: chuyển thuốc tiêm sang uống <160/110; mẩu: ngưỡng chuyển tim mạch sau sinh — khác bước điều trị"}
+{"atom_id": "A-1154_2024-281", "record_id": "F-hypertension-107", "decision": "no", "note": "bản ghi: chẩn đoán THA/TSG ≥140/90 sau 20 tuần; mẩu: ngưỡng chuyển tim mạch sau sinh — khác câu hỏi (chẩn đoán)"}
+{"atom_id": "A-1154_2024-281", "record_id": "F-hypertension-116", "decision": "no", "note": "bản ghi: dùng thuốc ≥160/110 ở TSG nặng/sản giật; mẩu: ngưỡng chuyển tim mạch sau sinh — khác câu hỏi"}
+{"atom_id": "A-1154_2024-281", "record_id": "F-hypertension-113", "decision": "no", "note": "bản ghi: khởi trị THA mạn khi mang thai ≥140/90; mẩu: ngưỡng chuyển tim mạch sau sinh — khác câu hỏi"}
+{"atom_id": "A-1154_2024-289", "record_id": "F-hypertension-152", "decision": "partial", "note": "cùng ngưỡng tiểu cầu giảm; bản ghi: dấu hiệu nặng của TSG (<100.000), mẩu: tiêu chuẩn HELLP (<150.000)"}
+{"atom_id": "A-1154_2024-297", "record_id": "F-hypertension-145", "decision": "no", "note": "bản ghi: sinh ở tuần 37 (TSG không nặng); mẩu: HELLP: chấm dứt thai kỳ ≥34 tuần — khác quần thể (TSG không nặng ≠ HELLP)"}
+{"atom_id": "A-1154_2024-297", "record_id": "F-hypertension-144", "decision": "no", "note": "bản ghi: chấm dứt thai kỳ ≥37+0 (TSG không nặng); mẩu: HELLP: chấm dứt thai kỳ ≥34 tuần — khác quần thể"}
+{"atom_id": "A-1154_2024-298", "record_id": "F-hypertension-145", "decision": "no", "note": "bản ghi: sinh ở tuần 37 (TSG không nặng); mẩu: HELLP: chấm dứt thai kỳ <23 tuần — khác quần thể (TSG không nặng ≠ HELLP)"}
+{"atom_id": "A-1154_2024-298", "record_id": "F-hypertension-144", "decision": "no", "note": "bản ghi: chấm dứt thai kỳ ≥37+0 (TSG không nặng); mẩu: HELLP: chấm dứt thai kỳ <23 tuần — khác quần thể"}
+{"atom_id": "A-1154_2024-308", "record_id": "F-hypertension-145", "decision": "no", "note": "bản ghi: sinh ở tuần 37 (TSG không nặng); mẩu: HELLP: trì hoãn 24–48 giờ — khác quần thể (TSG không nặng ≠ HELLP)"}
+{"atom_id": "A-1154_2024-308", "record_id": "F-hypertension-144", "decision": "no", "note": "bản ghi: chấm dứt thai kỳ ≥37+0 (TSG không nặng); mẩu: HELLP: trì hoãn 24–48 giờ — khác quần thể"}
+{"atom_id": "A-1154_2024-309", "record_id": "F-hypertension-155", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: HELLP: theo dõi sát sau sinh — khác câu hỏi (mốc xác định THA mạn)"}
+{"atom_id": "A-1154_2024-309", "record_id": "F-hypertension-154", "decision": "no", "note": "bản ghi: >12 tuần sau sinh là THA mạn; mẩu: HELLP: theo dõi sát sau sinh — khác câu hỏi (mốc xác định THA mạn)"}
+{"atom_id": "A-1154_2024-311", "record_id": "F-hypertension-116", "decision": "no", "note": "bản ghi: ngưỡng dùng thuốc ở TSG nặng (≥160/110); mẩu: ngưỡng sau sinh ở HELLP (>140/90) — khác bối cảnh"}
+{"atom_id": "A-1154_2024-311", "record_id": "F-hypertension-018", "decision": "no", "note": "bản ghi: khởi trị ≥150/90 ở ≥60 tuổi; mẩu: HELLP: ngưỡng thuốc hạ HA sau sinh — khác quần thể (người cao tuổi)"}
+{"atom_id": "A-1154_2024-311", "record_id": "F-hypertension-017", "decision": "no", "note": "bản ghi: khởi trị ≥160/90 ở ≥80 tuổi; mẩu: HELLP: ngưỡng thuốc hạ HA sau sinh — khác quần thể (người cao tuổi)"}
+{"atom_id": "A-1154_2024-311", "record_id": "F-hypertension-113", "decision": "no", "note": "bản ghi: khởi trị THA mạn khi mang thai ≥140/90; mẩu: HELLP: ngưỡng thuốc hạ HA sau sinh — khác bối cảnh"}
+{"atom_id": "A-1154_2024-311", "record_id": "F-hypertension-124", "decision": "no", "note": "bản ghi: chuyển thuốc tiêm sang uống <160/110; mẩu: HELLP: ngưỡng thuốc hạ HA sau sinh — khác bước điều trị"}
+{"atom_id": "A-1154_2024-315", "record_id": "F-hypertension-168", "decision": "match", "note": "cùng tuổi thai sàng lọc TSG giai đoạn 1 (FIGO: 11+0–13+6 tuần)"}
+{"atom_id": "A-1154_2024-315", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: tuổi thai sàng lọc giai đoạn 1 — khác can thiệp (aspirin ≠ sàng lọc)"}
+{"atom_id": "A-1154_2024-315", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: tuổi thai sàng lọc giai đoạn 1 — khác can thiệp (aspirin ≠ sàng lọc)"}
+{"atom_id": "A-1154_2024-315", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: tuổi thai sàng lọc giai đoạn 1 — khác can thiệp (aspirin ≠ sàng lọc)"}
+{"atom_id": "A-1154_2024-315", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: tuổi thai sàng lọc giai đoạn 1 — khác can thiệp (aspirin ≠ sàng lọc)"}
+{"atom_id": "A-1154_2024-337", "record_id": "F-hypertension-169", "decision": "partial", "note": "cùng yếu tố béo phì (BMI); khác mức nguy cơ: USPSTF BMI >30 = trung bình, mẩu BMI >35 = cao"}
+{"atom_id": "A-1154_2024-338", "record_id": "F-hypertension-170", "decision": "match", "note": "cùng ngưỡng tuổi mẹ của yếu tố nguy cơ TSG trung bình (USPSTF: ≥35; mẩu: >40)"}
+{"atom_id": "A-1154_2024-338", "record_id": "F-hypertension-171", "decision": "no", "note": "bản ghi: cách 2 lần mang thai >10 năm; mẩu: mẹ >40 tuổi (nguy cơ trung bình) — khác yếu tố nguy cơ"}
+{"atom_id": "A-1154_2024-339", "record_id": "F-hypertension-171", "decision": "match", "note": "cùng khoảng cách giữa 2 lần mang thai là yếu tố nguy cơ trung bình (USPSTF: >10 năm)"}
+{"atom_id": "A-1154_2024-339", "record_id": "F-hypertension-170", "decision": "no", "note": "bản ghi: tuổi mẹ ≥35 (nguy cơ trung bình); mẩu: cách 2 lần mang thai >10 năm — khác yếu tố nguy cơ"}
+{"atom_id": "A-1154_2024-343", "record_id": "F-hypertension-168", "decision": "no", "note": "bản ghi: sàng lọc TSG quý 1 (11+0–13+6); mẩu: mốc 24 tuần xếp con so/con rạ — khác slot (sàng lọc quý 1)"}
+{"atom_id": "A-1154_2024-343", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: mốc 24 tuần xếp con so/con rạ — khác câu hỏi"}
+{"atom_id": "A-1154_2024-343", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: mốc 24 tuần xếp con so/con rạ — khác câu hỏi"}
+{"atom_id": "A-1154_2024-343", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: mốc 24 tuần xếp con so/con rạ — khác câu hỏi"}
+{"atom_id": "A-1154_2024-343", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: mốc 24 tuần xếp con so/con rạ — khác câu hỏi"}
+{"atom_id": "A-1154_2024-343", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: mốc 24 tuần xếp con so/con rạ — khác câu hỏi"}
+{"atom_id": "A-1154_2024-350", "record_id": "F-hypertension-168", "decision": "no", "note": "bản ghi: sàng lọc TSG quý 1 (11+0–13+6); mẩu: sàng lọc giai đoạn 2 (19–25 tuần) — khác giai đoạn (quý 1 ≠ giai đoạn 2)"}
+{"atom_id": "A-1154_2024-350", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: sàng lọc giai đoạn 2 (19–25 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-350", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: sàng lọc giai đoạn 2 (19–25 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-350", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: sàng lọc giai đoạn 2 (19–25 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-350", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: sàng lọc giai đoạn 2 (19–25 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-350", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: sàng lọc giai đoạn 2 (19–25 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-351", "record_id": "F-hypertension-168", "decision": "no", "note": "bản ghi: sàng lọc TSG quý 1 (11+0–13+6); mẩu: sàng lọc giai đoạn 2 (30–38 tuần) — khác giai đoạn (quý 1 ≠ giai đoạn 2)"}
+{"atom_id": "A-1154_2024-351", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: sàng lọc giai đoạn 2 (30–38 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-351", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: sàng lọc giai đoạn 2 (30–38 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-351", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: sàng lọc giai đoạn 2 (30–38 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-351", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: sàng lọc giai đoạn 2 (30–38 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-351", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: sàng lọc giai đoạn 2 (30–38 tuần) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-352", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: sFlt-1/PlGF (nguy cơ cao) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-352", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: sFlt-1/PlGF (nguy cơ cao) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-352", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: sFlt-1/PlGF (nguy cơ cao) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-352", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: sFlt-1/PlGF (nguy cơ cao) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-352", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: sFlt-1/PlGF (nguy cơ cao) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-352", "record_id": "F-hypertension-168", "decision": "no", "note": "bản ghi: sàng lọc TSG quý 1 (11+0–13+6); mẩu: sFlt-1/PlGF (nguy cơ cao) — khác xét nghiệm (quý 1 ≠ sFlt-1/PlGF)"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: sFlt-1/PlGF (nghi TSG) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: sFlt-1/PlGF (nghi TSG) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: sFlt-1/PlGF (nghi TSG) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: sFlt-1/PlGF (nghi TSG) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-145", "decision": "no", "note": "bản ghi: sinh ở tuần 37 (TSG không nặng); mẩu: sFlt-1/PlGF (nghi TSG) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-144", "decision": "no", "note": "bản ghi: chấm dứt thai kỳ ≥37+0 (TSG không nặng); mẩu: sFlt-1/PlGF (nghi TSG) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-168", "decision": "no", "note": "bản ghi: sàng lọc TSG quý 1 (11+0–13+6); mẩu: sFlt-1/PlGF (nghi TSG) — khác xét nghiệm (quý 1 ≠ sFlt-1/PlGF)"}
+{"atom_id": "A-1154_2024-353", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: sFlt-1/PlGF (nghi TSG) — khác câu hỏi"}
+{"atom_id": "A-1154_2024-356", "record_id": "F-hypertension-169", "decision": "partial", "note": "cùng yếu tố béo phì (BMI); khác mức nguy cơ: USPSTF BMI >30 = trung bình, mẩu BMI ≥35 = cao"}
+{"atom_id": "A-1154_2024-359", "record_id": "F-hypertension-170", "decision": "match", "note": "cùng ngưỡng tuổi mẹ của yếu tố nguy cơ trung bình (USPSTF: ≥35; mẩu: >40)"}
+{"atom_id": "A-1154_2024-359", "record_id": "F-hypertension-171", "decision": "no", "note": "bản ghi: cách 2 lần mang thai >10 năm; mẩu: mẹ >40 tuổi (chỉ định dự phòng) — khác yếu tố nguy cơ"}
+{"atom_id": "A-1154_2024-360", "record_id": "F-hypertension-171", "decision": "match", "note": "cùng khoảng cách giữa 2 lần mang thai là yếu tố nguy cơ trung bình (USPSTF: >10 năm)"}
+{"atom_id": "A-1154_2024-360", "record_id": "F-hypertension-170", "decision": "no", "note": "bản ghi: tuổi mẹ ≥35 (nguy cơ trung bình); mẩu: cách 2 lần mang thai >10 năm — khác yếu tố nguy cơ"}
+{"atom_id": "A-1154_2024-369", "record_id": "F-hypertension-159", "decision": "match", "note": "cùng liều aspirin mỗi ngày dự phòng TSG ở thai phụ nguy cơ cao (FIGO: ~150 mg)"}
+{"atom_id": "A-1154_2024-369", "record_id": "F-hypertension-158", "decision": "match", "note": "cùng liều aspirin mỗi ngày dự phòng TSG ở thai phụ nguy cơ cao (USPSTF: 81 mg)"}
+{"atom_id": "A-1154_2024-369", "record_id": "F-hypertension-157", "decision": "match", "note": "cùng liều aspirin mỗi ngày dự phòng TSG ở thai phụ nguy cơ cao (WHO 2021: 75 mg)"}
+{"atom_id": "A-1154_2024-369", "record_id": "F-hypertension-166", "decision": "no", "note": "bản ghi: calci ăn vào thấp <800 mg/ngày; mẩu: liều aspirin 80–165 mg/ngày — khác thuốc (calci ≠ aspirin)"}
+{"atom_id": "A-1154_2024-369", "record_id": "F-hypertension-165", "decision": "no", "note": "bản ghi: calci 1,5–2 g/ngày; mẩu: liều aspirin 80–165 mg/ngày — khác thuốc (calci ≠ aspirin)"}
+{"atom_id": "A-1154_2024-369", "record_id": "F-hypertension-164", "decision": "no", "note": "bản ghi: calci 1,5–2,0 g/ngày; mẩu: liều aspirin 80–165 mg/ngày — khác thuốc (calci ≠ aspirin)"}
+{"atom_id": "A-1154_2024-370", "record_id": "F-hypertension-163", "decision": "no", "note": "bản ghi: aspirin ngừng ở 36 tuần; mẩu: aspirin bắt đầu muộn nhất <16 tuần — khác slot (ngừng ≠ bắt đầu muộn nhất)"}
+{"atom_id": "A-1154_2024-370", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: mốc sớm nhất bắt đầu aspirin (sau 12 tuần); mẩu: mốc muộn nhất (<16 tuần) — khác slot"}
+{"atom_id": "A-1154_2024-370", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: cửa sổ bắt đầu aspirin 11–14+6 tuần; mẩu: hạn muộn nhất <16 tuần — khác slot (cửa sổ ≠ hạn)"}
+{"atom_id": "A-1154_2024-370", "record_id": "F-hypertension-160", "decision": "match", "note": "cùng tuổi thai muộn nhất bắt đầu aspirin (WHO 2021: trước/đến 20 tuần; mẩu: <16 tuần)"}
+{"atom_id": "A-1154_2024-370", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: aspirin bắt đầu muộn nhất <16 tuần — khác câu hỏi"}
+{"atom_id": "A-1154_2024-371", "record_id": "F-hypertension-163", "decision": "match", "note": "cùng tuổi thai ngừng aspirin (FIGO: đến 36 tuần; mẩu: duy trì đến 36 tuần)"}
+{"atom_id": "A-1154_2024-371", "record_id": "F-hypertension-162", "decision": "no", "note": "bản ghi: aspirin bắt đầu sau 12 tuần; mẩu: aspirin duy trì đến 36 tuần — khác slot (bắt đầu ≠ duy trì đến)"}
+{"atom_id": "A-1154_2024-371", "record_id": "F-hypertension-161", "decision": "no", "note": "bản ghi: aspirin bắt đầu 11–14+6 tuần; mẩu: aspirin duy trì đến 36 tuần — khác slot (bắt đầu ≠ duy trì đến)"}
+{"atom_id": "A-1154_2024-371", "record_id": "F-hypertension-160", "decision": "no", "note": "bản ghi: aspirin bắt đầu ≤20 tuần; mẩu: aspirin duy trì đến 36 tuần — khác slot (bắt đầu ≠ duy trì đến)"}
+{"atom_id": "A-1154_2024-371", "record_id": "F-hypertension-143", "decision": "no", "note": "bản ghi: tuổi thai dùng corticoid 24–34 tuần; mẩu: aspirin duy trì đến 36 tuần — khác câu hỏi (corticoid ≠ aspirin)"}
