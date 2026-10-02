@@ -1,0 +1,76 @@
+{"atom_id": "A-3610_2015-p001-098", "record_id": "F-acute_infect_tox-159", "decision": "partial", "note": "cùng liều than hoạt g/kg; bản ghi chỉ nhũ nhi, đơn liều; mẩu: trẻ em, ngộ độc barbiturat, đa liều"}
+{"atom_id": "A-3610_2015-p100-122", "record_id": "F-acute_infect_tox-199", "decision": "no", "note": "[mã chặn thuốc] cặp thật: cùng 24–48 giờ kháng histamin→steroid; mẩu nêu HTKN, bản ghi nêu prednisolon"}
+{"atom_id": "A-3610_2015-p100-136", "record_id": "F-acute_infect_tox-040", "decision": "no", "note": "[mã chặn đơn vị] cùng 0,01 mg/kg, nhưng bản ghi gộp thêm trần 0,5 mg không đổi được sang mg/kg"}
+{"atom_id": "A-3610_2015-p100-137", "record_id": "F-acute_infect_tox-040", "decision": "no", "note": "[mã chặn đơn vị] cùng trần 0,5 mg, nhưng bản ghi gộp thêm 0,01 mg/kg không đổi được sang mg"}
+{"atom_id": "A-3610_2015-p133-005", "record_id": "F-acute_infect_tox-024", "decision": "match", "note": "cùng liều adrenalin tiêm bắp ở người lớn (AAAAI 2023): tối đa 0,5 mg ↔ 0,3–0,5 ml dd 1/1000"}
+{"atom_id": "A-3610_2015-p133-005", "record_id": "F-acute_infect_tox-019", "decision": "match", "note": "cùng liều adrenalin tiêm bắp ở thiếu niên và người lớn (WAO 2020): 0,5 mg ↔ 0,3–0,5 ml dd 1/1000"}
+{"atom_id": "A-3610_2015-p133-005", "record_id": "F-acute_infect_tox-001", "decision": "match", "note": "cùng liều adrenalin tiêm bắp ở người lớn và trẻ > 12 tuổi (RCUK 2021): 500 µg ↔ 0,3–0,5 ml dd 1/1000"}
+{"atom_id": "A-3610_2015-p166-003", "record_id": "F-acute_infect_tox-019", "decision": "match", "note": "cùng liều adrenalin tiêm bắp mỗi lần ở thiếu niên và người lớn (WAO 2020): 0,5 mg ↔ 0,3–0,5 mg"}
+{"atom_id": "A-3610_2015-p166-003", "record_id": "F-acute_infect_tox-001", "decision": "match", "note": "cùng liều adrenalin tiêm bắp mỗi lần ở người lớn và trẻ > 12 tuổi (RCUK 2021): 500 µg ↔ 0,3–0,5 mg"}
+{"atom_id": "A-3610_2015-p166-003", "record_id": "F-acute_infect_tox-024", "decision": "match", "note": "cùng liều adrenalin tiêm bắp mỗi lần ở người lớn (AAAAI 2023): tối đa 0,5 mg ↔ 0,3–0,5 mg"}
+{"atom_id": "A-3610_2015-p166-003", "record_id": "F-acute_infect_tox-030", "decision": "match", "note": "cùng liều adrenalin tiêm bắp mỗi lần ở người lớn và thiếu niên (WMF 2008): 500 µg ↔ 0,3–0,5 mg"}
+{"atom_id": "A-3610_2015-p199-065", "record_id": "F-acute_infect_tox-084", "decision": "no", "note": "khác bệnh, thuốc, slot: thời gian kháng sinh thương hàn nhẹ; mẩu: D-penicillamin trong ngộ độc chì"}
+{"atom_id": "A-3610_2015-p199-123", "record_id": "F-acute_infect_tox-123", "decision": "no", "note": "khác bệnh, thuốc, slot: ciprofloxacin 3 ngày trong lỵ; mẩu: mốc 2 tháng chì máu không giảm"}
+{"atom_id": "A-3610_2015-p199-123", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "khác bệnh, slot: fluoroquinolon 7–10 ngày trong thương hàn; mẩu: mốc 2 tháng chì máu không giảm"}
+{"atom_id": "A-5642_2015-p001-042", "record_id": "F-acute_infect_tox-231", "decision": "no", "note": "khác thuốc, slot: tuổi chống chỉ định promethazin < 2 tuổi; mẩu: ngưỡng tuổi mức liều kháng sinh VMNNK"}
+{"atom_id": "A-5642_2015-p001-095", "record_id": "F-acute_infect_tox-094", "decision": "no", "note": "khác slot: thời gian dexamethason trong VMNNK; mẩu: khoảng cách 2 liều vắc xin Hib"}
+{"atom_id": "A-5642_2015-p001-095", "record_id": "F-acute_infect_tox-090", "decision": "no", "note": "khác slot: thời gian kháng sinh viêm màng não do Hib; mẩu: khoảng cách 2 liều vắc xin Hib"}
+{"atom_id": "A-5642_2015-p001-101", "record_id": "F-acute_infect_tox-228", "decision": "no", "note": "khác slot: tuổi tối đa nhóm trẻ em tiêm vaccin thủy đậu; mẩu: thời gian acyclovir uống"}
+{"atom_id": "A-5642_2015-p001-156", "record_id": "F-acute_infect_tox-077", "decision": "no", "note": "khác bệnh: ampicillin cho người mang khuẩn thương hàn (100 mg/kg/ngày); mẩu: liều ampicillin trong VMNNK"}
+{"atom_id": "A-5642_2015-p001-162", "record_id": "F-acute_infect_tox-055", "decision": "no", "note": "bản ghi chỉ bước tăng diazepam 5 mg/lần; mẩu: liều tối đa mỗi ngày 240 mg — khác slot, dễ xung đột giả"}
+{"atom_id": "A-5642_2015-p030-042", "record_id": "F-acute_infect_tox-058", "decision": "match", "note": "cùng khoảng cách mũi 1→2 vaccin uốn ván ở người đã khỏi uốn ván (CDC/ACIP, Td): ≥ 4 tuần"}
+{"atom_id": "A-5642_2015-p030-042", "record_id": "F-acute_infect_tox-062", "decision": "partial", "note": "cùng khoảng cách mũi 1→2; bản ghi: người chưa miễn dịch nói chung (gồm khỏi uốn ván); mẩu: đã mắc uốn ván"}
+{"atom_id": "A-5642_2015-p030-043", "record_id": "F-acute_infect_tox-058", "decision": "no", "note": "khác slot: bản ghi khoảng cách mũi 1→2; mẩu: khoảng cách mũi 2→3 vaccin uốn ván"}
+{"atom_id": "A-5642_2015-p030-043", "record_id": "F-acute_infect_tox-062", "decision": "no", "note": "khác slot: bản ghi khoảng cách mũi 1→2; mẩu: khoảng cách mũi 2→3 vaccin uốn ván"}
+{"atom_id": "A-5642_2015-p030-044", "record_id": "F-acute_infect_tox-058", "decision": "no", "note": "khác slot: bản ghi khoảng cách mũi 1→2; mẩu: khoảng cách tiêm nhắc lại sau mũi 3"}
+{"atom_id": "A-5642_2015-p030-067", "record_id": "F-malaria_whitmore-115", "decision": "no", "note": "khác bệnh, slot: kháng sinh uống duy trì Whitmore ≥ 3 tháng; mẩu: KST sốt rét tồn tại đến 7 ngày"}
+{"atom_id": "A-5642_2015-p030-116", "record_id": "F-acute_infect_tox-078", "decision": "match", "note": "cùng thời gian ampicillin + probenecid ở người mang khuẩn thương hàn (WHO 2003): 6 tuần"}
+{"atom_id": "A-5642_2015-p030-116", "record_id": "F-acute_infect_tox-085", "decision": "no", "note": "khác quần thể: thương hàn nặng (10 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-116", "record_id": "F-acute_infect_tox-084", "decision": "no", "note": "khác quần thể: thương hàn nhẹ cấp tính (7 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-116", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "khác quần thể: thương hàn cấp ở trẻ (7–10 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-116", "record_id": "F-acute_infect_tox-070", "decision": "no", "note": "khác quần thể: thương hàn nặng/biến chứng (10–14 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-116", "record_id": "F-acute_infect_tox-069", "decision": "no", "note": "khác quần thể: thương hàn cấp chưa biến chứng (5–7 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-118", "record_id": "F-acute_infect_tox-078", "decision": "match", "note": "cùng thời gian amoxicillin + probenecid ở người mang khuẩn thương hàn (WHO 2003): 6 tuần"}
+{"atom_id": "A-5642_2015-p030-118", "record_id": "F-acute_infect_tox-085", "decision": "no", "note": "khác quần thể: thương hàn nặng (10 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-118", "record_id": "F-acute_infect_tox-084", "decision": "no", "note": "khác quần thể: thương hàn nhẹ cấp tính (7 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-118", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "khác quần thể: thương hàn cấp ở trẻ (7–10 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-118", "record_id": "F-acute_infect_tox-070", "decision": "no", "note": "khác quần thể: thương hàn nặng/biến chứng (10–14 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-118", "record_id": "F-acute_infect_tox-069", "decision": "no", "note": "khác quần thể: thương hàn cấp chưa biến chứng (5–7 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-122", "record_id": "F-acute_infect_tox-078", "decision": "match", "note": "cùng thời gian co-trimoxazol ở người mang khuẩn thương hàn (WHO 2003): 6 tuần"}
+{"atom_id": "A-5642_2015-p030-122", "record_id": "F-acute_infect_tox-085", "decision": "no", "note": "khác quần thể: thương hàn nặng (10 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-122", "record_id": "F-acute_infect_tox-084", "decision": "no", "note": "khác quần thể: thương hàn nhẹ cấp tính (7 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-122", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "khác quần thể: thương hàn cấp ở trẻ (7–10 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-122", "record_id": "F-acute_infect_tox-070", "decision": "no", "note": "khác quần thể: thương hàn nặng/biến chứng (10–14 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-122", "record_id": "F-acute_infect_tox-069", "decision": "no", "note": "khác quần thể: thương hàn cấp chưa biến chứng (5–7 ngày); mẩu: người mang khuẩn thương hàn"}
+{"atom_id": "A-5642_2015-p030-210", "record_id": "F-resp_infection-078", "decision": "no", "note": "khác slot: ngưỡng tuổi nhóm cao tuổi nguy cơ cúm nặng (UKHSA); mẩu: thời gian dự phòng oseltamivir"}
+{"atom_id": "A-5642_2015-p030-210", "record_id": "F-resp_infection-048", "decision": "no", "note": "khác slot: ngưỡng tuổi nhóm cao tuổi nguy cơ cúm nặng (IDSA); mẩu: thời gian dự phòng oseltamivir"}
+{"atom_id": "A-5642_2015-p030-210", "record_id": "F-resp_infection-022", "decision": "no", "note": "khác slot: ngưỡng tuổi nhóm cao tuổi nguy cơ cúm nặng (WHO); mẩu: thời gian dự phòng oseltamivir"}
+{"atom_id": "A-5642_2015-p059-093", "record_id": "F-acute_infect_tox-065", "decision": "no", "note": "khác bệnh, slot: khoảng cách mũi nhắc uốn ván lần 4; mẩu: khoảng cách 2 lần xét nghiệm huyết thanh dịch hạch"}
+{"atom_id": "A-5642_2015-p059-291", "record_id": "F-malaria_whitmore-102", "decision": "partial", "note": "cùng thuốc TM đầu tay (ceftazidim); bản ghi: người lớn điều trị khoa thường, không ICU; mẩu: NKH mọi mức độ"}
+{"atom_id": "A-5642_2015-p059-291", "record_id": "F-malaria_whitmore-126", "decision": "partial", "note": "cùng thuốc TM đầu tay (ceftazidim); bản ghi: bệnh không biến chứng, bối cảnh khẩn cấp Mỹ; mẩu: NKH mọi mức độ"}
+{"atom_id": "A-5642_2015-p059-291", "record_id": "F-malaria_whitmore-127", "decision": "no", "note": "bản ghi: phác đồ thể nặng/ICU/thần kinh (meropenem, là thuốc thay thế của MoH); mẩu: thuốc đề nghị chung"}
+{"atom_id": "A-5642_2015-p059-292", "record_id": "F-malaria_whitmore-127", "decision": "no", "note": "bản ghi: thuốc đầu tay cho thể nặng/ICU/thần kinh; mẩu: kháng sinh thay thế (khác câu hỏi)"}
+{"atom_id": "A-5642_2015-p059-292", "record_id": "F-malaria_whitmore-103", "decision": "no", "note": "bản ghi: thuốc đầu tay ở ICU; mẩu: kháng sinh thay thế (khác câu hỏi)"}
+{"atom_id": "A-5642_2015-p059-293", "record_id": "F-malaria_whitmore-129", "decision": "match", "note": "cùng liều ceftazidim TM mỗi lần ở người lớn Whitmore (HHS/CDC): tối đa 2 g"}
+{"atom_id": "A-5642_2015-p059-293", "record_id": "F-malaria_whitmore-104", "decision": "match", "note": "cùng liều ceftazidim TM mỗi lần ở người lớn Whitmore (NT Health): 2 g (mỗi 6 giờ)"}
+{"atom_id": "A-5642_2015-p059-294", "record_id": "F-malaria_whitmore-130", "decision": "match", "note": "cùng khoảng cách liều ceftazidim TM ở Whitmore (HHS/CDC): mỗi 8 giờ"}
+{"atom_id": "A-5642_2015-p059-294", "record_id": "F-malaria_whitmore-105", "decision": "match", "note": "cùng khoảng cách liều ceftazidim TM ở Whitmore (NT Health): mỗi 6 giờ"}
+{"atom_id": "A-5642_2015-p059-294", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot: thời gian giai đoạn tấn công ≥ 2 tuần; mẩu: khoảng cách giữa hai liều ceftazidim"}
+{"atom_id": "A-5642_2015-p059-296", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot, thuốc: thời gian giai đoạn tấn công ≥ 2 tuần; mẩu: khoảng cách hai liều imipenem"}
+{"atom_id": "A-5642_2015-p059-297", "record_id": "F-malaria_whitmore-107", "decision": "match", "note": "cùng liều meropenem TM mỗi lần ở người lớn Whitmore (NT Health, ICU): 1 g mỗi 8 giờ"}
+{"atom_id": "A-5642_2015-p059-297", "record_id": "F-malaria_whitmore-131", "decision": "match", "note": "cùng liều meropenem TM mỗi lần ở người lớn Whitmore (HHS/CDC): tối đa 1 g mỗi 8 giờ"}
+{"atom_id": "A-5642_2015-p059-297", "record_id": "F-malaria_whitmore-109", "decision": "no", "note": "khác quần thể: Whitmore thể thần kinh (2 g mỗi 8 giờ); mẩu: nhiễm khuẩn huyết nói chung"}
+{"atom_id": "A-5642_2015-p059-298", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot: thời gian giai đoạn tấn công ≥ 2 tuần; mẩu: khoảng cách giữa hai liều meropenem"}
+{"atom_id": "A-TT51_2017-018", "record_id": "F-acute_infect_tox-018", "decision": "partial", "note": "cùng thời gian theo dõi sau phản vệ; bản ghi: đã ổn định, ≥ 6 giờ (RCUK 2008); mẩu: mọi ca, ≥ 24 giờ"}
+{"atom_id": "A-TT51_2017-018", "record_id": "F-acute_infect_tox-017", "decision": "partial", "note": "cùng thời gian theo dõi sau phản vệ; bản ghi: sau hết triệu chứng, phân tầng 2/6/12 giờ; mẩu: mọi ca, ≥ 24 giờ"}
+{"atom_id": "A-TT51_2017-031", "record_id": "F-acute_infect_tox-033", "decision": "partial", "note": "cùng liều adrenalin 1:1000 tiêm bắp; bản ghi chỉ nhũ nhi < 6 tháng (WMF); mẩu: sơ sinh/trẻ < 10 kg"}
+{"atom_id": "A-TT51_2017-031", "record_id": "F-acute_infect_tox-032", "decision": "partial", "note": "cùng liều adrenalin tiêm bắp; bản ghi trẻ 6 tháng–6 tuổi (WMF) chỉ trùng phần trẻ ≥ 6 tháng của nhóm < 10 kg"}
+{"atom_id": "A-TT51_2017-032", "record_id": "F-acute_infect_tox-032", "decision": "match", "note": "cùng liều adrenalin 1:1000 tiêm bắp: WMF trẻ 6 tháng–6 tuổi (120 µg) chứa trẻ ~10 kg"}
+{"atom_id": "A-TT51_2017-033", "record_id": "F-pilot-anaphylaxis_ocr-05-2", "decision": "match", "note": "cùng liều adrenalin tiêm bắp theo cân nặng (WAO); bản ghi dựng riêng cho ô trẻ ~20 kg"}
+{"atom_id": "A-TT51_2017-033", "record_id": "F-acute_infect_tox-032", "decision": "partial", "note": "cùng liều adrenalin tiêm bắp; WMF trẻ 6 tháng–6 tuổi, trẻ ~20 kg sát cuối băng (≈ 5–6 tuổi)"}
+{"atom_id": "A-TT51_2017-033", "record_id": "F-acute_infect_tox-031", "decision": "partial", "note": "cùng liều adrenalin tiêm bắp; WMF trẻ 6–12 tuổi, trẻ ~20 kg sát đầu băng (≈ 6 tuổi)"}
+{"atom_id": "A-TT51_2017-034", "record_id": "F-acute_infect_tox-031", "decision": "partial", "note": "cùng liều adrenalin tiêm bắp; WMF trẻ 6–12 tuổi, mẩu trẻ > 30 kg gồm cả trẻ > 12 tuổi"}
+{"atom_id": "A-TT51_2017-034", "record_id": "F-acute_infect_tox-030", "decision": "partial", "note": "cùng liều adrenalin tiêm bắp; WMF thiếu niên và người lớn, mẩu trẻ > 30 kg gồm cả trẻ 6–12 tuổi"}
+{"atom_id": "A-TT51_2017-035", "record_id": "F-acute_infect_tox-030", "decision": "match", "note": "cùng liều adrenalin 1:1000 tiêm bắp ở người lớn (WMF): 500 µg (0,5 ml)"}
+{"atom_id": "A-TT51_2017-116", "record_id": "F-acute_infect_tox-119", "decision": "no", "note": "khác bệnh, thuốc, slot: thời gian fluoroquinolon trong lỵ; mẩu: thời gian giảm dần prednisolon"}
+{"atom_id": "A-TT51_2017-116", "record_id": "F-acute_infect_tox-198", "decision": "no", "note": "khác bệnh, slot: prednisolon 5–7 ngày cho phản ứng muộn sau kháng nọc; mẩu: giảm liều 2 tháng, phản vệ vô căn"}
