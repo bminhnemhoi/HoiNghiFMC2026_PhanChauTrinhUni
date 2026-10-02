@@ -79,11 +79,6 @@
 {"atom_id": "A-3610_2015-p100-121", "record_id": "F-acute_infect_tox-186", "decision": "no", "note": "khác slot: bản ghi thời gian truyền kháng nọc (trẻ em); mẩu: thời gian dùng chlorpheniramine (trẻ em)"}
 {"atom_id": "A-3610_2015-p100-121", "record_id": "F-acute_infect_tox-185", "decision": "no", "note": "khác slot: bản ghi thời gian truyền kháng nọc; mẩu: thời gian dùng chlorpheniramine (trẻ em)"}
 {"atom_id": "A-3610_2015-p100-121", "record_id": "F-acute_infect_tox-082", "decision": "no", "note": "khác thuốc, bệnh: bản ghi thời gian fluoroquinolon thương hàn trẻ em; mẩu: thời gian dùng chlorpheniramine (trẻ em)"}
-{"atom_id": "A-3610_2015-p100-122", "record_id": "F-acute_infect_tox-186", "decision": "no", "note": "khác slot: bản ghi thời gian truyền kháng nọc (trẻ em); mẩu: thời gian kháng histamin thất bại thì chuyển steroid"}
-{"atom_id": "A-3610_2015-p100-122", "record_id": "F-acute_infect_tox-185", "decision": "no", "note": "khác slot: bản ghi thời gian truyền kháng nọc; mẩu: thời gian kháng histamin thất bại thì chuyển steroid"}
-{"atom_id": "A-3610_2015-p100-122", "record_id": "F-acute_infect_tox-124", "decision": "no", "note": "khác bệnh: bản ghi kháng sinh sớm trong nhiễm khuẩn huyết; mẩu: thời gian kháng histamin thất bại thì chuyển steroid"}
-{"atom_id": "A-3610_2015-p100-122", "record_id": "F-acute_infect_tox-128", "decision": "no", "note": "khác thuốc, bệnh: bản ghi cửa sổ hiệu quả NAC (paracetamol); mẩu: thời gian kháng histamin thất bại thì chuyển steroid"}
-{"atom_id": "A-3610_2015-p100-122", "record_id": "F-acute_infect_tox-127", "decision": "no", "note": "khác thuốc, bệnh: bản ghi cửa sổ hiệu quả NAC (paracetamol); mẩu: thời gian kháng histamin thất bại thì chuyển steroid"}
 {"atom_id": "A-3610_2015-p100-124", "record_id": "F-acute_infect_tox-196", "decision": "match", "note": "cùng liều prednisolon mỗi lần ở người lớn khi phản ứng muộn sau kháng nọc: 5 mg mỗi 6 giờ"}
 {"atom_id": "A-3610_2015-p100-125", "record_id": "F-acute_infect_tox-197", "decision": "match", "note": "cùng liều prednisolon mỗi ngày ở trẻ em khi phản ứng muộn sau kháng nọc: 0,7 mg/kg/ngày chia nhiều lần"}
 {"atom_id": "A-3610_2015-p100-126", "record_id": "F-acute_infect_tox-198", "decision": "match", "note": "cùng thời gian dùng prednisolon khi phản ứng muộn sau kháng nọc: 5–7 ngày"}

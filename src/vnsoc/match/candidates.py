@@ -77,21 +77,23 @@ def same_drug_context(atom: dict, rec: dict) -> bool:
     return not (mine and theirs) or bool(mine & theirs)
 
 
+def convertible(it: dict, atom: dict) -> bool:
+    from vnsoc import normalize_vi as nv
+
+    return it.get("lo") is not None and nv.Num(float(it["lo"]), float(it["hi"]), it.get("unit") or atom.get("unit")).to(
+        atom.get("unit"), atom.get("context") or {}) is not None
+
+
 def compatible(atom: dict, rec: dict) -> bool:
     kind = atom.get("value_kind")
     items = rec.get("values") or []
     if not items or not same_drug_context(atom, rec):
         return False
     if kind == "num":
-        from vnsoc import normalize_vi as nv
-
-        for it in items:
-            if it.get("lo") is None:
-                return False
-            if nv.Num(float(it["lo"]), float(it["hi"]), it.get("unit") or atom.get("unit")).to(
-                    atom.get("unit"), atom.get("context") or {}) is None:
-                return False
-        return True
+        # derived items (computed by the collector, flagged derived=True) never count in conflict status; an
+        # unconvertible one must not hide the record's own values (acute store update, 2/10/2026: 7 records)
+        prim = [it for it in items if not it.get("derived")]
+        return bool(prim) and all(it.get("lo") is not None and convertible(it, atom) for it in prim)
     if kind == "bp":
         return all(it.get("sys") is not None for it in items)
     if kind == "schedule":

@@ -101,3 +101,11 @@ def test_condition_keywords_add_secondary_groups():
     assert c.groups_for(b, groups, kw) == ["tb", "hiv_pmtct"]
     s = {"guideline": "5642/2015", "disease": "Nhiễm khuẩn huyết", "condition": "Nhiễm khuẩn huyết do Burkholderia pseudomallei"}
     assert c.groups_for(s, groups, kw) == ["acute_infect_tox", "malaria_whitmore"]
+
+
+def test_unconvertible_derived_items_do_not_block_a_record():
+    a = _atom(intervention="liều", unit="mg/kg", vn=[{"lo": 10, "hi": 10, "unit": "mg/kg"}])
+    rec = _rec("F-1", "liều", [{"lo": 10, "hi": 10, "unit": "mg/kg"}, {"lo": 350, "hi": 350, "unit": "mg/m2", "derived": True}])
+    assert c.compatible(a, rec)
+    assert not c.compatible(a, _rec("F-2", "liều", [{"lo": 350, "hi": 350, "unit": "mg/m2", "derived": True}]))
+    assert not c.compatible(a, _rec("F-3", "liều", [{"lo": 350, "hi": 350, "unit": "mg/m2"}]))
