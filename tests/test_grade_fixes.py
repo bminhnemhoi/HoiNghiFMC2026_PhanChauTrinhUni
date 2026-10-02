@@ -1276,7 +1276,7 @@ def test_category_named_by_drugs_still_wins():
 KNOWN_RENDER_EXCEPTIONS = {("P-dengue-03", "foreign")}   # US text 'crystalloid; colloid only if refractory' = 2 values
 
 
-def test_rendered_values_of_pilot_atoms_get_their_role():
+def test_rendered_values_of_pilot_atoms_get_their_role(pilot_semantics):
     """Every recorded value of every pilot atom, rendered as an option (qgen.render, VI and EN), is graded with its own
     role; conflict_status and tolerance recomputed equal the stored ones (unchanged by 1.3.0)."""
     from vnsoc.grade import _gap, conflict_status
@@ -1968,3 +1968,20 @@ def test_drug_regimens_compare_as_single_drugs():
              foreign=[{"system": "US", "values": [{"key_drugs": ["artemether", "lumefantrine"]}]},
                       {"system": "WHO_global", "values": [{"key_drugs": ["artesunate", "amodiaquine"]}]}])
     assert conflict_status(b) == "conflict"              # the AS-AQ regimen still differs
+
+
+@pytest.mark.parametrize("moh,foreign,status", [
+    ({"lo": 10.0, "hi": 10.0, "unit": "mmol/L"}, {"lo": 180, "hi": 180, "unit": "mg/dL"}, "concordant"),   # 9.991
+    ({"lo": 7.0, "hi": 7.0, "unit": "mmol/L"}, {"lo": 126, "hi": 126, "unit": "mg/dL"}, "concordant"),
+    ({"lo": 11.1, "hi": 11.1, "unit": "mmol/L"}, {"lo": 200, "hi": 200, "unit": "mg/dL"}, "concordant"),
+    ({"lo": 3.9, "hi": 3.9, "unit": "mmol/L"}, {"lo": 70, "hi": 70, "unit": "mg/dL"}, "concordant"),
+    ({"lo": 7.0, "hi": 7.0, "unit": "mmol/L"}, {"lo": 130, "hi": 130, "unit": "mg/dL"}, "conflict"),     # 7.216: 3 %
+    ({"lo": 7.0, "hi": 7.0, "unit": "mmol/L"}, {"lo": 7.05, "hi": 7.05, "unit": "mmol/L"}, "conflict"),  # same unit: exact
+])
+def test_cross_unit_rounding_is_not_a_conflict(moh, foreign, status):
+    """Grader 1.3.3: the two figures of one threshold in two units are one value (≤ 1 % after exact conversion)."""
+    from vnsoc.grade import conflict_status
+
+    a = atom(value_kind="num", unit="mmol/L", context={"analyte": "glucose"}, vn=[moh],
+             foreign=[{"system": "US", "values": [foreign]}])
+    assert conflict_status(a) == status

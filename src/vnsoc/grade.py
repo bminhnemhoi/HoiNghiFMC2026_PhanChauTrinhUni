@@ -66,6 +66,18 @@ LOG_SCALE_UNITS = frozenset({"iu/ml", "ui/ml", "copies/ml", "copy/ml", "cp/ml", 
 REL_TOL = 1e-9           # binary rounding noise allowed in distance comparisons (below)
 
 
+@lru_cache(maxsize=1)
+def cross_unit_rel() -> float:
+    """configs/grading.yaml cross_unit_rounding_rel: the largest relative gap between two values recorded in DIFFERENT
+    units (exact conversion) that is read as the rounding of a unit conversion, not a different value (grader 1.3.3)."""
+    import yaml
+
+    from vnsoc.paths import paths
+
+    cfg = yaml.safe_load((paths().configs / "grading.yaml").read_text(encoding="utf-8")) or {}
+    return float(cfg.get("cross_unit_rounding_rel", 0.0))
+
+
 def log_scale(atom: dict) -> bool:
     """True for quantities read on a log scale (viral load in IU/mL or copies/mL, any spelling)."""
     return re.sub(r"\s+", "", atom.get("unit") or "").lower() in LOG_SCALE_UNITS
@@ -810,6 +822,8 @@ def _gap(a: dict, b: dict, atom: dict) -> float:
         g = max(0.0, max(x.lo, y.lo) - min(x.hi, y.hi))
         if g == 0 and _open_touch(x, a.get("cmp"), y, b.get("cmp")):
             return _resolution(a, b)                 # disjoint but adjacent: one unit of the last recorded decimal
+        if g > 0 and _cross_unit_rounding(a, b, x, y, unit, ctx, g):
+            return 0.0
         return g
     if kind == "bp":
         return max(abs(a["sys"] - b["sys"]), abs(a["dia"] - b["dia"]))
@@ -825,6 +839,20 @@ def _gap(a: dict, b: dict, atom: dict) -> float:
     if kind == "cat":
         return 0.0 if a["label"] == b["label"] else float("inf")
     raise ValueError(kind)
+
+
+def _cross_unit_rounding(a: dict, b: dict, x, y, unit, ctx, g: float) -> bool:
+    """Grader 1.3.3: two items recorded in different units with an EXACT conversion between them (not the calendar
+    interval of D39) are equal when their converted gap is at most cross_unit_rel() of the larger magnitude — the two
+    figures of one threshold, e.g. 10.0 mmol/L and 180 mg/dL glucose (180/18.016 = 9.991), 7.0 mmol/L and 126 mg/dL,
+    1.8 mmol/L and 70 mg/dL LDL-C. Values in the same unit are compared exactly, as before."""
+    rel = cross_unit_rel()
+    if rel <= 0:
+        return False
+    ua, ub = nv.canon_unit(a.get("unit") or unit), nv.canon_unit(b.get("unit") or unit)
+    if ua == ub or nv.calendar_only(ua, unit, ctx) or nv.calendar_only(ub, unit, ctx):
+        return False
+    return g <= rel * max(abs(x.hi), abs(y.hi), abs(x.lo), abs(y.lo))
 
 
 def _open_touch(x, xc, y, yc) -> bool:

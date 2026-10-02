@@ -23,7 +23,7 @@ def test_file_present_and_sized():
 
 @pytest.mark.raw_data   # needs the official PDFs in data/raw (not redistributed)
 @pytest.mark.parametrize("atom", ATOMS, ids=[a["atom_id"] for a in ATOMS])
-def test_atom(atom):
+def test_atom(atom, pilot_semantics):
     Atom.model_validate(atom)
     assert atom["pilot"] and atom["span_verified"]
     r = verify_atom(atom, synonyms=SYN, combos=COMBOS)

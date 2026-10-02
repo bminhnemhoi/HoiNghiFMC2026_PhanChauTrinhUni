@@ -197,8 +197,9 @@ def test_moh_option_is_the_item_in_the_atom_unit_and_unit_twins_are_refused():
                  foreign=[{"system": "US", "values": [{"lo": 126, "hi": 126, "unit": "mg/dL", "cmp": ">="}]}],
                  superseded=[{"guideline": "1/2019", "values": [{"lo": 7.8, "hi": 7.8, "cmp": ">="}]}],
                  decoy=[{"lo": 6.5, "hi": 6.5}])
-    with pytest.raises(ValueError, match="đơn vị khác"):
-        mcq.options(twin)
+    # grader 1.3.3: 126 mg/dL is the MoH threshold 7.0 mmol/L in another unit (≤ 1 % after conversion), so it is the
+    # same value — concordant, never a planted foreign option (before 1.3.3 it was a spurious conflict refused here)
+    assert twin["conflict_status"] == "concordant"
     ind = _atom(vn=[{"lo": 10, "hi": 10}], foreign=[{"system": "US", "values": [{"lo": 12, "hi": 12}]}],
                 decoy=[{"lo": 12.5, "hi": 12.5}])
     assert ind["conflict_status"] == "indistinguishable" and mcq.skip_reasons(ind) == [mcq.NOT_SEPARABLE]

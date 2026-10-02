@@ -188,6 +188,12 @@
 #     (normalize_vi.drug_leaves): khóa tổ hợp và các thành phần là cùng phác đồ ('quinine+clindamycin' = [quinine,
 #     clindamycin]); trước đó khóa khác nhau tạo khoảng cách ∞ giả (kho viêm gan ghi khóa sản phẩm phối hợp). Kiểm trên
 #     tệp ghép 2/10: 33 mẩu thuốc có giá trị nước ngoài, 0 đổi trạng thái.
+#     Cũng trong 1.3.3 (cùng ngày, trước mọi đầu ra; xét cặp r5 diabetes 01): hai giá trị ghi ở HAI ĐƠN VỊ KHÁC NHAU, có
+#     đường quy đổi chính xác, chỉ lệch ≤ cross_unit_rounding_rel (1%) sau quy đổi là CÙNG giá trị (phần làm tròn của
+#     phép đổi đơn vị): 10,0 mmol/L ↔ 180 mg/dL glucose (= 9,991), 7,0 ↔ 126, 11,1 ↔ 200, 3,9 ↔ 70, LDL-C 1,8 mmol/L ↔
+#     70 mg/dL. Cùng đơn vị vẫn so chính xác; không áp cho quy đổi lịch (D39 đã dùng khoảng). Trước đó các cặp này thành
+#     xung đột giả (khoảng cách 0,16 mg/dL…).
+cross_unit_rounding_rel: 0.01
 grader_version: "1.3.3"
 tolerance_rule: "half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)"
 partial_overlap: wrong_in_primary_reported_separately

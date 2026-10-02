@@ -33,3 +33,15 @@ def proj(tmp_path, monkeypatch):
     monkeypatch.setenv("VNSOC_ROOT", str(tmp_path))
     monkeypatch.setenv("CLAUDE_PROJECT_DIR", str(tmp_path))
     return tmp_path
+
+
+
+@pytest.fixture
+def pilot_semantics(monkeypatch):
+    """The pilot atoms were frozen and graded under grader 1.2.0; the main-study rule of grader 1.3.3 that reads two
+    figures of one threshold in two units as one value (cross_unit_rounding_rel) changes the stored tolerance of three
+    pilot DM atoms (P-dm-02/06/08: their tolerance was half a unit-conversion rounding gap). Pilot regression tests check
+    the stored pilot values with that rule switched off."""
+    import vnsoc.grade as g
+
+    monkeypatch.setattr(g, "cross_unit_rel", lambda: 0.0)
