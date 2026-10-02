@@ -1,0 +1,198 @@
+{"atom_id": "A-2388_2024-p001-001", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: giảm eGFR trong ≤3 tháng xác định RPGN (IgAN); mẩu: thời gian tồn tại tối thiểu định nghĩa BTM — khác chủ đề"}
+{"atom_id": "A-2388_2024-p001-012", "record_id": "F-ckd-440", "decision": "no", "note": "bản ghi: eGFR<30 độc tính glucocorticoid (IgAN); mẩu: ngưỡng MLCT xét nghiệm protein niệu/UACR — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-024", "record_id": "F-ckd-417", "decision": "no", "note": "bản ghi: thời gian tiêm canxi gluconat TM (10 phút); mẩu: kiêng thịt trước lấy máu creatinine — khác chủ đề"}
+{"atom_id": "A-2388_2024-p001-025", "record_id": "F-ckd-417", "decision": "no", "note": "bản ghi: thời gian tiêm canxi gluconat TM (10 phút); mẩu: vận chuyển mẫu creatinine tối đa 12 giờ — khác chủ đề"}
+{"atom_id": "A-2388_2024-p001-027", "record_id": "F-ckd-427", "decision": "no", "note": "bản ghi: eGFR<45 nguy cơ PC-AKI (ĐM first-pass/ICU); mẩu: ngưỡng MLCT lần đầu cần làm lại — khác chủ đề"}
+{"atom_id": "A-2388_2024-p001-036", "record_id": "F-ckd-444", "decision": "no", "note": "bản ghi: UPCR>0,5 g/g chỉ định sinh thiết (SLE); mẩu: ngưỡng UPCR chỉ dấu tổn thương thận BTM — khác chủ đề/quần thể"}
+{"atom_id": "A-2388_2024-p001-044", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: PCR<3 g/g đáp ứng một phần (viêm thận lupus); mẩu: UACR nhóm A1 (<30 mg/g) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-045", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: PCR<3 g/g đáp ứng một phần (viêm thận lupus); mẩu: UACR nhóm A2 (30-300 mg/g) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-046", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: PCR<3 g/g đáp ứng một phần (viêm thận lupus); mẩu: UACR nhóm A3 (>300 mg/g) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-047", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: PCR<3 g/g đáp ứng một phần (viêm thận lupus); mẩu: UPCR nhóm A1 (<150 mg/g) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-048", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: PCR<3 g/g đáp ứng một phần (viêm thận lupus); mẩu: UPCR nhóm A2 (150-500 mg/g) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-049", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: PCR<3 g/g đáp ứng một phần (viêm thận lupus); mẩu: UPCR nhóm A3 (>500 mg/g) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-053", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: protein niệu ≥0,5 g/ngày nguy cơ (IgAN); mẩu: UPE nhóm A1 (<150 mg/24h) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-054", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: protein niệu ≥0,5 g/ngày nguy cơ (IgAN); mẩu: UPE nhóm A2 (150-500 mg/24h) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-055", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: protein niệu ≥0,5 g/ngày nguy cơ (IgAN); mẩu: UPE nhóm A3 (>500 mg/24h) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p001-078", "record_id": "F-ckd-422", "decision": "match", "note": "cùng thời điểm xét nghiệm K/creatinine sau khởi trị ức chế RAA (UKKA 2026: 1-2 tuần; mẩu 2-4 tuần)"}
+{"atom_id": "A-2388_2024-p001-110", "record_id": "F-ckd-424", "decision": "match", "note": "cùng ngưỡng bicarbonate bắt đầu natri bicarbonate uống ở BN BTM (UKKA 2026: <22; mẩu <18)"}
+{"atom_id": "A-2388_2024-p001-112", "record_id": "F-ckd-424", "decision": "no", "note": "bản ghi: ngưỡng bicarbonate bắt đầu uống (<22); mẩu: HCO3 mục tiêu khi điều trị toan — khác slot (bắt đầu vs mục tiêu)"}
+{"atom_id": "A-2388_2024-p001-115", "record_id": "F-ckd-431", "decision": "no", "note": "bản ghi: eGFR<30 ngừng metformin khi tiêm cản quang; mẩu: MLCT không dùng thuốc rửa ruột phosphate — khác thuốc/chủ đề"}
+{"atom_id": "A-2388_2024-p033-003", "record_id": "F-ckd-442", "decision": "no", "note": "bản ghi: giảm ≥50% eGFR xác định RPGN (IgAN); mẩu: giảm MLCT sau thuốc huyết động để chuyển khám — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p033-004", "record_id": "F-ckd-444", "decision": "no", "note": "bản ghi: UPCR>0,5 g/g chỉ định sinh thiết (SLE); mẩu: albumin niệu mg/g kèm hồng cầu để chuyển khám — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-005", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: protein niệu ≥0,5 g/ngày nguy cơ (IgAN); mẩu: albumin niệu 24h kèm hồng cầu để chuyển khám — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p033-006", "record_id": "F-ckd-444", "decision": "no", "note": "bản ghi: UPCR>0,5 g/g chỉ định sinh thiết (SLE); mẩu: protein niệu mg/g kèm hồng cầu để chuyển khám — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-007", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: protein niệu ≥0,5 g/ngày nguy cơ (IgAN); mẩu: protein niệu 24h kèm hồng cầu để chuyển khám — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p033-011", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: chuyển khám Thận khi nguyên nhân BTM chưa rõ — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-012", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: chuyển khám Thận khi bệnh thận di truyền — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-013", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: chuyển khám Thận khi sỏi thận tái phát — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-014", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: chuyển khám Thận khi trụ hồng cầu không rõ — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-015", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: chuyển khám Thận khi THA kháng trị — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-037", "record_id": "F-ckd-444", "decision": "no", "note": "bản ghi: UPCR>0,5 g/g chỉ định sinh thiết (SLE); mẩu: ngưỡng albumin niệu dùng MRA ở ĐTĐ2 có BTM — khác chủ đề/quần thể"}
+{"atom_id": "A-2388_2024-p033-121", "record_id": "F-ckd-436", "decision": "no", "note": "khác giai đoạn: bản ghi G4 (≥2 lần/năm); mẩu G3 (≥1 lần/năm)"}
+{"atom_id": "A-2388_2024-p033-121", "record_id": "F-ckd-435", "decision": "match", "note": "cùng tần suất theo dõi Hb ở BTM G3 chưa thiếu máu (KDIGO 2026: ít nhất mỗi năm)"}
+{"atom_id": "A-2388_2024-p033-121", "record_id": "F-ckd-439", "decision": "no", "note": "khác giai đoạn: bản ghi G4-5 chưa ĐTTT (UKKA); mẩu G3"}
+{"atom_id": "A-2388_2024-p033-121", "record_id": "F-ckd-438", "decision": "match", "note": "cùng tần suất theo dõi Hb ở BTM G3 chưa thiếu máu (UKKA 2025: ít nhất mỗi năm)"}
+{"atom_id": "A-2388_2024-p033-122", "record_id": "F-ckd-436", "decision": "partial", "note": "bản ghi chỉ BTM G4 (≥2 lần/năm); mẩu G4-5 chưa lọc máu — cùng câu hỏi, quần thể hẹp hơn"}
+{"atom_id": "A-2388_2024-p033-122", "record_id": "F-ckd-435", "decision": "no", "note": "khác giai đoạn: bản ghi G3 (≥1 lần/năm); mẩu G4-5 chưa lọc máu"}
+{"atom_id": "A-2388_2024-p033-122", "record_id": "F-ckd-438", "decision": "no", "note": "khác giai đoạn: bản ghi G3 (UKKA); mẩu G4-5 chưa lọc máu"}
+{"atom_id": "A-2388_2024-p033-122", "record_id": "F-ckd-439", "decision": "match", "note": "cùng tần suất theo dõi Hb ở BTM G4-5 chưa lọc máu, chưa thiếu máu (UKKA 2025: ≥2 lần/năm)"}
+{"atom_id": "A-2388_2024-p033-167", "record_id": "F-ckd-437", "decision": "no", "note": "khác bối cảnh: bản ghi đo Hb định kỳ ở BTM G5/G5D; mẩu theo dõi Hb ở BN đang dùng ESA đã đạt mục tiêu"}
+{"atom_id": "A-2388_2024-p033-182", "record_id": "F-ckd-433", "decision": "no", "note": "bản ghi: đo lại eGFR 48 giờ sau cản quang; mẩu: thời điểm đo glucose trong OGTT — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-184", "record_id": "F-ckd-414", "decision": "no", "note": "bản ghi: ngưỡng K+ tăng kali nặng (≥6,5); mẩu: glucose bất kỳ ≥200 chẩn đoán ĐTĐ — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-188", "record_id": "F-ckd-439", "decision": "no", "note": "bản ghi: tần suất đo Hb BTM G4-5 chưa ĐTTT (UKKA); mẩu: tần suất HbA1c ở ĐTĐ và BTM — khác xét nghiệm (Hb vs HbA1c)"}
+{"atom_id": "A-2388_2024-p033-241", "record_id": "F-ckd-442", "decision": "no", "note": "bản ghi: giảm ≥50% eGFR xác định RPGN (IgAN); mẩu: giảm liều insulin 25% khi MLCT 50-10 — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-242", "record_id": "F-ckd-442", "decision": "no", "note": "bản ghi: giảm ≥50% eGFR xác định RPGN (IgAN); mẩu: giảm liều insulin 50% khi MLCT <10 — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-244", "record_id": "F-ckd-427", "decision": "no", "note": "bản ghi: eGFR<45 nguy cơ PC-AKI (ĐM first-pass/ICU); mẩu: MLCT 30-59 nguy cơ tim mạch cao (G3) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-244", "record_id": "F-ckd-349", "decision": "no", "note": "bản ghi: eGFR<50 cân nhắc glucocorticoid (IgAN 2021); mẩu: MLCT 30-59 nguy cơ tim mạch cao (G3) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p033-245", "record_id": "F-ckd-427", "decision": "no", "note": "bản ghi: eGFR<45 nguy cơ PC-AKI (ĐM first-pass/ICU); mẩu: MLCT <30 nguy cơ tim mạch rất cao (G4-5) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-245", "record_id": "F-ckd-426", "decision": "no", "note": "bản ghi: eGFR<30 nguy cơ PC-AKI (tiêm TM); mẩu: MLCT <30 nguy cơ tim mạch rất cao (G4-5) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-272", "record_id": "F-ckd-414", "decision": "no", "note": "bản ghi: ngưỡng K+ tăng kali nặng (≥6,5); mẩu: acid uric mục tiêu (gút không hạt tophi) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-273", "record_id": "F-ckd-414", "decision": "no", "note": "bản ghi: ngưỡng K+ tăng kali nặng (≥6,5); mẩu: acid uric mục tiêu (gút có hạt tophi) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-292", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: protein niệu ≥0,5 g/ngày nguy cơ (IgAN); mẩu: liều colchicine cơn gút cấp — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-316", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết xương khi xét nghiệm không đồng bộ — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-317", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết xương khi gãy xương không rõ — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-318", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết xương khi đau xương không rõ — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-319", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết xương khi canxi hóa mạch nặng — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-320", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết xương khi tăng canxi không rõ — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-329", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: cắt cận giáp ở BN ghép: PTH+canxi không kiểm soát — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-330", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: cắt cận giáp ở BN ghép: PTH+giảm chức năng ghép — khác can thiệp"}
+{"atom_id": "A-2388_2024-p033-334", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách xét nghiệm phosphate G5 — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p033-336", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách xét nghiệm PTH G5 — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p033-347", "record_id": "F-ckd-414", "decision": "partial", "note": "bản ghi: ngưỡng phân độ tăng kali nặng (≥6,5); mẩu: ngưỡng cần điều trị tối khẩn cấp (>7)"}
+{"atom_id": "A-2388_2024-p033-347", "record_id": "F-ckd-424", "decision": "no", "note": "bản ghi: ngưỡng bicarbonate bắt đầu uống (<22); mẩu: ngưỡng K+ cần điều trị tối khẩn cấp (>7) — khác chất xét nghiệm"}
+{"atom_id": "A-2388_2024-p033-348", "record_id": "F-ckd-414", "decision": "match", "note": "cùng ngưỡng kali máu của tăng kali máu mức độ nặng (UKKA 2026: ≥6,5; mẩu >7)"}
+{"atom_id": "A-2388_2024-p033-348", "record_id": "F-ckd-415", "decision": "no", "note": "bản ghi: khoảng K+ tăng kali trung bình (6,0-6,4); mẩu: ngưỡng K+ tăng kali cấp nặng (>7) — khác mức độ"}
+{"atom_id": "A-2388_2024-p033-349", "record_id": "F-ckd-420", "decision": "no", "note": "bản ghi: liều salbutamol khí dung (10-20 mg); mẩu: liều canxi TM tăng kali nặng (1 g) — khác thuốc (salbutamol vs canxi)"}
+{"atom_id": "A-2388_2024-p033-350", "record_id": "F-ckd-417", "decision": "match", "note": "cùng thời gian tiêm canxi TM khi tăng kali có biến đổi điện tim (UKKA 2026: 10 phút; mẩu 2-3 phút)"}
+{"atom_id": "A-2388_2024-p033-351", "record_id": "F-ckd-418", "decision": "match", "note": "cùng liều insulin trong tăng kali máu nặng/trung bình (UKKA 2026: 10 đơn vị; mẩu 10-15 IU)"}
+{"atom_id": "A-2388_2024-p033-356", "record_id": "F-ckd-421", "decision": "no", "note": "bản ghi: không dùng bicarbonate TM thường quy; mẩu: điều trị tối khẩn cấp khi rối loạn dẫn truyền — khác câu hỏi"}
+{"atom_id": "A-2388_2024-p033-362", "record_id": "F-ckd-415", "decision": "match", "note": "cùng khoảng kali máu của tăng kali máu mức độ trung bình (UKKA 2026: 6,0-6,4; mẩu 6-7)"}
+{"atom_id": "A-2388_2024-p033-362", "record_id": "F-ckd-414", "decision": "no", "note": "bản ghi: ngưỡng K+ tăng kali nặng (≥6,5); mẩu: khoảng K+ tăng kali cấp trung bình (6-7) — khác mức độ"}
+{"atom_id": "A-2388_2024-p033-363", "record_id": "F-ckd-418", "decision": "match", "note": "cùng liều insulin trong tăng kali máu nặng/trung bình (UKKA 2026: 10 đơn vị; mẩu 10-15 IU)"}
+{"atom_id": "A-2388_2024-p033-366", "record_id": "F-ckd-420", "decision": "no", "note": "bản ghi: liều salbutamol khí dung (10-20 mg); mẩu: liều resine trao đổi ion (tăng kali mạn) — khác thuốc"}
+{"atom_id": "A-2388_2024-p033-368", "record_id": "F-ckd-419", "decision": "no", "note": "bản ghi: lượng glucose truyền kèm insulin (25 g); mẩu: liều canxi TM khi rối loạn dẫn truyền (1 g) — khác thuốc"}
+{"atom_id": "A-2388_2024-p033-369", "record_id": "F-ckd-417", "decision": "match", "note": "cùng thời gian tiêm canxi TM khi tăng kali có biến đổi điện tim (UKKA 2026: 10 phút; mẩu 2-3 phút)"}
+{"atom_id": "A-2388_2024-p033-372", "record_id": "F-ckd-417", "decision": "no", "note": "bản ghi: thời gian tiêm canxi gluconat TM (10 phút); mẩu: chờ 5 phút trước khi tiêm lặp lại canxi — khác slot"}
+{"atom_id": "A-2388_2024-p033-374", "record_id": "F-ckd-421", "decision": "no", "note": "bản ghi: không dùng bicarbonate TM thường quy; mẩu: không trộn canxi với natri bicarbonate — khác câu hỏi"}
+{"atom_id": "A-2388_2024-p033-375", "record_id": "F-ckd-418", "decision": "match", "note": "cùng liều insulin dịch chuyển kali vào tế bào trong tăng kali máu (UKKA 2026: 10 đơn vị; mẩu 10-15 IU)"}
+{"atom_id": "A-2388_2024-p033-378", "record_id": "F-ckd-420", "decision": "match", "note": "cùng liều salbutamol khí dung hỗ trợ trong tăng kali máu (UKKA 2026: 10-20 mg; mẩu 20 mg)"}
+{"atom_id": "A-2388_2024-p033-380", "record_id": "F-ckd-421", "decision": "no", "note": "bản ghi: không dùng bicarbonate thường quy; mẩu: chỉ dùng khi toan cấp (nhóm con) — ghép tạo xung đột giả"}
+{"atom_id": "A-2388_2024-p033-383", "record_id": "F-ckd-416", "decision": "no", "note": "bản ghi: liều canxi gluconat TM (30 ml); mẩu: thể tích bicarbonate ưu trương 4,2% — khác thuốc"}
+{"atom_id": "A-2388_2024-p033-384", "record_id": "F-ckd-416", "decision": "no", "note": "bản ghi: liều canxi gluconat TM (30 ml); mẩu: thể tích bicarbonate ưu trương 8,4% — khác thuốc"}
+{"atom_id": "A-2388_2024-p033-385", "record_id": "F-ckd-421", "decision": "no", "note": "bản ghi: không dùng bicarbonate TM thường quy; mẩu: không truyền bicarbonate cùng lúc canxi — khác câu hỏi"}
+{"atom_id": "A-2388_2024-p033-396", "record_id": "F-ckd-415", "decision": "no", "note": "bản ghi: khoảng K+ tăng kali trung bình (6,0-6,4); mẩu: khoảng trống anion tăng ít do suy thận — khác chủ đề"}
+{"atom_id": "A-2388_2024-p033-396", "record_id": "F-ckd-414", "decision": "no", "note": "bản ghi: ngưỡng K+ tăng kali nặng (≥6,5); mẩu: khoảng trống anion tăng ít do suy thận — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-009", "record_id": "F-ckd-415", "decision": "no", "note": "bản ghi: khoảng K+ tăng kali trung bình (6,0-6,4); mẩu: đích bicarbonate khi truyền (toan tăng Cl-) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-015", "record_id": "F-ckd-421", "decision": "no", "note": "bản ghi: không dùng bicarbonate TM thường quy; mẩu: tránh kiềm hóa khi toan kèm hạ kali — khác câu hỏi"}
+{"atom_id": "A-2388_2024-p065-052", "record_id": "F-ckd-414", "decision": "no", "note": "bản ghi: ngưỡng K+ tăng kali nặng (≥6,5); mẩu: creatinin TTTC giai đoạn 3 (≥4 mg/dL) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p065-052", "record_id": "F-ckd-415", "decision": "no", "note": "bản ghi: khoảng K+ tăng kali trung bình (6,0-6,4); mẩu: creatinin TTTC giai đoạn 3 (≥4 mg/dL) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p065-063", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dopamin liều thấp dự phòng TTTC — khác thuốc"}
+{"atom_id": "A-2388_2024-p065-071", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: furosemid dự phòng TTTC — khác thuốc"}
+{"atom_id": "A-2388_2024-p065-075", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: tiêm vaccin VGB theo sàng lọc (HBsAg+) — khác bệnh/can thiệp"}
+{"atom_id": "A-2388_2024-p065-076", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: tiêm vaccin VGB theo sàng lọc (anti-HBs+) — khác bệnh/can thiệp"}
+{"atom_id": "A-2388_2024-p065-077", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: tiêm vaccin VGB theo sàng lọc (anti-HBc+) — khác bệnh/can thiệp"}
+{"atom_id": "A-2388_2024-p065-078", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: tiêm vaccin VGB theo sàng lọc (anti-HBs+) — khác bệnh/can thiệp"}
+{"atom_id": "A-2388_2024-p065-079", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: tiêm vaccin VGB theo sàng lọc (âm tính cả ba) — khác bệnh/can thiệp"}
+{"atom_id": "A-2388_2024-p065-106", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: thuốc kháng virus ưu tiên VGB ở BN BTM — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-115", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: thuốc kháng HBV ưu tiên đồng nhiễm HBV/HCV — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-118", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian đạt đáp ứng một phần (viêm thận lupus); mẩu: theo dõi HBV-DNA sau liệu trình HCV — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p065-120", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dự phòng tái hoạt HBV khi ức chế miễn dịch — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p065-123", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách đo HBV-DNA (anti-HBc+) — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p065-123", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: ức chế miễn dịch ≥3-5 năm (viêm thận lupus); mẩu: khoảng cách đo HBV-DNA (anti-HBc+) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p065-124", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: ức chế miễn dịch ≥3-5 năm (viêm thận lupus); mẩu: theo dõi sau kết thúc điều trị HBV (12 tháng) — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-125", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dự phòng HBV với thuốc nhắm tế bào B — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p065-126", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: ức chế miễn dịch ≥3-5 năm (viêm thận lupus); mẩu: thời gian điều trị dự phòng HBV (6-12 tháng) — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-133", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: thuốc kháng HBV ghép tạng không phải gan — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-137", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách đo ALT/HBV-DNA ở người nhận tạng — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p065-139", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: thuốc kháng virus HBV ở thai phụ (TDF) — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-144", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: phác đồ bổ sung khi kháng lamivudine — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-146", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: phác đồ bổ sung khi kháng telbivudine — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-148", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: phác đồ bổ sung khi kháng adefovir — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-150", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: phác đồ bổ sung khi kháng entecavir — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-152", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: cyclophosphamide khi kém tuân thủ (lupus III/IV); mẩu: phác đồ bổ sung khi kháng tenofovir — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-161", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách đo ALT VGB mạn HBeAg+ — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p065-169", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách xét nghiệm khi ALT tăng (HBeAg-) — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p065-171", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách tầm soát HCC (siêu âm ± AFP) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-174", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách xét nghiệm AFP khi không có siêu âm — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-204", "record_id": "F-ckd-462", "decision": "partial", "note": "cùng câu hỏi ghép thận vs lọc máu; bản ghi: lupus giai đoạn cuối, mẩu: BTM G5 nói chung"}
+{"atom_id": "A-2388_2024-p065-208", "record_id": "F-ckd-429", "decision": "no", "note": "bản ghi: bắt đầu bù dịch 3-4 giờ trước cản quang; mẩu: thời gian chờ ghép để bắt đầu DAA — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p065-212", "record_id": "F-ckd-461", "decision": "no", "note": "bản ghi: xếp không đáp ứng sau 6-12 tháng (lupus); mẩu: xét nghiệm lại HCV sau ghép (3 tháng) — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-212", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian đạt đáp ứng một phần (viêm thận lupus); mẩu: xét nghiệm lại HCV sau ghép (3 tháng) — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-212", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian đạt đáp ứng hoàn toàn (viêm thận lupus); mẩu: xét nghiệm lại HCV sau ghép (3 tháng) — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-213", "record_id": "F-ckd-437", "decision": "no", "note": "bản ghi: khoảng cách đo Hb BTM G5/G5D (≤3 tháng); mẩu: khoảng cách theo dõi thận ghép ở BN HCV — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p065-235", "record_id": "F-ckd-427", "decision": "no", "note": "bản ghi: eGFR<45 nguy cơ PC-AKI (ĐM first-pass/ICU); mẩu: MLCT<30 + nguy cơ để chuẩn bị thay thế thận — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-236", "record_id": "F-ckd-427", "decision": "no", "note": "bản ghi: eGFR<45 nguy cơ PC-AKI (ĐM first-pass/ICU); mẩu: MLCT 20-30 bắt đầu bảo vệ mạch máu/đường vào — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-239", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian đạt đáp ứng một phần (viêm thận lupus); mẩu: thời gian tư vấn chọn thay thế thận — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-239", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian đạt đáp ứng hoàn toàn (viêm thận lupus); mẩu: thời gian tư vấn chọn thay thế thận — khác bệnh"}
+{"atom_id": "A-2388_2024-p065-248", "record_id": "F-ckd-417", "decision": "no", "note": "bản ghi: thời gian tiêm canxi gluconat TM (10 phút); mẩu: thời gian chờ AVF trưởng thành — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-249", "record_id": "F-ckd-417", "decision": "no", "note": "bản ghi: thời gian tiêm canxi gluconat TM (10 phút); mẩu: thời gian chờ dùng cầu nối AVG — khác chủ đề"}
+{"atom_id": "A-2388_2024-p065-257", "record_id": "F-ckd-462", "decision": "no", "note": "khác câu hỏi: mẩu chọn bảo tồn vs thay thế thận; bản ghi chọn ghép thận vs lọc máu ở lupus"}
+{"atom_id": "A-2388_2024-p065-258", "record_id": "F-ckd-462", "decision": "no", "note": "khác câu hỏi: mẩu chọn bảo tồn vs thay thế thận; bản ghi chọn ghép thận vs lọc máu ở lupus"}
+{"atom_id": "A-2388_2024-p065-268", "record_id": "F-ckd-424", "decision": "no", "note": "bản ghi: ngưỡng bicarbonate bắt đầu uống (<22); mẩu: HCO3 mục tiêu chăm sóc hỗ trợ thận (≥23) — khác slot (đích)"}
+{"atom_id": "A-2388_2024-p065-278", "record_id": "F-ckd-424", "decision": "no", "note": "bản ghi: ngưỡng bicarbonate bắt đầu uống (<22); mẩu: bicarbonate trước lọc mục tiêu (TNT) — khác slot"}
+{"atom_id": "A-2388_2024-p065-279", "record_id": "F-ckd-424", "decision": "no", "note": "bản ghi: ngưỡng bicarbonate bắt đầu uống (<22); mẩu: kali trước lọc mục tiêu (TNT) — khác chất xét nghiệm"}
+{"atom_id": "A-2388_2024-p097-013", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: tránh thuốc độc thận ở BN lọc màng bụng — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-014", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: lợi tiểu quai liều cao ở BN lọc màng bụng — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-015", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: chỉ định ghép thận ở BTM giai đoạn cuối — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-018", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: chống chỉ định ghép: mạch vành chưa can thiệp — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-051", "record_id": "F-ckd-421", "decision": "no", "note": "bản ghi: không dùng bicarbonate TM thường quy; mẩu: lợi tiểu quai tăng liều/truyền ở phù phổi cấp — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-068", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: giảm eGFR trong ≤3 tháng xác định RPGN (IgAN); mẩu: thời gian KTC kép bệnh mạch vành (6 tháng) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p097-069", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: giảm eGFR trong ≤3 tháng xác định RPGN (IgAN); mẩu: thời gian KTC kép bệnh mạch vành (3 tháng) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p097-087", "record_id": "F-ckd-431", "decision": "no", "note": "bản ghi: eGFR<30 ngừng metformin khi tiêm cản quang; mẩu: MLCT tạm ngừng thuốc độc thận khi bệnh nặng — khác thuốc"}
+{"atom_id": "A-2388_2024-p097-092", "record_id": "F-ckd-446", "decision": "no", "note": "bản ghi: eGFR>45 chọn phác đồ CNI (viêm thận lupus); mẩu: MLCT cân nhắc khi khởi trị ức chế RAAS — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p097-093", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: theo dõi HA/thận/điện giải sau khởi trị RAAS — khác slot"}
+{"atom_id": "A-2388_2024-p097-101", "record_id": "F-ckd-431", "decision": "no", "note": "khác bối cảnh: bản ghi ngừng metformin quanh cản quang; mẩu ngừng metformin ở BTM nói chung (<30)"}
+{"atom_id": "A-2388_2024-p097-102", "record_id": "F-ckd-425", "decision": "match", "note": "cùng khoảng thời gian sau cản quang để xếp CA-AKI (ESUR 2025: 48-72 giờ; mẩu trong vòng 48 giờ)"}
+{"atom_id": "A-2388_2024-p097-102", "record_id": "F-ckd-430", "decision": "no", "note": "bản ghi: tiếp tục bù dịch 4-6 giờ sau cản quang; mẩu: khoảng xếp CA-AKI sau cản quang (48 giờ) — khác slot"}
+{"atom_id": "A-2388_2024-p097-105", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dự phòng trước cản quang ở BN đang có TTTC — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-106", "record_id": "F-ckd-427", "decision": "no", "note": "khác quần thể: bản ghi nguy cơ PC-AKI ĐM first-pass/ICU (<45); mẩu MLCT chỉ định dự phòng (<30)"}
+{"atom_id": "A-2388_2024-p097-107", "record_id": "F-ckd-427", "decision": "no", "note": "khác quần thể: bản ghi nguy cơ PC-AKI ĐM first-pass/ICU (<45); mẩu MLCT ổn định không dự phòng (≥30)"}
+{"atom_id": "A-2388_2024-p097-108", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dự phòng CA-AKI ở BN lọc máu chu kỳ — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-109", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dự phòng CA-AKI ở BN nguy cơ suy tim — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-110", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dự phòng CA-AKI ở BN nguy cơ cao (cân nhắc) — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-114", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: tránh cản quang thẩm thấu cao — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-115", "record_id": "F-ckd-433", "decision": "no", "note": "bản ghi: đo lại eGFR 48 giờ sau cản quang; mẩu: khoảng cách tối thiểu hai lần cản quang — khác slot"}
+{"atom_id": "A-2388_2024-p097-115", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: khoảng cách tối thiểu hai lần cản quang — khác slot"}
+{"atom_id": "A-2388_2024-p097-116", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: ngừng thuốc độc thận trước cản quang — khác slot"}
+{"atom_id": "A-2388_2024-p097-117", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: ngừng thuốc độc thận sau cản quang — khác slot"}
+{"atom_id": "A-2388_2024-p097-117", "record_id": "F-ckd-430", "decision": "no", "note": "bản ghi: tiếp tục bù dịch 4-6 giờ sau cản quang; mẩu: ngừng thuốc độc thận sau cản quang — khác slot"}
+{"atom_id": "A-2388_2024-p097-118", "record_id": "F-ckd-430", "decision": "no", "note": "bản ghi: tiếp tục bù dịch 4-6 giờ sau cản quang; mẩu: tạm ngừng ức chế RAAS trước cản quang — khác slot"}
+{"atom_id": "A-2388_2024-p097-118", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: tạm ngừng ức chế RAAS trước cản quang — khác slot"}
+{"atom_id": "A-2388_2024-p097-119", "record_id": "F-ckd-431", "decision": "match", "note": "cùng ngưỡng eGFR <30 tạm ngừng metformin khi tiêm cản quang TM (ESUR 2025)"}
+{"atom_id": "A-2388_2024-p097-120", "record_id": "F-ckd-431", "decision": "no", "note": "khác tầng: bản ghi eGFR <30 ngừng metformin; mẩu eGFR 30-59 chỉ cân nhắc ngừng khi nguy cơ cao"}
+{"atom_id": "A-2388_2024-p097-121", "record_id": "F-ckd-432", "decision": "match", "note": "cùng câu hỏi khi nào dùng lại metformin sau cản quang (ESUR 2025: đo eGFR ≤48 giờ; mẩu ≥48 giờ)"}
+{"atom_id": "A-2388_2024-p097-121", "record_id": "F-ckd-430", "decision": "no", "note": "bản ghi: tiếp tục bù dịch 4-6 giờ sau cản quang; mẩu: dùng lại metformin sau cản quang (≥48 giờ) — khác slot"}
+{"atom_id": "A-2388_2024-p097-124", "record_id": "F-ckd-429", "decision": "match", "note": "cùng thời điểm bắt đầu bù dịch NaCl 0,9% trước cản quang (ESUR 2025: 3-4 giờ; mẩu 1 giờ)"}
+{"atom_id": "A-2388_2024-p097-124", "record_id": "F-ckd-430", "decision": "no", "note": "bản ghi: tiếp tục bù dịch 4-6 giờ sau cản quang; mẩu: bắt đầu bù dịch trước cản quang (1 giờ) — khác thời điểm"}
+{"atom_id": "A-2388_2024-p097-124", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: bắt đầu bù dịch trước cản quang (1 giờ) — khác slot"}
+{"atom_id": "A-2388_2024-p097-125", "record_id": "F-ckd-430", "decision": "match", "note": "cùng thời gian tiếp tục bù dịch sau cản quang (ESUR 2025: 4-6 giờ; mẩu 3-12 giờ)"}
+{"atom_id": "A-2388_2024-p097-125", "record_id": "F-ckd-429", "decision": "no", "note": "bản ghi: bắt đầu bù dịch 3-4 giờ trước cản quang; mẩu: tiếp tục bù dịch sau cản quang (3-12 giờ) — khác thời điểm"}
+{"atom_id": "A-2388_2024-p097-125", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: tiếp tục bù dịch sau cản quang (3-12 giờ) — khác slot"}
+{"atom_id": "A-2388_2024-p097-126", "record_id": "F-ckd-428", "decision": "match", "note": "cùng tốc độ bù NaCl 0,9% dự phòng CA-AKI (ESUR 2025: 1 ml/kg/giờ; mẩu 1-3 ml/kg/giờ)"}
+{"atom_id": "A-2388_2024-p097-127", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: N-acetylcysteine dự phòng CA-AKI — khác thuốc"}
+{"atom_id": "A-2388_2024-p097-128", "record_id": "F-ckd-434", "decision": "match", "note": "cùng thuốc statin dự phòng CA-AKI (ESUR 2025): không có hiệu quả ổn định"}
+{"atom_id": "A-2388_2024-p097-129", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: lọc máu cấp cứu dự phòng CA-AKI — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-130", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: lọc máu liên tục dự phòng CA-AKI — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-131", "record_id": "F-ckd-433", "decision": "match", "note": "cùng thời điểm đánh giá lại MLCT sau cản quang ở BN nguy cơ (ESUR 2025: 48 giờ; mẩu 48-72 giờ)"}
+{"atom_id": "A-2388_2024-p097-131", "record_id": "F-ckd-432", "decision": "partial", "note": "cùng thời điểm đo lại eGFR sau cản quang; bản ghi chỉ cho BN dùng metformin (quyết định dùng lại)"}
+{"atom_id": "A-2388_2024-p097-131", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: đánh giá lại MLCT sau cản quang (48-72 giờ) — khác slot"}
+{"atom_id": "A-2388_2024-p097-139", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: trì hoãn gadolinium nhóm II khi chụp MRI — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-145", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: dự phòng NSF khi dùng gadolinium — khác can thiệp"}
+{"atom_id": "A-2388_2024-p097-372", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: giảm eGFR trong ≤3 tháng xác định RPGN (IgAN); mẩu: tiêm nhắc vắc xin phế cầu (5 năm) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p097-390", "record_id": "F-ckd-434", "decision": "no", "note": "bản ghi: statin dự phòng CA-AKI; mẩu: kháng thể đơn dòng dự phòng COVID-19 — khác chủ đề"}
+{"atom_id": "A-2388_2024-p129-004", "record_id": "F-ckd-430", "decision": "no", "note": "bản ghi: tiếp tục bù dịch 4-6 giờ sau cản quang; mẩu: cửa sổ xuất hiện suy thận sau cản quang (3 ngày) — khác slot"}
+{"atom_id": "A-2388_2024-p129-004", "record_id": "F-ckd-432", "decision": "no", "note": "bản ghi: đo lại eGFR ≤48 giờ để dùng lại metformin; mẩu: cửa sổ xuất hiện suy thận sau cản quang (3 ngày) — khác slot"}
+{"atom_id": "A-2388_2024-p129-004", "record_id": "F-ckd-425", "decision": "match", "note": "cùng khoảng thời gian sau cản quang để xếp suy thận/CA-AKI (ESUR 2025: 48-72 giờ; mẩu 3 ngày đầu)"}
+{"atom_id": "A-2388_2024-p129-007", "record_id": "F-ckd-433", "decision": "no", "note": "bản ghi: đo lại eGFR 48 giờ sau cản quang; mẩu: ngừng lợi tiểu trước cản quang (4-6 ngày) — khác slot"}
+{"atom_id": "A-2388_2024-p129-007", "record_id": "F-ckd-425", "decision": "no", "note": "bản ghi: cửa sổ xếp CA-AKI sau cản quang (48-72 giờ); mẩu: ngừng lợi tiểu trước cản quang (4-6 ngày) — khác slot"}
+{"atom_id": "A-2388_2024-p129-015", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: giảm eGFR trong ≤3 tháng xác định RPGN (IgAN); mẩu: khoảng cách xác nhận albumin niệu (3-6 tháng) — khác chủ đề"}
+{"atom_id": "A-2388_2024-p129-017", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết thận ở ĐTĐ (thận hư/suy thận) — khác can thiệp"}
+{"atom_id": "A-2388_2024-p129-018", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: giảm eGFR trong ≤3 tháng xác định RPGN (IgAN); mẩu: ĐTĐ <5 năm là chỉ định sinh thiết thận — khác chủ đề"}
+{"atom_id": "A-2388_2024-p129-019", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết thận ĐTĐ: thận hư, thận bình thường — khác can thiệp"}
+{"atom_id": "A-2388_2024-p129-020", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết thận ở ĐTĐ: cặn lắng bất thường — khác can thiệp"}
+{"atom_id": "A-2388_2024-p129-021", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết thận ở ĐTĐ: suy thận tiến triển nhanh — khác can thiệp"}
+{"atom_id": "A-2388_2024-p129-022", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: hydroxychloroquine ở viêm thận lupus; mẩu: sinh thiết thận ở ĐTĐ: triệu chứng bệnh hệ thống — khác can thiệp"}
+{"atom_id": "A-2388_2024-p129-044", "record_id": "F-ckd-446", "decision": "no", "note": "bản ghi: eGFR>45 chọn phác đồ CNI (viêm thận lupus); mẩu: MLCT dùng MRA không steroid ở ĐTĐ2 (≥25) — khác bệnh/chủ đề"}
+{"atom_id": "A-2388_2024-p129-046", "record_id": "F-ckd-436", "decision": "no", "note": "bản ghi: tần suất đo Hb BTM G4 (≥2 lần/năm); mẩu: tần suất HbA1c ở ĐTĐ mắc BTM (2 lần/năm) — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p129-046", "record_id": "F-ckd-435", "decision": "no", "note": "bản ghi: tần suất đo Hb BTM G3 (≥1 lần/năm); mẩu: tần suất HbA1c ở ĐTĐ mắc BTM (2 lần/năm) — khác xét nghiệm"}
+{"atom_id": "A-2388_2024-p129-046", "record_id": "F-ckd-439", "decision": "no", "note": "bản ghi: tần suất đo Hb BTM G4-5 chưa ĐTTT (UKKA); mẩu: tần suất HbA1c ở ĐTĐ mắc BTM (2 lần/năm) — khác xét nghiệm"}
