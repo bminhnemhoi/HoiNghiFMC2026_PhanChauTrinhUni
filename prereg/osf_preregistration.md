@@ -869,37 +869,37 @@ The analyses are implemented in `src/vnsoc/analysis/confirmatory.py` (Python; nu
 
 <!-- HASHES:BEGIN (scripts/prereg_snapshot.py; do not edit by hand) -->
 
-Snapshot 2026-10-02T02:49:01+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
+Snapshot 2026-10-02T11:46:25+07:00. SHA-256 of the registered analysis package (the text governs; these files implement it):
 
 | File | SHA-256 |
 | --- | --- |
 | `src/vnsoc/analysis/confirmatory.py` | `143b878523885d301dede96e837b74b5d6d7e8e36a079cbe03944fa9c0d45b32` |
 | `src/vnsoc/ltt.py` | `53ba2d23021ad1c13f043881a94da806414711770eabb4437eefb880dadee38c` |
 | `src/vnsoc/grade.py` | `8dcf8f1c97dda5d9e9aa047054a3d5b5a61f55911964a493783e33aeef434a6e` |
-| `src/vnsoc/normalize_vi.py` | `ce9b6d044e6271e2e79c40914464bc13fe2d7f70dda02da213a3a913e0503082` |
-| `src/vnsoc/match/decoys.py` | `6f10c554bc1dd8212c11de6ca4951ba1d6357ab16c777a28baa550be631c3bd8` |
-| `src/vnsoc/match/atom_flags.py` | `3122128e8cc7b0e2f3ad56d0b75ddbb0fa4167f25750460e4e53b13891d56d1d` |
+| `src/vnsoc/normalize_vi.py` | `68e651fee871f75e475d21447e679882b8878c2608dad8390ce8967f7fcbae20` |
+| `src/vnsoc/match/decoys.py` | `bef44515c403a5c9def8792c5543aeef998b78e1ba4b45c3f977443869b40255` |
+| `src/vnsoc/match/atom_flags.py` | `a6b8dd4304e3622cb2c00a454287597cd509987fb3a7b3da76e9f9b2a79c4eff` |
 | `src/vnsoc/qgen/mcq.py` | `21e2dfc6a01c59564a9a6c32c67649f66ba247f17099d7379e9a79c815787af9` |
 | `src/vnsoc/qgen/qc.py` | `6ae696af28a3317924ac02ec3359e85d26d2e13067c3ea6d12faa8bddc19ad23` |
-| `src/vnsoc/qgen/build.py` | `cbb0257909f82a0d263dc69c3c0c61ed288a3cc659885df3c67295291ff9a475` |
-| `src/vnsoc/qgen/render.py` | `5290819ac4a0a877fef32056b45f7eb983d7b2034658ad1092ed5f99a04e8f11` |
+| `src/vnsoc/qgen/build.py` | `8fad20a9f51ae2ccf48877b1f43d26734fd38135679a3dbbe3bfeffaaed53a89` |
+| `src/vnsoc/qgen/render.py` | `f3b5e0b5c19b00d0b14a10d983cce8d5abcff72687d06663b630d0e47427ae9f` |
 | `src/vnsoc/qgen/passages.py` | `01ff1a2da9e29b24d838a152cfa014ea79d465b577f8912aa00068f75e2c0439` |
 | `src/vnsoc/run/prompts.py` | `2b63970017b04788f4a4df9821e5c7f44584a4e0bf269f119baac924951a1a83` |
 | `configs/drug_display.yaml` | `6443dd1fcabfe5659f57ed14d09c8e2fce7ff47d5e84171bedc06a47864b4af5` |
 | `src/vnsoc/extract/corpus_priority.py` | `f72e8f01821b0e75a52570940d5493f578abd329e00704ad2d7974a8e47d1159` |
 | `src/vnsoc/analysis/extractor_check.py` | `537314307496dfa243d4d65b7ca7065c6a19e07af3558eabbf387d609a6d75e4` |
 | `src/vnsoc/schemas.py` | `36e40752af79d588f179a073c371d3a32ffb0f14cad9e72acf26bdf0fe82d75e` |
-| `src/vnsoc/match/candidates.py` | `74095a86b3f1e58ffd3eb176daaf47f977b396e7a552bba7538b391d1078b334` |
+| `src/vnsoc/match/candidates.py` | `9bf3e331a112ee6fc7e722f0aa5072450934601cc3a3dcd6a32f5431f8e38ee1` |
 | `src/vnsoc/match/superseded.py` | `c7719c4c9ff72b86aa012bbb11f05deee64ca8885b17c22ac244a756a9fca9c8` |
-| `src/vnsoc/match/review.py` | `72b420bc983e82cedc1d9d681e318f112d79ee32dcaaa80644d3c2516644e318` |
+| `src/vnsoc/match/review.py` | `8fb92624d7e17a8dfa44adc3b113e59768796c78e1935452b7810619e8c4c3a8` |
 | `src/vnsoc/match/semantic.py` | `db9470da3cfe2110f07af777e7ceafb37d542e364d68f7a847f761126e0f9e4e` |
 | `src/vnsoc/match/sensitivity.py` | `66c38b4b2836e3f168311c230130c843b164b3ea3a2be3a142e0d645bfbfdac4` |
-| `configs/foreign_groups.yaml` | `538cbf4d63d45a72a168e2414303fcf17ffb4379ad4bfe5db7da8bb0d612c53b` |
-| `tests/test_match_candidates.py` | `5013f0dd57779ef987bbabe12c602941a6f3de6748d14163647da40fa937996d` |
-| `tests/test_match_review.py` | `55e8d708e519351f2bbb1d02b38cc4b04d0acc6242d32edb3895e40ab378618c` |
+| `configs/foreign_groups.yaml` | `c0c319bd76b82c64a85b5c6c52231a39253f85dd017eecdc634fc63c5f0e7931` |
+| `tests/test_match_candidates.py` | `2d99706ccd73af45342d3cec0f3451fb7489cfbe12e59e0b05c0de71a0c440ed` |
+| `tests/test_match_review.py` | `dcdac8b70365224d222f4e763e3910ad1bcaeea934363c77c80f7a0ad59f3225` |
 | `configs/project.yaml` | `3df7f295eac02c03abf5d834d5d0c024caac27d599b562f5478b9592590560df` |
 | `configs/conditions.yaml` | `9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597` |
-| `configs/grading.yaml` | `60a6c627ed0f3d312b9d5ef7457a83422ebd0fa4f24bf219bff839735150f708` |
+| `configs/grading.yaml` | `00afb5d193061b663ea524a9bc6cc757daa0e6bcb20bbdf78c5eaf41192c4c08` |
 | `configs/models.yaml` | `d75ccf70fdb89b2bb7d70fd26738a98987fd6408261d581a46fed4c189a4d8b2` |
 | `tests/test_prereg_code.py` | `a6f8d4b05d1a21a1e9b52ca301180ecb07f35add2f0cccb5a3c3161fe18a159a` |
 | `tests/test_atom_flags.py` | `871ce75caf1d451a60abda861582fe51a22b31af81bc4e7b00aed0d9b2b994ad` |
