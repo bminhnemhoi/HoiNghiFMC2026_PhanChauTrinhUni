@@ -31,6 +31,11 @@ bỏ cặp nước ngoài nào, gỡ mẩu); `unsure` khi không có ô fail nh�
    reason và chấm `foreign_population` = fail (trọng tài xác nhận; người điều phối đánh dấu giá trị đó không tính xung đột,
    ghi DECISIONS). KHÔNG áp cho đại lượng liên tục (thời gian, nồng độ, liều): "ho trên 2 tuần" ≠ "≥ 3 tuần", "trước 2 giờ"
    ≠ "trong 1 giờ" — đó là khác biệt thật (kiểm 2/10: quy tắc chung kiểu "lệch một đơn vị" sẽ sai ở cả hai ca này).
+4c. Cùng một mốc, khác cách làm tròn của MỘT phép quy đổi đơn vị: khi một bên (đoạn trích Bộ Y tế hoặc bản ghi nước
+   ngoài) nêu mốc ở đơn vị gốc (ví dụ "250 mg/dL") và hai giá trị ghi cùng đơn vị chỉ là hai cách làm tròn của phép quy
+   đổi chính xác đó (13,9 ↔ 14,0 mmol/L; 250/18,016 = 13,88; mỗi giá trị lệch ≤ 1%), ghi `equivalent_threshold:
+   <record_id>` và chấm `foreign_population` = fail như 4b (kiểm 2/10: F-diabetes_obesity-288 DKA). KHÔNG áp khi không
+   bên nào nêu giá trị ở đơn vị gốc, hoặc khi hai giá trị là hai mốc khác nhau thật.
 5. Mẩu có `extraction.restates` hoặc `extraction.internal_conflict` đã bị loại khỏi tập xác nhận (D38, giao thức §5.8):
    vẫn duyệt nếu có mặt, ghi chú.
 6. Lý do ≤ 200 ký tự, nêu bằng chứng (trang, record_id).
