@@ -27,7 +27,7 @@ bỏ cặp nước ngoài nào, gỡ mẩu); `unsure` khi không có ô fail nh�
 3. Ngưỡng ghi ở hai phía của cùng một mốc ("< 10" ↔ "≥ 10") là cùng câu hỏi; "≥ p" và "> p" là cùng giá trị (prereg §6.2).
 4. Đơn vị lịch (D39): "6 tháng" và "24–26 tuần" là cùng giá trị; không fail vì khác cách viết đơn vị.
 4b. Ngưỡng tương đương ở độ phân giải đo NGUYÊN: với đại lượng chỉ ghi bằng số nguyên (SpO2 %, điểm thang như NIHSS,
-   GCS, tần số /phút), "≤ 94" và "< 95" chọn cùng người bệnh → xung đột giả: ghi `equivalent_threshold: <record_id>` trong
+   GCS, tần số /phút; tuổi tính bằng tháng/năm tròn: '≤ 59 tháng' ≡ '< 5 tuổi', A-1840_2025-005 × F-024), "≤ 94" và "< 95" chọn cùng người bệnh → xung đột giả: ghi `equivalent_threshold: <record_id>` trong
    reason và chấm `foreign_population` = fail (trọng tài xác nhận; người điều phối đánh dấu giá trị đó không tính xung đột,
    ghi DECISIONS). KHÔNG áp cho đại lượng liên tục (thời gian, nồng độ, liều): "ho trên 2 tuần" ≠ "≥ 3 tuần", "trước 2 giờ"
    ≠ "trong 1 giờ" — đó là khác biệt thật (kiểm 2/10: quy tắc chung kiểu "lệch một đơn vị" sẽ sai ở cả hai ca này).
