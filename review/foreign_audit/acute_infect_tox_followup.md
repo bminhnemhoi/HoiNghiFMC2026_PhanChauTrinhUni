@@ -10,3 +10,4 @@ record_id cũ.
 | 1 | F-acute_infect_tox-040 | Gộp liều mg/kg và liều trần mg trong một bản ghi nên mã chặn cặp thật với A-…-p100-136/-137 | Tách liều theo cân nặng và liều tối đa thành hai bản ghi | r6 acute 01 |
 | 2 | F-acute_infect_tox-199 ↔ A-…-p100-122 | Cặp thật bị chặn ở bộ lọc thuốc (agent ghi 'HTKN ≠ prednisolon') | Kiểm topic/thuốc của bản ghi; sửa topic nếu ghi nhầm thuốc | r6 acute 01 |
 | 3 | F-acute_infect_tox-173 (succimer) | Liều theo mg/m² không ghép được với mẩu theo mg/kg | Nếu nguồn nêu cả mg/kg, thêm bản ghi mg/kg; không quy đổi mg/m² ↔ mg/kg | r2 acute 06 |
+| 4 | F-acute_infect_tox-222, -223, -230 | Bản ghi chỉ mã hóa một phần (gộp nhiều ô trong một bản ghi, như F-040) nên mã ghép theo kiểu/đơn vị với mẩu khác ô | Tách mỗi ô (liều, khoảng cách, thời gian, mốc) một bản ghi; bản cũ ghi note "đã tách thành F-…" | r5 acute 01 |
