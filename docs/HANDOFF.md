@@ -208,3 +208,40 @@ xong: (1) `$PY -m vnsoc.match.candidates` (D39 thêm cặp đơn vị lịch; em
 có quyết định cũ: `scratchpad changed_decided.py` (logic: so atoms_parts với HEAD trước khi commit lô sửa) → `review invalidate`;
 (4) xét hết hàng đợi → attach → đếm DR2 trước 15/10. Prereg: gói băm đổi do 1.3.3 — chạy lại
 `$PY scripts/prereg_snapshot.py --pdf` NGAY TRƯỚC khi người dùng nộp HG2.9 (hạn 7/10).
+
+## 9. Cập nhật 2/10/2026 chiều (13:40)
+
+**Cổng người dùng thêm:** HG2.6c — quyết định pháp lý về giá trị ESC/ESH (A/B/C; thư nháp `state/gates/HG2.6c_email_draft.md`;
+khuyến nghị B). Chưa có quyết định thì không thêm bản ghi ESC mới. HG1.9 (FMC, hạn 30/9 đã qua) và HG2.9 (OSF, hạn 7/10) vẫn chờ.
+
+**Số đo (attach tạm 13:12, `vnsoc.match.review attach` + `vnsoc.match.summary`):** 15.673 mẩu; xung đột 363 (đủ điều kiện
+xác nhận 333), 261 nhóm; concordant 1.287; DR2 (≥ 400) CHƯA ĐẠT. Hàng đợi xét cặp: 213 lô, xong ~135
+(`$PY scripts/workflows/review_queue.py`). Kho nước ngoài: cardio_stroke cập nhật xong (166 bản ghi); diabetes_obesity
+đang xong (321 bản ghi; báo cáo `review/foreign_audit/diabetes_obesity_update.md`).
+
+**Quyết định mới:** D42 (DECISIONS): quy ước `version_date`; `first_version_date` dùng trong phân tích 'biết được'
+(`atom_flags.value_date_end`, §4.3 — đã làm trước đóng băng mẩu); SIGN 147 cho suy tim EU_UK; ACEP 2024 cho đột quỵ US;
+vòng thu thập có đích thứ hai (`collect_targets.py --unmatched`, thứ tự slot theo tỷ lệ xung đột); cặp có đích vào lô xét
+(`review.targeted_pairs`, đọc atom_id trong note). D43 (sắp ghi): nhãn thuốc EMA SmPC/EPAR, DailyMed cũng KHÔNG phải giá trị
+đối chiếu (như nhãn FDA, D41(1)) — script sẵn `scratchpad/patch_labels.py` (cổng kho + chuyển bản ghi sang
+`data/interim/foreign_excluded/<nhóm>_drug_labels.jsonl`); chạy khi không agent nào ghi kho diabetes/acute.
+
+**Đang chạy (13:40):** thu thập có đích vòng 2 (Opus): STI nhóm hiv (`logs/wf/collect/hiv_pmtct_targets_sti.md`),
+acute, dengue, cardio, ckd, hypertension (`<nhóm>_targets_u.md`; báo cáo `<nhóm>_targeted_u.md`); đề xuất mồi 54 mẩu
+xung đột thuốc/phân loại/lịch (`logs/wf/decoys/decoy__01|02.jsonl` → `data/interim/decoy_proposals/`); xét cặp r2 dengue 15,
+tb 15–16, hypertension 04 + r6 copd 01, r5 hepatitis 03, resp 03, malaria 03, tb 03.
+
+**Việc kế tiếp theo thứ tự:**
+1. Khi agent thu thập/cập nhật xong: áp D43 (`patch_labels.py`), sửa mã hóa phương án trong phác đồ (hiv F-001/002/003/012/089,
+   pilot F-tbhiv-05, F-hypertension-122, F-dengue-123: mỗi phác đồ cụ thể một mục, xem `review/foreign_audit/hiv_pmtct_followup.md`
+   mục 6); `$PY -m vnsoc.match.foreign_store` (0 loại) → `scripts/vs done T2.6b`.
+2. `$PY -m vnsoc.match.candidates` → `$PY -m vnsoc.match.review batches foreign --pairs 200 --tag r7` (gồm match_suggest
+   và cặp có đích) → xét cặp r7 song song với phần còn lại của r2/r5/r6.
+3. Thu thập có đích vòng 2 cho các nhóm còn lại (resp_infection, copd, tb, hepatitis, malaria, diabetes, hiv tổng quát) bằng
+   `collect_targets.py --unmatched --group <g> --max 100 --suffix _u`.
+4. Attach + summary → DR2; nếu vẫn < 400 trước đóng băng kho (15/10): thêm văn bản giàu xung đột theo thứ tự đăng ký
+   (`results/tables/corpus_triage.csv`) — báo người dùng.
+5. Mồi: `vnsoc.match.decoy_proposals status/batches` cho mẩu xung đột mới; T3.4 kiểm kép AI (`scripts/workflows/adjudication.py`,
+   `review/adjudication_rubric.md`); mẫu QC (`$PY -m vnsoc.review_ui qc`) sau khi ghép xong.
+6. Việc tiếp theo kho (đầu vào cho lần cập nhật sau): `review/foreign_audit/*_followup.md` (ckd, acute, hiv, tb, hypertension).
+7. Prereg: ảnh chụp băm mới nhất 34b2f19; chạy lại `$PY scripts/prereg_snapshot.py --pdf` ngay trước khi người dùng nộp HG2.9.
