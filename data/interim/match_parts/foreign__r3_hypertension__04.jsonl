@@ -1,0 +1,72 @@
+{"atom_id": "A-5904_2019-p035-035", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp (GOLD); mẩu: khoảng cách tiêm vắc xin cúm — khác can thiệp"}
+{"atom_id": "A-5904_2019-p035-036", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: khoảng cách đo lại chức năng hô hấp (GOLD); mẩu: khoảng cách tiêm vắc xin phế cầu — khác can thiệp"}
+{"atom_id": "A-5904_2019-p035-039", "record_id": "F-copd-089", "decision": "no", "note": "VA/DoD: LAMA duy trì cho BN có triệu chứng; mẩu nhóm A (ít triệu chứng) chỉ SABA/SABA+SAMA khi khó thở — khác vai trò"}
+{"atom_id": "A-5904_2019-p035-040", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không phân nhóm (BN có triệu chứng): LAMA, LABA nếu không dung nạp; mẩu nhóm B khởi đầu LABA hoặc LAMA"}
+{"atom_id": "A-5904_2019-p035-041", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi: khởi trị LAMA đơn trị; mẩu: nâng lên LABA+LAMA khi còn khó thở dưới đơn trị — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p035-042", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không tách mức khó thở/nhóm: LAMA đơn trị cho BN có triệu chứng; mẩu: nhóm B khó thở nhiều, LABA+LAMA ngay từ đầu"}
+{"atom_id": "A-5904_2019-p035-043", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không phân nhóm, không xét nguy cơ đợt cấp; mẩu: nhóm C (nguy cơ cao, ít triệu chứng) khởi đầu LAMA"}
+{"atom_id": "A-5904_2019-p035-044", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không phân nhóm: LAMA đơn trị cho BN có triệu chứng; mẩu: nhóm D không thuộc CAT>20/BCAT≥300, khởi đầu một LAMA"}
+{"atom_id": "A-5904_2019-p035-045", "record_id": "F-copd-089", "decision": "partial", "note": "VA/DoD không tách mức triệu chứng: LAMA đơn trị; mẩu: nhóm D nhiều triệu chứng (CAT>20) khởi đầu LABA+LAMA"}
+{"atom_id": "A-5904_2019-p035-046", "record_id": "F-copd-089", "decision": "no", "note": "bản ghi chỉ nêu LAMA khởi trị chung, không có nhóm con BCAT cao (ICS); mẩu: nhóm D BCAT≥300 khởi đầu ICS+LABA"}
+{"atom_id": "A-5904_2019-p035-047", "record_id": "F-copd-007", "decision": "no", "note": "bản ghi: CAT≥10 xếp nhóm nhiều triệu chứng (A/B); mẩu: CAT>20 để khởi LABA+LAMA ở nhóm D — khác vai trò và mức"}
+{"atom_id": "A-5904_2019-p035-047", "record_id": "F-copd-006", "decision": "no", "note": "bản ghi: mMRC≥2 xếp nhóm nhiều triệu chứng; mẩu: ngưỡng CAT để khởi LABA+LAMA ở nhóm D — khác thang và vai trò"}
+{"atom_id": "A-5904_2019-p035-048", "record_id": "F-copd-011", "decision": "match", "note": "cùng ngưỡng BCAT≥300 để khởi trị phác đồ chứa ICS ở nhóm nguy cơ cao (nhóm D của mẩu ⊂ nhóm E của GOLD 2023+)"}
+{"atom_id": "A-5904_2019-p035-048", "record_id": "F-pilot-controls-04-1", "decision": "no", "note": "ngưỡng BCAT 300 để thêm ICS ở người đang đơn trị LABA/LAMA còn đợt cấp (nâng bậc); mẩu: khởi trị nhóm D — khác bước"}
+{"atom_id": "A-5904_2019-p035-048", "record_id": "F-copd-014", "decision": "no", "note": "ngưỡng BCAT 300 khi cân nhắc ngừng ICS (xuống thang), khác quyết định khởi đầu ICS+LABA của mẩu"}
+{"atom_id": "A-5904_2019-p035-048", "record_id": "F-copd-012", "decision": "no", "note": "ngưỡng BCAT 100 để nâng bậc lên bộ ba ở người đang LABA+LAMA còn đợt cấp; mẩu: khởi trị nhóm D — khác bước"}
+{"atom_id": "A-5904_2019-p035-048", "record_id": "F-copd-080", "decision": "no", "note": "ATS: 150/µL là định nghĩa PICO khi thêm ICS vào thuốc đang dùng, không phải ngưỡng khởi trị ICS+LABA của mẩu"}
+{"atom_id": "A-5904_2019-p035-053", "record_id": "F-copd-052", "decision": "no", "note": "bản ghi: đo lại chức năng hô hấp ở BPTNMT ổn định; mẩu: tái khám người có yếu tố nguy cơ — khác can thiệp và quần thể"}
+{"atom_id": "A-5904_2019-p035-055", "record_id": "F-copd-016", "decision": "no", "note": "bản ghi: BMI<25 làm tăng nguy cơ viêm phổi khi dùng ICS; mẩu: BMI gầy yếu tăng mức độ nặng đợt cấp — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p035-056", "record_id": "F-copd-031", "decision": "match", "note": "cùng tiêu chí nhịp thở của đợt cấp mức trung bình (GOLD/Rome ≥24; mẩu 20–25)"}
+{"atom_id": "A-5904_2019-p035-056", "record_id": "F-copd-032", "decision": "no", "note": "tiêu chí nhịp tim ≥95 của mức trung bình (Rome), khác tiêu chí nhịp thở của mẩu"}
+{"atom_id": "A-5904_2019-p035-056", "record_id": "F-copd-039", "decision": "no", "note": "nhịp thở ≤24 của mức không suy hô hấp khi nhập viện; mẩu: mức trung bình của bảng nhẹ/TB/nặng — khác hệ phân loại"}
+{"atom_id": "A-5904_2019-p035-056", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở >23 là chỉ định NIV (BTS/ICS), khác tiêu chí phân độ mức trung bình của đợt cấp"}
+{"atom_id": "A-5904_2019-p035-056", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở >24 của suy hô hấp đe dọa tính mạng khi nhập viện; mẩu: mức trung bình — khác mức và hệ phân loại"}
+{"atom_id": "A-5904_2019-p035-057", "record_id": "F-copd-031", "decision": "no", "note": "nhịp thở ≥24 của mức trung bình (Rome); mẩu là mức nặng — khác mức độ"}
+{"atom_id": "A-5904_2019-p035-057", "record_id": "F-copd-032", "decision": "no", "note": "tiêu chí nhịp tim ≥95 của mức trung bình (Rome), khác nhịp thở và khác mức nặng của mẩu"}
+{"atom_id": "A-5904_2019-p035-057", "record_id": "F-copd-039", "decision": "no", "note": "nhịp thở ≤24 của mức không suy hô hấp khi nhập viện, khác mức nặng của bảng phân độ"}
+{"atom_id": "A-5904_2019-p035-057", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở >23 là chỉ định NIV (BTS/ICS), khác tiêu chí phân độ mức nặng của đợt cấp"}
+{"atom_id": "A-5904_2019-p035-057", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở >24 của suy hô hấp đe dọa tính mạng (hệ nhập viện); mẩu: mức nặng của bảng nhẹ/TB/nặng — chưa chắc cùng hệ"}
+{"atom_id": "A-5904_2019-p035-059", "record_id": "F-copd-032", "decision": "match", "note": "cùng tiêu chí nhịp tim của đợt cấp mức trung bình (GOLD/Rome ≥95; mẩu 100–120)"}
+{"atom_id": "A-5904_2019-p035-059", "record_id": "F-copd-031", "decision": "no", "note": "tiêu chí nhịp thở ≥24 của mức trung bình (Rome), khác tiêu chí nhịp tim của mẩu"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-073", "decision": "no", "note": "baloxavir cho cúm không nặng ở người nguy cơ cao; mẩu: thuốc giãn phế quản trong đợt cấp — khác thuốc/câu hỏi"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-094", "decision": "no", "note": "kháng sinh khởi đầu cho đợt cấp (VA/DoD); mẩu: thuốc giãn phế quản trong đợt cấp — khác nhóm thuốc"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-077", "decision": "no", "note": "oseltamivir cho cúm nặng nhập viện; mẩu: thuốc giãn phế quản trong đợt cấp — khác thuốc/câu hỏi"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-074", "decision": "no", "note": "oseltamivir cho cúm nặng nhập viện; mẩu: thuốc giãn phế quản trong đợt cấp — khác thuốc/câu hỏi"}
+{"atom_id": "A-5904_2019-p035-063", "record_id": "F-copd-070", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần lúc đầu trong đợt cấp ở tuyến ban đầu (WHO PEN 2013: 4 nhát)"}
+{"atom_id": "A-5904_2019-p035-063", "record_id": "F-copd-064", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần lúc đầu trong đợt cấp ở tuyến ban đầu (WHO PEN 2020: 4 nhát)"}
+{"atom_id": "A-5904_2019-p035-063", "record_id": "F-copd-071", "decision": "no", "note": "WHO PEN 2013: 2 nhát khi cần ở BPTNMT ổn định, khác liều trong đợt cấp"}
+{"atom_id": "A-5904_2019-p035-063", "record_id": "F-copd-065", "decision": "no", "note": "WHO PEN 2020: 2 nhát khi cần ở BPTNMT ổn định, khác liều trong đợt cấp"}
+{"atom_id": "A-5904_2019-p035-064", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian dùng corticosteroid uống; mẩu: khoảng cách lặp lại thuốc giãn phế quản — khác thuốc và slot"}
+{"atom_id": "A-5904_2019-p035-064", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: thời gian triệu chứng xấu đi trong định nghĩa đợt cấp; mẩu: khoảng cách lặp lại thuốc giãn phế quản — khác slot"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-073", "decision": "no", "note": "baloxavir cho cúm không nặng ở người nguy cơ cao; mẩu: thuốc giãn phế quản uống trong đợt cấp — khác thuốc/câu hỏi"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-094", "decision": "no", "note": "kháng sinh khởi đầu cho đợt cấp (VA/DoD); mẩu: thuốc giãn phế quản uống trong đợt cấp — khác nhóm thuốc"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-077", "decision": "no", "note": "oseltamivir cho cúm nặng nhập viện; mẩu: thuốc giãn phế quản uống trong đợt cấp — khác thuốc/câu hỏi"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-074", "decision": "no", "note": "oseltamivir cho cúm nặng nhập viện; mẩu: thuốc giãn phế quản uống trong đợt cấp — khác thuốc/câu hỏi"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-073", "decision": "no", "note": "baloxavir cho cúm không nặng ở người nguy cơ cao; mẩu: corticoid trong đợt cấp — khác nhóm thuốc/câu hỏi"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-094", "decision": "no", "note": "kháng sinh khởi đầu cho đợt cấp (VA/DoD); mẩu: corticoid trong đợt cấp — khác nhóm thuốc"}
+{"atom_id": "A-5904_2019-p035-070", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: thời gian triệu chứng xấu đi trong định nghĩa đợt cấp; mẩu: thời gian dùng prednisolone — khác slot"}
+{"atom_id": "A-5904_2019-p035-070", "record_id": "F-copd-088", "decision": "match", "note": "cùng thời gian dùng corticosteroid uống trong đợt cấp (VA/DoD 5–7 ngày; mẩu tối đa 7 ngày)"}
+{"atom_id": "A-5904_2019-p035-070", "record_id": "F-copd-062", "decision": "partial", "note": "WHO PEN 2020: prednisolone ~7 ngày cho đợt cấp nặng tuyến ban đầu; mẩu: đợt cấp nói chung tại trạm y tế xã"}
+{"atom_id": "A-5904_2019-p035-070", "record_id": "F-copd-068", "decision": "partial", "note": "WHO PEN 2013: prednisolone ~7 ngày cho đợt cấp nặng tuyến ban đầu; mẩu: đợt cấp nói chung tại trạm y tế xã"}
+{"atom_id": "A-5904_2019-p035-072", "record_id": "F-copd-030", "decision": "partial", "note": "GOLD: kháng sinh đợt cấp nặng/nhập viện có đờm mủ, tổng 5 ngày; mẩu: đợt cấp có nhiễm trùng rõ xử trí ở trạm y tế xã"}
+{"atom_id": "A-5904_2019-p035-072", "record_id": "F-copd-029", "decision": "match", "note": "cùng thời gian dùng kháng sinh cho đợt cấp ngoại trú (GOLD ≤5 ngày ngoại trú, 5–7 ngày chung; mẩu 7 ngày)"}
+{"atom_id": "A-5904_2019-p035-072", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: thời gian triệu chứng xấu đi trong định nghĩa đợt cấp; mẩu: thời gian dùng kháng sinh — khác slot"}
+{"atom_id": "A-5904_2019-p035-072", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống 5–7 ngày; mẩu: kháng sinh"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-023", "decision": "no", "note": "bản ghi: đánh giá lại khí máu sau bắt đầu LTOT (60–90 ngày); mẩu: đánh giá lại đợt cấp nhẹ sau 1–3 giờ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-029", "decision": "no", "note": "bản ghi: thời gian dùng kháng sinh; mẩu: thời điểm đánh giá lại sau thuốc giãn phế quản — khác slot"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-026", "decision": "no", "note": "bản ghi: thời gian xấu đi trong định nghĩa đợt cấp; mẩu: thời điểm đánh giá lại sau điều trị — khác slot"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian dùng corticosteroid uống; mẩu: thời điểm đánh giá lại sau thuốc giãn phế quản — khác slot"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-049", "decision": "no", "note": "bản ghi: tái khám muộn sau xuất viện (>12 tuần); mẩu: đánh giá lại sau 1–3 giờ ở đợt cấp nhẹ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-048", "decision": "no", "note": "bản ghi: tái khám sớm sau xuất viện (<4 tuần); mẩu: đánh giá lại sau 1–3 giờ ở đợt cấp nhẹ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p035-080", "record_id": "F-copd-088", "decision": "no", "note": "bản ghi: thời gian dùng corticosteroid uống; mẩu: thời điểm đánh giá lại sau khi thêm corticoid — khác slot"}
+{"atom_id": "A-5904_2019-p035-080", "record_id": "F-copd-023", "decision": "no", "note": "bản ghi: đánh giá lại khí máu sau bắt đầu LTOT (60–90 ngày); mẩu: đánh giá lại sau 1–3 giờ ở đợt cấp nhẹ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p035-080", "record_id": "F-copd-049", "decision": "no", "note": "bản ghi: tái khám muộn sau xuất viện (>12 tuần); mẩu: đánh giá lại sau 1–3 giờ ở đợt cấp nhẹ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p035-080", "record_id": "F-copd-048", "decision": "no", "note": "bản ghi: tái khám sớm sau xuất viện (<4 tuần); mẩu: đánh giá lại sau 1–3 giờ ở đợt cấp nhẹ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p035-084", "record_id": "F-copd-006", "decision": "no", "note": "cùng ranh giới mMRC 2 nhưng mẩu ghi khoảng 0–1 (phía ít triệu chứng), bản ghi ≥2: ghép sẽ ra khoảng cách giả"}
+{"atom_id": "A-5904_2019-p035-085", "record_id": "F-copd-006", "decision": "match", "note": "cùng ngưỡng mMRC≥2 định nghĩa nhiều triệu chứng (GOLD 2026; mẩu 2–4)"}
+{"atom_id": "A-5904_2019-p035-085", "record_id": "F-copd-007", "decision": "no", "note": "thang CAT (≥10), khác công cụ với mMRC của mẩu"}
+{"atom_id": "A-5904_2019-p035-090", "record_id": "F-copd-070", "decision": "no", "note": "WHO PEN 2013: 4 nhát lúc đầu trong đợt cấp; mẩu: liều thường quy trong danh mục thuốc, không riêng đợt cấp"}
+{"atom_id": "A-5904_2019-p035-090", "record_id": "F-copd-064", "decision": "no", "note": "WHO PEN 2020: 4 nhát lúc đầu trong đợt cấp; mẩu: liều thường quy trong danh mục thuốc, không riêng đợt cấp"}
+{"atom_id": "A-5904_2019-p035-090", "record_id": "F-copd-071", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần ở BPTNMT tại tuyến ban đầu (WHO PEN 2013: 2 nhát khi cần)"}
+{"atom_id": "A-5904_2019-p035-090", "record_id": "F-copd-065", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần ở BPTNMT tại tuyến ban đầu (WHO PEN 2020: 2 nhát khi cần)"}
