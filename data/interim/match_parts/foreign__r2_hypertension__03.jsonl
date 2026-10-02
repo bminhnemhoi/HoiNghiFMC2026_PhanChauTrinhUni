@@ -1,0 +1,198 @@
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-hypertension-010", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (độ 1 ESC/ESH); mẩu: HATTr nhóm THA độ 3 — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-hypertension-009", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (giai đoạn 1 AHA 2025); mẩu: HATTr nhóm THA độ 3 — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-hypertension-008", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT ('bình thường cao' ESC/ESH); mẩu: HATTr nhóm THA độ 3 — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-hypertension-007", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT ('tiền THA' JNC7); mẩu: HATTr nhóm THA độ 3 — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-hypertension-012", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (giai đoạn 2 JNC7); mẩu: HATTr nhóm THA độ 3 — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-hypertension-011", "decision": "no", "note": "ô cấu trúc của bản ghi là HATT (giai đoạn 2 AHA 2025); mẩu: HATTr nhóm THA độ 3 — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: khoảng HATTr nhóm THA độ 3 (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: khoảng HATTr nhóm THA độ 3 (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: khoảng HATTr nhóm THA độ 3 (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-179", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: khoảng HATTr nhóm THA độ 3 (khác câu hỏi)"}
+{"atom_id": "A-5904_2019-p001-187", "record_id": "F-hypertension-064", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (JNC7); mẩu: thời gian nhịn đói trước đo glucose — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-187", "record_id": "F-hypertension-063", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (ESC/ESH); mẩu: thời gian nhịn đói trước đo glucose — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-hypertension-074", "decision": "no", "note": "bản ghi: JNC7 >180/110 đánh giá/điều trị ≤1 tuần khi không tổn thương cơ quan đích; mẩu: ngưỡng cấp cứu ≥200/120"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-hypertension-073", "decision": "no", "note": "bản ghi: tờ thông tin WHO mô tả ≥180/120 gây triệu chứng, không phải tiêu chí cấp cứu; mẩu: ngưỡng cấp cứu ≥200/120"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-hypertension-072", "decision": "no", "note": "ô cấu trúc của bản ghi là >180/110 kèm triệu chứng; nhánh >200/>120 chỉ có ở text — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-hypertension-018", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở người ≥60 tuổi (JNC8); mẩu: ngưỡng HA cấp cứu — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-hypertension-017", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở người ≥80 tuổi (ESC/ESH); mẩu: ngưỡng HA cấp cứu — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-hypertension-038", "decision": "no", "note": "bản ghi: ngưỡng khởi trị 2 thuốc ≥160/100 (JNC7); mẩu: ngưỡng HA cấp cứu — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-hypertension-113", "decision": "no", "note": "bản ghi: ngưỡng bắt đầu thuốc ở THA mạn khi mang thai (AHA); mẩu: ngưỡng HA cấp cứu, không mang thai — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-pilot-htn-01-1", "decision": "no", "note": "bản ghi: ngưỡng chẩn đoán THA (AHA 2025, thí điểm); mẩu: ngưỡng HA cấp cứu — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-199", "record_id": "F-pilot-htn-01-3", "decision": "no", "note": "bản ghi: ngưỡng chẩn đoán THA (WHO fact sheet, thí điểm); mẩu: ngưỡng HA cấp cứu — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-074", "decision": "no", "note": "bản ghi: JNC7 >180/110 ở người không tổn thương cơ quan đích cấp (điều trị ≤1 tuần); mẩu: có biểu hiện cấp cứu"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-073", "decision": "no", "note": "bản ghi: tờ thông tin WHO mô tả ≥180/120 gây triệu chứng, không phải tiêu chí cấp cứu/chuyển tuyến"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-072", "decision": "match", "note": "cùng ngưỡng HA xử trí khẩn/chuyển tuyến khi có triệu chứng ở tuyến cơ sở (WHO HEARTS: >180/110; mẩu ≥180/110)"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-110", "decision": "no", "note": "bản ghi: ngưỡng THA nặng ở thai phụ (WHO MCPC ≥160/110); mẩu: người THA+ĐTĐ không mang thai — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-018", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở người ≥60 tuổi (JNC8); mẩu: ngưỡng HA cấp cứu — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-017", "decision": "no", "note": "bản ghi: ngưỡng khởi trị thuốc ở người ≥80 tuổi (ESC/ESH); mẩu: ngưỡng HA cấp cứu — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-029", "decision": "no", "note": "bản ghi: HA đích điều trị (WHO HEARTS <130/80); mẩu: ngưỡng HA cấp cứu — khác slot (đích ≠ cấp cứu)"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-031", "decision": "no", "note": "bản ghi: HA đích điều trị (JNC7 <130/80); mẩu: ngưỡng HA cấp cứu — khác slot (đích ≠ cấp cứu)"}
+{"atom_id": "A-5904_2019-p001-200", "record_id": "F-hypertension-032", "decision": "no", "note": "bản ghi: HA đích điều trị (JNC8 <140/90); mẩu: ngưỡng HA cấp cứu — khác slot (đích ≠ cấp cứu)"}
+{"atom_id": "A-5904_2019-p001-214", "record_id": "F-hypertension-071", "decision": "match", "note": "cùng ngưỡng tuổi 'THA ở người trẻ' cần chuyển tuyến/tìm THA thứ phát (WHO HEARTS: <40; mẩu ≤40)"}
+{"atom_id": "A-5904_2019-p001-225", "record_id": "F-hypertension-033", "decision": "no", "note": "bản ghi: thời gian đạt HA đích sau khởi trị (ESC/ESH); mẩu: thời gian ĐTĐ không đạt đích trước chuyển tuyến"}
+{"atom_id": "A-5904_2019-p001-225", "record_id": "F-hypertension-035", "decision": "no", "note": "bản ghi: tần suất tái khám khi HA ổn định (PEN); mẩu: thời gian ĐTĐ không đạt đích trước chuyển tuyến"}
+{"atom_id": "A-5904_2019-p001-225", "record_id": "F-hypertension-034", "decision": "no", "note": "bản ghi: tần suất tái khám khi HA ổn định (WHO); mẩu: thời gian ĐTĐ không đạt đích trước chuyển tuyến"}
+{"atom_id": "A-5904_2019-p001-225", "record_id": "F-hypertension-071", "decision": "no", "note": "bản ghi: tuổi <40 cần chuyển tuyến/tìm THA thứ phát; mẩu: thời gian ĐTĐ không đạt đích trước chuyển tuyến"}
+{"atom_id": "A-5904_2019-p001-229", "record_id": "F-hypertension-032", "decision": "match", "note": "cùng đích HA ở người THA có ĐTĐ (JNC8: <140/90 cho ĐTĐ hoặc BTM)"}
+{"atom_id": "A-5904_2019-p001-229", "record_id": "F-hypertension-031", "decision": "match", "note": "cùng đích HA ở người THA có ĐTĐ (JNC7: <130/80 cho ĐTĐ, bệnh thận mạn)"}
+{"atom_id": "A-5904_2019-p001-229", "record_id": "F-hypertension-029", "decision": "match", "note": "cùng đích HA ở người THA có ĐTĐ (WHO HEARTS: <130/80)"}
+{"atom_id": "A-5904_2019-p001-230", "record_id": "F-hypertension-055", "decision": "partial", "note": "JNC7 18,5–24,9 (cut-off chung); mẩu: BMI 18,5–23 theo người Việt/châu Á"}
+{"atom_id": "A-5904_2019-p001-230", "record_id": "F-hypertension-054", "decision": "partial", "note": "ESC/ESH 20–25 (cut-off chung); mẩu: BMI 18,5–23 theo người Việt/châu Á"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-hypertension-026", "decision": "no", "note": "bản ghi: HATT đích ở người ≥60 tuổi (JNC8 <150); mẩu: người <65 tuổi — khác nhóm tuổi"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-hypertension-025", "decision": "no", "note": "bản ghi: HATT đích ở người ≥65 tuổi (ESC/ESH 130–139); mẩu: người <65 tuổi — khác nhóm tuổi"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-hypertension-028", "decision": "no", "note": "bản ghi: HATTr đích (WHO <90); mẩu: HATT đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-hypertension-027", "decision": "no", "note": "bản ghi: HATTr đích (ESC/ESH 70–79); mẩu: HATT đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-hypertension-024", "decision": "no", "note": "bản ghi: JNC8 <140 cho người <60 tuổi không ĐTĐ (JNC8 tách riêng ĐTĐ, xem F-032); mẩu: THA+ĐTĐ"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-hypertension-023", "decision": "partial", "note": "AHA 2025 <130/80 cho mọi người lớn (nhãn bản ghi: không ĐTĐ); mẩu: THA+ĐTĐ <65 tuổi"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-pilot-htn-04-1", "decision": "partial", "note": "ESC 2024 120–129 cho đa số người lớn (nhãn bản ghi: không ĐTĐ); mẩu: THA+ĐTĐ <65 tuổi"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi gộp 3 mức (đích đầu <140; ≤130; 120–129 cho <65): ghép tạo xung đột giả; xem F-hypertension-022"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-pilot-htn-04-3", "decision": "partial", "note": "AHA 2025 <130/80 cho mọi người lớn (nhãn bản ghi: 18–59, không ĐTĐ); mẩu: THA+ĐTĐ <65 tuổi"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: JNC8 <140 cho người <60 tuổi không ĐTĐ (JNC8 tách riêng ĐTĐ, xem F-032); mẩu: THA+ĐTĐ"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: WHO 2021 <140/90 cho người không bệnh kèm (ĐTĐ: HATT <130, xem F-030); mẩu: THA+ĐTĐ"}
+{"atom_id": "A-5904_2019-p001-249", "record_id": "F-hypertension-021", "decision": "no", "note": "bản ghi: WHO 2021 <140/90 cho người không bệnh kèm (ĐTĐ: HATT <130, xem F-030); mẩu: THA+ĐTĐ"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-hypertension-026", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi JNC8 ≥60 tuổi — tuổi mơ hồ, chưa ghép"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-hypertension-025", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi ESC/ESH ≥65 — tuổi mơ hồ, chưa ghép"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-hypertension-028", "decision": "no", "note": "bản ghi: HATTr đích (WHO <90); mẩu: HATT đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-hypertension-027", "decision": "no", "note": "bản ghi: HATTr đích (ESC/ESH 70–79); mẩu: HATT đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-hypertension-024", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi JNC8 <60 không ĐTĐ — chưa ghép"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-hypertension-023", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi AHA <130 — chưa ghép"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi ESC 2024 — chưa ghép (tuổi mơ hồ)"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi ESC/ESH 2018 — chưa ghép (tuổi mơ hồ)"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi AHA 2025 — chưa ghép (tuổi mơ hồ)"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi JNC8 — chưa ghép (tuổi mơ hồ)"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi WHO 2021 — chưa ghép (tuổi mơ hồ)"}
+{"atom_id": "A-5904_2019-p001-250", "record_id": "F-hypertension-021", "decision": "no", "note": "mẩu ghi <65 tuổi, Phần 1 ghi ≥65 (mâu thuẫn nội bộ); bản ghi WHO <140 — chưa ghép (tuổi mơ hồ)"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-hypertension-028", "decision": "no", "note": "bản ghi: WHO <90 là phần DBP của mốc <140/90 cho người không bệnh kèm (ĐTĐ: chỉ nêu HATT <130); mẩu: THA+ĐTĐ"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-hypertension-027", "decision": "match", "note": "cùng HATTr đích khi điều trị THA ở người lớn (ESC/ESH 2018: 70–79), không loại trừ ĐTĐ"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-hypertension-026", "decision": "no", "note": "bản ghi: HATT đích ở người ≥60 tuổi (JNC8 <150); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-hypertension-025", "decision": "no", "note": "bản ghi: HATT đích ở người ≥65 tuổi (ESC/ESH 130–139); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-hypertension-024", "decision": "no", "note": "bản ghi: HATT đích (JNC8 <140); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-hypertension-023", "decision": "no", "note": "bản ghi: HATT đích (AHA 2025 <130); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-hypertension-030", "decision": "no", "note": "bản ghi: HATT đích (WHO 2021 <130, ĐTĐ/BTM/nguy cơ cao); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-pilot-htn-04-1", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC 2024); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-pilot-htn-04-2", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (ESC/ESH 2018); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-pilot-htn-04-3", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (AHA 2025); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-pilot-htn-04-4", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (JNC8); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-251", "record_id": "F-pilot-htn-04-5", "decision": "no", "note": "bản ghi: HATT đích khi điều trị (WHO 2021); mẩu: HATTr đích — khác thành phần HA"}
+{"atom_id": "A-5904_2019-p001-256", "record_id": "F-hypertension-033", "decision": "partial", "note": "cùng thời gian đạt HA đích sau khởi trị (ESC/ESH ≤3 tháng); mẩu gộp HA + đường huyết, bản ghi chỉ HA"}
+{"atom_id": "A-5904_2019-p001-256", "record_id": "F-hypertension-036", "decision": "no", "note": "bản ghi: tần suất tái khám hằng tháng đến khi đạt đích; mẩu: thời gian đạt đích — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-256", "record_id": "F-hypertension-035", "decision": "no", "note": "bản ghi: tần suất tái khám khi đã đạt đích (6–9 tháng); mẩu: thời gian đạt đích — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-256", "record_id": "F-hypertension-034", "decision": "no", "note": "bản ghi: tần suất tái khám khi đã đạt đích (3–6 tháng); mẩu: thời gian đạt đích — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-263", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều metformin bước 1 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-265", "record_id": "F-hypertension-117", "decision": "no", "note": "bản ghi: thuốc hạ áp cho THA không nặng thai kỳ; mẩu: thuốc ĐTĐ thay metformin ở bước 1 — khác bệnh và câu hỏi"}
+{"atom_id": "A-5904_2019-p001-266", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide thường bước 1 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-267", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide MR bước 1 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-268", "record_id": "F-hypertension-064", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (JNC7); mẩu: gliclazide MR uống trước ăn sáng (phút) — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-268", "record_id": "F-hypertension-063", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (ESC/ESH); mẩu: gliclazide MR uống trước ăn sáng (phút) — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-269", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều metformin bước 2 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-270", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide thường bước 2 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-271", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide MR bước 2 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-272", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide thường bước 3 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-273", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide MR bước 3 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-275", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide MR thêm ở bước 4 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-276", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (thuốc hạ áp, JNC7); mẩu: liều gliclazide thường thêm ở bước 4 — khác thuốc và bệnh"}
+{"atom_id": "A-5904_2019-p001-277", "record_id": "F-hypertension-064", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (JNC7); mẩu: gliclazide thường uống trước bữa ăn (phút) — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-277", "record_id": "F-hypertension-063", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (ESC/ESH); mẩu: gliclazide thường uống trước bữa ăn (phút) — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-281", "record_id": "F-hypertension-066", "decision": "no", "note": "bản ghi: khoảng cách giữa 2 lần đo HA (phút); mẩu: khoảng cách khám lại khi chỉnh liều ĐTĐ (tuần) — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-281", "record_id": "F-hypertension-064", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (JNC7); mẩu: khoảng cách khám lại khi chỉnh liều ĐTĐ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-281", "record_id": "F-hypertension-063", "decision": "no", "note": "bản ghi: thời gian nghỉ trước đo HA (ESC/ESH); mẩu: khoảng cách khám lại khi chỉnh liều ĐTĐ — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-283", "record_id": "F-hypertension-055", "decision": "partial", "note": "JNC7 khoảng 18,5–24,9 (cut-off chung); mẩu: điểm BMI lý tưởng 22 theo người Việt/châu Á"}
+{"atom_id": "A-5904_2019-p001-283", "record_id": "F-hypertension-054", "decision": "partial", "note": "ESC/ESH khoảng 20–25 (cut-off chung); mẩu: điểm BMI lý tưởng 22 theo người Việt/châu Á"}
+{"atom_id": "A-5904_2019-p001-285", "record_id": "F-hypertension-046", "decision": "no", "note": "bản ghi: lượng muối ăn tối đa (JNC7); mẩu: lượng rau quả mỗi ngày — khác chất dinh dưỡng"}
+{"atom_id": "A-5904_2019-p001-285", "record_id": "F-hypertension-045", "decision": "no", "note": "bản ghi: lượng muối ăn tối đa (ESC/ESH); mẩu: lượng rau quả mỗi ngày — khác chất dinh dưỡng"}
+{"atom_id": "A-5904_2019-p001-285", "record_id": "F-hypertension-044", "decision": "no", "note": "bản ghi: lượng muối ăn tối đa (WHO PEN); mẩu: lượng rau quả mỗi ngày — khác chất dinh dưỡng"}
+{"atom_id": "A-5904_2019-p001-285", "record_id": "F-hypertension-091", "decision": "no", "note": "bản ghi: methyldopa liều duy trì (JNC7); mẩu: lượng rau quả mỗi ngày — khác câu hỏi"}
+{"atom_id": "A-5904_2019-p001-286", "record_id": "F-hypertension-062", "decision": "match", "note": "cùng thời gian thể lực mỗi ngày ở người THA (WHO PEN 2020: ≥30 phút, 5 ngày/tuần)"}
+{"atom_id": "A-5904_2019-p001-286", "record_id": "F-hypertension-061", "decision": "match", "note": "cùng thời gian thể lực mỗi ngày ở người THA (JNC7: ≥30 phút, hầu hết các ngày)"}
+{"atom_id": "A-5904_2019-p001-286", "record_id": "F-hypertension-060", "decision": "match", "note": "cùng thời gian thể lực mỗi ngày ở người THA (ESC/ESH 2018: ≥30 phút vừa, 5–7 ngày/tuần)"}
+{"atom_id": "A-5904_2019-p001-297", "record_id": "F-hypertension-075", "decision": "match", "note": "cùng liều khởi đầu/ngày hydrochlorothiazide điều trị THA (WHO HEARTS: 25 mg)"}
+{"atom_id": "A-5904_2019-p001-297", "record_id": "F-hypertension-076", "decision": "no", "note": "bản ghi: liều duy trì hydrochlorothiazide (JNC7 12,5–50); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-297", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu hydrochlorothiazide — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-298", "record_id": "F-hypertension-076", "decision": "match", "note": "cùng liều duy trì/ngày hydrochlorothiazide điều trị THA (JNC7: 12,5–50 mg)"}
+{"atom_id": "A-5904_2019-p001-298", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì hydrochlorothiazide — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-298", "record_id": "F-hypertension-075", "decision": "no", "note": "bản ghi: liều khởi đầu hydrochlorothiazide (WHO HEARTS 25 mg); mẩu: liều tối ưu duy trì — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-299", "record_id": "F-hypertension-089", "decision": "match", "note": "cùng liều khởi đầu/ngày chlorthalidone điều trị THA (WHO HEARTS: 12,5 mg)"}
+{"atom_id": "A-5904_2019-p001-299", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu chlorthalidone — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-300", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì chlorthalidone — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-300", "record_id": "F-hypertension-089", "decision": "no", "note": "bản ghi chỉ mã hóa liều khởi đầu 12,5 mg ('tăng lên 25' chỉ ở text); mẩu: liều duy trì 25 mg — ghép tạo xung đột giả"}
+{"atom_id": "A-5904_2019-p001-301", "record_id": "F-hypertension-090", "decision": "match", "note": "cùng liều khởi đầu/ngày indapamide SR điều trị THA (WHO HEARTS: 1,5 mg)"}
+{"atom_id": "A-5904_2019-p001-301", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu indapamide SR — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-302", "record_id": "F-hypertension-090", "decision": "match", "note": "cùng liều indapamide SR 1,5 mg/ngày (WHO HEARTS: 1,5 mg không tăng liều nên khởi đầu = duy trì)"}
+{"atom_id": "A-5904_2019-p001-302", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì indapamide SR — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-303", "record_id": "F-hypertension-077", "decision": "match", "note": "cùng liều khởi đầu/ngày amlodipine điều trị THA (WHO HEARTS: 5 mg)"}
+{"atom_id": "A-5904_2019-p001-303", "record_id": "F-hypertension-078", "decision": "no", "note": "bản ghi: liều duy trì amlodipine (JNC7 2,5–10); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-303", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu amlodipine — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-304", "record_id": "F-hypertension-078", "decision": "match", "note": "cùng liều duy trì/ngày amlodipine điều trị THA (JNC7: 2,5–10 mg)"}
+{"atom_id": "A-5904_2019-p001-304", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì amlodipine — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-304", "record_id": "F-hypertension-077", "decision": "no", "note": "bản ghi: liều khởi đầu amlodipine (WHO HEARTS 5 mg); mẩu: liều tối ưu duy trì — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-305", "record_id": "F-hypertension-095", "decision": "no", "note": "bản ghi: liều duy trì nifedipine LA (JNC7 30–60); mẩu: liều khởi đầu nifedipine retard — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-305", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu nifedipine retard — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-305", "record_id": "F-hypertension-129", "decision": "no", "note": "bản ghi: nifedipine giải phóng nhanh ở THA thai kỳ; mẩu: THA+ĐTĐ không mang thai, dạng retard — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-305", "record_id": "F-hypertension-125", "decision": "no", "note": "bản ghi: nifedipine giải phóng nhanh ở THA nặng thai kỳ; mẩu: THA+ĐTĐ không mang thai, dạng retard — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-306", "record_id": "F-hypertension-095", "decision": "partial", "note": "cùng liều duy trì nifedipine dạng kéo dài (JNC7: LA 30–60 mg); mẩu: dạng retard — khác dạng bào chế"}
+{"atom_id": "A-5904_2019-p001-306", "record_id": "F-hypertension-129", "decision": "no", "note": "bản ghi: nifedipine giải phóng nhanh ở THA thai kỳ; mẩu: THA+ĐTĐ không mang thai, dạng retard — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-306", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì nifedipine retard — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-306", "record_id": "F-hypertension-125", "decision": "no", "note": "bản ghi: nifedipine giải phóng nhanh ở THA nặng thai kỳ; mẩu: THA+ĐTĐ không mang thai, dạng retard — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-307", "record_id": "F-hypertension-079", "decision": "match", "note": "cùng liều khởi đầu/ngày enalapril điều trị THA (WHO HEARTS: 20 mg)"}
+{"atom_id": "A-5904_2019-p001-307", "record_id": "F-hypertension-080", "decision": "no", "note": "bản ghi: liều duy trì enalapril (JNC7 5–40); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-307", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu enalapril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-308", "record_id": "F-hypertension-080", "decision": "match", "note": "cùng liều duy trì/ngày enalapril điều trị THA (JNC7: 5–40 mg)"}
+{"atom_id": "A-5904_2019-p001-308", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì enalapril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-308", "record_id": "F-hypertension-079", "decision": "no", "note": "bản ghi: liều khởi đầu enalapril (WHO HEARTS 20 mg); mẩu: liều tối ưu duy trì — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-309", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu captopril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-310", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì captopril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-311", "record_id": "F-hypertension-081", "decision": "match", "note": "cùng liều khởi đầu/ngày perindopril điều trị THA (WHO HEARTS: 4–5 mg)"}
+{"atom_id": "A-5904_2019-p001-311", "record_id": "F-hypertension-082", "decision": "no", "note": "bản ghi: liều duy trì perindopril (JNC7 4–8); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-311", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu perindopril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-312", "record_id": "F-hypertension-082", "decision": "match", "note": "cùng liều duy trì/ngày perindopril điều trị THA (JNC7: 4–8 mg)"}
+{"atom_id": "A-5904_2019-p001-312", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì perindopril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-312", "record_id": "F-hypertension-081", "decision": "no", "note": "bản ghi: liều khởi đầu perindopril (WHO HEARTS 4–5 mg); mẩu: liều tối ưu duy trì — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-313", "record_id": "F-hypertension-084", "decision": "match", "note": "cùng liều khởi đầu/ngày ramipril điều trị THA (WHO HEARTS: 5 mg)"}
+{"atom_id": "A-5904_2019-p001-313", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu ramipril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-314", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì ramipril — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-314", "record_id": "F-hypertension-084", "decision": "no", "note": "bản ghi: liều khởi đầu ramipril (WHO HEARTS 5 mg); mẩu: liều tối ưu duy trì — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-315", "record_id": "F-hypertension-085", "decision": "match", "note": "cùng liều khởi đầu/ngày losartan điều trị THA (WHO HEARTS: 50 mg)"}
+{"atom_id": "A-5904_2019-p001-315", "record_id": "F-hypertension-086", "decision": "no", "note": "bản ghi: liều duy trì losartan (JNC7 25–100); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-315", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu losartan — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-316", "record_id": "F-hypertension-086", "decision": "match", "note": "cùng liều duy trì/ngày losartan điều trị THA (JNC7: 25–100 mg)"}
+{"atom_id": "A-5904_2019-p001-316", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì losartan — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-316", "record_id": "F-hypertension-085", "decision": "no", "note": "bản ghi: liều khởi đầu losartan (WHO HEARTS 50 mg); mẩu: liều tối ưu duy trì — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-317", "record_id": "F-hypertension-087", "decision": "match", "note": "cùng liều khởi đầu/ngày telmisartan điều trị THA (WHO HEARTS: 40 mg)"}
+{"atom_id": "A-5904_2019-p001-317", "record_id": "F-hypertension-088", "decision": "no", "note": "bản ghi: liều duy trì telmisartan (JNC7 20–80); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-317", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu telmisartan — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-318", "record_id": "F-hypertension-088", "decision": "match", "note": "cùng liều duy trì/ngày telmisartan điều trị THA (JNC7: 20–80 mg)"}
+{"atom_id": "A-5904_2019-p001-318", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì telmisartan — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-318", "record_id": "F-hypertension-087", "decision": "no", "note": "bản ghi: liều khởi đầu telmisartan (WHO HEARTS 40 mg); mẩu: liều tối ưu duy trì — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-319", "record_id": "F-hypertension-099", "decision": "no", "note": "bản ghi: liều duy trì atenolol (JNC7 25–100); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-319", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu atenolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-320", "record_id": "F-hypertension-099", "decision": "match", "note": "cùng liều duy trì/ngày atenolol điều trị THA (JNC7: 25–100 mg)"}
+{"atom_id": "A-5904_2019-p001-320", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì atenolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-321", "record_id": "F-hypertension-100", "decision": "no", "note": "bản ghi: liều duy trì bisoprolol (JNC7 2,5–10); mẩu: liều khởi đầu — khác bước điều trị"}
+{"atom_id": "A-5904_2019-p001-321", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu bisoprolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-322", "record_id": "F-hypertension-100", "decision": "match", "note": "cùng liều duy trì/ngày bisoprolol điều trị THA (JNC7: 2,5–10 mg)"}
+{"atom_id": "A-5904_2019-p001-322", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì bisoprolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-323", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu metoprolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-324", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì metoprolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-325", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều khởi đầu acebutolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-326", "record_id": "F-hypertension-098", "decision": "no", "note": "bản ghi: doxazosin liều duy trì (JNC7); mẩu: liều duy trì acebutolol — khác thuốc"}
+{"atom_id": "A-5904_2019-p001-327", "record_id": "F-hypertension-122", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (ESC/ESH); mẩu: thuốc ưu tiên ở người thừa cân/béo phì — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-327", "record_id": "F-hypertension-121", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO MCPC); mẩu: thuốc ưu tiên ở người thừa cân/béo phì — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-327", "record_id": "F-hypertension-120", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO 2018); mẩu: thuốc ưu tiên ở người thừa cân/béo phì — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-327", "record_id": "F-hypertension-117", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA không nặng (WHO); mẩu: thuốc ưu tiên ở người thừa cân/béo phì — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-328", "record_id": "F-hypertension-122", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (ESC/ESH); mẩu: thuốc ưu tiên ở ĐTĐ+THA có tiền sử TBMMN — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-328", "record_id": "F-hypertension-121", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO MCPC); mẩu: thuốc ưu tiên ở ĐTĐ+THA có tiền sử TBMMN — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-328", "record_id": "F-hypertension-120", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO 2018); mẩu: thuốc ưu tiên ở ĐTĐ+THA có tiền sử TBMMN — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-328", "record_id": "F-hypertension-117", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA không nặng (WHO); mẩu: thuốc ưu tiên ở ĐTĐ+THA có tiền sử TBMMN — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-332", "record_id": "F-hypertension-122", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (ESC/ESH); mẩu: thuốc ưu tiên ở BN ho do ức chế men chuyển — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-332", "record_id": "F-hypertension-121", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO MCPC); mẩu: thuốc ưu tiên ở BN ho do ức chế men chuyển — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-332", "record_id": "F-hypertension-120", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO 2018); mẩu: thuốc ưu tiên ở BN ho do ức chế men chuyển — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-332", "record_id": "F-hypertension-117", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA không nặng (WHO); mẩu: thuốc ưu tiên ở BN ho do ức chế men chuyển — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-336", "record_id": "F-hypertension-122", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (ESC/ESH); mẩu: thuốc ưu tiên ở phụ nữ tuổi sinh đẻ — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-336", "record_id": "F-hypertension-121", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO MCPC); mẩu: thuốc ưu tiên ở phụ nữ tuổi sinh đẻ — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-336", "record_id": "F-hypertension-120", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO 2018); mẩu: thuốc ưu tiên ở phụ nữ tuổi sinh đẻ — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-336", "record_id": "F-hypertension-117", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA không nặng (WHO); mẩu: thuốc ưu tiên ở phụ nữ tuổi sinh đẻ — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-337", "record_id": "F-hypertension-122", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (ESC/ESH); mẩu: thuốc ưu tiên ở tiền sử nhồi máu cơ tim — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-337", "record_id": "F-hypertension-121", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO MCPC); mẩu: thuốc ưu tiên ở tiền sử nhồi máu cơ tim — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-337", "record_id": "F-hypertension-120", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA nặng (WHO 2018); mẩu: thuốc ưu tiên ở tiền sử nhồi máu cơ tim — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-337", "record_id": "F-hypertension-117", "decision": "no", "note": "bản ghi: thuốc hạ áp cho thai phụ THA không nặng (WHO); mẩu: thuốc ưu tiên ở tiền sử nhồi máu cơ tim — khác quần thể"}
+{"atom_id": "A-5904_2019-p001-338", "record_id": "F-hypertension-033", "decision": "no", "note": "bản ghi: thời gian đạt HA đích sau khởi trị (3 tháng); mẩu: mốc 3 năm sau nhồi máu cơ tim — khác câu hỏi"}
