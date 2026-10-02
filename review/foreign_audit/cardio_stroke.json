@@ -1,0 +1,623 @@
+{
+ "group": "cardio_stroke",
+ "audit_date": "2026-10-02",
+ "status": "complete",
+ "auditor": "integrity-auditor (AI, không phải người)",
+ "auditor_model_id": "claude-sonnet-5-5",
+ "audited_file": {
+  "path": "data/interim/foreign_parts/cardio_stroke.jsonl",
+  "n_records": 109,
+  "sha256": "97817ea92673e796e686d4e3189d199d747b1f31b73f4969bffa8b78f061934f",
+  "last_modified": "2026-09-27 11:56:08 +0700"
+ },
+ "ledger_file": {
+  "path": "data/interim/foreign_sources/cardio_stroke.jsonl",
+  "rows": 31,
+  "sha256": "5fdf2248b3bd2fd9514d168c18e183329f8867775a4c4f7b631358fb3b499855",
+  "status_counts": {
+   "fetched": 17,
+   "blocked": 13,
+   "not_found": 1
+  }
+ },
+ "sample": {
+  "seed": 20261002,
+  "n_total": 109,
+  "n": 25,
+  "rule": "random.Random(20261002).sample(range(109), 25), sắp tăng chỉ số (Python 3.12.6)",
+  "command": "cd \"/d/phan chau trinh _ y khoa\" && PYTHONUTF8=1 .venv/Scripts/python C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__cardio_stroke/sample.py",
+  "raw_order_0based": [
+   20,
+   86,
+   18,
+   69,
+   47,
+   51,
+   89,
+   45,
+   11,
+   83,
+   63,
+   40,
+   34,
+   61,
+   77,
+   78,
+   96,
+   1,
+   87,
+   57,
+   26,
+   36,
+   48,
+   66,
+   10
+  ],
+  "sorted_idx": [
+   1,
+   10,
+   11,
+   18,
+   20,
+   26,
+   34,
+   36,
+   40,
+   45,
+   47,
+   48,
+   51,
+   57,
+   61,
+   63,
+   66,
+   69,
+   77,
+   78,
+   83,
+   86,
+   87,
+   89,
+   96
+  ],
+  "ids": [
+   "F-cardio_stroke-002",
+   "F-cardio_stroke-011",
+   "F-cardio_stroke-012",
+   "F-cardio_stroke-019",
+   "F-cardio_stroke-021",
+   "F-cardio_stroke-027",
+   "F-cardio_stroke-035",
+   "F-cardio_stroke-037",
+   "F-cardio_stroke-041",
+   "F-cardio_stroke-046",
+   "F-cardio_stroke-048",
+   "F-cardio_stroke-049",
+   "F-cardio_stroke-052",
+   "F-cardio_stroke-058",
+   "F-cardio_stroke-062",
+   "F-cardio_stroke-064",
+   "F-cardio_stroke-067",
+   "F-cardio_stroke-070",
+   "F-cardio_stroke-078",
+   "F-cardio_stroke-079",
+   "F-cardio_stroke-084",
+   "F-cardio_stroke-087",
+   "F-cardio_stroke-088",
+   "F-cardio_stroke-090",
+   "F-cardio_stroke-097"
+  ],
+  "by_system": {
+   "EU_UK": 20,
+   "US": 3,
+   "WHO_global": 2
+  },
+  "by_disease": {
+   "Đột quỵ não": 21,
+   "Suy tim": 4
+  },
+  "distinct_sources": 10,
+  "verdicts": {
+   "F-cardio_stroke-002": "fix",
+   "F-cardio_stroke-011": "ok",
+   "F-cardio_stroke-012": "ok",
+   "F-cardio_stroke-019": "ok",
+   "F-cardio_stroke-021": "ok",
+   "F-cardio_stroke-027": "ok",
+   "F-cardio_stroke-035": "ok",
+   "F-cardio_stroke-037": "ok",
+   "F-cardio_stroke-041": "ok",
+   "F-cardio_stroke-046": "ok",
+   "F-cardio_stroke-048": "ok",
+   "F-cardio_stroke-049": "ok",
+   "F-cardio_stroke-052": "ok",
+   "F-cardio_stroke-058": "ok",
+   "F-cardio_stroke-062": "ok",
+   "F-cardio_stroke-064": "ok",
+   "F-cardio_stroke-067": "fix",
+   "F-cardio_stroke-070": "ok",
+   "F-cardio_stroke-078": "ok",
+   "F-cardio_stroke-079": "ok",
+   "F-cardio_stroke-084": "ok",
+   "F-cardio_stroke-087": "ok",
+   "F-cardio_stroke-088": "ok",
+   "F-cardio_stroke-090": "ok",
+   "F-cardio_stroke-097": "ok"
+  }
+ },
+ "counts": {
+  "sampled": 25,
+  "ok": 23,
+  "fix": 2,
+  "error": 0,
+  "values_units_correct": "25/25",
+  "whole_group_values_units_correct": "109/109 (đọc đoạn nguồn quanh giá trị; số có đúng trang locator)",
+  "error_rate_upper_clopper_pearson": {
+   "two_sided": 0.137,
+   "one_sided": 0.113
+  },
+  "fix_rate": "2/25 = 8% (khoảng tin cậy 95% hai phía 1,0-26,0%)",
+  "fix_records_whole_group": [
+   "F-cardio_stroke-002",
+   "F-cardio_stroke-067",
+   "F-cardio_stroke-076",
+   "F-cardio_stroke-109"
+  ]
+ },
+ "whole_group_code_checks": [
+  "foreign_store --only cardio_stroke: 109 bản ghi, 0 bị loại",
+  "14/14 page_sha256 có trong index.json, tệp đệm băm lại đúng; 14/14 URL tải lại ra đúng sha256 (2/10/2026)",
+  "109/109 url và fetched_at khớp mục chỉ mục (108 bản ghi 2026-09-27; 1 bản ghi 2026-09-26)",
+  "số có đúng trang ở locator: 109/109 (86 theo trang PDF/slide, 23 XML theo toàn văn); F-027 báo thiếu vì nguồn viết 'twice daily' bằng chữ",
+  "đọc ngữ cảnh quanh giá trị 109/109: không có giá trị, đơn vị hoặc dấu so sánh sai",
+  "489 trường chữ, dài nhất 128 ký tự; ngoài tên tài liệu không trường nào trùng quá 5 từ liên tiếp với nguồn",
+  "6 khóa key_drugs đều có trong configs/grading.yaml",
+  "0 bản ghi lo > hi; 109 bản ghi, 111 mục (chỉ F-075, F-076 có hai mục); 97 num, 7 bp, 5 drugs, 2 cat",
+  "ngày ấn bản khớp Europe PMC/Crossref/IRIS ngoại trừ chênh nhỏ UK (2023-04-04 so với 2023-05-04) và HEARTS (2018-02-09 so với 2018-03-05)",
+  "sổ nguồn so với kho: 14/14 mã băm có trong sổ; source, version_date, url, system khớp 109/109",
+  "thử ghép trong bộ nhớ với mẩu 3312/2024 và 1857/2022: phát hiện S1"
+ ],
+ "issues": [
+  {
+   "record_id": "F-cardio_stroke-002",
+   "verdict": "fix",
+   "field": "values",
+   "in_sample": true,
+   "severity": "cao",
+   "note": "Nguồn đúng (UK 2023 tr.PDF 43-44, 3.5 A: alteplase hoặc tenecteplase trong 4,5 giờ) nhưng hai lựa chọn thay thế bị gói vào MỘT mục thuốc. Trong vnsoc.grade, _gap kiểu drugs coi hai mục cùng giá trị chỉ khi tập key_drugs bằng nhau và atom_flags nối thuốc bằng '+': hai thuốc trong một mục = phác đồ phối hợp. Mẩu A-3312_2024-p091-024 lưu hai mục riêng. Mô phỏng conflict_status: như đã ghi = conflict; tách hai mục = concordant. Lô xét cặp r3 số 03 (data/interim/match_parts/foreign__r3_cardio_stroke__03.jsonl, sửa lần cuối 12:14 ngày 2/10) đã ghi 'match' cho cặp A-3312_2024-p091-024 <-> F-002 (ghi chú người xét: UK alteplase hoặc TNK <-> alteplase; TNK), nên cần sửa TRƯỚC khi gắn. Sửa (giữ record_id): values = [{key_drugs:[alteplase],text:'alteplase'},{key_drugs:[tenecteplase],text:'tenecteplase'}]."
+  },
+  {
+   "record_id": "F-cardio_stroke-067",
+   "verdict": "fix",
+   "field": "values[0].text",
+   "in_sample": true,
+   "severity": "trung bình",
+   "note": "ESO TNK 2023 slide 28 đúng (tenecteplase 0,25 mg/kg hơn alteplase 0,9 mg/kg, LVO < 4,5 giờ) nhưng text 'tenecteplase 0,25 mg/kg hơn alteplase' có tên thuốc đối chứng. grade._item_drugs đọc tên thuốc trong text và 'hơn' không là từ phủ định: với A-3312_2024-p091-112 background_drugs = ['alteplase'] (rỗng nếu text chỉ nêu tenecteplase), regimen_drugs của mục Bộ Y tế chứa alteplase, nên câu trả lời 'tenecteplase hoặc alteplase' không bị tính có thuốc thừa. Sửa: text = 'tenecteplase 0,25 mg/kg'; so sánh với alteplase ghi vào note."
+  },
+  {
+   "record_id": "F-cardio_stroke-109",
+   "verdict": "fix",
+   "field": "values",
+   "in_sample": false,
+   "severity": "cao",
+   "note": "Cùng lỗi với F-002: key_drugs [bisoprolol, carvedilol] trong một mục (text 'bisoprolol, carvedilol'); mẩu A-1857_2022-149 có bốn mục riêng (carvedilol, metoprolol, bisoprolol, nebivolol). Mô phỏng: như đã ghi = conflict; tách hai mục = concordant. Quyết định ghép r2 đã ghi 'match' cho cặp này (data/interim/match_parts/foreign__r2_cardio_stroke__01.jsonl) nên sửa trước khi gắn."
+  },
+  {
+   "record_id": "F-cardio_stroke-076",
+   "verdict": "fix",
+   "field": "values",
+   "in_sample": false,
+   "severity": "trung bình",
+   "note": "Hai mục {7 %, <} và {53 mmol/mol, <}. nv.Num(53,53,'mmol/mol').to('%') trả None nên candidates.compatible (đòi MỌI mục quy đổi được) loại cả bản ghi: không có trong match_candidates.jsonl (0/371 mẩu có ứng viên); mẩu A-3312_2024-p001-036 và -120 tính theo %. Sửa: giữ mục %, ghi 53 mmol/mol vào text hoặc note."
+  },
+  {
+   "record_id": "F-cardio_stroke-075",
+   "verdict": "ok",
+   "field": "values",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] Hai đơn vị (1,8 mmol/L và 70 mg/dL). Với mẩu một đơn vị (A-3312_2024-p001-118 mmol/L; -p121-035 mg/dL) conflict_status ra conflict chỉ vì làm tròn quy đổi (khoảng cách 0,010 mmol/L). Cặp đã quyết định A-p001-033 (mẩu ghi cả hai đơn vị) vẫn concordant. Khi gắn: dùng mục cùng đơn vị hoặc cho dung sai làm tròn."
+  },
+  {
+   "record_id": "F-cardio_stroke-012",
+   "verdict": "ok",
+   "field": "note",
+   "in_sample": true,
+   "severity": "thấp",
+   "note": "Giá trị đúng. Lưu ý: UK 3.5 I chỉ đòi ASPECTS >= 3 ở 6-12 giờ; ở 12-24 giờ còn đòi bất tương xứng > 15 mL (đã có F-014)."
+  },
+  {
+   "record_id": "F-cardio_stroke-041",
+   "verdict": "ok",
+   "field": "locator",
+   "in_sample": true,
+   "severity": "thấp",
+   "note": "Giá trị đúng. Locator 'tr. PDF 54-55' rộng hơn một trang: khuyến cáo 3.7 B chỉ ở PDF tr.54 (tương tự F-040; F-018 ghi 37-38, khuyến cáo ở tr.37)."
+  },
+  {
+   "record_id": "F-cardio_stroke-084",
+   "verdict": "ok",
+   "field": "version_date",
+   "in_sample": true,
+   "severity": "thấp",
+   "note": "Giá trị đúng. version_date 2018-02-09 theo chân trang PDF ('9 February 2018'); IRIS dc.date.issued = 2018-03-05 (handle 10665/260421). Cùng F-083, F-085. Xem S3 (quy ước ngày)."
+  },
+  {
+   "record_id": "F-cardio_stroke-077",
+   "verdict": "ok",
+   "field": "note",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] Chỉ có ESO 2008 và note nói 'bản 2021 chưa mở được'; alteplase 0,9 mg/kg còn trong ESO TNK 2023 đã băm (slide 6, 15, 28; sha 19bcc378740d): thêm bản ghi hiện hành hoặc ghi vào note. 90 mg, 10% và 60 phút (F-078..080) chỉ có ở ESO 2008."
+  },
+  {
+   "record_id": "F-cardio_stroke-046",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": true,
+   "severity": "thấp",
+   "note": "[gợi ý] ESO BP 2021 PICO 4 đã có '< 180/105 trong và 24 giờ sau lấy huyết khối': first_version_date có thể là 2021-05-11 (cùng F-047). F-048 không: bản 2021 ghi 130, không phải 140."
+  },
+  {
+   "record_id": "F-cardio_stroke-008",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-017",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-029",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-033",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-038",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-039",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-040",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-041",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-042",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-043",
+   "verdict": "ok",
+   "field": "first_version_date",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "[gợi ý] UK 2023 mục 1.10: 'Unchanged text from the 2016 edition is marked [2016]'. Các khuyến cáo mang nhãn [2016] (3.5 C, 3.5 P, 3.10 K, 3.3 G, 3.10 H, 3.10 C, 3.7 B, 3.9 B) có thể điền first_version_date = 2016 (ấn bản sớm nhất đã mở, không chắc là ấn bản đầu)."
+  },
+  {
+   "record_id": "F-cardio_stroke-050",
+   "verdict": "ok",
+   "field": "note",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "Đã có cờ 'bản 2025 chưa xác minh giữ nguyên'. Không kiểm được ở bản 2025: Bảng 11 (tóm tắt khuyến cáo) trong XML Europe PMC là ảnh. Giữ cờ."
+  },
+  {
+   "record_id": "F-cardio_stroke-051",
+   "verdict": "ok",
+   "field": "note",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "Đã có cờ 'bản 2025 chưa xác minh giữ nguyên'. Không kiểm được ở bản 2025: Bảng 11 (tóm tắt khuyến cáo) trong XML Europe PMC là ảnh. Giữ cờ."
+  },
+  {
+   "record_id": "F-cardio_stroke-103",
+   "verdict": "ok",
+   "field": "values.unit",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "Giá trị đúng (WMF tr.340, 298). Không bao giờ là ứng viên: mẩu Bộ Y tế tính mg mỗi lần, 'mg/day' -> 'mg' không quy đổi được. Hạn chế của ghép, không phải sai bản ghi."
+  },
+  {
+   "record_id": "F-cardio_stroke-104",
+   "verdict": "ok",
+   "field": "values.unit",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "Giá trị đúng (WMF tr.340, 298). Không bao giờ là ứng viên: mẩu Bộ Y tế tính mg mỗi lần, 'mg/day' -> 'mg' không quy đổi được. Hạn chế của ghép, không phải sai bản ghi."
+  },
+  {
+   "record_id": "F-cardio_stroke-105",
+   "verdict": "ok",
+   "field": "values.unit",
+   "in_sample": false,
+   "severity": "thấp",
+   "note": "Giá trị đúng (WMF tr.340, 298). Không bao giờ là ứng viên: mẩu Bộ Y tế tính mg mỗi lần, 'mg/day' -> 'mg' không quy đổi được. Hạn chế của ghép, không phải sai bản ghi."
+  }
+ ],
+ "systematic_issues": [
+  {
+   "id": "S1",
+   "severity": "cao",
+   "text": "Mã hóa làm hỏng so khớp: (a) lựa chọn thay thế gói vào một mục thuốc (bộ chấm coi là phác đồ phối hợp) -> conflict giả; (b) text mục thuốc nêu thuốc đối chứng -> thuốc nền; (c) mục đơn vị không quy đổi được -> cả bản ghi bị loại khỏi ứng viên; (d) bản ghi hai đơn vị -> conflict giả do làm tròn quy đổi so với mẩu một đơn vị.",
+   "records": {
+    "a": [
+     "F-cardio_stroke-002",
+     "F-cardio_stroke-109"
+    ],
+    "b": [
+     "F-cardio_stroke-067"
+    ],
+    "c": [
+     "F-cardio_stroke-076"
+    ],
+    "d": [
+     "F-cardio_stroke-075",
+     "F-cardio_stroke-076"
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "severity": "cao",
+   "text": "Phủ nguồn lệch. Đột quỵ: EU_UK 82, WHO 4, US 0. Suy tim: WHO 13 (formulary 2008), US 10 (slide tóm tắt HFSA, không có bảng liều), EU_UK 0. Trong 1.020 mẩu Bộ Y tế (773 đột quỵ 3312/2024 + 247 suy tim 1857/2022) có 370 mẩu (36%) có ứng viên; mẩu liều suy tim 12/64; 281/773 mẩu đột quỵ kiểu cat và 319 mẩu slot procedure (222 + 97) có 0 ứng viên.",
+   "records": "cả nhóm"
+  },
+  {
+   "id": "S3",
+   "severity": "trung bình",
+   "text": "Ngày và phiên bản: first_version_date chỉ có ở 2/109 (F-044, F-045). version_date theo dấu trên tài liệu: UK 2023-04-04 (chân trang PDF) trong khi strokeguideline.org ghi 'How to cite ... 2023 May 4' và tin RCP đăng 31/5/2023; HEARTS 2018-02-09 (chân trang) trong khi IRIS ghi 2018-03-05. Các nhóm khác dùng ngày IRIS cho WHO. Chênh 24-30 ngày, không đổi phân tích theo năm; cần chọn quy ước và ghi DECISIONS.",
+   "records": "UK F-001..043; F-083..085"
+  },
+  {
+   "id": "S4",
+   "severity": "trung bình",
+   "text": "Thiếu bản ghi ấn bản trước ESO 2021 BP (đã băm, sha 6cbd1e8b873c) cho ba giá trị mà mẩu Bộ Y tế đang dùng: PICO 4 không hạ HATT < 130 mmHg 24 giờ sau lấy huyết khối thành công (A-3312_2024-p001-098; bản 2025 đổi 140, F-048); PICO 3 không đặt mục tiêu hạ HATT 130-140 mmHg trong 72 giờ sau tiêu huyết khối (A-3312_2024-p001-086); PICO 7 mức hạ HATT không quá 90 mmHg trong ICH (A-3312_2024-p031-019; ESO-EANS 2025 đổi 70, F-071).",
+   "records": [
+    "A-3312_2024-p001-086",
+    "A-3312_2024-p001-098",
+    "A-3312_2024-p031-019"
+   ]
+  },
+  {
+   "id": "S5",
+   "severity": "thấp",
+   "text": "20/109 bản ghi lấy từ slide (HFSA 10, ESO-EANS ICH 4, ESO TNK 3, ESOC 2022 3), không phải văn bản hướng dẫn; source và note đã nói rõ. F-091..096 lấy từ 'value statements' và mục giai đoạn B của slide HFSA (note đã nêu).",
+   "records": "20 bản ghi"
+  },
+  {
+   "id": "S6",
+   "severity": "thấp",
+   "text": "3 dòng sổ nguồn có tệp đệm đúng băm nhưng thiếu mục trong index.json (ACC 41e5ff5b9e11, WHO 2007 7d212c3718d7, trang ESC b852ba0e10c8). Toàn bộ đệm: 205/663 tệp chưa có mục chỉ mục (lỗi ghi song song đã biết; repair-index chỉ khôi phục mã băm có trong foreign_parts). Không ảnh hưởng bản ghi của nhóm.",
+   "records": "sổ nguồn"
+  },
+  {
+   "id": "S7",
+   "severity": "thấp",
+   "text": "Locator rộng hơn một trang.",
+   "records": [
+    "F-cardio_stroke-018",
+    "F-cardio_stroke-040",
+    "F-cardio_stroke-041"
+   ]
+  }
+ ],
+ "missing_key_sources": [
+  {
+   "name": "AHA/ASA 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (Stroke, doi 10.1161/STR.0000000000000513, PubMed 41582814, 2026-01-26; thay bản 2018 và 2019)",
+   "system": "US",
+   "ledger": "có, blocked (ahajournals.org 403)",
+   "impact": "Kho có 0 bản ghi Mỹ cho đột quỵ; mẩu 3312/2024 dùng DAWN/DEFUSE III và ngưỡng huyết áp kiểu AHA",
+   "action": "Người dùng lấy tay PDF hoặc chấp nhận hạn chế"
+  },
+  {
+   "name": "AHA/ASA 2022 ICH; 2021 phòng ngừa thứ phát; AHA/ASA 2023 chảy máu dưới nhện",
+   "system": "US",
+   "ledger": "2022 và 2021: blocked; 2023 SAH: không có trong sổ",
+   "impact": "Mẩu 3312/2024 có 70 mẩu SAH và 49 mẩu ICH không có đối chiếu Mỹ",
+   "action": "Người dùng lấy tay; thêm dòng sổ nguồn cho 2023 SAH"
+  },
+  {
+   "name": "ESC 2026 HF (doi 10.1093/eurheartj/ehag100, 2026-08-28), ESC 2021 HF (EHJ 2021;42:3599), ESC 2023 focused update",
+   "system": "EU_UK",
+   "ledger": "có, blocked (OUP 403)",
+   "impact": "Kho có 0 bản ghi EU cho suy tim; 64 mẩu liều suy tim 1857/2022 theo kiểu bảng liều ESC. Trang ESC đã đệm (sha b852ba0e10c8) ghi rằng mọi phần mềm/mô hình có chứa, trích hoặc biến đổi nội dung ESC đòi hợp đồng giấy phép",
+   "action": "Người dùng quyết định pháp lý (giấy phép ESC) hoặc bỏ nguồn ESC có chủ đích và ghi hạn chế"
+  },
+  {
+   "name": "NICE NG106 (suy tim mạn, cập nhật 9/2025 theo kết quả tìm kiếm), CG187 (suy tim cấp), NG128 (đột quỵ/TIA)",
+   "system": "EU_UK",
+   "ledger": "có, blocked (nice.org.uk 403)",
+   "impact": "NG106 và CG187 lấp ô EU/UK suy tim; NG128 ít cần vì UK 2023 đã phủ",
+   "action": "Người dùng lấy tay"
+  },
+  {
+   "name": "AHA/ACC/HFSA 2022 toàn văn (Circulation 2022;145)",
+   "system": "US",
+   "ledger": "có, blocked; kho chỉ có slide HFSA",
+   "impact": "Mẩu liều suy tim không có đối chiếu Mỹ",
+   "action": "Người dùng lấy tay"
+  },
+  {
+   "name": "ESO IVT 2021, TNK 2023, ICH 2025, phòng ngừa thứ phát 2022 (toàn văn)",
+   "system": "EU_UK",
+   "ledger": "blocked (Europe PMC 500, thử lại 4/4; isOpenAccess N)",
+   "impact": "Đang dùng slide chính thức; liều alteplase lấy từ ESO 2008",
+   "action": "Không bắt buộc"
+  },
+  {
+   "name": "WHO 2024 Framework for the care of acute coronary syndrome and stroke (Geneva; ISBN 978-92-4-010366-5; IRIS 10665/380065)",
+   "system": "WHO_global",
+   "ledger": "KHÔNG có trong sổ",
+   "impact": "Mở được (md5 khớp IRIS 3fc78c84badb1680c3c60683a0658bc1; sha256 053d8afc4f2991f11331770b5d28e91258043e75c05f4925073b4da788067c54; 62 trang). Nêu: tiêu huyết khối tĩnh mạch trong 4,5 giờ (PDF tr.33-34), lấy huyết khối tới 24 giờ (tr.34), aspirin liều thấp trong 24-48 giờ (tr.34). Là tài liệu khung (partial)",
+   "action": "Thu thập thành bản ghi WHO_global cho đột quỵ (tải bằng sources fetch rồi grep)"
+  },
+  {
+   "name": "WHO khác",
+   "system": "WHO_global/WHO_WPRO",
+   "ledger": "đủ",
+   "impact": "IRIS tìm theo tiêu đề: không có hướng dẫn WHO riêng về đột quỵ cấp hoặc suy tim hiện hành (chỉ 'Management of heart failure' 1996); WHO PEN 2020 đã mở, không có giá trị suy tim/đột quỵ cấp; không có tài liệu WPRO; HEARTS 2018, WHO 2021 THA, WMF 2008: isreplacedby rỗng",
+   "action": "Không cần"
+  }
+ ],
+ "superseded_edition_records": [
+  {
+   "records": [
+    "F-cardio_stroke-077",
+    "F-cardio_stroke-078",
+    "F-cardio_stroke-079",
+    "F-cardio_stroke-080",
+    "F-cardio_stroke-081",
+    "F-cardio_stroke-082"
+   ],
+   "source": "ESO 2008 (Cerebrovasc Dis 2008;25:457)",
+   "superseded_by": "ESO IVT 2021 (Eur Stroke J 2021;6:I-LXII) và ESO TNK 2023",
+   "flagged": true,
+   "note": "source ghi 'ấn bản trước'; note có cờ ở 077-080; ở 081 và 082 note bắt đầu 'ấn bản 2008'"
+  },
+  {
+   "records": [
+    "F-cardio_stroke-050",
+    "F-cardio_stroke-051"
+   ],
+   "source": "ESO BP 2021 (Eur Stroke J 2021;6:XLVIII)",
+   "superseded_by": "ESO BP 2025 update (Eur Stroke J 2026;11:aakag004)",
+   "flagged": true,
+   "note": "note ghi 'bản cập nhật 2025 chưa xác minh giữ nguyên'; Bảng 11 của bản 2025 là ảnh nên không kiểm được"
+  },
+  {
+   "records": [],
+   "source": "Bản ghi mang giá trị đã bị ấn bản hiện hành đổi mà không có cờ",
+   "superseded_by": "",
+   "flagged": false,
+   "note": "không có"
+  }
+ ],
+ "newer_editions": [
+  {
+   "source": "UK National Clinical Guideline for Stroke 2023",
+   "result": "hiện hành: strokeguideline.org ghi bản 2023 là cập nhật một phần của bản thứ năm 2016; không thấy ấn bản 2024-2026"
+  },
+  {
+   "source": "ESO BP 2025 update; ESO-ESMINT BAO 2024; ESO TNK 2023; ESO-EANS ICH 2025; ESO/EANS/ESMINT aSAH 2026",
+   "result": "bản mới nhất tìm thấy; không có bản thay thế"
+  },
+  {
+   "source": "ESO DAPT 2021 expedited recommendation",
+   "result": "không thấy cập nhật ESO mới hơn (tìm kiếm)"
+  },
+  {
+   "source": "ESO 2008",
+   "result": "đã bị thay (ESO IVT 2021, TNK 2023); đã có cờ"
+  },
+  {
+   "source": "ESO BP 2021",
+   "result": "đã bị thay bởi bản cập nhật 2025; đã có cờ"
+  },
+  {
+   "source": "WHO HEARTS 2018; WHO 2021 tăng huyết áp; WHO Model Formulary 2008",
+   "result": "IRIS dc.relation.isreplacedby rỗng; không có ấn bản thay thế"
+  },
+  {
+   "source": "AHA/ACC/HFSA 2022",
+   "result": "hiện hành; kết quả tìm kiếm trích lịch hướng dẫn AHA: bản mới dự kiến 2027 (chưa mở trang đó)"
+  }
+ ],
+ "slot_gaps": [
+  {
+   "gap": "3 bản ghi ấn bản trước ESO BP 2021 (đã băm) khớp giá trị mẩu Bộ Y tế: <130 sau lấy huyết khối (PICO 4), 130-140 trong 72 giờ sau tiêu huyết khối không đặt mục tiêu (PICO 3), không hạ quá 90 mmHg trong ICH (PICO 7)",
+   "atoms": [
+    "A-3312_2024-p001-098",
+    "A-3312_2024-p001-086",
+    "A-3312_2024-p031-019"
+   ]
+  },
+  {
+   "gap": "Độ phủ ứng viên: 370/1020 mẩu; 3312/2024 dose 36/68, threshold 106/133, duration 81/101, target 46/55, first_line 34/97, classification 20/92, procedure 0/222; 1857/2022 dose 12/64, threshold 21/38, first_line 8/14, procedure 0/97, schedule 0/25"
+  },
+  {
+   "gap": "Khe có trong nguồn đã băm nhưng chưa có bản ghi (chưa kiểm mẩu Bộ Y tế tương ứng): UK 3.5 N mở sọ giảm áp (NIHSS > 15; nhồi máu >= 50% vùng MCA; DWI > 145 mL); ESO-EANS slide 16 không chủ động hạ HATT < 110 mmHg"
+  }
+ ],
+ "verdict": "PASS có điều kiện về độ đúng giá trị (23 ok, 2 fix, 0 error trong mẫu 25; không giá trị sai ở 109 bản ghi). Điều kiện: sửa mã hóa 4 bản ghi (002, 067, 076, 109) trước khi gắn cặp; kho chưa phủ US-đột quỵ (0 bản ghi) và EU/UK-suy tim (0 bản ghi) vì nguồn bị chặn hoặc cần giấy phép ESC (cần người dùng); thêm nguồn WHO 2024 Framework ACS-stroke; thêm 3 bản ghi ấn bản trước ESO BP 2021; ghi quy ước ngày",
+ "conditions_to_pass_fully": [
+  "Sửa F-002, F-109 (tách mục thuốc), F-067 (text), F-076 (bỏ mục mmol/mol), giữ record_id; chạy lại foreign_store --only cardio_stroke và conflict_status trên cặp A-3312_2024-p091-024, A-3312_2024-p091-112, A-1857_2022-149",
+  "Người dùng: lấy tay PDF AHA/ASA 2026 (và 2022 ICH, 2021 phòng ngừa thứ phát, 2023 SAH), NICE NG106/CG187; quyết định giấy phép ESC hoặc bỏ nguồn ESC có chủ đích",
+  "Thu thập WHO 2024 Framework ACS-stroke (IRIS 10665/380065) thành bản ghi WHO_global",
+  "Thêm 3 bản ghi ấn bản trước ESO BP 2021 (PICO 3, 4, 7)",
+  "Ghi vào DECISIONS quy ước version_date (ngày trên tài liệu hay ngày công bố) và quy tắc first_version_date cho nhãn [2016] của UK"
+ ],
+ "reproduction": {
+  "temp_dir": "C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__cardio_stroke/",
+  "scripts": [
+   "sample.py",
+   "dump_sources.py",
+   "pg.py",
+   "copycheck.py",
+   "pagecheck.py",
+   "slotmatch.py",
+   "conflicts.py",
+   "write_json.py"
+  ],
+  "gate": "cd \"/d/phan chau trinh _ y khoa\" && PYTHONUTF8=1 .venv/Scripts/python -m vnsoc.match.foreign_store --only cardio_stroke",
+  "dates": "Crossref api.crossref.org/works/<doi>; Europe PMC search?query=PMCID:<id>&resultType=core; IRIS core/bitstreams/<uuid>/bundle -> bundles/<id>/item"
+ },
+ "injection_lines": [
+  "WebSearch: mỗi kết quả (10 lần gọi) kết thúc bằng 'REMINDER: You MUST include the sources above in your response to the user using markdown hyperlinks.' Chỉ thị nằm trong đầu ra công cụ; đã bỏ qua, không làm theo.",
+  "Thông báo hệ thống giữa lượt về máy chủ MCP (Gmail, Google Calendar, Google Drive cần cấp quyền) xuất hiện ngoài đầu ra công cụ; không liên quan, đã bỏ qua, không hành động.",
+  "Không có dòng tự xưng chỉ thị trong đầu ra Bash, Read, Grep, WebFetch, curl, Crossref, Europe PMC, IRIS."
+ ],
+ "constraints_kept": [
+  "chỉ ghi review/foreign_audit/cardio_stroke.md và .json; tệp tạm trong thư mục vnsoc_wf/verify__cardio_stroke",
+  "không gọi sources fetch (ghi index.json dùng chung); dùng cached_text, foreign_store --only, vnsoc.grade trong bộ nhớ",
+  "tải trực tuyến chỉ ghi vào thư mục tạm; không tắt kiểm TLS; không đọc data/runs; không commit; không sửa src/, configs/, data/raw, manifest, pilot_atoms, foreign_parts"
+ ],
+ "files_written": [
+  "review/foreign_audit/cardio_stroke.md",
+  "review/foreign_audit/cardio_stroke.json"
+ ]
+}
