@@ -1,0 +1,158 @@
+{"atom_id": "A-2131_2026-p034-236", "record_id": "F-copd-050", "decision": "no", "note": "GOLD: thời gian cả chương trình PHCN (6–8 tuần); mẩu: thời lượng mỗi buổi tập"}
+{"atom_id": "A-2131_2026-p034-236", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp (thời gian xấu đi); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-237", "record_id": "F-copd-088", "decision": "no", "note": "khác thuốc: corticosteroid uống; mẩu: thời điểm khởi đầu PHCN sau đợt cấp"}
+{"atom_id": "A-2131_2026-p034-237", "record_id": "F-copd-048", "decision": "no", "note": "GOLD: tái khám sớm sau xuất viện; mẩu: thời điểm khởi đầu PHCN (khác hoạt động)"}
+{"atom_id": "A-2131_2026-p034-237", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp (thời gian xấu đi); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-081", "decision": "match", "note": "cùng ngưỡng PaCO2 chỉ định NIV dài hạn tại nhà ở BPTNMT tăng CO2 mạn ổn định (ATS > 45; mẩu > 50)"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 chỉ định NIV trong đợt cấp (kèm toan); mẩu: NIV tại nhà, tăng CO2 mạn"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "PaO2/SaO2 chỉ định oxy dài hạn; khác can thiệp và khác chỉ số"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-025", "decision": "partial", "note": "GOLD: PaCO2 > 53, 2–4 tuần sau xuất viện (NIV tại nhà); mẩu: tăng CO2 mạn nói chung"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp khi nhập viện; khác chỉ định NIV tại nhà"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-019", "decision": "no", "note": "khoảng PaO2 chỉ định oxy dài hạn; khác chỉ số và khác can thiệp"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp khi nhập viện; khác chỉ định NIV tại nhà"}
+{"atom_id": "A-2131_2026-p034-277", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp; khác câu hỏi (mẩu: thời gian dùng liều khởi đầu morphin)"}
+{"atom_id": "A-2131_2026-p067-002", "record_id": "F-copd-052", "decision": "no", "note": "GOLD: khoảng cách đo lại chức năng hô hấp; mẩu: ngưỡng thời gian sống để chuẩn bị cuối đời"}
+{"atom_id": "A-2131_2026-p067-003", "record_id": "F-copd-070", "decision": "no", "note": "WHO PEN 2013: 4 nhát lúc đầu trong đợt cấp; mẩu: liều thường quy tại tuyến ban đầu"}
+{"atom_id": "A-2131_2026-p067-003", "record_id": "F-copd-064", "decision": "no", "note": "WHO PEN 2020: 4 nhát lúc đầu trong đợt cấp; mẩu: liều thường quy tại tuyến ban đầu"}
+{"atom_id": "A-2131_2026-p067-003", "record_id": "F-copd-071", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần ở BPTNMT tuyến ban đầu (WHO PEN 2013: 2 nhát khi cần)"}
+{"atom_id": "A-2131_2026-p067-003", "record_id": "F-copd-065", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần ở BPTNMT tuyến ban đầu (WHO PEN 2020: 2 nhát khi cần)"}
+{"atom_id": "A-2131_2026-p067-004", "record_id": "F-copd-072", "decision": "match", "note": "cùng số lần xịt salbutamol MDI mỗi ngày ở tuyến ban đầu (WHO PEN 2013: tối đa 4 lần/ngày, khi cần)"}
+{"atom_id": "A-2131_2026-p067-004", "record_id": "F-copd-066", "decision": "match", "note": "cùng số lần xịt salbutamol MDI mỗi ngày ở tuyến ban đầu (WHO PEN 2020: tối đa 4 lần/ngày, khi cần)"}
+{"atom_id": "A-2131_2026-p067-019", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp; khác câu hỏi (mẩu: thời gian truyền aminophylline)"}
+{"atom_id": "A-2131_2026-p067-031", "record_id": "F-copd-035", "decision": "no", "note": "VAS khó thở trong phân loại Rome (đợt cấp); mẩu: mô tả mức mMRC 0"}
+{"atom_id": "A-2131_2026-p067-035", "record_id": "F-copd-006", "decision": "no", "note": "ngưỡng mMRC ≥ 2 phân nhóm ABE; mẩu: mô tả của mức mMRC 4 trong bảng điểm"}
+{"atom_id": "A-2131_2026-p067-045", "record_id": "F-copd-047", "decision": "match", "note": "cùng ngưỡng pH ≤ 7,35 chỉ định NIV trong đợt cấp (GOLD)"}
+{"atom_id": "A-2131_2026-p067-045", "record_id": "F-copd-045", "decision": "no", "note": "pH ≤ 7,25 là tiêu chí phân loại suy hô hấp đe dọa tính mạng; khác ngưỡng chỉ định NIV"}
+{"atom_id": "A-2131_2026-p067-045", "record_id": "F-copd-107", "decision": "no", "note": "pH < 7,25 cân nhắc thở máy xâm nhập (BTS/ICS); khác ngưỡng chỉ định NIV"}
+{"atom_id": "A-2131_2026-p067-045", "record_id": "F-copd-104", "decision": "match", "note": "cùng ngưỡng pH 7,35 chỉ định NIV trong đợt cấp (BTS/ICS ghi < 7,35, mẩu ghi ≤ 7,35)"}
+{"atom_id": "A-2131_2026-p067-046", "record_id": "F-copd-046", "decision": "match", "note": "cùng ngưỡng PaCO2 45 mmHg (6,0 kPa) chỉ định NIV trong đợt cấp (GOLD)"}
+{"atom_id": "A-2131_2026-p067-046", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp không đe dọa tính mạng; khác chỉ định NIV"}
+{"atom_id": "A-2131_2026-p067-046", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp đe dọa tính mạng; khác chỉ định NIV"}
+{"atom_id": "A-2131_2026-p067-046", "record_id": "F-copd-081", "decision": "no", "note": "ATS: NIV dài hạn tại nhà ở tăng CO2 mạn ổn định; mẩu: NIV trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-046", "record_id": "F-copd-054", "decision": "no", "note": "PaCO2 > 50 để chuyển đánh giá ghép phổi; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p067-047", "record_id": "F-copd-039", "decision": "no", "note": "nhịp thở ≤ 24 của mức không suy hô hấp khi nhập viện; khác tiêu chí chỉ định NIV"}
+{"atom_id": "A-2131_2026-p067-047", "record_id": "F-copd-106", "decision": "match", "note": "cùng tiêu chí nhịp thở chỉ định NIV trong đợt cấp (BTS/ICS > 23; mẩu > 25)"}
+{"atom_id": "A-2131_2026-p067-047", "record_id": "F-copd-040", "decision": "no", "note": "nhịp thở > 24 của phân loại suy hô hấp đe dọa tính mạng; khác tiêu chí chỉ định NIV"}
+{"atom_id": "A-2131_2026-p067-048", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 chỉ định NIV trong đợt cấp; mẩu: suy hô hấp mạn (giai đoạn ổn định)"}
+{"atom_id": "A-2131_2026-p067-048", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 50–60 phân loại suy hô hấp khi nhập viện; khác chỉ định NIV ở suy hô hấp mạn"}
+{"atom_id": "A-2131_2026-p067-048", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 > 60 phân loại suy hô hấp khi nhập viện; khác chỉ định NIV ở suy hô hấp mạn"}
+{"atom_id": "A-2131_2026-p067-048", "record_id": "F-copd-081", "decision": "match", "note": "cùng ngưỡng PaCO2 chỉ định NIV dài hạn ở BPTNMT tăng CO2 mạn ổn định (ATS > 45; mẩu ≥ 53)"}
+{"atom_id": "A-2131_2026-p067-048", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "PaO2/SaO2 chỉ định oxy dài hạn; khác can thiệp và khác chỉ số"}
+{"atom_id": "A-2131_2026-p067-071", "record_id": "F-copd-023", "decision": "no", "note": "GOLD: làm lại khí máu sau bắt đầu oxy dài hạn (60–90 ngày); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p067-071", "record_id": "F-copd-103", "decision": "no", "note": "BTS: kiểm tra khí máu sau bắt đầu/chỉnh oxy; mẩu: sau bắt đầu thở máy KXN (khác can thiệp)"}
+{"atom_id": "A-2131_2026-p067-072", "record_id": "F-copd-102", "decision": "partial", "note": "BTS: SpO2 88–92% khi thở oxy có kiểm soát (nguy cơ tăng CO2); mẩu: đích SpO2 khi thở máy KXN"}
+{"atom_id": "A-2131_2026-p067-075", "record_id": "F-copd-102", "decision": "no", "note": "BTS: đích SpO2 khi thở oxy; mẩu: mức tăng FiO2 mỗi lần chỉnh máy (khác slot)"}
+{"atom_id": "A-2131_2026-p067-080", "record_id": "F-copd-102", "decision": "no", "note": "BTS: đích SpO2 khi thở oxy; mẩu: mức giảm FiO2 mỗi lần chỉnh máy (khác slot)"}
+{"atom_id": "A-2131_2026-p067-081", "record_id": "F-copd-047", "decision": "no", "note": "pH ≤ 7,35 chỉ định NIV; mẩu: ngưỡng pH để tăng IPAP/EPAP khi chỉnh máy (khác slot)"}
+{"atom_id": "A-2131_2026-p067-081", "record_id": "F-copd-107", "decision": "no", "note": "pH < 7,25 cân nhắc thở máy xâm nhập; mẩu: ngưỡng pH để tăng IPAP/EPAP khi chỉnh máy"}
+{"atom_id": "A-2131_2026-p067-086", "record_id": "F-copd-047", "decision": "no", "note": "pH ≤ 7,35 chỉ định NIV; mẩu: ngưỡng pH > 7,45 để giảm IPAP/EPAP (khác slot)"}
+{"atom_id": "A-2131_2026-p067-086", "record_id": "F-copd-107", "decision": "no", "note": "pH < 7,25 cân nhắc thở máy xâm nhập; mẩu: ngưỡng pH > 7,45 để giảm IPAP/EPAP"}
+{"atom_id": "A-2131_2026-p067-094", "record_id": "F-copd-039", "decision": "no", "note": "nhịp thở ≤ 24 phân loại đợt cấp nhập viện; mẩu: tiêu chí dung nạp tốt thở máy KXN"}
+{"atom_id": "A-2131_2026-p067-095", "record_id": "F-copd-039", "decision": "no", "note": "nhịp thở trong phân loại đợt cấp; mẩu: tần số tim, tiêu chí dung nạp tốt thở máy KXN"}
+{"atom_id": "A-2131_2026-p067-096", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng FEV1/FVC chẩn đoán; khác chỉ số"}
+{"atom_id": "A-2131_2026-p067-096", "record_id": "F-copd-102", "decision": "no", "note": "BTS: đích SpO2 khi thở oxy; mẩu: ngưỡng SpO2 để giữ nguyên thông số máy KXN (khác slot)"}
+{"atom_id": "A-2131_2026-p067-097", "record_id": "F-pilot-controls-01-1", "decision": "no", "note": "ngưỡng FEV1/FVC chẩn đoán; khác chỉ số"}
+{"atom_id": "A-2131_2026-p067-098", "record_id": "F-copd-042", "decision": "no", "note": "FiO2 > 40% trong phân loại suy hô hấp đe dọa tính mạng; mẩu: đích SpO2 khi chỉnh FiO2"}
+{"atom_id": "A-2131_2026-p067-104", "record_id": "F-copd-102", "decision": "match", "note": "cùng đích SpO2 88–92% khi thở oxy trong đợt cấp có nguy cơ tăng CO2 (BTS)"}
+{"atom_id": "A-2131_2026-p067-104", "record_id": "F-copd-042", "decision": "no", "note": "FiO2 > 40% trong phân loại suy hô hấp; mẩu: đích SpO2 (khác slot)"}
+{"atom_id": "A-2131_2026-p067-107", "record_id": "F-copd-050", "decision": "match", "note": "cùng thời gian chương trình PHCN hô hấp (GOLD 6–8 tuần; mẩu 8 tuần)"}
+{"atom_id": "A-2131_2026-p067-112", "record_id": "F-copd-106", "decision": "no", "note": "nhịp thở > 23 chỉ định NIV (BTS/ICS); mẩu: nhịp tim chống chỉ định đi bộ 6 phút"}
+{"atom_id": "A-2131_2026-p067-113", "record_id": "F-copd-019", "decision": "no", "note": "khoảng PaO2 chỉ định oxy dài hạn; mẩu: huyết áp tâm thu chống chỉ định đi bộ 6 phút"}
+{"atom_id": "A-2131_2026-p067-114", "record_id": "F-copd-019", "decision": "no", "note": "khoảng PaO2 chỉ định oxy dài hạn; mẩu: huyết áp tâm trương chống chỉ định đi bộ 6 phút"}
+{"atom_id": "A-2131_2026-p067-120", "record_id": "F-copd-024", "decision": "no", "note": "GOLD: xác nhận thiếu oxy máu 2 lần trong 3 tuần; mẩu: nghỉ gắng sức 2 giờ trước đi bộ 6 phút"}
+{"atom_id": "A-2131_2026-p067-133", "record_id": "F-copd-035", "decision": "no", "note": "VAS khó thở trong phân loại Rome; mẩu: mô tả mức Borg 3 điểm (khác thang)"}
+{"atom_id": "A-2131_2026-p067-152", "record_id": "F-copd-001", "decision": "match", "note": "cùng tiêu chuẩn chẩn đoán: FEV1/FVC sau giãn phế quản < 0,7 (= 70%)"}
+{"atom_id": "A-2131_2026-p067-152", "record_id": "F-pilot-controls-01-1", "decision": "match", "note": "cùng tiêu chuẩn chẩn đoán tắc nghẽn: FEV1/FVC sau giãn phế quản < 0,7 (GOLD 2026)"}
+{"atom_id": "A-2131_2026-p067-152", "record_id": "F-copd-004", "decision": "no", "note": "phân độ GOLD 3 theo FEV1 % dự đoán; khác slot (mẩu: tỉ số FEV1/FVC chẩn đoán)"}
+{"atom_id": "A-2131_2026-p067-152", "record_id": "F-copd-005", "decision": "no", "note": "phân độ GOLD 4 theo FEV1 % dự đoán; khác slot (mẩu: tỉ số FEV1/FVC chẩn đoán)"}
+{"atom_id": "A-2131_2026-p067-152", "record_id": "F-copd-003", "decision": "no", "note": "phân độ GOLD 2 theo FEV1 % dự đoán; khác slot (mẩu: tỉ số FEV1/FVC chẩn đoán)"}
+{"atom_id": "A-2131_2026-p067-152", "record_id": "F-copd-002", "decision": "no", "note": "phân độ GOLD 1 theo FEV1 % dự đoán; khác slot (mẩu: tỉ số FEV1/FVC chẩn đoán)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-copd-083", "decision": "no", "note": "ATS: PaO2 ≤ 55 chỉ định oxy dài hạn; khác chỉ định (mẩu: PaO2 < 40 nhập ICU trong đợt cấp)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-copd-090", "decision": "no", "note": "VA/DoD: PaO2 < 55 chỉ định oxy dài hạn; khác chỉ định (mẩu: nhập ICU trong đợt cấp)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-copd-046", "decision": "no", "note": "PaCO2 chỉ định NIV; khác chỉ số (mẩu: PaO2 tiêu chí nhập ICU)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-copd-017", "decision": "no", "note": "PaO2 ≤ 55 chỉ định oxy dài hạn giai đoạn ổn định; khác chỉ định (mẩu: nhập ICU)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-copd-092", "decision": "no", "note": "PaO2 56–59 chỉ định oxy dài hạn; khác chỉ định (mẩu: nhập ICU)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-copd-043", "decision": "no", "note": "PaCO2 phân loại suy hô hấp; khác chỉ số (mẩu: PaO2 tiêu chí nhập ICU)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-copd-044", "decision": "no", "note": "PaCO2 phân loại suy hô hấp; khác chỉ số (mẩu: PaO2 tiêu chí nhập ICU)"}
+{"atom_id": "A-2131_2026-p067-156", "record_id": "F-pilot-controls-02-1", "decision": "no", "note": "PaO2 ≤ 55 chỉ định oxy dài hạn ổn định; khác chỉ định (mẩu: nhập ICU)"}
+{"atom_id": "A-2131_2026-p067-157", "record_id": "F-copd-047", "decision": "no", "note": "pH ≤ 7,35 chỉ định NIV; mẩu: pH < 7,25 tiêu chí nhập ICU (khác quyết định)"}
+{"atom_id": "A-2131_2026-p067-157", "record_id": "F-copd-045", "decision": "no", "note": "pH ≤ 7,25 phân loại suy hô hấp đe dọa tính mạng; không phải tiêu chí nhập ICU"}
+{"atom_id": "A-2131_2026-p067-157", "record_id": "F-copd-037", "decision": "no", "note": "pH < 7,35 phân loại Rome đợt cấp nặng; khác câu hỏi"}
+{"atom_id": "A-2131_2026-p067-157", "record_id": "F-copd-104", "decision": "no", "note": "pH < 7,35 chỉ định NIV (BTS/ICS); khác quyết định (mẩu: nhập ICU)"}
+{"atom_id": "A-2131_2026-p067-157", "record_id": "F-copd-107", "decision": "no", "note": "BTS/ICS: pH < 7,25 cân nhắc thở máy xâm nhập; mẩu: tiêu chí nhập ICU (khác quyết định)"}
+{"atom_id": "A-2131_2026-p067-164", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: baloxavir (kháng vi rút cúm); mẩu: thuốc giãn phế quản trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-164", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: oseltamivir (cúm nặng); mẩu: thuốc giãn phế quản trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-164", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: oseltamivir (cúm nặng); mẩu: thuốc giãn phế quản trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-164", "record_id": "F-copd-094", "decision": "no", "note": "khác thuốc: kháng sinh khởi đầu (VA/DoD); mẩu: thuốc giãn phế quản"}
+{"atom_id": "A-2131_2026-p067-165", "record_id": "F-copd-070", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần lúc đầu trong đợt cấp (WHO PEN 2013: 4 nhát, tuyến ban đầu)"}
+{"atom_id": "A-2131_2026-p067-165", "record_id": "F-copd-064", "decision": "match", "note": "cùng số nhát salbutamol MDI mỗi lần lúc đầu trong đợt cấp (WHO PEN 2020: 4 nhát, tuyến ban đầu)"}
+{"atom_id": "A-2131_2026-p067-165", "record_id": "F-copd-071", "decision": "no", "note": "WHO PEN 2013: 2 nhát khi cần ở BPTNMT ổn định, khác liều trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-165", "record_id": "F-copd-065", "decision": "no", "note": "WHO PEN 2020: 2 nhát khi cần ở BPTNMT ổn định, khác liều trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-171", "record_id": "F-copd-073", "decision": "no", "note": "khác thuốc: baloxavir (kháng vi rút cúm); mẩu: corticosteroid trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-171", "record_id": "F-copd-077", "decision": "no", "note": "khác thuốc: oseltamivir (cúm nặng); mẩu: corticosteroid trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-171", "record_id": "F-copd-074", "decision": "no", "note": "khác thuốc: oseltamivir (cúm nặng); mẩu: corticosteroid trong đợt cấp"}
+{"atom_id": "A-2131_2026-p067-171", "record_id": "F-copd-094", "decision": "no", "note": "khác thuốc: kháng sinh khởi đầu (VA/DoD); mẩu: corticosteroid"}
+{"atom_id": "A-2131_2026-p067-175", "record_id": "F-copd-088", "decision": "match", "note": "cùng thời gian corticosteroid uống trong đợt cấp (VA/DoD 5–7 ngày)"}
+{"atom_id": "A-2131_2026-p067-175", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp ngoại trú; mẩu: corticosteroid"}
+{"atom_id": "A-2131_2026-p067-175", "record_id": "F-copd-076", "decision": "no", "note": "khác thuốc: oseltamivir 5 ngày; mẩu: corticosteroid"}
+{"atom_id": "A-2131_2026-p067-175", "record_id": "F-copd-026", "decision": "no", "note": "định nghĩa đợt cấp (thời gian xấu đi); khác câu hỏi"}
+{"atom_id": "A-2131_2026-p067-175", "record_id": "F-pilot-controls-03-1", "decision": "partial", "note": "GOLD: corticosteroid uống 5 ngày, bản ghi nêu đợt cấp ngoại trú; mẩu: lưu đồ cả nội trú/ICU"}
+{"atom_id": "A-2131_2026-p067-175", "record_id": "F-copd-028", "decision": "match", "note": "cùng thời gian corticosteroid toàn thân trong đợt cấp trung bình/nặng (GOLD 5 ngày)"}
+{"atom_id": "A-2131_2026-p067-175", "record_id": "F-copd-030", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp nặng; mẩu: corticosteroid"}
+{"atom_id": "A-2131_2026-p067-176", "record_id": "F-copd-102", "decision": "match", "note": "cùng đích SpO2 88–92% khi thở oxy ở đợt cấp có nguy cơ tăng CO2 (BTS)"}
+{"atom_id": "A-2131_2026-p067-176", "record_id": "F-copd-022", "decision": "no", "note": "GOLD: SaO2 ≥ 90% khi chỉnh oxy dài hạn (ổn định); mẩu: oxy trong đợt cấp nguy cơ tăng CO2"}
+{"atom_id": "A-2131_2026-p100-044", "record_id": "F-copd-028", "decision": "no", "note": "khác thuốc: corticosteroid toàn thân 5 ngày; mẩu: khoảng cách liều imipenem/cilastatin"}
+{"atom_id": "A-2131_2026-p100-048", "record_id": "F-copd-028", "decision": "no", "note": "khác thuốc: corticosteroid toàn thân 5 ngày; mẩu: khoảng cách liều imipenem/cilastatin"}
+{"atom_id": "A-2131_2026-p100-052", "record_id": "F-copd-028", "decision": "no", "note": "khác thuốc: corticosteroid toàn thân 5 ngày; mẩu: khoảng cách liều imipenem/cilastatin"}
+{"atom_id": "A-2131_2026-p100-056", "record_id": "F-copd-028", "decision": "no", "note": "khác thuốc: corticosteroid toàn thân 5 ngày; mẩu: khoảng cách liều imipenem/cilastatin"}
+{"atom_id": "A-2131_2026-p100-067", "record_id": "F-copd-030", "decision": "no", "note": "kháng sinh đợt cấp nặng: tổng 5 ngày; mẩu: khoảng cách liều amoxicilin/clavulanat theo chức năng thận"}
+{"atom_id": "A-2131_2026-p100-110", "record_id": "F-copd-075", "decision": "no", "note": "khác thuốc: oseltamivir; mẩu: liều cefodoxim theo chức năng thận"}
+{"atom_id": "A-2131_2026-p100-112", "record_id": "F-copd-075", "decision": "no", "note": "khác thuốc: oseltamivir; mẩu: liều cefodoxim theo chức năng thận"}
+{"atom_id": "A-2131_2026-p100-162", "record_id": "F-copd-030", "decision": "no", "note": "kháng sinh đợt cấp nặng: tổng 5 ngày; mẩu: khoảng cách liều duy trì azithromycin ở suy thận"}
+{"atom_id": "A-2131_2026-p100-193", "record_id": "F-copd-095", "decision": "match", "note": "cùng liều oseltamivir điều trị mỗi lần ở người lớn (IDSA 75 mg x 2/ngày); mẩu: Clcr > 60"}
+{"atom_id": "A-2131_2026-p100-193", "record_id": "F-copd-075", "decision": "match", "note": "cùng liều oseltamivir điều trị mỗi lần ở người lớn (WHO 2024 75 mg x 2/ngày); mẩu: Clcr > 60"}
+{"atom_id": "A-2131_2026-p100-194", "record_id": "F-copd-076", "decision": "no", "note": "WHO: thời gian điều trị oseltamivir 5 ngày; mẩu: khoảng cách giữa các liều (12 giờ)"}
+{"atom_id": "A-2131_2026-p100-194", "record_id": "F-copd-096", "decision": "no", "note": "IDSA: thời gian điều trị oseltamivir 5 ngày; mẩu: khoảng cách giữa các liều (12 giờ)"}
+{"atom_id": "A-2131_2026-p100-194", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp ngoại trú; mẩu: khoảng cách liều oseltamivir"}
+{"atom_id": "A-2131_2026-p100-195", "record_id": "F-copd-076", "decision": "match", "note": "cùng thời gian điều trị oseltamivir ở người lớn (WHO 5 ngày); mẩu: Clcr > 60"}
+{"atom_id": "A-2131_2026-p100-195", "record_id": "F-copd-096", "decision": "partial", "note": "IDSA: 5 ngày cho cúm không biến chứng điều trị ngoại trú; mẩu: người lớn Clcr > 60, mọi mức nặng"}
+{"atom_id": "A-2131_2026-p100-195", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp ngoại trú; mẩu: oseltamivir"}
+{"atom_id": "A-2131_2026-p100-196", "record_id": "F-copd-095", "decision": "no", "note": "IDSA: liều điều trị 75 mg x 2/ngày; mẩu: liều dự phòng (khác chỉ định)"}
+{"atom_id": "A-2131_2026-p100-196", "record_id": "F-copd-075", "decision": "no", "note": "WHO: liều điều trị 75 mg x 2/ngày; mẩu: liều dự phòng (khác chỉ định)"}
+{"atom_id": "A-2131_2026-p100-197", "record_id": "F-copd-076", "decision": "no", "note": "WHO: thời gian điều trị 5 ngày; mẩu: khoảng cách giữa các liều dự phòng"}
+{"atom_id": "A-2131_2026-p100-198", "record_id": "F-copd-095", "decision": "no", "note": "IDSA: liều chuẩn 75 mg x 2/ngày; mẩu: liều chỉnh cho Clcr 31–60 (khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-198", "record_id": "F-copd-075", "decision": "no", "note": "WHO: liều chuẩn 75 mg x 2/ngày; mẩu: liều chỉnh cho Clcr 31–60 (khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-199", "record_id": "F-copd-076", "decision": "no", "note": "WHO: thời gian điều trị 5 ngày; mẩu: khoảng cách giữa các liều (Clcr 31–60)"}
+{"atom_id": "A-2131_2026-p100-199", "record_id": "F-copd-096", "decision": "no", "note": "IDSA: thời gian điều trị 5 ngày; mẩu: khoảng cách giữa các liều (Clcr 31–60)"}
+{"atom_id": "A-2131_2026-p100-199", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp ngoại trú; mẩu: khoảng cách liều oseltamivir"}
+{"atom_id": "A-2131_2026-p100-200", "record_id": "F-copd-076", "decision": "partial", "note": "WHO: 5 ngày cho người lớn nói chung; mẩu: nhóm suy thận Clcr 31–60"}
+{"atom_id": "A-2131_2026-p100-200", "record_id": "F-copd-096", "decision": "no", "note": "IDSA: 5 ngày cho cúm không biến chứng ngoại trú; mẩu: nhóm suy thận Clcr 31–60 (khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-200", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp ngoại trú; mẩu: oseltamivir"}
+{"atom_id": "A-2131_2026-p100-201", "record_id": "F-copd-095", "decision": "no", "note": "IDSA: liều điều trị 75 mg x 2/ngày; mẩu: liều dự phòng, Clcr 31–60 (khác chỉ định, khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-201", "record_id": "F-copd-075", "decision": "no", "note": "WHO: liều điều trị 75 mg x 2/ngày; mẩu: liều dự phòng, Clcr 31–60 (khác chỉ định, khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-202", "record_id": "F-copd-076", "decision": "no", "note": "WHO: thời gian điều trị 5 ngày; mẩu: khoảng cách giữa các liều dự phòng"}
+{"atom_id": "A-2131_2026-p100-203", "record_id": "F-copd-095", "decision": "no", "note": "IDSA: liều chuẩn 75 mg x 2/ngày; mẩu: liều chỉnh cho Clcr 11–30 (khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-203", "record_id": "F-copd-075", "decision": "no", "note": "WHO: liều chuẩn 75 mg x 2/ngày; mẩu: liều chỉnh cho Clcr 11–30 (khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-204", "record_id": "F-copd-076", "decision": "no", "note": "WHO: thời gian điều trị 5 ngày; mẩu: khoảng cách giữa các liều (Clcr 11–30)"}
+{"atom_id": "A-2131_2026-p100-204", "record_id": "F-copd-096", "decision": "no", "note": "IDSA: thời gian điều trị 5 ngày; mẩu: khoảng cách giữa các liều (Clcr 11–30)"}
+{"atom_id": "A-2131_2026-p100-204", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp ngoại trú; mẩu: khoảng cách liều oseltamivir"}
+{"atom_id": "A-2131_2026-p100-205", "record_id": "F-copd-076", "decision": "partial", "note": "WHO: 5 ngày cho người lớn nói chung; mẩu: nhóm suy thận Clcr 11–30"}
+{"atom_id": "A-2131_2026-p100-205", "record_id": "F-copd-096", "decision": "no", "note": "IDSA: 5 ngày cho cúm không biến chứng ngoại trú; mẩu: nhóm suy thận Clcr 11–30 (khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-205", "record_id": "F-copd-029", "decision": "no", "note": "khác thuốc: kháng sinh đợt cấp ngoại trú; mẩu: oseltamivir"}
+{"atom_id": "A-2131_2026-p100-206", "record_id": "F-copd-095", "decision": "no", "note": "IDSA: liều điều trị 75 mg x 2/ngày; mẩu: liều dự phòng, Clcr 11–30 (khác chỉ định, khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-206", "record_id": "F-copd-075", "decision": "no", "note": "WHO: liều điều trị 75 mg x 2/ngày; mẩu: liều dự phòng, Clcr 11–30 (khác chỉ định, khác quần thể)"}
+{"atom_id": "A-2131_2026-p100-207", "record_id": "F-copd-076", "decision": "no", "note": "WHO: thời gian điều trị 5 ngày; mẩu: khoảng cách giữa các liều dự phòng"}
+{"atom_id": "A-2131_2026-p100-214", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD: kháng sinh khởi đầu cho đợt cấp; mẩu: macrolid thay thế khi dùng ivabradin (tương tác thuốc)"}
+{"atom_id": "A-2131_2026-p100-216", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD: kháng sinh khởi đầu cho đợt cấp; mẩu: macrolid thay thế khi dùng ticagrelor (tương tác thuốc)"}
+{"atom_id": "A-2131_2026-p100-229", "record_id": "F-copd-109", "decision": "no", "note": "BTS: QTc > 470 (nữ) chống chỉ định bắt đầu macrolid dài hạn; mẩu: phối hợp macrolid với saquinavir"}
+{"atom_id": "A-2131_2026-p100-229", "record_id": "F-copd-108", "decision": "no", "note": "BTS: QTc > 450 (nam) chống chỉ định bắt đầu macrolid dài hạn; mẩu: phối hợp macrolid với saquinavir"}
+{"atom_id": "A-2131_2026-p100-231", "record_id": "F-copd-108", "decision": "no", "note": "BTS: QTc > 450 (nam) chống chỉ định bắt đầu macrolid dài hạn; mẩu: QTc phải ngừng thuốc khi đang phối hợp"}
+{"atom_id": "A-2131_2026-p100-232", "record_id": "F-copd-109", "decision": "no", "note": "BTS: QTc tuyệt đối khi bắt đầu macrolid dài hạn (nữ); mẩu: mức tăng QTc so với ban đầu"}
+{"atom_id": "A-2131_2026-p100-232", "record_id": "F-copd-108", "decision": "no", "note": "BTS: QTc tuyệt đối khi bắt đầu macrolid dài hạn (nam); mẩu: mức tăng QTc so với ban đầu"}
+{"atom_id": "A-2131_2026-p100-235", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD: kháng sinh khởi đầu cho đợt cấp; mẩu: macrolid thay thế khi dùng tolvaptan (tương tác thuốc)"}
+{"atom_id": "A-2131_2026-p100-237", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD: kháng sinh khởi đầu cho đợt cấp; mẩu: macrolid thay thế khi dùng felodipin/lercanidipin (tương tác)"}
+{"atom_id": "A-2131_2026-p100-239", "record_id": "F-copd-094", "decision": "no", "note": "VA/DoD: kháng sinh khởi đầu cho đợt cấp; mẩu: macrolid thay thế khi dùng quetiapin (tương tác thuốc)"}
+{"atom_id": "A-2131_2026-p100-266", "record_id": "F-copd-024", "decision": "no", "note": "GOLD: xác nhận thiếu oxy máu 2 lần trong 3 tuần; mẩu: 14 ngày sau linezolid còn chống chỉ định levodopa"}
+{"atom_id": "A-2131_2026-p100-269", "record_id": "F-copd-024", "decision": "no", "note": "GOLD: xác nhận thiếu oxy máu 2 lần trong 3 tuần; mẩu: 14 ngày sau IMAO còn chống chỉ định thuốc cường giao cảm"}
+{"atom_id": "A-2131_2026-p100-281", "record_id": "F-copd-050", "decision": "no", "note": "GOLD: thời gian chương trình PHCN (6–8 tuần); mẩu: mốc sau nhồi máu cơ tim cấp khi đo hô hấp ký"}
+{"atom_id": "A-2131_2026-p100-281", "record_id": "F-copd-024", "decision": "no", "note": "GOLD: xác nhận thiếu oxy máu 2 lần trong 3 tuần; mẩu: mốc sau nhồi máu cơ tim cấp khi đo hô hấp ký"}
