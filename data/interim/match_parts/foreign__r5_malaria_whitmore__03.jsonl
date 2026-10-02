@@ -1,0 +1,198 @@
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-045", "decision": "partial", "note": "cùng thuốc tiêm cho sốt rét ác tính thai 3 tháng đầu (WHO 2010); mẩu: liều đầu trước chuyển tuyến ở trạm y tế xã"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-044", "decision": "partial", "note": "cùng thuốc tiêm cho sốt rét ác tính thai 3 tháng đầu (WHO 2026: artesunat); mẩu: liều đầu trước chuyển tuyến ở trạm xã"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-046", "decision": "partial", "note": "cùng thuốc tiêm cho sốt rét ác tính ở thai kỳ (UK: artesunat); mẩu: liều đầu trước chuyển tuyến ở trạm y tế xã"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-009", "decision": "no", "note": "bản ghi: AL uống cho sốt rét chưa biến chứng ở thai kỳ; mẩu: thuốc tiêm liều đầu khi có dấu hiệu dự báo ác tính"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-047", "decision": "no", "note": "bản ghi: người lớn không có thai; mẩu: phụ nữ có thai < 3 tháng (ngoại lệ dùng quinin)"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-008", "decision": "no", "note": "bản ghi: sốt rét chưa biến chứng, thuốc uống; mẩu: dấu hiệu dự báo ác tính, thuốc tiêm liều đầu"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "bản ghi: sốt rét chưa biến chứng thai 3 tháng đầu (uống); mẩu: thuốc tiêm khi có dấu hiệu dự báo ác tính"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-pilot-malaria_ocr-01-2", "decision": "no", "note": "bản ghi: sốt rét chưa biến chứng thai kỳ (uống); mẩu: thuốc tiêm khi có dấu hiệu dự báo ác tính"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "no", "note": "bản ghi: sốt rét chưa biến chứng thai 3 tháng đầu (uống); mẩu: thuốc tiêm khi có dấu hiệu dự báo ác tính"}
+{"atom_id": "A-3377_2023-135", "record_id": "F-malaria_whitmore-042", "decision": "no", "note": "khác slot: mẩu ngưỡng giờ vận chuyển (8 giờ); bản ghi số ngày tối đa artesunat TM (UK)"}
+{"atom_id": "A-3377_2023-135", "record_id": "F-malaria_whitmore-041", "decision": "no", "note": "khác slot: mẩu ngưỡng giờ vận chuyển (8 giờ); bản ghi số ngày tối đa artesunat TM (CDC)"}
+{"atom_id": "A-3377_2023-135", "record_id": "F-malaria_whitmore-057", "decision": "no", "note": "khác slot: mẩu ngưỡng giờ vận chuyển (8 giờ); bản ghi thời gian truyền quinin TM 4 giờ (UK)"}
+{"atom_id": "A-3377_2023-135", "record_id": "F-malaria_whitmore-054", "decision": "no", "note": "khác slot: mẩu ngưỡng giờ vận chuyển (8 giờ); bản ghi thời gian truyền quinin TM 4 giờ (WHO)"}
+{"atom_id": "A-3377_2023-135", "record_id": "F-malaria_whitmore-043", "decision": "no", "note": "khác slot: mẩu ngưỡng giờ vận chuyển (8 giờ); bản ghi thời gian tiêm tối thiểu ≥ 24 giờ trước khi uống (WHO)"}
+{"atom_id": "A-3377_2023-148", "record_id": "F-malaria_whitmore-006", "decision": "partial", "note": "cùng độ dài liệu trình AL (UK 3 ngày) khi điều trị; mẩu: thuốc phối hợp cấp tự điều trị cho người vào rừng"}
+{"atom_id": "A-3377_2023-148", "record_id": "F-malaria_whitmore-005", "decision": "partial", "note": "cùng độ dài liệu trình AL (CDC 5 ngày) khi điều trị; mẩu: thuốc phối hợp cấp tự điều trị cho người vào rừng"}
+{"atom_id": "A-3377_2023-148", "record_id": "F-malaria_whitmore-004", "decision": "partial", "note": "cùng độ dài liệu trình ACT (WHO 3 ngày); bản ghi: điều trị Pf người lớn; mẩu: thuốc cấp tự điều trị vào rừng"}
+{"atom_id": "A-3377_2023-149", "record_id": "F-malaria_whitmore-042", "decision": "match", "note": "cùng số ngày tối đa tiêm artesunat TM cho sốt rét ác tính (UK 5 ngày); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-149", "record_id": "F-malaria_whitmore-041", "decision": "match", "note": "cùng số ngày tối đa tiêm artesunat TM cho sốt rét ác tính (CDC tổng 7 ngày); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-149", "record_id": "F-malaria_whitmore-043", "decision": "no", "note": "khác slot: bản ghi thời gian tiêm tối thiểu ≥ 24 giờ (WHO); mẩu số ngày tiêm tối đa 7 ngày"}
+{"atom_id": "A-3377_2023-174", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và tuổi: bản ghi 45 mg/tuần bán thiếu G6PD, người lớn; mẩu viên/ngày nhóm 6 tháng–<3 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-174", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác nhóm tuổi: bản ghi người lớn 30 mg/ngày × 14 ngày; mẩu nhóm 6 tháng–<3 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-175", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và tuổi: bản ghi 45 mg/tuần bán thiếu G6PD, người lớn; mẩu viên/ngày nhóm 6 tháng–<3 tuổi, 14 ngày"}
+{"atom_id": "A-3377_2023-175", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác nhóm tuổi: bản ghi người lớn 30 mg/ngày × 14 ngày; mẩu nhóm 6 tháng–<3 tuổi, 14 ngày"}
+{"atom_id": "A-3377_2023-177", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và tuổi: bản ghi 45 mg/tuần bán thiếu G6PD, người lớn; mẩu viên/ngày nhóm 3–<5 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-177", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác nhóm tuổi: bản ghi người lớn 30 mg/ngày × 14 ngày; mẩu nhóm 3–<5 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-178", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và tuổi: bản ghi 45 mg/tuần bán thiếu G6PD, người lớn; mẩu viên/ngày nhóm 3–<5 tuổi, 14 ngày"}
+{"atom_id": "A-3377_2023-178", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác nhóm tuổi: bản ghi người lớn 30 mg/ngày × 14 ngày; mẩu nhóm 3–<5 tuổi, 14 ngày"}
+{"atom_id": "A-3377_2023-180", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và tuổi: bản ghi 45 mg/tuần bán thiếu G6PD, người lớn; mẩu viên/ngày nhóm 5–<12 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-180", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác nhóm tuổi: bản ghi người lớn 30 mg/ngày × 14 ngày; mẩu nhóm 5–<12 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-181", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và tuổi: bản ghi 45 mg/tuần bán thiếu G6PD, người lớn; mẩu viên/ngày nhóm 5–<12 tuổi, 14 ngày"}
+{"atom_id": "A-3377_2023-181", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác nhóm tuổi: bản ghi người lớn 30 mg/ngày × 14 ngày; mẩu nhóm 5–<12 tuổi, 14 ngày"}
+{"atom_id": "A-3377_2023-183", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và tuổi: bản ghi 45 mg/tuần bán thiếu G6PD, người lớn; mẩu viên/ngày nhóm 12–<15 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-183", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác nhóm tuổi: bản ghi người lớn 30 mg/ngày × 14 ngày; mẩu nhóm 12–<15 tuổi, 7 ngày"}
+{"atom_id": "A-3377_2023-185", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ và slot: bản ghi 45 mg/tuần bán thiếu G6PD; mẩu viên/ngày ≥ 15 tuổi, phác đồ 7 ngày"}
+{"atom_id": "A-3377_2023-185", "record_id": "F-malaria_whitmore-020", "decision": "no", "note": "khác phác đồ: bản ghi 30 mg/ngày × 14 ngày; mẩu phác đồ 7 ngày (4 viên/ngày)"}
+{"atom_id": "A-3377_2023-186", "record_id": "F-malaria_whitmore-029", "decision": "no", "note": "khác phác đồ: bản ghi 45 mg/tuần × 8 tuần bán thiếu G6PD; mẩu viên/ngày × 14 ngày"}
+{"atom_id": "A-3377_2023-186", "record_id": "F-malaria_whitmore-020", "decision": "partial", "note": "cùng liều/ngày người lớn phác đồ 14 ngày; CDC: G6PD bình thường, mẩu hàng 14 ngày không nêu G6PD"}
+{"atom_id": "A-3377_2023-188", "record_id": "F-malaria_whitmore-078", "decision": "no", "note": "khác câu hỏi: bản ghi mật độ ký sinh trùng xác định ác tính; mẩu ngưỡng hoạt độ G6PD < 30%"}
+{"atom_id": "A-3377_2023-188", "record_id": "F-malaria_whitmore-077", "decision": "no", "note": "khác câu hỏi: bản ghi mật độ ký sinh trùng xác định ác tính; mẩu ngưỡng hoạt độ G6PD < 30%"}
+{"atom_id": "A-3377_2023-189", "record_id": "F-malaria_whitmore-014", "decision": "no", "note": "khác chỉ định: bản ghi primaquin liều đơn diệt giao bào Pf (WHO 2010); mẩu liều hằng tuần ở thiếu G6PD"}
+{"atom_id": "A-3377_2023-189", "record_id": "F-malaria_whitmore-013", "decision": "no", "note": "khác chỉ định: bản ghi primaquin liều đơn diệt giao bào Pf (WHO 2026); mẩu liều hằng tuần ở thiếu G6PD"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-pilot-malaria_ocr-05-3", "decision": "no", "note": "khác nhóm G6PD và phác đồ: bản ghi G6PD không thiếu (14 ngày); mẩu thiếu G6PD < 30% (hằng tuần × 8 tuần)"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-pilot-malaria_ocr-05-2", "decision": "no", "note": "khác nhóm G6PD và phác đồ: bản ghi G6PD không thiếu (14 ngày); mẩu thiếu G6PD < 30% (hằng tuần × 8 tuần)"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-pilot-malaria_ocr-05-1", "decision": "no", "note": "khác nhóm G6PD và phác đồ: bản ghi G6PD không thiếu (14 ngày); mẩu thiếu G6PD < 30% (hằng tuần × 8 tuần)"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-malaria_whitmore-027", "decision": "match", "note": "cùng thời gian primaquin hằng tuần ở thiếu G6PD < 30% (WHO 2026: 8 tuần)"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-malaria_whitmore-025", "decision": "no", "note": "khác nhóm G6PD và phác đồ: bản ghi G6PD không thiếu (14 ngày); mẩu thiếu G6PD < 30% (hằng tuần × 8 tuần)"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-malaria_whitmore-022", "decision": "no", "note": "khác nhóm G6PD và phác đồ: bản ghi G6PD không thiếu (14 ngày); mẩu thiếu G6PD < 30% (hằng tuần × 8 tuần)"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-malaria_whitmore-016", "decision": "no", "note": "khác nhóm G6PD và phác đồ: bản ghi G6PD không thiếu (14 ngày); mẩu thiếu G6PD < 30% (hằng tuần × 8 tuần)"}
+{"atom_id": "A-3377_2023-190", "record_id": "F-malaria_whitmore-019", "decision": "no", "note": "khác nhóm G6PD và phác đồ: bản ghi G6PD không thiếu (14 ngày); mẩu thiếu G6PD < 30% (hằng tuần × 8 tuần)"}
+{"atom_id": "A-3377_2023-191", "record_id": "F-malaria_whitmore-078", "decision": "no", "note": "khác câu hỏi: bản ghi mật độ ký sinh trùng xác định ác tính; mẩu ngưỡng hoạt độ G6PD 30–70%"}
+{"atom_id": "A-3377_2023-191", "record_id": "F-malaria_whitmore-077", "decision": "no", "note": "khác câu hỏi: bản ghi mật độ ký sinh trùng xác định ác tính; mẩu ngưỡng hoạt độ G6PD 30–70%"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-malaria_whitmore-028", "decision": "match", "note": "cùng liều primaquin/ngày ở bán thiếu G6PD 30–70% (WHO 2026: 0,5 mg/kg/ngày, có theo dõi)"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-pilot-malaria_ocr-04-3", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70%"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-pilot-malaria_ocr-04-2", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70%"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-pilot-malaria_ocr-04-1", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70%"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-malaria_whitmore-024", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70%"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-malaria_whitmore-023", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70%"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-malaria_whitmore-015", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70%"}
+{"atom_id": "A-3377_2023-192", "record_id": "F-malaria_whitmore-021", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70%"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-pilot-malaria_ocr-05-3", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-pilot-malaria_ocr-05-2", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-pilot-malaria_ocr-05-1", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-malaria_whitmore-027", "decision": "no", "note": "khác nhóm G6PD: bản ghi thiếu G6PD < 30% (8 tuần); mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-malaria_whitmore-025", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-malaria_whitmore-022", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-malaria_whitmore-016", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-malaria_whitmore-019", "decision": "no", "note": "khác nhóm G6PD: bản ghi G6PD bình thường/không thiếu; mẩu bán thiếu G6PD 30–70% (14 ngày)"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-pilot-malaria_ocr-04-3", "decision": "match", "note": "cùng liều primaquin/ngày ở G6PD không thiếu (WHO 2015: 0,25–0,5 mg/kg/ngày × 14 ngày)"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-pilot-malaria_ocr-04-2", "decision": "match", "note": "cùng liều primaquin/ngày ở G6PD không thiếu (CDC: 30 mg base = 0,5 mg/kg/ngày; trẻ em 0,5 mg/kg)"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-pilot-malaria_ocr-04-1", "decision": "match", "note": "cùng liều primaquin/ngày ở G6PD không thiếu (WHO 2026: 1 mg/kg × 7 ngày; 0,5 mg/kg × 14 ngày)"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-malaria_whitmore-015", "decision": "match", "note": "cùng liều primaquin/ngày ở G6PD không thiếu đã xét nghiệm (WHO 2026: 1 mg/kg × 7; 0,5 mg/kg × 14 ngày)"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-malaria_whitmore-017", "decision": "match", "note": "cùng liều primaquin/ngày ở G6PD không thiếu (WHO 2010: P. vivax Đông Nam Á 0,5 mg/kg × 14 ngày)"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-malaria_whitmore-024", "decision": "partial", "note": "UK tách loài: P. ovale 15 mg (0,25 mg/kg)/ngày; mẩu gộp P. vivax/P. ovale"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-malaria_whitmore-028", "decision": "no", "note": "khác nhóm G6PD: bản ghi bán thiếu G6PD 30–70%; mẩu không thiếu G6PD"}
+{"atom_id": "A-3377_2023-194", "record_id": "F-malaria_whitmore-021", "decision": "match", "note": "cùng liều primaquin mg/kg/ngày ở G6PD bình thường (CDC trẻ em 0,5 mg/kg × 14 ngày); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-195", "record_id": "F-pilot-malaria_ocr-05-3", "decision": "match", "note": "cùng thời gian primaquin tiệt căn ở G6PD không thiếu (WHO 2015: 14 ngày)"}
+{"atom_id": "A-3377_2023-195", "record_id": "F-pilot-malaria_ocr-05-2", "decision": "match", "note": "cùng thời gian primaquin tiệt căn ở G6PD không thiếu (CDC: 14 ngày)"}
+{"atom_id": "A-3377_2023-195", "record_id": "F-pilot-malaria_ocr-05-1", "decision": "match", "note": "cùng thời gian primaquin tiệt căn ở G6PD không thiếu (WHO 2026: 14 ngày hoặc 7 ngày)"}
+{"atom_id": "A-3377_2023-195", "record_id": "F-malaria_whitmore-016", "decision": "match", "note": "cùng thời gian primaquin tiệt căn ở G6PD không thiếu đã xét nghiệm (WHO 2026: 14 hoặc 7 ngày)"}
+{"atom_id": "A-3377_2023-195", "record_id": "F-malaria_whitmore-019", "decision": "match", "note": "cùng thời gian primaquin tiệt căn ở G6PD không thiếu (WHO 2015: 14 ngày)"}
+{"atom_id": "A-3377_2023-195", "record_id": "F-malaria_whitmore-018", "decision": "match", "note": "cùng thời gian primaquin tiệt căn ở G6PD không thiếu (WHO 2010: P. vivax 14 ngày)"}
+{"atom_id": "A-3377_2023-195", "record_id": "F-malaria_whitmore-027", "decision": "no", "note": "khác nhóm G6PD: bản ghi thiếu G6PD < 30% (8 tuần); mẩu không thiếu G6PD (7 ngày)"}
+{"atom_id": "A-3377_2023-196", "record_id": "F-pilot-malaria_ocr-04-3", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-196", "record_id": "F-pilot-malaria_ocr-04-2", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-196", "record_id": "F-pilot-malaria_ocr-04-1", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-196", "record_id": "F-malaria_whitmore-015", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-196", "record_id": "F-malaria_whitmore-021", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-196", "record_id": "F-malaria_whitmore-017", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-196", "record_id": "F-malaria_whitmore-028", "decision": "no", "note": "khác nhóm: bản ghi bán thiếu G6PD 30–70% có theo dõi; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-197", "record_id": "F-pilot-malaria_ocr-05-3", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu/bình thường; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-197", "record_id": "F-pilot-malaria_ocr-05-2", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu/bình thường; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-197", "record_id": "F-pilot-malaria_ocr-05-1", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu/bình thường; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-197", "record_id": "F-malaria_whitmore-016", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu/bình thường; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-197", "record_id": "F-malaria_whitmore-019", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu/bình thường; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-197", "record_id": "F-malaria_whitmore-022", "decision": "no", "note": "khác nhóm: bản ghi G6PD đã xét nghiệm, không thiếu/bình thường; mẩu không có xét nghiệm G6PD"}
+{"atom_id": "A-3377_2023-197", "record_id": "F-malaria_whitmore-027", "decision": "no", "note": "khác nhóm: bản ghi thiếu G6PD < 30% (8 tuần); mẩu không có xét nghiệm G6PD (14 ngày)"}
+{"atom_id": "A-3377_2023-204", "record_id": "F-malaria_whitmore-059", "decision": "match", "note": "cùng tổng liều chloroquin 25 mg/kg trong 3 ngày (UK, sốt rét không do Pf); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-204", "record_id": "F-malaria_whitmore-058", "decision": "match", "note": "cùng tổng liều chloroquin base 25 mg/kg trong 3 ngày (WHO, P. vivax nhạy chloroquin)"}
+{"atom_id": "A-3377_2023-205", "record_id": "F-malaria_whitmore-059", "decision": "no", "note": "bản ghi chỉ mã hóa tổng liều 25 mg/kg trong 3 ngày; mẩu: liều ngày 1 (ghép tạo xung đột giả)"}
+{"atom_id": "A-3377_2023-205", "record_id": "F-malaria_whitmore-058", "decision": "no", "note": "bản ghi chỉ mã hóa tổng liều 25 mg/kg trong 3 ngày; mẩu: liều ngày 1 (ghép tạo xung đột giả)"}
+{"atom_id": "A-3377_2023-206", "record_id": "F-malaria_whitmore-059", "decision": "no", "note": "bản ghi chỉ mã hóa tổng liều 25 mg/kg trong 3 ngày; mẩu: liều ngày 2 (ghép tạo xung đột giả)"}
+{"atom_id": "A-3377_2023-206", "record_id": "F-malaria_whitmore-058", "decision": "no", "note": "bản ghi chỉ mã hóa tổng liều 25 mg/kg trong 3 ngày; mẩu: liều ngày 2 (ghép tạo xung đột giả)"}
+{"atom_id": "A-3377_2023-207", "record_id": "F-malaria_whitmore-059", "decision": "no", "note": "bản ghi chỉ mã hóa tổng liều 25 mg/kg trong 3 ngày; mẩu: liều ngày 3 (ghép tạo xung đột giả)"}
+{"atom_id": "A-3377_2023-207", "record_id": "F-malaria_whitmore-058", "decision": "no", "note": "bản ghi chỉ mã hóa tổng liều 25 mg/kg trong 3 ngày; mẩu: liều ngày 3 (ghép tạo xung đột giả)"}
+{"atom_id": "A-3377_2023-215", "record_id": "F-malaria_whitmore-083", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng co giật > 2 cơn/24 giờ; mẩu số lần chia liều quinin sulfat/24 giờ"}
+{"atom_id": "A-3377_2023-216", "record_id": "F-malaria_whitmore-065", "decision": "match", "note": "cùng thời gian quinin sulfat uống (UK 5–7 ngày, người lớn Pf chưa biến chứng); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-216", "record_id": "F-malaria_whitmore-063", "decision": "match", "note": "cùng thời gian quinin sulfat uống (CDC 7 ngày, Pf chưa biến chứng); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-216", "record_id": "F-malaria_whitmore-057", "decision": "no", "note": "khác slot: bản ghi thời gian truyền quinin TM 4 giờ; mẩu thời gian điều trị quinin sulfat uống"}
+{"atom_id": "A-3377_2023-216", "record_id": "F-malaria_whitmore-054", "decision": "no", "note": "khác slot: bản ghi thời gian truyền quinin TM 4 giờ; mẩu thời gian điều trị quinin sulfat uống"}
+{"atom_id": "A-3377_2023-217", "record_id": "F-malaria_whitmore-064", "decision": "no", "note": "khác nhóm tuổi: bản ghi liều quinin sulfat người lớn; mẩu nhóm < 1 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-217", "record_id": "F-malaria_whitmore-069", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm < 1 tuổi"}
+{"atom_id": "A-3377_2023-217", "record_id": "F-malaria_whitmore-061", "decision": "no", "note": "khác nhóm tuổi: bản ghi liều quinin sulfat người lớn; mẩu nhóm < 1 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-217", "record_id": "F-malaria_whitmore-067", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm < 1 tuổi"}
+{"atom_id": "A-3377_2023-218", "record_id": "F-malaria_whitmore-064", "decision": "no", "note": "khác nhóm tuổi: bản ghi liều quinin sulfat người lớn; mẩu nhóm 5–<12 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-218", "record_id": "F-malaria_whitmore-069", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm 5–<12 tuổi"}
+{"atom_id": "A-3377_2023-218", "record_id": "F-malaria_whitmore-061", "decision": "no", "note": "khác nhóm tuổi: bản ghi liều quinin sulfat người lớn; mẩu nhóm 5–<12 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-218", "record_id": "F-malaria_whitmore-067", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm 5–<12 tuổi"}
+{"atom_id": "A-3377_2023-219", "record_id": "F-malaria_whitmore-064", "decision": "no", "note": "khác nhóm tuổi: bản ghi liều quinin sulfat người lớn; mẩu nhóm 12–<15 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-219", "record_id": "F-malaria_whitmore-069", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm 12–<15 tuổi"}
+{"atom_id": "A-3377_2023-219", "record_id": "F-malaria_whitmore-061", "decision": "no", "note": "khác nhóm tuổi: bản ghi liều quinin sulfat người lớn; mẩu nhóm 12–<15 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-219", "record_id": "F-malaria_whitmore-067", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm 12–<15 tuổi"}
+{"atom_id": "A-3377_2023-220", "record_id": "F-malaria_whitmore-064", "decision": "match", "note": "cùng liều quinin sulfat uống người lớn (UK 600 mg mỗi 8 giờ); mẩu nhóm ≥ 15 tuổi; bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-220", "record_id": "F-malaria_whitmore-069", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm ≥ 15 tuổi"}
+{"atom_id": "A-3377_2023-220", "record_id": "F-malaria_whitmore-061", "decision": "match", "note": "cùng liều quinin sulfat uống người lớn (CDC 650 mg muối × 3 lần/ngày); mẩu nhóm ≥ 15 tuổi; bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-220", "record_id": "F-malaria_whitmore-067", "decision": "no", "note": "khác thuốc: bản ghi doxycyclin phối hợp quinin; mẩu quinin sulfat nhóm ≥ 15 tuổi"}
+{"atom_id": "A-3377_2023-221", "record_id": "F-malaria_whitmore-071", "decision": "match", "note": "cùng liều clindamycin mg/kg/ngày phối hợp quinin (CDC trẻ em 20 mg/kg/ngày); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-230", "record_id": "F-pilot-malaria_ocr-01-3", "decision": "no", "note": "khác quần thể: bản ghi phụ nữ có thai 3 tháng đầu; mẩu trẻ em < 8 tuổi (thuốc phối hợp quinin)"}
+{"atom_id": "A-3377_2023-230", "record_id": "F-malaria_whitmore-010", "decision": "no", "note": "khác quần thể: bản ghi phụ nữ có thai 3 tháng đầu; mẩu trẻ em < 8 tuổi (thuốc phối hợp quinin)"}
+{"atom_id": "A-3377_2023-230", "record_id": "F-malaria_whitmore-008", "decision": "no", "note": "khác quần thể: bản ghi phụ nữ có thai 3 tháng đầu; mẩu trẻ em < 8 tuổi (thuốc phối hợp quinin)"}
+{"atom_id": "A-3377_2023-232", "record_id": "F-malaria_whitmore-070", "decision": "no", "note": "khác phác đồ: bản ghi doxycyclin phối hợp artesunat (WHO 2010); mẩu doxycyclin phối hợp quinin"}
+{"atom_id": "A-3377_2023-234", "record_id": "F-malaria_whitmore-057", "decision": "no", "note": "khác thuốc/slot: bản ghi thời gian truyền quinin TM 4 giờ (UK); mẩu thời gian điều trị doxycyclin"}
+{"atom_id": "A-3377_2023-234", "record_id": "F-malaria_whitmore-054", "decision": "no", "note": "khác thuốc/slot: bản ghi thời gian truyền quinin TM 4 giờ (WHO); mẩu thời gian điều trị doxycyclin"}
+{"atom_id": "A-3377_2023-234", "record_id": "F-malaria_whitmore-063", "decision": "no", "note": "khác thuốc/slot: bản ghi số ngày quinin sulfat uống (CDC); mẩu thời gian điều trị doxycyclin"}
+{"atom_id": "A-3377_2023-234", "record_id": "F-malaria_whitmore-065", "decision": "no", "note": "khác thuốc/slot: bản ghi số ngày quinin sulfat uống (UK); mẩu thời gian điều trị doxycyclin"}
+{"atom_id": "A-3377_2023-235", "record_id": "F-malaria_whitmore-069", "decision": "no", "note": "khác nhóm tuổi: bản ghi doxycyclin người lớn; mẩu nhóm trên 8–<12 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-235", "record_id": "F-malaria_whitmore-067", "decision": "no", "note": "khác nhóm tuổi: bản ghi doxycyclin người lớn; mẩu nhóm trên 8–<12 tuổi (viên/ngày)"}
+{"atom_id": "A-3377_2023-236", "record_id": "F-malaria_whitmore-069", "decision": "partial", "note": "UK nêu người lớn, ghi chú trẻ > 12 tuổi cũng 200 mg/ngày; mẩu nhóm 12–<15 tuổi"}
+{"atom_id": "A-3377_2023-236", "record_id": "F-malaria_whitmore-067", "decision": "no", "note": "khác nhóm tuổi: bản ghi CDC người lớn 100 mg × 2/ngày; mẩu nhóm 12–<15 tuổi"}
+{"atom_id": "A-3377_2023-237", "record_id": "F-malaria_whitmore-069", "decision": "match", "note": "cùng liều doxycyclin phối hợp quinin ở người lớn (UK 200 mg/ngày); mẩu nhóm ≥ 15 tuổi; bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-237", "record_id": "F-malaria_whitmore-067", "decision": "match", "note": "cùng liều doxycyclin phối hợp quinin ở người lớn (CDC 100 mg × 2 lần/ngày); mẩu nhóm ≥ 15 tuổi; cờ partial"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-malaria_whitmore-045", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi thuốc sốt rét ác tính thai 3 tháng đầu (WHO 2010)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-pilot-malaria_ocr-02-2", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi ACT đầu tay Pf chưa biến chứng (WHO)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-pilot-malaria_ocr-02-1", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi AL ưu tiên Pf chưa biến chứng (CDC)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-malaria_whitmore-060", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi thuốc cắt cơn P. vivax/ovale (CDC)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-malaria_whitmore-047", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi artesunat sốt rét ác tính người lớn (WHO)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-malaria_whitmore-003", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi AL Pf chưa biến chứng (UK)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-malaria_whitmore-002", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi AL ưu tiên Pf chưa biến chứng (CDC)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-malaria_whitmore-001", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi ACT đầu tay Pf chưa biến chứng (WHO)"}
+{"atom_id": "A-3377_2023-238", "record_id": "F-pilot-malaria_ocr-01-1", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp với quinin (người lớn); bản ghi AL Pf chưa biến chứng thai 3 tháng đầu (WHO)"}
+{"atom_id": "A-3377_2023-239", "record_id": "F-malaria_whitmore-045", "decision": "no", "note": "khác câu hỏi: mẩu thuốc phối hợp quinin ở trẻ > 8 tuổi; bản ghi thuốc sốt rét ác tính thai 3 tháng đầu"}
+{"atom_id": "A-3377_2023-251", "record_id": "F-pilot-malaria_ocr-06-2", "decision": "match", "note": "cùng thời gian điều trị artemether–lumefantrin (WHO 2026: 3 ngày)"}
+{"atom_id": "A-3377_2023-251", "record_id": "F-pilot-malaria_ocr-06-1", "decision": "match", "note": "cùng thời gian điều trị artemether–lumefantrin (CDC: 5 ngày)"}
+{"atom_id": "A-3377_2023-251", "record_id": "F-malaria_whitmore-006", "decision": "match", "note": "cùng thời gian điều trị artemether–lumefantrin (UK: 3 ngày); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-251", "record_id": "F-malaria_whitmore-005", "decision": "match", "note": "cùng thời gian điều trị artemether–lumefantrin (CDC: 5 ngày); bản ghi cờ partial"}
+{"atom_id": "A-3377_2023-251", "record_id": "F-malaria_whitmore-004", "decision": "match", "note": "cùng thời gian ACT gồm artemether–lumefantrin (WHO: 3 ngày)"}
+{"atom_id": "A-3377_2023-252", "record_id": "F-malaria_whitmore-006", "decision": "no", "note": "khác slot: mẩu khoảng cách 8 giờ giữa hai liều AL đầu; bản ghi số ngày AL (UK 3 ngày)"}
+{"atom_id": "A-3377_2023-252", "record_id": "F-malaria_whitmore-005", "decision": "no", "note": "khác slot: mẩu khoảng cách 8 giờ giữa hai liều AL đầu; bản ghi số ngày AL (CDC 5 ngày)"}
+{"atom_id": "A-3377_2023-252", "record_id": "F-malaria_whitmore-004", "decision": "no", "note": "khác slot: mẩu khoảng cách 8 giờ giữa hai liều AL đầu; bản ghi số ngày ACT (WHO 3 ngày)"}
+{"atom_id": "A-3377_2023-275", "record_id": "F-malaria_whitmore-057", "decision": "no", "note": "khác slot: bản ghi thời gian truyền quinin TM 4 giờ; mẩu độ dài đợt điều trị 7 ngày"}
+{"atom_id": "A-3377_2023-275", "record_id": "F-malaria_whitmore-054", "decision": "no", "note": "khác slot: bản ghi thời gian truyền quinin TM 4 giờ; mẩu độ dài đợt điều trị 7 ngày"}
+{"atom_id": "A-3377_2023-279", "record_id": "F-malaria_whitmore-057", "decision": "no", "note": "khác slot: bản ghi thời gian truyền quinin TM 4 giờ; mẩu độ dài đợt điều trị 7 ngày"}
+{"atom_id": "A-3377_2023-279", "record_id": "F-malaria_whitmore-054", "decision": "no", "note": "khác slot: bản ghi thời gian truyền quinin TM 4 giờ; mẩu độ dài đợt điều trị 7 ngày"}
+{"atom_id": "A-3377_2023-281", "record_id": "F-malaria_whitmore-063", "decision": "no", "note": "khác slot: bản ghi số ngày quinin sulfat uống (CDC 7 ngày); mẩu khoảng cách liều quinin TM (8 giờ)"}
+{"atom_id": "A-3377_2023-281", "record_id": "F-malaria_whitmore-065", "decision": "no", "note": "khác slot: bản ghi số ngày quinin sulfat uống (UK 5–7 ngày); mẩu khoảng cách liều quinin TM (8 giờ)"}
+{"atom_id": "A-3377_2023-287", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-287", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-288", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-288", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-289", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-289", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-290", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-290", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-291", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-291", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-292", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-292", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-293", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-293", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-294", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-294", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-295", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-295", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-296", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-296", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-297", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-297", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-298", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-298", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-299", "record_id": "F-malaria_whitmore-081", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Glasgow < 11 xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-299", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng Blantyre (trẻ em) xác định hôn mê; mẩu điểm một mục thang Glasgow"}
+{"atom_id": "A-3377_2023-300", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Blantyre < 3 xác định hôn mê; mẩu điểm một mục thang Blantyre"}
+{"atom_id": "A-3377_2023-301", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Blantyre < 3 xác định hôn mê; mẩu điểm một mục thang Blantyre"}
+{"atom_id": "A-3377_2023-302", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Blantyre < 3 xác định hôn mê; mẩu điểm một mục thang Blantyre"}
+{"atom_id": "A-3377_2023-303", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Blantyre < 3 xác định hôn mê; mẩu điểm một mục thang Blantyre"}
+{"atom_id": "A-3377_2023-304", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Blantyre < 3 xác định hôn mê; mẩu điểm một mục thang Blantyre"}
+{"atom_id": "A-3377_2023-305", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Blantyre < 3 xác định hôn mê; mẩu điểm một mục thang Blantyre"}
+{"atom_id": "A-3377_2023-306", "record_id": "F-malaria_whitmore-082", "decision": "no", "note": "khác câu hỏi: bản ghi ngưỡng tổng Blantyre < 3 xác định hôn mê; mẩu điểm một mục thang Blantyre"}

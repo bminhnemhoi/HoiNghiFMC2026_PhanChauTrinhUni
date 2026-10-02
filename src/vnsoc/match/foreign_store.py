@@ -12,6 +12,7 @@ passage text is stored: every string field is at most 200 characters (legal rule
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -37,6 +38,20 @@ def noncanonical_units(rec: dict) -> list[str]:
 
     return [f"{it['unit']!r} (chuẩn: {canon_unit(it['unit'])!r})" for it in rec.get("values") or []
             if it.get("unit") and canon_unit(it["unit"]) != it["unit"]]
+
+
+DRUG_LABEL_RE = re.compile(r"\bSmPC\b|\bEPAR\b|Summary of Product Characteristics|FDA[- ]approved prescribing information|"
+                           r"full prescribing information|highlights of prescribing information|package insert|DailyMed|"
+                           r"accessdata\.fda\.gov|ema\.europa\.eu/en/documents/product-information", re.I)
+#                          not "WHO Model Prescribing Information" (a WHO publication)
+
+
+def drug_label_source(rec: dict) -> str | None:
+    """A drug label (FDA prescribing information/package insert, DailyMed, EMA SmPC/EPAR product information) is not a
+    value of a named foreign guideline system (prereg §3.1 item 3; DECISIONS D41(1), D43). WHO Model Formulary is a
+    WHO publication and passes."""
+    text = " ".join(str(rec.get(k) or "") for k in ("source", "url"))
+    return "nguồn là nhãn thuốc (D41/D43), không phải hướng dẫn" if DRUG_LABEL_RE.search(text) else None
 
 
 def first_version_after(rec: dict) -> str | None:

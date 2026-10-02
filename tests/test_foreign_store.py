@@ -79,3 +79,16 @@ def test_first_version_date_cannot_follow_the_version_date():
     assert first_version_after({"version_date": "2012-11-12", "first_version_date": "2012"}) is None   # same year
     assert first_version_after({"version_date": "2021"}) is None
     assert "sau version_date" in first_version_after({"version_date": "2021-05-11", "first_version_date": "2023"})
+
+
+
+def test_drug_labels_are_not_guideline_values():
+    """D41(1)/D43: FDA and EMA product labels are not values of a named guideline system; WHO publications are."""
+    from vnsoc.match.foreign_store import drug_label_source
+
+    assert drug_label_source({"source": "EMA — Januvia (sitagliptin) SmPC, EPAR product information", "url": "x"})
+    assert drug_label_source({"source": "FDA-approved prescribing information — ANTIZOL (fomepizole)", "url": "x"})
+    assert drug_label_source({"source": "x", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/x.pdf"})
+    assert drug_label_source({"source": "WHO Model Formulary 2008", "url": "https://iris.who.int/handle/10665/1"}) is None
+    assert drug_label_source({"source": "WHO Model Prescribing Information: drugs used in HIV", "url": "x"}) is None
+    assert drug_label_source({"source": "CDC STI Treatment Guidelines 2021", "url": "https://www.cdc.gov/std"}) is None
