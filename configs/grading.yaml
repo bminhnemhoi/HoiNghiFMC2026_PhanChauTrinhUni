@@ -193,6 +193,7 @@
 #     phép đổi đơn vị): 10,0 mmol/L ↔ 180 mg/dL glucose (= 9,991), 7,0 ↔ 126, 11,1 ↔ 200, 3,9 ↔ 70, LDL-C 1,8 mmol/L ↔
 #     70 mg/dL. Cùng đơn vị vẫn so chính xác; không áp cho quy đổi lịch (D39 đã dùng khoảng). Trước đó các cặp này thành
 #     xung đột giả (khoảng cách 0,16 mg/dL…).
+#     Cũng trong 1.3.3: kPa ↔ mmHg theo định nghĩa (1 mmHg = 101325/760 Pa) cho khí máu (PaCO2 6,5 kPa của BTS/GOLD).
 cross_unit_rounding_rel: 0.01
 grader_version: "1.3.3"
 tolerance_rule: "half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)"

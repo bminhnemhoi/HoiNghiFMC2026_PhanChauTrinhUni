@@ -319,6 +319,9 @@ STATIC_EDGES = {
     ("umol/L", "mmol/L"): 1e-3, ("mmol/L/day", "mmol/L/h"): 1 / 24, ("mEq/L/day", "mEq/L/h"): 1 / 24,
     ("s", "min"): 1 / 60, ("ms", "s"): 1e-3, ("mm", "cm"): 0.1, ("‰", "%"): 0.1, ("°", "°C"): 1.0,
     ("MIU", "IU"): 1e6, ("MIU/day", "IU/day"): 1e6,
+    # grader 1.3.3: blood-gas pressures, by definition 1 mmHg = 101325/760 Pa (PaCO2 6.5 kPa in BTS/GOLD vs mmHg in
+    # MoH; xét cặp r2 copd 03)
+    ("kPa", "mmHg"): 760 / 101.325,
 }
 # mg/dL per mmol/L = molar mass (g/mol) / 10; read only when the atom context names the analyte.
 ANALYTE_MGDL_PER_MMOL = {"glucose": 18.016, "ldl": 38.67, "cholesterol": 38.67, "hdl": 38.67, "triglyceride": 88.57,

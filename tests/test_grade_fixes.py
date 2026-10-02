@@ -1985,3 +1985,12 @@ def test_cross_unit_rounding_is_not_a_conflict(moh, foreign, status):
     a = atom(value_kind="num", unit="mmol/L", context={"analyte": "glucose"}, vn=[moh],
              foreign=[{"system": "US", "values": [foreign]}])
     assert conflict_status(a) == status
+
+
+def test_kpa_converts_to_mmhg():
+    """Grader 1.3.3: kPa <-> mmHg by definition (blood gases)."""
+    from vnsoc import normalize_vi as nv
+
+    assert nv.convert(8.0, "kPa", "mmHg") == pytest.approx(60.0, abs=0.01)
+    assert nv.convert(60.0, "mmHg", "kPa") == pytest.approx(8.0, abs=0.001)
+    assert nv.Num(6.5, 6.5, "kPa").to("mmHg").lo == pytest.approx(48.75, abs=0.01)
