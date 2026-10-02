@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-02T07:09:08+07:00",
+ "updated": "2026-10-02T12:06:55+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -101,7 +101,8 @@
   "R1.2b",
   "C2.5",
   "C4.8",
-  "T2.6b"
+  "T2.6b",
+  "HG2.6c"
  ],
  "tasks": {
   "T0.1": {
@@ -1560,10 +1561,18 @@
    "timeout_s": null,
    "gate": null,
    "status": "pending",
-   "history": [],
+   "history": [
+    {
+     "t": "2026-10-02T12:06:55+07:00",
+     "event": "wait_for",
+     "note": "HG2.6c"
+    }
+   ],
    "note": "",
    "source": "plan",
-   "extra_depends": []
+   "extra_depends": [
+    "HG2.6c"
+   ]
   },
   "HG3.13": {
    "id": "HG3.13",
@@ -3392,6 +3401,38 @@
     {
      "t": "2026-10-02T07:09:08+07:00",
      "event": "start",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG2.6c": {
+   "id": "HG2.6c",
+   "title": "Quyết định pháp lý: giá trị trích từ hướng dẫn ESC/ESH (thông báo bản quyền và opt-out khai thác dữ liệu/AI của ESC)",
+   "phase": "P2",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [
+    "state/gates/HG2.6c_decision.md"
+   ],
+   "acceptance": "Người dùng chọn A/B/C; Claude ghi vào docs/DECISIONS.md và áp lên kho trước khi đóng băng mẩu v1",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Kiểm kho tăng huyết áp (review/foreign_audit/hypertension.md mục S6, 2/10/2026) thấy trang escardio.org ghi: hướng dẫn ESC chỉ dùng cá nhân/giáo dục, phi thương mại; ESC bảo lưu quyền cấp phép dùng ESC Guidelines cho mô hình AI (opt-out Điều 4(3) Chỉ thị EU 2019/790) và mọi việc dùng nội dung ESC trong phần mềm/mô hình/thuật toán cần giấy phép. Kho đang có khoảng 37 bản ghi giá trị từ ESC/ESH (35 ở nhóm tăng huyết áp, từ bộ slide ESC/ESH 2018), chỉ gồm CON SỐ + trích dẫn + vị trí, không chép đoạn văn (quy tắc 7). Chọn một: (A) giữ như chủ trương hiện tại — chỉ dùng con số kèm trích dẫn như trích dẫn học thuật thông thường, không phát hành văn bản ESC, không huấn luyện mô hình; ghi rủi ro trong bài; (B) như A, đồng thời bạn gửi email xin phép ESC (Claude soạn sẵn thư) — nếu ESC từ chối thì bỏ; (C) bỏ toàn bộ bản ghi ESC/ESH khỏi kho (mất giá trị EU_UK của tăng huyết áp; thay bằng NICE nếu có). Khuyến nghị của Claude: B. Gõ: XONG HG2.6c <A|B|C> <ghi chú>.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-02T12:06:55+07:00",
+     "event": "add",
      "note": ""
     }
    ],

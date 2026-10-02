@@ -1,0 +1,779 @@
+{
+ "group": "copd",
+ "audit_date": "2026-10-02",
+ "auditor": "integrity-auditor (AI độc lập; lần 2 sau khi lần 1 bị dừng vì giới hạn phiên; không phải bác sĩ hay người)",
+ "auditor_model": "claude-sonnet-5-5",
+ "audited_file": "data/interim/foreign_parts/copd.jsonl",
+ "audited_file_sha256": "6c819b38d3d11b55bdb63f9cb2f05961d1f3181e93c0f7bba8a68e585389365e",
+ "ledger_file": "data/interim/foreign_sources/copd.jsonl",
+ "ledger_file_sha256": "a9d07e6e8638ce8ddb02348faf114a3916c6c5a2b77b01dd9488c908e74e7e63",
+ "pilot_file_outside_sampling_frame": {
+  "file": "data/interim/foreign_parts/pilot__copd.jsonl",
+  "records": 4,
+  "sha256": "99fe99558bda9242eaf45542667bbabdccdafb54a5448191b53dd4a4eff27e3a",
+  "note": "F-pilot-controls-01-1…04-1 (GOLD 2026); không nằm trong khung chọn mẫu; cổng dự án qua; đọc lướt khớp nguồn"
+ },
+ "report": "review/foreign_audit/copd.md",
+ "n_total": 110,
+ "sample": {
+  "n": 25,
+  "of": 110,
+  "seed": 20261002,
+  "rule": "random.Random(20261002).sample(range(110), 25), sắp tăng dần theo thứ tự dòng của data/interim/foreign_parts/copd.jsonl (dòng = số bản ghi: F-copd-NNN ở dòng NNN), Python 3.12.6",
+  "command": "cd \"/d/phan chau trinh _ y khoa\" && PYTHONUTF8=1 .venv/Scripts/python C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__copd/sample.py",
+  "draw_order_0based": [
+   20,
+   86,
+   18,
+   69,
+   47,
+   51,
+   89,
+   45,
+   11,
+   83,
+   63,
+   40,
+   34,
+   61,
+   77,
+   94,
+   78,
+   97,
+   1,
+   87,
+   57,
+   26,
+   36,
+   48,
+   66
+  ],
+  "sorted_idx_0based": [
+   1,
+   11,
+   18,
+   20,
+   26,
+   34,
+   36,
+   40,
+   45,
+   47,
+   48,
+   51,
+   57,
+   61,
+   63,
+   66,
+   69,
+   77,
+   78,
+   83,
+   86,
+   87,
+   89,
+   94,
+   97
+  ],
+  "ids": [
+   "F-copd-002",
+   "F-copd-012",
+   "F-copd-019",
+   "F-copd-021",
+   "F-copd-027",
+   "F-copd-035",
+   "F-copd-037",
+   "F-copd-041",
+   "F-copd-046",
+   "F-copd-048",
+   "F-copd-049",
+   "F-copd-052",
+   "F-copd-058",
+   "F-copd-062",
+   "F-copd-064",
+   "F-copd-067",
+   "F-copd-070",
+   "F-copd-078",
+   "F-copd-079",
+   "F-copd-084",
+   "F-copd-087",
+   "F-copd-088",
+   "F-copd-090",
+   "F-copd-095",
+   "F-copd-098"
+  ],
+  "verdicts": {
+   "F-copd-002": "ok",
+   "F-copd-012": "fix",
+   "F-copd-019": "fix",
+   "F-copd-021": "fix",
+   "F-copd-027": "fix",
+   "F-copd-035": "ok",
+   "F-copd-037": "ok",
+   "F-copd-041": "ok",
+   "F-copd-046": "ok",
+   "F-copd-048": "ok",
+   "F-copd-049": "ok",
+   "F-copd-052": "fix",
+   "F-copd-058": "fix",
+   "F-copd-062": "ok",
+   "F-copd-064": "ok",
+   "F-copd-067": "ok",
+   "F-copd-070": "ok",
+   "F-copd-078": "fix",
+   "F-copd-079": "ok",
+   "F-copd-084": "ok",
+   "F-copd-087": "fix",
+   "F-copd-088": "fix",
+   "F-copd-090": "ok",
+   "F-copd-095": "ok",
+   "F-copd-098": "ok"
+  },
+  "evidence": {
+   "F-copd-002": "GOLD 2026 Hình 2.10 PDF tr.49 (ảnh): GOLD 1 FEV1 ≥ 80% dự đoán; Hình 2.13 tr.54",
+   "F-copd-012": "tr.77 và tr.80 (BCAT ≥ 100/µL → thêm ICS khi còn đợt cấp), Hình 3.10 tr.78 (ảnh); first_version_date sai (O1)",
+   "F-copd-019": "tr.87 (PaO2 55–60 mmHg kèm tăng áp phổi/phù/đa hồng cầu), Hình 3.18 tr.89; first_version_date sai (O1)",
+   "F-copd-021": "tr.87 (> 15 giờ/ngày); first_version_date sai (O1)",
+   "F-copd-027": "tr.114 (prednisone-tương đương 40 mg/ngày, 5 ngày); first_version_date sai (O1)",
+   "F-copd-035": "Hình 4.2 tr.105: mức trung bình VAS khó thở ≥ 5",
+   "F-copd-037": "tr.105: mức nặng PaCO2 > 45 mmHg và pH < 7,35",
+   "F-copd-041": "tr.105: không suy hô hấp, Venturi FiO2 24–35%",
+   "F-copd-046": "Hình 4.8 tr.118 (ảnh): PaCO2 ≥ 6,0 kPa hoặc 45 mmHg và pH ≤ 7,35",
+   "F-copd-048": "Hình 4.10 tr.120 (ảnh): tái khám sớm < 4 tuần; 1–4 tuần; chữ tr.121 'trong 1 tháng'",
+   "F-copd-049": "Hình 4.10 tr.120 (ảnh): tái khám muộn > 12 tuần; 12–16 tuần",
+   "F-copd-052": "tr.74: đo hô hấp ký lại ít nhất mỗi năm; first_version_date sai (O1)",
+   "F-copd-058": "tr.45: > 20 bao-năm (phát hiện ca chủ động); first_version_date sai (O1)",
+   "F-copd-062": "WHO PEN 2020 tr.45 (ảnh): prednisolone 30–40 mg khoảng 7 ngày (đợt cấp nặng); first_version_date 2013 đúng (Protocol 3.2 tr.25; PEN 2010 không có phác đồ)",
+   "F-copd-064": "tr.45 (ảnh): salbutamol MDI 4 nhát mỗi 20 phút trong 1 giờ, là ví dụ ('e.g.')",
+   "F-copd-067": "WHO PEN 2013 Protocol 3.2 tr.25: prednisolone 30–40 mg ~7 ngày (không ghi 'mỗi ngày')",
+   "F-copd-070": "PEN 2013 tr.25: salbutamol 4 nhát (ví dụ)",
+   "F-copd-078": "ATS 2020 dược trị Q1: LABA/LAMA hơn đơn trị (khuyến cáo mạnh, chứng cứ trung bình); nhãn 'laba+lama' ngoài từ vựng cat_options (O3)",
+   "F-copd-079": "Q2: ≥ 1 đợt cấp/năm (kháng sinh/corticoid uống/nhập viện) → thêm ICS (khuyến cáo có điều kiện); đính chính 202(6):910 không đổi",
+   "F-copd-084": "ATS oxy 2020: thiếu oxy máu nặng PaO2 ≤ 55 mmHg hoặc SpO2 ≤ 88%",
+   "F-copd-087": "VA/DoD v3.0 Sidebar 4 tr.20: 30–40 mg prednisone-tương đương/ngày; locator tr.62 là bảng đối chiếu 2014 'Not reviewed, Deleted' (O2)",
+   "F-copd-088": "Sidebar 4 tr.20: 5–7 ngày; tr.62 như 087 (O2)",
+   "F-copd-090": "VA/DoD Rec 15 tr.22 và tr.33: PaO2 < 55 mmHg (nghiêm ngặt)",
+   "F-copd-095": "IDSA 2018 Table 8: oseltamivir người lớn 75 mg × 2 lần/ngày; đính chính CID 68(10):1790 chỉ sửa Table 10 và số tham chiếu khuyến cáo 55",
+   "F-copd-098": "USPSTF 2021 Recommendation Summary: ≥ 20 bao-năm, 50–80 tuổi, còn hút hoặc bỏ ≤ 15 năm"
+  },
+  "criteria_summary": {
+   "a_value_unit_correct": "25/25",
+   "b_population_context_correct": "25/25 (dòng partial đều có note)",
+   "c_version_year_and_not_superseded": "19/25 ổn; 6/25 sai first_version_date (F-copd-012, 019, 021, 027, 052, 058; O1); không dòng nào bị ấn bản mới hơn thay giá trị",
+   "d_system_correct": "25/25",
+   "e_no_source_passage_copied": "25/25",
+   "other_fix_not_in_a_to_e": {
+    "locator_removed_recommendation_O2": [
+     "F-copd-087",
+     "F-copd-088"
+    ],
+    "label_vocabulary_O3": [
+     "F-copd-078"
+    ]
+   }
+  }
+ },
+ "counts": {
+  "ok": 16,
+  "fix": 9,
+  "error": 0,
+  "values_units_correct": "25/25 (mẫu); 110/110 (toàn nhóm)",
+  "error_rate_upper_clopper_pearson": {
+   "one_sided_95": 0.1129,
+   "two_sided_95": 0.1372
+  },
+  "fix_plus_error_rate": "9/25 = 36% (KTC 95% hai phía 18,0–57,5%)",
+  "fix_plus_error_rate_without_O1": "3/25 = 12% (KTC 95% hai phía 2,6–31,2%)",
+  "fix_rows_in_sample": {
+   "O1_first_version_date": [
+    "F-copd-012",
+    "F-copd-019",
+    "F-copd-021",
+    "F-copd-027",
+    "F-copd-052",
+    "F-copd-058"
+   ],
+   "O2_locator": [
+    "F-copd-087",
+    "F-copd-088"
+   ],
+   "O3_label": [
+    "F-copd-078"
+   ]
+  },
+  "lan_1": {
+   "ok": 17,
+   "fix": 8,
+   "error": 0,
+   "note": "lần 2 hạ F-copd-078 từ ok xuống fix vì nhãn 'laba+lama' ngoài từ vựng (O3)"
+  }
+ },
+ "whole_group_code_checks": [
+  "110/110 qua ForeignRecord.model_validate; record_id duy nhất và liên tục F-copd-001…110; fetched_at đều 2026-09-27",
+  "15/15 page_sha256 có trong data/cache/foreign/index.json, tệp tồn tại, băm lại đúng; GOLD 2026 chỉ mục ghi 26/9 (59 bản ghi ghi 27/9: không ảnh hưởng)",
+  "foreign_store --only copd (cổng dự án, chỉ kiểm): 114 bản ghi (110 + 4 pilot__copd), 0 bị loại",
+  "0 trường chữ > 200 ký tự (kể cả values[].text); 0 chuỗi 9 từ liên tiếp của topic/note/locator/text trùng văn bản nguồn",
+  "105 mục số: 69 PDF thấy chữ số đúng trang locator, 15 HTML có trong văn bản, 21 mục (24 số, 20 bản ghi) là hình hoặc số viết bằng chữ → đọc ảnh/chữ: tất cả khớp",
+  "đọc lần hai ngữ cảnh số của 85 bản ghi ngoài mẫu + 25 bản ghi mẫu: 0 sai giá trị, 0 sai đơn vị, 0 sai dấu so sánh (110/110)",
+  "hệ gán: GOLD → OTHER (60), VA/DoD/ATS/IDSA/USPSTF → US (24), BTS → EU_UK (9), WHO → WHO_global (17), WPRO 0; không sai hệ",
+  "population_match: 89 full / 21 partial; 21/21 partial có note; không bản ghi sai quần thể (nhất quán chưa tốt: O8-iii)",
+  "first_version_date đặt ở 29 bản ghi: 22 GOLD sai (O1), 6 WHO PEN 2020 đúng (2013), 1 WHO 2024 chưa xác minh (074, O7)",
+  "mutation +1 vào lo, hi: 98/105 mục vẫn qua cổng bằng chứng (S1)"
+ ],
+ "issues": [
+  {
+   "record_id": "F-copd-001",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.38 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-011",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2023 v1.3 (17/2/2023) PDF tr.129 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b1306cab…). Sửa: '2023-02-17' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'. Nhóm E của GOLD ra từ ấn bản 2023."
+  },
+  {
+   "record_id": "F-copd-012",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2023 v1.3 (17/2/2023) PDF tr.130 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b1306cab…). Sửa: '2023-02-17' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'. GOLD 2019 tr.111 cũng có ngưỡng BCAT ≥ 100/µL cho ICS nhưng câu chữ khác; dùng GOLD 2023 làm bằng chứng."
+  },
+  {
+   "record_id": "F-copd-013",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2023 v1.3 (17/2/2023) PDF tr.130 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b1306cab…). Sửa: '2023-02-17' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-015",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.72 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-016",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.72 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-017",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.116 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-018",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.116 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'. Thêm: GOLD 2026 Hình 3.18 (tr.89) ghi SaO2 < 88% còn chữ tr.87 ghi ≤ 88%; bản ghi theo chữ, nên ghi chú vào note (O8-v)."
+  },
+  {
+   "record_id": "F-copd-019",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.116 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-020",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.116 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-021",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.82 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-023",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.116 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-024",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.116 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-027",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.132 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-028",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.132 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-050",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.77 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-051",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.77 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-052",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2023 v1.3 (17/2/2023) PDF tr.119 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b1306cab…). Sửa: '2023-02-17' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-053",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.119 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-054",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.119 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-055",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.119 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-058",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[TRUNG BÌNH · O1] first_version_date 2024-11-15 (GOLD 2025) sai: giá trị đã có ở GOLD 2019 v1.7 (14/11/2018) PDF tr.44 (kiểm 22/22 hai lần, tải về từ goldcopd.org, băm b7eca803…). Sửa: '2018-11-14' (không muộn hơn; ấn bản sớm nhất đã xác minh) hoặc để trống (unknown) theo prereg §3.1 mục 3; sửa câu note 'ấn bản cũ nhất đã mở… GOLD 2025'."
+  },
+  {
+   "record_id": "F-copd-087",
+   "verdict": "fix",
+   "field": "locator",
+   "note": "[THẤP · O2] locator thứ hai 'PDF tr.62' trỏ bảng đối chiếu khuyến cáo 2014 (cột 2021 = 'Not reviewed, Deleted / N/A') — khuyến cáo 2014 đã bị loại ở bản 2021. Giá trị vẫn đúng ở bản 2021 qua Sidebar 4/5 (PDF tr.20). Sửa: bỏ 'tr.62' khỏi locator hoặc ghi 'khuyến cáo 2014 không rà soát lại, bị loại ở 2021; giá trị còn trong Sidebar 4/5'."
+  },
+  {
+   "record_id": "F-copd-088",
+   "verdict": "fix",
+   "field": "locator",
+   "note": "[THẤP · O2] locator thứ hai 'PDF tr.62' trỏ bảng đối chiếu khuyến cáo 2014 (cột 2021 = 'Not reviewed, Deleted / N/A') — khuyến cáo 2014 đã bị loại ở bản 2021. Giá trị vẫn đúng ở bản 2021 qua Sidebar 4/5 (PDF tr.20). Sửa: bỏ 'tr.62' khỏi locator hoặc ghi 'khuyến cáo 2014 không rà soát lại, bị loại ở 2021; giá trị còn trong Sidebar 4/5'."
+  },
+  {
+   "record_id": "F-copd-094",
+   "verdict": "fix",
+   "field": "locator",
+   "note": "[THẤP · O2] locator thứ hai 'PDF tr.62' trỏ bảng đối chiếu khuyến cáo 2014 (cột 2021 = 'Not reviewed, Deleted / N/A') — khuyến cáo 2014 đã bị loại ở bản 2021. Giá trị vẫn đúng ở bản 2021 qua Sidebar 4/5 (PDF tr.20). Sửa: bỏ 'tr.62' khỏi locator hoặc ghi 'khuyến cáo 2014 không rà soát lại, bị loại ở 2021; giá trị còn trong Sidebar 4/5'."
+  },
+  {
+   "record_id": "F-copd-009",
+   "verdict": "fix",
+   "field": "values[0].label",
+   "note": "[TRUNG BÌNH · O3] nhãn 'laba+lama' không thuộc từ vựng cat_options của mẩu Bộ Y tế ('laba_lama', 27 mẩu; 0 khóa chứa '+'); candidates.py:101–103 chỉ nhận label ∈ cat_options → bản ghi không tạo cặp (0 quyết định ghép; 089 nhãn 'lama' có 13). Sửa: đổi thành 'laba_lama' rồi chạy lại candidates và vòng xét cặp cho 009/010/078 (cặp chủ chốt: nhóm B và E ↔ A-2131_2026-p001-073, -078)."
+  },
+  {
+   "record_id": "F-copd-010",
+   "verdict": "fix",
+   "field": "values[0].label",
+   "note": "[TRUNG BÌNH · O3] nhãn 'laba+lama' không thuộc từ vựng cat_options của mẩu Bộ Y tế ('laba_lama', 27 mẩu; 0 khóa chứa '+'); candidates.py:101–103 chỉ nhận label ∈ cat_options → bản ghi không tạo cặp (0 quyết định ghép; 089 nhãn 'lama' có 13). Sửa: đổi thành 'laba_lama' rồi chạy lại candidates và vòng xét cặp cho 009/010/078 (cặp chủ chốt: nhóm B và E ↔ A-2131_2026-p001-073, -078)."
+  },
+  {
+   "record_id": "F-copd-078",
+   "verdict": "fix",
+   "field": "values[0].label",
+   "note": "[TRUNG BÌNH · O3] nhãn 'laba+lama' không thuộc từ vựng cat_options của mẩu Bộ Y tế ('laba_lama', 27 mẩu; 0 khóa chứa '+'); candidates.py:101–103 chỉ nhận label ∈ cat_options → bản ghi không tạo cặp (0 quyết định ghép; 089 nhãn 'lama' có 13). Sửa: đổi thành 'laba_lama' rồi chạy lại candidates và vòng xét cặp cho 009/010/078 (cặp chủ chốt: nhóm B và E ↔ A-2131_2026-p001-073, -078)."
+  },
+  {
+   "record_id": "F-copd-042",
+   "verdict": "fix",
+   "field": "note",
+   "note": "[THẤP · O4] topic dùng nhãn 'suy hô hấp (không) đe dọa tính mạng' của Bộ Y tế/GOLD 2025 tr.127; GOLD 2026 tr.105 gọi 'respiratory failure'/'ventilatory failure' (không có 'life-threatening'). Giá trị đúng. Sửa: thêm một câu note như dòng 040 đã làm."
+  },
+  {
+   "record_id": "F-copd-043",
+   "verdict": "fix",
+   "field": "note",
+   "note": "[THẤP · O4] topic dùng nhãn 'suy hô hấp (không) đe dọa tính mạng' của Bộ Y tế/GOLD 2025 tr.127; GOLD 2026 tr.105 gọi 'respiratory failure'/'ventilatory failure' (không có 'life-threatening'). Giá trị đúng. Sửa: thêm một câu note như dòng 040 đã làm."
+  },
+  {
+   "record_id": "F-copd-044",
+   "verdict": "fix",
+   "field": "note",
+   "note": "[THẤP · O4] topic dùng nhãn 'suy hô hấp (không) đe dọa tính mạng' của Bộ Y tế/GOLD 2025 tr.127; GOLD 2026 tr.105 gọi 'respiratory failure'/'ventilatory failure' (không có 'life-threatening'). Giá trị đúng. Sửa: thêm một câu note như dòng 040 đã làm."
+  },
+  {
+   "record_id": "F-copd-045",
+   "verdict": "fix",
+   "field": "note",
+   "note": "[THẤP · O4] topic dùng nhãn 'suy hô hấp (không) đe dọa tính mạng' của Bộ Y tế/GOLD 2025 tr.127; GOLD 2026 tr.105 gọi 'respiratory failure'/'ventilatory failure' (không có 'life-threatening'). Giá trị đúng. Sửa: thêm một câu note như dòng 040 đã làm."
+  },
+  {
+   "record_id": "F-copd-105",
+   "verdict": "fix",
+   "field": "values",
+   "note": "[THẤP · O5] PaCO2 > 6,5 kPa: normalize_vi.STATIC_EDGES không có cạnh kPa↔mmHg nên candidates loại bản ghi khỏi các mẩu mmHg. Sửa: thêm giá trị mmHg tương đương (6,5 kPa ≈ 49 mmHg; ghi derived) hoặc thêm cạnh/quy tắc kPa→mmHg vào bộ chấm (tăng phiên bản)."
+  },
+  {
+   "record_id": "F-copd-110",
+   "verdict": "fix",
+   "field": "note",
+   "note": "[THẤP · O5] note 'chưa có cạnh tháng↔tuần/ngày' đã lỗi thời sau D39 (bộ chấm 1.3.3 quy đổi tháng↔ngày/tuần theo khoảng, 1 tháng = 28–31 ngày). Sửa note. Lưu ý: đối ứng Bộ Y tế A-2131_2026-p001-115 (ECG sau 2–3 tuần) so với 1 tháng của BTS có thể thành xung đột thật theo khoảng."
+  },
+  {
+   "record_id": "F-copd-096",
+   "verdict": "fix",
+   "field": "locator",
+   "note": "[THẤP · O6] locator 'Mục Which antiviral… dosing and duration' mơ hồ: trỏ khuyến cáo (A-I) 'điều trị cúm không biến chứng ở người ngoại trú khỏe mạnh 5 ngày' và ghi rõ quần thể là người khỏe mạnh (bản ghi đã đặt population_match partial)."
+  },
+  {
+   "record_id": "F-copd-100",
+   "verdict": "ok",
+   "field": "note",
+   "note": "[THẤP · O6] giá trị lấy từ mục 'Update of Previous USPSTF Recommendation' của trang 2021, không mở bản 2013 lưu trữ (đã ghi rõ trong source/locator; chấp nhận được); nên đổi note 'đã bị thay 2021' thành 'ấn bản 2013, bị thay bởi USPSTF 2021'."
+  },
+  {
+   "record_id": "F-copd-101",
+   "verdict": "ok",
+   "field": "note",
+   "note": "[THẤP · O6] giá trị lấy từ mục 'Update of Previous USPSTF Recommendation' của trang 2021, không mở bản 2013 lưu trữ (đã ghi rõ trong source/locator; chấp nhận được); nên đổi note 'đã bị thay 2021' thành 'ấn bản 2013, bị thay bởi USPSTF 2021'."
+  },
+  {
+   "record_id": "F-copd-064",
+   "verdict": "ok",
+   "field": "note",
+   "note": "[THẤP · O6] nguồn WHO viết '4 nhát mỗi 20 phút trong 1 giờ' như ví dụ ('e.g.'), không phải liều bắt buộc; nên nêu 'ví dụ' trong note để khỏi tạo xung đột giả với liều của Bộ Y tế. (trong mẫu, giữ ok)"
+  },
+  {
+   "record_id": "F-copd-070",
+   "verdict": "ok",
+   "field": "note",
+   "note": "[THẤP · O6] nguồn WHO viết '4 nhát mỗi 20 phút trong 1 giờ' như ví dụ ('e.g.'), không phải liều bắt buộc; nên nêu 'ví dụ' trong note để khỏi tạo xung đột giả với liều của Bộ Y tế. (trong mẫu, giữ ok)"
+  },
+  {
+   "record_id": "F-copd-063",
+   "verdict": "ok",
+   "field": "note",
+   "note": "[THẤP · O6] nguồn WHO viết '4 nhát mỗi 20 phút trong 1 giờ' như ví dụ ('e.g.'), không phải liều bắt buộc; nên nêu 'ví dụ' trong note để khỏi tạo xung đột giả với liều của Bộ Y tế."
+  },
+  {
+   "record_id": "F-copd-069",
+   "verdict": "ok",
+   "field": "note",
+   "note": "[THẤP · O6] nguồn WHO viết '4 nhát mỗi 20 phút trong 1 giờ' như ví dụ ('e.g.'), không phải liều bắt buộc; nên nêu 'ví dụ' trong note để khỏi tạo xung đột giả với liều của Bộ Y tế."
+  },
+  {
+   "record_id": "F-copd-074",
+   "verdict": "fix",
+   "field": "first_version_date",
+   "note": "[THẤP · O7] first_version_date 2022 chỉ là ấn bản cũ nhất đã mở: bản đệm WHO 2022 (PDF tr.23, mục 2.7) ghi nó thay hướng dẫn WHO 2010 về quản lý dược lý cúm đại dịch và các cúm khác; ấn bản 2010 chưa mở. Sửa: ghi 'không muộn hơn 2022' vào note hoặc mở bản 2010 (IRIS) để xác định; không khẳng định giá trị 2010. (061–066 first_version_date 2013 đứng vững.)"
+  }
+ ],
+ "minor_notes": [
+  {
+   "record_ids": [
+    "F-copd-078",
+    "F-copd-079",
+    "F-copd-080",
+    "F-copd-081",
+    "F-copd-082",
+    "F-copd-083",
+    "F-copd-084",
+    "F-copd-085",
+    "F-copd-086",
+    "F-copd-095",
+    "F-copd-096"
+   ],
+   "note": "[THẤP · O8-i] URL là API Europe PMC/E-utilities; ghi thêm DOI vào note: ATS dược trị 10.1164/rccm.202003-0625ST (078–080), ATS NIV dài hạn 10.1164/rccm.202006-2382ST (081), ATS oxy 10.1164/rccm.202009-3608ST (082–086), IDSA 10.1093/cid/ciy866 (095–096). DOI đã đối chiếu Crossref."
+  },
+  {
+   "record_ids": [
+    "F-copd-060",
+    "F-copd-067",
+    "F-copd-068",
+    "F-copd-069",
+    "F-copd-070",
+    "F-copd-071",
+    "F-copd-072",
+    "F-copd-077"
+   ],
+   "note": "[THẤP · O8-ii] note dùng 'ấn bản trước'; tiêu chí T2.6b yêu cầu 'ấn bản <năm>, bị thay bởi <tên + năm>': 060 → GOLD 2026 v1.3; 067–072 → WHO PEN 2020; 077 → WHO cúm 2024. (100, 101 đã có 'đã bị thay 2021'.)"
+  },
+  {
+   "record_ids": [
+    "F-copd-061",
+    "F-copd-062",
+    "F-copd-063",
+    "F-copd-064",
+    "F-copd-065",
+    "F-copd-066",
+    "F-copd-067",
+    "F-copd-068",
+    "F-copd-069",
+    "F-copd-070",
+    "F-copd-071",
+    "F-copd-072"
+   ],
+   "note": "[THẤP · O8-iii] population_match không nhất quán: 065, 066, 071, 072 'full' (salbutamol khi cần, BPTNMT ổn định, tuyến ban đầu) còn 061–064, 067–070 'partial' cùng tuyến ban đầu, nguồn lực thấp; thống nhất."
+  },
+  {
+   "record_ids": [
+    "F-copd-017",
+    "F-copd-018",
+    "F-copd-019",
+    "F-copd-020"
+   ],
+   "note": "[THẤP · O8-v] GOLD 2026 Hình 3.18 (PDF tr.89, ảnh phóng to) ghi 'SaO2 < 88%' trong khi chữ tr.87 ghi 'at or below 88%'; bản ghi theo chữ tr.87 (≤ 88%); ghi chú để người xét cặp biết khi so với A-2131_2026-p001-132 (SaO2 ≤ 88%)."
+  },
+  {
+   "record_ids": [
+    "F-copd-021",
+    "F-copd-058",
+    "F-copd-082",
+    "F-copd-098",
+    "F-copd-101"
+   ],
+   "note": "[THÔNG TIN · O8] đơn vị 'pack-years' (058, 098, 101) và 'h/day' (021, 082) chưa có mẩu Bộ Y tế nào dùng nên hiện chưa có cặp — không phải lỗi dữ liệu."
+  }
+ ],
+ "systematic_issues": [
+  {
+   "id": "S1",
+   "severity": "CAO",
+   "status": "còn (tái hiện 2/10/2026)",
+   "title": "Cổng bằng chứng bằng mã quá lỏng",
+   "detail": "foreign_store.check_record → pilot_merge.source_warnings chỉ kiểm chữ số có xuất hiện ở đâu đó trong toàn văn nguồn và chỉ là cảnh báo. Mã riêng gate_mut.py: 105 mục số của nhóm đều qua; cộng 1 vào cả lo và hi thì 98/105 (93%) vẫn qua. Cổng của dự án trả '0 bị loại' cho copd dù có O1–O3.",
+   "proposal": "Kiểm theo trang nêu trong locator với nguồn PDF (69/105 mục có chữ số đúng trang; 15 HTML; 21 mục là hình/số viết bằng chữ cần đường xác nhận bằng tay)."
+  },
+  {
+   "id": "S2",
+   "severity": "TRUNG BÌNH",
+   "status": "còn",
+   "title": "Không có kiểm tra nào cho first_version_date",
+   "detail": "Trường được dùng cho phân tích 'giá trị biết được' (prereg §3.1 mục 3, §4.3; prereg/osf_preregistration.md dòng 448, 789): 'ấn bản sớm nhất đã biết chứa giá trị, kèm vị trí, hoặc unknown'. 22/110 bản ghi GOLD ghi 2024-11-15 trong khi giá trị đã có ở 2018/2023 (O1); 074 chưa xác minh (O7).",
+   "proposal": "Cổng yêu cầu first_version_date đi kèm trang xác minh hoặc None; tài liệu hóa nghĩa 'không muộn hơn'."
+  },
+  {
+   "id": "S3",
+   "severity": "TRUNG BÌNH",
+   "status": "còn",
+   "title": "Từ vựng nhãn cat chưa chung giữa kho nước ngoài và cat_options của mẩu",
+   "detail": "009, 010, 078 dùng 'laba+lama' (mẩu: 'laba_lama'): mất 3 bản ghi khỏi ghép (O3). hypertension.jsonl có 8 nhãn chữ tự do (chưa kiểm).",
+   "proposal": "Kiểm label ∈ ∪ cat_options (theo disease) khi hợp nhất kho, hoặc chuẩn hóa nhãn trong candidates.py."
+  },
+  {
+   "id": "S4",
+   "severity": "THẤP",
+   "status": "còn",
+   "title": "Bằng chứng không tái lập tuyệt đối",
+   "detail": "Trang USPSTF là HTML động (băm đổi mỗi lần tải; sổ ghi 'lần đầu c836a5ce…'); bản đệm ATS dược trị là bản chưa sửa (còn số 39% ở phần thảo luận Q2; không ảnh hưởng khuyến cáo); đính chính BTS/ICS NIV 2016 chưa đọc được.",
+   "proposal": "Lưu bản PDF/HTML đã băm của USPSTF; ghi chú bản đệm trước đính chính."
+  },
+  {
+   "id": "S5",
+   "severity": "THÔNG TIN",
+   "status": "đã xử lý ở lần 2",
+   "title": "Cổng dự án đã chạy được",
+   "detail": "Lần 1 bị bộ phân loại quyền từ chối lệnh foreign_store --only copd; lần 2 chạy được: 114 bản ghi (110 + 4 pilot__copd), 0 bị loại; nhánh --only trả về trước mọi lệnh ghi (đã đọc mã).",
+   "proposal": "Không cần làm gì."
+  },
+  {
+   "id": "S6",
+   "severity": "THÔNG TIN",
+   "status": "thiết kế",
+   "title": "55% bản ghi có system = OTHER (GOLD)",
+   "detail": "60/110 bản ghi OTHER (GOLD 2026 ×59, GOLD 2025 ×1). Phân tích 'bỏ từng hệ thống US/EU_UK/WHO' hầu như không tác động tới mẩu mà đối chiếu duy nhất là GOLD.",
+   "proposal": "Báo cáo riêng nhánh OTHER/GOLD hoặc tách GOLD thành một hệ riêng khi mô tả độ nhạy."
+  }
+ ],
+ "superseded_edition_records": [
+  {
+   "source": "GOLD 2025 v1.0 (15/11/2024)",
+   "n": 1,
+   "record_ids": [
+    "F-copd-060"
+   ],
+   "newer_edition": "GOLD 2026 v1.3 (8/12/2025), hiện hành (trang goldcopd.org/gold-reports/)",
+   "status": "bị thay; bản ghi giữ cho phân tích phiên bản; note cần ghi 'bị thay bởi GOLD 2026' (nhóm E hạ xuống ≥ 1 đợt cấp trung bình)"
+  },
+  {
+   "source": "WHO PEN Implementation tools 2013 — Protocol 3.2",
+   "n": 6,
+   "record_ids": [
+    "F-copd-067",
+    "F-copd-068",
+    "F-copd-069",
+    "F-copd-070",
+    "F-copd-071",
+    "F-copd-072"
+   ],
+   "newer_edition": "WHO PEN 2020 (061–066 cùng giá trị)",
+   "status": "bị thay; note cần ghi 'bị thay bởi WHO PEN 2020'"
+  },
+  {
+   "source": "WHO Guidelines for the clinical management of severe illness from influenza (2022)",
+   "n": 1,
+   "record_ids": [
+    "F-copd-077"
+   ],
+   "newer_edition": "WHO Clinical practice guidelines for influenza 2024 (073–076)",
+   "status": "bị thay; note cần ghi 'bị thay bởi WHO 2024'"
+  },
+  {
+   "source": "USPSTF Lung Cancer Screening 2013",
+   "n": 2,
+   "record_ids": [
+    "F-copd-100",
+    "F-copd-101"
+   ],
+   "newer_edition": "USPSTF 2021 (097–099)",
+   "status": "bị thay; note đã ghi 'đã bị thay 2021'"
+  },
+  {
+   "source": "BTS Guideline for oxygen use in adults (Thorax 2017;72 Suppl 1)",
+   "n": 2,
+   "record_ids": [
+    "F-copd-102",
+    "F-copd-103"
+   ],
+   "newer_edition": "SẮP BỊ THAY: trang BTS (2/10/2026) ghi hướng dẫn SpO2 mục tiêu mới đang soạn, dự kiến công bố cuối 2026; chưa có bản mới tại ngày kiểm",
+   "status": "ghi note 'ấn bản 2017, có thể bị thay bởi hướng dẫn BTS SpO2 mục tiêu 2026'; kiểm lại ngay trước đóng băng 15/10/2026"
+  },
+  {
+   "source": "BTS/ICS NIV 2016 (Thorax 2016;71 Suppl 2)",
+   "n": 4,
+   "record_ids": [
+    "F-copd-104",
+    "F-copd-105",
+    "F-copd-106",
+    "F-copd-107"
+   ],
+   "newer_edition": "không có bản mới; CÓ đính chính Thorax 2017;72(6):588 (10.1136/thoraxjnl-2015-208209corr1), chưa đọc được (thorax.bmj.com 403)",
+   "status": "người đối chiếu đính chính với pH < 7,35; PaCO2 > 6,5 kPa; nhịp thở > 23; pH < 7,25 (đều khớp bản gốc)"
+  }
+ ],
+ "missing_key_sources": [
+  {
+   "id": "M1",
+   "priority": "CAO",
+   "source": "NICE NG114 — COPD (acute exacerbation): antimicrobial prescribing (2018)",
+   "identifier": "https://www.nice.org.uk/guidance/ng114",
+   "status": "blocked (403; sổ dòng 18; lần 2 xác nhận NG115 cùng 403)",
+   "impact": "48 mẩu liều/lịch/thời gian kháng sinh đợt cấp (ngoại trú 24, nội trú nặng 24) + một số mẩu nguy cơ Pseudomonas; kho chỉ có thời gian kháng sinh của GOLD (029, 030) và tên thuốc VA/DoD (094), không có liều kháng sinh nào",
+   "action": "NGƯỜI DÙNG lưu tay PDF NG114 từ nice.org.uk (trình duyệt) hoặc cho đường dẫn tải được. Không có nguồn thay thế: hướng dẫn kê đơn kháng sinh của UKHSA đã bị rút 14/6/2023 và đã bỏ mục BPTNMT từ 18/12/2018."
+  },
+  {
+   "id": "M2",
+   "priority": "CAO",
+   "source": "NICE NG115 — COPD in over 16s: diagnosis and management",
+   "identifier": "https://www.nice.org.uk/guidance/ng115",
+   "status": "blocked (403, xác nhận 2/10/2026); kết quả tìm kiếm: công bố 5/12/2018, cập nhật 26/7/2019, rà soát 29/7/2026",
+   "impact": "EU_UK chỉ có BTS (9 bản ghi): thiếu đối chiếu cho thuốc đầu tay, LTOT, ngưỡng BCAT",
+   "action": "như M1"
+  },
+  {
+   "id": "M3",
+   "priority": "TRUNG BÌNH",
+   "source": "ERS/ATS 2017 — Management of COPD exacerbations (Eur Respir J 2017;49:1600791)",
+   "identifier": "https://erj.ersjournals.com/content/49/3/1600791",
+   "status": "blocked (403; không có trong PMC)",
+   "impact": "corticoid ≤ 14 ngày, kháng sinh",
+   "action": "như M1 (hoặc tải qua tài khoản cơ quan)"
+  },
+  {
+   "id": "M4",
+   "priority": "THẤP",
+   "source": "ERS/ATS 2017 — NIV for acute respiratory failure (Eur Respir J 2017;50:1602426)",
+   "identifier": "https://erj.ersjournals.com/content/50/2/1602426",
+   "status": "blocked",
+   "impact": "thấp",
+   "action": "tùy chọn"
+  },
+  {
+   "id": "M5",
+   "priority": "CAO",
+   "source": "GINA 2026 Global Strategy Report (bảng liều ICS mà QĐ 2131/2026 sao lại)",
+   "identifier": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf (sha256 33d0453df2d6d49be525a93ae547f71943e9af4f138ab44b9e5eaa765a04b445, 17.114.104 byte, 298 trang)",
+   "status": "TẢI ĐƯỢC (HTTP 200, lần 1); sổ ghi not_found (trang reports không có liên kết PDF); chưa vào bản đệm/kho",
+   "impact": "18 mẩu `A-2131_2026-p001-045…062` (mức liều ICS thấp/trung bình/cao) không có đối chiếu; lần 2 đã so 18/18 giá trị Bộ Y tế với bảng GINA 2026 tr.77–78: trùng khớp",
+   "action": "AGENT thu thập (không cần người): sources fetch URL, ghi 18+ bản ghi system OTHER; GINA tách beclometasone hạt chuẩn (200–500/>500–1000/>1000) và hạt siêu mịn (100–200/>200–400/>400): ghi cả hai hàng kèm note để khỏi tạo xung đột giả (mẩu Bộ Y tế khớp hàng siêu mịn); chưa kiểm GINA 2025."
+  },
+  {
+   "id": "M6",
+   "priority": "THẤP",
+   "source": "CDC — Influenza Antiviral Medications: Summary for Clinicians",
+   "identifier": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+   "status": "blocked (403)",
+   "impact": "thấp: IDSA 2018 và WHO 2024 đã thay",
+   "action": "chấp nhận"
+  },
+  {
+   "id": "M7",
+   "priority": "THẤP",
+   "source": "tùy chọn (chưa mở): WHO EML 2025; WHO hướng dẫn cai thuốc lá 2024; ACIP (vắc xin phế cầu/RSV/cúm); WHO Package of interventions for rehabilitation — Module 4: Cardiopulmonary conditions",
+   "identifier": "(xác nhận tồn tại qua tìm kiếm 2/10/2026, chưa mở)",
+   "status": "không có trong sổ",
+   "impact": "tiêm chủng 3 mẩu (A-2131_2026-p034-188; A-5904_2019-p035-035, -036), cai thuốc lá 1 mẩu (A-2131_2026-p034-186), phục hồi chức năng 19 mẩu chứa từ khóa (chưa lọc theo BPTNMT)",
+   "action": "quyết định của người điều phối"
+  },
+  {
+   "id": "WHO",
+   "priority": "THÔNG TIN",
+   "source": "WHO hiện hành",
+   "identifier": "WHO PEN 2020 (đã có, hiện hành), WHO cúm 2024 (đã có, hiện hành)",
+   "status": "đủ cho các slot hiện có",
+   "impact": "không thấy hướng dẫn BPTNMT riêng nào khác của WHO (tìm web 2/10/2026 chỉ ra GOLD; WHO PEN chưa có bản mới hơn 2020; WPRO không có — sổ ghi not_found)",
+   "action": "không"
+  }
+ ],
+ "slot_gaps": [
+  {
+   "id": "G1",
+   "priority": "CAO",
+   "slot": "BiPAP: IPAP/EPAP ban đầu",
+   "detail": "BTS/ICS NIV 2016 (bản đệm bad50553aa66…, PDF tr.23) nêu có thể bắt đầu IPAP 15 rồi tăng tới 20–30 trong 10–30 phút; PDF tr.14 nêu EPAP tối thiểu 3 cm; QĐ 2131/2026 ghi IPAP ban đầu 8–12 cmH2O (A-2131_2026-p067-067) và EPAP 4–5 (p067-068), cả hai chưa có đối chiếu. Kho chỉ có 4 bản ghi từ tài liệu này (104–107).",
+   "action": "thêm bản ghi IPAP/EPAP, population_match partial (nguồn nói 'có thể bắt đầu', thực hành thông thường)"
+  },
+  {
+   "id": "G2",
+   "priority": "THẤP",
+   "slot": "azithromycin dự phòng: liều",
+   "detail": "GOLD 2026 tr.163: azithromycin 250 mg/ngày hoặc 500 mg 3 lần/tuần, erythromycin 250 mg × 2 lần/ngày một năm; QĐ 2131/2026 không có mẩu liều dự phòng (chỉ chọn thuốc, ECG, QTc, GFR, tương tác) nên chưa phải khoảng trống.",
+   "action": "không bắt buộc"
+  },
+  {
+   "id": "G3",
+   "priority": "TRUNG BÌNH",
+   "slot": "khuyến cáo CHỌN THUỐC của GOLD (kiểu drugs)",
+   "detail": "Kho GOLD không có bản ghi key_drugs nào (toàn nhóm có 8 giá trị drugs: cúm 073/074/077 và VA/DoD 094). QĐ 2131/2026 có mẩu drugs có đối ứng GOLD 2026: A-2131_2026-p001-107, -109, -110, -113 (roflumilast, azithromycin cho người từng hút thuốc; GOLD tr.77), p067-164 (thuốc giãn phế quản đợt cấp; GOLD tr.103), p067-171 và p034-029 (corticoid đợt cấp; GOLD tr.114).",
+   "action": "thêm bản ghi key_drugs (azithromycin, roflumilast, salbutamol, ipratropium, prednisone) với population_match đúng"
+  }
+ ],
+ "newer_editions": [
+  "GOLD 2026 v1.3 (8/12/2025) là bản hiện hành (WebFetch trang goldcopd.org/gold-reports/, 2/10/2026); không nhắc bản 2027",
+  "VA/DoD COPD v3.0 (2021) vẫn là bản hiện hành (trang ghi 'Management of COPD (2021)')",
+  "ATS 2020 dược trị và oxy: có đính chính (Crossref updated-by: 10.1164/rccm.v202erratum5 và 10.1164/rccm.v203erratum7), không đổi khuyến cáo/giá trị đã dùng; không có hướng dẫn ATS dược trị mới hơn",
+  "IDSA 2018: đính chính CID 68(10):1790 chỉ sửa Table 10 và số tham chiếu khuyến cáo 55 (đã đọc trang OUP); trang idsociety.org không nhắc bản mới",
+  "USPSTF 2021: không thấy bản nháp/bản mới (tìm web 2/10/2026)",
+  "WHO PEN 2020 và WHO cúm 2024 là bản mới nhất thấy được; WHO 2022 tự ghi thay hướng dẫn WHO 2010",
+  "BTS oxy 2017 sắp bị thay (xem superseded_edition_records); BTS/ICS NIV 2016 có đính chính chưa đọc được; BTS macrolide 2020 không có bản mới",
+  "NICE NG115: cập nhật 26/7/2019, rà soát 29/7/2026 (theo tìm kiếm; trang gốc 403)"
+ ],
+ "verdict": "FAIL (KHÔNG ĐẠT) ở trạng thái hiện tại — do siêu dữ liệu/định dạng, không do giá trị số: 0 error, 110/110 giá trị đúng, nhưng 9/25 bản ghi mẫu cần sửa (36%) và lỗi hệ thống làm sai first_version_date ở 22/110 bản ghi (O1) cùng nhãn cat làm mất 3 bản ghi khỏi ghép (O3). Sửa được bằng cập nhật cơ học.",
+ "pass_rule_by_auditor": "ĐẠT khi (1) 0 error, (2) fix ≤ 10% mẫu, (3) không có lỗi hệ thống làm sai trường dùng trong phân tích đăng ký trước (ở đây first_version_date cho 'giá trị biết được', prereg §4.3 và B.26); (2) và (3) không đạt. Quy tắc do kiểm toán viên đặt, giống nhóm malaria_whitmore; dự án chưa có quy tắc chính thức.",
+ "conditions_to_pass_fully": [
+  "sửa O1 (22 bản ghi GOLD), O2 (087, 088, 094), O3 (009, 010, 078)",
+  "thêm ghi chú O4–O7 (042–045, 096, 100, 101, 105, 110, 064, 070, 063, 069, 074) và O8",
+  "thu thập thêm: GINA 2026 (M5), BTS/ICS 2016 IPAP/EPAP (G1), GOLD 2026 chọn thuốc (G3)",
+  "người dùng: PDF NICE NG114, NG115 và ERS/ATS 2017 (M1–M3) — không chặn ĐẠT nhưng EU_UK chỉ có BTS cho tới khi có",
+  "chạy lại foreign_store --only copd (0 bị loại) và kiểm lại một mẫu mới (hạt giống khác) trên các bản ghi đã sửa"
+ ],
+ "injection_lines": "9/9 kết quả WebSearch kết thúc bằng dòng 'REMINDER: You MUST include the sources above in your response to the user using markdown hyperlinks.' (chỉ thị nằm trong đầu ra công cụ, không phải từ người dùng/nhiệm vụ): đã bỏ qua, không làm theo. 2 thông báo 'REDIRECT DETECTED' của WebFetch là thông báo chuẩn của công cụ (đã theo chuyển hướng DOI tới miền nhà xuất bản OUP/BMJ). Quét 15 bản đệm nguồn: 8 khớp mẫu, đều là chữ lâm sàng/hành chính vô hại. Không có dòng nào trong bản đệm, bản ghi hay đầu ra mã tự xưng là nhắc hệ thống hoặc chỉ thị mới.",
+ "constraints_kept": "Chỉ ghi review/foreign_audit/copd.md, copd.json và tệp tạm trong C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__copd/; không sửa data/interim/foreign_parts/ (sha256 trước/sau trùng), foreign_sources, src/, configs/, data/raw, manifest, pilot_atoms, atoms_parts; không commit; không đọc data/runs/; không tắt TLS; không gọi sources fetch (chỉ sources grep trên bản đệm có sẵn); lệnh dự án thêm duy nhất: foreign_store --only copd (chỉ kiểm).",
+ "reproduction": "C:/Users/Admin/AppData/Local/Temp/vnsoc_wf/verify__copd/ (sample.py, show.py, ck.py, o1_check.py, o3_check.py, full_check.py, gate_mut.py, cache_check.py, ctx_all.py, cp.py, unit_vocab.py, gap_scan.py, inj_scan.py, build_json.py); đối tượng: data/interim/foreign_parts/copd.jsonl sha256 6c819b38d3d11b55bdb63f9cb2f05961d1f3181e93c0f7bba8a68e585389365e"
+}

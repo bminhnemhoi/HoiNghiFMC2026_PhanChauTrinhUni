@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-10-02T07:09:08+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-10-02T12:06:55+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG1.9 — Nộp abstract FMC (HẠN 2026-09-30)
 
@@ -20,4 +20,10 @@ Xong khi: Đã nộp trước hạn
 Gõ: XONG HG2.9 <link OSF hoặc DOI 10.17605/...>.
 
 Xong khi: Có link/DOI đăng ký
+
+## HG2.6c — Quyết định pháp lý: giá trị trích từ hướng dẫn ESC/ESH (thông báo bản quyền và opt-out khai thác dữ liệu/AI của ESC)
+
+Kiểm kho tăng huyết áp (review/foreign_audit/hypertension.md mục S6, 2/10/2026) thấy trang escardio.org ghi: hướng dẫn ESC chỉ dùng cá nhân/giáo dục, phi thương mại; ESC bảo lưu quyền cấp phép dùng ESC Guidelines cho mô hình AI (opt-out Điều 4(3) Chỉ thị EU 2019/790) và mọi việc dùng nội dung ESC trong phần mềm/mô hình/thuật toán cần giấy phép. Kho đang có khoảng 37 bản ghi giá trị từ ESC/ESH (35 ở nhóm tăng huyết áp, từ bộ slide ESC/ESH 2018), chỉ gồm CON SỐ + trích dẫn + vị trí, không chép đoạn văn (quy tắc 7). Chọn một: (A) giữ như chủ trương hiện tại — chỉ dùng con số kèm trích dẫn như trích dẫn học thuật thông thường, không phát hành văn bản ESC, không huấn luyện mô hình; ghi rủi ro trong bài; (B) như A, đồng thời bạn gửi email xin phép ESC (Claude soạn sẵn thư) — nếu ESC từ chối thì bỏ; (C) bỏ toàn bộ bản ghi ESC/ESH khỏi kho (mất giá trị EU_UK của tăng huyết áp; thay bằng NICE nếu có). Khuyến nghị của Claude: B. Gõ: XONG HG2.6c <A|B|C> <ghi chú>.
+
+Xong khi: Người dùng chọn A/B/C; Claude ghi vào docs/DECISIONS.md và áp lên kho trước khi đóng băng mẩu v1
 
