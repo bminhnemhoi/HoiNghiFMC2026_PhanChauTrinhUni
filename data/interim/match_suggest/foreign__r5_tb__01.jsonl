@@ -1,0 +1,13 @@
+{"atom_id": "A-162_2024-p001-084", "record_id": "F-tb-238", "why": "foreign__r5_tb__01: WHO 2022 trẻ < 10 tuổi: tiếp xúc gần trong 12 tháng trước (full, 12 = 12); mã không đề xuất"}
+{"atom_id": "A-162_2024-p001-025", "record_id": "F-tb-371", "why": "foreign__r5_tb__01: Xpert XDR phát hiện kháng FQ/H (WHO rec 10); nhãn xpert_xdr ngoài cat_options mẩu nên mã loại"}
+{"atom_id": "A-162_2024-p001-025", "record_id": "F-tb-372", "why": "foreign__r5_tb__01: Xpert XDR phát hiện kháng ethionamide (nhóm C, rec 11); nhãn xpert_xdr ngoài cat_options mẩu"}
+{"atom_id": "A-162_2024-p001-025", "record_id": "F-tb-373", "why": "foreign__r5_tb__01: Xpert XDR phát hiện kháng amikacin (nhóm C, rec 12); nhãn xpert_xdr ngoài cat_options mẩu"}
+{"atom_id": "A-162_2024-p001-026", "record_id": "F-tb-371", "why": "foreign__r5_tb__01: Xpert XDR phát hiện kháng H ở ca xác nhận (WHO rec 10); nhãn xpert_xdr ngoài cat_options mẩu"}
+{"atom_id": "A-162_2024-p001-027", "record_id": "F-tb-374", "why": "foreign__r5_tb__01: LPA hàng 1 kháng R/H ở người nghi đa kháng/kháng H (rec 13); nhãn lpa ngoài cat_options mẩu"}
+{"atom_id": "A-162_2024-p001-028", "record_id": "F-tb-374", "why": "foreign__r5_tb__01: LPA hàng 1 kháng R/H ở người nghi đa kháng/kháng H (rec 13); nhãn lpa ngoài cat_options mẩu"}
+{"atom_id": "A-162_2024-p001-029", "record_id": "F-tb-375", "why": "foreign__r5_tb__01: LPA hàng 2 phát hiện kháng FQ ở lao đa kháng (rec 14); nhãn lpa ngoài cat_options mẩu"}
+{"atom_id": "A-162_2024-p001-029", "record_id": "F-tb-376", "why": "foreign__r5_tb__01: LPA hàng 2 phát hiện kháng thuốc tiêm hàng 2 ở lao đa kháng (rec 15); nhãn lpa ngoài cat_options"}
+{"atom_id": "A-162_2024-p001-030", "record_id": "F-tb-375", "why": "foreign__r5_tb__01: LPA hàng 2 kháng FQ (rec 14), mẩu giới hạn nghi thất bại (partial); nhãn lpa ≠ cat_options"}
+{"atom_id": "A-162_2024-p001-030", "record_id": "F-tb-376", "why": "foreign__r5_tb__01: LPA hàng 2 kháng thuốc tiêm (rec 15), mẩu giới hạn nghi thất bại (partial); nhãn lpa ≠ cat_options"}
+{"atom_id": "A-162_2024-p001-074", "record_id": "F-tb-369", "why": "foreign__r5_tb__01: WHO rec 8 trẻ không HIV: NAAT mẫu hô hấp + phân = SHPT ưu tiên ở trẻ; nhãn indicated ≠ molecular"}
+{"atom_id": "A-162_2024-p001-074", "record_id": "F-tb-370", "why": "foreign__r5_tb__01: WHO rec 9 trẻ nhiễm HIV: NAAT mẫu hô hấp + phân = SHPT ưu tiên ở trẻ; nhãn indicated ≠ molecular"}

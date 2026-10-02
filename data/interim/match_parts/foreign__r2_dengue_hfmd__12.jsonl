@@ -1,0 +1,197 @@
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-101", "decision": "no", "note": "bản ghi: hết sốt ≥ 24 giờ để xuất viện (SEARO); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-100", "decision": "no", "note": "bản ghi: hết sốt ≥ 24 giờ để xuất viện (WHO 1997); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-099", "decision": "no", "note": "bản ghi: hết sốt 48 giờ để xuất viện (CDC); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-098", "decision": "no", "note": "bản ghi: hết sốt 48 giờ để xuất viện (WHO 2012); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-097", "decision": "no", "note": "bản ghi: hết sốt 48 giờ để xuất viện (WHO 2009); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-051", "decision": "no", "note": "bản ghi: thời gian bolus đầu sốc người lớn (CDC); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-033", "decision": "no", "note": "bản ghi: thời gian bolus đầu sốc còn bù người lớn (CDC); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: thời gian bolus đầu sốc còn bù trẻ em (CDC); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "bản ghi: thời gian bolus đầu sốc nặng người lớn (WHO 2009); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p001-577", "record_id": "F-dengue_hfmd-050", "decision": "no", "note": "bản ghi: thời gian bolus đầu sốc nặng người lớn (WHO 2012); mẩu: khoảng thời gian ghi lượng nước xuất nhập (24 giờ)"}
+{"atom_id": "A-2760_2023-p036-005", "record_id": "F-dengue_hfmd-101", "decision": "match", "note": "cùng tiêu chuẩn thời gian hết sốt tối thiểu để xuất viện (SEARO 2011: 24 giờ; MoH 2 ngày)"}
+{"atom_id": "A-2760_2023-p036-005", "record_id": "F-dengue_hfmd-100", "decision": "match", "note": "cùng tiêu chuẩn thời gian hết sốt tối thiểu để xuất viện (WHO 1997: 24 giờ; MoH 2 ngày)"}
+{"atom_id": "A-2760_2023-p036-005", "record_id": "F-dengue_hfmd-099", "decision": "match", "note": "cùng tiêu chuẩn thời gian hết sốt tối thiểu để xuất viện (CDC: 48 giờ; MoH 2 ngày)"}
+{"atom_id": "A-2760_2023-p036-005", "record_id": "F-dengue_hfmd-098", "decision": "match", "note": "cùng tiêu chuẩn thời gian hết sốt tối thiểu để xuất viện (WHO 2012: 48 giờ; MoH 2 ngày)"}
+{"atom_id": "A-2760_2023-p036-005", "record_id": "F-dengue_hfmd-097", "decision": "match", "note": "cùng tiêu chuẩn thời gian hết sốt tối thiểu để xuất viện (WHO 2009: 48 giờ; MoH 2 ngày)"}
+{"atom_id": "A-2760_2023-p036-005", "record_id": "F-dengue_hfmd-093", "decision": "no", "note": "bản ghi: giai đoạn nguy hiểm kéo dài 24–48 giờ (CDC); mẩu: hết sốt tối thiểu để xuất viện"}
+{"atom_id": "A-2760_2023-p036-005", "record_id": "F-dengue_hfmd-091", "decision": "no", "note": "bản ghi: thoát huyết tương kéo dài 24–48 giờ (WHO 2009); mẩu: hết sốt tối thiểu để xuất viện"}
+{"atom_id": "A-2760_2023-p036-006", "record_id": "F-dengue_hfmd-084", "decision": "no", "note": "bản ghi: AST/ALT > 1000 xếp SXHD nặng (CDC); mẩu: mức AST/ALT (< 400) để cho xuất viện, khác slot"}
+{"atom_id": "A-2760_2023-p036-006", "record_id": "F-dengue_hfmd-083", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2012); mẩu: mức AST/ALT (< 400) để cho xuất viện, khác slot"}
+{"atom_id": "A-2760_2023-p036-006", "record_id": "F-dengue_hfmd-082", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2009); mẩu: mức AST/ALT (< 400) để cho xuất viện, khác slot"}
+{"atom_id": "A-2760_2023-p036-006", "record_id": "F-pilot-dengue-09-3", "decision": "no", "note": "bản ghi: AST/ALT > 1000 xếp SXHD nặng (CDC, thí điểm); mẩu: mức AST/ALT (< 400) để cho xuất viện, khác slot"}
+{"atom_id": "A-2760_2023-p036-006", "record_id": "F-pilot-dengue-09-2", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2012, thí điểm); mẩu: mức AST/ALT (< 400) để cho xuất viện, khác slot"}
+{"atom_id": "A-2760_2023-p036-006", "record_id": "F-pilot-dengue-09-1", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2009, thí điểm); mẩu: mức AST/ALT (< 400) để cho xuất viện, khác slot"}
+{"atom_id": "A-2760_2023-p036-007", "record_id": "F-dengue_hfmd-103", "decision": "match", "note": "cùng ngưỡng tiểu cầu > 50.000/mm3 để xuất viện (SEARO 2011); MoH thêm 'khuynh hướng hồi phục'"}
+{"atom_id": "A-2760_2023-p036-007", "record_id": "F-dengue_hfmd-102", "decision": "match", "note": "cùng ngưỡng tiểu cầu > 50.000/mm3 để xuất viện (WHO 1997); MoH thêm 'khuynh hướng hồi phục'"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ (WHO 2012); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-101", "decision": "no", "note": "bản ghi: hết sốt ≥ 24 giờ để xuất viện (SEARO); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-100", "decision": "no", "note": "bản ghi: hết sốt ≥ 24 giờ để xuất viện (WHO 1997); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-099", "decision": "no", "note": "bản ghi: hết sốt 48 giờ để xuất viện (CDC); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-098", "decision": "no", "note": "bản ghi: hết sốt 48 giờ để xuất viện (WHO 2012); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-097", "decision": "no", "note": "bản ghi: hết sốt 48 giờ để xuất viện (WHO 2009); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-091", "decision": "no", "note": "bản ghi: thoát huyết tương kéo dài 24–48 giờ (WHO 2009); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-092", "decision": "no", "note": "bản ghi: thoát huyết tương kéo dài 24–48 giờ (WHO 2012); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-093", "decision": "no", "note": "bản ghi: giai đoạn nguy hiểm kéo dài 24–48 giờ (CDC); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "bản ghi: thời gian bolus đầu sốc nặng người lớn (WHO 2009); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-010", "record_id": "F-dengue_hfmd-050", "decision": "no", "note": "bản ghi: thời gian bolus đầu sốc nặng người lớn (WHO 2012); mẩu: số ngày sốt tối đa trong tiêu chuẩn chẩn đoán SXHD"}
+{"atom_id": "A-2760_2023-p036-011", "record_id": "F-dengue_hfmd-087", "decision": "match", "note": "cùng ngưỡng gan to dưới bờ sườn là dấu hiệu cảnh báo; MoH > 2 cm, CDC ≥ 2 cm (cùng mốc 2 cm)"}
+{"atom_id": "A-2760_2023-p036-011", "record_id": "F-dengue_hfmd-086", "decision": "match", "note": "cùng ngưỡng gan to dưới bờ sườn > 2 cm là dấu hiệu cảnh báo (WHO/TDR 2012)"}
+{"atom_id": "A-2760_2023-p036-011", "record_id": "F-dengue_hfmd-085", "decision": "match", "note": "cùng ngưỡng gan to dưới bờ sườn > 2 cm là dấu hiệu cảnh báo (WHO 2009)"}
+{"atom_id": "A-2760_2023-p036-012", "record_id": "F-dengue_hfmd-084", "decision": "no", "note": "bản ghi: AST/ALT > 1000 xếp SXHD nặng (CDC); mẩu: AST/ALT ≥ 400 là dấu hiệu cảnh báo (khác bậc phân độ)"}
+{"atom_id": "A-2760_2023-p036-012", "record_id": "F-dengue_hfmd-083", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2012); mẩu: AST/ALT ≥ 400 là dấu hiệu cảnh báo (khác bậc phân độ)"}
+{"atom_id": "A-2760_2023-p036-012", "record_id": "F-dengue_hfmd-082", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2009); mẩu: AST/ALT ≥ 400 là dấu hiệu cảnh báo (khác bậc phân độ)"}
+{"atom_id": "A-2760_2023-p036-012", "record_id": "F-pilot-dengue-09-3", "decision": "no", "note": "bản ghi: AST/ALT > 1000 xếp SXHD nặng (CDC, thí điểm); mẩu: AST/ALT ≥ 400 là dấu hiệu cảnh báo (khác bậc phân độ)"}
+{"atom_id": "A-2760_2023-p036-012", "record_id": "F-pilot-dengue-09-2", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2012, thí điểm); mẩu: AST/ALT ≥ 400 là dấu hiệu cảnh báo (khác bậc phân độ)"}
+{"atom_id": "A-2760_2023-p036-012", "record_id": "F-pilot-dengue-09-1", "decision": "no", "note": "bản ghi: AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2009, thí điểm); mẩu: AST/ALT ≥ 400 là dấu hiệu cảnh báo (khác bậc phân độ)"}
+{"atom_id": "A-2760_2023-p036-013", "record_id": "F-dengue_hfmd-084", "decision": "match", "note": "cùng ngưỡng AST/ALT 1000 xếp SXHD nặng (suy gan); CDC '> 1000', MoH '≥ 1000' cùng mốc"}
+{"atom_id": "A-2760_2023-p036-013", "record_id": "F-dengue_hfmd-083", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp SXHD nặng (suy gan) (WHO/TDR 2012)"}
+{"atom_id": "A-2760_2023-p036-013", "record_id": "F-dengue_hfmd-082", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp SXHD nặng (suy gan) (WHO 2009)"}
+{"atom_id": "A-2760_2023-p036-013", "record_id": "F-pilot-dengue-09-3", "decision": "match", "note": "cùng ngưỡng AST/ALT 1000 xếp SXHD nặng (CDC, thí điểm); CDC '> 1000', MoH '≥ 1000' cùng mốc"}
+{"atom_id": "A-2760_2023-p036-013", "record_id": "F-pilot-dengue-09-2", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2012, thí điểm)"}
+{"atom_id": "A-2760_2023-p036-013", "record_id": "F-pilot-dengue-09-1", "decision": "match", "note": "cùng ngưỡng AST/ALT ≥ 1000 xếp SXHD nặng (WHO 2009, thí điểm)"}
+{"atom_id": "A-2760_2023-p036-014", "record_id": "F-dengue_hfmd-088", "decision": "match", "note": "cùng câu hỏi: ngưỡng tuổi cao cân nhắc nhập viện khi chưa có dấu hiệu cảnh báo (MoH ≥ 60, CDC > 65)"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-dengue_hfmd-015", "decision": "partial", "note": "cùng tốc độ đầu cho SXHD cảnh báo trẻ em (CDC 10); MoH áp riêng nhánh tay chân mát, mạch nhanh, HA bình thường"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "nhóm B nói chung (5–7, WPRO); mẩu: nhánh tay chân mát, mạch nhanh (10), khác nhánh điều trị"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "nhóm B nói chung (5–7, WHO 2012); mẩu: nhánh tay chân mát, mạch nhanh (10), khác nhánh điều trị"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "nhóm B nói chung (5–7, WHO 2009); mẩu: nhánh tay chân mát, mạch nhanh (10), khác nhánh điều trị"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bước 2 của nhóm B (3–5 ml/kg/giờ), khác bước với liều đầu của nhánh tay chân mát"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-dengue_hfmd-018", "decision": "no", "note": "bản ghi người lớn; mẩu trẻ em, bản ghi trẻ em cùng nguồn là F-dengue_hfmd-015"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-pilot-dengue-01-1", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2009); mẩu: trẻ em nhóm cảnh báo, chưa vào phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-026", "record_id": "F-pilot-dengue-01-2", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2012); mẩu: trẻ em nhóm cảnh báo, chưa vào phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bước 2 khi cải thiện (3–5); mẩu: nhánh không cải thiện sau 10 ml/kg/giờ, chuyển phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "liều đầu của nhóm cảnh báo (CDC 10), khác bước với tốc độ khi chuyển phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "liều đầu của nhóm B (WPRO 5–7), khác bước với tốc độ khi chuyển phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "liều đầu của nhóm B (WHO 2012 5–7), khác bước với tốc độ khi chuyển phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "liều đầu của nhóm B (WHO 2009 5–7), khác bước với tốc độ khi chuyển phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-021", "decision": "no", "note": "bản ghi người lớn, bước 2 khi cải thiện (CDC 5–7); mẩu: trẻ em, nhánh không cải thiện"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-pilot-dengue-02-1", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ khi cải thiện (WHO 2009); mẩu: trẻ em, nhánh không cải thiện"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-pilot-dengue-02-2", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ khi cải thiện (WHO 2012); mẩu: trẻ em, nhánh không cải thiện"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-pilot-dengue-01-1", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu 5–10 (WHO 2009); mẩu: trẻ em, nâng lên 20 khi không cải thiện"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-pilot-dengue-01-2", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu 5–10 (WHO 2012); mẩu: trẻ em, nâng lên 20 khi không cải thiện"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-037", "decision": "no", "note": "bản ghi: chuyển dịch keo 10–20 khi sốc dai dẳng, Hct cao; mẩu: tinh thể 20 ml/kg/giờ vào phác đồ sốc"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi là bước 2 (3–5 ml/kg/giờ), mẩu hỏi bước khởi đầu: khác bước điều trị"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-dengue_hfmd-015", "decision": "partial", "note": "CDC không tách tuổi; 10 mL/kg trong 1 giờ cho bước khởi đầu; mẩu MoH chỉ trẻ em dưới 13 tuổi"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-dengue_hfmd-014", "decision": "partial", "note": "WPRO 2013 không tách trẻ em/người lớn ở nhóm B; cùng bước khởi đầu 5–7 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-dengue_hfmd-013", "decision": "partial", "note": "WHO 2012 không tách trẻ em/người lớn ở nhóm B; cùng bước khởi đầu 5–7 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-dengue_hfmd-012", "decision": "partial", "note": "WHO 2009 không tách trẻ em/người lớn ở nhóm B; cùng bước khởi đầu 5–7 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-dengue_hfmd-023", "decision": "no", "note": "bản ghi: tăng tốc khi sinh hiệu xấu đi, Hct tăng nhanh (WHO 2009); mẩu: bước khởi đầu, khác bước"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-pilot-dengue-01-1", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2009); mẩu: trẻ em nhóm cảnh báo, bước khởi đầu"}
+{"atom_id": "A-2760_2023-p036-028", "record_id": "F-pilot-dengue-01-2", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2012); mẩu: trẻ em nhóm cảnh báo, bước khởi đầu"}
+{"atom_id": "A-2760_2023-p036-029", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ; mẩu: thời gian truyền bước khởi đầu 6–7 ml/kg/giờ (1–3 giờ)"}
+{"atom_id": "A-2760_2023-p036-029", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: thời gian truyền bước khởi đầu 6–7 ml/kg/giờ (1–3 giờ)"}
+{"atom_id": "A-2760_2023-p036-029", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: thời gian truyền bước khởi đầu 6–7 ml/kg/giờ (1–3 giờ)"}
+{"atom_id": "A-2760_2023-p036-029", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: thời gian truyền bước khởi đầu 6–7 ml/kg/giờ (1–3 giờ)"}
+{"atom_id": "A-2760_2023-p036-029", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: thời gian truyền bước khởi đầu 6–7 ml/kg/giờ (1–3 giờ)"}
+{"atom_id": "A-2760_2023-p036-029", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: thời gian truyền bước khởi đầu 6–7 ml/kg/giờ (1–3 giờ)"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-dengue_hfmd-019", "decision": "partial", "note": "WHO 2012 không tách tuổi; cùng bước 2 (WHO 3–5, MoH 5 ml/kg/giờ)"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "liều đầu của nhóm cảnh báo (CDC 10), khác bước với bước 2 của MoH"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "tốc độ khởi đầu nhóm B (WPRO 5–7), khác bước với bước 2 (5 ml/kg/giờ) của MoH"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "tốc độ khởi đầu nhóm B (WHO 2012 5–7), khác bước với bước 2 (5 ml/kg/giờ) của MoH"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "tốc độ khởi đầu nhóm B (WHO 2009 5–7), khác bước với bước 2 (5 ml/kg/giờ) của MoH"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-dengue_hfmd-023", "decision": "no", "note": "bản ghi: tăng tốc khi sinh hiệu xấu đi (WHO 2009); mẩu: bước 2 khi cải thiện, khác bước"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-pilot-dengue-01-1", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2009); mẩu: trẻ em nhóm cảnh báo, bước 2"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-pilot-dengue-01-2", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2012); mẩu: trẻ em nhóm cảnh báo, bước 2"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-pilot-dengue-02-1", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ trong sốc còn bù (WHO 2009); mẩu: trẻ em nhóm cảnh báo, bước 2"}
+{"atom_id": "A-2760_2023-p036-030", "record_id": "F-pilot-dengue-02-2", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ trong sốc còn bù (WHO 2012); mẩu: trẻ em nhóm cảnh báo, bước 2"}
+{"atom_id": "A-2760_2023-p036-031", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ; mẩu: thời gian truyền bước 5 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-031", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: thời gian truyền bước 5 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-031", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: thời gian truyền bước 5 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-031", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: thời gian truyền bước 5 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-031", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: thời gian truyền bước 5 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-031", "record_id": "F-dengue_hfmd-101", "decision": "no", "note": "bản ghi: hết sốt ≥ 24 giờ để xuất viện (SEARO); mẩu: thời gian truyền bước 5 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-031", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: thời gian truyền bước 5 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-032", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ; mẩu: khoảng cách theo dõi LS, Hct (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-032", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: khoảng cách theo dõi LS, Hct (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-032", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: khoảng cách theo dõi LS, Hct (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-032", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: khoảng cách theo dõi LS, Hct (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-032", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: khoảng cách theo dõi LS, Hct (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-032", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: khoảng cách theo dõi LS, Hct (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-033", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ; mẩu: khoảng cách theo dõi khi chưa truyền dịch (4–6 giờ)"}
+{"atom_id": "A-2760_2023-p036-033", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: khoảng cách theo dõi khi chưa truyền dịch (4–6 giờ)"}
+{"atom_id": "A-2760_2023-p036-033", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: khoảng cách theo dõi khi chưa truyền dịch (4–6 giờ)"}
+{"atom_id": "A-2760_2023-p036-033", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: khoảng cách theo dõi khi chưa truyền dịch (4–6 giờ)"}
+{"atom_id": "A-2760_2023-p036-033", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: khoảng cách theo dõi khi chưa truyền dịch (4–6 giờ)"}
+{"atom_id": "A-2760_2023-p036-033", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: khoảng cách theo dõi khi chưa truyền dịch (4–6 giờ)"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi là bước 2 (3–5 ml/kg/giờ), mẩu là bước duy trì cuối 3 ml/kg/giờ: khác bước điều trị"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "liều đầu của nhóm cảnh báo (CDC 10), khác bước với tốc độ duy trì 3 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "tốc độ khởi đầu nhóm B (WPRO 5–7), khác bước với tốc độ duy trì 3 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "tốc độ khởi đầu nhóm B (WHO 2012 5–7), khác bước với tốc độ duy trì 3 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "tốc độ khởi đầu nhóm B (WHO 2009 5–7), khác bước với tốc độ duy trì 3 ml/kg/giờ"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-dengue_hfmd-021", "decision": "no", "note": "bản ghi người lớn, bước 2 khi cải thiện (CDC 5–7); mẩu: trẻ em, bước duy trì"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-pilot-dengue-01-1", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2009); mẩu: trẻ em nhóm cảnh báo, bước duy trì"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-pilot-dengue-01-2", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2012); mẩu: trẻ em nhóm cảnh báo, bước duy trì"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-pilot-dengue-02-1", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ trong sốc còn bù (WHO 2009); mẩu: trẻ em nhóm cảnh báo, bước duy trì"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-pilot-dengue-02-2", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ trong sốc còn bù (WHO 2012); mẩu: trẻ em nhóm cảnh báo, bước duy trì"}
+{"atom_id": "A-2760_2023-p036-034", "record_id": "F-dengue_hfmd-037", "decision": "no", "note": "bản ghi: dịch keo 10–20 khi sốc dai dẳng; mẩu: bước duy trì điện giải 3 ml/kg/giờ khi ổn định"}
+{"atom_id": "A-2760_2023-p036-035", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ; mẩu: thời gian truyền duy trì 3 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-035", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: thời gian truyền duy trì 3 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-035", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: thời gian truyền duy trì 3 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-035", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: thời gian truyền duy trì 3 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-035", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: thời gian truyền duy trì 3 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-035", "record_id": "F-dengue_hfmd-101", "decision": "no", "note": "bản ghi: hết sốt ≥ 24 giờ để xuất viện (SEARO); mẩu: thời gian truyền duy trì 3 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-035", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: thời gian truyền duy trì 3 ml/kg/giờ (2–4 giờ)"}
+{"atom_id": "A-2760_2023-p036-036", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm cảnh báo (CDC 10); mẩu: ngưỡng lượng nước tiểu để hạ xuống tốc độ duy trì"}
+{"atom_id": "A-2760_2023-p036-036", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm B (WPRO 5–7); mẩu: ngưỡng lượng nước tiểu để hạ xuống tốc độ duy trì"}
+{"atom_id": "A-2760_2023-p036-036", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm B (WHO 2012 5–7); mẩu: ngưỡng lượng nước tiểu để hạ xuống tốc độ duy trì"}
+{"atom_id": "A-2760_2023-p036-036", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm B (WHO 2009 5–7); mẩu: ngưỡng lượng nước tiểu để hạ xuống tốc độ duy trì"}
+{"atom_id": "A-2760_2023-p036-036", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi: tốc độ truyền bước 2 (WHO 2012 3–5); mẩu: ngưỡng lượng nước tiểu để hạ xuống tốc độ duy trì"}
+{"atom_id": "A-2760_2023-p036-036", "record_id": "F-dengue_hfmd-023", "decision": "no", "note": "bản ghi: tốc độ tăng khi sinh hiệu xấu đi (WHO 2009 5–10); mẩu: ngưỡng lượng nước tiểu để hạ xuống tốc độ duy trì"}
+{"atom_id": "A-2760_2023-p036-036", "record_id": "F-dengue_hfmd-037", "decision": "no", "note": "bản ghi: tốc độ dịch keo 10–20 khi sốc dai dẳng (WHO 2012); mẩu: ngưỡng lượng nước tiểu để hạ xuống tốc độ duy trì"}
+{"atom_id": "A-2760_2023-p036-037", "record_id": "F-dengue_hfmd-094", "decision": "partial", "note": "WHO: tổng thời gian truyền dịch ≤ 48 giờ (sốc còn bù); MoH: mốc ngưng dịch sau 24–48 giờ ở nhóm cảnh báo"}
+{"atom_id": "A-2760_2023-p036-037", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: thời điểm ngưng dịch truyền (sau 24–48 giờ)"}
+{"atom_id": "A-2760_2023-p036-037", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: thời điểm ngưng dịch truyền (sau 24–48 giờ)"}
+{"atom_id": "A-2760_2023-p036-037", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: thời điểm ngưng dịch truyền (sau 24–48 giờ)"}
+{"atom_id": "A-2760_2023-p036-037", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: thời điểm ngưng dịch truyền (sau 24–48 giờ)"}
+{"atom_id": "A-2760_2023-p036-037", "record_id": "F-dengue_hfmd-101", "decision": "no", "note": "bản ghi: hết sốt ≥ 24 giờ để xuất viện (SEARO); mẩu: thời điểm ngưng dịch truyền (sau 24–48 giờ)"}
+{"atom_id": "A-2760_2023-p036-037", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: thời điểm ngưng dịch truyền (sau 24–48 giờ)"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-019", "decision": "no", "note": "bản ghi: tốc độ truyền bước 2 (WHO 2012 3–5); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-021", "decision": "no", "note": "bản ghi: tốc độ truyền bước 2 người lớn (CDC 5–7); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-020", "decision": "no", "note": "bản ghi: tốc độ truyền bước 2 người lớn (WHO 2012 3–5); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm cảnh báo (CDC 10); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm B (WPRO 5–7); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm B (WHO 2012 5–7); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi: tốc độ truyền đầu nhóm B (WHO 2009 5–7); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-038", "record_id": "F-dengue_hfmd-036", "decision": "no", "note": "bản ghi: tốc độ hạ bước sau giờ đầu sốc còn bù (WHO 2012 10); mẩu: ngưỡng lượng nước tiểu để ngưng dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-044", "decision": "no", "note": "bản ghi: thể tích bolus đầu sốc nặng trẻ em (SEARO 10 ml/kg); mẩu: mốc tổng dịch 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-041", "decision": "no", "note": "bản ghi: thể tích bolus đầu sốc nặng trẻ em (WHO 2012 20 ml/kg); mẩu: mốc tổng dịch 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-039", "decision": "no", "note": "bản ghi: thể tích bolus đầu sốc nặng trẻ em (WHO 2009 20 ml/kg); mẩu: mốc tổng dịch 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-069", "decision": "no", "note": "bản ghi: liều máu toàn phần mỗi lần (SEARO 10 ml/kg); mẩu: mốc tổng dịch 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-067", "decision": "no", "note": "bản ghi: liều máu toàn phần mỗi lần (CDC 10–20 ml/kg); mẩu: mốc tổng dịch 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-066", "decision": "no", "note": "bản ghi: liều máu toàn phần mỗi lần (WHO 2012 10–20 ml/kg); mẩu: mốc tổng dịch 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-057", "decision": "no", "note": "bản ghi: mốc 40–60 ml/kg sốc không đáp ứng gợi ý xuất huyết (WHO 2009, người lớn); mẩu: mốc 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-058", "decision": "no", "note": "bản ghi: mốc 40–60 ml/kg sốc không đáp ứng gợi ý xuất huyết (WHO 2012, người lớn); mẩu: mốc 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-039", "record_id": "F-dengue_hfmd-040", "decision": "no", "note": "bản ghi: thể tích bolus đầu sốc nặng người lớn (WHO 2009 20 ml/kg); mẩu: mốc tổng dịch 60 ml/kg chọn loại dịch"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-dengue_hfmd-023", "decision": "partial", "note": "WHO 2009 không tách tuổi; sinh hiệu xấu đi + Hct tăng nhanh (5–10, chưa ghi sốc); MoH: trẻ em, tổng dịch < 60 ml/kg"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-dengue_hfmd-022", "decision": "partial", "note": "WHO 2012 không tách tuổi; sinh hiệu xấu đi + Hct tăng nhanh (5–10, chưa ghi sốc); MoH: trẻ em, tổng dịch < 60 ml/kg"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "tốc độ đầu nhóm cảnh báo (CDC 10), khác bước với tốc độ tăng khi diễn tiến xấu"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "tốc độ đầu nhóm B (WPRO 5–7), khác bước với tốc độ tăng khi diễn tiến xấu"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "tốc độ đầu nhóm B (WHO 2012 5–7), khác bước với tốc độ tăng khi diễn tiến xấu"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "tốc độ đầu nhóm B (WHO 2009 5–7), khác bước với tốc độ tăng khi diễn tiến xấu"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-pilot-dengue-01-1", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2009); mẩu: trẻ em nhóm cảnh báo diễn tiến xấu"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-pilot-dengue-01-2", "decision": "no", "note": "bản ghi người lớn, sốc còn bù giờ đầu (WHO 2012); mẩu: trẻ em nhóm cảnh báo diễn tiến xấu"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-pilot-dengue-02-1", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ khi cải thiện (WHO 2009); mẩu: trẻ em diễn tiến xấu, tăng tốc"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-pilot-dengue-02-2", "decision": "no", "note": "bản ghi người lớn, hạ tốc độ khi cải thiện (WHO 2012); mẩu: trẻ em diễn tiến xấu, tăng tốc"}
+{"atom_id": "A-2760_2023-p036-040", "record_id": "F-dengue_hfmd-037", "decision": "no", "note": "bản ghi: dịch keo 10–20 (WHO 2012); mẩu: tinh thể RL/NaCl khi tổng dịch < 60 ml/kg, khác loại dịch"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ; mẩu: thời gian truyền RL/NaCl 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: thời gian truyền RL/NaCl 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: thời gian truyền RL/NaCl 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: thời gian truyền RL/NaCl 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: thời gian truyền RL/NaCl 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: thời gian truyền RL/NaCl 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-pilot-dengue-05-1", "decision": "no", "note": "bản ghi người lớn, bolus đầu sốc nặng (WHO 2009 15 phút); mẩu: trẻ em, thời gian truyền 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-pilot-dengue-05-2", "decision": "no", "note": "bản ghi người lớn, bolus đầu sốc nặng (WHO 2012 15–30 phút); mẩu: trẻ em, thời gian truyền 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-041", "record_id": "F-pilot-dengue-05-3", "decision": "no", "note": "bản ghi người lớn, bolus đầu sốc nặng (CDC 15–30 phút); mẩu: trẻ em, thời gian truyền 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-042", "record_id": "F-dengue_hfmd-023", "decision": "no", "note": "bản ghi: tăng tốc tinh thể 5–10 khi sinh hiệu xấu đi (WHO 2009); mẩu: dịch cao phân tử, khác loại dịch"}
+{"atom_id": "A-2760_2023-p036-042", "record_id": "F-dengue_hfmd-022", "decision": "no", "note": "bản ghi: tăng tốc tinh thể 5–10 khi sinh hiệu xấu đi (WHO 2012); mẩu: dịch cao phân tử, khác loại dịch"}
+{"atom_id": "A-2760_2023-p036-042", "record_id": "F-dengue_hfmd-015", "decision": "no", "note": "bản ghi: tốc độ tinh thể đầu nhóm cảnh báo (CDC 10); mẩu: tốc độ cao phân tử khi tổng dịch ≥ 60 ml/kg"}
+{"atom_id": "A-2760_2023-p036-042", "record_id": "F-dengue_hfmd-014", "decision": "no", "note": "bản ghi: tốc độ tinh thể đầu nhóm B (WPRO 5–7); mẩu: tốc độ cao phân tử khi tổng dịch ≥ 60 ml/kg"}
+{"atom_id": "A-2760_2023-p036-042", "record_id": "F-dengue_hfmd-013", "decision": "no", "note": "bản ghi: tốc độ tinh thể đầu nhóm B (WHO 2012 5–7); mẩu: tốc độ cao phân tử khi tổng dịch ≥ 60 ml/kg"}
+{"atom_id": "A-2760_2023-p036-042", "record_id": "F-dengue_hfmd-012", "decision": "no", "note": "bản ghi: tốc độ tinh thể đầu nhóm B (WHO 2009 5–7); mẩu: tốc độ cao phân tử khi tổng dịch ≥ 60 ml/kg"}
+{"atom_id": "A-2760_2023-p036-042", "record_id": "F-dengue_hfmd-037", "decision": "partial", "note": "cùng tốc độ dịch keo 10–20 ml/kg/giờ; WHO: sốc dai dẳng, Hct còn cao; MoH: cảnh báo xấu đi, tổng dịch ≥ 60 ml/kg"}
+{"atom_id": "A-2760_2023-p036-043", "record_id": "F-dengue_hfmd-094", "decision": "no", "note": "bản ghi: tổng thời gian truyền dịch tối đa ≤ 48 giờ; mẩu: thời gian truyền cao phân tử 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-043", "record_id": "F-dengue_hfmd-048", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (SEARO 10–15 phút); mẩu: thời gian truyền cao phân tử 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-043", "record_id": "F-dengue_hfmd-047", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (CDC 15–30 phút); mẩu: thời gian truyền cao phân tử 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-043", "record_id": "F-dengue_hfmd-046", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2012 15–30 phút); mẩu: thời gian truyền cao phân tử 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-043", "record_id": "F-dengue_hfmd-045", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng trẻ em (WHO 2009 15 phút); mẩu: thời gian truyền cao phân tử 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-043", "record_id": "F-dengue_hfmd-027", "decision": "no", "note": "bản ghi: bolus đầu sốc còn bù trẻ em (CDC 15–30 phút); mẩu: thời gian truyền cao phân tử 10–20 ml/kg/giờ (1 giờ)"}
+{"atom_id": "A-2760_2023-p036-043", "record_id": "F-dengue_hfmd-049", "decision": "no", "note": "bản ghi: bolus đầu sốc nặng người lớn (WHO 2009 15 phút); mẩu: thời gian truyền cao phân tử 10–20 ml/kg/giờ (1 giờ)"}
