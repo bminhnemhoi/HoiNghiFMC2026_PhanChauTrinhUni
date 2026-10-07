@@ -43,7 +43,7 @@ def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
     """Code-level evidence check of foreign values: hash must not be an anti-bot page; the recorded numbers / drug
     names should occur in the cached source text (a warning, not a rejection: a value may be derived, e.g. mg/kg
     times the weight in context)."""
-    from vnsoc.match.sources import fold, folded_text
+    from vnsoc.match.sources import PAGE_MARK_RE, fold, folded_text, source_kind
 
     warns = []
     for f in atom.get("foreign") or []:
@@ -58,6 +58,14 @@ def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
         if t is None:
             warns.append(f"{f['source']}: không có bản đệm với sha {sha[:12]}")
             continue
+        kind = source_kind(sha, root)
+        if kind == "scanned":
+            warns.append(f"{f['source']}: PDF quét không có lớp chữ — chạy `sources ocr {sha[:12]}` rồi kiểm lại")
+            continue
+        if kind == "blocked":
+            warns.append(f"{f['source']}: bản đệm là trang chống bot/trung gian, không phải tài liệu")
+            continue
+        t = PAGE_MARK_RE.sub(" ", t)                           # page numbers added by the reader are not evidence
         for it in f["values"]:
             toks = []
             if it.get("lo") is not None:

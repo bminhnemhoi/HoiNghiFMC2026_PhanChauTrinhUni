@@ -80,6 +80,9 @@ def check_record(rec: dict, blocks: set[str], root=None) -> list[str]:
     late = first_version_after(rec)
     if late:
         probs.append(late)
+    label = drug_label_source(rec)
+    if label:
+        probs.append(label)
     long = long_text_fields(rec)
     if long:
         probs.append(f"trường chữ > {MAX_TEXT} ký tự (có thể là đoạn văn nguồn): {long}")

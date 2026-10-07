@@ -90,11 +90,164 @@ def html_to_text(raw: str) -> str:
     return re.sub(r"[ \t\r\f\v]+", " ", re.sub(r"\n\s*\n+", "\n", text)).strip()
 
 
-def pdf_to_text(data: bytes) -> str:
+MIN_PAGE_CHARS = 20          # a PDF page with less text than this has no usable text layer (scanned)
+PAGE_MARK_RE = re.compile(r"\[\[page \d+\]\]")
+BLOCK_RE = re.compile(r"just a moment|checking your browser|enable javascript and cookies|captcha|access denied|"
+                      r"are you a robot|verify you are (a )?human|request unsuccessful|pardon our interruption|"
+                      r"attention required", re.I)
+
+
+def ocr_dir(sha256: str, root=None) -> Path:
+    """OCR sidecar of a scanned cached PDF (Tesseract; `sources ocr`): data/cache/sources_ocr/<sha[:20]>/pNNN.txt."""
+    return paths(root).root / "data" / "cache" / "sources_ocr" / sha256[:20]
+
+
+def pdf_to_text(data: bytes, sha256: str | None = None, root=None) -> str:
+    """Text of every page after a PAGE_MARK; a page without a text layer takes its OCR sidecar text when one exists."""
     import pymupdf as fitz
 
+    out = []
     with fitz.open(stream=data, filetype="pdf") as doc:
-        return "".join(PAGE_MARK.format(i) + p.get_text("text") for i, p in enumerate(doc, 1))
+        for i, p in enumerate(doc, 1):
+            t = p.get_text("text")
+            if len(t.strip()) < MIN_PAGE_CHARS and sha256:
+                f = ocr_dir(sha256, root) / f"p{i:03d}.txt"
+                if f.exists():
+                    t = f.read_text(encoding="utf-8")
+            out.append(PAGE_MARK.format(i) + t)
+    return "".join(out)
+
+
+def slide_images(z, n: str) -> list[str]:
+    """Media paths of the pictures embedded in slide part `n` of a pptx zip (via the slide's .rels file)."""
+    rels = n.replace("ppt/slides/", "ppt/slides/_rels/") + ".rels"
+    if rels not in z.namelist():
+        return []
+    xml = z.read(n).decode("utf-8", errors="replace")
+    ids = set(re.findall(r'r:embed="([^"]+)"', xml))
+    out = []
+    for rid, target in re.findall(r'Id="([^"]+)"[^>]*Target="([^"]+)"', z.read(rels).decode("utf-8", errors="replace")):
+        if rid in ids and re.search(r"\.(png|jpe?g|gif|bmp|tiff?)$", target, re.I):
+            out.append("ppt/" + target.replace("../", ""))
+    return [m for m in out if m in z.namelist()]
+
+
+def ooxml_text(data: bytes, sha256: str | None = None, root=None) -> str | None:
+    """Text of a pptx (one PAGE_MARK per slide, in slide order; plus the OCR sidecar sNNN.txt of the slide's pictures
+    when `sources ocr` made one), docx or xlsx file; None if not an OOXML zip."""
+    import io
+    import zipfile
+
+    try:
+        z = zipfile.ZipFile(io.BytesIO(data))
+    except zipfile.BadZipFile:
+        return None
+    names = z.namelist()
+
+    def runs(xml: str, tag: str, para: str) -> str:
+        return "\n".join(" ".join(html.unescape(t) for t in re.findall(rf"<{tag}[^>]*>(.*?)</{tag}>", p, re.S))
+                         for p in re.split(rf"</{para}>", xml))
+
+    slides = sorted((n for n in names if re.fullmatch(r"ppt/slides/slide\d+\.xml", n)),
+                    key=lambda n: int(re.search(r"(\d+)\.xml$", n).group(1)))
+    if slides:
+        out = []
+        for n in slides:
+            k = int(re.search(r"(\d+)\.xml$", n).group(1))
+            side = ocr_dir(sha256, root) / f"s{k:03d}.txt" if sha256 else None
+            extra = side.read_text(encoding="utf-8") if side is not None and side.exists() else ""
+            out.append(PAGE_MARK.format(k) + runs(z.read(n).decode("utf-8", errors="replace"), "a:t", "a:p")
+                       + ("\n" + extra if extra else ""))
+        return "".join(out)
+    if "word/document.xml" in names:
+        return runs(z.read("word/document.xml").decode("utf-8", errors="replace"), "w:t", "w:p")
+    if "xl/sharedStrings.xml" in names:
+        vals = [html.unescape(t) for t in re.findall(r"<t[^>]*>(.*?)</t>",
+                                                       z.read("xl/sharedStrings.xml").decode("utf-8", errors="replace"), re.S)]
+        for n in names:
+            if re.fullmatch(r"xl/worksheets/sheet\d+\.xml", n):
+                vals += re.findall(r"<v>(.*?)</v>", z.read(n).decode("utf-8", errors="replace"))
+        return "\n".join(vals)
+    return None
+
+
+def source_kind(sha256: str, root=None) -> str | None:
+    """'pdf' | 'scanned' (a PDF whose pages mostly lack a text layer and have no OCR sidecar) | 'ooxml' | 'blocked'
+    (an anti-bot/interstitial page, by content) | 'html'; None if not cached."""
+    _, idx = _index(root)
+    meta = next((m for m in idx.values() if m["sha256"] == sha256 and (cache_dir(root) / m["file"]).exists()), None)
+    if meta is None:
+        return None
+    data = (cache_dir(root) / meta["file"]).read_bytes()
+    if data[:2] == b"PK":
+        return "ooxml"
+    t = _cached_text(sha256, str(root) if root is not None else None) or ""
+    if data[:5] == b"%PDF-":
+        pages = PAGE_MARK_RE.split(t)[1:]
+        with_text = sum(1 for x in pages if len(x.strip()) >= MIN_PAGE_CHARS)
+        return "scanned" if pages and with_text / len(pages) < 0.5 else "pdf"
+    return "blocked" if len(t) < 4000 and BLOCK_RE.search(t) else "html"
+
+
+def ocr_source(sha256: str, root=None, dpi: int = 300, lang: str = "eng") -> int:
+    """OCR (Tesseract) every page of a cached PDF that lacks a text layer into its sidecar; returns pages written."""
+    import subprocess
+    import tempfile
+
+    import pymupdf as fitz
+
+    from vnsoc.extract.ocr import tessdata_dir, tesseract_bin
+
+    exe = tesseract_bin()
+    if not exe:
+        raise SystemExit("Chưa cài Tesseract")
+    _, idx = _index(root)
+    meta = next(m for m in idx.values() if m["sha256"] == sha256)
+    data = (cache_dir(root) / meta["file"]).read_bytes()
+    td = tessdata_dir(root)
+    base = [exe] + (["--tessdata-dir", str(td)] if td else [])
+    d = ocr_dir(sha256, root)
+    d.mkdir(parents=True, exist_ok=True)
+    n = 0
+    if data[:2] == b"PK":                                   # pptx: OCR the pictures of each slide (tables as images)
+        import io
+        import zipfile
+
+        z = zipfile.ZipFile(io.BytesIO(data))
+        slides = [x for x in z.namelist() if re.fullmatch(r"ppt/slides/slide\d+\.xml", x)]
+        with tempfile.TemporaryDirectory() as tmp:
+            for sl in slides:
+                k = int(re.search(r"(\d+)\.xml$", sl).group(1))
+                target = d / f"s{k:03d}.txt"
+                if target.exists():
+                    continue
+                texts = []
+                for j, media in enumerate(slide_images(z, sl)):
+                    img = Path(tmp) / f"s{k}_{j}{Path(media).suffix}"
+                    img.write_bytes(z.read(media))
+                    r = subprocess.run(base + [str(img), "stdout", "-l", lang, "--psm", "3"], capture_output=True)
+                    texts.append(r.stdout.decode("utf-8", errors="replace"))
+                target.write_text("\n".join(texts), encoding="utf-8")
+                n += 1
+        (d / "meta.json").write_text(json.dumps({"sha256": sha256, "file": meta["file"], "lang": lang, "kind": "pptx",
+                                                 "date": dt.date.today().isoformat()}, ensure_ascii=False), encoding="utf-8")
+        _cached_text.cache_clear()
+        folded_text.cache_clear()
+        return n
+    with fitz.open(stream=data, filetype="pdf") as doc, tempfile.TemporaryDirectory() as tmp:
+        for i, page in enumerate(doc, 1):
+            if len(page.get_text("text").strip()) >= MIN_PAGE_CHARS or (d / f"p{i:03d}.txt").exists():
+                continue
+            img = Path(tmp) / f"p{i}.png"
+            page.get_pixmap(dpi=dpi).save(img)
+            r = subprocess.run(base + [str(img), "stdout", "-l", lang, "--psm", "3"], capture_output=True)
+            (d / f"p{i:03d}.txt").write_text(r.stdout.decode("utf-8", errors="replace"), encoding="utf-8")
+            n += 1
+    (d / "meta.json").write_text(json.dumps({"sha256": sha256, "file": meta["file"], "lang": lang, "dpi": dpi,
+                                             "date": dt.date.today().isoformat()}, ensure_ascii=False), encoding="utf-8")
+    _cached_text.cache_clear()
+    folded_text.cache_clear()
+    return n
 
 
 def _index(root=None) -> tuple[Path, dict]:
@@ -102,9 +255,13 @@ def _index(root=None) -> tuple[Path, dict]:
     return f, (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {})
 
 
-def _to_text(data: bytes, ctype: str) -> str:
+def _to_text(data: bytes, ctype: str, sha256: str | None = None, root=None) -> str:
     if data[:5] == b"%PDF-" or ("pdf" in ctype and b"%PDF-" in data[:1024]):
-        return pdf_to_text(data)
+        return pdf_to_text(data, sha256, root)
+    if data[:2] == b"PK":
+        t = ooxml_text(data, sha256, root)
+        if t is not None:
+            return t
     raw = data.decode("utf-8", errors="replace")
     try:
         return html_to_text(raw)
@@ -216,7 +373,7 @@ def _cached_text(sha256: str, root: str | None) -> str | None:
     _, idx = _index(root)
     for meta in idx.values():
         if meta["sha256"] == sha256 and (cache_dir(root) / meta["file"]).exists():
-            return _to_text((cache_dir(root) / meta["file"]).read_bytes(), meta.get("content_type") or "")
+            return _to_text((cache_dir(root) / meta["file"]).read_bytes(), meta.get("content_type") or "", sha256, root)
     return None
 
 
@@ -257,6 +414,8 @@ def main(argv=None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("fetch"); s.add_argument("url"); s.add_argument("--refresh", action="store_true")
     sub.add_parser("repair-index", help="restore index entries lost by concurrent writes (from the cached files' hashes)")
+    s = sub.add_parser("ocr", help="OCR the pages without a text layer of a cached PDF (sha256 or prefix >= 12 hex)")
+    s.add_argument("sha"); s.add_argument("--lang", default="eng")
     s = sub.add_parser("grep", help="search a cached source by URL or by its SHA-256 (full or a prefix of >= 12 hex)")
     s.add_argument("url"); s.add_argument("needle"); s.add_argument("--width", type=int, default=90)
     a = ap.parse_args(argv)
@@ -266,6 +425,14 @@ def main(argv=None) -> int:
                 if x.strip()]
         restored, missing = repair_index(recs)
         print(f"khôi phục {restored} mục chỉ mục; {missing} mã băm vẫn không có tệp")
+        return 0
+    if a.cmd == "ocr":
+        _, idx = _index()
+        shas = sorted({m["sha256"] for m in idx.values() if m["sha256"].startswith(a.sha)})
+        if len(shas) != 1:
+            print(f"{len(shas)} bản đệm có sha256 bắt đầu bằng {a.sha}")
+            return 1
+        print(f"OCR {ocr_source(shas[0], lang=a.lang)} trang -> {ocr_dir(shas[0])}")
         return 0
     if a.cmd == "grep" and re.fullmatch(r"[0-9a-f]{12,64}", a.url):
         _, idx = _index()

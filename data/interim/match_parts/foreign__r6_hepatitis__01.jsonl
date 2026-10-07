@@ -1,0 +1,197 @@
+{"atom_id": "A-1740_2026-p001-001", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-001", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-002", "record_id": "F-ckd-275", "decision": "match", "note": "WHO 2024: HBV DNA < 2000 + ALT bình thường = thể không hoạt động HBeAg âm; cùng tiêu chí"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-038", "decision": "no", "note": "Peg-IFN 48 tuần VGB mạn; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-127", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-126", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-006", "record_id": "F-hepatitis-098", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-038", "decision": "no", "note": "Peg-IFN 48 tuần VGB mạn; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-098", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-097", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-096", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-106", "decision": "no", "note": "SOF/VEL+RBV VGC xơ gan mất bù; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-125", "decision": "no", "note": "điều trị lại VGC sau thất bại DAA; khác bệnh, bước điều trị khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-008", "record_id": "F-hepatitis-055", "decision": "match", "note": "WHO 2024: không đáp ứng nguyên phát đánh giá sau 3 tháng NA; cùng mốc thời gian"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-127", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-126", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-038", "decision": "no", "note": "Peg-IFN 48 tuần VGB mạn; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-021", "record_id": "F-ckd-251", "decision": "match", "note": "CDC/ACIP 2018: anti-HBs ≥ 10 mIU/mL bảo vệ sau tiêm vắc xin; cùng ngưỡng"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-127", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-126", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-025", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-028", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-028", "record_id": "F-hepatitis-082", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-040", "record_id": "F-hepatitis-082", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-041", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-041", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-043", "record_id": "F-hepatitis-082", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-044", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-044", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-046", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-046", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-047", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-047", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-017", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ người > 30 tuổi có ALT bất thường kéo dài"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-016", "decision": "match", "note": "WHO 2024: HBV DNA > 2000 kèm ALT > ULN, không phân biệt HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-022", "decision": "match", "note": "EASL 2017: HBV DNA > 2000 kèm ALT > ULN (hoặc mô học), mọi HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-021", "decision": "partial", "note": "AASLD 2025 HBeAg−: ≥ 2000 kèm ALT ≥ 2×ULN; mẩu ALT > ULN, mọi HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-020", "decision": "partial", "note": "AASLD 2025 HBeAg+: ≥ 20.000 kèm ALT ≥ 2×ULN; mẩu ALT > ULN, mọi HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-019", "decision": "partial", "note": "AASLD 2018 HBeAg−: > 2000 kèm ALT ≥ 2×ULN; mẩu ALT > ULN, mọi HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-1", "decision": "partial", "note": "AASLD 2025 HBeAg+: ≥ 20.000 kèm ALT ≥ 2×ULN, ≥ 18 tuổi; mẩu ALT > ULN, ≥ 12 tuổi"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-2", "decision": "match", "note": "WHO 2024: HBV DNA > 2000, không phân biệt HBeAg"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-3", "decision": "partial", "note": "WHO 2015 (bản trước): > 20.000 chỉ người > 30 tuổi có ALT bất thường kéo dài"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-098", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-097", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-096", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-095", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-094", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-092", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-079", "record_id": "F-hepatitis-101", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-098", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-097", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-096", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-095", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-094", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p001-086", "record_id": "F-hepatitis-092", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-039", "decision": "no", "note": "Peg-IFN 12 tháng HBV/HDV; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-064", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-047", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-048", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-023", "record_id": "F-hepatitis-049", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-024", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-025", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-026", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-028", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-028", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-031", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-031", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-031", "record_id": "F-hepatitis-038", "decision": "no", "note": "Peg-IFN 48 tuần VGB mạn; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-031", "record_id": "F-hepatitis-098", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-116", "decision": "no", "note": "tuổi XN HCV RNA ở trẻ; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-064", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-062", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-083", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-051", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-052", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-047", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-048", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-049", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-032", "record_id": "F-hepatitis-050", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-033", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-033", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-033", "record_id": "F-hepatitis-038", "decision": "no", "note": "Peg-IFN 48 tuần VGB mạn; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-033", "record_id": "F-hepatitis-106", "decision": "no", "note": "SOF/VEL+RBV VGC xơ gan mất bù; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-041", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-041", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-041", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-042", "record_id": "F-hepatitis-083", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-042", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-042", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-042", "record_id": "F-hepatitis-082", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-042", "record_id": "F-hepatitis-047", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-045", "record_id": "F-pilot-tbhiv-05-2", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-045", "record_id": "F-pilot-tbhiv-05-1", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-045", "record_id": "F-hiv_pmtct-004", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-045", "record_id": "F-hiv_pmtct-005", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-045", "record_id": "F-hiv_pmtct-002", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-045", "record_id": "F-hiv_pmtct-001", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-hiv_pmtct-004", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-hiv_pmtct-012", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-hiv_pmtct-005", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-hiv_pmtct-092", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-hiv_pmtct-001", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-pilot-tbhiv-05-2", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-pilot-tbhiv-05-1", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-047", "record_id": "F-pilot-tbhiv-05-2", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-047", "record_id": "F-hiv_pmtct-004", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-047", "record_id": "F-hiv_pmtct-012", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-048", "record_id": "F-pilot-tbhiv-05-2", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-048", "record_id": "F-hiv_pmtct-004", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-048", "record_id": "F-hiv_pmtct-012", "decision": "no", "note": "phác đồ ARV/HIV; khác bệnh/quần thể khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-052", "record_id": "F-hepatitis-039", "decision": "match", "note": "AASLD 2018: Peg-IFN 12 tháng cho HBV/HDV; cùng bệnh, thuốc (≈ 48 tuần)"}
+{"atom_id": "A-1740_2026-p022-055", "record_id": "F-ckd-273", "decision": "partial", "note": "WHO 2024: TDF thai phụ HBV DNA cao (dự phòng mẹ-con); mẩu đủ tiêu chuẩn điều trị"}
+{"atom_id": "A-1740_2026-p022-056", "record_id": "F-ckd-273", "decision": "match", "note": "WHO 2024: TDF cho thai phụ HBsAg+ tải lượng cao (dự phòng lây mẹ-con); cùng thuốc, quần thể"}
+{"atom_id": "A-1740_2026-p022-059", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-059", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-038", "decision": "no", "note": "Peg-IFN 48 tuần VGB mạn; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-098", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-097", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-096", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-092", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-094", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-064", "record_id": "F-hepatitis-101", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-071", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-071", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-090", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-090", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-090", "record_id": "F-hepatitis-039", "decision": "no", "note": "Peg-IFN 12 tháng HBV/HDV; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-090", "record_id": "F-hepatitis-064", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-090", "record_id": "F-hepatitis-082", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-090", "record_id": "F-hepatitis-062", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-091", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-091", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-092", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-092", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-092", "record_id": "F-hepatitis-039", "decision": "no", "note": "Peg-IFN 12 tháng HBV/HDV; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-092", "record_id": "F-hepatitis-064", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-092", "record_id": "F-hepatitis-082", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-092", "record_id": "F-hepatitis-062", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-093", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-093", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-099", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-099", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-099", "record_id": "F-hepatitis-092", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-099", "record_id": "F-hepatitis-094", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-100", "record_id": "F-hepatitis-116", "decision": "no", "note": "tuổi XN HCV RNA ở trẻ; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-100", "record_id": "F-hepatitis-051", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-100", "record_id": "F-hepatitis-052", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-100", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-100", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-100", "record_id": "F-hepatitis-047", "decision": "no", "note": "điều trị củng cố sau chuyển đổi HBeAg; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-101", "record_id": "F-hepatitis-051", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-101", "record_id": "F-hepatitis-052", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-102", "record_id": "F-hepatitis-060", "decision": "partial", "note": "giám sát HCC mỗi 6 tháng ở nhóm nguy cơ (xơ gan...); mẩu HBV mạn chưa điều trị, 24-48 tuần"}
+{"atom_id": "A-1740_2026-p022-102", "record_id": "F-hepatitis-059", "decision": "partial", "note": "giám sát HCC mỗi 6 tháng ở nhóm nguy cơ (xơ gan...); mẩu HBV mạn chưa điều trị, 24-48 tuần"}
+{"atom_id": "A-1740_2026-p022-102", "record_id": "F-hepatitis-052", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-102", "record_id": "F-hepatitis-051", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-102", "record_id": "F-pilot-hbv-07-1", "decision": "no", "note": "HBV DNA không phát hiện trước ngừng NA; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-102", "record_id": "F-hiv_pmtct-173", "decision": "partial", "note": "giám sát HCC mỗi 6 tháng ở nhóm nguy cơ (xơ gan...); mẩu HBV mạn chưa điều trị, 24-48 tuần"}
+{"atom_id": "A-1740_2026-p022-103", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-103", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-104", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-104", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-104", "record_id": "F-hepatitis-062", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-104", "record_id": "F-hepatitis-064", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-106", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-106", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-106", "record_id": "F-hepatitis-062", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-106", "record_id": "F-hepatitis-064", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-087", "decision": "no", "note": "DAA VGC cấp 8 tuần; khác bệnh (VGC) và slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-067", "decision": "no", "note": "VGB cấp kéo dài >4 tuần cần điều trị; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-098", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-097", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-096", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-095", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-126", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-127", "decision": "no", "note": "mốc SVR sau điều trị VGC; khác bệnh/slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-107", "record_id": "F-hepatitis-092", "decision": "no", "note": "thời gian DAA VGC mạn chưa điều trị; khác bệnh, thuốc khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-112", "record_id": "F-hepatitis-083", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-112", "record_id": "F-hepatitis-082", "decision": "no", "note": "xét nghiệm anti-HBs sau vắc xin; khác slot/tình huống khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-112", "record_id": "F-hepatitis-061", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
+{"atom_id": "A-1740_2026-p022-112", "record_id": "F-hepatitis-063", "decision": "no", "note": "duy trì dự phòng HBV sau ngừng ức chế miễn dịch; khác slot khác câu hỏi với mẩu"}
