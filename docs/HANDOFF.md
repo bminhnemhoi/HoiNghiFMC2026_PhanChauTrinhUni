@@ -279,3 +279,20 @@ tb 15–16, hypertension 04 + r6 copd 01, r5 hepatitis 03, resp 03, malaria 03, 
      `results/tables/corpus_triage.csv`) và báo người dùng.
   h. Mồi cho mẩu xung đột mới; T3.4 kiểm kép AI (`review/adjudication_rubric.md`, có mục 4b/4c); mẫu QC.
   i. Trước khi người dùng nộp HG2.9: `$PY scripts/prereg_snapshot.py --pdf`.
+
+## 11. Phiên 8/10/2026 (từ 02:57)
+
+- Bỏ tạm dừng theo yêu cầu người dùng. Xét cặp r2/r5/r6: XONG toàn bộ 213 lô (mọi lô kiểm `scripts/workflows/batch_pairs_match.py`: đầu
+  ra phủ đúng cặp của lô). Thu thập có đích vòng 2 XONG: acute, ckd, hypertension, cardio, resp, copd, tb, STI (hiv), malaria;
+  hepatitis đang chạy. Mồi: decoy__01 (22/27), decoy__02 (11/27) — 5 + 16 mẩu không có mồi hợp lệ (cần dấu "không có mồi").
+- D44: cổng kiểm giá trị chặt hơn (pptx/docx, bỏ dấu số trang, PDF quét cần `sources ocr`, chống bot), thuốc được chứng minh
+  bằng khóa hoặc bí danh; nhãn thuốc acute ra kho loại trừ; F-pilot-htn-04-1 (ESC, chỉ có hình EMF) ra kho loại trừ.
+- D45 (quan trọng): (1) 3310/2019 dùng nhầm tệp có nội dung 5448/2014 → `data/interim/pdf_choice.json` trỏ bản quét chính thức,
+  OCR 18 trang, xếp lại bản cũ của 1740/2026 (changed 12 → 72); 17 quyết định cũ vô hiệu; lô xét lại
+  `logs/wf/review/superseded__d45_1740_2026__001|002.jsonl` + `superseded__d45nf_1740_2026__001.jsonl` (prompt
+  `scripts/workflows/prompts/superseded_review.md`) — CHƯA giao agent. (2) Kho gộp `foreign_values.jsonl` phải dựng lại
+  (`$PY -m vnsoc.match.foreign_store`) sau mỗi lần thêm bản ghi, TRƯỚC bước ứng viên — trước đó ~1.500 bản ghi mới chưa từng
+  được ghép. (3) Phác đồ ghi đủ thuốc hai phía (`split_regimen_options.py`, `complete_atom_regimens.py`). (4) Từ điển +13 thuốc.
+- Vòng r7: 70 lô (`logs/wf/review/foreign__r7_*`), đang xét (tb 02–04 chưa giao). Sau r7 + hepatitis: dựng lại kho gộp →
+  ứng viên → r8 (bản ghi malaria +86, hepatitis) → attach + summary → DR2.
+- HG2.9: hướng dẫn `state/gates/HG2.9_submit.md` + `scripts/prereg_finalize.py` (chờ người dùng quyết 17 mục D13–D30).
