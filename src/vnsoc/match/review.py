@@ -377,8 +377,10 @@ def main(argv=None) -> int:
                 print(f"tên lô đã có đầu ra, cần --tag mới: {clash[:5]}")
                 return 1
         else:
+            stale = {(x["atom_id"], x.get("old_doc"))                    # invalidated (D45): to be asked again
+                     for x in _jsonl(P.root / "review" / "matching" / "invalidated_superseded.jsonl")}
             done = {(x["atom_id"], x.get("old_doc")) for f in (P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")
-                    for x in _jsonl(f)} | batched_superseded(out)   # stale if against another predecessor (D36)
+                    for x in _jsonl(f)} | (batched_superseded(out) - stale)   # stale if against another predecessor (D36)
             rows = [r for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")
                     if r["status"] == args.status and r["atom_id"] in by_id and (r["atom_id"], r["old_doc"]) not in done]
             if args.sample:
