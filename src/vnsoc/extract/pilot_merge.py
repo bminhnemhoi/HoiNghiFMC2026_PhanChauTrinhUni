@@ -74,8 +74,14 @@ def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
                 toks += [f"{it['sys']:g}/{it['dia']:g}"]
             if it.get("seq"):
                 toks += [str(s) for s in it["seq"]]
+            drugs_missing = []
             if it.get("key_drugs"):
-                toks += [p for d in it["key_drugs"] for p in d.replace("+", "-").split("-") if len(p) > 3]
+                syn = drug_tables()[0]
+                for d in it["key_drugs"]:
+                    parts = [p for p in d.replace("+", "-").split("-") if len(p) > 3]
+                    aliases = [a for a in syn.get(d) or [] if len(a) > 3 and not a.startswith("~")]
+                    if not (parts and all(fold(p) in t for p in parts)) and not any(fold(a) in t for a in aliases):
+                        drugs_missing.append(d)
             def variants(x: str) -> set[str]:
                 v = {fold(x), fold(x).replace(".", ",")}
                 if x.isdigit() and len(x) >= 4:               # 20000 -> 20,000 / 20.000 / 20 000
@@ -84,7 +90,7 @@ def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
                 if "/" in x:                                    # 140/90 -> 140 / 90
                     v.add(fold(x.replace("/", " / ")))
                 return v
-            missing = [x for x in dict.fromkeys(toks) if not any(s in t for s in variants(x))]
+            missing = [x for x in dict.fromkeys(toks) if not any(s in t for s in variants(x))] + drugs_missing
             if missing:
                 warns.append(f"{f['source']}: không thấy {missing} trong nguồn đã băm")
     return warns

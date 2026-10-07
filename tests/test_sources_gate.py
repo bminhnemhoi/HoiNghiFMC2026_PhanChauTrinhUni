@@ -52,3 +52,19 @@ def test_page_marks_are_not_evidence(monkeypatch):
 def test_block_page_pattern():
     assert S.BLOCK_RE.search("Just a moment... Checking your browser")
     assert not S.BLOCK_RE.search("WHO guidelines for malaria")
+
+
+
+def test_drug_aliases_count_as_evidence(monkeypatch):
+    """A key drug is evidenced by its key or any registered alias (acetaminophen = paracetamol)."""
+    from vnsoc.extract import pilot_merge as PM
+
+    rec = {"foreign": [{"source": "s", "page_sha256": "f" * 64, "values": [{"key_drugs": ["paracetamol"]}]}]}
+    monkeypatch.setattr(S, "source_kind", lambda sha, root=None: "pdf")
+    monkeypatch.setattr(S, "folded_text", lambda sha, root=None: "give acetaminophen 15 mg/kg")
+    assert PM.source_warnings(rec, set(), None) == []
+    monkeypatch.setattr(S, "folded_text", lambda sha, root=None: "give ibuprofen")
+    assert PM.source_warnings(rec, set(), None)
+    rec2 = {"foreign": [{"source": "s", "page_sha256": "f" * 64, "values": [{"key_drugs": ["tenofovir-disoproxil"]}]}]}
+    monkeypatch.setattr(S, "folded_text", lambda sha, root=None: "tenofovir disoproxil fumarate")
+    assert PM.source_warnings(rec2, set(), None) == []

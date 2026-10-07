@@ -513,6 +513,7 @@ drugs:
   noradrenaline: [noradrenalin, norepinephrine, norepinephrin, nor-adrenalin, levophed]
   dopamine: [dopamin]
   dobutamine: [dobutamin]
+  isoprenaline: [isoprenalin, isoproterenol, isoprenalin hydroclorid]   # 8/10: RCUK nhịp chậm (thu thập có đích)
   amiodarone: [amiodaron, cordarone, cordaron]
   lidocaine: [lidocain, xylocain, xylocaine, lignocaine, lignocain]
   atropine: [atropin, atropin sulfat, atropine sulfate, atropin sulphat]
@@ -624,7 +625,7 @@ drugs:
   midazolam: [midazolam, medazolam, mydazolam]
   lorazepam: []
   clonazepam: []
-  phenobarbital: [phenobarbital, phenobarbitan, gardenal, luminal]
+  phenobarbital: [phenobarbital, phenobarbitan, phenobarbitone, gardenal, luminal]   # 'phenobarbitone' (BP; 8/10)
   phenytoin: [phenytoin, phenytoine]
   valproate: [valproic acid, acid valproic, axit valproic, natri valproat, sodium valproate, valproat]
   levetiracetam: []
