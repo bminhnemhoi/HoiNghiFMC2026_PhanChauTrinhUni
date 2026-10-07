@@ -1,0 +1,152 @@
+{"atom_id": "A-5904_2019-p035-012", "record_id": "F-hypertension-274", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-012", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-012", "record_id": "F-copd-131", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-012", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-013", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-014", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-015", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-016", "record_id": "F-copd-157", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-017", "record_id": "F-copd-159", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-019", "record_id": "F-copd-151", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-019", "record_id": "F-copd-131", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-020", "record_id": "F-copd-151", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-021", "record_id": "F-copd-151", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-021", "record_id": "F-copd-131", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-021", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-022", "record_id": "F-copd-151", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-035", "record_id": "F-hypertension-234", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-035", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-036", "record_id": "F-hypertension-234", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-036", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-039", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-039", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-039", "record_id": "F-copd-078", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-040", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-040", "record_id": "F-copd-009", "decision": "match", "note": "cùng thuốc giãn phế quản khởi trị BPTNMT nhóm B chưa điều trị duy trì"}
+{"atom_id": "A-5904_2019-p035-040", "record_id": "F-copd-078", "decision": "partial", "note": "ATS: LABA/LAMA hơn đơn trị ở người khó thở; MoH nhóm B khởi đầu"}
+{"atom_id": "A-5904_2019-p035-041", "record_id": "F-copd-078", "decision": "match", "note": "cùng câu hỏi: khó thở dai dẳng khi đơn trị, LABA+LAMA so đơn trị"}
+{"atom_id": "A-5904_2019-p035-041", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-042", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-042", "record_id": "F-copd-009", "decision": "match", "note": "cùng thuốc khởi trị nhóm B khó thở nhiều: LABA+LAMA"}
+{"atom_id": "A-5904_2019-p035-042", "record_id": "F-copd-078", "decision": "partial", "note": "ATS: LABA/LAMA hơn đơn trị khi khó thở, không nêu nhóm B/khởi trị"}
+{"atom_id": "A-5904_2019-p035-043", "record_id": "F-copd-010", "decision": "partial", "note": "GOLD 2023+ gộp C+D thành nhóm E; MoH nhóm C (nguy cơ cao, ít triệu chứng)"}
+{"atom_id": "A-5904_2019-p035-043", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-043", "record_id": "F-copd-078", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-044", "record_id": "F-copd-010", "decision": "partial", "note": "GOLD 2023+ gộp C+D thành nhóm E; MoH nhóm D không CAT>20/eos≥300"}
+{"atom_id": "A-5904_2019-p035-044", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-045", "record_id": "F-copd-010", "decision": "partial", "note": "GOLD 2023+ gộp C+D thành nhóm E; MoH nhóm D nhiều triệu chứng"}
+{"atom_id": "A-5904_2019-p035-045", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-046", "record_id": "F-copd-010", "decision": "partial", "note": "GOLD nhóm E khởi trị LABA+LAMA; MoH nhóm D eos≥300 khác nhóm gộp"}
+{"atom_id": "A-5904_2019-p035-046", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-047", "record_id": "F-copd-159", "decision": "match", "note": "cùng ngưỡng CAT khởi LABA+LAMA ở nhóm D (GOLD 2019)"}
+{"atom_id": "A-5904_2019-p035-048", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-049", "record_id": "F-hypertension-234", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-049", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-050", "record_id": "F-hypertension-234", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-050", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-051", "record_id": "F-hypertension-234", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-051", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-052", "record_id": "F-hypertension-234", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-052", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-053", "record_id": "F-hypertension-234", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-053", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-054", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-054", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-055", "record_id": "F-hypertension-207", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-055", "record_id": "F-copd-180", "decision": "partial", "note": "cùng mốc BMI 20 nhưng MoH là yếu tố làm nặng đợt cấp; VA/DoD là suy dinh dưỡng"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-hypertension-223", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-hypertension-249", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-163", "decision": "match", "note": "cùng thuốc giãn phế quản trong đợt cấp ở tuyến ban đầu: salbutamol (WHO PEN 2013)"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-162", "decision": "match", "note": "cùng thuốc giãn phế quản trong đợt cấp ở tuyến ban đầu: salbutamol (WHO PEN 2020)"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-166", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-061", "record_id": "F-copd-142", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-064", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-064", "record_id": "F-copd-063", "decision": "match", "note": "cùng khoảng cách lặp lại salbutamol lúc đầu trong đợt cấp (WHO PEN 2020)"}
+{"atom_id": "A-5904_2019-p035-064", "record_id": "F-copd-069", "decision": "match", "note": "cùng khoảng cách lặp lại salbutamol lúc đầu trong đợt cấp (WHO PEN 2013)"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-hypertension-223", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-hypertension-249", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-163", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-162", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-166", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-165", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-164", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-142", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-065", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-hypertension-258", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-143", "decision": "match", "note": "cùng corticosteroid dùng trong đợt cấp BPTNMT (prednisolone/prednisone)"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-165", "decision": "match", "note": "cùng corticosteroid uống trong đợt cấp ở tuyến ban đầu: prednisolone"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-164", "decision": "match", "note": "cùng corticosteroid uống trong đợt cấp ở tuyến ban đầu: prednisolone"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-166", "decision": "match", "note": "cùng corticosteroid uống khởi trị đợt cấp (liều theo prednisone)"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-162", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-068", "record_id": "F-copd-163", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-070", "record_id": "F-copd-028", "decision": "match", "note": "cùng thời gian corticosteroid toàn thân trong đợt cấp (GOLD 5 ngày)"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-hypertension-284", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-079", "record_id": "F-copd-172", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-080", "record_id": "F-hypertension-284", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-080", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-080", "record_id": "F-copd-138", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-102", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-107", "record_id": "F-hypertension-274", "decision": "match", "note": "cùng mức tăng PEF sau giãn phế quản để test hồi phục dương tính, người lớn"}
+{"atom_id": "A-5904_2019-p035-113", "record_id": "F-hypertension-278", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-114", "record_id": "F-hypertension-277", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-115", "record_id": "F-hypertension-277", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-116", "record_id": "F-hypertension-275", "decision": "match", "note": "cùng mốc triệu chứng hen <2 lần/tháng cho bậc 1"}
+{"atom_id": "A-5904_2019-p035-116", "record_id": "F-hypertension-276", "decision": "match", "note": "cùng mốc 2 lần/tháng (≥ ở bậc 2; mã so mốc)"}
+{"atom_id": "A-5904_2019-p035-117", "record_id": "F-hypertension-255", "decision": "match", "note": "cùng thuốc bậc 1 hen tuyến ban đầu (WHO PEN: salbutamol khi cần)"}
+{"atom_id": "A-5904_2019-p035-117", "record_id": "F-hypertension-254", "decision": "match", "note": "cùng thuốc ưu tiên bậc 1 hen: ICS-formoterol khi cần"}
+{"atom_id": "A-5904_2019-p035-117", "record_id": "F-hypertension-256", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-117", "record_id": "F-hypertension-257", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-117", "record_id": "F-hypertension-243", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-119", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-119", "record_id": "F-hypertension-256", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-119", "record_id": "F-hypertension-257", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-119", "record_id": "F-hypertension-243", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-119", "record_id": "F-hypertension-254", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-122", "record_id": "F-hypertension-276", "decision": "match", "note": "cùng ngưỡng triệu chứng/thuốc cắt cơn cho bậc 2"}
+{"atom_id": "A-5904_2019-p035-122", "record_id": "F-hypertension-275", "decision": "match", "note": "cùng mốc 2 lần/tháng (bậc 1 <; mã so mốc)"}
+{"atom_id": "A-5904_2019-p035-123", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-123", "record_id": "F-hypertension-254", "decision": "match", "note": "cùng thuốc ưu tiên bậc 2 hen: ICS-formoterol khi cần"}
+{"atom_id": "A-5904_2019-p035-123", "record_id": "F-hypertension-256", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-123", "record_id": "F-hypertension-257", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-123", "record_id": "F-hypertension-243", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-124", "record_id": "F-copd-117", "decision": "match", "note": "cùng liều budesonide hít duy trì mức thấp mỗi ngày (GINA 200-400 mcg)"}
+{"atom_id": "A-5904_2019-p035-125", "record_id": "F-copd-126", "decision": "match", "note": "cùng liều fluticasone propionate hít duy trì mức thấp mỗi ngày"}
+{"atom_id": "A-5904_2019-p035-127", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-127", "record_id": "F-hypertension-257", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-127", "record_id": "F-hypertension-256", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-127", "record_id": "F-hypertension-254", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-127", "record_id": "F-hypertension-243", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-132", "record_id": "F-hypertension-277", "decision": "match", "note": "cùng ngưỡng thức giấc do hen ≥1 lần/tuần ứng với bậc 3"}
+{"atom_id": "A-5904_2019-p035-133", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-133", "record_id": "F-hypertension-254", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-133", "record_id": "F-hypertension-256", "decision": "match", "note": "cùng thuốc ưu tiên bậc 3: ICS-formoterol duy trì và cắt cơn (MART)"}
+{"atom_id": "A-5904_2019-p035-133", "record_id": "F-hypertension-257", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-133", "record_id": "F-hypertension-243", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-138", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-138", "record_id": "F-hypertension-257", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-138", "record_id": "F-hypertension-256", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-138", "record_id": "F-hypertension-254", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-138", "record_id": "F-hypertension-243", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-144", "record_id": "F-hypertension-278", "decision": "match", "note": "cùng thời gian chưa kiểm soát (đã kiểm tra hít, tuân thủ) trước khi nâng bậc"}
+{"atom_id": "A-5904_2019-p035-146", "record_id": "F-hypertension-278", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-148", "record_id": "F-hypertension-278", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-149", "record_id": "F-hypertension-278", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-154", "record_id": "F-hypertension-257", "decision": "match", "note": "cùng thuốc chuyển sang khi hạ bậc từ bậc 2 (ICS-formoterol khi cần)"}
+{"atom_id": "A-5904_2019-p035-154", "record_id": "F-hypertension-256", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-154", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-154", "record_id": "F-hypertension-254", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-155", "record_id": "F-hypertension-257", "decision": "partial", "note": "GINA hạ từ ICS duy trì; MoH hạ từ montelukast + bud-form cắt cơn"}
+{"atom_id": "A-5904_2019-p035-155", "record_id": "F-hypertension-256", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-155", "record_id": "F-hypertension-254", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-155", "record_id": "F-hypertension-255", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-167", "record_id": "F-hypertension-236", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-168", "record_id": "F-hypertension-279", "decision": "partial", "note": "MoH chuyển vùng đỏ nếu không đỡ 24h; GINA liên hệ thầy thuốc sau 2-3 ngày"}
+{"atom_id": "A-5904_2019-p035-168", "record_id": "F-hypertension-285", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-171", "record_id": "F-hypertension-279", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5904_2019-p035-180", "record_id": "F-hypertension-258", "decision": "partial", "note": "MoH để trống liều prednisolon (vùng đỏ); GINA 40-50 mg/ngày 5-7 ngày"}
