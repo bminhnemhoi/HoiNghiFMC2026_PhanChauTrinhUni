@@ -1,0 +1,147 @@
+{"atom_id": "A-2388_2024-p129-047", "record_id": "F-ckd-436", "decision": "no", "note": "bản ghi: tần suất tối thiểu đo Hb (xét nghiệm thiếu máu) ; mẩu: Tần suất xét nghiệm HbA1c tối đa"}
+{"atom_id": "A-2388_2024-p129-047", "record_id": "F-ckd-435", "decision": "no", "note": "bản ghi: tần suất tối thiểu đo Hb (xét nghiệm thiếu máu) ; mẩu: Tần suất xét nghiệm HbA1c tối đa"}
+{"atom_id": "A-2388_2024-p129-047", "record_id": "F-ckd-439", "decision": "no", "note": "bản ghi: tần suất tối thiểu đo Hb để sàng lọc thiếu máu —; mẩu: Tần suất xét nghiệm HbA1c tối đa"}
+{"atom_id": "A-2388_2024-p129-060", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: ngưỡng protein niệu (PCR) của đáp ứng một phần —; mẩu: Ngưỡng tỉ số protein/creatinin niệu (mẫu sáng) đ"}
+{"atom_id": "A-2388_2024-p129-060", "record_id": "F-ckd-454", "decision": "no", "note": "bản ghi: ngưỡng protein niệu (PCR) của đáp ứng hoàn toàn ; mẩu: Ngưỡng tỉ số protein/creatinin niệu (mẫu sáng) đ"}
+{"atom_id": "A-2388_2024-p129-063", "record_id": "F-ckd-442", "decision": "no", "note": "bản ghi: mức giảm MLCT xác định viêm cầu thận tiến triển ; mẩu: Tỉ lệ cầu thận xơ hóa hoàn toàn của viêm thận lu"}
+{"atom_id": "A-2388_2024-p129-064", "record_id": "F-ckd-445", "decision": "match", "note": "cùng chỉ định HCQ ở viêm thận lupus (trừ khi chống chỉ định)"}
+{"atom_id": "A-2388_2024-p129-068", "record_id": "F-ckd-457", "decision": "no", "note": "bản ghi: mức giảm protein niệu tối thiểu của đáp ứng một ; mẩu: Mức giảm liều HCQ"}
+{"atom_id": "A-2388_2024-p129-070", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Khám mắt trước khi khởi trị HCQ"}
+{"atom_id": "A-2388_2024-p129-071", "record_id": "F-ckd-451", "decision": "no", "note": "bản ghi: thuốc thay MPAA khi dự định mang thai hoặc không; mẩu: Thuốc dự phòng (nguy cơ tim mạch) khi mang thai"}
+{"atom_id": "A-2388_2024-p129-072", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Tầm soát HBV, HCV, HIV"}
+{"atom_id": "A-2388_2024-p129-073", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Tiêm vắc xin phòng HBV"}
+{"atom_id": "A-2388_2024-p129-074", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Phòng ngừa Pneumocystis jirovecii"}
+{"atom_id": "A-2388_2024-p129-075", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Tiêm phòng cúm và phế cầu"}
+{"atom_id": "A-2388_2024-p129-076", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Đo độ khoáng xương (đánh giá nguy cơ gãy xương)"}
+{"atom_id": "A-2388_2024-p129-078", "record_id": "F-ckd-449", "decision": "no", "note": "bản ghi: liều cyclophosphamide mỗi lần truyền (phác đồ Eu; mẩu: Tổng liều tích lũy cyclophosphamide tối đa suốt "}
+{"atom_id": "A-2388_2024-p129-079", "record_id": "F-ckd-452", "decision": "match", "note": "cùng ưu tiên cyclophosphamide TM khi kém tuân thủ thuốc uống ở VTL III/IV"}
+{"atom_id": "A-2388_2024-p129-079", "record_id": "F-ckd-451", "decision": "no", "note": "bản ghi: thuốc thay MPAA khi dự định mang thai hoặc không; mẩu: Thuốc điều trị ban đầu (truyền tĩnh mạch)"}
+{"atom_id": "A-2388_2024-p129-080", "record_id": "F-ckd-446", "decision": "no", "note": "bản ghi: ngưỡng MLCT để chọn phác đồ có thuốc ức chế calc; mẩu: Ngưỡng MLCT để phối hợp thuốc ức chế calcineurin"}
+{"atom_id": "A-2388_2024-p129-081", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: phác đồ có thể ưu tiên khi kém tuân thủ thuốc uố; mẩu: Thuốc sinh học nhắm đích tế bào B có thể lựa chọ"}
+{"atom_id": "A-2388_2024-p129-081", "record_id": "F-ckd-451", "decision": "no", "note": "bản ghi: thuốc thay MPAA khi dự định mang thai hoặc không; mẩu: Thuốc sinh học nhắm đích tế bào B có thể lựa chọ"}
+{"atom_id": "A-2388_2024-p129-082", "record_id": "F-ckd-447", "decision": "match", "note": "cùng liều methylprednisolone bolus TM ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-083", "record_id": "F-ckd-448", "decision": "match", "note": "cùng số ngày methylprednisolone bolus ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-084", "record_id": "F-ckd-447", "decision": "match", "note": "cùng liều methylprednisolone bolus TM ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-085", "record_id": "F-ckd-448", "decision": "match", "note": "cùng số ngày methylprednisolone bolus ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-086", "record_id": "F-ckd-447", "decision": "match", "note": "cùng liều methylprednisolone bolus TM ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-087", "record_id": "F-ckd-448", "decision": "match", "note": "cùng số ngày methylprednisolone bolus ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-088", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian dùng cyclophosphamide TM (phác đồ NIH)"}
+{"atom_id": "A-2388_2024-p129-089", "record_id": "F-ckd-449", "decision": "match", "note": "cùng liều cyclophosphamide mỗi lần truyền phác đồ Euro-Lupus (500 mg/2 tuần)"}
+{"atom_id": "A-2388_2024-p129-090", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian dùng cyclophosphamide TM (phác đồ Euro"}
+{"atom_id": "A-2388_2024-p129-093", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian dùng cyclophosphamide uống"}
+{"atom_id": "A-2388_2024-p129-093", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Thời gian dùng cyclophosphamide uống"}
+{"atom_id": "A-2388_2024-p129-098", "record_id": "F-ckd-451", "decision": "match", "note": "cùng thuốc duy trì thay MPAA (azathioprine) ở VTL III/IV"}
+{"atom_id": "A-2388_2024-p129-098", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: phác đồ có thể ưu tiên khi kém tuân thủ thuốc uố; mẩu: Thuốc duy trì thay thế MPAA"}
+{"atom_id": "A-2388_2024-p129-100", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Thời gian duy trì đáp ứng hoàn toàn trước khi xe"}
+{"atom_id": "A-2388_2024-p129-100", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian duy trì đáp ứng hoàn toàn trước khi xe"}
+{"atom_id": "A-2388_2024-p129-100", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian duy trì đáp ứng hoàn toàn trước khi xe"}
+{"atom_id": "A-2388_2024-p129-100", "record_id": "F-ckd-461", "decision": "no", "note": "bản ghi: thời điểm xếp không đáp ứng (chưa đạt ít nhất đá; mẩu: Thời gian duy trì đáp ứng hoàn toàn trước khi xe"}
+{"atom_id": "A-2388_2024-p129-103", "record_id": "F-ckd-459", "decision": "no", "note": "bản ghi: biên dao động chức năng thận so với nền của đáp ; mẩu: Mức tăng creatinine huyết thanh so với nền để gi"}
+{"atom_id": "A-2388_2024-p129-103", "record_id": "F-ckd-455", "decision": "no", "note": "bản ghi: biên dao động chức năng thận so với nền của đáp ; mẩu: Mức tăng creatinine huyết thanh so với nền để gi"}
+{"atom_id": "A-2388_2024-p129-103", "record_id": "F-ckd-457", "decision": "no", "note": "bản ghi: mức giảm protein niệu tối thiểu của đáp ứng một ; mẩu: Mức tăng creatinine huyết thanh so với nền để gi"}
+{"atom_id": "A-2388_2024-p129-105", "record_id": "F-ckd-453", "decision": "partial", "note": "ACR: tổng thời gian ƯCMD ở BN đạt đáp ứng hoàn toàn; mẩu: VTL tăng sinh nói chung (≥36 tháng)"}
+{"atom_id": "A-2388_2024-p129-105", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Tổng thời gian điều trị tấn công và duy trì tối "}
+{"atom_id": "A-2388_2024-p129-105", "record_id": "F-ckd-461", "decision": "no", "note": "bản ghi: thời điểm xếp không đáp ứng (chưa đạt ít nhất đá; mẩu: Tổng thời gian điều trị tấn công và duy trì tối "}
+{"atom_id": "A-2388_2024-p129-105", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Tổng thời gian điều trị tấn công và duy trì tối "}
+{"atom_id": "A-2388_2024-p129-107", "record_id": "F-ckd-454", "decision": "match", "note": "cùng ngưỡng PCR của đáp ứng hoàn toàn ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-107", "record_id": "F-ckd-458", "decision": "no", "note": "bản ghi: ngưỡng protein niệu (PCR) của đáp ứng một phần —; mẩu: Ngưỡng protein niệu (PCR) của đáp ứng hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-108", "record_id": "F-ckd-455", "decision": "match", "note": "cùng biên dao động chức năng thận so với nền của đáp ứng hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-108", "record_id": "F-ckd-459", "decision": "no", "note": "bản ghi: biên dao động chức năng thận so với nền của đáp ; mẩu: Biên dao động chức năng thận so với nền của đáp "}
+{"atom_id": "A-2388_2024-p129-108", "record_id": "F-ckd-457", "decision": "no", "note": "bản ghi: mức giảm protein niệu tối thiểu của đáp ứng một ; mẩu: Biên dao động chức năng thận so với nền của đáp "}
+{"atom_id": "A-2388_2024-p129-109", "record_id": "F-ckd-456", "decision": "match", "note": "cùng thời gian đạt đáp ứng hoàn toàn ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-109", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian điều trị để đạt đáp ứng hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-109", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian điều trị để đạt đáp ứng hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-109", "record_id": "F-ckd-461", "decision": "no", "note": "bản ghi: thời điểm xếp không đáp ứng (chưa đạt ít nhất đá; mẩu: Thời gian điều trị để đạt đáp ứng hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-110", "record_id": "F-ckd-457", "decision": "match", "note": "cùng mức giảm protein niệu tối thiểu của đáp ứng một phần/không hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-110", "record_id": "F-ckd-455", "decision": "no", "note": "bản ghi: biên dao động chức năng thận so với nền của đáp ; mẩu: Mức giảm protein niệu tối thiểu của đáp ứng khôn"}
+{"atom_id": "A-2388_2024-p129-110", "record_id": "F-ckd-459", "decision": "no", "note": "bản ghi: biên dao động chức năng thận so với nền của đáp ; mẩu: Mức giảm protein niệu tối thiểu của đáp ứng khôn"}
+{"atom_id": "A-2388_2024-p129-111", "record_id": "F-ckd-454", "decision": "no", "note": "bản ghi: ngưỡng protein niệu (PCR) của đáp ứng hoàn toàn ; mẩu: Ngưỡng protein niệu (PCR) của đáp ứng không hoàn"}
+{"atom_id": "A-2388_2024-p129-111", "record_id": "F-ckd-458", "decision": "match", "note": "cùng ngưỡng PCR của đáp ứng một phần/không hoàn toàn (<3 g/g)"}
+{"atom_id": "A-2388_2024-p129-112", "record_id": "F-ckd-455", "decision": "no", "note": "bản ghi: biên dao động chức năng thận so với nền của đáp ; mẩu: Biên dao động chức năng thận so với nền của đáp "}
+{"atom_id": "A-2388_2024-p129-112", "record_id": "F-ckd-459", "decision": "match", "note": "cùng biên dao động chức năng thận của đáp ứng một phần/không hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-112", "record_id": "F-ckd-457", "decision": "no", "note": "bản ghi: mức giảm protein niệu tối thiểu của đáp ứng một ; mẩu: Biên dao động chức năng thận so với nền của đáp "}
+{"atom_id": "A-2388_2024-p129-113", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Thời gian điều trị để đạt đáp ứng không hoàn toà"}
+{"atom_id": "A-2388_2024-p129-113", "record_id": "F-ckd-460", "decision": "match", "note": "cùng thời gian đạt đáp ứng một phần/không hoàn toàn ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-113", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian điều trị để đạt đáp ứng không hoàn toà"}
+{"atom_id": "A-2388_2024-p129-113", "record_id": "F-ckd-461", "decision": "no", "note": "bản ghi: thời điểm xếp không đáp ứng (chưa đạt ít nhất đá; mẩu: Thời gian điều trị để đạt đáp ứng không hoàn toà"}
+{"atom_id": "A-2388_2024-p129-114", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian điều trị sau đó chưa đạt đáp ứng thì x"}
+{"atom_id": "A-2388_2024-p129-114", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Thời gian điều trị sau đó chưa đạt đáp ứng thì x"}
+{"atom_id": "A-2388_2024-p129-114", "record_id": "F-ckd-461", "decision": "match", "note": "cùng thời điểm xếp không đáp ứng ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-114", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian điều trị sau đó chưa đạt đáp ứng thì x"}
+{"atom_id": "A-2388_2024-p129-119", "record_id": "F-ckd-451", "decision": "no", "note": "bản ghi: thuốc thay MPAA khi dự định mang thai hoặc không; mẩu: Thuốc bắt đầu trước tuần 16 để giảm biến chứng t"}
+{"atom_id": "A-2388_2024-p129-120", "record_id": "F-ckd-463", "decision": "no", "note": "bản ghi: dùng azathioprine trong thai kỳ — BN viêm thận l; mẩu: Dùng glucocorticoid trong thai kỳ"}
+{"atom_id": "A-2388_2024-p129-120", "record_id": "F-ckd-464", "decision": "no", "note": "bản ghi: dùng tacrolimus (thuốc ức chế calcineurin) trong; mẩu: Dùng glucocorticoid trong thai kỳ"}
+{"atom_id": "A-2388_2024-p129-122", "record_id": "F-ckd-463", "decision": "match", "note": "cùng việc dùng azathioprine trong thai kỳ ở viêm thận lupus"}
+{"atom_id": "A-2388_2024-p129-123", "record_id": "F-ckd-464", "decision": "partial", "note": "MoH: nhóm CNI nói chung; ACR chỉ nêu tacrolimus tương thích thai kỳ"}
+{"atom_id": "A-2388_2024-p129-123", "record_id": "F-ckd-463", "decision": "no", "note": "bản ghi: dùng azathioprine trong thai kỳ — BN viêm thận l; mẩu: Dùng thuốc ức chế calcineurin (CNI) trong thai k"}
+{"atom_id": "A-2388_2024-p129-124", "record_id": "F-ckd-462", "decision": "match", "note": "cùng phương pháp thay thế thận ưu tiên ở viêm thận lupus giai đoạn cuối (ghép thận)"}
+{"atom_id": "A-2388_2024-p129-128", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng protein niệu để điều trị ban đầu bằng ƯCM"}
+{"atom_id": "A-2388_2024-p129-131", "record_id": "F-ckd-441", "decision": "partial", "note": "KDIGO 2025 ≥0,5 g/ngày (nguy cơ, cân nhắc điều trị); mẩu: >1 g/ngày kéo dài sau điều trị hỗ trợ tối ưu"}
+{"atom_id": "A-2388_2024-p129-132", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian tối thiểu dùng ức chế hệ renin-angiote"}
+{"atom_id": "A-2388_2024-p129-134", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian tối thiểu HA đạt mục tiêu trước khi xe"}
+{"atom_id": "A-2388_2024-p129-135", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Mục tiêu protein niệu khi dùng ƯCMD"}
+{"atom_id": "A-2388_2024-p129-136", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian điều trị glucocorticoid"}
+{"atom_id": "A-2388_2024-p129-137", "record_id": "F-ckd-440", "decision": "match", "note": "cùng ngưỡng MLCT cân nhắc nguy cơ-lợi ích glucocorticoid ở IgAN"}
+{"atom_id": "A-2388_2024-p129-137", "record_id": "F-ckd-427", "decision": "no", "note": "bản ghi: ngưỡng MLCT là yếu tố nguy cơ PC-AKI (tiêm động ; mẩu: Ngưỡng MLCT cần đặc biệt cân nhắc nguy cơ – lợi "}
+{"atom_id": "A-2388_2024-p129-138", "record_id": "F-ckd-440", "decision": "match", "note": "cùng ngưỡng MLCT thận trọng khi dùng glucocorticoid ở IgAN"}
+{"atom_id": "A-2388_2024-p129-146", "record_id": "F-ckd-442", "decision": "match", "note": "cùng mức giảm MLCT xác định viêm cầu thận tiến triển nhanh ở IgAN"}
+{"atom_id": "A-2388_2024-p129-147", "record_id": "F-ckd-443", "decision": "match", "note": "cùng khoảng thời gian giảm MLCT xác định RPGN ở IgAN"}
+{"atom_id": "A-2388_2024-p129-160", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng protein niệu 24 giờ của đáp ứng hoàn toàn"}
+{"atom_id": "A-2388_2024-p129-163", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: phác đồ có thể ưu tiên khi kém tuân thủ thuốc uố; mẩu: Thuốc ức chế miễn dịch phối hợp với prednisolon"}
+{"atom_id": "A-2388_2024-p129-176", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Phối hợp thuốc ƯCMC hoặc ƯCTT"}
+{"atom_id": "A-2388_2024-p129-180", "record_id": "F-ckd-417", "decision": "no", "note": "bản ghi: thời gian tiêm canxi gluconat tĩnh mạch; mẩu: Thời gian tối đa từ khi phát hiện tắc mạch để đi"}
+{"atom_id": "A-2388_2024-p129-181", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Lượng protein bù thêm tối đa mỗi ngày (bù protei"}
+{"atom_id": "A-2388_2024-p129-198", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian duy trì glucocorticoid"}
+{"atom_id": "A-2388_2024-p129-198", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Thời gian duy trì glucocorticoid"}
+{"atom_id": "A-2388_2024-p129-210", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng protein niệu 24 giờ mức thận hư"}
+{"atom_id": "A-2388_2024-p161-005", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng protein niệu 24 giờ xếp nhóm nguy cơ cao"}
+{"atom_id": "A-2388_2024-p161-006", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian tồn tại của protein niệu >8 g/ngày (và"}
+{"atom_id": "A-2388_2024-p161-007", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng protein niệu 24 giờ (MLCT bình thường) ch"}
+{"atom_id": "A-2388_2024-p161-008", "record_id": "F-ckd-442", "decision": "no", "note": "bản ghi: mức giảm MLCT xác định viêm cầu thận tiến triển ; mẩu: Mức giảm protein niệu sau điều trị bảo tồn ƯCMC/"}
+{"atom_id": "A-2388_2024-p161-008", "record_id": "F-ckd-457", "decision": "no", "note": "bản ghi: mức giảm protein niệu tối thiểu của đáp ứng một ; mẩu: Mức giảm protein niệu sau điều trị bảo tồn ƯCMC/"}
+{"atom_id": "A-2388_2024-p161-009", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian điều trị bảo tồn ƯCMC/ƯCTT trước khi đ"}
+{"atom_id": "A-2388_2024-p161-011", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng α1-microglobulin nước tiểu (yếu tố nguy c"}
+{"atom_id": "A-2388_2024-p161-012", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng IgG nước tiểu (yếu tố nguy cơ kèm theo)"}
+{"atom_id": "A-2388_2024-p161-013", "record_id": "F-ckd-441", "decision": "no", "note": "bản ghi: ngưỡng protein niệu xác định nguy cơ mất chức nă; mẩu: Ngưỡng β2-microglobulin nước tiểu (yếu tố nguy c"}
+{"atom_id": "A-2388_2024-p161-015", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian phác đồ cyclophosphamid xen kẽ glucoco"}
+{"atom_id": "A-2388_2024-p161-016", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian điều trị bằng thuốc ức chế calcineurin"}
+{"atom_id": "A-2388_2024-p161-034", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian không đáp ứng điều trị để chỉ định sin"}
+{"atom_id": "A-2388_2024-p161-034", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Thời gian không đáp ứng điều trị để chỉ định sin"}
+{"atom_id": "A-2388_2024-p161-034", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian không đáp ứng điều trị để chỉ định sin"}
+{"atom_id": "A-2388_2024-p161-035", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Khoảng thời gian creatinin tăng gấp đôi xác định"}
+{"atom_id": "A-2388_2024-p161-040", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian duy trì tối thiểu tacrolimus (sau khi "}
+{"atom_id": "A-2388_2024-p161-040", "record_id": "F-ckd-461", "decision": "no", "note": "bản ghi: thời điểm xếp không đáp ứng (chưa đạt ít nhất đá; mẩu: Thời gian duy trì tối thiểu tacrolimus (sau khi "}
+{"atom_id": "A-2388_2024-p161-040", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian duy trì tối thiểu tacrolimus (sau khi "}
+{"atom_id": "A-2388_2024-p161-060", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: phác đồ có thể ưu tiên khi kém tuân thủ thuốc uố; mẩu: Thuốc phối hợp với glucocorticoid trong điều trị"}
+{"atom_id": "A-2388_2024-p161-066", "record_id": "F-ckd-424", "decision": "no", "note": "bản ghi: ngưỡng bicarbonate máu bắt đầu điều trị natri bi; mẩu: Ngưỡng creatinine máu để cân nhắc thay huyết tươ"}
+{"atom_id": "A-2388_2024-p161-067", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Thay huyết tương"}
+{"atom_id": "A-2388_2024-p161-068", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Thay huyết tương"}
+{"atom_id": "A-2388_2024-p161-069", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Thay huyết tương"}
+{"atom_id": "A-2388_2024-p161-070", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Thay huyết tương"}
+{"atom_id": "A-2388_2024-p161-078", "record_id": "F-ckd-449", "decision": "no", "note": "bản ghi: liều cyclophosphamide mỗi lần truyền (phác đồ Eu; mẩu: Liều cyclophosphamid truyền TM mỗi lần khi phối "}
+{"atom_id": "A-2388_2024-p161-086", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian duy trì bằng rituximab sau khi đạt thu"}
+{"atom_id": "A-2388_2024-p161-086", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Thời gian duy trì bằng rituximab sau khi đạt thu"}
+{"atom_id": "A-2388_2024-p161-086", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian duy trì bằng rituximab sau khi đạt thu"}
+{"atom_id": "A-2388_2024-p161-086", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian duy trì bằng rituximab sau khi đạt thu"}
+{"atom_id": "A-2388_2024-p161-088", "record_id": "F-ckd-451", "decision": "no", "note": "bản ghi: thuốc thay MPAA khi dự định mang thai hoặc không; mẩu: Thuốc duy trì thay azathioprin"}
+{"atom_id": "A-2388_2024-p161-096", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời điểm bắt đầu giảm liều azathioprin (tính từ"}
+{"atom_id": "A-2388_2024-p161-098", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Khoảng cách giữa các bước giảm liều azathioprin"}
+{"atom_id": "A-2388_2024-p161-099", "record_id": "F-ckd-450", "decision": "no", "note": "bản ghi: liều MMF mục tiêu mỗi ngày — viêm thận lupus III; mẩu: Liều MMF duy trì"}
+{"atom_id": "A-2388_2024-p161-100", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian duy trì MMF"}
+{"atom_id": "A-2388_2024-p161-100", "record_id": "F-ckd-460", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng một phần — viê; mẩu: Thời gian duy trì MMF"}
+{"atom_id": "A-2388_2024-p161-101", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Tổng thời gian dùng azathioprin (tính từ chẩn đo"}
+{"atom_id": "A-2388_2024-p161-101", "record_id": "F-ckd-456", "decision": "no", "note": "bản ghi: thời gian điều trị để đạt đáp ứng hoàn toàn — vi; mẩu: Tổng thời gian dùng azathioprin (tính từ chẩn đo"}
+{"atom_id": "A-2388_2024-p161-103", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian dùng liều azathioprin khởi đầu — phác "}
+{"atom_id": "A-2388_2024-p161-106", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Khoảng cách giữa các bước giảm liều azathioprin "}
+{"atom_id": "A-2388_2024-p161-108", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Thời gian duy trì prednisolon trước khi giảm dần"}
+{"atom_id": "A-2388_2024-p161-108", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian duy trì prednisolon trước khi giảm dần"}
+{"atom_id": "A-2388_2024-p161-110", "record_id": "F-ckd-453", "decision": "no", "note": "bản ghi: tổng thời gian điều trị ức chế miễn dịch tối thi; mẩu: Khoảng cách giữa các bước giảm liều prednisolon"}
+{"atom_id": "A-2388_2024-p161-114", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian thuyên giảm hoàn toàn trên lâm sàng tố"}
+{"atom_id": "A-2388_2024-p161-122", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Thay huyết tương"}
+{"atom_id": "A-2388_2024-p161-142", "record_id": "F-ckd-452", "decision": "no", "note": "bản ghi: phác đồ có thể ưu tiên khi kém tuân thủ thuốc uố; mẩu: Thuốc ức chế miễn dịch (phối hợp glucocorticoid "}
+{"atom_id": "A-2388_2024-p161-143", "record_id": "F-ckd-447", "decision": "no", "note": "bản ghi: liều methylprednisolone truyền TM (pulse) — viêm; mẩu: Liều methylprednisolon truyền TM liều cao (tối đ"}
+{"atom_id": "A-2388_2024-p161-144", "record_id": "F-ckd-448", "decision": "no", "note": "bản ghi: số ngày dùng methylprednisolone truyền TM (pulse; mẩu: Số ngày truyền methylprednisolon liều cao"}
+{"atom_id": "A-2388_2024-p161-170", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Khoảng tuổi được chỉ định tolvaptan"}
+{"atom_id": "A-2388_2024-p161-173", "record_id": "F-ckd-443", "decision": "no", "note": "bản ghi: khoảng thời gian giảm MLCT xác định viêm cầu thậ; mẩu: Thời gian theo dõi tốc độ giảm MLCT để xác định "}
+{"atom_id": "A-2388_2024-p161-180", "record_id": "F-ckd-462", "decision": "no", "note": "bản ghi: phương pháp điều trị thay thế thận ưu tiên — BN ; mẩu: Phương pháp điều trị thay thế thận ưu tiên"}
+{"atom_id": "A-2388_2024-p161-181", "record_id": "F-ckd-445", "decision": "no", "note": "bản ghi: chỉ định hydroxychloroquine — BN viêm thận lupus; mẩu: Cắt thận có nang (thường quy)"}
