@@ -2,5 +2,9 @@
  "5904/2019": {
   "file": "5904_2019__9e6bbe13.pdf",
   "reason": "bản chính thức thứ hai có lớp chữ, do agent thí điểm chọn (P-htn-04); cần người xác nhận nguồn ở HG1.2/HG2.3"
+ },
+ "3310/2019": {
+  "file": "3310_2019__c43006cb.pdf",
+  "reason": "8/10/2026 (D45): bản chính thức là bản quét 18 trang (sha256 c43006cb…, Công văn 4238/SYT-NVY, medinet, như manifest ghi); tệp mặc định 3310_2019.pdf (8 trang, sha e2b720f8…) mang tiêu đề 3310 nhưng nội dung là văn bản 5448/2014 (ghi nhận ở thí điểm P-hbv-04 và agent đề xuất mồi 8/10) — không dùng"
  }
 }
