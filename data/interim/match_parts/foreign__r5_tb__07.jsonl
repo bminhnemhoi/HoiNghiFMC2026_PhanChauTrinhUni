@@ -1,0 +1,185 @@
+{"atom_id": "A-162_2024-p109-226", "record_id": "F-tb-252", "decision": "partial", "note": "ngưỡng ULN ngừng thuốc kèm triệu chứng; mẩu LTBI >3 lần, bản ghi bệnh gan mạn đang điều trị lao ≥5 lần"}
+{"atom_id": "A-162_2024-p109-227", "record_id": "F-tb-252", "decision": "partial", "note": "cùng mốc 5 lần ULN ngừng thuốc; mẩu điều trị LTBI, bản ghi bệnh gan mạn đang điều trị lao"}
+{"atom_id": "A-162_2024-p109-227", "record_id": "F-tb-102", "decision": "no", "note": "khác câu hỏi: bản ghi=Tổn thương gan do thuốc lao; mẩu=Mức AST/ALT (lần giới hạn bình thường) thì ng"}
+{"atom_id": "A-162_2024-p109-232", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng H nhạy R (Hr-TB); mẩu=Thời gian tối đa để uống đủ số liều và vẫn xế"}
+{"atom_id": "A-162_2024-p109-249", "record_id": "F-tb-357", "decision": "match", "note": "cùng can thiệp cách ly hô hấp người bệnh lao có khả năng lây tại cơ sở y tế"}
+{"atom_id": "A-162_2024-p109-250", "record_id": "F-tb-357", "decision": "partial", "note": "cách ly người bệnh lao lây; mẩu riêng lao đa kháng, bản ghi chung cho mọi người lao lây"}
+{"atom_id": "A-162_2024-p109-252", "record_id": "F-tb-358", "decision": "no", "note": "khác câu hỏi: bản ghi=Vệ sinh hô hấp của người bệnh lao nghi ngờ hoặc xá; mẩu=Đặt nơi lấy đờm ở phòng nhỏ đóng kín hoặc "}
+{"atom_id": "A-162_2024-p109-253", "record_id": "F-tb-358", "decision": "match", "note": "cùng khuyến cáo khẩu trang hoặc che miệng khi ho/nói của người bệnh lao"}
+{"atom_id": "A-162_2024-p109-253", "record_id": "F-tb-260", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính; mẩu=Dùng khẩu trang (hoặc ít nhất khăn che miệng)"}
+{"atom_id": "A-162_2024-p109-253", "record_id": "F-tb-259", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính; mẩu=Dùng khẩu trang (hoặc ít nhất khăn che miệng)"}
+{"atom_id": "A-162_2024-p109-253", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Dùng khẩu trang (hoặc ít nhất khăn che miệng)"}
+{"atom_id": "A-162_2024-p109-254", "record_id": "F-tb-359", "decision": "match", "note": "cùng loại đèn cực tím hắt trần (upper-room) kiểm soát môi trường"}
+{"atom_id": "A-162_2024-p109-255", "record_id": "F-tb-360", "decision": "match", "note": "cùng loại khẩu trang N95/FFP2 cho nhân viên y tế nơi nguy cơ cao"}
+{"atom_id": "A-162_2024-p109-257", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Tiêm vaccin BCG"}
+{"atom_id": "A-162_2024-p109-259", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Tiêm vaccin BCG"}
+{"atom_id": "A-162_2024-p109-267", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Thuốc dùng tại chỗ"}
+{"atom_id": "A-162_2024-p109-267", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Thuốc dùng tại chỗ"}
+{"atom_id": "A-162_2024-p109-267", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Thuốc dùng tại chỗ"}
+{"atom_id": "A-162_2024-p109-267", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Thuốc dùng tại chỗ"}
+{"atom_id": "A-162_2024-p109-269", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Thuốc rắc tại chỗ sau khi chích, rửa sạch "}
+{"atom_id": "A-162_2024-p109-269", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Thuốc rắc tại chỗ sau khi chích, rửa sạch hạc"}
+{"atom_id": "A-162_2024-p109-269", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Thuốc rắc tại chỗ sau khi chích, rửa sạch "}
+{"atom_id": "A-162_2024-p109-269", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Thuốc rắc tại chỗ sau khi chích, rửa sạch hạc"}
+{"atom_id": "A-162_2024-p109-271", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=Đánh giá tình trạng dinh dưỡng và tư vấn ở người b; mẩu=Đánh giá tình trạng miễn dịch"}
+{"atom_id": "A-162_2024-p109-273", "record_id": "F-tb-263", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Dùng pyrazinamide trong phác đồ điều trị b"}
+{"atom_id": "A-162_2024-p109-274", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Hạn chế giao tiếp trực tiếp với người khác tr"}
+{"atom_id": "A-162_2024-p109-274", "record_id": "F-tb-358", "decision": "no", "note": "khác câu hỏi: bản ghi=Vệ sinh hô hấp của người bệnh lao nghi ngờ hoặc xá; mẩu=Hạn chế giao tiếp trực tiếp với người khác"}
+{"atom_id": "A-162_2024-p109-274", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=Đánh giá tình trạng dinh dưỡng và tư vấn ở người b; mẩu=Hạn chế giao tiếp trực tiếp với người khác"}
+{"atom_id": "A-162_2024-p109-275", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=Đánh giá tình trạng dinh dưỡng và tư vấn ở người b; mẩu=Ở phòng riêng (nếu có điều kiện)"}
+{"atom_id": "A-162_2024-p109-275", "record_id": "F-tb-358", "decision": "no", "note": "khác câu hỏi: bản ghi=Vệ sinh hô hấp của người bệnh lao nghi ngờ hoặc xá; mẩu=Ở phòng riêng (nếu có điều kiện)"}
+{"atom_id": "A-162_2024-p109-275", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Ở phòng riêng (nếu có điều kiện)"}
+{"atom_id": "A-162_2024-p109-276", "record_id": "F-tb-358", "decision": "no", "note": "khác câu hỏi: bản ghi=Vệ sinh hô hấp của người bệnh lao nghi ngờ hoặc xá; mẩu=Đến khu vực đông người (đám cưới, đám giỗ,"}
+{"atom_id": "A-162_2024-p109-277", "record_id": "F-tb-358", "decision": "partial", "note": "đeo khẩu trang người bệnh lao; mẩu bối cảnh hộ gia đình/ra khỏi nhà, bản ghi vệ sinh hô hấp chung"}
+{"atom_id": "A-162_2024-p109-277", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=Đánh giá tình trạng dinh dưỡng và tư vấn ở người b; mẩu=Đeo khẩu trang khi ra khỏi nhà, khi tiếp x"}
+{"atom_id": "A-162_2024-p109-281", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Chụp cắt lớp vi tính độ phân giải cao (HRCT) "}
+{"atom_id": "A-162_2024-p109-281", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Chụp cắt lớp vi tính độ phân giải cao (HRCT) "}
+{"atom_id": "A-162_2024-p109-281", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Chụp cắt lớp vi tính độ phân giải cao (HRC"}
+{"atom_id": "A-162_2024-p109-282", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Dùng bệnh phẩm ngâm formalin để nuôi cấy"}
+{"atom_id": "A-162_2024-p109-282", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Dùng bệnh phẩm ngâm formalin để nuôi cấy"}
+{"atom_id": "A-162_2024-p109-283", "record_id": "F-tb-367", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao phổi; mẩu=Kiểm tra lại bằng các mẫu bệnh phẩm tiếp theo"}
+{"atom_id": "A-162_2024-p109-285", "record_id": "F-tb-355", "decision": "no", "note": "khác câu hỏi: bản ghi=Đánh giá tình trạng dinh dưỡng và tư vấn ở người b; mẩu=Gửi mẫu NTM nuôi cấy dương tính tới cơ sở "}
+{"atom_id": "A-162_2024-p109-289", "record_id": "F-tb-260", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính; mẩu=Chẩn đoán phân biệt với nấm Aspergillus phổi "}
+{"atom_id": "A-162_2024-p109-289", "record_id": "F-tb-259", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính; mẩu=Chẩn đoán phân biệt với nấm Aspergillus phổi "}
+{"atom_id": "A-162_2024-p109-301", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-301", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-301", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-309", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-309", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-309", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-316", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Thuốc thứ tư cân nhắc thêm vào phác đồ"}
+{"atom_id": "A-162_2024-p109-316", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Thuốc thứ tư cân nhắc thêm vào phác đồ"}
+{"atom_id": "A-162_2024-p109-317", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng H nhạy R (Hr-TB); mẩu=Thời gian dùng amikacin (tĩnh mạch/khí dung) "}
+{"atom_id": "A-162_2024-p109-319", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-319", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-322", "record_id": "F-tb-281", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc, phác đồ có isoniazid hoặc terizid; mẩu=Liều isoniazid"}
+{"atom_id": "A-162_2024-p109-322", "record_id": "F-tb-280", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc, phác đồ có isoniazid hoặc terizid; mẩu=Liều isoniazid"}
+{"atom_id": "A-162_2024-p109-323", "record_id": "F-tb-281", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc, phác đồ có isoniazid hoặc terizid; mẩu=Liều pyridoxine"}
+{"atom_id": "A-162_2024-p109-323", "record_id": "F-tb-280", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc, phác đồ có isoniazid hoặc terizid; mẩu=Liều pyridoxine"}
+{"atom_id": "A-162_2024-p109-326", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Thuốc cân nhắc thêm vào phác đồ (đường tiêm/k"}
+{"atom_id": "A-162_2024-p109-327", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng H nhạy R (Hr-TB); mẩu=Thời gian dùng amikacin (tĩnh mạch/khí dung) "}
+{"atom_id": "A-162_2024-p109-332", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-332", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-342", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-354", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-354", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-354", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-370", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng H nhạy R (Hr-TB); mẩu=Thời gian dùng amikacin"}
+{"atom_id": "A-162_2024-p109-383", "record_id": "F-tb-248", "decision": "no", "note": "khác câu hỏi: bản ghi=Phác đồ 4 tháng 2HPMZ/2HPM; mẩu=Thời gian giai đoạn tấn công"}
+{"atom_id": "A-162_2024-p109-383", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng H nhạy R (Hr-TB); mẩu=Thời gian giai đoạn tấn công"}
+{"atom_id": "A-162_2024-p109-383", "record_id": "F-tb-264", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Thời gian giai đoạn tấn công"}
+{"atom_id": "A-162_2024-p109-386", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Thuốc uống ưu tiên sử dụng"}
+{"atom_id": "A-162_2024-p109-387", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc uống được chọn"}
+{"atom_id": "A-162_2024-p109-389", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Thuốc ưu tiên sử dụng"}
+{"atom_id": "A-162_2024-p109-390", "record_id": "F-tb-248", "decision": "no", "note": "khác câu hỏi: bản ghi=Phác đồ 4 tháng 2HPMZ/2HPM; mẩu=Thời gian giai đoạn tấn công"}
+{"atom_id": "A-162_2024-p109-392", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc đường tiêm được chọn"}
+{"atom_id": "A-162_2024-p109-394", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc uống được chọn"}
+{"atom_id": "A-162_2024-p109-396", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc uống/khí dung được chọn"}
+{"atom_id": "A-162_2024-p109-397", "record_id": "F-tb-248", "decision": "no", "note": "khác câu hỏi: bản ghi=Phác đồ 4 tháng 2HPMZ/2HPM; mẩu=Thời gian giai đoạn tấn công"}
+{"atom_id": "A-162_2024-p109-399", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc đường tiêm được chọn"}
+{"atom_id": "A-162_2024-p109-401", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc uống được chọn"}
+{"atom_id": "A-162_2024-p109-403", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc uống/khí dung được chọn"}
+{"atom_id": "A-162_2024-p109-406", "record_id": "F-tb-248", "decision": "no", "note": "khác câu hỏi: bản ghi=Phác đồ 4 tháng 2HPMZ/2HPM; mẩu=Thời gian giai đoạn tấn công"}
+{"atom_id": "A-162_2024-p109-407", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Aminoglycoside ưu tiên sử dụng"}
+{"atom_id": "A-162_2024-p109-412", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc kết hợp (chọn 2 trong 3)"}
+{"atom_id": "A-162_2024-p109-419", "record_id": "F-tb-249", "decision": "no", "note": "khác câu hỏi: bản ghi=Phác đồ 4 tháng 2HPMZ/2HPM; mẩu=Thời gian giai đoạn duy trì"}
+{"atom_id": "A-162_2024-p109-425", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc dùng trong giai đoạn duy trì"}
+{"atom_id": "A-162_2024-p109-428", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Thuốc nền của phác đồ"}
+{"atom_id": "A-162_2024-p109-444", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-444", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-444", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-452", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-452", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-452", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Phác đồ thuốc điều trị"}
+{"atom_id": "A-162_2024-p109-459", "record_id": "F-tb-347", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng H nhạy R (Hr-TB); mẩu=Thời gian dùng amikacin (cân nhắc)"}
+{"atom_id": "A-162_2024-p109-461", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Các thuốc có thể được lựa chọn"}
+{"atom_id": "A-162_2024-p109-461", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Các thuốc có thể được lựa chọn"}
+{"atom_id": "A-162_2024-p109-461", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc có thể được lựa chọn"}
+{"atom_id": "A-162_2024-p109-461", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Các thuốc có thể được lựa chọn"}
+{"atom_id": "A-162_2024-p109-464", "record_id": "F-tb-248", "decision": "no", "note": "khác câu hỏi: bản ghi=Phác đồ 4 tháng 2HPMZ/2HPM; mẩu=Thời gian sử dụng thuốc sau giai đoạn tấn côn"}
+{"atom_id": "A-162_2024-p109-464", "record_id": "F-tb-264", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Thời gian sử dụng thuốc sau giai đoạn tấn "}
+{"atom_id": "A-162_2024-p109-466", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Các thuốc được lựa chọn (tùy kết quả kháng"}
+{"atom_id": "A-162_2024-p109-466", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Các thuốc được lựa chọn (tùy kết quả kháng si"}
+{"atom_id": "A-162_2024-p109-466", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc được lựa chọn (tùy kết quả kháng si"}
+{"atom_id": "A-162_2024-p109-466", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Các thuốc được lựa chọn (tùy kết quả kháng"}
+{"atom_id": "A-162_2024-p109-468", "record_id": "F-tb-262", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao nhạy thuốc ở người bệnh gan mạn tính ổn định (; mẩu=Các thuốc được lựa chọn"}
+{"atom_id": "A-162_2024-p109-468", "record_id": "F-tb-266", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao ở người bệnh gan mạn tính CTP 8–10; mẩu=Các thuốc được lựa chọn"}
+{"atom_id": "A-162_2024-p109-468", "record_id": "F-tb-344", "decision": "no", "note": "khác câu hỏi: bản ghi=Lao kháng thuốc; mẩu=Các thuốc được lựa chọn"}
+{"atom_id": "A-162_2024-p109-468", "record_id": "F-tb-256", "decision": "no", "note": "khác câu hỏi: bản ghi=Tái điều trị sau nhiễm độc gan, men gan về dưới 2 ; mẩu=Các thuốc được lựa chọn"}
+{"atom_id": "A-162_2024-p109-473", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Nội soi phế quản lấy bệnh phẩm xét nghiệm"}
+{"atom_id": "A-162_2024-p109-473", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Nội soi phế quản lấy bệnh phẩm xét nghiệm"}
+{"atom_id": "A-162_2024-p109-473", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Nội soi phế quản lấy bệnh phẩm xét nghiệm"}
+{"atom_id": "A-162_2024-p109-475", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Ngừng kháng sinh nhóm macrolide, cotrimoxazol"}
+{"atom_id": "A-162_2024-p109-475", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Ngừng kháng sinh nhóm macrolide, cotrimoxazol"}
+{"atom_id": "A-162_2024-p145-001", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-001", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-001", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-001", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-001", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-001", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-001", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-002", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-002", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-002", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-002", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-002", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-002", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-002", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-003", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-003", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-003", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-003", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-003", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-003", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-003", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-004", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-004", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-004", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-004", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-004", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-004", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-005", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-005", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-005", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-005", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-005", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-005", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-005", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-006", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-006", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-006", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-006", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-006", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-007", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-007", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-007", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST hoặc "}
+{"atom_id": "A-162_2024-p145-007", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-007", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Làm xét nghiệm phát hiện nhiễm lao (TST ho"}
+{"atom_id": "A-162_2024-p145-008", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch não"}
+{"atom_id": "A-162_2024-p145-008", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch não"}
+{"atom_id": "A-162_2024-p145-008", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch não"}
+{"atom_id": "A-162_2024-p145-008", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch não"}
+{"atom_id": "A-162_2024-p145-009", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-009", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-009", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-009", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-009", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch "}
+{"atom_id": "A-162_2024-p145-010", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-010", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-010", "record_id": "F-tb-366", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao ngoài phổi; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-010", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Xét nghiệm ADA (adenosine deaminase) dịch màn"}
+{"atom_id": "A-162_2024-p145-034", "record_id": "F-tb-361", "decision": "no", "note": "khác câu hỏi: bản ghi=Người tiếp xúc (ở/ngủ cùng nhà) với người bệnh lao; mẩu=Khoảng thời gian tiếp xúc gần đây với bệnh"}
+{"atom_id": "A-162_2024-p145-046", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-046", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-046", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-046", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-046", "record_id": "F-tb-368", "decision": "partial", "note": "LF-LAM ở HIV; mẩu nội trú HIV tiến triển không dấu hiệu lao, bản ghi người nghi lao/bệnh nặng/HIV tiến triển"}
+{"atom_id": "A-162_2024-p145-046", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-047", "record_id": "F-tb-247", "decision": "no", "note": "khác câu hỏi: bản ghi=Phác đồ 4 tháng 2HPMZ/2HPM ở người nhiễm HIV; mẩu=Ngưỡng CD4 dưới mức này thì quản lý lâm sàng,"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-354", "decision": "no", "note": "khác câu hỏi: bản ghi=Người bệnh lao; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-368", "decision": "partial", "note": "chỉ định LF-LAM ở HIV; mẩu ngoại trú không nghi lao CD4>200 (không chỉ định), bản ghi nhóm nghi lao/tiến triển"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-370", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em nhiễm HIV nghi lao phổi; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-363", "decision": "no", "note": "khác câu hỏi: bản ghi=Xét nghiệm TB-LAMP để chẩn đoán lao; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-369", "decision": "no", "note": "khác câu hỏi: bản ghi=Trẻ em không nhiễm HIV hoặc chưa rõ tình trạng HIV; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-365", "decision": "no", "note": "khác câu hỏi: bản ghi=Người nghi lao màng não; mẩu=Xét nghiệm LF-LAM nước tiểu"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-380", "decision": "no", "note": "khác câu hỏi: bản ghi=Người lớn nghi lao hoạt động ở nước thu nhập thấp ; mẩu=Xét nghiệm LF-LAM nước tiểu"}
