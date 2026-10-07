@@ -1,0 +1,200 @@
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-110", "decision": "match", "note": "cùng ngưỡng thời gian IV tối thiểu giai đoạn tấn công, mọi thể"}
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-134", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: thời gian thường dùng 10–14 ngày; mẩu: mức tối thiểu"}
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-125", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: mọi mức độ"}
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-120", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: mọi mức độ"}
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-116", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: mọi mức độ"}
+{"atom_id": "A-6101_2019-007", "record_id": "F-malaria_whitmore-115", "decision": "match", "note": "cùng thời gian duy trì uống tối thiểu, mọi thể"}
+{"atom_id": "A-6101_2019-007", "record_id": "F-malaria_whitmore-117", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: mọi mức độ"}
+{"atom_id": "A-6101_2019-007", "record_id": "F-malaria_whitmore-121", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: mọi mức độ"}
+{"atom_id": "A-6101_2019-009", "record_id": "F-malaria_whitmore-126", "decision": "partial", "note": "bản ghi: thể không biến chứng; mẩu: mọi thể"}
+{"atom_id": "A-6101_2019-009", "record_id": "F-malaria_whitmore-102", "decision": "match", "note": "cùng thuốc IV đầu tay giai đoạn tấn công, người lớn"}
+{"atom_id": "A-6101_2019-009", "record_id": "F-malaria_whitmore-103", "decision": "partial", "note": "bản ghi: ICU/thể thần kinh (meropenem); mẩu: mọi thể"}
+{"atom_id": "A-6101_2019-009", "record_id": "F-malaria_whitmore-135", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-009", "record_id": "F-malaria_whitmore-138", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-009", "record_id": "F-malaria_whitmore-111", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-009", "record_id": "F-malaria_whitmore-127", "decision": "partial", "note": "bản ghi: ICU/thể thần kinh (meropenem); mẩu: mọi thể"}
+{"atom_id": "A-6101_2019-010", "record_id": "F-malaria_whitmore-126", "decision": "partial", "note": "bản ghi: thể không biến chứng; mẩu: mọi thể"}
+{"atom_id": "A-6101_2019-010", "record_id": "F-malaria_whitmore-102", "decision": "match", "note": "cùng nhóm kháng sinh IV giai đoạn tấn công, người lớn"}
+{"atom_id": "A-6101_2019-010", "record_id": "F-malaria_whitmore-103", "decision": "partial", "note": "bản ghi: ICU/thể thần kinh (meropenem); mẩu: mọi thể"}
+{"atom_id": "A-6101_2019-010", "record_id": "F-malaria_whitmore-127", "decision": "partial", "note": "bản ghi: ICU/thể thần kinh (meropenem); mẩu: mọi thể"}
+{"atom_id": "A-6101_2019-010", "record_id": "F-malaria_whitmore-135", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-010", "record_id": "F-malaria_whitmore-138", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-010", "record_id": "F-malaria_whitmore-111", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-011", "record_id": "F-malaria_whitmore-104", "decision": "match", "note": "cùng liều ceftazidim IV mỗi lần, người lớn"}
+{"atom_id": "A-6101_2019-011", "record_id": "F-malaria_whitmore-129", "decision": "partial", "note": "bản ghi: liều tối đa mỗi lần; mẩu: liều mỗi lần"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-130", "decision": "match", "note": "cùng khoảng cách liều ceftazidim IV giai đoạn tấn công"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-105", "decision": "match", "note": "cùng khoảng cách liều ceftazidim IV giai đoạn tấn công"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-122", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-118", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-133", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-012", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-013", "record_id": "F-malaria_whitmore-128", "decision": "match", "note": "cùng liều ceftazidim IV mỗi lần, trẻ em"}
+{"atom_id": "A-6101_2019-013", "record_id": "F-malaria_whitmore-106", "decision": "match", "note": "cùng liều ceftazidim IV mỗi lần, trẻ em"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-130", "decision": "partial", "note": "bản ghi không nêu quần thể (người lớn/trẻ em); cùng khoảng cách liều"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-105", "decision": "partial", "note": "bản ghi không nêu quần thể (người lớn/trẻ em); cùng khoảng cách liều"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-122", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-118", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-133", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-014", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-122", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-118", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-016", "record_id": "F-malaria_whitmore-133", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-017", "record_id": "F-malaria_whitmore-132", "decision": "match", "note": "cùng liều meropenem IV mỗi lần, trẻ em"}
+{"atom_id": "A-6101_2019-017", "record_id": "F-malaria_whitmore-108", "decision": "match", "note": "cùng liều meropenem IV mỗi lần, trẻ em"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-122", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-118", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-018", "record_id": "F-malaria_whitmore-133", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-122", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-118", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-020", "record_id": "F-malaria_whitmore-133", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-122", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-118", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-022", "record_id": "F-malaria_whitmore-133", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-023", "record_id": "F-malaria_whitmore-126", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-023", "record_id": "F-malaria_whitmore-102", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-023", "record_id": "F-malaria_whitmore-103", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-023", "record_id": "F-malaria_whitmore-127", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-023", "record_id": "F-malaria_whitmore-138", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-023", "record_id": "F-malaria_whitmore-111", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-023", "record_id": "F-malaria_whitmore-135", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-024", "record_id": "F-malaria_whitmore-126", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-024", "record_id": "F-malaria_whitmore-102", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-024", "record_id": "F-malaria_whitmore-103", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-024", "record_id": "F-malaria_whitmore-138", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-024", "record_id": "F-malaria_whitmore-111", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-024", "record_id": "F-malaria_whitmore-135", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-024", "record_id": "F-malaria_whitmore-127", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-025", "record_id": "F-malaria_whitmore-126", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-025", "record_id": "F-malaria_whitmore-102", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-025", "record_id": "F-malaria_whitmore-103", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-025", "record_id": "F-malaria_whitmore-138", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-025", "record_id": "F-malaria_whitmore-111", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-025", "record_id": "F-malaria_whitmore-135", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-025", "record_id": "F-malaria_whitmore-127", "decision": "no", "note": "bản ghi: thuốc đầu tay; mẩu: thuốc phối hợp thêm cho thể nặng"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-110", "decision": "partial", "note": "bản ghi: mức tối thiểu/thường dùng, mọi thể; mẩu: kéo dài tới 4–8 tuần ở bệnh nặng"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: mức tối thiểu/thường dùng, mọi thể; mẩu: kéo dài tới 4–8 tuần ở bệnh nặng"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-134", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-130", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-125", "decision": "partial", "note": "bản ghi cho một thể ổ nhiễm; mẩu: bệnh nặng nói chung"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-120", "decision": "partial", "note": "bản ghi cho một thể ổ nhiễm; mẩu: bệnh nặng nói chung"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-116", "decision": "partial", "note": "bản ghi cho một thể ổ nhiễm; mẩu: bệnh nặng nói chung"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-110", "decision": "partial", "note": "bản ghi: mức tối thiểu/thường dùng, mọi thể; mẩu: sốc NT, kéo dài tới 4–8 tuần"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: mức tối thiểu/thường dùng, mọi thể; mẩu: sốc NT, kéo dài tới 4–8 tuần"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-125", "decision": "partial", "note": "bản ghi cho một thể ổ nhiễm; mẩu: sốc nhiễm trùng"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-134", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-123", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-120", "decision": "partial", "note": "bản ghi cho một thể ổ nhiễm; mẩu: sốc nhiễm trùng"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-116", "decision": "partial", "note": "bản ghi cho một thể ổ nhiễm; mẩu: sốc nhiễm trùng"}
+{"atom_id": "A-6101_2019-029", "record_id": "F-malaria_whitmore-138", "decision": "partial", "note": "bản ghi: phụ nữ có thai (co-amoxiclav); mẩu: mọi đối tượng"}
+{"atom_id": "A-6101_2019-029", "record_id": "F-malaria_whitmore-135", "decision": "match", "note": "cùng thuốc uống đầu tay giai đoạn duy trì (TMP-SMX)"}
+{"atom_id": "A-6101_2019-029", "record_id": "F-malaria_whitmore-111", "decision": "match", "note": "cùng thuốc uống đầu tay giai đoạn duy trì (TMP-SMX)"}
+{"atom_id": "A-6101_2019-029", "record_id": "F-malaria_whitmore-103", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-029", "record_id": "F-malaria_whitmore-102", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-029", "record_id": "F-malaria_whitmore-126", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-029", "record_id": "F-malaria_whitmore-127", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-030", "record_id": "F-malaria_whitmore-136", "decision": "partial", "note": "bản ghi: trẻ em; mẩu không nêu tuổi; cùng liều TMP mg/kg mỗi 12 giờ"}
+{"atom_id": "A-6101_2019-030", "record_id": "F-malaria_whitmore-114", "decision": "partial", "note": "bản ghi: trẻ em; mẩu không nêu tuổi; cùng liều TMP mg/kg mỗi 12 giờ"}
+{"atom_id": "A-6101_2019-031", "record_id": "F-malaria_whitmore-134", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-032", "record_id": "F-malaria_whitmore-067", "decision": "no", "note": "bản ghi: doxycyclin phối hợp quinin (sốt rét); mẩu: Whitmore duy trì"}
+{"atom_id": "A-6101_2019-035", "record_id": "F-malaria_whitmore-140", "decision": "partial", "note": "bản ghi: trẻ em, liều amoxicillin tối đa; mẩu không nêu tuổi"}
+{"atom_id": "A-6101_2019-037", "record_id": "F-malaria_whitmore-138", "decision": "match", "note": "cùng thuốc uống duy trì cho phụ nữ có thai"}
+{"atom_id": "A-6101_2019-037", "record_id": "F-malaria_whitmore-111", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-037", "record_id": "F-malaria_whitmore-135", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-037", "record_id": "F-malaria_whitmore-103", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-037", "record_id": "F-malaria_whitmore-102", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-037", "record_id": "F-malaria_whitmore-126", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-037", "record_id": "F-malaria_whitmore-127", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-038", "record_id": "F-malaria_whitmore-115", "decision": "match", "note": "cùng thời gian duy trì uống, khoảng chung"}
+{"atom_id": "A-6101_2019-038", "record_id": "F-malaria_whitmore-117", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: khoảng chung 3–6 tháng"}
+{"atom_id": "A-6101_2019-038", "record_id": "F-malaria_whitmore-119", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: khoảng chung 3–6 tháng"}
+{"atom_id": "A-6101_2019-038", "record_id": "F-malaria_whitmore-121", "decision": "partial", "note": "bản ghi chỉ cho một thể ổ nhiễm; mẩu: khoảng chung 3–6 tháng"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-122", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-110", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-130", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-039", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-040", "record_id": "F-malaria_whitmore-115", "decision": "partial", "note": "bản ghi: tối thiểu 3 tháng mọi thể; mẩu: riêng một thể ổ nhiễm"}
+{"atom_id": "A-6101_2019-040", "record_id": "F-malaria_whitmore-119", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-040", "record_id": "F-malaria_whitmore-117", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-040", "record_id": "F-malaria_whitmore-121", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-041", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-041", "record_id": "F-malaria_whitmore-123", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-041", "record_id": "F-malaria_whitmore-110", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-041", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-041", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-041", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-041", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-042", "record_id": "F-malaria_whitmore-115", "decision": "partial", "note": "bản ghi: tối thiểu 3 tháng mọi thể; mẩu: riêng một thể ổ nhiễm"}
+{"atom_id": "A-6101_2019-042", "record_id": "F-malaria_whitmore-117", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-042", "record_id": "F-malaria_whitmore-119", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-042", "record_id": "F-malaria_whitmore-121", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-124", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-110", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-118", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-130", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-043", "record_id": "F-malaria_whitmore-116", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-044", "record_id": "F-malaria_whitmore-115", "decision": "partial", "note": "bản ghi: tối thiểu 3 tháng mọi thể; mẩu: riêng một thể ổ nhiễm"}
+{"atom_id": "A-6101_2019-044", "record_id": "F-malaria_whitmore-119", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-044", "record_id": "F-malaria_whitmore-117", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-044", "record_id": "F-malaria_whitmore-121", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-118", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-110", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-130", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-120", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-046", "record_id": "F-malaria_whitmore-119", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-046", "record_id": "F-malaria_whitmore-115", "decision": "partial", "note": "bản ghi: tối thiểu 3 tháng mọi thể; mẩu: riêng một thể ổ nhiễm"}
+{"atom_id": "A-6101_2019-046", "record_id": "F-malaria_whitmore-117", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-046", "record_id": "F-malaria_whitmore-121", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-047", "record_id": "F-malaria_whitmore-117", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-047", "record_id": "F-malaria_whitmore-115", "decision": "partial", "note": "bản ghi: tối thiểu 3 tháng mọi thể; mẩu: riêng một thể ổ nhiễm"}
+{"atom_id": "A-6101_2019-047", "record_id": "F-malaria_whitmore-119", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-047", "record_id": "F-malaria_whitmore-121", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-122", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-133", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-110", "decision": "partial", "note": "bản ghi: mọi thể; mẩu: riêng một thể ổ nhiễm (IV)"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-124", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-130", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-125", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-120", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-049", "record_id": "F-malaria_whitmore-115", "decision": "partial", "note": "bản ghi: tối thiểu 3 tháng mọi thể; mẩu: riêng một thể ổ nhiễm"}
+{"atom_id": "A-6101_2019-049", "record_id": "F-malaria_whitmore-121", "decision": "match", "note": "cùng thể ổ nhiễm và giai đoạn: thời gian điều trị"}
+{"atom_id": "A-6101_2019-049", "record_id": "F-malaria_whitmore-119", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
+{"atom_id": "A-6101_2019-049", "record_id": "F-malaria_whitmore-117", "decision": "no", "note": "khác slot/thể/giai đoạn so với mẩu"}
