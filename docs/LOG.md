@@ -85,3 +85,4 @@
 - 2026-10-02T12:06:55+07:00 · thêm task HG2.6c · Quyết định pháp lý: giá trị trích từ hướng dẫn ESC/ESH (thông báo bản quyền và opt-out khai thác dữ liệu/AI của ESC)
 - 2026-10-02T13:00:20+07:00 · nén ngữ cảnh (auto); đang làm: T2.6b
 - 2026-10-02T13:56:54+07:00 · TẠM DỪNG (state/PAUSE)
+- 2026-10-08T02:57:21+07:00 · CHẠY TIẾP (bỏ state/PAUSE)
