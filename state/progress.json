@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-08T10:33:33+07:00",
+ "updated": "2026-10-08T10:43:09+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -709,8 +709,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-10-08T10:43:09+07:00",
+     "event": "human_done",
+     "note": "Người dùng xác nhận đã nộp abstract FMC (8/10/2026, không kèm mã nộp)"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
