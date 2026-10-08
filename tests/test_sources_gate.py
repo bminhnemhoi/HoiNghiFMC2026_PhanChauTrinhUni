@@ -68,3 +68,11 @@ def test_drug_aliases_count_as_evidence(monkeypatch):
     rec2 = {"foreign": [{"source": "s", "page_sha256": "f" * 64, "values": [{"key_drugs": ["tenofovir-disoproxil"]}]}]}
     monkeypatch.setattr(S, "folded_text", lambda sha, root=None: "tenofovir disoproxil fumarate")
     assert PM.source_warnings(rec2, set(), None) == []
+
+
+
+def test_large_and_small_numbers_are_searched_as_printed():
+    """'1e+06' never occurs in a source: numbers are searched as '1000000' (and its grouped forms)."""
+    from vnsoc.extract import pilot_merge as PM
+
+    assert PM._num_text(1000000.0) == "1000000" and PM._num_text(0.5) == "0.5" and PM._num_text(2e-05) == "0.00002"

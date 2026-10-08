@@ -1,0 +1,198 @@
+{"atom_id": "A-1154_2024-052", "record_id": "F-hypertension-200", "decision": "partial", "note": "ISSHP: thuốc cho THA nặng; mẩu: TSG HA ≥140/90 (không nặng) trước chuyển tuyến"}
+{"atom_id": "A-1154_2024-052", "record_id": "F-hypertension-199", "decision": "match", "note": "cùng thuốc hạ áp đường uống ở TSG trước chuyển tuyến"}
+{"atom_id": "A-1154_2024-052", "record_id": "F-hypertension-249", "decision": "no", "note": "bản ghi: thuốc lợi tiểu khi phù phổi cấp — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-052", "record_id": "F-hypertension-245", "decision": "no", "note": "bản ghi: magie sulfat dự phòng sản giật — TSG có protein niệu kèm THA nặng, hoặ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-052", "record_id": "F-hypertension-280", "decision": "no", "note": "bản ghi: thuốc chống co giật thay thế magie sulfat — TSG nặng/sản giật ở tuyến ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-055", "record_id": "F-hypertension-213", "decision": "match", "note": "cùng liều tấn công magie sulfat đường tĩnh mạch"}
+{"atom_id": "A-1154_2024-055", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-055", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-056", "record_id": "F-hypertension-214", "decision": "match", "note": "cùng thời gian truyền liều tấn công TM"}
+{"atom_id": "A-1154_2024-056", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-056", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-056", "record_id": "F-hypertension-283", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều duy trì magie sulfat tiêm bắp — TSG nặng/sản; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-057", "record_id": "F-hypertension-215", "decision": "match", "note": "cùng tốc độ duy trì magie sulfat TM"}
+{"atom_id": "A-1154_2024-057", "record_id": "F-hypertension-205", "decision": "no", "note": "bản ghi: bổ sung calci dự phòng tiền sản giật: liều calci mỗi ngày — chế độ ăn ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-070", "record_id": "F-hypertension-264", "decision": "no", "note": "bản ghi: ngưỡng HA dưới đó không dùng thuốc chống co giật (magie sulfat) — TSG ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-070", "record_id": "F-hypertension-196", "decision": "partial", "note": "bản ghi gắn nhãn sau sinh (điều trị trước và sau sinh); mẩu: TSG không dấu hiệu nặng"}
+{"atom_id": "A-1154_2024-070", "record_id": "F-hypertension-288", "decision": "match", "note": "cùng ngưỡng bắt đầu thuốc hạ áp ở TSG không nặng"}
+{"atom_id": "A-1154_2024-070", "record_id": "F-hypertension-263", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp sau sinh — rối loạn THA thai kỳ (kể cả T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-070", "record_id": "F-hypertension-195", "decision": "match", "note": "cùng ngưỡng bắt đầu thuốc hạ áp ở TSG không nặng"}
+{"atom_id": "A-1154_2024-071", "record_id": "F-hypertension-264", "decision": "no", "note": "bản ghi: ngưỡng HA dưới đó không dùng thuốc chống co giật (magie sulfat) — TSG ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-071", "record_id": "F-hypertension-184", "decision": "no", "note": "bản ghi: ngưỡng HA chẩn đoán THA ở thai phụ (THA thai kỳ/tiền sản giật); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-071", "record_id": "F-hypertension-267", "decision": "partial", "note": "WHO: THA mạn trong thai kỳ ≥160/110 điều trị như nặng; mẩu: TSG không dấu hiệu nặng"}
+{"atom_id": "A-1154_2024-071", "record_id": "F-hypertension-288", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp — THA thai kỳ hoặc có tổn thương cơ quan; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-071", "record_id": "F-hypertension-263", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp sau sinh — rối loạn THA thai kỳ (kể cả T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-071", "record_id": "F-hypertension-195", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp — THA thai kỳ/TSG không nặng hoặc THA mạ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-072", "record_id": "F-hypertension-281", "decision": "no", "note": "bản ghi: đích HATTr khi hạ áp cấp (HATTr > 110) — TSG/sản giật, tuyến ban đầu t; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-072", "record_id": "F-hypertension-282", "decision": "no", "note": "bản ghi: đích HATTr khi điều trị hạ áp (HATTr ≥ 110) — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-072", "record_id": "F-hypertension-198", "decision": "no", "note": "bản ghi: HATTr mục tiêu khi điều trị hạ áp sau sinh — THA thai kỳ/TSG; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-072", "record_id": "F-hypertension-180", "decision": "no", "note": "bản ghi: ngưỡng HATTr của THA nặng ở thai phụ (TSG có dấu hiệu nặng); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-072", "record_id": "F-hypertension-286", "decision": "no", "note": "bản ghi: khoảng HATTr cần giữ khi điều trị hạ áp — THA mạn tính trong thai kỳ c; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-072", "record_id": "F-hypertension-181", "decision": "no", "note": "bản ghi: ngưỡng HATTr bắt đầu thuốc hạ áp — THA thai kỳ/TSG không nặng hoặc THA; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-072", "record_id": "F-hypertension-197", "decision": "no", "note": "bản ghi: HATTr mục tiêu khi điều trị hạ áp — thai phụ THA (THA thai kỳ, TSG, TH; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-073", "record_id": "F-hypertension-281", "decision": "partial", "note": "WHO 2015: đích HATTr ~90 hạ áp cấp ở tuyến ban đầu; mẩu: tuyến cơ bản/chuyên sâu"}
+{"atom_id": "A-1154_2024-073", "record_id": "F-hypertension-282", "decision": "match", "note": "cùng đích HATTr khi hạ áp cấp ở thai phụ"}
+{"atom_id": "A-1154_2024-073", "record_id": "F-hypertension-198", "decision": "no", "note": "bản ghi: HATTr mục tiêu khi điều trị hạ áp sau sinh — THA thai kỳ/TSG; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-073", "record_id": "F-hypertension-180", "decision": "no", "note": "bản ghi: ngưỡng HATTr của THA nặng ở thai phụ (TSG có dấu hiệu nặng); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-073", "record_id": "F-hypertension-286", "decision": "partial", "note": "WHO 2007: THA mạn trong thai kỳ; mẩu: TSG"}
+{"atom_id": "A-1154_2024-073", "record_id": "F-hypertension-181", "decision": "no", "note": "bản ghi: ngưỡng HATTr bắt đầu thuốc hạ áp — THA thai kỳ/TSG không nặng hoặc THA; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-073", "record_id": "F-hypertension-197", "decision": "no", "note": "bản ghi: HATTr mục tiêu khi điều trị hạ áp — thai phụ THA (THA thai kỳ, TSG, TH; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-074", "record_id": "F-hypertension-199", "decision": "match", "note": "cùng thuốc hạ áp đầu tay ở THA không nặng trong thai kỳ"}
+{"atom_id": "A-1154_2024-074", "record_id": "F-hypertension-200", "decision": "partial", "note": "ISSHP: thuốc cho THA nặng; mẩu: TSG không dấu hiệu nặng"}
+{"atom_id": "A-1154_2024-074", "record_id": "F-hypertension-245", "decision": "no", "note": "bản ghi: magie sulfat dự phòng sản giật — TSG có protein niệu kèm THA nặng, hoặ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-074", "record_id": "F-hypertension-251", "decision": "no", "note": "bản ghi: thuốc dự phòng tiền sản giật — thai phụ nguy cơ trung bình hoặc cao; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-074", "record_id": "F-hypertension-243", "decision": "no", "note": "bản ghi: thuốc chống co giật lựa chọn đầu tay — điều trị sản giật (cắt cơn, ngừ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-076", "record_id": "F-hypertension-264", "decision": "match", "note": "cùng ngưỡng HA dưới đó không dùng magie sulfat dự phòng"}
+{"atom_id": "A-1154_2024-076", "record_id": "F-hypertension-184", "decision": "no", "note": "bản ghi: ngưỡng HA chẩn đoán THA ở thai phụ (THA thai kỳ/tiền sản giật); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-076", "record_id": "F-hypertension-263", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp sau sinh — rối loạn THA thai kỳ (kể cả T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-076", "record_id": "F-hypertension-288", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp — THA thai kỳ hoặc có tổn thương cơ quan; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-077", "record_id": "F-hypertension-188", "decision": "no", "note": "bản ghi: ngưỡng THA nặng ở thai phụ — cần điều trị hạ áp khẩn (nơi có theo dõi); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-077", "record_id": "F-hypertension-264", "decision": "no", "note": "bản ghi: ngưỡng HA dưới đó không dùng thuốc chống co giật (magie sulfat) — TSG ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-077", "record_id": "F-hypertension-184", "decision": "no", "note": "bản ghi: ngưỡng HA chẩn đoán THA ở thai phụ (THA thai kỳ/tiền sản giật); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-077", "record_id": "F-hypertension-288", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp — THA thai kỳ hoặc có tổn thương cơ quan; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-077", "record_id": "F-hypertension-195", "decision": "no", "note": "bản ghi: ngưỡng HA bắt đầu thuốc hạ áp — THA thai kỳ/TSG không nặng hoặc THA mạ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-078", "record_id": "F-hypertension-282", "decision": "no", "note": "bản ghi: đích HATTr khi điều trị hạ áp (HATTr ≥ 110) — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-078", "record_id": "F-hypertension-198", "decision": "partial", "note": "bản ghi: HATTr đích 85 sau sinh; mẩu: trước sinh, TSG không nặng"}
+{"atom_id": "A-1154_2024-078", "record_id": "F-hypertension-281", "decision": "no", "note": "bản ghi: đích HATTr khi hạ áp cấp (HATTr > 110) — TSG/sản giật, tuyến ban đầu t; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-078", "record_id": "F-hypertension-197", "decision": "match", "note": "cùng HATTr đích duy trì ở thai phụ THA"}
+{"atom_id": "A-1154_2024-078", "record_id": "F-hypertension-181", "decision": "no", "note": "bản ghi: ngưỡng HATTr bắt đầu thuốc hạ áp — THA thai kỳ/TSG không nặng hoặc THA; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-079", "record_id": "F-hypertension-236", "decision": "match", "note": "cùng khoảng cách siêu âm thai ở TSG"}
+{"atom_id": "A-1154_2024-079", "record_id": "F-hypertension-234", "decision": "partial", "note": "bản ghi: THA thai kỳ siêu âm hằng tháng; mẩu: TSG không dấu hiệu nặng"}
+{"atom_id": "A-1154_2024-079", "record_id": "F-hypertension-283", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều duy trì magie sulfat tiêm bắp — TSG nặng/sản; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-079", "record_id": "F-hypertension-266", "decision": "no", "note": "bản ghi: mốc tuổi thai của sản giật (co giật kèm HA ≥ 140/90 sau 20 tuần) — chẩ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-079", "record_id": "F-hypertension-227", "decision": "no", "note": "bản ghi: tuổi thai chấm dứt thai kỳ — tiền sản giật (không biến chứng); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-079", "record_id": "F-hypertension-212", "decision": "no", "note": "bản ghi: mốc tuổi thai khởi phát của THA thai kỳ/tiền sản giật (phân biệt với T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-080", "record_id": "F-hypertension-236", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần siêu âm thai — tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-080", "record_id": "F-hypertension-234", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần siêu âm thai — THA thai kỳ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-080", "record_id": "F-hypertension-283", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều duy trì magie sulfat tiêm bắp — TSG nặng/sản; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-080", "record_id": "F-hypertension-266", "decision": "no", "note": "bản ghi: mốc tuổi thai của sản giật (co giật kèm HA ≥ 140/90 sau 20 tuần) — chẩ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-080", "record_id": "F-hypertension-227", "decision": "no", "note": "bản ghi: tuổi thai chấm dứt thai kỳ — tiền sản giật (không biến chứng); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-080", "record_id": "F-hypertension-212", "decision": "no", "note": "bản ghi: mốc tuổi thai khởi phát của THA thai kỳ/tiền sản giật (phân biệt với T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-082", "record_id": "F-hypertension-235", "decision": "match", "note": "cùng tần suất xét nghiệm theo dõi ở TSG điều trị theo dõi"}
+{"atom_id": "A-1154_2024-083", "record_id": "F-hypertension-227", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở TSG không nặng"}
+{"atom_id": "A-1154_2024-083", "record_id": "F-hypertension-228", "decision": "partial", "note": "bản ghi: THA thai kỳ đơn thuần; mẩu: TSG không dấu hiệu nặng"}
+{"atom_id": "A-1154_2024-083", "record_id": "F-hypertension-240", "decision": "no", "note": "bản ghi: aspirin dự phòng tiền sản giật: thời điểm bắt đầu tốt nhất (tuổi thai); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-083", "record_id": "F-hypertension-201", "decision": "no", "note": "bản ghi: aspirin dự phòng tiền sản giật: thời điểm bắt đầu (tuổi thai) — thai p; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-083", "record_id": "F-hypertension-266", "decision": "no", "note": "bản ghi: mốc tuổi thai của sản giật (co giật kèm HA ≥ 140/90 sau 20 tuần) — chẩ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-083", "record_id": "F-hypertension-285", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở TSG không nặng"}
+{"atom_id": "A-1154_2024-083", "record_id": "F-hypertension-212", "decision": "no", "note": "bản ghi: mốc tuổi thai khởi phát của THA thai kỳ/tiền sản giật (phân biệt với T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-084", "record_id": "F-hypertension-227", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở TSG không nặng"}
+{"atom_id": "A-1154_2024-084", "record_id": "F-hypertension-285", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở TSG không nặng"}
+{"atom_id": "A-1154_2024-084", "record_id": "F-hypertension-265", "decision": "partial", "note": "bản ghi: TSG nặng đủ tháng; mẩu: TSG không dấu hiệu nặng khởi phát sớm"}
+{"atom_id": "A-1154_2024-084", "record_id": "F-hypertension-228", "decision": "partial", "note": "bản ghi: THA thai kỳ đơn thuần; mẩu: TSG khởi phát sớm không nặng"}
+{"atom_id": "A-1154_2024-084", "record_id": "F-hypertension-212", "decision": "no", "note": "bản ghi: mốc tuổi thai khởi phát của THA thai kỳ/tiền sản giật (phân biệt với T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-085", "record_id": "F-hypertension-227", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở TSG không nặng"}
+{"atom_id": "A-1154_2024-085", "record_id": "F-hypertension-285", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở TSG không nặng"}
+{"atom_id": "A-1154_2024-085", "record_id": "F-hypertension-265", "decision": "partial", "note": "bản ghi: TSG nặng đủ tháng; mẩu: TSG không dấu hiệu nặng khởi phát muộn"}
+{"atom_id": "A-1154_2024-085", "record_id": "F-hypertension-228", "decision": "partial", "note": "bản ghi: THA thai kỳ đơn thuần; mẩu: TSG khởi phát muộn không nặng"}
+{"atom_id": "A-1154_2024-085", "record_id": "F-hypertension-212", "decision": "no", "note": "bản ghi: mốc tuổi thai khởi phát của THA thai kỳ/tiền sản giật (phân biệt với T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-242", "decision": "match", "note": "cùng thuốc đầu tay dự phòng sản giật ở TSG nặng: magie sulfat"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-244", "decision": "match", "note": "cùng thuốc đầu tay dự phòng sản giật ở TSG nặng: magie sulfat"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-245", "decision": "match", "note": "cùng thuốc đầu tay dự phòng sản giật ở TSG nặng: magie sulfat"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-243", "decision": "no", "note": "bản ghi: thuốc chống co giật lựa chọn đầu tay — điều trị sản giật (cắt cơn, ngừ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-246", "decision": "no", "note": "bản ghi: magie sulfat ngừa co giật tái phát — sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-253", "decision": "no", "note": "bản ghi: thuốc dự phòng tiền sản giật — thai phụ nguy cơ tăng; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-252", "decision": "no", "note": "bản ghi: thuốc dự phòng tiền sản giật — thai phụ nguy cơ cao (sau 12 tuần); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-087", "record_id": "F-hypertension-251", "decision": "no", "note": "bản ghi: thuốc dự phòng tiền sản giật — thai phụ nguy cơ trung bình hoặc cao; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-088", "record_id": "F-hypertension-213", "decision": "match", "note": "cùng liều khởi đầu magie sulfat TM"}
+{"atom_id": "A-1154_2024-088", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-088", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-089", "record_id": "F-hypertension-214", "decision": "match", "note": "cùng thời gian truyền liều khởi đầu TM"}
+{"atom_id": "A-1154_2024-089", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-089", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-089", "record_id": "F-hypertension-212", "decision": "no", "note": "bản ghi: mốc tuổi thai khởi phát của THA thai kỳ/tiền sản giật (phân biệt với T; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-090", "record_id": "F-hypertension-215", "decision": "match", "note": "cùng liều duy trì magie sulfat TM"}
+{"atom_id": "A-1154_2024-090", "record_id": "F-hypertension-205", "decision": "no", "note": "bản ghi: bổ sung calci dự phòng tiền sản giật: liều calci mỗi ngày — chế độ ăn ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-091", "record_id": "F-hypertension-220", "decision": "match", "note": "cùng thời gian duy trì magie sulfat sau sinh"}
+{"atom_id": "A-1154_2024-091", "record_id": "F-hypertension-135", "decision": "match", "note": "cùng thời gian duy trì magie sulfat sau sinh"}
+{"atom_id": "A-1154_2024-091", "record_id": "F-hypertension-214", "decision": "no", "note": "bản ghi: magie sulfat: thời gian truyền liều tấn công TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-091", "record_id": "F-hypertension-266", "decision": "no", "note": "bản ghi: mốc tuổi thai của sản giật (co giật kèm HA ≥ 140/90 sau 20 tuần) — chẩ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-092", "record_id": "F-hypertension-213", "decision": "no", "note": "bản ghi: magie sulfat: liều tấn công tĩnh mạch — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-092", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-092", "record_id": "F-hypertension-216", "decision": "match", "note": "cùng liều tấn công magie sulfat tiêm bắp (tổng 10 g)"}
+{"atom_id": "A-1154_2024-092", "record_id": "F-hypertension-218", "decision": "no", "note": "bản ghi: magie sulfat: liều duy trì tiêm bắp mỗi 4 giờ — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-093", "record_id": "F-hypertension-217", "decision": "match", "note": "cùng lượng magie sulfat TB mỗi mông"}
+{"atom_id": "A-1154_2024-093", "record_id": "F-hypertension-213", "decision": "no", "note": "bản ghi: magie sulfat: liều tấn công tĩnh mạch — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-093", "record_id": "F-hypertension-218", "decision": "no", "note": "bản ghi: magie sulfat: liều duy trì tiêm bắp mỗi 4 giờ — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-093", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-094", "record_id": "F-hypertension-218", "decision": "match", "note": "cùng liều duy trì magie sulfat TB"}
+{"atom_id": "A-1154_2024-094", "record_id": "F-hypertension-213", "decision": "no", "note": "bản ghi: magie sulfat: liều tấn công tĩnh mạch — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-094", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-094", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-095", "record_id": "F-hypertension-283", "decision": "match", "note": "cùng khoảng cách liều duy trì magie sulfat TB"}
+{"atom_id": "A-1154_2024-095", "record_id": "F-hypertension-219", "decision": "match", "note": "cùng khoảng cách liều duy trì magie sulfat TB"}
+{"atom_id": "A-1154_2024-095", "record_id": "F-hypertension-236", "decision": "no", "note": "bản ghi: khoảng cách giữa các lần siêu âm thai — tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-095", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-095", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-095", "record_id": "F-hypertension-214", "decision": "no", "note": "bản ghi: magie sulfat: thời gian truyền liều tấn công TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-096", "record_id": "F-hypertension-241", "decision": "match", "note": "cùng lượng lidocain 2% pha cùng magie sulfat TB"}
+{"atom_id": "A-1154_2024-103", "record_id": "F-hypertension-247", "decision": "match", "note": "cùng thuốc chống co giật thay thế magie sulfat (diazepam)"}
+{"atom_id": "A-1154_2024-103", "record_id": "F-hypertension-280", "decision": "match", "note": "cùng thuốc chống co giật thay thế magie sulfat (diazepam)"}
+{"atom_id": "A-1154_2024-103", "record_id": "F-hypertension-242", "decision": "no", "note": "bản ghi: thuốc chống co giật lựa chọn đầu tay — dự phòng sản giật ở TSG nặng; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-103", "record_id": "F-hypertension-253", "decision": "no", "note": "bản ghi: thuốc dự phòng tiền sản giật — thai phụ nguy cơ tăng; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-103", "record_id": "F-hypertension-244", "decision": "no", "note": "bản ghi: thuốc chống co giật lựa chọn — dự phòng và điều trị co giật ở TSG nặng; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-103", "record_id": "F-hypertension-245", "decision": "no", "note": "bản ghi: magie sulfat dự phòng sản giật — TSG có protein niệu kèm THA nặng, hoặ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-103", "record_id": "F-hypertension-252", "decision": "no", "note": "bản ghi: thuốc dự phòng tiền sản giật — thai phụ nguy cơ cao (sau 12 tuần); khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-104", "record_id": "F-hypertension-213", "decision": "no", "note": "bản ghi: magie sulfat: liều tấn công tĩnh mạch — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-104", "record_id": "F-hypertension-218", "decision": "no", "note": "bản ghi: magie sulfat: liều duy trì tiêm bắp mỗi 4 giờ — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-104", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-104", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-105", "record_id": "F-hypertension-213", "decision": "no", "note": "bản ghi: magie sulfat: liều tấn công tĩnh mạch — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-105", "record_id": "F-hypertension-218", "decision": "no", "note": "bản ghi: magie sulfat: liều duy trì tiêm bắp mỗi 4 giờ — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-105", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-105", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-106", "record_id": "F-hypertension-213", "decision": "no", "note": "bản ghi: magie sulfat: liều tấn công tĩnh mạch — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-106", "record_id": "F-hypertension-218", "decision": "no", "note": "bản ghi: magie sulfat: liều duy trì tiêm bắp mỗi 4 giờ — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-106", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-106", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-107", "record_id": "F-hypertension-213", "decision": "no", "note": "bản ghi: magie sulfat: liều tấn công tĩnh mạch — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-107", "record_id": "F-hypertension-218", "decision": "no", "note": "bản ghi: magie sulfat: liều duy trì tiêm bắp mỗi 4 giờ — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-107", "record_id": "F-hypertension-217", "decision": "no", "note": "bản ghi: magie sulfat: lượng tiêm bắp mỗi mông (liều tấn công) — TSG nặng/sản g; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-107", "record_id": "F-hypertension-216", "decision": "no", "note": "bản ghi: magie sulfat: liều tiêm bắp trong liều tấn công (phác đồ TM + TB) — TS; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-108", "record_id": "F-hypertension-214", "decision": "no", "note": "bản ghi: magie sulfat: thời gian truyền liều tấn công TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-108", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-108", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-109", "record_id": "F-hypertension-215", "decision": "no", "note": "bản ghi: magie sulfat: tốc độ truyền duy trì TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-109", "record_id": "F-hypertension-205", "decision": "no", "note": "bản ghi: bổ sung calci dự phòng tiền sản giật: liều calci mỗi ngày — chế độ ăn ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-111", "record_id": "F-hypertension-192", "decision": "no", "note": "bản ghi: ngưỡng creatinin huyết thanh (tổn thương thận cấp) — tiêu chuẩn chẩn đ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-112", "record_id": "F-hypertension-215", "decision": "no", "note": "bản ghi: magie sulfat: tốc độ truyền duy trì TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-113", "record_id": "F-hypertension-214", "decision": "no", "note": "bản ghi: magie sulfat: thời gian truyền liều tấn công TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-113", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-113", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-113", "record_id": "F-hypertension-283", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều duy trì magie sulfat tiêm bắp — TSG nặng/sản; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-113", "record_id": "F-hypertension-219", "decision": "no", "note": "bản ghi: magie sulfat: khoảng cách giữa các liều duy trì tiêm bắp — TSG nặng/sả; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-114", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-114", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-114", "record_id": "F-hypertension-214", "decision": "no", "note": "bản ghi: magie sulfat: thời gian truyền liều tấn công TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-114", "record_id": "F-hypertension-283", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều duy trì magie sulfat tiêm bắp — TSG nặng/sản; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-114", "record_id": "F-hypertension-219", "decision": "no", "note": "bản ghi: magie sulfat: khoảng cách giữa các liều duy trì tiêm bắp — TSG nặng/sả; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-116", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-116", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-116", "record_id": "F-hypertension-214", "decision": "no", "note": "bản ghi: magie sulfat: thời gian truyền liều tấn công TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-116", "record_id": "F-hypertension-283", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều duy trì magie sulfat tiêm bắp — TSG nặng/sản; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-116", "record_id": "F-hypertension-219", "decision": "no", "note": "bản ghi: magie sulfat: khoảng cách giữa các liều duy trì tiêm bắp — TSG nặng/sả; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-117", "record_id": "F-hypertension-215", "decision": "no", "note": "bản ghi: magie sulfat: tốc độ truyền duy trì TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-117", "record_id": "F-hypertension-189", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-117", "record_id": "F-hypertension-149", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-117", "record_id": "F-hypertension-148", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-117", "record_id": "F-hypertension-147", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-118", "record_id": "F-hypertension-222", "decision": "partial", "note": "bản ghi: <30 mL/giờ/4 giờ là nguy cơ ngộ độc; mẩu: ≥20 mL/giờ cho phép truyền lại"}
+{"atom_id": "A-1154_2024-119", "record_id": "F-hypertension-220", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-119", "record_id": "F-hypertension-135", "decision": "no", "note": "bản ghi: magie sulfat: thời gian duy trì sau sinh/cơn giật cuối — TSG nặng/sản ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-119", "record_id": "F-hypertension-214", "decision": "no", "note": "bản ghi: magie sulfat: thời gian truyền liều tấn công TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-119", "record_id": "F-hypertension-283", "decision": "no", "note": "bản ghi: khoảng cách giữa các liều duy trì magie sulfat tiêm bắp — TSG nặng/sản; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-119", "record_id": "F-hypertension-219", "decision": "no", "note": "bản ghi: magie sulfat: khoảng cách giữa các liều duy trì tiêm bắp — TSG nặng/sả; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-120", "record_id": "F-hypertension-222", "decision": "match", "note": "cùng ngưỡng lượng nước tiểu thấp làm nghi ngộ độc magie"}
+{"atom_id": "A-1154_2024-121", "record_id": "F-hypertension-189", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-121", "record_id": "F-hypertension-149", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-121", "record_id": "F-hypertension-148", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-121", "record_id": "F-hypertension-147", "decision": "no", "note": "bản ghi: ngưỡng protein niệu 24 giờ chẩn đoán tiền sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-121", "record_id": "F-hypertension-215", "decision": "no", "note": "bản ghi: magie sulfat: tốc độ truyền duy trì TM — TSG nặng/sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-123", "record_id": "F-hypertension-221", "decision": "match", "note": "cùng ngưỡng nhịp thở theo dõi ngộ độc magie"}
+{"atom_id": "A-1154_2024-124", "record_id": "F-hypertension-221", "decision": "match", "note": "cùng ngưỡng nhịp thở theo dõi ngộ độc magie"}
+{"atom_id": "A-1154_2024-127", "record_id": "F-hypertension-223", "decision": "match", "note": "cùng thuốc giải độc magie sulfat: calcium gluconate"}
+{"atom_id": "A-1154_2024-127", "record_id": "F-hypertension-248", "decision": "match", "note": "cùng thuốc giải độc magie sulfat: calcium gluconate"}
+{"atom_id": "A-1154_2024-127", "record_id": "F-hypertension-246", "decision": "no", "note": "bản ghi: magie sulfat ngừa co giật tái phát — sản giật; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-127", "record_id": "F-hypertension-280", "decision": "no", "note": "bản ghi: thuốc chống co giật thay thế magie sulfat — TSG nặng/sản giật ở tuyến ; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-127", "record_id": "F-hypertension-247", "decision": "no", "note": "bản ghi: thuốc chống co giật thay thế magie sulfat — TSG nặng/sản giật (WHO: kh; khác câu hỏi/quần thể"}
+{"atom_id": "A-1154_2024-128", "record_id": "F-hypertension-241", "decision": "no", "note": "bản ghi: lượng lidocain 2% pha cùng magie sulfat tiêm bắp — TSG nặng/sản giật; khác câu hỏi/quần thể"}

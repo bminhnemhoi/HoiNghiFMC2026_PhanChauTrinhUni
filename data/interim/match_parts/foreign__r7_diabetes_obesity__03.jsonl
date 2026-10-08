@@ -1,0 +1,198 @@
+{"atom_id": "A-5481_2020-p001-057", "record_id": "F-diabetes_obesity-182", "decision": "match", "note": "cùng mục tiêu LDL ở người ĐTĐ đã có bệnh tim mạch xơ vữa"}
+{"atom_id": "A-5481_2020-p001-057", "record_id": "F-diabetes_obesity-265", "decision": "partial", "note": "IDF chỉ ĐTĐ típ 2 có ASCVD; mẩu: người lớn ĐTĐ có BTMXV"}
+{"atom_id": "A-5481_2020-p001-057", "record_id": "F-diabetes_obesity-287", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-057", "record_id": "F-diabetes_obesity-264", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-057", "record_id": "F-diabetes_obesity-181", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-057", "record_id": "F-diabetes_obesity-354", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-057", "record_id": "F-diabetes_obesity-355", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-058", "record_id": "F-diabetes_obesity-182", "decision": "partial", "note": "ADA: ASCVD nói chung (<55); mẩu: BTMXV kèm nguy cơ xơ vữa cao"}
+{"atom_id": "A-5481_2020-p001-058", "record_id": "F-diabetes_obesity-265", "decision": "partial", "note": "IDF: ĐTĐ típ 2 có ASCVD (<55); mẩu: BTMXV kèm nguy cơ xơ vữa cao"}
+{"atom_id": "A-5481_2020-p001-058", "record_id": "F-diabetes_obesity-181", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-058", "record_id": "F-diabetes_obesity-287", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-058", "record_id": "F-diabetes_obesity-264", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-058", "record_id": "F-diabetes_obesity-354", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-059", "record_id": "F-diabetes_obesity-287", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-059", "record_id": "F-diabetes_obesity-286", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-059", "record_id": "F-diabetes_obesity-188", "decision": "match", "note": "cùng mốc triglyceride 150 mg/dL ở người ĐTĐ"}
+{"atom_id": "A-5481_2020-p001-059", "record_id": "F-diabetes_obesity-354", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-059", "record_id": "F-diabetes_obesity-259", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-059", "record_id": "F-diabetes_obesity-355", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-189", "decision": "match", "note": "cùng mốc HDL 40 mg/dL ở nam ĐTĐ"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-287", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-286", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-264", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-354", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-259", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-181", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-265", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-060", "record_id": "F-diabetes_obesity-355", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-190", "decision": "match", "note": "cùng mốc HDL 50 mg/dL ở nữ ĐTĐ"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-287", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-286", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-264", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-354", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-259", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-181", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-265", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-061", "record_id": "F-diabetes_obesity-355", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-062", "record_id": "F-diabetes_obesity-257", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung (<7%); mẩu: BN trẻ mới chẩn đoán nguy cơ hạ glucose thấp"}
+{"atom_id": "A-5481_2020-p001-062", "record_id": "F-diabetes_obesity-197", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-062", "record_id": "F-diabetes_obesity-165", "decision": "match", "note": "cùng đích HbA1c <6,5% ở người lớn khỏe, nguy cơ hạ glucose thấp"}
+{"atom_id": "A-5481_2020-p001-062", "record_id": "F-diabetes_obesity-164", "decision": "partial", "note": "bản ghi: đa số người lớn (<7%); mẩu: BN trẻ mới chẩn đoán nguy cơ hạ glucose thấp"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-257", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung; mẩu: lớn tuổi, nhiều bệnh, tiền sử hạ glucose nặng"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-164", "decision": "partial", "note": "bản ghi: đa số người lớn (<7%); mẩu: lớn tuổi, nhiều bệnh, hạ glucose nặng"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-197", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-165", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-022", "decision": "partial", "note": "HEARTS-D: nới <8% người lớn có hạ glucose nặng/biến chứng; mẩu: lớn tuổi, 7,5–8%"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-032", "decision": "partial", "note": "ADA: cao tuổi nhiều bệnh trung bình (<8%); mẩu thêm ĐTĐ lâu năm, hạ glucose nặng"}
+{"atom_id": "A-5481_2020-p001-064", "record_id": "F-diabetes_obesity-167", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-064", "record_id": "F-diabetes_obesity-207", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-064", "record_id": "F-diabetes_obesity-269", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-064", "record_id": "F-diabetes_obesity-259", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-065", "record_id": "F-diabetes_obesity-274", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-065", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-065", "record_id": "F-diabetes_obesity-177", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-065", "record_id": "F-diabetes_obesity-277", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-065", "record_id": "F-diabetes_obesity-260", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-065", "record_id": "F-diabetes_obesity-218", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-065", "record_id": "F-diabetes_obesity-217", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-066", "record_id": "F-diabetes_obesity-257", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung (<7%); mẩu: người cao tuổi khỏe mạnh"}
+{"atom_id": "A-5481_2020-p001-066", "record_id": "F-diabetes_obesity-197", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-066", "record_id": "F-diabetes_obesity-164", "decision": "partial", "note": "bản ghi: đa số người lớn (<7%); mẩu: người cao tuổi khỏe mạnh"}
+{"atom_id": "A-5481_2020-p001-066", "record_id": "F-diabetes_obesity-165", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-067", "record_id": "F-diabetes_obesity-258", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung, glucose tự đo; mẩu: người cao tuổi khỏe mạnh"}
+{"atom_id": "A-5481_2020-p001-067", "record_id": "F-diabetes_obesity-286", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-067", "record_id": "F-diabetes_obesity-194", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-067", "record_id": "F-diabetes_obesity-259", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-067", "record_id": "F-diabetes_obesity-354", "decision": "partial", "note": "ADA: người lớn ĐTĐ chung 80–130; mẩu: người cao tuổi khỏe mạnh"}
+{"atom_id": "A-5481_2020-p001-068", "record_id": "F-diabetes_obesity-258", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-068", "record_id": "F-diabetes_obesity-259", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-068", "record_id": "F-diabetes_obesity-286", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-068", "record_id": "F-diabetes_obesity-354", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-069", "record_id": "F-diabetes_obesity-261", "decision": "partial", "note": "IDF: đích HA ĐTĐ típ 2; mẩu: người cao tuổi khỏe mạnh"}
+{"atom_id": "A-5481_2020-p001-069", "record_id": "F-diabetes_obesity-349", "decision": "partial", "note": "ADA: đích HA người lớn ĐTĐ có THA; mẩu: người cao tuổi khỏe mạnh"}
+{"atom_id": "A-5481_2020-p001-069", "record_id": "F-diabetes_obesity-371", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-070", "record_id": "F-diabetes_obesity-257", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung; mẩu: cao tuổi nhiều bệnh, sức khỏe trung bình"}
+{"atom_id": "A-5481_2020-p001-070", "record_id": "F-diabetes_obesity-197", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-070", "record_id": "F-diabetes_obesity-165", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-070", "record_id": "F-diabetes_obesity-164", "decision": "partial", "note": "bản ghi: đa số người lớn (<7%); mẩu: cao tuổi nhiều bệnh, sức khỏe trung bình"}
+{"atom_id": "A-5481_2020-p001-071", "record_id": "F-diabetes_obesity-258", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung, glucose tự đo; mẩu: cao tuổi nhiều bệnh trung bình"}
+{"atom_id": "A-5481_2020-p001-071", "record_id": "F-diabetes_obesity-194", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-071", "record_id": "F-diabetes_obesity-354", "decision": "partial", "note": "ADA: người lớn ĐTĐ chung 80–130; mẩu: cao tuổi nhiều bệnh, sức khỏe trung bình"}
+{"atom_id": "A-5481_2020-p001-072", "record_id": "F-diabetes_obesity-194", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-072", "record_id": "F-diabetes_obesity-258", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-073", "record_id": "F-diabetes_obesity-261", "decision": "partial", "note": "IDF: đích HA ĐTĐ típ 2; mẩu: cao tuổi nhiều bệnh trung bình"}
+{"atom_id": "A-5481_2020-p001-073", "record_id": "F-diabetes_obesity-349", "decision": "partial", "note": "ADA: đích HA người lớn ĐTĐ có THA; mẩu: cao tuổi nhiều bệnh trung bình"}
+{"atom_id": "A-5481_2020-p001-073", "record_id": "F-diabetes_obesity-371", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-074", "record_id": "F-diabetes_obesity-257", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung; mẩu: cao tuổi bệnh phức tạp/sức khỏe kém"}
+{"atom_id": "A-5481_2020-p001-074", "record_id": "F-diabetes_obesity-197", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-074", "record_id": "F-diabetes_obesity-164", "decision": "partial", "note": "bản ghi: đa số người lớn (<7%); mẩu: cao tuổi bệnh phức tạp/sức khỏe kém"}
+{"atom_id": "A-5481_2020-p001-074", "record_id": "F-diabetes_obesity-165", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-074", "record_id": "F-diabetes_obesity-022", "decision": "partial", "note": "HEARTS-D: nới <8% người lớn; mẩu: cao tuổi bệnh phức tạp/sức khỏe kém"}
+{"atom_id": "A-5481_2020-p001-075", "record_id": "F-diabetes_obesity-258", "decision": "partial", "note": "IDF: ĐTĐ típ 2 chung, glucose tự đo; mẩu: cao tuổi bệnh phức tạp/sức khỏe kém"}
+{"atom_id": "A-5481_2020-p001-075", "record_id": "F-diabetes_obesity-286", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-075", "record_id": "F-diabetes_obesity-354", "decision": "partial", "note": "ADA: người lớn ĐTĐ chung 80–130; mẩu: cao tuổi bệnh phức tạp/sức khỏe kém"}
+{"atom_id": "A-5481_2020-p001-076", "record_id": "F-diabetes_obesity-202", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-076", "record_id": "F-diabetes_obesity-286", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-077", "record_id": "F-diabetes_obesity-261", "decision": "partial", "note": "IDF: đích HA ĐTĐ típ 2; mẩu: cao tuổi bệnh phức tạp/sức khỏe kém"}
+{"atom_id": "A-5481_2020-p001-077", "record_id": "F-diabetes_obesity-349", "decision": "partial", "note": "ADA: đích HA người lớn ĐTĐ có THA; mẩu: cao tuổi bệnh phức tạp/sức khỏe kém"}
+{"atom_id": "A-5481_2020-p001-077", "record_id": "F-diabetes_obesity-371", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-078", "record_id": "F-diabetes_obesity-277", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-078", "record_id": "F-diabetes_obesity-260", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-078", "record_id": "F-diabetes_obesity-172", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-078", "record_id": "F-diabetes_obesity-208", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-078", "record_id": "F-diabetes_obesity-215", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-078", "record_id": "F-diabetes_obesity-170", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-080", "record_id": "F-diabetes_obesity-165", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-083", "record_id": "F-diabetes_obesity-266", "decision": "match", "note": "cùng ngưỡng UACR 30 mg/g ở ĐTĐ típ 2"}
+{"atom_id": "A-5481_2020-p001-083", "record_id": "F-diabetes_obesity-191", "decision": "match", "note": "cùng ngưỡng UACR 30 mg/g ở người ĐTĐ"}
+{"atom_id": "A-5481_2020-p001-084", "record_id": "F-diabetes_obesity-281", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-084", "record_id": "F-diabetes_obesity-270", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-085", "record_id": "F-diabetes_obesity-281", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-085", "record_id": "F-diabetes_obesity-270", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-086", "record_id": "F-diabetes_obesity-212", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-091", "record_id": "F-diabetes_obesity-250", "decision": "match", "note": "cùng khuyến cáo TZD ở ĐTĐ típ 2 có suy tim"}
+{"atom_id": "A-5481_2020-p001-091", "record_id": "F-diabetes_obesity-215", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-091", "record_id": "F-diabetes_obesity-217", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-092", "record_id": "F-diabetes_obesity-249", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-092", "record_id": "F-diabetes_obesity-248", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-093", "record_id": "F-diabetes_obesity-285", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-093", "record_id": "F-diabetes_obesity-284", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-094", "record_id": "F-diabetes_obesity-248", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-096", "record_id": "F-diabetes_obesity-249", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-096", "record_id": "F-diabetes_obesity-248", "decision": "match", "note": "cùng chỉnh liều GLP-1 RA khi suy thận"}
+{"atom_id": "A-5481_2020-p001-097", "record_id": "F-diabetes_obesity-249", "decision": "match", "note": "cùng chỉnh liều linagliptin theo chức năng thận"}
+{"atom_id": "A-5481_2020-p001-098", "record_id": "F-diabetes_obesity-248", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-099", "record_id": "F-diabetes_obesity-248", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-100", "record_id": "F-ckd-580", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-100", "record_id": "F-ckd-588", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-101", "record_id": "F-diabetes_obesity-266", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-101", "record_id": "F-diabetes_obesity-191", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-101", "record_id": "F-ckd-044", "decision": "partial", "note": "KDIGO: ngưỡng UACR dùng SGLT2i ở BTM nói chung; mẩu: ĐTĐ típ 2 có bệnh thận"}
+{"atom_id": "A-5481_2020-p001-106", "record_id": "F-diabetes_obesity-268", "decision": "match", "note": "cùng thuốc đầu tay ĐTĐ típ 2: metformin"}
+{"atom_id": "A-5481_2020-p001-106", "record_id": "F-diabetes_obesity-353", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-107", "record_id": "F-diabetes_obesity-177", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-107", "record_id": "F-diabetes_obesity-277", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-107", "record_id": "F-diabetes_obesity-260", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-107", "record_id": "F-diabetes_obesity-215", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-107", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-108", "record_id": "F-diabetes_obesity-215", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-108", "record_id": "F-diabetes_obesity-217", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-109", "record_id": "F-diabetes_obesity-218", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-109", "record_id": "F-diabetes_obesity-208", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-109", "record_id": "F-diabetes_obesity-215", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-109", "record_id": "F-diabetes_obesity-209", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-111", "record_id": "F-diabetes_obesity-258", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-111", "record_id": "F-diabetes_obesity-259", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-112", "record_id": "F-diabetes_obesity-353", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-112", "record_id": "F-diabetes_obesity-345", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-113", "record_id": "F-diabetes_obesity-353", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-113", "record_id": "F-diabetes_obesity-345", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-114", "record_id": "F-diabetes_obesity-353", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-114", "record_id": "F-diabetes_obesity-345", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-115", "record_id": "F-diabetes_obesity-353", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-115", "record_id": "F-diabetes_obesity-345", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-115", "record_id": "F-diabetes_obesity-350", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-116", "record_id": "F-diabetes_obesity-166", "decision": "partial", "note": "ADA: đánh giá HbA1c mỗi 3 tháng nếu chưa đạt/đổi trị; mẩu: đánh giá lại chiến lược điều trị"}
+{"atom_id": "A-5481_2020-p001-117", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-118", "record_id": "F-diabetes_obesity-277", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-118", "record_id": "F-diabetes_obesity-260", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p001-118", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-002", "record_id": "F-diabetes_obesity-273", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-002", "record_id": "F-diabetes_obesity-215", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-002", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-002", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-002", "record_id": "F-diabetes_obesity-171", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-003", "record_id": "F-diabetes_obesity-204", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-006", "record_id": "F-diabetes_obesity-204", "decision": "partial", "note": "ADA: phác đồ basal-bolus-hiệu chỉnh cho nội trú; mẩu: ngoại trú ĐTĐ típ 2 chưa đạt mục tiêu"}
+{"atom_id": "A-5481_2020-p027-012", "record_id": "F-diabetes_obesity-365", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-015", "record_id": "F-diabetes_obesity-210", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-016", "record_id": "F-diabetes_obesity-210", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-017", "record_id": "F-diabetes_obesity-293", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-019", "record_id": "F-diabetes_obesity-293", "decision": "match", "note": "cùng mức giảm liều insulin (đơn vị) khi hạ glucose ở ĐTĐ típ 2 đang dùng insulin"}
+{"atom_id": "A-5481_2020-p027-020", "record_id": "F-diabetes_obesity-210", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-020", "record_id": "F-diabetes_obesity-165", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-020", "record_id": "F-diabetes_obesity-293", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-028", "record_id": "F-diabetes_obesity-293", "decision": "partial", "note": "HEARTS-D: giảm insulin nền 1–2 đơn vị; mẩu: insulin hỗn hợp"}
+{"atom_id": "A-5481_2020-p027-029", "record_id": "F-diabetes_obesity-293", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-034", "record_id": "F-diabetes_obesity-277", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-034", "record_id": "F-diabetes_obesity-260", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-034", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-034", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-034", "record_id": "F-diabetes_obesity-169", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-038", "record_id": "F-diabetes_obesity-293", "decision": "partial", "note": "HEARTS-D: giảm insulin nền 1–2 đơn vị; mẩu: insulin hỗn hợp"}
+{"atom_id": "A-5481_2020-p027-039", "record_id": "F-diabetes_obesity-293", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-040", "record_id": "F-diabetes_obesity-218", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-040", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-040", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-041", "record_id": "F-diabetes_obesity-218", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-041", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-041", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-041", "record_id": "F-diabetes_obesity-217", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-042", "record_id": "F-diabetes_obesity-218", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-042", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-042", "record_id": "F-diabetes_obesity-217", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-042", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-043", "record_id": "F-diabetes_obesity-218", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-043", "record_id": "F-diabetes_obesity-220", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}
+{"atom_id": "A-5481_2020-p027-043", "record_id": "F-diabetes_obesity-198", "decision": "no", "note": "khác câu hỏi/slot hoặc quần thể"}

@@ -1,0 +1,200 @@
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-142", "decision": "match", "note": "cùng roflumilast thêm khi đang ICS+LABA+LAMA, FEV1<50% và viêm phế quản mạn"}
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-140", "decision": "partial", "note": "cùng roflumilast, FEV1<50%, viêm phế quản mạn; GOLD áp cho người đang LABA+LAMA, BCAT<100"}
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-141", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA+ICS mà vẫn còn đợt cấp: người hiện không hút thuốc"}
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-163", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-162", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi: thuốc thay thế corticosteroid toàn thân trong đợt cấp BPTNMT (dạng khí dung)"}
+{"atom_id": "A-2131_2026-p001-110", "record_id": "F-copd-139", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA, bạch cầu ái toan < 100/µL mà vẫn còn đợt cấp: người hiện kh"}
+{"atom_id": "A-2131_2026-p001-111", "record_id": "F-copd-151", "decision": "no", "note": "khác câu hỏi: FEV1 (% dự đoán) để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p001-112", "record_id": "F-copd-158", "decision": "match", "note": "cùng ≥1 đợt nhập viện năm trước làm tăng chỉ định roflumilast khi đang ICS+LABA+LAMA (GOLD 2019)"}
+{"atom_id": "A-2131_2026-p001-112", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi: số đợt cấp nặng trong năm trước để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-141", "decision": "match", "note": "cùng azithromycin thêm khi đang ICS+LABA+LAMA ở người từng hút thuốc (không hút hiện tại)"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-139", "decision": "partial", "note": "cùng azithromycin ở người từng hút thuốc; GOLD áp cho người đang LABA+LAMA, BCAT<100"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-142", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA+ICS mà vẫn còn đợt cấp: FEV1 < 50%, viêm phế quản mạn và từn"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi: thuốc thay thế corticosteroid toàn thân trong đợt cấp BPTNMT (dạng khí dung)"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p001-113", "record_id": "F-copd-140", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA, bạch cầu ái toan < 100/µL mà vẫn còn đợt cấp: FEV1 < 50%, v"}
+{"atom_id": "A-2131_2026-p001-115", "record_id": "F-copd-169", "decision": "no", "note": "khác câu hỏi: QTc trên ECG theo dõi khi đang dùng macrolide liều thấp dài hạn mà phải ngừng thuốc (nam)"}
+{"atom_id": "A-2131_2026-p001-116", "record_id": "F-copd-170", "decision": "no", "note": "khác câu hỏi: QTc trên ECG theo dõi khi đang dùng macrolide liều thấp dài hạn mà phải ngừng thuốc (nữ)"}
+{"atom_id": "A-2131_2026-p001-116", "record_id": "F-copd-169", "decision": "no", "note": "khác câu hỏi: QTc trên ECG theo dõi khi đang dùng macrolide liều thấp dài hạn mà phải ngừng thuốc (nam)"}
+{"atom_id": "A-2131_2026-p001-117", "record_id": "F-copd-170", "decision": "partial", "note": "cùng ngưỡng QTc phải ngừng macrolide; BTS nữ >470 ms, MoH 450 ms chung"}
+{"atom_id": "A-2131_2026-p001-117", "record_id": "F-copd-169", "decision": "partial", "note": "cùng ngưỡng QTc 450 ms phải ngừng macrolide; BTS tách theo giới (nam >450)"}
+{"atom_id": "A-2131_2026-p001-120", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-120", "record_id": "F-copd-147", "decision": "no", "note": "khác câu hỏi: BCAT máu để nâng bậc lên LABA+LAMA+ICS ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-121", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi: số đợt cấp nặng trong năm trước để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p001-121", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi: số lần nhập viện vì đợt cấp trong năm trước làm tăng chỉ định thêm roflumilast (đang LABA+"}
+{"atom_id": "A-2131_2026-p001-122", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi: số đợt cấp nặng trong năm trước để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p001-122", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi: số lần nhập viện vì đợt cấp trong năm trước làm tăng chỉ định thêm roflumilast (đang LABA+"}
+{"atom_id": "A-2131_2026-p001-125", "record_id": "F-copd-078", "decision": "no", "note": "khác câu hỏi: BPTNMT có khó thở/giảm gắng sức: thuốc giãn phế quản kéo dài (so với đơn trị)"}
+{"atom_id": "A-2131_2026-p001-126", "record_id": "F-copd-147", "decision": "match", "note": "cùng ngưỡng BCAT ≥100 nâng bậc lên LABA+LAMA+ICS ở người đang ICS+LABA còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-126", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-128", "record_id": "F-copd-148", "decision": "match", "note": "cùng ngưỡng BCAT <100 chuyển sang LABA+LAMA ở người đang ICS+LABA còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-128", "record_id": "F-copd-147", "decision": "no", "note": "khác câu hỏi: BCAT máu để nâng bậc lên LABA+LAMA+ICS ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-131", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-149", "decision": "partial", "note": "cùng SaO2 88% chỉ định oxy dài hạn; GOLD áp cho nhóm kèm tăng áp phổi/phù/đa hồng cầu"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-168", "decision": "no", "note": "khác câu hỏi: SaO2 chỉ định thở oxy dài hạn khi thiếu oxy máu trung bình kèm dấu thiếu oxy mô (hematocri"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-167", "decision": "no", "note": "khác câu hỏi: SpO2 chỉ định thở oxy dài hạn khi PaO2 56–59 mmHg kèm phù, hematocrit ≥ 55% hoặc P phế (BP"}
+{"atom_id": "A-2131_2026-p001-132", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p001-133", "record_id": "F-copd-174", "decision": "no", "note": "khác câu hỏi: khoảng thời gian sau nhồi máu cơ tim cấp mà đo hô hấp ký là chống chỉ định tương đối"}
+{"atom_id": "A-2131_2026-p001-133", "record_id": "F-copd-157", "decision": "no", "note": "khác câu hỏi: thời gian sống dự đoán xác định nhóm chăm sóc cuối đời (hospice) ở BPTNMT"}
+{"atom_id": "A-2131_2026-p001-134", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-149", "decision": "match", "note": "cùng SaO2 88% chỉ định oxy dài hạn khi kèm tăng áp phổi/đa hồng cầu/suy tim phải"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-168", "decision": "match", "note": "cùng SaO2 chỉ định oxy dài hạn khi có dấu thiếu oxy mô (VA/DoD >88 và ≤90%)"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-167", "decision": "match", "note": "cùng SpO2 chỉ định oxy dài hạn khi kèm phù/đa hồng cầu/tâm phế (ATS 89%)"}
+{"atom_id": "A-2131_2026-p001-135", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-167", "decision": "no", "note": "khác câu hỏi: SpO2 chỉ định thở oxy dài hạn khi PaO2 56–59 mmHg kèm phù, hematocrit ≥ 55% hoặc P phế (BP"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-149", "decision": "no", "note": "khác câu hỏi: SaO2 chỉ định thở oxy dài hạn khi kèm tăng áp phổi, phù gợi suy tim sung huyết hoặc đa hồn"}
+{"atom_id": "A-2131_2026-p001-136", "record_id": "F-copd-168", "decision": "no", "note": "khác câu hỏi: SaO2 chỉ định thở oxy dài hạn khi thiếu oxy máu trung bình kèm dấu thiếu oxy mô (hematocri"}
+{"atom_id": "A-2131_2026-p001-140", "record_id": "F-copd-168", "decision": "no", "note": "khác câu hỏi: SaO2 chỉ định thở oxy dài hạn khi thiếu oxy máu trung bình kèm dấu thiếu oxy mô (hematocri"}
+{"atom_id": "A-2131_2026-p001-140", "record_id": "F-copd-149", "decision": "no", "note": "khác câu hỏi: SaO2 chỉ định thở oxy dài hạn khi kèm tăng áp phổi, phù gợi suy tim sung huyết hoặc đa hồn"}
+{"atom_id": "A-2131_2026-p001-140", "record_id": "F-copd-167", "decision": "no", "note": "khác câu hỏi: SpO2 chỉ định thở oxy dài hạn khi PaO2 56–59 mmHg kèm phù, hematocrit ≥ 55% hoặc P phế (BP"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p001-143", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p001-154", "record_id": "F-copd-150", "decision": "no", "note": "khác câu hỏi: PaO2 để chuyển đánh giá ghép phổi (BPTNMT tiến triển dù điều trị nội khoa tối đa, không ph"}
+{"atom_id": "A-2131_2026-p001-154", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p001-154", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-copd-150", "decision": "match", "note": "cùng ngưỡng PaO2 <60 mmHg xem xét ghép phổi"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p001-155", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p001-157", "record_id": "F-copd-151", "decision": "match", "note": "cùng ngưỡng FEV1 <15–20% đưa vào danh sách ghép phổi"}
+{"atom_id": "A-2131_2026-p001-158", "record_id": "F-copd-152", "decision": "match", "note": "cùng ≥3 đợt cấp nặng năm trước đưa vào danh sách ghép phổi"}
+{"atom_id": "A-2131_2026-p001-158", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi: số lần nhập viện vì đợt cấp trong năm trước làm tăng chỉ định thêm roflumilast (đang LABA+"}
+{"atom_id": "A-2131_2026-p001-161", "record_id": "F-copd-174", "decision": "no", "note": "khác câu hỏi: khoảng thời gian sau nhồi máu cơ tim cấp mà đo hô hấp ký là chống chỉ định tương đối"}
+{"atom_id": "A-2131_2026-p001-162", "record_id": "F-copd-174", "decision": "no", "note": "khác câu hỏi: khoảng thời gian sau nhồi máu cơ tim cấp mà đo hô hấp ký là chống chỉ định tương đối"}
+{"atom_id": "A-2131_2026-p001-168", "record_id": "F-copd-157", "decision": "no", "note": "khác câu hỏi: thời gian sống dự đoán xác định nhóm chăm sóc cuối đời (hospice) ở BPTNMT"}
+{"atom_id": "A-2131_2026-p001-169", "record_id": "F-copd-157", "decision": "no", "note": "khác câu hỏi: thời gian sống dự đoán xác định nhóm chăm sóc cuối đời (hospice) ở BPTNMT"}
+{"atom_id": "A-2131_2026-p001-173", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-131", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT (người lớn): mức tăng FEV1 (%) sau test giãn phế quản c"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p001-174", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-179", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p001-180", "record_id": "F-copd-131", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT (người lớn): mức tăng FEV1 (%) sau test giãn phế quản c"}
+{"atom_id": "A-2131_2026-p001-180", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p001-180", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-182", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p001-183", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p001-184", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p001-186", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p001-186", "record_id": "F-copd-149", "decision": "no", "note": "khác câu hỏi: SaO2 chỉ định thở oxy dài hạn khi kèm tăng áp phổi, phù gợi suy tim sung huyết hoặc đa hồn"}
+{"atom_id": "A-2131_2026-p001-188", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi: số đợt cấp nặng trong năm trước để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p001-188", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi: số lần nhập viện vì đợt cấp trong năm trước làm tăng chỉ định thêm roflumilast (đang LABA+"}
+{"atom_id": "A-2131_2026-p001-189", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p001-189", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-191", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p034-008", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p034-011", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-012", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p034-015", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p034-016", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p034-017", "record_id": "F-copd-161", "decision": "partial", "note": "cùng pH <7,25; MoH là phân loại suy hô hấp đe dọa tính mạng, GOLD là chỉ định nhập ICU"}
+{"atom_id": "A-2131_2026-p034-021", "record_id": "F-copd-145", "decision": "no", "note": "khác câu hỏi: oseltamivir điều trị cúm người lớn: số lần dùng mỗi ngày"}
+{"atom_id": "A-2131_2026-p034-023", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-023", "record_id": "F-copd-173", "decision": "no", "note": "khác câu hỏi: khoảng chờ giữa hai nhát xịt trước khi hít liều tiếp (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p034-024", "record_id": "F-copd-153", "decision": "match", "note": "cùng khoảng cách liều SABA MDI sau 2–3 liều đầu (2–4 giờ)"}
+{"atom_id": "A-2131_2026-p034-024", "record_id": "F-copd-173", "decision": "no", "note": "khác câu hỏi: khoảng chờ giữa hai nhát xịt trước khi hít liều tiếp (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p034-024", "record_id": "F-copd-172", "decision": "no", "note": "khác câu hỏi: thời gian nín thở sau khi hít thuốc (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-173", "decision": "no", "note": "khác câu hỏi: khoảng chờ giữa hai nhát xịt trước khi hít liều tiếp (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p034-025", "record_id": "F-copd-172", "decision": "no", "note": "khác câu hỏi: thời gian nín thở sau khi hít thuốc (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p034-029", "record_id": "F-copd-166", "decision": "match", "note": "cùng corticosteroid uống khởi trị đợt cấp (prednisone-tương đương)"}
+{"atom_id": "A-2131_2026-p034-029", "record_id": "F-copd-143", "decision": "match", "note": "cùng nhóm corticosteroid toàn thân trong đợt cấp (prednisone/prednisolone/methylprednisolone)"}
+{"atom_id": "A-2131_2026-p034-029", "record_id": "F-copd-165", "decision": "partial", "note": "cùng prednisolone uống; WHO PEN: đợt cấp nặng tuyến ban đầu, mẩu: ngoại trú"}
+{"atom_id": "A-2131_2026-p034-029", "record_id": "F-copd-164", "decision": "partial", "note": "cùng prednisolone uống; WHO PEN: đợt cấp nặng tuyến ban đầu, mẩu: ngoại trú"}
+{"atom_id": "A-2131_2026-p034-029", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi: thuốc thay thế corticosteroid toàn thân trong đợt cấp BPTNMT (dạng khí dung)"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-154", "decision": "match", "note": "cùng budesonide khí dung thay corticosteroid toàn thân trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-143", "decision": "partial", "note": "GOLD gộp toàn thân và budesonide khí dung; mẩu chỉ nói thuốc thay thế khí dung"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-166", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống khi khởi trị đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-165", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống trong đợt cấp BPTNMT nặng tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-164", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống trong đợt cấp BPTNMT nặng tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-065", "record_id": "F-copd-145", "decision": "no", "note": "khác câu hỏi: oseltamivir điều trị cúm người lớn: số lần dùng mỗi ngày"}
+{"atom_id": "A-2131_2026-p034-072", "record_id": "F-copd-145", "decision": "no", "note": "khác câu hỏi: oseltamivir điều trị cúm người lớn: số lần dùng mỗi ngày"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-076", "record_id": "F-copd-151", "decision": "no", "note": "khác câu hỏi: FEV1 (% dự đoán) để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p034-079", "record_id": "F-copd-141", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA+ICS mà vẫn còn đợt cấp: người hiện không hút thuốc"}
+{"atom_id": "A-2131_2026-p034-079", "record_id": "F-copd-139", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA, bạch cầu ái toan < 100/µL mà vẫn còn đợt cấp: người hiện kh"}
+{"atom_id": "A-2131_2026-p034-079", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-080", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-080", "record_id": "F-copd-166", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống khi khởi trị đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-166", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống khi khởi trị đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi: thuốc thay thế corticosteroid toàn thân trong đợt cấp BPTNMT (dạng khí dung)"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-163", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-081", "record_id": "F-copd-162", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-082", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-083", "record_id": "F-copd-151", "decision": "no", "note": "khác câu hỏi: FEV1 (% dự đoán) để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p034-094", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p034-094", "record_id": "F-copd-147", "decision": "no", "note": "khác câu hỏi: BCAT máu để nâng bậc lên LABA+LAMA+ICS ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-143", "decision": "partial", "note": "GOLD gộp toàn thân và budesonide khí dung; mẩu chỉ nói thuốc thay thế khí dung"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-154", "decision": "match", "note": "cùng budesonide khí dung thay corticosteroid toàn thân trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-166", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống khi khởi trị đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-165", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống trong đợt cấp BPTNMT nặng tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-164", "decision": "no", "note": "khác câu hỏi: corticosteroid toàn thân đường uống trong đợt cấp BPTNMT nặng tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-102", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-118", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-120", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-122", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-123", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-copd-171", "decision": "partial", "note": "cùng thời hạn từ khởi phát còn chỉ định kháng vi rút; WHO chỉ baloxavir, cúm không nặng nguy cơ cao"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-copd-162", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-copd-163", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-190", "decision": "no", "note": "khác câu hỏi: Kháng sinh cho viêm phổi do H. influenzae"}
+{"atom_id": "A-2131_2026-p034-128", "record_id": "F-resp_infection-189", "decision": "no", "note": "khác câu hỏi: Kháng sinh uống khi chuyển từ levofloxacin tĩnh mạch"}
+{"atom_id": "A-2131_2026-p034-130", "record_id": "F-copd-145", "decision": "match", "note": "cùng oseltamivir 2 lần/ngày điều trị cúm người lớn (IDSA)"}
+{"atom_id": "A-2131_2026-p034-130", "record_id": "F-copd-144", "decision": "match", "note": "cùng oseltamivir 2 lần/ngày điều trị cúm người lớn (WHO)"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-209", "decision": "no", "note": "khác câu hỏi: thời gian điều trị, trẻ sinh non và trẻ < 12 tháng"}
+{"atom_id": "A-2131_2026-p034-131", "record_id": "F-resp_infection-212", "decision": "no", "note": "khác câu hỏi: thời gian dùng dự phòng sau phơi nhiễm, trẻ theo cân nặng và trẻ < 12 tháng"}
+{"atom_id": "A-2131_2026-p034-132", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p034-146", "record_id": "F-copd-138", "decision": "no", "note": "khác câu hỏi: thời điểm thấy cải thiện pH và nhịp thở dự báo thở máy không xâm nhập thành công (đợt cấp "}
+{"atom_id": "A-2131_2026-p034-148", "record_id": "F-copd-137", "decision": "partial", "note": "cùng đích SaO2 88–92%; bản ghi: khi thở NIV, mẩu: thở oxy có kiểm soát"}
+{"atom_id": "A-2131_2026-p034-149", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p034-149", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-149", "record_id": "F-copd-150", "decision": "no", "note": "khác câu hỏi: PaO2 để chuyển đánh giá ghép phổi (BPTNMT tiến triển dù điều trị nội khoa tối đa, không ph"}
+{"atom_id": "A-2131_2026-p034-150", "record_id": "F-copd-138", "decision": "no", "note": "khác câu hỏi: thời điểm thấy cải thiện pH và nhịp thở dự báo thở máy không xâm nhập thành công (đợt cấp "}
+{"atom_id": "A-2131_2026-p034-152", "record_id": "F-copd-161", "decision": "no", "note": "khác câu hỏi: pH (toan hô hấp nặng/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-153", "record_id": "F-copd-105", "decision": "match", "note": "cùng ngưỡng PaCO2 chỉ định NIV trong đợt cấp (BTS >6,5 kPa; mẩu ≥45 mmHg)"}
+{"atom_id": "A-2131_2026-p034-153", "record_id": "F-copd-150", "decision": "no", "note": "khác câu hỏi: PaO2 để chuyển đánh giá ghép phổi (BPTNMT tiến triển dù điều trị nội khoa tối đa, không ph"}
+{"atom_id": "A-2131_2026-p034-153", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-154", "record_id": "F-copd-138", "decision": "no", "note": "khác câu hỏi: thời điểm thấy cải thiện pH và nhịp thở dự báo thở máy không xâm nhập thành công (đợt cấp "}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-160", "decision": "partial", "note": "cùng PaO2 <40 mmHg; MoH: chỉ định thở máy xâm nhập, GOLD: chỉ định nhập ICU"}
+{"atom_id": "A-2131_2026-p034-161", "record_id": "F-copd-150", "decision": "no", "note": "khác câu hỏi: PaO2 để chuyển đánh giá ghép phổi (BPTNMT tiến triển dù điều trị nội khoa tối đa, không ph"}
+{"atom_id": "A-2131_2026-p034-162", "record_id": "F-copd-161", "decision": "match", "note": "cùng pH <7,25 chỉ định thông khí xâm nhập/ICU"}
+{"atom_id": "A-2131_2026-p034-163", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p034-163", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-163", "record_id": "F-copd-150", "decision": "no", "note": "khác câu hỏi: PaO2 để chuyển đánh giá ghép phổi (BPTNMT tiến triển dù điều trị nội khoa tối đa, không ph"}
+{"atom_id": "A-2131_2026-p034-169", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-170", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-171", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p034-187", "record_id": "F-copd-155", "decision": "partial", "note": "cùng cường độ tập 60–80%; mẩu ở người BPTNMT kèm bệnh tim mạch, GOLD chung"}
+{"atom_id": "A-2131_2026-p034-230", "record_id": "F-copd-156", "decision": "match", "note": "cùng điểm Borg mục tiêu 4–6 khi tập luyện PHCN"}
+{"atom_id": "A-2131_2026-p034-231", "record_id": "F-copd-155", "decision": "partial", "note": "cùng % cường độ tập (nhịp tim); GOLD 60–80% mức tối đa theo triệu chứng, mẩu ~75% nhịp tim tối đa"}
+{"atom_id": "A-2131_2026-p034-231", "record_id": "F-copd-137", "decision": "no", "note": "khác câu hỏi: SaO2 mục tiêu khi thở máy không xâm nhập (NIV) do suy hô hấp tăng CO2 cấp, kể cả đợt cấp B"}
+{"atom_id": "A-2131_2026-p034-239", "record_id": "F-copd-180", "decision": "partial", "note": "cùng ngưỡng BMI ở BPTNMT; VA/DoD 2014: BMI<20 xác định suy dinh dưỡng nặng"}
+{"atom_id": "A-2131_2026-p034-239", "record_id": "F-copd-177", "decision": "no", "note": "khác câu hỏi: BMI thấp là tiêu chí suy dinh dưỡng (GLIM), người > 70 tuổi"}
+{"atom_id": "A-2131_2026-p034-239", "record_id": "F-copd-175", "decision": "no", "note": "khác câu hỏi: BMI thấp là tiêu chí suy dinh dưỡng (GLIM), người < 70 tuổi"}
+{"atom_id": "A-2131_2026-p034-239", "record_id": "F-copd-178", "decision": "partial", "note": "cùng loại ngưỡng BMI ở người châu Á; GLIM >70 tuổi (<20)"}
+{"atom_id": "A-2131_2026-p034-239", "record_id": "F-copd-176", "decision": "partial", "note": "cùng BMI<18,5 suy dinh dưỡng; GLIM áp cho người châu Á <70 tuổi"}
+{"atom_id": "A-2131_2026-p034-240", "record_id": "F-copd-179", "decision": "match", "note": "cùng tiêu chí sụt cân ngoài ý muốn >5% trong 3–6 tháng (GLIM)"}
+{"atom_id": "A-2131_2026-p034-241", "record_id": "F-copd-179", "decision": "no", "note": "khác câu hỏi: mức sụt cân ngoài ý muốn (%) trong 6 tháng qua là tiêu chí suy dinh dưỡng (GLIM)"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-105", "decision": "no", "note": "khác câu hỏi: chỉ định NIV trong đợt cấp BPTNMT (sau điều trị nội khoa tối ưu): PaCO2"}
+{"atom_id": "A-2131_2026-p034-273", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi: thuốc thay thế corticosteroid toàn thân trong đợt cấp BPTNMT (dạng khí dung)"}
+{"atom_id": "A-2131_2026-p034-277", "record_id": "F-copd-157", "decision": "no", "note": "khác câu hỏi: thời gian sống dự đoán xác định nhóm chăm sóc cuối đời (hospice) ở BPTNMT"}
+{"atom_id": "A-2131_2026-p034-278", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-280", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p034-284", "record_id": "F-copd-117", "decision": "no", "note": "khác câu hỏi: mức liều corticosteroid dạng hít (ICS) thấp (tổng liều/ngày), người trưởng thành và thanh "}
+{"atom_id": "A-2131_2026-p034-284", "record_id": "F-copd-111", "decision": "no", "note": "khác câu hỏi: mức liều corticosteroid dạng hít (ICS) thấp (tổng liều/ngày), người trưởng thành và thanh "}
+{"atom_id": "A-2131_2026-p034-284", "record_id": "F-copd-114", "decision": "no", "note": "khác câu hỏi: mức liều corticosteroid dạng hít (ICS) thấp (tổng liều/ngày), người trưởng thành và thanh "}
+{"atom_id": "A-2131_2026-p067-002", "record_id": "F-copd-157", "decision": "match", "note": "cùng thời gian sống dự đoán <6 tháng để chuẩn bị chăm sóc cuối đời"}
+{"atom_id": "A-2131_2026-p067-019", "record_id": "F-copd-172", "decision": "no", "note": "khác câu hỏi: thời gian nín thở sau khi hít thuốc (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p067-019", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p067-031", "record_id": "F-copd-156", "decision": "no", "note": "khác câu hỏi: điểm Borg (khó thở hoặc mệt) khi tập sức bền trong phục hồi chức năng hô hấp"}
+{"atom_id": "A-2131_2026-p067-040", "record_id": "F-copd-172", "decision": "no", "note": "khác câu hỏi: thời gian nín thở sau khi hít thuốc (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p067-041", "record_id": "F-copd-172", "decision": "no", "note": "khác câu hỏi: thời gian nín thở sau khi hít thuốc (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p067-045", "record_id": "F-copd-161", "decision": "no", "note": "khác câu hỏi: pH (toan hô hấp nặng/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p067-046", "record_id": "F-copd-105", "decision": "match", "note": "cùng ngưỡng PaCO2 chỉ định NIV trong đợt cấp (BTS >6,5 kPa; mẩu ≥45 mmHg)"}
+{"atom_id": "A-2131_2026-p067-046", "record_id": "F-copd-160", "decision": "no", "note": "khác câu hỏi: PaO2 (thiếu oxy máu kéo dài/nặng lên dù đã thở oxy và NIV) chỉ định nhập ICU trong đợt cấp"}

@@ -1,0 +1,196 @@
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-008", "record_id": "F-copd-131", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT (người lớn): mức tăng FEV1 (%) sau test giãn phế quản c"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-131", "decision": "partial", "note": "cùng ngưỡng %FEV1 test giãn PQ; MoH: % giá trị dự đoán >10%, GINA: % so ban đầu ≥12% kèm 200 mL"}
+{"atom_id": "A-2131_2026-p001-018", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-019", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-copd-133", "decision": "partial", "note": "cùng % FEV1 nhưng GINA là mức 'đáp ứng rõ' (>12% và 400 mL), không phải ngưỡng điển hình hen"}
+{"atom_id": "A-2131_2026-p001-020", "record_id": "F-copd-131", "decision": "match", "note": "cùng mức tăng FEV1 % sau test giãn PQ gợi ý hen (GINA ≥12% kèm ≥200 mL; mẩu >12%)"}
+{"atom_id": "A-2131_2026-p001-021", "record_id": "F-copd-132", "decision": "match", "note": "cùng mức tăng FEV1 tuyệt đối (mL) sau test giãn PQ gợi ý hen (GINA ≥200 mL)"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-copd-133", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT: mức tăng FEV1 (%) sau test giãn phế quản gọi là đáp ứn"}
+{"atom_id": "A-2131_2026-p001-022", "record_id": "F-copd-131", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT (người lớn): mức tăng FEV1 (%) sau test giãn phế quản c"}
+{"atom_id": "A-2131_2026-p001-032", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi: số đợt cấp nặng trong năm trước để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p001-032", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi: số lần nhập viện vì đợt cấp trong năm trước làm tăng chỉ định thêm roflumilast (đang LABA+"}
+{"atom_id": "A-2131_2026-p001-034", "record_id": "F-copd-159", "decision": "no", "note": "khác câu hỏi: điểm CAT để khởi trị LAMA+LABA ở nhóm D (phân nhóm ABCD, chưa điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-036", "record_id": "F-copd-159", "decision": "no", "note": "khác câu hỏi: điểm CAT để khởi trị LAMA+LABA ở nhóm D (phân nhóm ABCD, chưa điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-037", "record_id": "F-copd-152", "decision": "no", "note": "khác câu hỏi: số đợt cấp nặng trong năm trước để đưa vào danh sách chờ ghép phổi"}
+{"atom_id": "A-2131_2026-p001-037", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi: số lần nhập viện vì đợt cấp trong năm trước làm tăng chỉ định thêm roflumilast (đang LABA+"}
+{"atom_id": "A-2131_2026-p001-045", "record_id": "F-copd-114", "decision": "partial", "note": "MoH BDP HFA không nêu cỡ hạt; GINA hạt chuẩn (số liều khác bản siêu mịn)"}
+{"atom_id": "A-2131_2026-p001-045", "record_id": "F-copd-111", "decision": "match", "note": "cùng BDP HFA mức thấp; số MoH khớp bảng GINA hạt siêu mịn"}
+{"atom_id": "A-2131_2026-p001-045", "record_id": "F-copd-116", "decision": "no", "note": "khác mức liều ICS (cao so với thấp)"}
+{"atom_id": "A-2131_2026-p001-045", "record_id": "F-copd-115", "decision": "no", "note": "khác mức liều ICS (trung bình so với thấp)"}
+{"atom_id": "A-2131_2026-p001-045", "record_id": "F-copd-113", "decision": "no", "note": "khác mức liều ICS (cao so với thấp)"}
+{"atom_id": "A-2131_2026-p001-045", "record_id": "F-copd-112", "decision": "no", "note": "khác mức liều ICS (trung bình so với thấp)"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-115", "decision": "partial", "note": "MoH BDP HFA không nêu cỡ hạt; GINA hạt chuẩn (số liều khác bản siêu mịn)"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-112", "decision": "match", "note": "cùng BDP HFA mức trung bình; số MoH khớp bảng GINA hạt siêu mịn"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-116", "decision": "no", "note": "khác mức liều ICS (cao so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-114", "decision": "no", "note": "khác mức liều ICS (thấp so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-121", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BDP)"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-113", "decision": "no", "note": "khác mức liều ICS (cao so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-111", "decision": "no", "note": "khác mức liều ICS (thấp so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-047", "record_id": "F-copd-116", "decision": "partial", "note": "MoH BDP HFA không nêu cỡ hạt; GINA hạt chuẩn (số liều khác bản siêu mịn)"}
+{"atom_id": "A-2131_2026-p001-047", "record_id": "F-copd-113", "decision": "match", "note": "cùng BDP HFA mức cao; số MoH khớp bảng GINA hạt siêu mịn"}
+{"atom_id": "A-2131_2026-p001-047", "record_id": "F-copd-115", "decision": "no", "note": "khác mức liều ICS (trung bình so với cao)"}
+{"atom_id": "A-2131_2026-p001-047", "record_id": "F-copd-114", "decision": "no", "note": "khác mức liều ICS (thấp so với cao)"}
+{"atom_id": "A-2131_2026-p001-047", "record_id": "F-copd-112", "decision": "no", "note": "khác mức liều ICS (trung bình so với cao)"}
+{"atom_id": "A-2131_2026-p001-047", "record_id": "F-copd-111", "decision": "no", "note": "khác mức liều ICS (thấp so với cao)"}
+{"atom_id": "A-2131_2026-p001-048", "record_id": "F-copd-117", "decision": "match", "note": "cùng BUD mức liều thấp"}
+{"atom_id": "A-2131_2026-p001-048", "record_id": "F-copd-119", "decision": "no", "note": "khác mức liều ICS (cao so với thấp)"}
+{"atom_id": "A-2131_2026-p001-048", "record_id": "F-copd-118", "decision": "no", "note": "khác mức liều ICS (trung bình so với thấp)"}
+{"atom_id": "A-2131_2026-p001-048", "record_id": "F-copd-120", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-048", "record_id": "F-copd-122", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-048", "record_id": "F-copd-121", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-049", "record_id": "F-copd-118", "decision": "match", "note": "cùng BUD mức liều trung bình"}
+{"atom_id": "A-2131_2026-p001-049", "record_id": "F-copd-121", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-049", "record_id": "F-copd-119", "decision": "no", "note": "khác mức liều ICS (cao so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-049", "record_id": "F-copd-117", "decision": "no", "note": "khác mức liều ICS (thấp so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-049", "record_id": "F-copd-122", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-049", "record_id": "F-copd-120", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-050", "record_id": "F-copd-119", "decision": "match", "note": "cùng BUD mức liều cao"}
+{"atom_id": "A-2131_2026-p001-050", "record_id": "F-copd-118", "decision": "no", "note": "khác mức liều ICS (trung bình so với cao)"}
+{"atom_id": "A-2131_2026-p001-050", "record_id": "F-copd-117", "decision": "no", "note": "khác mức liều ICS (thấp so với cao)"}
+{"atom_id": "A-2131_2026-p001-050", "record_id": "F-copd-122", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-050", "record_id": "F-copd-121", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-050", "record_id": "F-copd-120", "decision": "no", "note": "khác hoạt chất ICS (CIC) so với mẩu (BUD)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-120", "decision": "match", "note": "cùng CIC mức liều thấp"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-129", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-123", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-126", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-122", "decision": "no", "note": "khác mức liều ICS (cao so với thấp)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-121", "decision": "no", "note": "khác mức liều ICS (trung bình so với thấp)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-111", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-114", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-051", "record_id": "F-copd-113", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-121", "decision": "match", "note": "cùng CIC mức liều trung bình"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-124", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-127", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-118", "decision": "no", "note": "khác hoạt chất ICS (BUD) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-115", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-112", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-122", "decision": "no", "note": "khác mức liều ICS (cao so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-120", "decision": "no", "note": "khác mức liều ICS (thấp so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-052", "record_id": "F-copd-116", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-122", "decision": "match", "note": "cùng CIC mức liều cao"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-130", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-125", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-128", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-121", "decision": "no", "note": "khác mức liều ICS (trung bình so với cao)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-120", "decision": "no", "note": "khác mức liều ICS (thấp so với cao)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-113", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-116", "decision": "no", "note": "khác hoạt chất ICS (BDP) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-053", "record_id": "F-copd-119", "decision": "no", "note": "khác hoạt chất ICS (BUD) so với mẩu (CIC)"}
+{"atom_id": "A-2131_2026-p001-054", "record_id": "F-copd-129", "decision": "match", "note": "cùng ICS fluticasone furoate DPI, mức liều thấp"}
+{"atom_id": "A-2131_2026-p001-054", "record_id": "F-copd-130", "decision": "no", "note": "khác mức liều ICS"}
+{"atom_id": "A-2131_2026-p001-054", "record_id": "F-copd-123", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-054", "record_id": "F-copd-125", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-054", "record_id": "F-copd-124", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-054", "record_id": "F-copd-126", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-055", "record_id": "F-copd-124", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-055", "record_id": "F-copd-130", "decision": "no", "note": "khác mức liều ICS"}
+{"atom_id": "A-2131_2026-p001-055", "record_id": "F-copd-129", "decision": "partial", "note": "ô gộp Thấp/TB của MoH (100) vs GINA FF 100 xếp mức thấp; cùng số liều"}
+{"atom_id": "A-2131_2026-p001-055", "record_id": "F-copd-125", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-055", "record_id": "F-copd-123", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-055", "record_id": "F-copd-127", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-056", "record_id": "F-copd-130", "decision": "match", "note": "cùng ICS fluticasone furoate DPI, mức liều cao"}
+{"atom_id": "A-2131_2026-p001-056", "record_id": "F-copd-129", "decision": "no", "note": "khác mức liều ICS"}
+{"atom_id": "A-2131_2026-p001-056", "record_id": "F-copd-125", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-056", "record_id": "F-copd-123", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-056", "record_id": "F-copd-124", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-056", "record_id": "F-copd-128", "decision": "no", "note": "khác hoạt chất ICS (FP) so với mẩu (FF)"}
+{"atom_id": "A-2131_2026-p001-057", "record_id": "F-copd-123", "decision": "match", "note": "cùng fluticasone propionate DPI mức thấp"}
+{"atom_id": "A-2131_2026-p001-057", "record_id": "F-copd-129", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-057", "record_id": "F-copd-125", "decision": "no", "note": "khác mức liều ICS (cao so với thấp)"}
+{"atom_id": "A-2131_2026-p001-057", "record_id": "F-copd-124", "decision": "no", "note": "khác mức liều ICS (trung bình so với thấp)"}
+{"atom_id": "A-2131_2026-p001-057", "record_id": "F-copd-130", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-057", "record_id": "F-copd-126", "decision": "partial", "note": "cùng FP mức thấp; khác dạng dụng cụ (HFA so với DPI)"}
+{"atom_id": "A-2131_2026-p001-058", "record_id": "F-copd-124", "decision": "match", "note": "cùng fluticasone propionate DPI mức trung bình"}
+{"atom_id": "A-2131_2026-p001-058", "record_id": "F-copd-125", "decision": "no", "note": "khác mức liều ICS (cao so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-058", "record_id": "F-copd-123", "decision": "no", "note": "khác mức liều ICS (thấp so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-058", "record_id": "F-copd-130", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-058", "record_id": "F-copd-129", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-058", "record_id": "F-copd-127", "decision": "partial", "note": "cùng FP mức trung bình; khác dạng dụng cụ (HFA so với DPI)"}
+{"atom_id": "A-2131_2026-p001-059", "record_id": "F-copd-125", "decision": "match", "note": "cùng fluticasone propionate DPI mức cao"}
+{"atom_id": "A-2131_2026-p001-059", "record_id": "F-copd-130", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-059", "record_id": "F-copd-123", "decision": "no", "note": "khác mức liều ICS (thấp so với cao)"}
+{"atom_id": "A-2131_2026-p001-059", "record_id": "F-copd-124", "decision": "no", "note": "khác mức liều ICS (trung bình so với cao)"}
+{"atom_id": "A-2131_2026-p001-059", "record_id": "F-copd-129", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-059", "record_id": "F-copd-128", "decision": "partial", "note": "cùng FP mức cao; khác dạng dụng cụ (HFA so với DPI)"}
+{"atom_id": "A-2131_2026-p001-060", "record_id": "F-copd-123", "decision": "partial", "note": "cùng FP mức thấp; khác dạng dụng cụ (DPI so với HFA)"}
+{"atom_id": "A-2131_2026-p001-060", "record_id": "F-copd-129", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-060", "record_id": "F-copd-126", "decision": "match", "note": "cùng fluticasone propionate HFA mức thấp"}
+{"atom_id": "A-2131_2026-p001-060", "record_id": "F-copd-125", "decision": "no", "note": "khác mức liều ICS (cao so với thấp)"}
+{"atom_id": "A-2131_2026-p001-060", "record_id": "F-copd-124", "decision": "no", "note": "khác mức liều ICS (trung bình so với thấp)"}
+{"atom_id": "A-2131_2026-p001-060", "record_id": "F-copd-128", "decision": "no", "note": "khác mức liều ICS (cao so với thấp)"}
+{"atom_id": "A-2131_2026-p001-060", "record_id": "F-copd-127", "decision": "no", "note": "khác mức liều ICS (trung bình so với thấp)"}
+{"atom_id": "A-2131_2026-p001-061", "record_id": "F-copd-124", "decision": "partial", "note": "cùng FP mức trung bình; khác dạng dụng cụ (DPI so với HFA)"}
+{"atom_id": "A-2131_2026-p001-061", "record_id": "F-copd-127", "decision": "match", "note": "cùng fluticasone propionate HFA mức trung bình"}
+{"atom_id": "A-2131_2026-p001-061", "record_id": "F-copd-125", "decision": "no", "note": "khác mức liều ICS (cao so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-061", "record_id": "F-copd-123", "decision": "no", "note": "khác mức liều ICS (thấp so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-061", "record_id": "F-copd-128", "decision": "no", "note": "khác mức liều ICS (cao so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-061", "record_id": "F-copd-126", "decision": "no", "note": "khác mức liều ICS (thấp so với trung bình)"}
+{"atom_id": "A-2131_2026-p001-062", "record_id": "F-copd-125", "decision": "partial", "note": "cùng FP mức cao; khác dạng dụng cụ (DPI so với HFA)"}
+{"atom_id": "A-2131_2026-p001-062", "record_id": "F-copd-130", "decision": "no", "note": "khác hoạt chất ICS (FF) so với mẩu (FP)"}
+{"atom_id": "A-2131_2026-p001-062", "record_id": "F-copd-128", "decision": "match", "note": "cùng fluticasone propionate HFA mức cao"}
+{"atom_id": "A-2131_2026-p001-062", "record_id": "F-copd-123", "decision": "no", "note": "khác mức liều ICS (thấp so với cao)"}
+{"atom_id": "A-2131_2026-p001-062", "record_id": "F-copd-124", "decision": "no", "note": "khác mức liều ICS (trung bình so với cao)"}
+{"atom_id": "A-2131_2026-p001-062", "record_id": "F-copd-127", "decision": "no", "note": "khác mức liều ICS (trung bình so với cao)"}
+{"atom_id": "A-2131_2026-p001-062", "record_id": "F-copd-126", "decision": "no", "note": "khác mức liều ICS (thấp so với cao)"}
+{"atom_id": "A-2131_2026-p001-063", "record_id": "F-copd-172", "decision": "match", "note": "cùng thời gian nín thở sau khi hít thuốc MDI (VA/DoD 10 giây)"}
+{"atom_id": "A-2131_2026-p001-064", "record_id": "F-copd-172", "decision": "no", "note": "khác câu hỏi: thời gian nín thở sau khi hít thuốc (bình hít định liều MDI)"}
+{"atom_id": "A-2131_2026-p001-064", "record_id": "F-copd-173", "decision": "match", "note": "cùng khoảng chờ giữa hai liều xịt MDI (MoH ≥30 giây; VA/DoD ≥60 giây)"}
+{"atom_id": "A-2131_2026-p001-064", "record_id": "F-copd-153", "decision": "no", "note": "khác câu hỏi: khoảng cách giữa các liều SABA hít (pMDI) sau 2–3 liều đầu trong đợt cấp BPTNMT"}
+{"atom_id": "A-2131_2026-p001-068", "record_id": "F-copd-078", "decision": "no", "note": "khác câu hỏi: BPTNMT có khó thở/giảm gắng sức: thuốc giãn phế quản kéo dài (so với đơn trị)"}
+{"atom_id": "A-2131_2026-p001-070", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm E (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-070", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-070", "record_id": "F-copd-078", "decision": "no", "note": "khác câu hỏi: BPTNMT có khó thở/giảm gắng sức: thuốc giãn phế quản kéo dài (so với đơn trị)"}
+{"atom_id": "A-2131_2026-p001-073", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm E (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-073", "record_id": "F-copd-009", "decision": "match", "note": "cùng thuốc khởi trị duy trì nhóm B chưa điều trị (LABA+LAMA)"}
+{"atom_id": "A-2131_2026-p001-074", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm E (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-074", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-075", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm E (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-075", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-077", "record_id": "F-copd-132", "decision": "no", "note": "khác câu hỏi: chẩn đoán phân biệt hen với BPTNMT (người lớn): mức tăng FEV1 (mL) sau test giãn phế quản "}
+{"atom_id": "A-2131_2026-p001-078", "record_id": "F-copd-010", "decision": "match", "note": "cùng thuốc khởi trị duy trì nhóm E chưa điều trị (LABA+LAMA)"}
+{"atom_id": "A-2131_2026-p001-078", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-079", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm E (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-079", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-080", "record_id": "F-copd-147", "decision": "no", "note": "khác câu hỏi: BCAT máu để nâng bậc lên LABA+LAMA+ICS ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-080", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-082", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm E (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-082", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-083", "record_id": "F-copd-010", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm E (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-087", "record_id": "F-copd-158", "decision": "no", "note": "khác câu hỏi: số lần nhập viện vì đợt cấp trong năm trước làm tăng chỉ định thêm roflumilast (đang LABA+"}
+{"atom_id": "A-2131_2026-p001-088", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p001-090", "record_id": "F-copd-177", "decision": "no", "note": "khác câu hỏi: BMI thấp là tiêu chí suy dinh dưỡng (GLIM), người > 70 tuổi"}
+{"atom_id": "A-2131_2026-p001-090", "record_id": "F-copd-175", "decision": "no", "note": "khác câu hỏi: BMI thấp là tiêu chí suy dinh dưỡng (GLIM), người < 70 tuổi"}
+{"atom_id": "A-2131_2026-p001-090", "record_id": "F-copd-178", "decision": "no", "note": "khác câu hỏi: BMI thấp là tiêu chí suy dinh dưỡng (GLIM), người châu Á > 70 tuổi"}
+{"atom_id": "A-2131_2026-p001-090", "record_id": "F-copd-176", "decision": "no", "note": "khác câu hỏi: BMI thấp là tiêu chí suy dinh dưỡng (GLIM), người châu Á < 70 tuổi"}
+{"atom_id": "A-2131_2026-p001-090", "record_id": "F-copd-180", "decision": "no", "note": "khác câu hỏi: BMI xác định người BPTNMT nặng suy dinh dưỡng (chuyển chuyên gia dinh dưỡng)"}
+{"atom_id": "A-2131_2026-p001-091", "record_id": "F-copd-146", "decision": "no", "note": "khác câu hỏi: BCAT máu (%) là yếu tố nguy cơ viêm phổi ở người BPTNMT (khi cân nhắc ICS)"}
+{"atom_id": "A-2131_2026-p001-092", "record_id": "F-copd-146", "decision": "match", "note": "cùng ngưỡng BCAT máu <2% là yếu tố nguy cơ viêm phổi khi dùng ICS"}
+{"atom_id": "A-2131_2026-p001-092", "record_id": "F-copd-149", "decision": "no", "note": "khác câu hỏi: SaO2 chỉ định thở oxy dài hạn khi kèm tăng áp phổi, phù gợi suy tim sung huyết hoặc đa hồn"}
+{"atom_id": "A-2131_2026-p001-094", "record_id": "F-copd-078", "decision": "match", "note": "cùng việc chuyển từ đơn trị sang LABA+LAMA khi còn khó thở (ATS 2020)"}
+{"atom_id": "A-2131_2026-p001-099", "record_id": "F-copd-078", "decision": "no", "note": "khác câu hỏi: BPTNMT có khó thở/giảm gắng sức: thuốc giãn phế quản kéo dài (so với đơn trị)"}
+{"atom_id": "A-2131_2026-p001-100", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-100", "record_id": "F-copd-147", "decision": "no", "note": "khác câu hỏi: BCAT máu để nâng bậc lên LABA+LAMA+ICS ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-101", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-102", "record_id": "F-copd-147", "decision": "no", "note": "khác câu hỏi: BCAT máu để nâng bậc lên LABA+LAMA+ICS ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-102", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-103", "record_id": "F-copd-009", "decision": "no", "note": "khác câu hỏi: khởi trị thuốc duy trì BPTNMT nhóm B (chưa từng điều trị duy trì)"}
+{"atom_id": "A-2131_2026-p001-104", "record_id": "F-copd-147", "decision": "partial", "note": "cùng ngưỡng BCAT ≥100 để thêm ICS; GOLD áp cho người đang LABA+ICS, mẩu đang LABA+LAMA"}
+{"atom_id": "A-2131_2026-p001-104", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-106", "record_id": "F-copd-148", "decision": "no", "note": "khác câu hỏi: BCAT máu dưới đó chuyển sang LABA+LAMA ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-106", "record_id": "F-copd-147", "decision": "no", "note": "khác câu hỏi: BCAT máu để nâng bậc lên LABA+LAMA+ICS ở người đang LABA+ICS còn đợt cấp"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-142", "decision": "partial", "note": "cùng roflumilast, FEV1<50% và viêm phế quản mạn; GOLD áp cho người đang ICS+LABA+LAMA"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-140", "decision": "match", "note": "cùng roflumilast ở LABA+LAMA, BCAT<100, FEV1<50% và viêm phế quản mạn"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-163", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-162", "decision": "no", "note": "khác câu hỏi: thuốc giãn phế quản trong đợt cấp BPTNMT tại tuyến chăm sóc ban đầu"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-141", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA+ICS mà vẫn còn đợt cấp: người hiện không hút thuốc"}
+{"atom_id": "A-2131_2026-p001-107", "record_id": "F-copd-139", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA, bạch cầu ái toan < 100/µL mà vẫn còn đợt cấp: người hiện kh"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-141", "decision": "partial", "note": "cùng azithromycin ở người từng hút thuốc; GOLD áp cho người đang ICS+LABA+LAMA"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-139", "decision": "match", "note": "cùng azithromycin thêm vào LABA+LAMA, BCAT<100, người từng hút thuốc (không hút hiện tại)"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-142", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA+ICS mà vẫn còn đợt cấp: FEV1 < 50%, viêm phế quản mạn và từn"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-154", "decision": "no", "note": "khác câu hỏi: thuốc thay thế corticosteroid toàn thân trong đợt cấp BPTNMT (dạng khí dung)"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-143", "decision": "no", "note": "khác câu hỏi: corticosteroid trong điều trị đợt cấp BPTNMT (toàn thân hoặc khí dung)"}
+{"atom_id": "A-2131_2026-p001-109", "record_id": "F-copd-140", "decision": "no", "note": "khác câu hỏi: thuốc thêm khi đang LABA+LAMA, bạch cầu ái toan < 100/µL mà vẫn còn đợt cấp: FEV1 < 50%, v"}

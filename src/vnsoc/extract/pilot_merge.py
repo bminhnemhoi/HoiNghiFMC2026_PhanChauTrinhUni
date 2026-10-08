@@ -39,6 +39,14 @@ def load_topics(d: Path, only: str | None = None) -> list[dict]:
     return atoms
 
 
+def _num_text(x) -> str:
+    """A recorded number as a source would print it: '1000000' (never '1e+06'), '0.5', '12.5'."""
+    x = float(x)
+    if x.is_integer():
+        return str(int(x))
+    return ("%.10f" % x).rstrip("0").rstrip(".")
+
+
 def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
     """Code-level evidence check of foreign values: hash must not be an anti-bot page; the recorded numbers / drug
     names should occur in the cached source text (a warning, not a rejection: a value may be derived, e.g. mg/kg
@@ -69,7 +77,7 @@ def source_warnings(atom: dict, blocks: set[str], root=None) -> list[str]:
         for it in f["values"]:
             toks = []
             if it.get("lo") is not None:
-                toks += [f"{it['lo']:g}", f"{it['hi']:g}"]
+                toks += [_num_text(it['lo']), _num_text(it['hi'])]
             if it.get("sys") is not None:
                 toks += [f"{it['sys']:g}/{it['dia']:g}"]
             if it.get("seq"):

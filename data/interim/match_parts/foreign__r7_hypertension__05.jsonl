@@ -1,0 +1,197 @@
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-240", "decision": "match", "note": "cùng thời điểm bắt đầu aspirin dự phòng TSG (ACOG trước 16 tuần)"}
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-239", "decision": "match", "note": "cùng tuổi thai bắt đầu aspirin (ACOG 12–28 tuần, tốt nhất <16)"}
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-202", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-201", "decision": "match", "note": "cùng thời điểm bắt đầu aspirin dự phòng TSG (ISSHP trước 16 tuần)"}
+{"atom_id": "A-1154_2024-373", "record_id": "F-hypertension-202", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-373", "record_id": "F-hypertension-239", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-373", "record_id": "F-hypertension-240", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-373", "record_id": "F-hypertension-201", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-389", "record_id": "F-hypertension-238", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-389", "record_id": "F-hypertension-205", "decision": "partial", "note": "cùng liều calci bổ sung/ngày dự phòng TSG; bản ghi chỉ nêu chế độ ăn ít calci (≥500 mg)"}
+{"atom_id": "A-1154_2024-389", "record_id": "F-hypertension-203", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-390", "record_id": "F-hypertension-206", "decision": "match", "note": "cùng ngưỡng lượng calci ăn vào định nghĩa chế độ ăn ít calci (ISSHP <900 mg/ngày)"}
+{"atom_id": "A-1154_2024-390", "record_id": "F-hypertension-205", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-390", "record_id": "F-hypertension-238", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-390", "record_id": "F-hypertension-203", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-393", "record_id": "F-hypertension-273", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-393", "record_id": "F-hypertension-151", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-393", "record_id": "F-hypertension-150", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-393", "record_id": "F-hypertension-271", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-393", "record_id": "F-hypertension-272", "decision": "match", "note": "cùng điểm cắt sFlt-1/PlGF loại trừ TSG (ISSHP ≤38 ví dụ Roche; mẩu Elecsys 33)"}
+{"atom_id": "A-1154_2024-394", "record_id": "F-hypertension-271", "decision": "match", "note": "cùng điểm cắt sFlt-1/PlGF hỗ trợ chẩn đoán TSG (ISSHP >38 ví dụ Roche; mẩu 85)"}
+{"atom_id": "A-1154_2024-394", "record_id": "F-hypertension-273", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-394", "record_id": "F-hypertension-151", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-394", "record_id": "F-hypertension-150", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-395", "record_id": "F-hypertension-273", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-395", "record_id": "F-hypertension-151", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-395", "record_id": "F-hypertension-150", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-395", "record_id": "F-hypertension-271", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-395", "record_id": "F-hypertension-272", "decision": "match", "note": "cùng điểm cắt sFlt-1/PlGF loại trừ TSG (ISSHP ≤38; mẩu Elecsys 33)"}
+{"atom_id": "A-1154_2024-396", "record_id": "F-hypertension-271", "decision": "match", "note": "cùng điểm cắt sFlt-1/PlGF hỗ trợ chẩn đoán TSG (ISSHP >38; mẩu 110)"}
+{"atom_id": "A-1154_2024-396", "record_id": "F-hypertension-273", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-396", "record_id": "F-hypertension-151", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-396", "record_id": "F-hypertension-150", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-397", "record_id": "F-hypertension-273", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-397", "record_id": "F-hypertension-151", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-397", "record_id": "F-hypertension-150", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-397", "record_id": "F-hypertension-271", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-398", "record_id": "F-hypertension-273", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-398", "record_id": "F-hypertension-151", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-398", "record_id": "F-hypertension-150", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-398", "record_id": "F-hypertension-271", "decision": "match", "note": "cùng điểm cắt sFlt-1/PlGF dự báo/chẩn đoán TSG (ISSHP >38; mẩu >38)"}
+{"atom_id": "A-1154_2024-403", "record_id": "F-hypertension-183", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-403", "record_id": "F-hypertension-182", "decision": "match", "note": "cùng ngưỡng HATT của phân độ 'bình thường' (AHA 2025 <120; mẩu <130)"}
+{"atom_id": "A-1154_2024-403", "record_id": "F-hypertension-176", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-403", "record_id": "F-hypertension-175", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-403", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-404", "record_id": "F-hypertension-183", "decision": "match", "note": "cùng ngưỡng HATTr của phân độ 'bình thường' (AHA 2025 <80; mẩu <85)"}
+{"atom_id": "A-1154_2024-404", "record_id": "F-hypertension-182", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-404", "record_id": "F-hypertension-176", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-404", "record_id": "F-hypertension-175", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-404", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-404", "record_id": "F-hypertension-181", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-405", "record_id": "F-hypertension-176", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-405", "record_id": "F-hypertension-175", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-405", "record_id": "F-hypertension-174", "decision": "match", "note": "cùng khoảng HATT nhóm tiền THA/bình thường cao (AHA 2025 'elevated' 120–129; mẩu 130–139)"}
+{"atom_id": "A-1154_2024-405", "record_id": "F-hypertension-183", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-405", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-406", "record_id": "F-hypertension-176", "decision": "match", "note": "cùng khoảng HATTr nhóm tiền THA/bình thường cao (JNC7 80–89; mẩu 85–89)"}
+{"atom_id": "A-1154_2024-406", "record_id": "F-hypertension-175", "decision": "match", "note": "cùng ngưỡng HATTr nhóm tiền THA/bình thường cao (AHA 2025 <80; mẩu 85–89)"}
+{"atom_id": "A-1154_2024-406", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-406", "record_id": "F-hypertension-183", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-406", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-407", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-407", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-407", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-407", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-408", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-408", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-408", "record_id": "F-hypertension-177", "decision": "match", "note": "cùng khoảng HATTr của THA độ/giai đoạn 1 (AHA 2025 80–89; mẩu 90–99)"}
+{"atom_id": "A-1154_2024-408", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-409", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-409", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-409", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-410", "record_id": "F-hypertension-179", "decision": "match", "note": "cùng ngưỡng HATTr của THA độ/giai đoạn 2 (JNC7 ≥100; mẩu ≥100)"}
+{"atom_id": "A-1154_2024-410", "record_id": "F-hypertension-178", "decision": "match", "note": "cùng ngưỡng HATTr của THA độ/giai đoạn 2 (AHA 2025 ≥90; mẩu ≥100)"}
+{"atom_id": "A-1154_2024-410", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-410", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-411", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-411", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-411", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-411", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-411", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-411", "record_id": "F-hypertension-197", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-412", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-412", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-412", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-412", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-412", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-412", "record_id": "F-hypertension-197", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-413", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-413", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-413", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-413", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-413", "record_id": "F-hypertension-197", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-413", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-414", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-414", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-414", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-414", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-414", "record_id": "F-hypertension-197", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-414", "record_id": "F-hypertension-181", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-425", "record_id": "F-hypertension-208", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-428", "record_id": "F-hypertension-267", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-428", "record_id": "F-hypertension-188", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-428", "record_id": "F-hypertension-288", "decision": "partial", "note": "cùng ngưỡng bắt đầu thuốc; bản ghi THA thai kỳ/tổn thương cơ quan đích, mẩu mọi phân loại"}
+{"atom_id": "A-1154_2024-428", "record_id": "F-hypertension-195", "decision": "match", "note": "cùng ngưỡng bắt đầu thuốc hạ áp mọi thể THA thai kỳ (ISSHP ≥140/90)"}
+{"atom_id": "A-1154_2024-428", "record_id": "F-hypertension-114", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-428", "record_id": "F-hypertension-115", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-428", "record_id": "F-hypertension-237", "decision": "partial", "note": "cùng ngưỡng bắt đầu thuốc 140/90; bản ghi chỉ THA mạn khi mang thai, mẩu mọi phân loại"}
+{"atom_id": "A-1154_2024-429", "record_id": "F-hypertension-267", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-429", "record_id": "F-hypertension-188", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-429", "record_id": "F-hypertension-184", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-429", "record_id": "F-hypertension-196", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-429", "record_id": "F-hypertension-288", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-429", "record_id": "F-hypertension-195", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-429", "record_id": "F-hypertension-263", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-430", "record_id": "F-hypertension-197", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-430", "record_id": "F-hypertension-198", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-430", "record_id": "F-hypertension-286", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-430", "record_id": "F-hypertension-181", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-431", "record_id": "F-hypertension-200", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-431", "record_id": "F-hypertension-199", "decision": "match", "note": "cùng thuốc hạ áp đầu tay cho THA không nặng/nhẹ trong thai kỳ (ISSHP)"}
+{"atom_id": "A-1154_2024-431", "record_id": "F-hypertension-118", "decision": "no", "note": "bản ghi mã hóa nhóm thuốc (chẹn beta) không so được với danh sách INN của mẩu — ghép tạo xung đột giả"}
+{"atom_id": "A-1154_2024-432", "record_id": "F-hypertension-200", "decision": "match", "note": "cùng thuốc hạ áp tĩnh mạch ưu tiên cho THA nặng trong thai kỳ (ISSHP)"}
+{"atom_id": "A-1154_2024-432", "record_id": "F-hypertension-199", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-433", "record_id": "F-hypertension-200", "decision": "partial", "note": "cùng thuốc cho THA nặng; bản ghi không tách đầu tay/thay thế (nifedipine, labetalol, hydralazine)"}
+{"atom_id": "A-1154_2024-433", "record_id": "F-hypertension-199", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-434", "record_id": "F-hypertension-200", "decision": "match", "note": "cùng thuốc hạ áp đường uống cho THA nặng trong thai kỳ (ISSHP)"}
+{"atom_id": "A-1154_2024-434", "record_id": "F-hypertension-199", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-436", "record_id": "F-hypertension-200", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-436", "record_id": "F-hypertension-199", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-436", "record_id": "F-hypertension-249", "decision": "match", "note": "cùng thuốc xử trí phù phổi cấp ở THA nặng/TSG nặng (WHO furosemide)"}
+{"atom_id": "A-1154_2024-436", "record_id": "F-hypertension-250", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-438", "record_id": "F-hypertension-285", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở THA thai kỳ không triệu chứng (ISH 37 tuần)"}
+{"atom_id": "A-1154_2024-438", "record_id": "F-hypertension-227", "decision": "partial", "note": "cùng tuổi thai chấm dứt thai kỳ; bản ghi tiền sản giật không biến chứng, mẩu THA thai kỳ"}
+{"atom_id": "A-1154_2024-438", "record_id": "F-hypertension-228", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở THA thai kỳ đơn thuần (ISSHP 37–39+6)"}
+{"atom_id": "A-1154_2024-438", "record_id": "F-hypertension-265", "decision": "partial", "note": "cùng tuổi thai chấm dứt thai kỳ; bản ghi TSG nặng đủ tháng, mẩu THA thai kỳ không triệu chứng"}
+{"atom_id": "A-1154_2024-439", "record_id": "F-hypertension-227", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở tiền sản giật không biến chứng (ISSHP ≥37+0)"}
+{"atom_id": "A-1154_2024-439", "record_id": "F-hypertension-285", "decision": "match", "note": "cùng tuổi thai chấm dứt thai kỳ ở TSG không triệu chứng (ISH 37 tuần)"}
+{"atom_id": "A-1154_2024-439", "record_id": "F-hypertension-228", "decision": "partial", "note": "cùng tuổi thai chấm dứt thai kỳ; bản ghi THA thai kỳ đơn thuần, mẩu tiền sản giật"}
+{"atom_id": "A-1154_2024-439", "record_id": "F-hypertension-201", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-439", "record_id": "F-hypertension-212", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-439", "record_id": "F-hypertension-266", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-446", "record_id": "F-hypertension-284", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-446", "record_id": "F-hypertension-232", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-1154_2024-446", "record_id": "F-hypertension-233", "decision": "partial", "note": "cùng thời điểm tái khám sau THA thai kỳ (ISSHP 3 tháng); bản ghi khám lại HA/xét nghiệm, mẩu khám tim mạch"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-186", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-185", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-260", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-259", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-008", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-002", "record_id": "F-hypertension-005", "decision": "no", "note": "bản ghi mã hóa cặp HA (HATT/HATTr), mẩu chỉ một thành phần — ghép tạo xung đột giả"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-186", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-185", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-260", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-259", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-008", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-003", "record_id": "F-hypertension-005", "decision": "no", "note": "bản ghi mã hóa cặp HA (HATT/HATTr), mẩu chỉ một thành phần — ghép tạo xung đột giả"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-186", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-185", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-260", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-259", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-008", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-004", "record_id": "F-hypertension-006", "decision": "no", "note": "bản ghi mã hóa cặp HA (HATT/HATTr), mẩu chỉ một thành phần — ghép tạo xung đột giả"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-186", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-185", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-260", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-259", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-179", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-178", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-008", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-005", "record_id": "F-hypertension-006", "decision": "no", "note": "bản ghi mã hóa cặp HA (HATT/HATTr), mẩu chỉ một thành phần — ghép tạo xung đột giả"}
+{"atom_id": "A-3192_2010-006", "record_id": "F-hypertension-183", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-006", "record_id": "F-hypertension-182", "decision": "match", "note": "cùng ngưỡng HATT nhóm HA tối ưu/bình thường (AHA 2025 <120)"}
+{"atom_id": "A-3192_2010-006", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-006", "record_id": "F-hypertension-176", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-006", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-007", "record_id": "F-hypertension-183", "decision": "match", "note": "cùng ngưỡng HATTr nhóm HA tối ưu/bình thường (AHA 2025 <80)"}
+{"atom_id": "A-3192_2010-007", "record_id": "F-hypertension-182", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-007", "record_id": "F-hypertension-177", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-007", "record_id": "F-hypertension-176", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-007", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-008", "record_id": "F-hypertension-176", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-008", "record_id": "F-hypertension-175", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-008", "record_id": "F-hypertension-174", "decision": "partial", "note": "cùng dải HATT 120–129 nhưng AHA gọi 'elevated', mẩu 'bình thường'"}
+{"atom_id": "A-3192_2010-008", "record_id": "F-hypertension-183", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-008", "record_id": "F-hypertension-182", "decision": "match", "note": "cùng nhóm 'bình thường' (AHA 2025 HATT <120; mẩu 120–129)"}
+{"atom_id": "A-3192_2010-009", "record_id": "F-hypertension-176", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-009", "record_id": "F-hypertension-175", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-009", "record_id": "F-hypertension-174", "decision": "no", "note": "khác slot/câu hỏi hoặc quần thể với mẩu"}
+{"atom_id": "A-3192_2010-009", "record_id": "F-hypertension-183", "decision": "match", "note": "cùng nhóm 'bình thường' (AHA 2025 HATTr <80; mẩu 80–84)"}
