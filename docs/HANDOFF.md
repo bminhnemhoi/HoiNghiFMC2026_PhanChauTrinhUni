@@ -296,3 +296,34 @@ tb 15–16, hypertension 04 + r6 copd 01, r5 hepatitis 03, resp 03, malaria 03, 
 - Vòng r7: 70 lô (`logs/wf/review/foreign__r7_*`), đang xét (tb 02–04 chưa giao). Sau r7 + hepatitis: dựng lại kho gộp →
   ứng viên → r8 (bản ghi malaria +86, hepatitis) → attach + summary → DR2.
 - HG2.9: hướng dẫn `state/gates/HG2.9_submit.md` + `scripts/prereg_finalize.py` (chờ người dùng quyết 17 mục D13–D30).
+
+## 12. TẠM DỪNG 8/10/2026 ~10:30 theo yêu cầu người dùng — trạng thái và cách làm tiếp
+
+**Lý do dừng phụ:** agent con chạm giới hạn sử dụng theo TUẦN của tài khoản ("weekly limit · resets 5am", GMT+7) lúc
+~10:15 — 12 agent xét cặp r7 dừng giữa chừng; phần đã ghi được kiểm và commit (mọi lô commit đều phủ đúng cặp).
+
+**Số đo (attach + summary lúc 10:25, tạm thời):** kho gộp 3.912 bản ghi (EU_UK 717, OTHER 694, US 872, WHO_global 1.600,
+WHO_WPRO 29; loại 0). Mẩu: xung đột **934 (đủ điều kiện xác nhận 857), 625 nhóm — DR2 ĐẠT** (≥ 400, ≥ 25); concordant 2.565;
+indistinguishable 12; không đối chiếu 12.162. Attach loại 44 cặp (không tương thích kiểu/đơn vị — gồm 9 dòng r7 agent
+cố ý giữ match/partial: cardio 04, ckd 01/03, hypertension 03). Đây là số TẠM: còn 11 lô r7, vòng r8 và kiểm kép AI.
+Task: T2.6b ĐÓNG (8/10). `results/tables/conflict_summary.csv` cập nhật.
+
+**Việc còn lại theo thứ tự (phiên sau):**
+1. Bật máy chủ Ollama của đề tài nếu cần ứng viên: `powershell -ExecutionPolicy Bypass -File scripts\ollama_d.ps1`.
+2. Xét nốt 11 lô r7 (prompt `scripts/workflows/prompts/foreign_pair_review.md`, Sonnet, ≤ 4 lô/agent, thư mục tạm riêng):
+   hiv_pmtct 04, 08, 15, 18; hypertension 06, 07; dengue_hfmd 04; tb 01–04. Kiểm: `review check` + `batch_pairs_match.py`.
+3. Vòng r8: `$PY -m vnsoc.match.foreign_store` (đã dựng 10:25) → `$PY -m vnsoc.match.candidates` (~6 phút) →
+   `$PY -m vnsoc.match.review batches foreign --pairs 200 --tag r8` (bản ghi malaria +86, hepatitis +101, match_suggest mới).
+4. Xét lại bản cũ 1740/2026 với 3310/2019 đúng (D45): 3 lô `logs/wf/review/superseded__d45_1740_2026__001|002.jsonl`,
+   `superseded__d45nf_1740_2026__001.jsonl` (prompt `scripts/workflows/prompts/superseded_review.md`).
+5. attach + summary → số xung đột mới; mồi cho mẩu xung đột mới (`$PY -m vnsoc.match.decoy_proposals status|batches`,
+   prompt `decoy_proposal.md`); thêm cơ chế "không có mồi" cho 21 mẩu không có mồi hợp lệ (decoy__01: 5, decoy__02: 16).
+6. T3.4 kiểm kép AI toàn bộ mẩu xung đột (`review/adjudication_rubric.md` gồm 4b/4c; `scripts/workflows/adjudication.py`;
+   prompt `conflict_adjudication.md`); mẫu QC (`$PY -m vnsoc.review_ui qc`) → T3.10 → đóng băng mẩu v1 (T3.12).
+7. T2.7 đóng băng kho hướng dẫn: KHÔNG trước 15/10/2026 (`/freeze corpus`; DR2 đã đạt → không cần thêm văn bản).
+8. Việc tiếp theo kho (không chặn): `review/foreign_audit/*_followup.md`, các mục "cần người kiểm" trong báo cáo
+   `*_targeted_u.md` (ví dụ ACT không tên, giá trị suy luận, "vitamin K" không INN, cặp num↔bp/cat không so được).
+
+**Người dùng (gấp):** HG2.9 OSF — hạn nội bộ 7/10 đã qua, phải trước đóng băng 15/10: `state/gates/HG2.9_submit.md` (17 mục
+D13–D30 chờ quyết; khuyến nghị chấp nhận mặc định; Claude chạy `scripts/prereg_finalize.py` + `scripts/prereg_snapshot.py
+--pdf` sau khi người dùng quyết). HG1.9 (FMC), HG2.6c (ESC A/B/C, khuyến nghị B).

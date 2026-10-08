@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-02T12:06:55+07:00",
+ "updated": "2026-10-08T10:33:33+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -3391,7 +3391,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "in_progress",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-02T02:00:21+07:00",
@@ -3402,6 +3402,11 @@
      "t": "2026-10-02T07:09:08+07:00",
      "event": "start",
      "note": ""
+    },
+    {
+     "t": "2026-10-08T10:33:33+07:00",
+     "event": "done",
+     "note": "12/12 nhóm kiểm độc lập; mọi nhóm KHÔNG ĐẠT có <nhóm>_update.md; kho gộp 3.912 bản ghi, loại 0; cổng kiểm chặt (D43/D44: nhãn thuốc, số trang, PDF quét, bí danh thuốc); thu thập có đích vòng 2 cho 12 nhóm (+~1.000 bản ghi); nguồn bị chặn ghi sổ nguồn để người dùng lấy tay"
     }
    ],
    "note": "",

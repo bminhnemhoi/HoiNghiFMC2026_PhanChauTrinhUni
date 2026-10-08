@@ -86,3 +86,5 @@
 - 2026-10-02T13:00:20+07:00 · nén ngữ cảnh (auto); đang làm: T2.6b
 - 2026-10-02T13:56:54+07:00 · TẠM DỪNG (state/PAUSE)
 - 2026-10-08T02:57:21+07:00 · CHẠY TIẾP (bỏ state/PAUSE)
+- 2026-10-08T10:33:33+07:00 · T2.6b XONG · Cập nhật kho nước ngoài theo kiểm độc lập 12 nhóm (sửa lỗi, ấn bản hiện hành, nguồn chủ chốt thiếu, tách bản ghi gộp) · 12/12 nhóm kiểm độc lập; mọi nhóm KHÔNG ĐẠT có <nhóm>_update.md; kho gộp 3.912 bản ghi, loại 0; cổng kiểm chặt (D43/D44: nhãn thuốc, số trang, PDF quét, bí danh thuốc); thu thập có đích vòng 2 cho 12 nhóm (+~1.000 bản ghi); nguồn bị chặn ghi sổ nguồn để người dùng lấy tay
+- 2026-10-08T10:33:55+07:00 · TẠM DỪNG (state/PAUSE)
