@@ -327,3 +327,7 @@ Task: T2.6b ĐÓNG (8/10). `results/tables/conflict_summary.csv` cập nhật.
 **Người dùng (gấp):** HG2.9 OSF — hạn nội bộ 7/10 đã qua, phải trước đóng băng 15/10: `state/gates/HG2.9_submit.md` (17 mục
 D13–D30 chờ quyết; khuyến nghị chấp nhận mặc định; Claude chạy `scripts/prereg_finalize.py` + `scripts/prereg_snapshot.py
 --pdf` sau khi người dùng quyết). HG1.9 (FMC), HG2.6c (ESC A/B/C, khuyến nghị B).
+
+**Cập nhật 8/10 tối:** HG1.9, HG2.6c (A), HG2.9 ĐÃ ĐÓNG. OSF: https://osf.io/jcwkd (DOI 10.17605/OSF.IO/JCWKD), bản bất
+biến `prereg/submitted/` (T2.11 xong). Từ nay mọi thay đổi so với bản đăng ký → `prereg/addenda/` + DECISIONS. Không còn
+việc chờ người dùng; phiên sau bắt đầu từ bước 1 của §12.
