@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-08T10:43:09+07:00",
+ "updated": "2026-10-08T20:38:07+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -852,8 +852,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-10-08T20:37:58+07:00",
+     "event": "human_done",
+     "note": "OSF https://osf.io/jcwkd, DOI 10.17605/OSF.IO/JCWKD, đăng ký 8/10/2026; bản bất biến prereg/submitted/"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -881,8 +887,19 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-10-08T20:38:07+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-10-08T20:38:07+07:00",
+     "event": "done",
+     "note": "prereg/submitted/: osf_preregistration.md (sha 5162f4d4…), PDF (sha e5c3f557…, trùng tệp đính kèm trên OSF), analysis_plan.zip; OSF https://osf.io/jcwkd, DOI 10.17605/OSF.IO/JCWKD. Từ nay mọi thay đổi là addendum."
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -3439,12 +3456,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-02T12:06:55+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-10-08T20:37:58+07:00",
+     "event": "human_done",
+     "note": "Tác giả chọn A (8/10/2026): giữ con số ESC/ESH + trích dẫn + vị trí; rủi ro nêu trong bài và bản đăng ký §6.8 (D46)"
     }
    ],
    "note": "",

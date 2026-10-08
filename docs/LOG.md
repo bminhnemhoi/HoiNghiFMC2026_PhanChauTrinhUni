@@ -89,3 +89,7 @@
 - 2026-10-08T10:33:33+07:00 · T2.6b XONG · Cập nhật kho nước ngoài theo kiểm độc lập 12 nhóm (sửa lỗi, ấn bản hiện hành, nguồn chủ chốt thiếu, tách bản ghi gộp) · 12/12 nhóm kiểm độc lập; mọi nhóm KHÔNG ĐẠT có <nhóm>_update.md; kho gộp 3.912 bản ghi, loại 0; cổng kiểm chặt (D43/D44: nhãn thuốc, số trang, PDF quét, bí danh thuốc); thu thập có đích vòng 2 cho 12 nhóm (+~1.000 bản ghi); nguồn bị chặn ghi sổ nguồn để người dùng lấy tay
 - 2026-10-08T10:33:55+07:00 · TẠM DỪNG (state/PAUSE)
 - 2026-10-08T10:43:09+07:00 · HG1.9 (người dùng) XONG · Người dùng xác nhận đã nộp abstract FMC (8/10/2026, không kèm mã nộp)
+- 2026-10-08T20:37:58+07:00 · HG2.9 (người dùng) XONG · OSF https://osf.io/jcwkd, DOI 10.17605/OSF.IO/JCWKD, đăng ký 8/10/2026; bản bất biến prereg/submitted/
+- 2026-10-08T20:37:58+07:00 · HG2.6c (người dùng) XONG · Tác giả chọn A (8/10/2026): giữ con số ESC/ESH + trích dẫn + vị trí; rủi ro nêu trong bài và bản đăng ký §6.8 (D46)
+- 2026-10-08T20:38:07+07:00 · T2.11 bắt đầu · Lưu bản đăng ký đã nộp (bất biến) và mã băm
+- 2026-10-08T20:38:07+07:00 · T2.11 XONG · Lưu bản đăng ký đã nộp (bất biến) và mã băm · prereg/submitted/: osf_preregistration.md (sha 5162f4d4…), PDF (sha e5c3f557…, trùng tệp đính kèm trên OSF), analysis_plan.zip; OSF https://osf.io/jcwkd, DOI 10.17605/OSF.IO/JCWKD. Từ nay mọi thay đổi là addendum.
