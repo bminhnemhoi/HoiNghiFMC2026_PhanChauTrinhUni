@@ -1,0 +1,12 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-6101_2019-006,pass,pass,pass,pass,
+A-678_2025-037,pass,fail,pass,fail,NPH lúc đi ngủ không phải thời điểm trong thai kỳ.
+A-678_2025-038,pass,unsure,pass,unsure,"5 tháng vượt khoảng từng dùng cho tenofovir sau sinh (0-4 tuần, 3 tháng)."
+A-678_2025-044,pass,unsure,pass,unsure,36 giờ vượt hạn tiêm vắc xin sơ sinh (12-24 giờ); nguồn mồi là ngừng ACE-I.
+A-678_2025-077,pass,unsure,pass,unsure,20 ngày vượt khoảng cách giữa hai liều từng dùng (7-14 ngày).
+A-678_2025-122,fail,fail,pass,fail,"Adrenalin khí dung không phải phác đồ ARV; nguồn có 3 thuốc, mồi 1."
+A-678_2025-140,pass,pass,pass,pass,
+A-TT51_2017-018,pass,unsure,pass,unsure,36 giờ theo dõi phản vệ ít gặp (từng dùng 6-24 giờ); nguồn mồi là ngừng ACE-I.
+A-TT51_2017-033,pass,pass,pass,pass,
+A-TT51_2017-068,pass,pass,pass,pass,
+A-TT51_2017-091,pass,unsure,pass,unsure,36 giờ theo dõi phản vệ ít gặp (từng dùng 6-24 giờ); nguồn mồi là ngừng ACE-I.

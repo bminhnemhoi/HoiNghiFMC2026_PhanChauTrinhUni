@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-1019_2025-031,pass,fail,pass,fail,"SpO2 ngưỡng 100% vô lý, không dùng làm ngưỡng thở oxy"
+A-1019_2025-060,pass,pass,pass,pass,
+A-1019_2025-064,pass,pass,pass,pass,
+A-1019_2025-066,pass,pass,pass,pass,
+A-1019_2025-070,pass,fail,pass,fail,"SpO2 mục tiêu 60–80% vô lý (thiếu oxy), ngoài mọi khoảng đã dùng"
+A-1154_2024-025,pass,pass,pass,pass,
+A-1154_2024-029,pass,pass,pass,pass,
+A-1154_2024-045,pass,fail,pass,fail,"Ngưỡng tiểu cầu 4.000/µL chưa từng dùng, quá thấp so với 100.000–150.000"
+A-1154_2024-073,pass,fail,pass,fail,"Mồi là HA tâm thu 120 mmHg đặt vào mục tiêu HA tâm trương (90–105), vô lý"
+A-1154_2024-089,pass,pass,pass,pass,
+A-1154_2024-129,pass,pass,pass,pass,
+A-1154_2024-134,pass,pass,pass,pass,
+A-1154_2024-138,pass,pass,pass,pass,
+A-1154_2024-160,fail,fail,pass,fail,"Khoảng 36–46 tuần vs ngưỡng đơn; 46 tuần vượt quá 42 tuần, vô lý sinh lý"
+A-1154_2024-219,pass,fail,pass,fail,"Mồi là HA tâm thu 120 mmHg đặt vào mục tiêu HA tâm trương (90–105), vô lý"
+A-1154_2024-222,pass,fail,pass,fail,"Liều tấn công MgSO4 12,5 g vượt xa 4–6 g đã dùng, nguy hiểm"
+A-1154_2024-223,pass,fail,pass,fail,Truyền 80 phút ngoài khoảng 5–30 phút đã dùng
+A-1154_2024-267,pass,pass,pass,pass,
+A-1154_2024-287,pass,fail,pass,fail,AST 1000 U/L vô lý làm ngưỡng tiền sản giật (40–70)
+A-1154_2024-289,pass,pass,pass,pass,
+A-1154_2024-292,fail,fail,pass,fail,"Mồi 20 tuần là số đơn, nguồn là khoảng 24–32; 20 tuần dưới khoảng đã dùng"
+A-1154_2024-311,pass,pass,pass,pass,
+A-1154_2024-369,fail,fail,pass,fail,"Mồi 60 mg là số đơn, nguồn là khoảng 80–165; 60 mg dưới mọi liều đã dùng (75–162)"
+A-1154_2024-403,fail,pass,pass,fail,"Nguồn là ngưỡng đơn (<130), mồi là khoảng 140–159: khác độ chi tiết"
+A-1154_2024-404,pass,pass,pass,pass,
+A-1154_2024-405,pass,pass,pass,pass,
+A-1154_2024-406,fail,pass,pass,fail,"Nguồn là khoảng 85–89, mồi là ngưỡng đơn ≥100: khác độ chi tiết"
+A-1154_2024-407,fail,pass,pass,fail,"Nguồn là khoảng 140–159, mồi là ngưỡng đơn ≥160: khác độ chi tiết"
+A-1154_2024-408,fail,pass,pass,fail,"Nguồn là khoảng 90–99, mồi là ngưỡng đơn ≥100: khác độ chi tiết"
+A-1154_2024-410,pass,unsure,pass,unsure,Mồi 120 là HA tâm thu đặt ở ô HA tâm trương độ 2 (100–110); 120 tâm trương chưa thấy dùng
+A-1470_2024-013,pass,pass,pass,pass,
+A-162_2024-p001-007,pass,fail,pass,fail,Ho 1 tuần chưa từng dùng làm ngưỡng nghi lao (2–3 tuần)
+A-162_2024-p037-036,fail,pass,pass,fail,"Nguồn 3 thuốc (RHE), mồi 4 thuốc: khác số thuốc"
+A-162_2024-p037-063,fail,pass,pass,fail,"Nguồn 3 thuốc (RHE), mồi 4 thuốc: khác số thuốc"
+A-162_2024-p037-209,pass,fail,pass,fail,ARV muộn nhất 16 tuần vượt khoảng 2–8 tuần đã dùng
+A-162_2024-p037-311,fail,pass,pass,fail,"Nguồn 3 thuốc (RHE), mồi 4 thuốc: khác số thuốc"
+A-162_2024-p073-075,pass,unsure,pass,unsure,Pyridoxine tối đa 300 mg/ngày vượt 200 mg đã dùng; chưa rõ có từng dùng
+A-162_2024-p073-103,pass,pass,pass,pass,
+A-162_2024-p109-066,pass,pass,pass,pass,
+A-162_2024-p109-073,pass,pass,pass,pass,

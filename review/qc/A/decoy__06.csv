@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-5642_2015-p059-292,pass,fail,pass,fail,Adrenalin khí dung không phải kháng sinh thay thế cho Burkholderia.
+A-5642_2015-p059-294,pass,unsure,pass,unsure,Ceftazidim mỗi 4 giờ ít gặp (từng dùng 6-8 giờ); nguồn mồi là đo lại HA.
+A-5904_2019-p001-001,pass,pass,pass,pass,
+A-5904_2019-p001-013,pass,fail,pass,fail,"Khoảng 110-120 mmHg thuộc THA độ 3, không phải khoảng HA tâm trương độ 1."
+A-5904_2019-p001-015,fail,fail,pass,fail,"Nguồn là khoảng, mồi một số có cmp; HA tâm trương 120 không là khoảng độ 2."
+A-5904_2019-p001-035,pass,fail,pass,fail,Mục tiêu HA tâm thu 90-100 mmHg vô lý (từng dùng 120-140).
+A-5904_2019-p001-037,fail,fail,pass,fail,"Nguồn là khoảng, mồi một số có cmp; <120 vô lý làm mục tiêu HA tâm trương."
+A-5904_2019-p001-039,pass,unsure,pass,unsure,"160/110 là ngưỡng THA độ 3, ít dùng làm ngưỡng khởi trị (140-160/90)."
+A-5904_2019-p001-040,pass,unsure,pass,unsure,160/110 ít dùng làm ngưỡng khởi trị (140-160/90).
+A-5904_2019-p001-057,pass,unsure,pass,unsure,4 giờ không dùng chất kích thích vượt khoảng thường dùng (30 phút-2 giờ).
+A-5904_2019-p001-109,pass,fail,pass,fail,"LDL-C 1,8 mmol/L vô lý làm mục tiêu glucose sau ăn (4,4-10)."
+A-5904_2019-p001-175,pass,fail,pass,fail,"Khoảng 110-120 mmHg thuộc THA độ 3, không phải khoảng độ 1."
+A-5904_2019-p001-177,fail,fail,pass,fail,"Nguồn là khoảng, mồi một số có cmp; 120 không là khoảng HA tâm trương độ 2."
+A-5904_2019-p001-232,pass,fail,pass,fail,"LDL-C 1,8 mmol/L vô lý làm mục tiêu glucose sau ăn."
+A-5904_2019-p035-040,fail,fail,pass,fail,"Mồi là phác đồ lao 4HR, không phải nhóm giãn phế quản; nguồn có 2 nhóm, mồi 1."
+A-5904_2019-p035-059,fail,fail,pass,fail,"Nguồn là khoảng 100-120, mồi một số >150; mạch 150 không hợp với đợt cấp trung bình."
+A-5968_2021-p030-122,pass,unsure,pass,unsure,"CD4 ≥ 300 ngoài khoảng từng dùng cho CrAg (100-200), ngược chiều."
+A-5968_2021-p030-126,fail,fail,pass,fail,"Nguồn là một số (12), mồi khoảng 18-20 tháng; vượt khoảng xét nghiệm tải lượng (1-12 tháng)."
+A-5968_2021-p030-138,pass,fail,pass,fail,36 tháng vượt xa khoảng xét nghiệm tải lượng ở mẹ (1-12 tháng).
+A-5968_2021-p030-149,pass,fail,pass,fail,7 ngày (168 giờ) vượt xa hạn bắt đầu ARV sau sinh (4-72 giờ); khác đơn vị.
+A-5968_2021-p030-173,pass,unsure,pass,unsure,Cho bú đến ≥ 36 tháng vượt khoảng từng dùng (6-24 tháng).
+A-5968_2021-p030-177,fail,fail,pass,fail,"Nguồn là một số (12), mồi khoảng 18-20 tháng; vượt khoảng 6-12 tháng."
+A-5968_2021-p059-022,pass,unsure,pass,unsure,"CD4 ≥ 300 ngoài khoảng từng dùng cho CrAg (100-200), ngược chiều."
+A-5968_2021-p059-078,fail,fail,pass,fail,"Nguồn là khoảng 800-900, mồi một số; 2000 mg/ngày vượt xa liều củng cố (400-900)."
+A-5968_2021-p059-143,pass,unsure,pass,unsure,2 lần/ngày không phải số lần dùng thường gặp của clindamycin (3-4).
+A-5968_2021-p059-148,pass,unsure,pass,unsure,2 lần/ngày không phải số lần dùng thường gặp của clindamycin (3-4).
+A-5968_2021-p059-371,pass,fail,pass,fail,Hồng cầu lưới 10 000/µl vô lý làm ngưỡng CD4 (200-350).
+A-5968_2021-p059-376,pass,fail,pass,fail,Hồng cầu lưới 10 000/µl vô lý làm ngưỡng CD4 (200-350).
+A-5968_2021-p059-381,pass,fail,pass,fail,Hồng cầu lưới 10 000/µl vô lý làm ngưỡng CD4 (200-350).
+A-5968_2021-p059-386,fail,fail,pass,fail,"Nguồn là một số (5 tuổi), mồi khoảng 9-26 tuổi (tiêm HPV); không là ngưỡng dự phòng CTX."
+A-5968_2021-p059-443,pass,fail,pass,fail,"Hb < 12 g/dL là ngưỡng thiếu máu nói chung, vô lý làm chống chỉ định (8,5-10)."
+A-5968_2021-p088-130,pass,fail,pass,fail,9 năm vượt xa khoảng cách sàng lọc (3-5 năm).
+A-5968_2021-p088-185,pass,fail,pass,fail,BMI ≥ 23 không là suy dinh dưỡng; ngược chiều so với BMI ≤ 16-19.
+A-5968_2021-p117-088,pass,pass,pass,pass,
+A-5968_2021-p117-089,pass,pass,pass,pass,
+A-5968_2021-p117-095,pass,pass,pass,pass,
+A-5968_2021-p117-128,fail,fail,pass,fail,"Adrenalin khí dung không phải phác đồ ARV; nguồn có 3 thuốc, mồi 1."
+A-5968_2021-p117-137,pass,pass,pass,pass,
+A-5968_2021-p117-299,pass,pass,pass,pass,
+A-5968_2021-p117-413,pass,unsure,pass,unsure,Khoảng cách 7 ngày giữa hai liều FTC vượt khoảng từng dùng (1-4 ngày).

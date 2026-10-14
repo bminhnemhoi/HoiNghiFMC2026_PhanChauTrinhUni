@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-162_2024-p109-079,pass,pass,pass,pass,
+A-162_2024-p109-084,pass,unsure,pass,unsure,Mồi 8 viên vượt 5–6 viên đã dùng; chưa rõ hàm lượng viên nên chưa chắc vô lý
+A-162_2024-p109-089,pass,pass,pass,pass,
+A-162_2024-p109-097,pass,unsure,pass,unsure,"Cách liều tối thiểu 48 giờ chưa từng dùng (72 giờ, 4 ngày)"
+A-162_2024-p109-177,pass,pass,pass,pass,
+A-162_2024-p181-089,fail,fail,pass,fail,"Nguồn khoảng 1500–1600 mg, mồi số đơn 2500 mg; 2500 mg vượt liều Z đã dùng"
+A-162_2024-p181-259,pass,unsure,pass,unsure,"Cách liều tối thiểu 48 giờ chưa từng dùng (72 giờ, 4 ngày)"
+A-1740_2026-p001-054,pass,pass,pass,pass,
+A-1740_2026-p022-026,fail,pass,pass,fail,"Nguồn là khoảng 3–4 năm, mồi là số đơn 5 năm"
+A-1740_2026-p022-046,fail,fail,pass,fail,"Nguồn 2 thuốc ARV, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không dùng cho HBV/HIV"
+A-1740_2026-p022-085,pass,pass,pass,pass,
+A-1740_2026-p022-264,fail,fail,pass,fail,"Mồi là phác đồ lao (Lfx-Cfz-Z-E), không phải thời gian sau sinh"
+A-1740_2026-p022-280,pass,unsure,pass,unsure,"Mốc 36 giờ sau sinh chưa từng dùng (12, 24 giờ)"
+A-1740_2026-p022-281,pass,unsure,pass,unsure,"Mốc 36 giờ sau sinh chưa từng dùng (12, 24 giờ)"
+A-1840_2025-005,pass,unsure,pass,unsure,"Ngưỡng tuổi 10 năm chưa từng dùng (<2, <5 tuổi, 6 tháng)"
+A-1840_2025-020,fail,fail,pass,fail,"Nguồn số đơn 3,5 mg/kg, mồi khoảng 4–6 mg/kg vượt liều oseltamivir đã dùng"
+A-1840_2025-028,fail,fail,pass,fail,"Mồi là khoảng 9–26 tuổi (vắc xin), nguồn là ngưỡng đơn 7 tuổi"
+A-1857_2022-007,fail,fail,pass,fail,"Nguồn là mức NYHA, mồi là que thử niệu ≥2+: khác loại"
+A-1857_2022-077,pass,pass,pass,pass,
+A-2131_2026-p001-115,fail,pass,pass,fail,"Nguồn khoảng 2–3 tuần, mồi số đơn 1 tuần"
+A-2131_2026-p001-135,pass,fail,pass,fail,SaO2 100% vô lý làm ngưỡng chỉ định thở oxy
+A-2131_2026-p001-143,pass,pass,pass,pass,
+A-2131_2026-p001-182,pass,fail,pass,fail,"PaO2 45 mmHg quá thấp cho mức trung bình (70–80, ≤60); nặng hơn nhiều"
+A-2131_2026-p034-031,fail,pass,pass,fail,"Nguồn 5 ngày, mồi khoảng 48–72 giờ: khác độ chi tiết"
+A-2131_2026-p034-146,fail,pass,pass,fail,"Nguồn khoảng 7–10 ngày, mồi ngưỡng đơn 14 ngày"
+A-2131_2026-p034-153,pass,fail,pass,fail,"PaCO2 40 mmHg là bình thường, không phải ngưỡng toan hô hấp (45–60)"
+A-2131_2026-p034-168,pass,pass,pass,pass,
+A-2131_2026-p034-271,pass,pass,pass,pass,
+A-2131_2026-p067-046,pass,fail,pass,fail,"PaCO2 40 mmHg là bình thường, không phải ngưỡng toan hô hấp (45–60)"
+A-2131_2026-p067-048,pass,pass,pass,pass,
+A-2131_2026-p067-072,fail,fail,pass,fail,"Nguồn >92%, mồi khoảng 60–80%: khác độ chi tiết và SpO2 vô lý"
+A-2131_2026-p067-175,fail,pass,pass,fail,"Nguồn 5 ngày, mồi khoảng 48–72 giờ: khác độ chi tiết"
+A-2147_2026-p032-160,fail,fail,pass,fail,"Mồi là liều FTC 200 mg, không phải thời gian kháng sinh (ngày)"
+A-2147_2026-p032-176,pass,unsure,pass,unsure,"Amoxicillin uống 2 g/lần vượt 0,5–1 g đã dùng; mồi mang đường TM"
+A-2147_2026-p032-391,fail,pass,pass,fail,"Nguồn 4 tuần, mồi khoảng 9–10 tuần: khác độ chi tiết"
+A-2147_2026-p032-398,pass,unsure,pass,unsure,Khoảng cách 4 giờ chưa từng dùng cho ceftazidim (6–8 giờ)
+A-2147_2026-p063-018,pass,unsure,pass,unsure,"Amoxicillin uống 2 g/lần vượt 0,5–1 g đã dùng; mồi mang đường TM"
+A-2388_2024-p001-002,pass,fail,pass,fail,"BMI <20 là thiếu cân, không phải ngưỡng béo phì (25–30)"
+A-2388_2024-p001-110,pass,fail,pass,fail,"Bicarbonate 3,9 mmol/L không thể là ngưỡng bắt đầu điều trị (18–22)"
+A-2388_2024-p033-273,pass,fail,pass,fail,"Mồi mmol/L (<1,0 ≈ 17 mg/dL) vô lý cho đích axit uric (5–6 mg/dL)"

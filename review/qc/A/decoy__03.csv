@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-2388_2024-p033-347,pass,fail,pass,fail,"Kali 10 mmol/L không tương thích sự sống, ngoài khoảng 6–7 đã dùng"
+A-2388_2024-p033-391,pass,pass,pass,pass,
+A-2388_2024-p065-106,fail,fail,pass,fail,"Nguồn 3 thuốc kháng virus HBV, mồi 1 thuốc adrenalin: khác số thuốc, không liên quan"
+A-2388_2024-p097-031,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp (đã dùng 120–150)
+A-2388_2024-p097-072,pass,pass,pass,pass,
+A-2388_2024-p097-081,pass,pass,pass,pass,
+A-2388_2024-p097-100,fail,pass,pass,fail,"Nguồn khoảng 30–44, mồi ngưỡng đơn eGFR >25"
+A-2388_2024-p097-107,pass,pass,pass,pass,
+A-2388_2024-p129-036,pass,pass,pass,pass,
+A-2388_2024-p129-037,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp (đã dùng 120–150)
+A-2388_2024-p129-049,pass,pass,pass,pass,
+A-2388_2024-p129-050,pass,pass,pass,pass,
+A-2388_2024-p129-065,pass,fail,pass,fail,"HCQ 8 mg/kg/ngày vượt 4–6,5 mg/kg đã dùng, nguy cơ độc võng mạc"
+A-2388_2024-p129-118,fail,fail,pass,fail,"Nguồn trước tuần 16 (số đơn), mồi khoảng 24–34 tuần: sau thời điểm bắt đầu aspirin"
+A-2388_2024-p129-131,pass,fail,pass,fail,"Protein niệu >4 g/ngày (mồi từ liều paracetamol) không phải ngưỡng nguy cơ tiến triển (0,5–1)"
+A-2388_2024-p129-135,pass,fail,pass,fail,"Protein niệu <5 g/ngày vô lý làm mục tiêu (đã dùng 0,3–1)"
+A-2388_2024-p161-167,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp (đã dùng 110–130)
+A-2760_2023-p001-038,fail,pass,pass,fail,"Nguồn số đơn 6 giờ, mồi khoảng 8–10 giờ"
+A-2760_2023-p001-089,fail,fail,pass,fail,"Nguồn loại dịch, mồi phác đồ lao 4HR: khác loại hoàn toàn"
+A-2760_2023-p001-156,pass,pass,pass,pass,
+A-2760_2023-p001-191,pass,pass,pass,pass,
+A-2760_2023-p001-198,fail,fail,pass,fail,"Nguồn khoảng 15–20 ml/kg, mồi hồng cầu lắng 5 ml/kg số đơn, không phải dịch chống sốc"
+A-2760_2023-p001-228,pass,fail,pass,fail,Hct 20% vô lý làm ngưỡng cao để truyền cao phân tử (35–50)
+A-2760_2023-p001-264,pass,pass,pass,pass,
+A-2760_2023-p001-302,pass,pass,pass,pass,
+A-2760_2023-p001-431,fail,fail,pass,fail,Mồi khoảng 28–32 ml/kg/giờ vs 15 đơn; vượt mọi tốc độ dịch đã dùng
+A-2760_2023-p001-443,pass,pass,pass,pass,
+A-2760_2023-p001-470,pass,pass,pass,pass,
+A-2760_2023-p036-064,fail,pass,pass,fail,"Nguồn thời gian 1 giờ, mồi khoảng 2–4 giờ (tần suất)"
+A-2760_2023-p036-119,fail,pass,pass,fail,"Nguồn thời gian 1 giờ, mồi khoảng 2–4 giờ (tần suất)"
+A-2760_2023-p036-141,pass,pass,pass,pass,
+A-2760_2023-p036-154,pass,fail,pass,fail,"Hiệu áp 40 mmHg là bình thường, không phải ngưỡng sốc (20–25)"
+A-2760_2023-p036-189,pass,fail,pass,fail,CRT 6 giây vô lý làm mức bình thường (2–3 giây)
+A-2760_2023-p036-203,fail,pass,pass,fail,"Nguồn thời gian 1 giờ, mồi khoảng 2–4 giờ (tần suất)"
+A-2760_2023-p036-226,pass,pass,pass,pass,
+A-2760_2023-p036-311,pass,pass,pass,pass,
+A-2760_2023-p071-007,fail,pass,pass,fail,"Nguồn số đơn 6 giờ, mồi khoảng 8–10 giờ"
+A-2760_2023-p071-082,pass,pass,pass,pass,
+A-2855_2024-029,fail,fail,pass,fail,"Mồi khoảng 2–4 tuần (từ liều khác), G/P chỉ dùng 8–16 tuần"
+A-2855_2024-197,fail,pass,pass,fail,"Nguồn khoảng 8–20 ngày, mồi số đơn 5 ngày"

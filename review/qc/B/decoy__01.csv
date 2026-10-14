@@ -4,23 +4,23 @@ A-1019_2025-060,pass,pass,pass,pass,
 A-1019_2025-064,pass,pass,pass,pass,
 A-1019_2025-066,pass,pass,pass,pass,
 A-1019_2025-070,pass,fail,pass,fail,"Khoảng đích SpO2 60–80% là thiếu oxy nặng, không thể là đích."
-A-1154_2024-025,pass,pass,pass,pass,
+A-1154_2024-025,pass,pass,fail,fail,Mồi ≥160/90 trùng HATTr 90 của Bộ Y tế (140/90) và HATT 160 của nước ngoài (160/110).
 A-1154_2024-029,unsure,pass,pass,unsure,"Mồi ""mỗi 6 tháng"" là tần suất, không rõ là thời điểm đánh giá lại; 26 tuần ngoài khoảng thường dùng."
 A-1154_2024-045,pass,fail,pass,fail,Tiểu cầu <4.000/µl quá thấp so với ngưỡng 100–150 nghìn của tiền sản giật.
 A-1154_2024-073,pass,fail,pass,fail,Mục tiêu HATTr 120 mmHg (mồi là HATT) không hợp lý cho đích hạ áp tâm trương.
 A-1154_2024-089,fail,fail,pass,fail,"Mồi ""ít nhất mỗi giờ"" là tần suất, không phải thời gian truyền (phút)."
 A-1154_2024-129,pass,fail,pass,fail,15–30 phút khác khoảng 3–10 phút từng dùng; mồi mượn từ thể tích dịch truyền.
 A-1154_2024-134,pass,fail,pass,fail,15–30 phút khác khoảng 3–10 phút từng dùng; mồi mượn từ thể tích dịch truyền.
-A-1154_2024-138,pass,pass,pass,pass,
+A-1154_2024-138,pass,pass,fail,fail,Mồi ≥160/90 trùng HATTr 90 của Bộ Y tế (140/90) và HATT 160 của nước ngoài (160/110).
 A-1154_2024-160,fail,fail,pass,fail,"Mồi là khoảng 36–46 tuần, nguồn là một số; 46 tuần vô lý về sinh lý."
 A-1154_2024-219,pass,fail,pass,fail,Đích HATTr 120 mmHg không hợp lý (mồi mượn HATT).
 A-1154_2024-222,pass,fail,pass,fail,"12,5 g Magie sulphat liều tấn công vượt xa 4–6 g."
 A-1154_2024-223,pass,fail,pass,fail,80 phút vượt khoảng 5–30 phút từng dùng cho liều tấn công.
-A-1154_2024-267,fail,pass,pass,fail,"Mồi gồm hai bậc (>180/110 hoặc >200/120) kèm triệu chứng, nguồn là một ngưỡng đơn."
+A-1154_2024-267,fail,pass,fail,fail,"Mồi có HATTr 110 trùng HATTr 110 của Bộ Y tế (170/110) và nước ngoài; thêm bậc hai, khác độ chi tiết."
 A-1154_2024-287,pass,fail,pass,fail,ALT >1000 U/L quá xa ngưỡng HELLP (40–70).
 A-1154_2024-289,pass,unsure,pass,unsure,"50.000/mm3 thấp hơn khoảng ngưỡng HELLP thường dùng (100–150 nghìn), không chắc."
 A-1154_2024-292,fail,pass,pass,fail,"Nguồn là khoảng tuổi thai 24–32 tuần, mồi là mốc ""sau 20 tuần"" một đầu."
-A-1154_2024-311,pass,pass,pass,pass,
+A-1154_2024-311,pass,pass,fail,fail,Mồi ≥160/90 trùng HATTr 90 của Bộ Y tế (140/90) và HATT 160 của nước ngoài (160/110).
 A-1154_2024-369,fail,pass,pass,fail,"Nguồn là khoảng 80–165 mg, mồi là một số (60 mg, theo cân nặng, ngoài khoảng thông dụng)."
 A-1154_2024-403,fail,pass,pass,fail,"Nguồn là ngưỡng đơn (<130), mồi là khoảng 140–159."
 A-1154_2024-404,pass,pass,pass,pass,Mồi 90 là cận dưới độ 1 cùng bảng nhưng khác slot.

@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-2388_2024-p033-347,pass,fail,pass,fail,"Kali ≥10 mmol/L không tương thích với sống, xa ngưỡng 6,5–7."
+A-2388_2024-p033-391,pass,pass,pass,pass,
+A-2388_2024-p065-106,fail,fail,pass,fail,"Nguồn là thuốc kháng virus (ETV/TDF/TAF), mồi là adrenaline khí dung."
+A-2388_2024-p097-031,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp so với 110–130 đã dùng.
+A-2388_2024-p097-072,pass,pass,pass,pass,
+A-2388_2024-p097-081,pass,pass,pass,pass,
+A-2388_2024-p097-100,fail,pass,pass,fail,"Nguồn là khoảng 30–44, mồi là ngưỡng đơn >25."
+A-2388_2024-p097-107,pass,pass,pass,pass,
+A-2388_2024-p129-036,pass,pass,pass,pass,
+A-2388_2024-p129-037,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp so với 110–130 đã dùng.
+A-2388_2024-p129-049,pass,pass,pass,pass,
+A-2388_2024-p129-050,pass,pass,pass,pass,
+A-2388_2024-p129-065,pass,fail,pass,fail,"8 mg/kg/ngày HCQ vượt trần 5–6,5 mg/kg/ngày đã dùng."
+A-2388_2024-p129-118,fail,fail,pass,fail,"Nguồn là mốc <16 tuần, mồi là khoảng 24–34 tuần, không dùng để bắt đầu aspirin."
+A-2388_2024-p129-131,pass,unsure,pass,unsure,">4 g/ngày cao hơn các ngưỡng đã dùng (0,5–1 g/ngày); gần mức thận hư, không chắc."
+A-2388_2024-p129-135,pass,fail,pass,fail,Mục tiêu protein niệu <5 g/ngày vô lý (mồi mượn từ muối ăn).
+A-2388_2024-p161-167,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp so với 110–130 đã dùng.
+A-2760_2023-p001-038,fail,pass,pass,fail,"Nguồn là một số (>6 giờ), mồi là khoảng 8–10 giờ."
+A-2760_2023-p001-089,fail,fail,pass,fail,"Nguồn là loại dịch, mồi là phác đồ thuốc lao (nhãn HR)."
+A-2760_2023-p001-156,pass,unsure,pass,unsure,"Hct 25% thấp hơn ngưỡng truyền máu đã dùng (35–40%), không chắc."
+A-2760_2023-p001-191,pass,pass,pass,pass,
+A-2760_2023-p001-198,fail,fail,pass,fail,"Nguồn khoảng 15–20 ml/kg dịch chống sốc, mồi 5 ml/kg là thể tích hồng cầu lắng."
+A-2760_2023-p001-228,pass,fail,pass,fail,"Hct 20% làm ngưỡng ""Hct cao"" là vô lý (mốc 40–50%)."
+A-2760_2023-p001-264,pass,pass,pass,pass,
+A-2760_2023-p001-302,pass,pass,pass,pass,
+A-2760_2023-p001-431,fail,fail,pass,fail,"Nguồn một số 15 ml/kg/giờ, mồi khoảng 28–32 vượt mức 5–20 đã dùng."
+A-2760_2023-p001-443,pass,pass,pass,pass,
+A-2760_2023-p001-470,pass,pass,pass,pass,
+A-2760_2023-p036-064,fail,pass,pass,fail,"Nguồn là 1 giờ (một số), mồi là khoảng 2–4 giờ."
+A-2760_2023-p036-119,fail,pass,pass,fail,"Nguồn là 1 giờ (một số), mồi là khoảng 2–4 giờ."
+A-2760_2023-p036-141,pass,pass,pass,pass,
+A-2760_2023-p036-154,pass,fail,pass,fail,"Hiệu áp 40 mmHg là bình thường, không là ngưỡng sốc (20–25)."
+A-2760_2023-p036-189,pass,fail,pass,fail,CRT >6 giây vô lý so với mốc 2–3 giây.
+A-2760_2023-p036-203,fail,pass,pass,fail,"Nguồn là 1 giờ (một số), mồi là khoảng 2–4 giờ."
+A-2760_2023-p036-226,pass,pass,pass,pass,
+A-2760_2023-p036-311,pass,pass,pass,pass,
+A-2760_2023-p071-007,fail,pass,pass,fail,"Nguồn là một số (>6 giờ), mồi là khoảng 8–10 giờ."
+A-2760_2023-p071-082,pass,pass,pass,pass,
+A-2855_2024-029,fail,fail,pass,fail,"Nguồn một số 8 tuần, mồi là khoảng 2–4 tuần, ngắn hơn đợt G/P đã dùng."
+A-2855_2024-197,fail,pass,pass,fail,"Nguồn là khoảng 8–20 ngày, mồi là một số (5 ngày)."

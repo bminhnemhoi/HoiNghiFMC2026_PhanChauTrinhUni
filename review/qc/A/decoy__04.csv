@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-2855_2024-223,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)"
+A-2855_2024-227,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)"
+A-2855_2024-231,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)"
+A-2855_2024-233,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)"
+A-2892_2022-004,pass,fail,pass,fail,"BMI 15–20 là thiếu cân, không phải béo phì độ I (25–30)"
+A-2892_2022-005,fail,fail,pass,fail,"Nguồn ngưỡng đơn, mồi khoảng 10–20 kg/m2: thiếu cân, vô lý"
+A-2892_2022-012,pass,fail,pass,fail,BMI 20 không phải ngưỡng dùng thuốc béo phì (25–30)
+A-2892_2022-055,pass,fail,pass,fail,"BMI <20 là thiếu cân, không phải chỉ định phẫu thuật giảm cân (27,5–35)"
+A-292_2024-036,pass,fail,pass,fail,Nhịp tim ≥95/phút không là mạch nhanh độ 3 (130–170)
+A-292_2024-067,fail,pass,pass,fail,"Nguồn khoảng 7–10 ngày, mồi số đơn 20 ngày (từ liều penicillin)"
+A-292_2024-259,fail,pass,pass,fail,"Nguồn khoảng 7–10 ngày, mồi số đơn 20 ngày (từ liều penicillin)"
+A-3192_2010-020,fail,fail,pass,fail,"Nguồn khoảng 100–109, mồi số đơn 120 (HATT): khác độ chi tiết, 120 tâm trương vô lý ở độ 2"
+A-3192_2010-022,pass,pass,pass,pass,
+A-3192_2010-058,pass,unsure,pass,unsure,Mốc 4 giờ chưa từng dùng cho thời gian kiêng chất kích thích (30 phút–2 giờ)
+A-3192_2010-217,pass,pass,pass,pass,
+A-3312_2024-p001-015,pass,pass,pass,pass,
+A-3312_2024-p031-019,pass,fail,pass,fail,Giảm HATT tới 120 mmHg vô lý (đã dùng 70–90; đích 130–150)
+A-3312_2024-p061-047,pass,unsure,pass,unsure,"Kháng đông 15–17 tháng chưa từng dùng (3, 6–12 tháng)"
+A-3312_2024-p061-048,pass,unsure,pass,unsure,"Kháng đông 15–17 tháng chưa từng dùng (3, 6–12 tháng)"
+A-3312_2024-p091-189,pass,unsure,pass,unsure,"NIHSS ≥2 chưa từng dùng làm ngưỡng lấy huyết khối (6, 10, 20)"
+A-3312_2024-p091-195,pass,fail,pass,fail,HATT mục tiêu 60 mmHg vô lý sau tái tưới máu (130–180)
+A-3312_2024-p121-064,pass,pass,pass,pass,
+A-3312_2024-p121-065,pass,pass,pass,pass,
+A-3312_2024-p121-074,fail,pass,pass,fail,"Nguồn ngưỡng đơn (sau 14 ngày), mồi khoảng 16–26 ngày"
+A-3377_2023-040,fail,fail,pass,fail,"Nguồn nhiều thuốc sốt rét, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không liên quan"
+A-3377_2023-045,fail,fail,pass,fail,"Nguồn nhiều thuốc sốt rét, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không liên quan"
+A-3377_2023-051,pass,pass,pass,pass,
+A-3377_2023-079,fail,fail,pass,fail,"Nguồn nhiều thuốc sốt rét, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không liên quan"
+A-3377_2023-100,fail,fail,pass,fail,"Nguồn 3 mg/kg số đơn, mồi khoảng 4–6 mg/kg vượt liều artesunat đã dùng (2,4–3)"
+A-3377_2023-149,pass,unsure,pass,unsure,"Tối đa 9 ngày chưa từng dùng (5, 7 ngày)"
+A-3377_2023-231,pass,unsure,pass,unsure,"Ngưỡng 4 tuổi chưa từng dùng (8, 12 tuổi)"
+A-3377_2023-240,pass,unsure,pass,unsure,"Ngưỡng 4 tuổi chưa từng dùng (8, 12 tuổi)"
+A-3377_2023-251,fail,fail,pass,fail,"Mồi là liều FTC 200 mg, không phải số ngày uống"
+A-3377_2023-269,pass,pass,pass,pass,
+A-3377_2023-272,pass,unsure,pass,unsure,6 viên/ngày vượt 3–5 viên đã dùng; chưa chắc vô lý
+A-3377_2023-273,pass,unsure,pass,unsure,6 viên/ngày vượt 3–5 viên đã dùng; chưa chắc vô lý
+A-3377_2023-281,pass,unsure,pass,unsure,"Cách 4 giờ chưa từng dùng cho quinin (8, 12 giờ)"
+A-3610_2015-p001-048,pass,fail,pass,fail,Rửa dạ dày 9 giờ ngoài khoảng 1–6 giờ đã dùng
+A-3610_2015-p001-049,pass,fail,pass,fail,Rửa dạ dày 12 giờ ngoài khoảng 1–6 giờ đã dùng
+A-3610_2015-p001-050,pass,fail,pass,fail,Rửa dạ dày 12 giờ ngoài khoảng 1–6 giờ đã dùng

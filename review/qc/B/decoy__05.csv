@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-3610_2015-p001-051,pass,pass,pass,pass,
+A-3610_2015-p001-212,pass,unsure,fail,fail,Mồi 1 mg/dL khác đơn vị umol/L; quy đổi ≈66 umol/L trùng giá trị nước ngoài/bối cảnh lân cận (66); tc2 chưa rõ
+A-3610_2015-p001-214,pass,unsure,fail,fail,Mồi 1 mg/dL khác đơn vị umol/L; quy đổi ≈66 umol/L trùng giá trị nước ngoài/bối cảnh lân cận (66); tc2 chưa rõ
+A-3610_2015-p001-218,pass,unsure,fail,fail,Mồi 1 mg/dL khác đơn vị umol/L; quy đổi ≈66 umol/L trùng giá trị nước ngoài/bối cảnh lân cận (66); tc2 chưa rõ
+A-3610_2015-p067-113,pass,pass,pass,pass,
+A-3610_2015-p100-030,fail,fail,pass,fail,Mồi 1 thuốc Paracetamol không phải corticoid; nguồn có 2 thuốc (prednisolone/methylprednisolone)
+A-3610_2015-p100-139,pass,unsure,pass,unsure,4 lần tiêm bắp vượt khoảng 2-3 từng dùng; chưa rõ có được dùng
+A-3610_2015-p133-129,pass,pass,pass,pass,
+A-3610_2015-p166-006,pass,fail,pass,fail,Mồi adrenalin khí dung không phải thuốc kháng histamin
+A-3610_2015-p166-221,pass,unsure,pass,unsure,72-96 giờ theo dõi dài hơn 24-48 giờ trang 197; chưa rõ từng dùng cho opioid
+A-3610_2015-p166-223,pass,pass,pass,pass,
+A-3610_2015-p199-017,pass,pass,pass,pass,
+A-3610_2015-p199-024,pass,pass,pass,pass,
+A-3610_2015-p199-076,pass,pass,pass,pass,
+A-3610_2015-p199-187,pass,unsure,pass,unsure,"Mồi đơn vị giờ (1 h = 60 phút), ngoài 10-30 phút đã thấy; ngữ nghĩa nguồn là tần suất"
+A-5481_2020-p001-012,pass,fail,pass,fail,"BMI <20 là ngưỡng thiếu cân, không dùng làm ngưỡng thừa cân (23/25/30) để tầm soát ĐTĐ"
+A-5481_2020-p001-016,pass,unsure,pass,unsure,Tuổi 55 ngoài khoảng 35-45 dùng cho tầm soát ĐTĐ
+A-5481_2020-p001-052,pass,fail,pass,fail,"Mục tiêu đường huyết sau ăn <50 mg/dL là mức hạ đường huyết, vô lý làm mục tiêu"
+A-5481_2020-p001-056,pass,pass,pass,pass,
+A-5481_2020-p001-069,pass,fail,pass,fail,Mục tiêu HA ≤110/75 quá thấp so với 130/80-150/90 dùng cho ĐTĐ cao tuổi
+A-5481_2020-p001-070,pass,fail,pass,fail,"Mục tiêu HbA1c 10% chưa từng là mục tiêu (6,5-9%)"
+A-5481_2020-p001-073,pass,fail,pass,fail,Mục tiêu HA ≤110/75 quá thấp so với 130/80-150/90 dùng cho ĐTĐ cao tuổi
+A-5481_2020-p001-077,pass,fail,pass,fail,"Mục tiêu HA <180/105 là ngưỡng sau đột quỵ, quá cao so với mục tiêu ĐTĐ cao tuổi (≤150/90)"
+A-5481_2020-p027-104,pass,pass,pass,pass,
+A-5481_2020-p027-297,pass,unsure,pass,unsure,"24 mEq/L là mức bình thường, không thấy dùng làm ngưỡng chẩn đoán nhiễm toan/tăng ALTT (10-20)"
+A-5642_2015-p001-041,pass,fail,pass,fail,Mồi adrenalin khí dung không phải kháng sinh
+A-5642_2015-p001-046,pass,pass,pass,pass,
+A-5642_2015-p001-108,pass,fail,pass,fail,Điều trị acyclovir 1 ngày không phải thời gian dùng (5-10 ngày)
+A-5642_2015-p001-141,fail,fail,pass,fail,"Nguồn là khoảng 3000-6000, mồi là số đơn 50000 IU (gấp ~8 lần), vượt khoảng dùng"
+A-5642_2015-p030-017,pass,fail,pass,fail,5 mg/kg thấp hơn nhiều khoảng liều khởi đầu MgSO4 (30-75 mg/kg)
+A-5642_2015-p030-058,pass,fail,pass,fail,"HATT 20 mmHg vô lý sinh lý, không phải ngưỡng sốc (50-80)"
+A-5642_2015-p030-059,pass,pass,pass,pass,
+A-5642_2015-p030-116,pass,pass,pass,pass,
+A-5642_2015-p030-118,pass,pass,pass,pass,
+A-5642_2015-p030-122,pass,pass,pass,pass,
+A-5642_2015-p030-161,pass,unsure,pass,unsure,Ngưỡng tuổi 10 năm lớn hơn 6 tháng-5 tuổi từng dùng cho nhóm nguy cơ cúm; chưa rõ
+A-5642_2015-p030-184,pass,pass,pass,pass,
+A-5642_2015-p030-186,pass,pass,pass,pass,
+A-5642_2015-p059-182,fail,fail,pass,fail,"Nguồn là khoảng 10-14 ngày, mồi số đơn 20 ngày; vượt khoảng 5-14 ngày"
+A-5642_2015-p059-291,fail,fail,pass,fail,Mồi 1 thuốc adrenalin khí dung không phải kháng sinh; nguồn gồm nhiều thuốc
