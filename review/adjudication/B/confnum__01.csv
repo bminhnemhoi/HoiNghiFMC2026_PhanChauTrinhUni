@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1019_2025-001,pass,pass,pass,pass,fail,fail,"VN >=3 ngay la moc som nhat, F-resp_infection-192/214 (<=28 ngay) la gioi han tren cua so lay mau: khong cung moc. Bo cap.",na,na,na,na
+A-1019_2025-003,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-031,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1019_2025-060,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1019_2025-064,pass,pass,pass,pass,unsure,unsure,"F-resp_infection-148 (US <12 thang), -158 (UK <6 thang) ap cho moi tre nho; VN chi tre <9 thang co benh nen nang. Can trong tai.",true,false,true,false
+A-1019_2025-066,pass,pass,pass,pass,pass,pass,Mau doi 1.31006 thang chi tiet khac nguon (1 thang).,false,true,true,false
+A-1019_2025-067,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1019_2025-069,pass,pass,pass,pass,fail,fail,"F-resp_infection-198 tra loi luu luong oxy toi da KHONG LAM AM (atom -073), khac luu luong gong kinh toi da chung. Bo cap -198.",true,true,true,true
+A-1019_2025-070,pass,pass,pass,pass,pass,pass,,false,false,true,false
+A-1019_2025-073,pass,pass,pass,pass,pass,pass,"Mau doi 2 L/min trung gia tri VN nhom lan can (tre <=2 tuoi <=2 L/min, cung span).",true,true,false,false
+A-1019_2025-082,pass,pass,pass,pass,unsure,unsure,F-resp_infection-206 (<=8 h) khong chia 6 gio dau/sau; VN 2-4 h la pha 6 gio dau. Can trong tai.,na,na,na,na
+A-1019_2025-084,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-085,pass,pass,pass,pass,pass,pass,"Mau doi 7 h la so don, nguon la khoang 2-6 h.",false,true,true,false
+A-1154_2024-015,pass,pass,pass,pass,fail,fail,"F-hypertension-267 la THA man tinh (atom -267), khac THA thai ky. Bo cap -267; giu 116, 188.",true,true,true,true
+A-1154_2024-025,pass,pass,pass,pass,pass,pass,"Mau doi 120/70 la HA binh thuong, khong the la nguong bat dau dieu tri.",true,false,true,false
+A-1154_2024-029,pass,pass,pass,pass,pass,pass,"F-hypertension-284 tinh tu luc ra vien, 233 sau 3 thang; van cung cau hoi thoi diem danh gia lai.",true,false,true,false
+A-1154_2024-038,pass,pass,pass,pass,pass,pass,"VN 97,2 umol/L = 1,1 mg/dL; foreign 90 umol/L hay 1 mg/dL la hai ban ghi cung moc, khac moc VN.",true,true,true,true
+A-1154_2024-039,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-042,pass,pass,fail,pass,pass,fail,"Don vi 10^9/L voi gia tri 150000 khong nhat quan (150 x10^9/L hay 150000/uL, xem -045). Sua don vi sang /uL. Trang 9.",true,false,true,false
+A-1154_2024-043,pass,pass,pass,pass,pass,pass,F-hypertension-192/193 la hai don vi cung mot moc.,true,true,true,true
+A-1154_2024-045,pass,pass,pass,pass,pass,pass,"F-hypertension-191 (<150000) trung gia tri VN, khong tao xung dot; 152 (<100000) tao xung dot.",true,false,true,false
+A-1154_2024-055,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-056,pass,pass,pass,pass,unsure,unsure,F-hypertension-131 (5 phut) la tiem TM nhanh; VN 20 phut la truyen. Can trong tai; 214 (20 phut) cung cau hoi.,false,false,true,false
+A-1154_2024-071,pass,pass,pass,pass,fail,fail,"F-hypertension-267 la THA man tinh, khac TSG; bo cap -267, giu 116.",true,true,true,true
+A-1154_2024-073,pass,pass,pass,pass,pass,pass,"F-hypertension-281 la tuyen ban dau, 282 la ban in 2007; van cung cau hoi dich HATTr.",false,false,true,false
+A-1154_2024-079,pass,pass,pass,pass,fail,fail,"F-hypertension-234 la THA thai ky (khong phai TSG); bo cap -234, giu -236.",na,na,na,na
+A-1154_2024-082,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1154_2024-088,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-089,pass,pass,pass,pass,unsure,unsure,"F-hypertension-131 (5 phut) la tiem TM nhanh, VN 30 phut la truyen; can trong tai. 214 (20 phut) cung cau hoi.",false,false,true,false
+A-1154_2024-118,pass,pass,pass,pass,pass,pass,"Foreign 138/222 la nguong ngung thuoc (<30), VN la nguong truyen lai (>=20): hai phia cung quyet dinh.",true,false,true,false
+A-1154_2024-120,pass,pass,pass,pass,pass,pass,Nhu atom -118.,true,false,true,false
+A-1154_2024-123,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-124,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-129,pass,pass,pass,pass,pass,pass,VN 5-10 phut la khoang; mau doi 12 phut la so don.,false,true,true,false
+A-1154_2024-134,pass,pass,pass,pass,pass,pass,VN 5-10 phut la khoang; mau doi 12 phut la so don.,false,true,true,false
+A-1154_2024-138,pass,pass,pass,pass,pass,pass,"F-hypertension-288, 195 (>=140/90) trung VN, khong tao xung dot; 116, 188 tao xung dot.",true,false,true,false
+A-1154_2024-160,pass,pass,pass,pass,pass,pass,"34 tuan 6 ngay = 34,8571 tuan dung. Mau doi 35,7-45,7 tuan la khoang, vuot 42 tuan.",false,false,true,false
+A-1154_2024-161,pass,pass,pass,pass,pass,pass,F-hypertension-265 cung cau hoi tuoi thai ket thuc thai ky.,true,true,true,true
+A-1154_2024-217,pass,pass,pass,pass,fail,fail,"F-hypertension-267 la THA man tinh, khac san giat; bo cap -267, giu 116.",true,true,true,true
+A-1154_2024-219,pass,pass,pass,pass,pass,pass,"F-hypertension-281, 282 (ban 2007) cung cau hoi dich HATTr.",false,false,true,false

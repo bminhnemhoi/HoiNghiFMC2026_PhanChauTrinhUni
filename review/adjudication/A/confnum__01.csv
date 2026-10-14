@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1019_2025-001,pass,pass,pass,pass,fail,fail,"foreign_population: F-resp_infection-192/-214 la han chot <=28 ngay (mau dat yeu cau), khong phai moc som nhat >=3 ngay; khac cau hoi. Bo cap.",na,na,na,na
+A-1019_2025-003,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-031,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1019_2025-060,pass,unsure,pass,pass,pass,unsure,"population: bo ""hoac da tiem 1 mui >28 ngay"" va tuoi >9 thang (tr.17); hep hon doan van. Nen bo sung.",true,true,true,true
+A-1019_2025-064,pass,pass,pass,pass,unsure,unsure,foreign_population: F-148 (<12 th) va F-158 (<6 th) la IG cho moi tre khong can benh nen; VN chi tre <9 th co benh nen nang. Co the khac quan the.,true,false,true,false
+A-1019_2025-066,pass,pass,pass,pass,pass,pass,,false,true,true,false
+A-1019_2025-067,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1019_2025-069,pass,pass,pass,pass,unsure,unsure,foreign_population: F-resp_infection-198 co 4 (mau giao) va 6 (tuoi hoc) L/phut khong lam am; VN 6 la toi da chung. Quan the/boi canh co the khac.,true,false,true,false
+A-1019_2025-070,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1019_2025-073,pass,pass,pass,pass,unsure,unsure,foreign_population: F-198 chia 4 (mau giao) / 6 (tuoi di hoc); gia tri 6 la nhom con cua >2 tuoi. Khong chac cung quan the.,true,true,false,false
+A-1019_2025-082,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-084,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-085,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-015,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-025,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-029,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-038,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-039,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-042,pass,pass,fail,pass,pass,fail,"intervention: don vi sai: van ban ""150.000 x 10^9/L"" that ra 150 x10^9/L = 150000/uL (F-hypertension-191) -> khong xung dot. Chuan hoa don vi roi tinh lai.",true,false,true,false
+A-1154_2024-043,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-045,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-055,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-056,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-131 (5 phut) co the ung voi nhanh ""tiem TM that cham 1 g/phut"" cua VN chu khong phai truyen pha loang 20 phut. Chua chac cung cau hoi.",true,false,true,false
+A-1154_2024-071,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-073,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-079,pass,pass,pass,pass,fail,fail,"foreign_population: F-hypertension-234 (ISSHP Table 3) la tang HA thai ky, sieu am it nhat moi thang; khac quan the (TSG khong dau hieu nang). Bo cap F-234.",na,na,na,na
+A-1154_2024-082,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1154_2024-088,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-089,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-118,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-120,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-123,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-124,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-129,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-134,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-138,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-160,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-161,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-217,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-219,pass,pass,pass,pass,pass,pass,,true,false,true,false
