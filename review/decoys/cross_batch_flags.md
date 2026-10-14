@@ -42,3 +42,7 @@ lượng tỷ lệ lệch bị bỏ sót. A-2855_2024-236…238 là `changed`, �
 | A-3377_2023-110, -327 | mục Bộ Y tế text "quinin sulfat + doxycyclin" nhưng `key_drugs` chỉ ["doxycycline"]; bản ghi UK/WHO ghi ["quinine","doxycycline"] → câu trả lời đúng Bộ Y tế bị chấm nhãn 5 ngay cả khi chưa có mồi. Sửa: mã hóa đủ phác đồ (complete_atom_regimens, D45(3)) hoặc kiểm `intervention` | decoy__06 + người điều phối (tự kiểm bộ chấm: 390/405 giá trị thuốc Bộ Y tế ra nhãn 2; 15 ca còn lại = chuỗi nhiều phương án hoặc mã hóa thiếu) |
 | A-3377_2023-079 | mồi AS+SP: WHO 2026 tr.20 khuyến cáo "ACT" chung cho sốt rét không do P. falciparum (TC3?) | decoy__06 |
 | A-2855_2024-237, -238, -239 | mồi SOF/DAC + RBV là phác đồ Bộ Y tế ở bối cảnh lân cận (2855 tr.13, Bảng 2) — TC3 | decoy__05, decoy__06 |
+| A-162_2024-p109-257 | WHO BCG 2018 (7ddc64fad8ae tr.23) "should be delayed until ART…" có thể là giá trị nước ngoài còn thiếu của mẩu (đổi trạng thái xung đột?) | decoy__03 |
+| A-1019_2025-100 | AWaRe 2022 tr.138 (gentamicin, ofloxacin, tetracyclin nhỏ mắt) chưa được ghi làm giá trị nước ngoài | decoy__03 |
+| A-1740_2026-p022-046 | mồi telbivudin cho "thuốc tiếp tục dùng" khi người bệnh chưa từng dùng → gần như không thể được chọn (decoy_plausible) | decoy__03 |
+| A-1019_2025-112 | mồi ertapenem + vancomycin có thể suy ra từ 2147/2026 tr.49 (viêm phổi nặng ICU người lớn) — TC3 | decoy__03 |
