@@ -35,23 +35,29 @@ def valid_from_bounds(root=None) -> dict[str, dict]:
     return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
 
 
-def apply_audit(atoms: list[dict], removals: set[str], cpass: dict[str, dict]) -> tuple[list[dict], list[dict]]:
+def apply_audit(atoms: list[dict], removals: set[str], cpass: dict[str, dict],
+                ratings: list[dict] | None = None) -> tuple[list[dict], list[dict]]:
     """(kept atoms, removed atoms) after the AI context check (scripts/workflows/audit_actions.py apply, D51): removed
     atoms leave the set; atoms that passed get context_checked = 'pass' and, when their current decoy is the decoy that
     was rated, decoy_plausible (true/false) — a decoy changed since (e.g. the rule after a vetoed pair) needs a new
     rating and stays None."""
+    by: dict[str, list[tuple]] = {}
+    for aid, c in cpass.items():
+        if c.get("decoy_plausible") in ("true", "false"):
+            by.setdefault(aid, []).append((c.get("rated_decoy"), c["decoy_plausible"] == "true", c.get("decoy_reason")))
+    for r in ratings or []:                    # later ratings (regenerated decoys, review/adjudication/decoy_ratings.jsonl)
+        if r.get("plausible") in ("true", "false"):
+            by.setdefault(r["atom_id"], []).append((r.get("decoy"), r["plausible"] == "true", r.get("reason")))
     kept, gone = [], []
     for a in atoms:
         if a["atom_id"] in removals:
             gone.append(a)
             continue
-        c = cpass.get(a["atom_id"])
-        if c:
+        if a["atom_id"] in cpass:
             a = dict(a, context_checked="pass")
-            if a.get("decoy") and c.get("rated_decoy") == a.get("decoy") and c.get("decoy_plausible") in ("true", "false"):
-                a.update(decoy_plausible=c["decoy_plausible"] == "true", decoy_plausible_reason=c.get("decoy_reason"))
-            elif a.get("decoy"):
-                a.update(decoy_plausible=None, decoy_plausible_reason=None)
+            if a.get("decoy"):
+                hit = [x for x in by.get(a["atom_id"], []) if x[0] == a["decoy"]]
+                a.update(decoy_plausible=hit[-1][1] if hit else None, decoy_plausible_reason=hit[-1][2] if hit else None)
         kept.append(a)
     return kept, gone
 
@@ -108,7 +114,8 @@ def main(argv=None) -> int:
         return [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()] if f.exists() else []
 
     atoms, gone = apply_audit(atoms, {r["atom_id"] for r in _rows(adj / "atom_removals.jsonl")},
-                              {r["atom_id"]: r for r in _rows(adj / "context_pass.jsonl")})
+                              {r["atom_id"]: r for r in _rows(adj / "context_pass.jsonl")},
+                              _rows(adj / "decoy_ratings.jsonl"))
     (P.root / "data" / "interim" / "atoms_removed.jsonl").write_text(
         "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in gone), encoding="utf-8")
     out = P.root / "data" / "interim" / "atoms_matched.jsonl"

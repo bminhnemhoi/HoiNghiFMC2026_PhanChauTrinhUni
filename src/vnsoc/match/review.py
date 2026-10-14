@@ -271,8 +271,10 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
 
     # num/bp decoys by the registered rule now that the conflicting foreign values are attached (prereg §6.4);
     # schedule/drugs/cat decoys from agent proposals, kept only if check_decoy accepts them on the attached atom
-    props = load(root)
-    return [finalize(apply(enforce_decoy_rule(a), props)) for a in by_id.values()], rejects, n
+    from vnsoc.match import decoy_regen
+
+    props, regen = load(root), decoy_regen.load(root)          # regen: decoys rated implausible, regenerated (D53)
+    return [finalize(decoy_regen.apply(apply(enforce_decoy_rule(a), props), regen)) for a in by_id.values()], rejects, n
 
 
 def load_vetoes(root=None) -> dict[tuple[str, str], str]:

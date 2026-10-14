@@ -107,3 +107,5 @@ def test_audit_removes_atoms_and_rates_only_the_rated_decoy():
     assert [a["atom_id"] for a in gone] == ["A-3"] and [a["atom_id"] for a in kept] == ["A-1", "A-2"]
     assert kept[0]["context_checked"] == "pass" and kept[0]["decoy_plausible"] is False
     assert kept[1]["context_checked"] == "pass" and kept[1]["decoy_plausible"] is None
+    rerated, _ = apply_audit(atoms, {"A-3"}, cpass, [{"atom_id": "A-2", "decoy": d2, "plausible": "true", "reason": "ok"}])
+    assert rerated[1]["decoy_plausible"] is True and rerated[1]["decoy_plausible_reason"] == "ok"
