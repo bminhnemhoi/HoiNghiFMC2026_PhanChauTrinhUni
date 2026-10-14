@@ -1,6 +1,6 @@
 # BÀN GIAO — trạng thái dự án và cách làm tiếp
 
-Cập nhật: 2/10/2026 (+07). Phiên trước dừng theo yêu cầu người dùng ("đang có việc; lưu đầy đủ để phiên sau
+Cập nhật gần nhất: 15/10/2026 00:30 (+07) — ĐỌC MỤC 14 TRƯỚC. Bản đầu: 2/10/2026 (+07). Phiên trước dừng theo yêu cầu người dùng ("đang có việc; lưu đầy đủ để phiên sau
 triển khai tiếp"). Autopilot đang **tạm dừng** (`state/PAUSE`). Tài liệu này là điểm vào của phiên sau; số liệu đo
 bằng mã lúc bàn giao, không ước lượng.
 
@@ -355,3 +355,39 @@ ctx__01 xong) → `review/context/A|B/`.
    (tác giả quyết).
 6. `atom_flags.freeze_problems` = 0 → cổng HG3.5/3.6/3.7/3.9 (một dòng xác nhận của người dùng) → T3.10–T3.12.
 7. T2.7 đóng băng kho hướng dẫn (từ 15/10). Addendum đóng băng: D47–D53, tệp băm đã sửa (schemas, review, sensitivity).
+
+## 14. TẠM DỪNG 15/10/2026 00:30 theo yêu cầu người dùng — điểm vào của phiên sau
+
+**Tiến độ so với kế hoạch** (`docs/02_KE_HOACH_TRIEN_KHAI.md` §2): P2 xong đúng hạn (OSF 8/10 — trễ 1 ngày so với mốc nội
+bộ 7/10; kho đóng băng 15/10). P3 (kế hoạch 10/10–6/11) đã làm xong phần lớn sớm hơn lịch: kiểm 100% mẩu xung đột (kế
+hoạch 18/10–1/11, nay do AI) đã xong và áp vào dữ liệu. Còn ~1–2 ngày việc trước đóng băng mẩu (T3.12). P4 (6–13/11), P5
+chạy mô hình trên laptop (12/11–2/12), FMC 12/12, nộp tạp chí 11–24/1/2027 — chưa tới.
+
+**Số đo lúc dừng (đã commit):** 25 văn bản trong kho đóng băng v1 (`data/frozen/manifest_v1.jsonl`, T2.7); 15.625 mẩu;
+**752 mẩu xung đột (699 đủ điều kiện xác nhận), 524 nhóm — DR2 ĐẠT sau kiểm AI**; 448 cặp bị phủ quyết, 48 mẩu bị gỡ (D51);
+ngữ cảnh đủ 752/752 (544 có giá trị lân cận; acuity high 75; moh_scope đủ); mồi: 237 hợp lý (điểm cũ), 251 chờ chấm lại,
+263 mẩu không có mồi. QC trích xuất mẫu 1: 188/200, CP 0,8975 → DR1 xảy ra (D52); QC ghép 90/100.
+
+**Việc dở (đúng thứ tự):**
+1. Chấm lại 251 mồi (D53): A xong 7/7 lô; **B còn lô decoy__04, 06, 07** (lô 01, 02, 03, 05 xong; B_nonprotocol_decoy/ không
+   dùng). Prompt `scripts/workflows/prompts/decoy_rerate.md`; B BẮT BUỘC mở trang trước (`qc_audit.py blind` → `verify_span
+   --page` → `qc_audit.py full`). Rồi `$PY scripts/workflows/qc_audit.py agreement decoy` → trọng tài lô `referee_decoy__NN`
+   (Opus, vai R) → `final decoy` → `decoy-ratings decoy` (→ review/adjudication/decoy_ratings.jsonl) → `$PY -m vnsoc.match.summary`
+   → `$PY -m vnsoc.match.decoy_regen run` (mồi bị chấm không hợp lý lần 2 → không có mồi) → attach → summary.
+2. QC trích xuất mẫu 2 (DR1 lần sửa 1, seed 20261004, `review/qc/extraction_sample_2.csv`, lô `logs/wf/qc/extraction2__01–05`):
+   A và B CHƯA bắt đầu. Prompt `qc_audit.md` (cùng 4 ô; số chính theo cách đọc CHẶT như mẫu 1). `agreement extraction2` →
+   trọng tài → `final extraction2`. Cận dưới CP vẫn < 0,90 → DR1 lần 2: TÁC GIẢ quyết (giữ slot đạt ngưỡng, nêu hạn chế).
+   Hai việc 1–2 độc lập, chạy song song được (một workflow: 3 agent B mồi + 4 agent QC2).
+3. `$PY -m vnsoc.match.atom_flags check data/interim/atoms_matched.jsonl` (qua `freeze_problems`) = 0 vấn đề.
+4. Cổng người dùng HG3.5/3.6/3.7/3.9: AI đã làm thay theo giao thức đăng ký → cần MỘT dòng xác nhận của người dùng cho mỗi
+   cổng (không tự tạo). Gợi ý cho người dùng gõ (đã có trong mục "Việc của bạn" của tin nhắn cuối phiên 15/10).
+5. T3.10 (số chính xác trích/ghép + CP vào registry qua mã phân tích; DR1/DR2) → T3.11 (bỏ qua: không bác sĩ) → T3.12
+   đóng băng mẩu: kiểm `vnsoc.freeze atoms` đang đọc `data/interim/atoms.jsonl`, còn tập cuối là `atoms_matched.jsonl` —
+   sửa nguồn trước khi đóng băng. Addendum đóng băng mẩu: D47–D53, tệp băm đã sửa (schemas.py, match/review.py,
+   match/sensitivity.py), lượt B lệch giao thức (D49 + lô mồi 05–07), số gỡ/không mồi/phủ quyết.
+6. Sau đóng băng: R1.2a (mẫu kiểm bộ chấm 60 mẩu, chạy qwen3 A1/A3 VI/EN) → T4.1 câu hỏi → R1.2b → T4.3.
+
+**Ghi nhớ kỹ thuật của phiên 14–15/10:** heredoc Bash làm hỏng chuỗi `"\n"` (dấu gạch ngược) trong mã Python (đã 4 lần) → vá bằng công cụ Write/Edit;
+agent hay đặt script ở thư mục tạm gốc `vnsoc_wf/` và ghi đè nhau → prompt đã ghi rõ thư mục riêng; Windows `glob` trả đường
+dẫn lẫn `/` và `\` (đừng thay chuỗi đường dẫn); Ollama đã tự nâng 0.35.1 — tắt tự cập nhật trước P5. Workflow bị ngắt khi
+phiên đóng: phiên sau gọi lại từ đầu (resumeFromRunId chỉ dùng trong cùng phiên).
