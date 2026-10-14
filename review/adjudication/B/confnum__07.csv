@@ -33,7 +33,7 @@ A-2388_2024-p129-133,pass,pass,pass,pass,pass,pass,"Mồi 110 mmHg nằm trong k
 A-2388_2024-p129-135,pass,pass,pass,pass,pass,pass,"Mồi 1,5 g/ngày cao hơn mọi mục tiêu protein niệu đã ghi (1/0,5), TC2 false.",true,false,true,false
 A-2388_2024-p129-137,pass,pass,pass,pass,pass,pass,"Mồi 70 cao hơn mọi ngưỡng MLCT đã dùng (30/50), TC2 false.",true,false,true,false
 A-2388_2024-p129-138,pass,pass,pass,pass,pass,pass,"Mồi 10 thấp hơn mọi ngưỡng MLCT đã dùng (30/50), TC2 false.",true,false,true,false
-A-2388_2024-p129-140,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-ckd-350. Trang 150 in ""0,5 g/kg/ngày"" (lỗi in, nơi khác cùng văn bản dùng mg/kg) trùng 0,5 mg/kg/ngày của F-ckd-350: xung đột giả do đơn vị. Đề xuất đính chính đơn vị hoặc bỏ cặp.",true,true,true,true
+A-2388_2024-p129-140,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-ckd-350. Tr.150 in ""0,5 g/kg/ngày"" (lỗi in; văn bản dùng mg/kg ở nơi khác) trùng 0,5 mg/kg/ngày của F-ckd-350: xung đột giả do đơn vị. Đề xuất đính chính hoặc bỏ cặp.",true,true,true,true
 A-2388_2024-p129-172,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-2388_2024-p129-173,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-2388_2024-p161-100,pass,pass,pass,pass,pass,pass,"Đã xem ảnh trang 171: ô MMF ""kéo dài 2 năm"". F-ckd-319 (≥18 tháng) không riêng MMF nhưng cùng câu hỏi.",true,true,true,true

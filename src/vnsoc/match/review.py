@@ -439,6 +439,14 @@ def main(argv=None) -> int:
                        P.root / "review" / "matching" / "invalidated_decisions.jsonl", dt.datetime.now().isoformat("T", "minutes"))
         print(f"chuyển {n} quyết định của {len(ids)} mẩu sang review/matching/invalidated_decisions.jsonl")
         return 0
+    from vnsoc.match import context as ctxmod
+
+    ctx = ctxmod.load(P.root)                  # context-check fields, applied only when code checks pass (D51)
+    if ctx:
+        from vnsoc.extract.verify_span import drug_tables
+
+        syn, combos = drug_tables(P.root)
+        atoms = [ctxmod.apply(a, ctx, P.root, syn, combos) for a in atoms]
     pairs = [r for f in sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl")) for r in _jsonl(f)]
     sup = [r for f in sorted((P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")) for r in _jsonl(f)]
     expected = {r["atom_id"]: r.get("old_doc") for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")}

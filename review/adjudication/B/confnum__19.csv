@@ -1,0 +1,38 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p117-396,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-411,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-413,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-6101_2019-006,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-125 (≥8 tuần, phình mạch/thần kinh) và -120 (≥4 tuần, áp xe sâu) là nhóm con; mẩu là mức tối thiểu cho mọi thể (tr.4). Bỏ F-125/F-120.",false,true,true,false
+A-6101_2019-007,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-117 (6 tháng) là nhiễm trùng thần kinh trung ương, nhóm con; mẩu là tối thiểu ≥3 tháng cho mọi thể (tr.4). Bỏ F-117; F-134 (≥12 tuần) cùng câu hỏi.",na,na,na,na
+A-6101_2019-026,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-110/-133 là mức tối thiểu/thường dùng (14 ngày, 10–14 ngày), không phải 'có thể kéo dài tới' ở bệnh nặng; F-125/-120 là nhóm con.",false,false,true,false
+A-6101_2019-027,pass,pass,pass,pass,fail,fail,"foreign_population: như p026 – F-110/-133 là mức tối thiểu/thường dùng, F-125/-120 là nhóm con (phình mạch, áp xe sâu); không cùng câu hỏi 'có thể tới 4–8 tuần' ở sốc.",false,false,true,false
+A-6101_2019-041,pass,pass,pass,pass,pass,pass,,false,true,true,false
+A-6101_2019-045,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133/-110 là mức chung 10–14 ngày/≥14 ngày cho thể thường, không phải viêm tủy xương (6 tuần, F-118 cùng câu hỏi). Bỏ F-133/-110.",false,false,true,false
+A-6101_2019-046,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-115/-134/-155 là mức tối thiểu chung (≥3 tháng, ≥12 tuần), không riêng viêm tủy xương (6 tháng; F-119/-157 cùng câu hỏi). Bỏ F-115/-134/-155.",true,true,true,true
+A-6101_2019-047,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-115/-134/-155 là mức tối thiểu chung cho mọi thể, mẩu là nhiễm trùng thần kinh trung ương (6 tháng; F-117/-156 cùng câu hỏi). Bỏ cặp chung.",true,true,true,true
+A-6101_2019-048,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133/-110 là mức chung cho thể thường (10–14 ngày, ≥14 ngày); mẩu là áp xe tạng (4 tuần, F-120 cùng câu hỏi). Bỏ F-133/-110.",false,true,false,false
+A-6101_2019-050,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133/-110 là mức chung cho thể thường; mẩu là viêm khớp nhiễm khuẩn (4 tuần, F-120 cùng câu hỏi). Bỏ F-133/-110.",false,true,false,false
+A-6101_2019-052,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133/-110 là mức chung (10–14 ngày, ≥14 ngày), mẩu là phình mạch do vi khuẩn (8 tuần; F-125 cùng câu hỏi). Bỏ F-133/-110.",false,false,true,false
+A-6101_2019-067,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133/-110 là mức chung cho thể thường, mẩu là nhiễm trùng thần kinh trung ương (8 tuần; F-116 cùng câu hỏi). Bỏ F-133/-110.",false,false,true,false
+A-678_2025-003,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-105 và F-hepatitis-077 (US ≤12 giờ) dành cho trẻ sinh từ mẹ HBsAg dương; mẩu là mọi trẻ sơ sinh (tr.4). Bỏ cặp F-105/-077; F-106 (mẹ âm, 24 giờ) cùng nhóm.",true,true,true,true
+A-678_2025-012,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-678_2025-013,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-061 (EACS >50 copies, VL khi sinh) khác thời điểm/quyết định so với 'VL ≥1000' (tr.6, không nêu mốc thời gian); F-055 (>1000) cùng câu hỏi.",true,false,true,false
+A-678_2025-038,pass,pass,pass,fail,unsure,fail,"conditions: tr.9 ghi 'đến 3 tháng sau sinh HOẶC sau khi hoàn thành các liều vắc xin' (hai mốc); mẩu chỉ ghi 3 tháng. foreign: F-104 là mô tả nghiên cứu, không phải khuyến cáo.",false,false,true,false
+A-678_2025-044,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-678_2025-047,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-320 (EACS ≤7 ngày) chỉ cho nhóm nguy cơ cao theo Bảng 18.6, tr.9 áp cho mọi trẻ mẹ HBsAg dương. F-105/-077 (≤12 giờ) cùng nhóm.",true,true,true,true
+A-678_2025-077,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-678_2025-111,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-678_2025-113,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-678_2025-119,pass,pass,pass,pass,fail,fail,foreign_population: F-hiv_pmtct-051 (12 tuần) là tổng thời gian; mẩu hỏi giai đoạn 6 tuần tiếp theo (F-276 cùng câu hỏi) → xung đột giả; bỏ cặp F-051.,na,na,na,na
+A-678_2025-128,pass,pass,pass,pass,unsure,unsure,"foreign_population: các bản ghi F-pilot-hbv-03-x (≥20000; ALT ≥2×ULN, người lớn không có bệnh kèm) khác quần thể và điều kiện ALT so với phụ nữ mang thai, ALT >ULN (tr.17).",true,true,true,true
+A-678_2025-140,pass,pass,pass,pass,pass,pass,,false,true,true,false
+A-678_2025-146,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-068 (≥18 tháng) là tuổi xét nghiệm, mẩu hỏi khoảng sau ngừng bú (3 tháng; chỉ F-258 cùng câu hỏi) → xung đột giả; bỏ cặp F-068.",na,na,na,na
+A-TT51_2017-018,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-017/-018 (EACS 2–12 giờ) tính sau khi hết triệu chứng/ổn định; mẩu tr.8 là theo dõi liên tục ít nhất 24 giờ từ lúc xử trí, mốc khác.",true,false,true,false
+A-TT51_2017-022,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-017/-018 (EACS, phản vệ đã ổn định, 2–12 giờ) không tách độ I; mẩu là phản vệ nhẹ độ I, theo dõi ≥24 giờ (tr.8).",true,false,true,false
+A-TT51_2017-031,pass,pass,pass,pass,unsure,unsure,foreign_population: F-pilot-anaphylaxis_ocr-01-x (trẻ khoảng 10 kg) và F-acute_infect_tox-032 (6 tháng–6 tuổi) khác nhóm cân nặng với trẻ <10 kg (tr.9); chỉ F-pilot-anaphylaxis-03-x cùng nhóm.,true,true,false,false
+A-TT51_2017-032,pass,pass,pass,pass,unsure,unsure,foreign_population: F-pilot-anaphylaxis-03-x (nhũ nhi <10 kg) và F-acute_infect_tox-021 (1–5 tuổi) khác nhóm với 'khoảng 10 kg' (tr.9); chỉ F-ocr-01-x cùng nhóm.,true,true,true,true
+A-TT51_2017-033,pass,pass,pass,pass,unsure,unsure,foreign_population: F-pilot-anaphylaxis-03-x (<10 kg) và F-acute_infect_tox-020/-002/-031 (6–12 tuổi) khác nhóm với 'khoảng 20 kg' (tr.9); chỉ F-ocr-05-x cùng nhóm.,true,true,true,true
+A-TT51_2017-034,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-pilot-anaphylaxis_ocr-03-x (người lớn 0,5 mg) và F-acute_infect_tox-031/-020 (6–12 tuổi, 250–300 µg) khác nhóm với trẻ >30 kg; chỉ F-ocr-06-x cùng nhóm.",true,true,true,true
+A-TT51_2017-040,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-TT51_2017-068,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-200 (100 mg) là phản vệ do kháng nọc, khác bối cảnh với phản vệ chung (tr.10); F-036/-012 cùng câu hỏi.",true,false,true,false
+A-TT51_2017-091,pass,pass,pass,pass,pass,pass,,true,false,true,false
