@@ -315,3 +315,53 @@ def test_agent_proposed_decoys_are_checked_before_use():
     num = {"atom_id": "A-2", "value_kind": "num", "decoy": []}
     assert apply(num, {"A-2": {"decoy": [{"lo": 1, "hi": 1}]}}) is num
     assert [a["atom_id"] for a in needing([atom, ok, dict(atom, atom_id="A-3", conflict_status="concordant")])] == ["A-1"]
+
+
+def test_no_decoy_marker_keeps_atom_decoyless_and_off_the_queue(tmp_path):
+    """An atom the decoy agent could not serve (no candidate met the four conditions) is marked 'no decoy': apply leaves
+    it decoy-less with the reason recorded, the batch queue no longer lists it, and marking is refused for atoms outside
+    the batch, atoms that already have a proposal or atoms that no longer need a decoy."""
+    import json
+
+    from vnsoc.match.decoy_proposals import apply, load, mark_none, needing
+
+    atom = {"atom_id": "A-1", "value_kind": "cat", "conflict_status": "conflict", "decoy": [], "extraction": {},
+            "vn": [{"label": "indicated"}], "foreign": [{"system": "WHO_global", "values": [{"label": "not_indicated"}]}]}
+    other = dict(atom, atom_id="A-2")
+    done = dict(atom, atom_id="A-3", conflict_status="concordant")
+    (tmp_path / "logs" / "wf" / "decoys").mkdir(parents=True)
+    (tmp_path / "logs" / "wf" / "decoys" / "decoy__01.jsonl").write_text(
+        "".join(json.dumps({"atom_id": a}) + "\n" for a in ("A-1", "A-2", "A-3")), encoding="utf-8")
+    pdir = tmp_path / "data" / "interim" / "decoy_proposals"
+    pdir.mkdir(parents=True)
+    (pdir / "decoy__01.jsonl").write_text(json.dumps({"atom_id": "A-2", "decoy": [{"label": "x"}], "rationale": "r"})
+                                          + "\n", encoding="utf-8")
+    atoms = [atom, other, done]
+    assert mark_none("decoy__01", ["A-1"], " ", atoms, root=tmp_path) == ["thiếu lý do"]
+    assert mark_none("decoy__01", ["A-9"], "r", atoms, root=tmp_path)[0].startswith("A-9: không thuộc lô")
+    assert "đã có đề xuất mồi" in mark_none("decoy__01", ["A-2"], "r", atoms, root=tmp_path)[0]
+    assert "không còn là mẩu xung đột" in mark_none("decoy__01", ["A-3"], "r", atoms, root=tmp_path)[0]
+    assert not (pdir / "decoy__01_none.jsonl").exists()                   # nothing written when a check fails
+    assert mark_none("decoy__01", ["A-1"], "chỉ còn nhãn của Bộ Y tế", atoms, root=tmp_path, date="2026-10-14") == []
+    assert mark_none("decoy__01", ["A-1"], "lý do mới", atoms, root=tmp_path) == []          # idempotent: replaced
+    rows = (pdir / "decoy__01_none.jsonl").read_text(encoding="utf-8").splitlines()
+    assert len(rows) == 1 and json.loads(rows[0])["rationale"] == "lý do mới"
+    props = load(tmp_path)
+    out = apply(atom, props)
+    assert out["decoy"] == [] and out["decoy_rule"] is None
+    assert out["extraction"]["decoy_rule"].startswith("none — không có mồi hợp lệ: lý do mới")
+    assert [a["atom_id"] for a in needing(atoms) if a["atom_id"] not in props] == []
+
+
+def test_new_decoy_round_numbers_after_existing_batches(tmp_path):
+    """`batches` must not overwrite decoy__01 of an earlier round: numbering continues after every batch input and
+    proposal file (including <batch>_none.jsonl) already on disk."""
+    from vnsoc.match.decoy_proposals import next_batch_no
+
+    a, b = tmp_path / "in", tmp_path / "props"
+    assert next_batch_no(a, b) == 1
+    a.mkdir()
+    b.mkdir()
+    (a / "decoy__01.jsonl").write_text("", encoding="utf-8")
+    (b / "decoy__02_none.jsonl").write_text("", encoding="utf-8")
+    assert next_batch_no(a, b) == 3

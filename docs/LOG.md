@@ -93,3 +93,5 @@
 - 2026-10-08T20:37:58+07:00 · HG2.6c (người dùng) XONG · Tác giả chọn A (8/10/2026): giữ con số ESC/ESH + trích dẫn + vị trí; rủi ro nêu trong bài và bản đăng ký §6.8 (D46)
 - 2026-10-08T20:38:07+07:00 · T2.11 bắt đầu · Lưu bản đăng ký đã nộp (bất biến) và mã băm
 - 2026-10-08T20:38:07+07:00 · T2.11 XONG · Lưu bản đăng ký đã nộp (bất biến) và mã băm · prereg/submitted/: osf_preregistration.md (sha 5162f4d4…), PDF (sha e5c3f557…, trùng tệp đính kèm trên OSF), analysis_plan.zip; OSF https://osf.io/jcwkd, DOI 10.17605/OSF.IO/JCWKD. Từ nay mọi thay đổi là addendum.
+- 2026-10-14T19:42:52+07:00 · CHẠY TIẾP (bỏ state/PAUSE)
+- 2026-10-14T19:43:25+07:00 · T3.3 bắt đầu · Ghép giá trị nước ngoài, bản cũ, mồi; dung sai; trạng thái xung đột; nhóm xung đột
