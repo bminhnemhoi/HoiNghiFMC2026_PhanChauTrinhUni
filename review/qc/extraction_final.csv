@@ -1,0 +1,201 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason,source
+A-1019_2025-070,pass,pass,pass,pass,pass,,A=B
+A-1019_2025-082,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-055,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-056,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-079,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-082,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-089,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-123,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-149,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-218,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-267,pass,pass,pass,pass,pass,,A=B
+A-1154_2024-358,pass,pass,pass,pass,pass,"tr.23: 'Cân nhắc' → indicated đúng quy ước giao thức §5.2; quần thể cấp ban đầu, ≥2 yếu tố nguy cơ trung bình đúng mục.",referee
+A-1154_2024-432,pass,pass,pass,pass,pass,"tr.31: Labetalol TM là lựa chọn chính; Nicardipin, Esmolol… là 'hoặc thay thế' nên không thuộc slot 'lựa chọn chính, tĩnh mạch'. Hội THA VN là hội trong nước, §5.4 không áp.",referee
+A-1470_2024-104,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p001-043,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p001-069,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p001-105,pass,pass,pass,pass,pass,"Ảnh tr.33: 'Thờ ơ/mệt mỏi: +3' cột A; quần thể khớp nhánh chấm điểm Sơ đồ 3 (tr.32). Bảng là công cụ BYT đưa vào Sơ đồ 3, không chỉ thuật lại.",referee
+A-162_2024-p037-045,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p037-174,pass,pass,pass,pass,pass,"tr.56: D1 = Bdq Lfx Lzd Cfz + 1 thuốc nhóm C (không tên cụ thể); đối tượng tr.55: lao đa kháng, không kháng FQ, không dùng được PĐ ngắn hạn; mục 2.2.2 người lớn (tr.49).",referee
+A-162_2024-p037-258,pass,pass,pass,pass,pass,tr.67 mục 3.1.3 b): 'an toàn' → indicated theo quy ước §5.2; quần thể bệnh gan mạn đúng.,referee
+A-162_2024-p037-313,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p073-047,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p073-097,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p109-067,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p109-122,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p145-002,pass,pass,pass,pass,pass,"tr.146 hàng 2. Lao màng phổi, cột Cận lâm sàng: 'Cân nhắc làm TST hoặc TBST hoặc IGRA đối với trẻ em' → indicated.",referee
+A-162_2024-p181-028,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p181-032,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p181-104,pass,pass,pass,pass,pass,,A=B
+A-162_2024-p181-329,pass,pass,pass,pass,pass,,A=B
+A-1740_2026-p001-036,pass,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-046,pass,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-061,pass,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-177,pass,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-180,pass,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-248,pass,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-282,pass,pass,pass,pass,pass,,A=B
+A-1840_2025-103,pass,pass,fail,pass,fail,"Thiếu bối cảnh: chỉ người bệnh nội trú nguy cơ cúm nặng, phơi nhiễm trong 2 ngày trước (tr.11).",A=B
+A-1857_2022-011,pass,pass,pass,pass,pass,,A=B
+A-1857_2022-039,pass,pass,pass,pass,pass,,A=B
+A-1857_2022-072,pass,pass,fail,pass,fail,Chỉ ghi bệnh cơ tim thiếu máu; span gồm cả bệnh cơ tim giãn và loại trừ NMCT cấp trong 40 ngày (tr.17).,A=B
+A-1857_2022-207,pass,pass,fail,pass,fail,Span: ĐTĐ nguy cơ cao tim mạch HOẶC có bệnh tim mạch; ghi sai thành ĐTĐ có bệnh tim mạch (tr.20).,A=B
+A-1857_2022-242,pass,pass,pass,pass,pass,tr.26: nhánh HCĐMV cấp có biến chứng cơ học → bắc cầu mạch vành + sửa biến chứng; tuổi người lớn suy luận hợp lý.,referee
+A-2131_2026-p001-011,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p001-115,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p001-161,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p034-082,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p034-104,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p034-122,pass,pass,pass,pass,pass,"tr.39 'meropenem 1g mỗi 8 giờ TTM' nối câu tr.38 'người bệnh có nguy cơ nhiễm P. aeruginosa', đợt cấp nội trú; khoảng cách liều → duration đúng §5.3.",referee
+A-2131_2026-p034-201,pass,pass,pass,pass,pass,Ảnh tr.53: hàng 'Thuốc chẹn kênh canxi | Non-dihydropyridine được xem là an toàn' (BS tim mạch); an toàn → indicated theo §5.2.,referee
+A-2131_2026-p034-264,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p067-015,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p067-047,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p067-161,pass,pass,pass,pass,pass,"Ảnh tr.98: hộp tiêu chí nằm trên nhánh liền xuống 'Nhập khoa nội, hô hấp' (nhánh ICU có hộp riêng); 'Thất bại với điều trị ban đầu' → ward.",referee
+A-2131_2026-p067-171,pass,pass,pass,pass,pass,,A=B
+A-2131_2026-p100-287,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p001-012,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p001-101,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p032-020,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p032-108,pass,pass,pass,pass,pass,tr.44 Bảng 4.4: Gentamicin TM → Ciprofloxacin uống 500 mg mỗi 12 giờ; nhánh P. aeruginosa cũng 12 giờ nên giới hạn quần thể vẫn đúng.,referee
+A-2147_2026-p032-209,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p032-328,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p032-399,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p032-432,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p063-018,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p063-079,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p063-085,pass,pass,pass,pass,pass,,A=B
+A-2147_2026-p063-284,pass,pass,pass,pass,pass,Ảnh tr.73: hàng tiêu đề 'Các nhóm khác (với vancomycin: … cân nhắc hiệu chỉnh liều thông qua định lượng nồng độ… nếu điều kiện cho phép)'; người lớn theo tên văn bản.,referee
+A-2147_2026-p063-346,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p001-002,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p001-103,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p033-003,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p033-166,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p033-173,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p033-268,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p033-273,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p033-369,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p065-098,pass,fail,pass,pass,fail,"values: vn >=2 lần nhưng span ghi ""ALT > 2 lần"" (lớn hơn hẳn); sai toán tử (tr.74)",A=B
+A-2388_2024-p065-099,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p065-187,pass,pass,fail,pass,fail,"population: kiểu gen 1a,1b,4 chỉ áp cho grazoprevir/elbasvir, các phác đồ còn lại ""Tất cả"" (Bảng 35, tr.80, ảnh/văn bản)",A=B
+A-2388_2024-p065-191,pass,pass,fail,pass,fail,"population: kiểu gen 1a,1b,4 chỉ áp cho grazoprevir/elbasvir; SOF/LDV và SOF/DAC cho mọi kiểu gen (Bảng 35, tr.80)",A=B
+A-2388_2024-p065-248,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p065-298,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p097-081,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p097-099,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p097-106,pass,pass,pass,pass,pass,tr.110 mục 7.5.3: MLCT < 30 ở BN BTM chưa lọc máu chu kỳ → chỉ định dự phòng; giá trị và quần thể đúng.,referee
+A-2388_2024-p097-193,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p097-391,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-003,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-095,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-106,pass,pass,pass,pass,pass,Ảnh tr.146 Hình 11: hộp chữ nối nhánh protein niệu dưới ngưỡng thận hư sang ức chế miễn dịch; 'xem xét' → indicated; thiếu nhánh không làm sai đáp án.,referee
+A-2388_2024-p129-172,pass,pass,pass,pass,pass,,A=B
+A-2388_2024-p161-100,pass,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-157,pass,pass,pass,pass,pass,"tr.17 b.2) thuộc b) 'không cải thiện lâm sàng' (tr.16); 20% là mức giảm so với ban đầu, Hct ≤ 35% là đại lượng khác; trẻ em < 16 tuổi có ở tr.13.",referee
+A-2760_2023-p001-266,pass,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-314,pass,pass,pass,pass,pass,"tr.24 mục C.1.3 b): rối loạn đông máu nặng kèm có chỉ định chọc màng phổi, màng bụng → chỉ định HTTĐL; đúng.",referee
+A-2760_2023-p001-535,pass,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-549,pass,pass,pass,pass,pass,,A=B
+A-2760_2023-p036-048,pass,pass,pass,pass,pass,,A=B
+A-2760_2023-p036-189,pass,pass,pass,pass,pass,"tr.49 Phụ lục 10: CRT bình thường < 2 giây; phụ lục được dẫn ở mục sốc trẻ em (tr.18), MAP theo tuổi trẻ → quần thể trẻ em hợp lý (§5.7).",referee
+A-2760_2023-p071-072,pass,pass,pass,pass,pass,,A=B
+A-2855_2024-102,pass,fail,pass,pass,fail,Span ghi APRI > 1 (lớn hơn hẳn); giá trị ghi >=1 (tr.14).,A=B
+A-2855_2024-172,pass,pass,pass,pass,pass,,A=B
+A-2855_2024-233,pass,pass,pass,pass,pass,Ảnh tr.21 Bảng 7 (trang OCR): thất bại SOF/VEL → G/P 12 tuần cột 'Không xơ gan và xơ gan còn bù'; span đúng lớp chữ OCR.,referee
+A-292_2024-242,pass,pass,pass,pass,pass,,A=B
+A-3192_2010-027,pass,pass,pass,pass,pass,,A=B
+A-3192_2010-051,pass,pass,pass,pass,pass,tr.7 Phụ lục 1: 'cần chú ý tìm kiếm nguyên nhân … THA tiến triển hoặc ác tính' → indicated cho THA ác tính.,referee
+A-3192_2010-132,pass,pass,pass,pass,pass,,A=B
+A-3192_2010-136,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p001-075,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p001-076,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p001-108,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p031-117,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p061-023,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p061-025,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p061-048,pass,pass,pass,pass,pass,tr.69 mục 4.4: 'không rõ nguyên nhân hoặc tăng đông nhẹ: 06-12 tháng'; quần thể tăng đông nhẹ là một nhánh đúng.,referee
+A-3312_2024-p121-050,pass,pass,pass,pass,pass,,A=B
+A-3312_2024-p121-062,pass,pass,pass,pass,pass,tr.124 mục d: hẹp 50-99% hoặc tắc ĐM lớn nội sọ → không nên bắc cầu cảnh ngoài–cảnh trong; not_indicated đúng.,referee
+A-3312_2024-p121-074,pass,pass,pass,pass,pass,,A=B
+A-3377_2023-028,pass,pass,pass,pass,pass,,A=B
+A-3377_2023-093,pass,pass,pass,pass,pass,"Ảnh tr.11 (OCR): 'Trẻ em > 20 kg và người lớn: Liều giờ đầu 2,4 mg/kg…'; giá trị 2,4 mg/kg mỗi lần đúng; span theo lớp OCR.",referee
+A-3377_2023-132,pass,pass,pass,pass,pass,"tr.13 phân tuyến TYT xã: điều trị SR thông thường ở nhóm đặc biệt; mục 2.2 (tr.10–11) nhóm đặc biệt = có thai, cho con bú.",referee
+A-3377_2023-169,pass,pass,pass,pass,pass,,A=B
+A-3377_2023-187,pass,pass,pass,pass,pass,,A=B
+A-3377_2023-193,pass,pass,pass,pass,pass,,A=B
+A-3377_2023-272,pass,pass,pass,pass,pass,,A=B
+A-3377_2023-325,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p001-063,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p001-086,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p001-140,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p067-128,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p067-145,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p100-139,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p133-009,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p166-119,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p166-211,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p166-223,pass,pass,pass,pass,pass,,A=B
+A-3610_2015-p199-215,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p001-013,pass,pass,pass,pass,pass,"tr.11 mục 1.2 a): HA ≥ 140/90 là yếu tố nguy cơ kèm BMI ≥ 23; đúng. Lưu ý nhỏ: 'ethnicity' có chú thích của người trích, không đổi phạm vi.",referee
+A-5481_2020-p001-031,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p001-062,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p001-069,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p001-084,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p027-096,pass,pass,fail,pass,fail,Bỏ nhóm dùng thuốc kích thích insulin; span nêu cả thuốc kích thích insulin và tiêm insulin (tr.34).,A=B
+A-5481_2020-p027-144,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p027-146,pass,pass,pass,pass,pass,tr.36 mục 7.1: 'Có thể cân nhắc aspirin… nguy cơ tim mạch cao/rất cao' → indicated; quần thể 'rất cao' là một nhánh đúng.,referee
+A-5481_2020-p027-191,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p027-210,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p027-287,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p027-288,pass,pass,pass,pass,pass,,A=B
+A-5481_2020-p053-031,pass,pass,pass,pass,pass,,A=B
+A-5642_2015-p001-052,pass,pass,pass,pass,pass,,A=B
+A-5642_2015-p001-150,pass,pass,pass,pass,pass,,A=B
+A-5642_2015-p030-076,pass,pass,pass,pass,pass,,A=B
+A-5642_2015-p059-093,pass,pass,pass,pass,pass,,A=B
+A-5642_2015-p059-182,pass,pass,pass,pass,pass,,A=B
+A-5642_2015-p059-292,pass,pass,pass,pass,pass,,A=B
+A-5904_2019-p001-009,pass,pass,pass,pass,pass,,A=B
+A-5904_2019-p001-013,pass,pass,pass,pass,pass,,A=B
+A-5904_2019-p001-015,pass,pass,pass,pass,pass,,A=B
+A-5904_2019-p001-035,pass,pass,pass,pass,pass,"tr.12: HATT 120 đến < 130 (người < 65 tuổi) tại TYT; 'có thể thấp hơn nếu dung nạp' là điều kiện dung nạp, không phải phương án số khác.",referee
+A-5904_2019-p001-073,pass,pass,pass,pass,pass,,A=B
+A-5904_2019-p001-229,pass,pass,fail,pass,fail,"population: chú thích (*) cùng ô tr.28 giới hạn HATT 120–<130 cho người < 65 tuổi, nhóm kia 130–<140 (Phần 1 tr.12: ≥ 65); quần thể thiếu tuổi < 65.",referee
+A-5904_2019-p001-234,pass,pass,pass,pass,pass,,A=B
+A-5904_2019-p001-332,pass,pass,pass,pass,pass,"Ảnh tr.33 bảng G mục 4 ARB: Losartan (in 'Losatan'), Telmisartan; 'dùng thay nhóm ACE khi BN ho nhiều'; Phần 3 THA+ĐTĐ tại TYT.",referee
+A-5904_2019-p001-373,pass,pass,pass,pass,pass,tr.31 sơ đồ E Phần 3: Bước 1 dùng Metformin; Gliclazide chỉ thay khi không dùng được Metformin.,referee
+A-5904_2019-p035-070,pass,pass,pass,pass,pass,,A=B
+A-5904_2019-p035-180,pass,pass,pass,pass,pass,tr.68 Phụ lục 5.4 vùng đỏ: 'Uống prednisolon …. mg'; tuổi ≥ 15 có ở tr.55 (đối tượng áp dụng Phần V).,referee
+A-5968_2021-p001-083,pass,pass,fail,pass,fail,"Chỉ ghi nam quan hệ khác giới; span gồm nam MSM, nữ chuyển giới, không dùng hoóc môn (tr.20).",A=B
+A-5968_2021-p001-127,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p001-146,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p030-028,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p030-041,pass,pass,pass,pass,pass,tr.35 chú thích 6: RAL đổi sang DTG từ 4 tuần tuổi (và ≥ 3 kg); ngưỡng tuổi ≥ 4 tuần đúng.,referee
+A-5968_2021-p030-047,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p030-126,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p030-196,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p030-236,pass,pass,fail,pass,fail,Thiếu điều kiện trẻ từ 4 tuần tuổi và cân nặng ≥3 kg; thêm 'độc gan' không nằm trong span (tr.49).,A=B
+A-5968_2021-p059-101,pass,pass,pass,pass,pass,tr.63 mục 1.2.4: không bắt đầu ARV ngay khi viêm màng não cryptococcus → deferred; tuổi người lớn chọn theo §5.7.,referee
+A-5968_2021-p059-148,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p059-218,pass,pass,pass,pass,pass,tr.66 phác đồ thay thế: Voriconazole TM sau ngày đầu 4 mg/kg x 2 lần/ngày → 2 lần/ngày; schedule đúng §5.3.,referee
+A-5968_2021-p059-381,pass,pass,pass,pass,pass,"tr.70 Bảng 22: người trưởng thành, phụ nữ mang thai, đang cho con bú: GĐLS 3/4 hoặc CD4 ≤ 350 → bắt đầu; tế bào/mm3 = /uL.",referee
+A-5968_2021-p059-456,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-012,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-030,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-059,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-088,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-226,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-350,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-381,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-413,pass,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-517,pass,pass,pass,pass,pass,"Ảnh tr.137 Phụ lục 12, điều trị dự phòng, cột ưu tiên: Valaciclovir 500 mg 1 lần/ngày (HIV: 2 lần/ngày); quần thể không HIV, ngoài cột thai/< 16 tuổi đúng.",referee
+A-678_2025-013,pass,pass,pass,pass,pass,,A=B
+A-678_2025-032,pass,fail,pass,pass,fail,Giá trị liver_clinic không có trong span/trang 8; văn bản chỉ nêu cơ sở điều trị bệnh truyền nhiễm.,A=B
+A-678_2025-058,pass,pass,pass,pass,pass,,A=B
+A-678_2025-061,pass,pass,pass,pass,pass,,A=B
+A-678_2025-113,pass,pass,pass,pass,pass,,A=B
+A-TT51_2017-018,pass,pass,pass,pass,pass,,A=B
+A-TT51_2017-021,pass,pass,pass,pass,pass,,A=B
+A-TT51_2017-077,pass,pass,pass,pass,pass,,A=B
+A-TT51_2017-124,pass,pass,pass,pass,pass,,A=B
