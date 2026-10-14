@@ -221,3 +221,16 @@ def test_targeted_pairs_come_from_record_notes_and_join_the_batches(tmp_path):
     assert rows["A-5968_2021-p133-344"]["candidates"] == [{"record_id": "F-hiv_pmtct-500", "targeted": True}]
     assert rows["A-5968_2021-p133-344"]["group"] == "hiv"
     assert rows["A-1840_2025-005"]["candidates"] == [{"record_id": "F-x-2"}]      # already a candidate: kept once
+
+
+def test_not_found_sample_is_registered_size_and_drawn_once(tmp_path):
+    """prereg §3.3: only one random sample of 150 not_found atoms is reviewed — a not_found batch run without the
+    registered --sample, or after the sample was drawn, is refused (14/10: a run without --sample batched 2,942 atoms)."""
+    from vnsoc.match.review import NOT_FOUND_SAMPLE, not_found_guard
+
+    assert not_found_guard("changed", 0, tmp_path) is None
+    assert "cần --sample" in not_found_guard("not_found", 0, tmp_path)
+    assert "cần --sample" in not_found_guard("not_found", 20, tmp_path)
+    assert not_found_guard("not_found", NOT_FOUND_SAMPLE, tmp_path) is None
+    (tmp_path / "superseded__nf_162_2024__002.jsonl").write_text("", encoding="utf-8")
+    assert "đã rút" in not_found_guard("not_found", NOT_FOUND_SAMPLE, tmp_path)

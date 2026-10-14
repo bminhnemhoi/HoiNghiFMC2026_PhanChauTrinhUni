@@ -330,6 +330,21 @@ def check_file(f: Path, atoms: dict, records: dict) -> int:
     return 1 if bad else 0
 
 
+def not_found_guard(status: str, sample: int, review_dir: Path) -> str | None:
+    """The registered design reviews every `changed` atom but only ONE random sample of NOT_FOUND_SAMPLE `not_found`
+    atoms, drawn once (prereg §3.3 step 2). A message (refusal) when a not_found batch run would break that: no
+    --sample, another sample size, or a sample already drawn (a superseded batch whose label carries 'nf_')."""
+    if status != "not_found":
+        return None
+    if sample != NOT_FOUND_SAMPLE:
+        return (f"TỪ CHỐI: not_found chỉ xét mẫu ngẫu nhiên {NOT_FOUND_SAMPLE} mẩu (prereg §3.3), "
+                f"cần --sample {NOT_FOUND_SAMPLE}")
+    drawn = sorted(f.name for f in review_dir.glob("superseded__*nf_*.jsonl")) if review_dir.exists() else []
+    if drawn:
+        return f"TỪ CHỐI: mẫu not_found đã rút (rút một lần, prereg §3.3): {drawn[:3]}"
+    return None
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="python -m vnsoc.match.review")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -377,6 +392,10 @@ def main(argv=None) -> int:
                 print(f"tên lô đã có đầu ra, cần --tag mới: {clash[:5]}")
                 return 1
         else:
+            refuse = not_found_guard(args.status, args.sample, out)
+            if refuse:
+                print(refuse)
+                return 1
             stale = {(x["atom_id"], x.get("old_doc"))                    # invalidated (D45): to be asked again
                      for x in _jsonl(P.root / "review" / "matching" / "invalidated_superseded.jsonl")}
             done = {(x["atom_id"], x.get("old_doc")) for f in (P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")

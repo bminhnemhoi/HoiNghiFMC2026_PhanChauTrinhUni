@@ -1,0 +1,106 @@
+source,batch,atom_id,record_id,decision,atom_slot,atom_kind,atom_unit,record_kind,record_unit,note
+agent_no,foreign__r6_hepatitis__02,A-1740_2026-p022-168,F-hepatitis-084,no,threshold,num,IU/mL,num,mIU/mL,cùng ngưỡng anti-HBs ≥ 10 nhưng bối cảnh sau tiêm vs sau phơi nhiễm; mã báo đơn vị IU/L↔mIU/mL không tương thích
+agent_no,foreign__r6_hepatitis__02,A-1740_2026-p022-168,F-ckd-251,no,threshold,num,IU/mL,num,mIU/mL,cùng ngưỡng anti-HBs ≥ 10 nhưng bối cảnh sau tiêm vs sau phơi nhiễm; mã báo đơn vị IU/L↔mIU/mL không tương thích
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-070,F-diabetes_obesity-126,no,duration,num,month,num,%,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: partial - bản ghi: mức giảm 5–15% trong 6 tháng; mẩu: thời gian 
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-104,F-pilot-dm-04-2,no,threshold,bp,,num,mmHg,"mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: partial - nguồn WHO là người lớn nói chung, không riêng ĐTĐ; cùn"
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-104,F-pilot-dm-04-1,no,threshold,bp,,num,mmHg,"mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng ngưỡng chẩn đoán THA ở người lớn ĐTĐ típ 2, đã xác "
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-105,F-diabetes_obesity-349,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA tâm thu ở đa số người lớn ĐTĐ
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-105,F-diabetes_obesity-261,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA tâm thu ở đa số người lớn ĐTĐ
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-105,F-diabetes_obesity-060,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA tâm thu ở đa số người lớn ĐTĐ
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-105,F-diabetes_obesity-058,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA tâm thu ở đa số người lớn ĐTĐ
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-106,F-diabetes_obesity-349,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA (tâm trương) ở đa số người lớn ĐTĐ
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-106,F-diabetes_obesity-261,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA (tâm trương) ở đa số người lớn ĐTĐ
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-107,F-diabetes_obesity-349,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA ở ĐTĐ trẻ/dung nạp được (ADA <130/80 nếu an
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-108,F-diabetes_obesity-349,no,target,num,mmHg,bp,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng đích HA tâm trương ở ĐTĐ trẻ/dung nạp được
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-113,F-diabetes_obesity-173,no,threshold,bp,,cat,,mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: match - cùng ngưỡng HA bắt đầu thuốc hạ áp ở người ĐTĐ
+agent_no,foreign__r7_diabetes_obesity__04,A-5481_2020-p027-131,F-diabetes_obesity-182,no,target,num,%,num,"mg/dL,mmol/L",mã không so được (kiểu/đơn vị khác); đánh giá lâm sàng: partial - bản ghi: ĐTĐ có ASCVD; mẩu: nhóm nguy cơ rất cao rộng 
+agent_no,foreign__r7_hiv_pmtct__04,A-5968_2021-p030-125,F-hiv_pmtct-015,no,schedule,num,month,schedule,month,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__04,A-5968_2021-p030-126,F-hiv_pmtct-015,no,duration,num,month,schedule,month,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__04,A-5968_2021-p030-143,F-hiv_pmtct-050,no,duration,num,week,drugs,,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__04,A-5968_2021-p030-143,F-hiv_pmtct-052,no,duration,num,week,drugs,,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__04,A-5968_2021-p030-145,F-hiv_pmtct-050,no,duration,num,week,drugs,,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__04,A-5968_2021-p030-192,F-hiv_pmtct-013,no,duration,num,month,num,copies/mL,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__18,A-678_2025-076,F-hiv_pmtct-114,no,duration,num,week,num,MIU,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__18,A-678_2025-107,F-hiv_pmtct-129,no,duration,num,day,num,day,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_hiv_pmtct__18,A-678_2025-107,F-hiv_pmtct-126,no,duration,num,day,num,day,cùng chủ đề nhưng kiểu/đơn vị không so được bằng mã
+agent_no,foreign__r7_tb__01,A-162_2024-p001-025,F-tb-371,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-025,F-tb-372,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-025,F-tb-373,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-026,F-tb-371,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-027,F-tb-374,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-028,F-tb-374,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-029,F-tb-375,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-029,F-tb-376,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-030,F-tb-375,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-030,F-tb-376,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-055,F-hiv_pmtct-134,no,threshold,num,mg,num,mg/L,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-074,F-tb-369,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__01,A-162_2024-p001-074,F-tb-370,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__02,A-162_2024-p037-262,F-tb-263,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__03,A-162_2024-p037-329,F-tb-015,no,procedure,cat,,drugs,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__03,A-162_2024-p109-117,F-tb-313,no,dose,num,mg/day,num,tablet,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__03,A-162_2024-p109-118,F-tb-314,no,dose,num,mg/day,num,tablet,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__04,A-162_2024-p109-264,F-tb-175,no,dose,num,mg,num,ml,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__04,A-162_2024-p109-264,F-tb-198,no,dose,num,mg,num,ml,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__04,A-162_2024-p109-335,F-tb-172,no,dose,num,mg,num,mg/kg,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__04,A-162_2024-p181-210,F-tb-344,no,procedure,cat,,drugs,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r7_tb__04,A-162_2024-p181-273,F-tb-375,no,procedure,cat,,cat,,mã: kiểu/đơn vị không tương thích
+agent_no,foreign__r8_cardio_stroke__01,A-3312_2024-p001-088,F-cardio_stroke-112,no,procedure,cat,,num,mmHg,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_cardio_stroke__01,A-3312_2024-p001-100,F-cardio_stroke-114,no,procedure,cat,,num,mmHg,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_hepatitis__01,A-1740_2026-p022-073,F-hepatitis-040,no,dose,num,mg/day,num,mg/kg/day,mã kiểm: không tương thích kiểu/đơn vị (mg/ngày vs mg/kg/ngày)
+agent_no,foreign__r8_hiv_pmtct__01,A-5968_2021-p117-375,F-hiv_pmtct-479,no,duration,num,day,drugs,,"bản ghi kiểu first_line, mã không tương thích kiểu mẩu (duration/dose)"
+agent_no,foreign__r8_hiv_pmtct__01,A-5968_2021-p117-380,F-hiv_pmtct-585,no,dose,num,MIU,drugs,,"bản ghi kiểu first_line, mã không tương thích kiểu mẩu (duration/dose)"
+agent_no,foreign__r8_hypertension__01,A-1154_2024-105,F-hypertension-280,no,dose,num,mg,drugs,,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_hypertension__01,A-1154_2024-128,F-hypertension-248,no,dose,num,ml,drugs,,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_hypertension__01,A-1154_2024-129,F-hypertension-248,no,duration,num,min,drugs,,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_hypertension__01,A-1154_2024-133,F-hypertension-248,no,dose,num,ml,drugs,,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_hypertension__01,A-1154_2024-134,F-hypertension-248,no,duration,num,min,drugs,,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_hypertension__01,A-5904_2019-p035-148,F-hypertension-258,no,duration,num,day,drugs,,cung cau hoi nhung kieu/don vi gia tri khong tuong thich voi ma (compatible)
+agent_no,foreign__r8_malaria_whitmore__01,A-3377_2023-075,F-malaria_whitmore-300,no,duration,num,day,num,day,thuốc/đơn vị không tương thích (kiểm tự động); khác thuốc cụ thể
+agent_no,foreign__r8_malaria_whitmore__01,A-3377_2023-075,F-malaria_whitmore-301,no,duration,num,day,num,day,thuốc/đơn vị không tương thích (kiểm tự động); khác thuốc cụ thể
+agent_no,foreign__r8_malaria_whitmore__01,A-3377_2023-098,F-malaria_whitmore-302,no,duration,num,day,num,day,thuốc/đơn vị không tương thích (kiểm tự động); khác thuốc cụ thể
+agent_no,foreign__r8_malaria_whitmore__01,A-3377_2023-099,F-malaria_whitmore-302,no,duration,num,day,num,day,thuốc/đơn vị không tương thích (kiểm tự động); khác thuốc cụ thể
+agent_no,foreign__r8_malaria_whitmore__02,A-3377_2023-120,F-malaria_whitmore-310,no,duration,num,day,num,day,không tương thích kiểu/đơn vị/thuốc (kiểm tự động); khác câu hỏi
+agent_no,foreign__r8_malaria_whitmore__02,A-3377_2023-275,F-malaria_whitmore-310,no,duration,num,day,num,day,không tương thích kiểu/đơn vị/thuốc (kiểm tự động); khác câu hỏi
+agent_no,foreign__r8_malaria_whitmore__02,A-3377_2023-279,F-malaria_whitmore-310,no,duration,num,day,num,day,không tương thích kiểu/đơn vị/thuốc (kiểm tự động); khác câu hỏi
+agent_no,foreign__r8_malaria_whitmore__03,A-3377_2023-311,F-malaria_whitmore-302,no,duration,num,day,num,day,không tương thích kiểu/đơn vị/thuốc (kiểm tự động); khác câu hỏi
+attach_reject,,A-1740_2026-p001-075,F-hepatitis-021,partial,,,,num,IU/mL,"AASLD 2025 HBeAg−: ≥ 2000 kèm ALT ≥ 2×ULN, MoH ALT > ULN (1–2×ULN: cân nhắc)"
+attach_reject,,A-1740_2026-p001-075,F-hepatitis-019,partial,,,,num,IU/mL,"AASLD 2018 HBeAg−: > 2000 kèm ALT ≥ 2×ULN, MoH ALT > ULN"
+attach_reject,,A-1740_2026-p001-075,F-hepatitis-017,partial,,,,num,IU/mL,WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài
+attach_reject,,A-1740_2026-p001-075,F-hepatitis-016,match,,,,num,IU/mL,"WHO 2024: HBV DNA > 2000 kèm ALT > ULN, không phân biệt HBeAg"
+attach_reject,,A-1740_2026-p001-075,F-hepatitis-022,match,,,,num,IU/mL,"EASL 2017: HBV DNA > 2000 kèm ALT > ULN (hoặc tổn thương mô học), mọi HBeAg"
+attach_reject,,A-1740_2026-p001-075,F-pilot-hbv-08-1,partial,,,,num,IU/mL,"AASLD 2025 HBeAg−: ≥ 2000; ALT ≥ 2×ULN điều trị, 1–2×ULN cân nhắc; MoH ALT > ULN"
+attach_reject,,A-1740_2026-p001-075,F-pilot-hbv-03-2,match,,,,num,IU/mL,"WHO 2024: HBV DNA > 2000, không phân biệt HBeAg (locator ghi rõ)"
+attach_reject,,A-1740_2026-p001-075,F-pilot-hbv-03-3,partial,,,,num,IU/mL,WHO 2015 (bản trước): > 20.000 chỉ cho người > 30 tuổi có ALT bất thường kéo dài
+attach_reject,,A-5968_2021-p001-141,F-hiv_pmtct-076,partial,duration,num,day,cat,,"cùng thời gian đạt bảo vệ tối đa ở nữ; CDC ~20 ngày là dữ liệu dược động học mô cổ tử cung–âm đạo, không phải khuyến cáo"
+attach_reject,,A-5904_2019-p001-035,F-pilot-htn-04-1,match,target,num,mmHg,,,cùng HATT đích khi điều trị THA ở người lớn (ESC 2024: 120–129 cho đa số người lớn)
+attach_reject,,A-5904_2019-p001-036,F-pilot-htn-04-1,partial,target,num,mmHg,,,ESC 2024 120–129 cho đa số người lớn (bản ghi gắn nhãn 18–59 tuổi); mẩu: người ≥65 tuổi
+attach_reject,,A-5904_2019-p001-249,F-pilot-htn-04-1,partial,target,num,mmHg,,,ESC 2024 120–129 cho đa số người lớn (nhãn bản ghi: không ĐTĐ); mẩu: THA+ĐTĐ <65 tuổi
+attach_reject,,A-162_2024-p037-081,F-tb-013,match,,,,drugs,,cùng thuốc thứ tư (ethionamide thay ethambutol) của phác đồ 6HRZEto ở trẻ/vị thành niên lao màng não (WHO 2026)
+attach_reject,,A-2892_2022-042,F-diabetes_obesity-151,partial,threshold,num,%,,,"cùng ngưỡng giảm cân tối thiểu để tiếp tục thuốc; bản ghi riêng orlistat, mẩu thuốc béo phì nói chung"
+attach_reject,,A-2892_2022-042,F-diabetes_obesity-144,partial,threshold,num,%,,,"cùng ngưỡng giảm cân tối thiểu để tiếp tục thuốc; bản ghi riêng liraglutide 3 mg, mẩu thuốc nói chung"
+attach_reject,,A-2892_2022-044,F-diabetes_obesity-156,partial,procedure,cat,,,,"cùng câu hỏi dùng thuốc béo phì khi mang thai; bản ghi riêng orlistat, mẩu cả nhóm thuốc béo phì"
+attach_reject,,A-2892_2022-044,F-diabetes_obesity-146,partial,procedure,cat,,,,"cùng câu hỏi dùng thuốc béo phì khi mang thai; bản ghi riêng liraglutide, mẩu cả nhóm thuốc béo phì"
+attach_reject,,A-2892_2022-045,F-diabetes_obesity-155,partial,procedure,cat,,,,"cùng câu hỏi dùng thuốc béo phì khi cho con bú; bản ghi riêng orlistat, mẩu cả nhóm thuốc béo phì"
+attach_reject,,A-2892_2022-047,F-diabetes_obesity-147,match,dose,num,mg,,,cùng liều orlistat 120 mg mỗi lần (ba lần/ngày theo bữa chính)
+attach_reject,,A-2892_2022-049,F-diabetes_obesity-148,match,duration,num,h,,,cùng thời điểm uống orlistat so với bữa ăn (trong bữa hoặc đến 1 giờ sau)
+attach_reject,,A-2892_2022-050,F-diabetes_obesity-149,match,threshold,num,kg/m2,,,cùng ngưỡng BMI chỉ định orlistat ở tầng không có bệnh đồng mắc
+attach_reject,,A-2892_2022-051,F-diabetes_obesity-150,match,threshold,num,kg/m2,,,cùng ngưỡng BMI chỉ định orlistat ở tầng có bệnh đồng mắc/yếu tố nguy cơ
+attach_reject,,A-2892_2022-052,F-diabetes_obesity-142,match,dose,num,mg,,,"cùng liều duy trì/mục tiêu liraglutide 3,0 mg mỗi ngày điều trị béo phì"
+attach_reject,,A-2892_2022-053,F-diabetes_obesity-141,match,dose,num,mg,,,"cùng liều khởi đầu liraglutide (Saxenda) 0,6 mg mỗi ngày điều trị béo phì"
+attach_reject,,A-2892_2022-054,F-diabetes_obesity-143,match,dose,num,mg,,,"cùng mức tăng liều liraglutide 0,6 mg mỗi tuần khi điều trị béo phì"
+attach_reject,,A-2892_2022-079,F-diabetes_obesity-153,match,procedure,cat,,,,cùng chống chỉ định orlistat ở hội chứng kém hấp thu mạn tính (EMA)
+attach_reject,,A-2892_2022-080,F-diabetes_obesity-154,match,procedure,cat,,,,cùng chống chỉ định orlistat ở ứ mật (EMA)
+attach_reject,,A-2892_2022-087,F-diabetes_obesity-157,match,procedure,cat,,,,cùng chỉ số INR cần theo dõi khi dùng orlistat kèm kháng đông đường uống (EMA)
+attach_reject,,A-3610_2015-p001-146,F-acute_infect_tox-223,match,duration,num,s,,,cùng thời gian chờ đáp ứng trước khi lặp liều flumazenil ở người lớn ngộ độc BZD: 45 giây ↔ 30 giây (FDA)
+attach_reject,,A-3610_2015-p166-183,F-acute_infect_tox-230,match,threshold,num,mg/dL,,,cùng ngưỡng methanol máu để bắt đầu thuốc giải độc: > 20 mg/dL (FDA fomepizole; mẩu: ethanol/fomepizole)
+attach_reject,,A-3610_2015-p199-153,F-acute_infect_tox-226,match,threshold,num,mmol/L,,,cùng ngưỡng lactat huyết tương gợi ý ngộ độc cyanide: > 10 ↔ > 8 mmol/L (EMA Cyanokit)
+attach_reject,,A-3312_2024-p121-046,F-cardio_stroke-020,partial,dose,num,mg,num,mg/day,UK: clopidogrel DAPT sau đột quỵ nhẹ/TIA; MoH: hẹp nội sọ 70-99%
+attach_reject,,A-3312_2024-p121-064,F-cardio_stroke-074,partial,target,num,mmHg,bp,,"bản ghi: dự phòng thứ phát nói chung <130/80; MoH: hẹp nội sọ 30-99%, SBP <140"
+attach_reject,,A-2388_2024-p033-010,F-ckd-572,match,threshold,num,mL/min/year,num,mL/min/1.73m2/year,tốc độ giảm eGFR là tiêu chí chuyển khám thận
+attach_reject,,A-2388_2024-p033-122,F-ckd-437,partial,schedule,num,times/year,num,month,"Bộ Y tế G4-5 chưa lọc máu, chưa thiếu máu; nước ngoài G5/G5D"
+attach_reject,,A-2388_2024-p033-349,F-ckd-416,match,dose,num,g,num,ml,liều canxi TM trong tăng kali máu có biến đổi ECG
+attach_reject,,A-2388_2024-p033-368,F-ckd-416,match,dose,num,g,num,ml,liều canxi TM trong tăng kali máu có biến đổi ECG
+attach_reject,,A-2388_2024-p129-069,F-ckd-588,match,threshold,num,ml/min,num,mL/min/1.73m2,ngưỡng eGFR giảm liều hydroxychloroquin
+attach_reject,,A-1154_2024-145,F-hypertension-123,match,target,bp,,num,mmHg,cùng đích HA khi hạ áp cấp ở TSG nặng
+attach_reject,,A-1154_2024-217,F-hypertension-112,partial,threshold,bp,,num,mmHg,ESC/ESH: ngưỡng HA ≥170/110 cấp cứu ở thai phụ THA nặng; mẩu: ngưỡng hạ HA trong 2 giờ ở sản giật

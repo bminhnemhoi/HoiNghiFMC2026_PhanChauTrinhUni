@@ -95,3 +95,5 @@
 - 2026-10-08T20:38:07+07:00 · T2.11 XONG · Lưu bản đăng ký đã nộp (bất biến) và mã băm · prereg/submitted/: osf_preregistration.md (sha 5162f4d4…), PDF (sha e5c3f557…, trùng tệp đính kèm trên OSF), analysis_plan.zip; OSF https://osf.io/jcwkd, DOI 10.17605/OSF.IO/JCWKD. Từ nay mọi thay đổi là addendum.
 - 2026-10-14T19:42:52+07:00 · CHẠY TIẾP (bỏ state/PAUSE)
 - 2026-10-14T19:43:25+07:00 · T3.3 bắt đầu · Ghép giá trị nước ngoài, bản cũ, mồi; dung sai; trạng thái xung đột; nhóm xung đột
+- 2026-10-14T20:19:57+07:00 · T5.0 bắt đầu · Chuẩn bị trọng số 4-bit (Llama, Sailor2, Vistral) và kiểm nạp trên T4
+- 2026-10-14T20:19:57+07:00 · T5.0 XONG · Chuẩn bị trọng số 4-bit (Llama, Sailor2, Vistral) và kiểm nạp trên T4 · Thiết kế laptop (D47): 4 mô hình GGUF trên Ollama 0.35.1 nạp được, 10/10 câu tổng quát, 0 cắt; ĐÁP ÁN qwen3 10, llama 9, sailor2 10, vistral 6; digest trong results/smoke/model_load.json; configs/models.yaml hết FILL_AT_T5.0

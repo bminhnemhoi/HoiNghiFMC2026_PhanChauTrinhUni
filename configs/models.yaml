@@ -13,7 +13,7 @@ open:
   - key: llama31_8b
     hf_id: meta-llama/Llama-3.1-8B-Instruct   # gated (HG0.3); cần bản 4-bit để vừa 1 T4 — T5.0 chọn AWQ/GPTQ có sẵn hoặc tự lượng tử
     license: Llama 3.1 Community License
-    quantization: FILL_AT_T5.0
+    quantization: "GGUF Q4_K_M qua Ollama — thiết kế laptop, xem local_main (T5.0: results/smoke/model_load.json)"
     dtype: half
     max_model_len: 8192
     gated: true
@@ -22,7 +22,7 @@ open:
   - key: sailor2_8b
     hf_id: sail/Sailor2-8B-Chat
     license: Apache-2.0
-    quantization: FILL_AT_T5.0           # ~8.9B tham số: fp16 không vừa 1 T4 → AWQ/GPTQ hoặc tensor_parallel=2
+    quantization: "GGUF Q4_K_M qua Ollama — thiết kế laptop, xem local_main"   # kế hoạch Kaggle cũ: AWQ/GPTQ hoặc TP=2 (bỏ, T0.4/HG5.0)
     dtype: half
     max_model_len: 4096                   # không chạy A4
     gated: false
@@ -30,7 +30,7 @@ open:
   - key: vistral_7b
     hf_id: Viet-Mistral/Vistral-7B-Chat
     license: AFL-3.0 (phải đồng ý điều khoản trên HF — HG0.3)
-    quantization: FILL_AT_T5.0           # tự lượng tử bằng llm-compressor (AutoAWQ đã ngừng); không được thì fp16 trên 2 GPU
+    quantization: "GGUF Q4_0 qua Ollama (không có Q4_K_M công khai) — thiết kế laptop, xem local_main, D33"   # kế hoạch Kaggle cũ (bỏ)
     dtype: half
     max_model_len: 8192
     gated: true
