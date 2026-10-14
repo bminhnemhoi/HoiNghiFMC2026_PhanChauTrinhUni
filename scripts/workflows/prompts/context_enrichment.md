@@ -18,7 +18,9 @@ Lượt B đọc trang và mục lân cận TRƯỚC khi xem `vn` và giá trị
    và, nếu có, văn bản hiện hành khác của kho nói cùng tham số. Mỗi mục: `{"context": "<bối cảnh, ví dụ 'trẻ em < 10 kg'>",
    "guideline": "<NNNN/YYYY hoặc null nếu cùng văn bản>", "section": "<mục>", "page": <trang PDF>, "span": "<NGUYÊN VĂN
    ≤ 600 ký tự chép từ đầu ra --page>", "values": [ValueItem cùng kiểu với mẩu]}`. Chỉ ghi giá trị VIẾT RA trên trang; không
-   có thì `[]`. Không ghi lại chính giá trị của mẩu.
+   có thì `[]`. Không ghi lại chính giá trị của mẩu. Cùng bệnh/biến chứng và cùng câu hỏi lâm sàng, chỉ khác bối cảnh: KHÔNG
+   lấy giá trị của bệnh, tác nhân hay mục đích điều trị khác (ví dụ thuốc kháng nấm cho nấm miệng KHÔNG là lân cận của kháng
+   sinh cho loét miệng).
 2. `required_terms` — các thuộc tính quần thể dạng phân loại QUYẾT ĐỊNH giá trị Bộ Y tế (ví dụ HBeAg dương/âm, sốc còn bù/
    sốc nặng, đo tại phòng khám/tại nhà, 3 tháng đầu thai kỳ, G6PD, tuyến): `{"<khóa quần thể>": {"vi": [từ đồng nghĩa],
    "en": [synonyms]}}`; `{}` nếu không có. Câu hỏi sinh ra phải nêu các thuộc tính này.
