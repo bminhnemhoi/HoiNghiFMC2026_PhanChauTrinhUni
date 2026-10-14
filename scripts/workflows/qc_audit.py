@@ -33,6 +33,9 @@ TASKS = {
     "extraction": {"sample": "extraction_sample.csv", "key": ("atom_id",),
                    "checks": ("span_verbatim", "values", "population", "slot"),
                    "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind")},
+    "extraction2": {"sample": "extraction_sample_2.csv", "key": ("atom_id",),    # DR1 attempt 1 (D52), seed 20261004
+                    "checks": ("span_verbatim", "values", "population", "slot"),
+                    "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind")},
     "decoy": {"sample": "decoy_rerate_sample.csv", "key": ("atom_id",),          # re-rating of new decoys (D53)
               "checks": ("tc1", "tc2", "tc3"),
               "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind", "unit", "intervention")},
