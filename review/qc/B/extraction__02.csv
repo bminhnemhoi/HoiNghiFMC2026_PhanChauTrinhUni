@@ -1,0 +1,41 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason
+A-2131_2026-p067-161,pass,pass,pass,pass,pass,
+A-2147_2026-p032-399,pass,pass,pass,pass,pass,
+A-5968_2021-p030-236,pass,pass,fail,pass,fail,"population thiếu điều kiện ""≥4 tuần tuổi và ≥3 kg"" cho đổi LPV/r sang DTG (tr.49)"
+A-5481_2020-p053-031,pass,pass,pass,pass,pass,
+A-2388_2024-p097-391,pass,pass,pass,pass,pass,
+A-3610_2015-p199-215,pass,pass,pass,pass,pass,
+A-2388_2024-p097-099,pass,pass,pass,pass,pass,
+A-5968_2021-p059-101,pass,pass,unsure,pass,unsure,"population ghi ""người lớn"" nhưng tr.63 chỉ nói người nhiễm HIV mới chẩn đoán, không nêu tuổi"
+A-2147_2026-p001-101,pass,pass,pass,pass,pass,
+A-5968_2021-p001-127,pass,pass,pass,pass,pass,
+A-2147_2026-p032-432,pass,pass,pass,pass,pass,
+A-5968_2021-p117-059,pass,pass,pass,pass,pass,
+A-3377_2023-169,pass,pass,pass,pass,pass,
+A-2388_2024-p033-173,pass,pass,pass,pass,pass,
+A-3610_2015-p166-211,pass,pass,pass,pass,pass,
+A-5968_2021-p117-012,pass,pass,pass,pass,pass,
+A-1154_2024-218,pass,pass,pass,pass,pass,
+A-5968_2021-p117-030,pass,pass,pass,pass,pass,
+A-1154_2024-149,pass,pass,pass,pass,pass,
+A-3610_2015-p001-140,pass,pass,pass,pass,pass,
+A-2388_2024-p033-268,pass,pass,pass,pass,pass,
+A-3377_2023-093,pass,pass,unsure,pass,unsure,"population chỉ ""người lớn""; span nêu ""trẻ em >20 kg và người lớn"" (tr.11)"
+A-1857_2022-207,pass,pass,fail,pass,fail,"population ""đái tháo đường có bệnh tim mạch"" sai; span: ĐTĐ nguy cơ tim mạch cao HOẶC bệnh nhân có bệnh tim mạch (tr.20)"
+A-162_2024-p181-028,pass,pass,pass,pass,pass,
+A-2147_2026-p063-085,pass,pass,pass,pass,pass,
+A-3312_2024-p001-075,pass,pass,pass,pass,pass,
+A-5904_2019-p001-332,pass,pass,unsure,pass,unsure,"population ""có cả THA và ĐTĐ"" không có trong span/trang tr.33; chỉ ghi ARB thay ACEi khi ho"
+A-3610_2015-p001-063,pass,pass,pass,pass,pass,
+A-5968_2021-p059-218,pass,pass,unsure,pass,unsure,"population ""người lớn"" không có trên tr.66 ở mục nấm Talaromyces (chỉ mục toxoplasma ghi ""Người lớn"")"
+A-2760_2023-p001-314,pass,pass,unsure,pass,unsure,population chỉ ghi chỉ định chọc màng bụng; span có 3 tiêu chuẩn (xuất huyết nặng; chọc màng phổi/bụng; truyền máu khối lượng lớn) (tr.24)
+A-162_2024-p145-002,pass,unsure,pass,pass,unsure,"values: ""cân nhắc làm TST/TBST/IGRA đối với trẻ em"" ghi thành indicated (tr.146)"
+A-2131_2026-p034-264,pass,pass,pass,pass,pass,
+A-162_2024-p181-104,pass,pass,pass,pass,pass,
+A-2388_2024-p065-248,pass,pass,pass,pass,pass,
+A-3610_2015-p067-145,pass,pass,pass,pass,pass,
+A-TT51_2017-021,pass,pass,pass,pass,pass,
+A-2147_2026-p063-079,pass,pass,pass,pass,pass,
+A-2760_2023-p001-549,pass,pass,pass,pass,pass,
+A-5481_2020-p001-031,pass,pass,pass,pass,pass,
+A-3312_2024-p031-117,pass,pass,pass,pass,pass,

@@ -1,0 +1,41 @@
+atom_id,record_id,same_question,foreign_value,verdict,reason
+A-5481_2020-p053-090,F-diabetes_obesity-217,pass,pass,pass,
+A-5968_2021-p059-051,F-hiv_pmtct-160,pass,pass,pass,
+A-5968_2021-p117-242,F-hiv_pmtct-515,pass,pass,pass,
+A-3377_2023-204,F-malaria_whitmore-059,pass,pass,pass,
+A-5968_2021-p059-008,F-hiv_pmtct-026,pass,pass,pass,
+A-5968_2021-p117-265,F-hiv_pmtct-630,pass,pass,pass,
+A-3377_2023-038,F-malaria_whitmore-247,pass,pass,pass,
+A-2147_2026-p032-160,F-resp_infection-112,pass,pass,pass,
+A-1154_2024-020,F-hypertension-285,pass,pass,pass,
+A-5968_2021-p117-122,F-hiv_pmtct-010,pass,pass,pass,
+A-5968_2021-p088-176,F-hiv_pmtct-208,pass,pass,pass,
+A-1840_2025-010,F-resp_infection-081,pass,pass,pass,
+A-3377_2023-195,F-pilot-malaria_ocr-05-1,pass,pass,pass,
+A-3312_2024-p031-018,F-cardio_stroke-049,pass,pass,pass,
+A-5642_2015-p001-112,F-acute_infect_tox-116,pass,unsure,unsure,"foreign_value: grep WHO Model Formulary (sha nguồn) ""varicella"", ""10 days"" không thấy aciclovir 10 ngày cho viêm não thủy đậu"
+A-1740_2026-p001-025,F-hepatitis-145,pass,pass,pass,
+A-2760_2023-p036-410,F-pilot-dengue-10-1,pass,pass,pass,
+A-5968_2021-p117-319,F-hiv_pmtct-573,pass,pass,pass,
+A-3610_2015-p166-229,F-acute_infect_tox-156,pass,pass,pass,
+A-2388_2024-p097-123,F-ckd-557,pass,pass,pass,
+A-2760_2023-p001-019,F-dengue_hfmd-127,pass,pass,pass,
+A-2147_2026-p032-459,F-resp_infection-026,pass,pass,pass,
+A-2388_2024-p001-108,F-ckd-569,pass,pass,pass,
+A-162_2024-p037-002,F-tb-394,pass,pass,pass,
+A-5481_2020-p027-389,F-diabetes_obesity-247,pass,pass,pass,
+A-1154_2024-083,F-hypertension-145,pass,pass,pass,
+A-5642_2015-p030-141,F-acute_infect_tox-119,pass,pass,pass,
+A-1470_2024-038,F-diabetes_obesity-083,pass,pass,pass,
+A-2855_2024-003,F-ckd-257,pass,pass,pass,
+A-162_2024-p037-056,F-tb-005,pass,pass,pass,
+A-1470_2024-224,F-diabetes_obesity-004,pass,pass,pass,
+A-678_2025-043,F-hiv_pmtct-106,pass,pass,pass,
+A-5642_2015-p030-161,F-resp_infection-079,pass,pass,pass,
+A-2760_2023-p071-038,F-dengue_hfmd-106,unsure,pass,unsure,same_question: mẩu VN là ngưỡng Hct tuyệt đối >41%; bản ghi là mức tăng Hct tương đối >=20% (WHO 1997 tr.24/27); khác đại lượng
+A-162_2024-p037-092,F-tb-020,pass,pass,pass,
+A-5904_2019-p001-285,F-diabetes_obesity-080,pass,pass,pass,
+A-1840_2025-097,F-resp_infection-212,pass,unsure,unsure,foreign_value: grep UKHSA không xác nhận được thời gian dự phòng 10 ngày cho 23-40 kg (chỉ thấy liều điều trị 60 mg bd)
+A-5481_2020-p001-073,F-diabetes_obesity-040,fail,pass,fail,"same_question: bản ghi lấy nhóm very complex/poor health (<140/90), mẩu VN là nhóm nhiều bệnh/sức khỏe trung bình (complex/intermediate); khác nhóm"
+A-5968_2021-p117-131,F-hiv_pmtct-396,pass,unsure,unsure,"foreign_value: grep WHO optimal ARV dosing (sha) ""zidovudine"" không đọc được bảng 3-<6 kg, 60 mg; chưa xác nhận 1 viên"
+A-3377_2023-028,F-malaria_whitmore-075,pass,unsure,unsure,"foreign_value: grep WHO malaria ""hyperparasit"" chỉ thấy mục lục/ghi chú không phức tạp; chưa thấy ngưỡng >10% cho sốt rét nặng"

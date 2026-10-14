@@ -1,0 +1,41 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason
+A-5481_2020-p027-210,pass,pass,pass,pass,pass,
+A-TT51_2017-124,pass,pass,pass,pass,pass,
+A-2388_2024-p097-193,pass,pass,pass,pass,pass,
+A-5904_2019-p001-373,pass,pass,pass,pass,pass,
+A-5642_2015-p059-093,pass,pass,pass,pass,pass,
+A-5481_2020-p027-191,pass,pass,pass,pass,pass,
+A-1154_2024-358,pass,pass,pass,pass,pass,
+A-2131_2026-p034-122,pass,pass,pass,pass,pass,
+A-162_2024-p001-105,pass,pass,unsure,pass,unsure,"Điều kiện 'không bằng chứng vi khuẩn, không tiếp xúc 12 tháng' không có trong span/tr.33 (từ Sơ đồ 3?), chưa xác minh."
+A-3610_2015-p001-086,pass,pass,pass,pass,pass,
+A-5481_2020-p001-084,pass,pass,pass,pass,pass,
+A-5904_2019-p001-073,pass,pass,pass,pass,pass,
+A-5968_2021-p117-517,pass,pass,fail,pass,fail,Bỏ tiêu chí tái phát ≥4-6 đợt/năm; valaciclovir nằm ở cột phác đồ thay thế (tr.137).
+A-3377_2023-132,pass,pass,unsure,pass,unsure,"'Nhóm đặc biệt = phụ nữ có thai, cho con bú' không được định nghĩa trên tr.13; chưa rõ nguồn."
+A-3312_2024-p121-062,pass,pass,pass,pass,pass,
+A-2388_2024-p033-003,pass,pass,pass,pass,pass,
+A-5968_2021-p001-083,pass,pass,fail,pass,fail,"Chỉ ghi nam quan hệ khác giới; span gồm nam MSM, nữ chuyển giới, không dùng hoóc môn (tr.20)."
+A-3192_2010-051,pass,pass,pass,pass,pass,
+A-5481_2020-p001-013,pass,pass,pass,pass,pass,
+A-2147_2026-p063-346,pass,pass,pass,pass,pass,
+A-1154_2024-267,pass,pass,pass,pass,pass,
+A-1019_2025-082,pass,pass,pass,pass,pass,
+A-5481_2020-p001-062,pass,pass,pass,pass,pass,
+A-2147_2026-p063-018,pass,pass,pass,pass,pass,
+A-678_2025-113,pass,pass,pass,pass,pass,
+A-3377_2023-193,pass,pass,pass,pass,pass,
+A-1857_2022-011,pass,pass,pass,pass,pass,
+A-5904_2019-p001-229,pass,pass,pass,pass,pass,
+A-3377_2023-325,pass,pass,pass,pass,pass,
+A-162_2024-p037-174,pass,fail,pass,pass,fail,Span: Bdq Lfx Lzd Cfz + 1 thuốc nhóm C; giá trị thiếu thành phần thuốc nhóm C (tr.56).
+A-1154_2024-082,pass,pass,pass,pass,pass,
+A-5968_2021-p117-350,pass,pass,pass,pass,pass,
+A-5904_2019-p001-009,pass,pass,pass,pass,pass,
+A-2131_2026-p067-047,pass,pass,pass,pass,pass,
+A-2147_2026-p032-020,pass,pass,pass,pass,pass,
+A-162_2024-p037-313,pass,pass,pass,pass,pass,
+A-2855_2024-102,pass,fail,pass,pass,fail,Span ghi APRI > 1 (lớn hơn hẳn); giá trị ghi >=1 (tr.14).
+A-678_2025-013,pass,pass,pass,pass,pass,
+A-2388_2024-p001-002,pass,pass,pass,pass,pass,
+A-2131_2026-p001-161,pass,pass,pass,pass,pass,

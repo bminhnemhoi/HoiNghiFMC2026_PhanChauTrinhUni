@@ -1,0 +1,41 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason
+A-1840_2025-103,pass,pass,fail,pass,fail,"population thiếu điều kiện nội trú, nguy cơ cúm nặng cao, phơi nhiễm ≤2 ngày (tr.11); bản ghi chỉ ghi người lớn"
+A-162_2024-p001-069,pass,pass,pass,pass,pass,
+A-5642_2015-p030-076,pass,pass,pass,pass,pass,
+A-2147_2026-p063-284,pass,unsure,pass,pass,unsure,"values: ""cân nhắc... nếu điều kiện cho phép"" ghi thành indicated (tr.73)"
+A-2388_2024-p129-095,pass,pass,pass,pass,pass,
+A-2147_2026-p032-328,pass,pass,pass,pass,pass,
+A-292_2024-242,pass,pass,pass,pass,pass,
+A-2131_2026-p001-011,pass,pass,pass,pass,pass,
+A-5968_2021-p001-146,pass,pass,pass,pass,pass,
+A-5642_2015-p001-052,pass,pass,pass,pass,pass,
+A-5481_2020-p027-096,pass,pass,fail,pass,fail,population chỉ ghi tiêm insulin; span gồm cả thuốc kích thích tiết insulin (tr.34)
+A-3610_2015-p166-119,pass,pass,pass,pass,pass,
+A-162_2024-p181-032,pass,pass,pass,pass,pass,
+A-2760_2023-p071-072,pass,pass,pass,pass,pass,
+A-162_2024-p181-329,pass,pass,pass,pass,pass,
+A-TT51_2017-077,pass,pass,pass,pass,pass,
+A-2388_2024-p129-106,pass,pass,unsure,pass,unsure,"population thiếu nhánh gốc ""protein niệu dưới ngưỡng thận hư"" của sơ đồ H11 (tr.146 ảnh)"
+A-3377_2023-187,pass,pass,pass,pass,pass,
+A-2388_2024-p065-298,pass,pass,pass,pass,pass,
+A-2131_2026-p034-104,pass,pass,pass,pass,pass,
+A-2131_2026-p034-201,pass,unsure,pass,pass,unsure,"values: ""được xem là an toàn"" (tr.53, mục quan điểm bác sĩ tim mạch) ghi thành indicated; an toàn khác chỉ định"
+A-162_2024-p109-067,pass,pass,pass,pass,pass,
+A-2147_2026-p001-012,pass,pass,pass,pass,pass,
+A-1857_2022-072,pass,pass,fail,pass,fail,"population chỉ ghi nguyên nhân thiếu máu cục bộ; span gồm cả bệnh cơ tim giãn, và loại trừ NMCT <40 ngày (tr.17)"
+A-2147_2026-p032-209,pass,pass,pass,pass,pass,
+A-2388_2024-p129-172,pass,pass,pass,pass,pass,
+A-2147_2026-p032-108,pass,pass,pass,unsure,unsure,"slot: khoảng cách liều ""mỗi 12 giờ"" ghi duration, trong khi tần suất liều ở lô khác ghi schedule (tr.44)"
+A-1857_2022-242,pass,unsure,pass,pass,unsure,"values/population: condition ""suy tim cấp"" nhưng vn chỉ cabg_repair; span có 5 nhánh (van, PTMC, TAVI, máy tạo nhịp) (tr.26)"
+A-1740_2026-p022-061,pass,pass,pass,pass,pass,
+A-3610_2015-p067-128,pass,pass,pass,pass,pass,
+A-2131_2026-p100-287,pass,pass,pass,pass,pass,
+A-5968_2021-p030-047,pass,pass,pass,pass,pass,
+A-162_2024-p037-258,pass,unsure,pass,pass,unsure,"values: ""được coi là an toàn"" (tr.67) ghi thành indicated; an toàn khác chỉ định"
+A-1740_2026-p001-036,pass,pass,pass,pass,pass,
+A-2760_2023-p001-157,pass,unsure,pass,pass,unsure,"values: câu gốc ""Hct ≤ 35% hoặc giảm 20%"", vn chỉ giữ 20%, thiếu nhánh ≤35% (tr.17)"
+A-2760_2023-p001-266,pass,pass,pass,pass,pass,
+A-2131_2026-p067-015,pass,pass,pass,pass,pass,
+A-2388_2024-p097-106,pass,pass,unsure,pass,unsure,"population thiếu nhánh ""hoặc BN đang có TTTC"" của câu gốc (tr.110)"
+A-678_2025-032,pass,fail,pass,pass,fail,values: liver_clinic không có trong span; span chỉ nêu cơ sở điều trị bệnh truyền nhiễm (tr.8)
+A-162_2024-p037-045,pass,pass,pass,pass,pass,

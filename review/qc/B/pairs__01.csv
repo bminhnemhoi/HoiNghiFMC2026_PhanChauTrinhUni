@@ -1,0 +1,41 @@
+atom_id,record_id,same_question,foreign_value,verdict,reason
+A-2388_2024-p033-255,F-ckd-135,pass,pass,pass,
+A-3610_2015-p034-020,F-acute_infect_tox-148,unsure,pass,unsure,"same_question: foreign là đích chuẩn atropin (mạch >80) của IMAI, VN là thang điểm ngấm atropin 70-100; khác loại tiêu chí"
+A-2388_2024-p065-149,F-hepatitis-171,pass,pass,pass,
+A-2760_2023-p036-038,F-dengue_hfmd-095,pass,pass,pass,
+A-1740_2026-p022-141,F-hepatitis-060,pass,pass,pass,
+A-162_2024-p037-343,F-tb-421,pass,pass,pass,
+A-3610_2015-p100-069,F-acute_infect_tox-189,pass,pass,pass,
+A-3377_2023-204,F-malaria_whitmore-058,pass,pass,pass,
+A-1154_2024-084,F-hypertension-144,pass,pass,pass,
+A-162_2024-p037-312,F-pilot-tbhiv-03-4,pass,pass,pass,
+A-162_2024-p109-153,F-tb-178,pass,pass,pass,
+A-5968_2021-p059-128,F-hiv_pmtct-164,pass,pass,pass,
+A-2388_2024-p065-084,F-ckd-275,pass,pass,pass,
+A-3610_2015-p001-021,F-acute_infect_tox-252,pass,pass,pass,
+A-2388_2024-p065-045,F-ckd-168,pass,pass,pass,
+A-5968_2021-p088-126,F-hiv_pmtct-182,pass,pass,pass,
+A-2855_2024-236,F-hepatitis-237,pass,unsure,unsure,"foreign_value: không tìm thấy bảng điều trị lại EASL (PDF tr.36) trong bản băm; grep 'table 8','retreatment of','sof/vel+rbv' chỉ ra tr.33 mô tả chung"
+A-5642_2015-p030-188,F-resp_infection-008,pass,pass,pass,
+A-2760_2023-p036-202,F-dengue_hfmd-026,pass,pass,pass,
+A-5481_2020-p001-068,F-diabetes_obesity-034,pass,pass,pass,
+A-5968_2021-p030-178,F-hiv_pmtct-274,pass,pass,pass,
+A-2760_2023-p001-227,F-dengue_hfmd-037,pass,pass,pass,
+A-2147_2026-p032-020,F-resp_infection-184,pass,pass,pass,
+A-1019_2025-111,F-resp_infection-183,pass,pass,pass,
+A-1740_2026-p022-074,F-hepatitis-219,pass,unsure,unsure,foreign_value: WHO HBV 2024 tr.36 ghi ETV cho trẻ 'aged two years or older' (>=2 tuổi) nhưng bản ghi lưu '<2 year'; chiều dấu cần trọng tài
+A-2760_2023-p001-070,F-dengue_hfmd-021,pass,pass,pass,
+A-2760_2023-p036-078,F-pilot-dengue-03-3,pass,pass,pass,
+A-2760_2023-p001-081,F-dengue_hfmd-016,pass,pass,pass,
+A-2388_2024-p065-139,F-hepatitis-159,pass,pass,pass,
+A-2760_2023-p001-180,F-dengue_hfmd-094,pass,pass,pass,
+A-2388_2024-p033-191,F-diabetes_obesity-046,pass,pass,pass,
+A-2388_2024-p065-148,F-hepatitis-170,pass,pass,pass,
+A-1740_2026-p022-082,F-hepatitis-220,pass,pass,pass,
+A-1470_2024-059,F-diabetes_obesity-218,fail,pass,fail,same_question: VN là ĐTĐ thai kỳ (CGM khi cần kiểm soát chặt); ADA 15.11 chỉ khuyến cáo CGM cho thai kỳ ĐTĐ týp 1 (15.10 chỉ nói 'có thể có lợi' cho loại khác)
+A-5968_2021-p117-245,F-hiv_pmtct-519,pass,pass,pass,
+A-2131_2026-p034-240,F-copd-179,pass,pass,pass,
+A-5968_2021-p117-168,F-hiv_pmtct-442,pass,unsure,unsure,"foreign_value: bảng WHO tr.22 trong bản băm bị vỡ cột (grep 'chewable', 'raltegravir'); không đọc chắc ô RAL 25 mg nhóm 10-<15 kg; dải cân VN 10-<14"
+A-1740_2026-p022-146,F-hepatitis-057,pass,pass,pass,
+A-2388_2024-p033-032,F-ckd-069,pass,pass,pass,
+A-2388_2024-p065-259,F-ckd-582,unsure,pass,unsure,"same_question: UKKA <30 là định nghĩa BTM 4-5/ngưỡng chuyển tuyến (GL1.1,6.1), VN là thời điểm thảo luận lọc máu vs bảo tồn (<20-30); khác câu hỏi một phần"

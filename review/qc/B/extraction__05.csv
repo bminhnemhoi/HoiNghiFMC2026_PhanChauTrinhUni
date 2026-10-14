@@ -1,0 +1,41 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason
+A-2388_2024-p065-098,pass,fail,pass,pass,fail,"values: đoạn văn ghi ""ALT > 2 lần"" (lớn hơn 2), vn ghi "">=2 times""."
+A-TT51_2017-018,pass,pass,pass,pass,pass,
+A-1740_2026-p022-177,pass,pass,pass,pass,pass,
+A-162_2024-p073-047,pass,pass,pass,pass,pass,
+A-5968_2021-p117-413,pass,pass,pass,pass,pass,
+A-5968_2021-p030-196,pass,pass,pass,pass,pass,
+A-3312_2024-p121-050,pass,pass,pass,pass,pass,
+A-678_2025-058,pass,pass,pass,pass,pass,
+A-3312_2024-p121-074,pass,pass,pass,pass,pass,
+A-1154_2024-432,pass,unsure,pass,pass,unsure,"values: câu gốc còn Methyldopa uống và chẹn kênh canxi DHP (nifedipine, nicardipine) cùng nhánh ""hoặc""; chỉ ghi labetalol. Trang 26."
+A-3312_2024-p001-108,pass,pass,pass,pass,pass,
+A-5642_2015-p059-292,pass,pass,pass,pass,pass,
+A-1740_2026-p022-046,pass,pass,pass,pass,pass,
+A-2760_2023-p036-189,pass,pass,unsure,pass,unsure,"population: ""trẻ em <16 tuổi"" và ""sốc SXHD"" không có trên trang PDF 49 (chỉ có MAP theo tuổi); suy từ tiêu đề phụ lục."
+A-1019_2025-070,pass,pass,pass,pass,pass,
+A-5968_2021-p117-381,pass,pass,pass,pass,pass,
+A-5968_2021-p030-028,pass,pass,pass,pass,pass,
+A-5904_2019-p001-035,pass,unsure,pass,pass,unsure,"values: gốc ""từ 120 đến <130 mmHg"" (cận trên loại trừ), vn ""120–130"" mất dấu <."
+A-1154_2024-055,pass,pass,pass,pass,pass,
+A-5968_2021-p117-226,pass,pass,pass,pass,pass,
+A-5481_2020-p027-146,pass,unsure,unsure,pass,unsure,"Trang 34: ""có thể cân nhắc... ở nguy cơ cao/rất cao""; vn=indicated và population chỉ ""rất cao"", bỏ nhóm ""cao"", ""có thể cân nhắc""≠chỉ định."
+A-2131_2026-p001-115,pass,pass,pass,pass,pass,
+A-2131_2026-p034-082,pass,pass,pass,pass,pass,
+A-5968_2021-p117-088,pass,pass,pass,pass,pass,
+A-5968_2021-p059-381,pass,pass,fail,pass,fail,"Bảng 22 tr.70: hàng áp dụng cho người trưởng thành, phụ nữ mang thai, đang cho con bú; population chỉ ghi phụ nữ đang cho con bú."
+A-3377_2023-028,pass,pass,pass,pass,pass,
+A-5642_2015-p001-150,pass,pass,pass,pass,pass,
+A-5481_2020-p027-288,pass,pass,pass,pass,pass,
+A-5904_2019-p035-180,pass,pass,unsure,pass,unsure,"population ""≥15 tuổi"" không thấy trên trang PDF 59 (bản kế hoạch hành động hen); không xác minh được."
+A-162_2024-p001-043,pass,pass,pass,pass,pass,
+A-3610_2015-p133-009,pass,pass,pass,pass,pass,
+A-3192_2010-132,pass,pass,pass,pass,pass,
+A-5904_2019-p001-234,pass,pass,pass,pass,pass,
+A-1154_2024-123,pass,pass,pass,pass,pass,
+A-678_2025-061,pass,pass,pass,pass,pass,
+A-2760_2023-p036-048,pass,pass,pass,pass,pass,
+A-5904_2019-p035-070,pass,pass,pass,pass,pass,
+A-3192_2010-027,pass,pass,pass,pass,pass,
+A-3192_2010-136,pass,pass,pass,pass,pass,
+A-3312_2024-p061-048,pass,pass,unsure,pass,unsure,"population chỉ ""tăng đông nhẹ"", bỏ nhánh ""không rõ nguyên nhân"" của cùng dòng 6–12 tháng (tr.68)."

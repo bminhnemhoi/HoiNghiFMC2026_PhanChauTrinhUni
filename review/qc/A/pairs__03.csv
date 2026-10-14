@@ -1,0 +1,21 @@
+atom_id,record_id,same_question,foreign_value,verdict,reason
+A-5968_2021-p117-193,F-hiv_pmtct-309,pass,unsure,unsure,"foreign_value: ghi chú c tr.17 trong nguồn nói về TAF/FTC 15/120 từ 14 kg, chưa thấy ghi chú LPV/r >14 kg; cần xác nhận dòng nguồn"
+A-3377_2023-326,F-malaria_whitmore-063,pass,pass,pass,
+A-162_2024-p037-068,F-tb-009,pass,pass,pass,
+A-1840_2025-042,F-resp_infection-068,pass,pass,pass,
+A-5968_2021-p059-456,F-hepatitis-238,pass,pass,pass,
+A-1019_2025-022,F-resp_infection-202,pass,unsure,unsure,"foreign_value: grep Pocket book (sha) ""follow-up"", ""2 days"" không thấy mục tái khám sởi không nặng mỗi 2 ngày"
+A-6101_2019-018,F-malaria_whitmore-326,pass,pass,pass,
+A-5968_2021-p117-331,F-hiv_pmtct-584,pass,unsure,unsure,"foreign_value: grep IUSTI 2024 ""suppressive"" thấy mục nhưng không xác nhận liều valaciclovir 500 mg cho người nhiễm HIV"
+A-3610_2015-p199-107,F-acute_infect_tox-174,pass,pass,pass,
+A-2388_2024-p065-191,F-hepatitis-091,pass,pass,pass,
+A-2388_2024-p097-081,F-ckd-066,pass,pass,pass,
+A-5481_2020-p001-033,F-diabetes_obesity-086,pass,pass,pass,
+A-2388_2024-p065-243,F-ckd-581,pass,pass,pass,
+A-2388_2024-p033-139,F-ckd-100,pass,pass,pass,
+A-5968_2021-p088-176,F-diabetes_obesity-002,pass,pass,pass,
+A-2388_2024-p065-158,F-hepatitis-034,pass,unsure,unsure,"foreign_value: grep WHO HBV (sha) ""alafenamide"", ""clearance"" không thấy Bảng 17.1 liều TAF 25 mg theo độ lọc cầu thận"
+A-1740_2026-p022-259,F-hepatitis-071,pass,pass,pass,
+A-1154_2024-055,F-hypertension-213,pass,pass,pass,
+A-1154_2024-118,F-hypertension-222,unsure,pass,unsure,"same_question: ISSHP <30 ml/h là ngưỡng giám sát/ngừng; mẩu VN là ngưỡng >=20 ml/h để dùng lại nửa liều khi Mg 3,5-5 mmol/L"
+A-2388_2024-p033-254,F-ckd-134,pass,pass,pass,

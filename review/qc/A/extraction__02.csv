@@ -1,0 +1,41 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason
+A-2131_2026-p067-161,pass,pass,unsure,pass,unsure,"Lưu đồ liệt kê nhiều tiêu chí nhập khoa; quần thể chỉ ghi 'thất bại điều trị ban đầu' (tr.98), cần xem lưu đồ."
+A-2147_2026-p032-399,pass,pass,pass,pass,pass,
+A-5968_2021-p030-236,pass,pass,fail,pass,fail,Thiếu điều kiện trẻ từ 4 tuần tuổi và cân nặng ≥3 kg; thêm 'độc gan' không nằm trong span (tr.49).
+A-5481_2020-p053-031,pass,pass,pass,pass,pass,
+A-2388_2024-p097-391,pass,pass,pass,pass,pass,
+A-3610_2015-p199-215,pass,pass,pass,pass,pass,
+A-2388_2024-p097-099,pass,pass,pass,pass,pass,
+A-5968_2021-p059-101,pass,pass,fail,pass,fail,"Thêm 'người lớn' không có trong đoạn/trang 63; nêu cả mới chẩn đoán, trì hoãn ARV 4–6 tuần."
+A-2147_2026-p001-101,pass,pass,pass,pass,pass,
+A-5968_2021-p001-127,pass,pass,pass,pass,pass,
+A-2147_2026-p032-432,pass,pass,pass,pass,pass,
+A-5968_2021-p117-059,pass,pass,pass,pass,pass,
+A-3377_2023-169,pass,pass,pass,pass,pass,
+A-2388_2024-p033-173,pass,pass,pass,pass,pass,
+A-3610_2015-p166-211,pass,pass,pass,pass,pass,
+A-5968_2021-p117-012,pass,pass,pass,pass,pass,
+A-1154_2024-218,pass,pass,pass,pass,pass,
+A-5968_2021-p117-030,pass,pass,pass,pass,pass,
+A-1154_2024-149,pass,pass,pass,pass,pass,
+A-3610_2015-p001-140,pass,pass,pass,pass,pass,
+A-2388_2024-p033-268,pass,pass,pass,pass,pass,
+A-3377_2023-093,pass,pass,fail,pass,fail,Ghi chỉ người lớn; span áp dụng cho trẻ em >20 kg và người lớn (tr.11).
+A-1857_2022-207,pass,pass,fail,pass,fail,Span: ĐTĐ nguy cơ cao tim mạch HOẶC có bệnh tim mạch; ghi sai thành ĐTĐ có bệnh tim mạch (tr.20).
+A-162_2024-p181-028,pass,pass,pass,pass,pass,
+A-2147_2026-p063-085,pass,pass,pass,pass,pass,
+A-3312_2024-p001-075,pass,pass,pass,pass,pass,
+A-5904_2019-p001-332,pass,pass,pass,pass,pass,
+A-3610_2015-p001-063,pass,pass,pass,pass,pass,
+A-5968_2021-p059-218,pass,pass,unsure,pass,unsure,"'Người lớn' không thấy trong span; trang 66 còn nhắc trẻ em ở phần duy trì, chưa rõ phạm vi."
+A-2760_2023-p001-314,pass,pass,fail,pass,fail,Quần thể chọn riêng tiêu chí chọc màng bụng; thực tế phải rối loạn đông máu kèm ≥1 trong 3 tiêu chuẩn (tr.24).
+A-162_2024-p145-002,pass,pass,pass,pass,pass,
+A-2131_2026-p034-264,pass,pass,pass,pass,pass,
+A-162_2024-p181-104,pass,pass,pass,pass,pass,
+A-2388_2024-p065-248,pass,pass,pass,pass,pass,
+A-3610_2015-p067-145,pass,pass,pass,pass,pass,
+A-TT51_2017-021,pass,pass,pass,pass,pass,
+A-2147_2026-p063-079,pass,pass,pass,pass,pass,
+A-2760_2023-p001-549,pass,pass,pass,pass,pass,
+A-5481_2020-p001-031,pass,pass,pass,pass,pass,
+A-3312_2024-p031-117,pass,pass,pass,pass,pass,
