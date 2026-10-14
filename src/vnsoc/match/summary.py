@@ -35,6 +35,27 @@ def valid_from_bounds(root=None) -> dict[str, dict]:
     return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
 
 
+def apply_audit(atoms: list[dict], removals: set[str], cpass: dict[str, dict]) -> tuple[list[dict], list[dict]]:
+    """(kept atoms, removed atoms) after the AI context check (scripts/workflows/audit_actions.py apply, D51): removed
+    atoms leave the set; atoms that passed get context_checked = 'pass' and, when their current decoy is the decoy that
+    was rated, decoy_plausible (true/false) — a decoy changed since (e.g. the rule after a vetoed pair) needs a new
+    rating and stays None."""
+    kept, gone = [], []
+    for a in atoms:
+        if a["atom_id"] in removals:
+            gone.append(a)
+            continue
+        c = cpass.get(a["atom_id"])
+        if c:
+            a = dict(a, context_checked="pass")
+            if a.get("decoy") and c.get("rated_decoy") == a.get("decoy") and c.get("decoy_plausible") in ("true", "false"):
+                a.update(decoy_plausible=c["decoy_plausible"] == "true", decoy_plausible_reason=c.get("decoy_reason"))
+            elif a.get("decoy"):
+                a.update(decoy_plausible=None, decoy_plausible_reason=None)
+        kept.append(a)
+    return kept, gone
+
+
 def finalize_all(atoms: list[dict], bounds: dict[str, dict] | None = None) -> list[dict]:
     from vnsoc.match.atom_flags import family_id, k_foreign, us_unique
     from vnsoc.match.decoys import finalize
@@ -82,6 +103,14 @@ def main(argv=None) -> int:
     src = P.root / "data" / "interim" / "atoms_matched_parts.jsonl"
     atoms = finalize_all([json.loads(x) for x in src.read_text(encoding="utf-8").splitlines() if x.strip()],
                          valid_from_bounds(P.root))
+    adj = P.root / "review" / "adjudication"
+    def _rows(f):
+        return [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()] if f.exists() else []
+
+    atoms, gone = apply_audit(atoms, {r["atom_id"] for r in _rows(adj / "atom_removals.jsonl")},
+                              {r["atom_id"]: r for r in _rows(adj / "context_pass.jsonl")})
+    (P.root / "data" / "interim" / "atoms_removed.jsonl").write_text(
+        "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in gone), encoding="utf-8")
     out = P.root / "data" / "interim" / "atoms_matched.jsonl"
     out.write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in atoms), encoding="utf-8")
     rows = summary_rows(atoms, group_of())
@@ -93,6 +122,7 @@ def main(argv=None) -> int:
         w.writerows(rows)
     allr = next(r for r in rows if r["dimension"] == "all")
     ok = allr["conflict_eligible"] >= DR2_ATOMS and allr["families"] >= DR2_FAMILIES
+    print(f"gỡ {len(gone)} mẩu (kiểm ngữ cảnh) -> atoms_removed.jsonl")
     print(f"{len(atoms)} mẩu -> {out.name}; xung đột {allr['conflict']} (đủ điều kiện xác nhận {allr['conflict_eligible']}), "
           f"{allr['families']} nhóm; DR2 (≥ {DR2_ATOMS} mẩu, ≥ {DR2_FAMILIES} nhóm): {'ĐẠT' if ok else 'CHƯA ĐẠT'} -> {tab}")
     return 0

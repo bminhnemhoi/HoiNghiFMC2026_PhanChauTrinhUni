@@ -92,3 +92,18 @@ def test_sensitivity_flags_pilot_refound_as_another_recommendation():
     assert out["items_refind_mismatch"] == 1 and out["items_reachable_refind_mismatch"] == 1
     assert out["recall_reachable_excl_refind_mismatch"] == 1.0
     assert [r.get("refind_mismatch", False) for r in out["rows"]] == [False, True]
+
+
+def test_audit_removes_atoms_and_rates_only_the_rated_decoy():
+    """After the AI context check: removed atoms leave the set; passed atoms get context_checked = pass and the decoy
+    rating only when the current decoy is the rated one (D51)."""
+    from vnsoc.match.summary import apply_audit
+
+    d1, d2 = [{"lo": 30, "hi": 30, "unit": "mg"}], [{"lo": 40, "hi": 40, "unit": "mg"}]
+    atoms = [_atom("A-1", 10, [20], decoy=d1), _atom("A-2", 10, [20], decoy=d2), _atom("A-3", 10, [20])]
+    cpass = {"A-1": {"decoy_plausible": "false", "decoy_reason": "TC2", "rated_decoy": d1},
+             "A-2": {"decoy_plausible": "true", "rated_decoy": d1}}             # A-2's decoy changed since rating
+    kept, gone = apply_audit(atoms, {"A-3"}, cpass)
+    assert [a["atom_id"] for a in gone] == ["A-3"] and [a["atom_id"] for a in kept] == ["A-1", "A-2"]
+    assert kept[0]["context_checked"] == "pass" and kept[0]["decoy_plausible"] is False
+    assert kept[1]["context_checked"] == "pass" and kept[1]["decoy_plausible"] is None
