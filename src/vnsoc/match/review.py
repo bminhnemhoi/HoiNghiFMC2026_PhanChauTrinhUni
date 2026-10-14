@@ -205,9 +205,11 @@ def check_superseded(atom: dict, row: dict, root=None, synonyms=None, combos=Non
 
 
 def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict], root=None,
-           expected_old: dict | None = None) -> tuple[list, list, Counter]:
+           expected_old: dict | None = None, vetoes: dict | None = None) -> tuple[list, list, Counter]:
     """(atoms with counterparts attached and finalized, rejected rows, counts). With `expected_old` ({atom_id: the
-    predecessor the code now assigns}), a superseded review made against another document is stale and not used (D36)."""
+    predecessor the code now assigns}), a superseded review made against another document is stale and not used (D36).
+    `vetoes` ({(atom_id, record_id): reason}, load_vetoes) are pairs the AI context check found not to answer the same
+    question (or an equivalent threshold, rubric 4b/4c): never attached, whatever the pair decision (D51)."""
     from vnsoc.extract.verify_span import drug_tables
     from vnsoc.match.candidates import compatible
     from vnsoc.match.decoys import finalize
@@ -219,6 +221,9 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
         a, r = by_id.get(p.get("atom_id")), records.get(p.get("record_id"))
         if p.get("decision") not in ("match", "partial"):
             n["foreign_no"] += 1
+            continue
+        if vetoes and (p.get("atom_id"), p.get("record_id")) in vetoes:
+            n["foreign_vetoed"] += 1
             continue
         if a is None or r is None or not compatible(a, r):
             rejects.append({**p, "problem": "không có mẩu/bản ghi hoặc không tương thích kiểu/đơn vị"})
@@ -268,6 +273,20 @@ def attach(atoms: list[dict], records: dict, pairs: list[dict], sup: list[dict],
     # schedule/drugs/cat decoys from agent proposals, kept only if check_decoy accepts them on the attached atom
     props = load(root)
     return [finalize(apply(enforce_decoy_rule(a), props)) for a in by_id.values()], rejects, n
+
+
+def load_vetoes(root=None) -> dict[tuple[str, str], str]:
+    """review/adjudication/pair_vetoes.jsonl rows {atom_id, record_id, reason, source}: pairs removed by the AI context
+    check (D51). A later row for the same pair replaces an earlier one; a row with `"lifted": true` lifts the veto."""
+    f = paths(root).root / "review" / "adjudication" / "pair_vetoes.jsonl"
+    out: dict[tuple[str, str], str] = {}
+    for r in _jsonl(f) if f.exists() else []:
+        key = (r["atom_id"], r["record_id"])
+        if r.get("lifted"):
+            out.pop(key, None)
+        else:
+            out[key] = r.get("reason") or ""
+    return out
 
 
 def _same_value_record(f: dict, r: dict) -> bool:
@@ -423,7 +442,7 @@ def main(argv=None) -> int:
     pairs = [r for f in sorted((P.root / "data" / "interim" / "match_parts").glob("*.jsonl")) for r in _jsonl(f)]
     sup = [r for f in sorted((P.root / "data" / "interim" / "superseded_parts").glob("*.jsonl")) for r in _jsonl(f)]
     expected = {r["atom_id"]: r.get("old_doc") for r in _jsonl(P.root / "data" / "interim" / "superseded_candidates.jsonl")}
-    matched, rejects, n = attach(atoms, records, pairs, sup, expected_old=expected or None)
+    matched, rejects, n = attach(atoms, records, pairs, sup, expected_old=expected or None, vetoes=load_vetoes(P.root))
     out = P.root / "data" / "interim" / "atoms_matched_parts.jsonl"
     out.write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in matched), encoding="utf-8")
     (out.with_name("atoms_matched_rejects.jsonl")).write_text(

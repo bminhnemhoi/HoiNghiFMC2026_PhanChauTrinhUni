@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1019_2025-099,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1019_2025-100,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1019_2025-103,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1019_2025-104,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1019_2025-109,pass,pass,pass,pass,unsure,unsure,"foreign: F-resp_infection-176 là viêm phổi không nặng ngoại trú (WHO 2004), khác bối cảnh nhập viện/TM của VN tr.14; F-175 viêm phổi nặng. Cần trọng tài.",true,true,true,true
+A-1019_2025-110,pass,pass,pass,pass,fail,fail,"foreign: F-resp_infection-177 là ĐỔI sang cloxacillin+gentamicin sau 48 giờ, không phải phối hợp thêm khi thất bại oxy (VN tr.14); F-178 không riêng MSSA. Bỏ cặp 177.",true,true,true,true
+A-1019_2025-111,pass,pass,pass,pass,fail,fail,"foreign: F-resp_infection-183 là viêm phổi cộng đồng người lớn (ATS/IDSA, A-2147), khác bệnh/bối cảnh sởi; F-178 không riêng MRSA. Bỏ cặp 183.",true,true,true,true
+A-1019_2025-112,pass,pass,pass,pass,pass,pass,"Ghi chú TC3: ertapenem và vancomycin riêng lẻ có ở 2147/2026 tr.49 (VPMPCĐ người lớn), khác bệnh và không phải phác đồ này nên coi không trùng.",true,true,true,true
+A-1154_2024-017,pass,pass,pass,pass,unsure,unsure,"foreign: F-hypertension-200 (ISSHP rec 26) là THA nặng, chỉ khớp một phần với THA đơn thuần; F-117/199 THA không nặng khớp. Cần trọng tài về 200.",true,true,true,true
+A-1154_2024-052,pass,pass,pass,pass,unsure,unsure,"foreign: F-hypertension-200 là thuốc cho THA nặng cấp tính, không phải uống 1 liều trước chuyển tuyến ở HA ≥140/90; F-117/199 chung cho THA không nặng.",true,true,true,true
+A-1154_2024-074,pass,pass,pass,pass,fail,fail,foreign: F-hypertension-200 (ISSHP rec 26) là THA nặng (≥160/110) — không thuộc TSG không dấu hiệu nặng (tr.10-11); xung đột giả với 200. Bỏ cặp 200.,true,true,true,true
+A-1154_2024-140,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-146,pass,pass,pass,pass,unsure,unsure,foreign: F-117/199 là THA không nặng đường uống; F-200 là thuốc cấp tính THA nặng gồm hydralazine; không cặp nào nêu thuốc uống duy trì cho TSG nặng (VN tr.13).,true,true,true,true
+A-1154_2024-234,pass,pass,pass,pass,fail,fail,"foreign: F-247 (diazepam khi KHÔNG CÓ magie) và F-280 (ngộ độc/không có magie) khác tình huống VN tr.17 (không đáp ứng Magie sulphat); xung đột giả. Bỏ cặp 247, 280.",true,true,true,true
+A-1154_2024-432,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-433,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-434,pass,pass,pass,pass,unsure,unsure,"foreign: F-121/120/200 là điều trị cấp tính THA nặng (gồm hydralazine/labetalol TM); chỉ F-117 là thuốc uống nhưng cho THA không nặng; slot ""đường uống"" chưa khớp rõ.",true,true,true,true
+A-1154_2024-436,pass,pass,pass,fail,pass,fail,"conditions: cùng văn bản tr.13 nêu furosemide 20 mg TM khi phù phổi cấp (TSG nặng), khác nitroglycerin ở Phụ lục 6 tr.31 → hai đáp án VN; mẩu chỉ ghi nitroglycerin.",true,true,true,true
+A-1470_2024-064,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-150,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-232,pass,pass,pass,fail,unsure,fail,"conditions: span có ""cân nhắc Metformin nếu bất thường cả glucose đói và NPDNG"" (VN tr.30) nhưng giá trị chỉ lifestyle; F-199 chỉ cho thừa cân/béo phì. Mồi insulin không từng dùng cho tiền ĐTĐ.",true,false,true,false
+A-162_2024-p001-049,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-036,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p037-063,pass,unsure,pass,pass,pass,unsure,"population: mẩu ghi chỉ lao hệ TKTW, đoạn VN tr.46 gồm cả lao xương khớp (hẹp hơn); F-tb-105 là lao màng não nên hợp lý — cần trọng tài.",true,true,true,true
+A-162_2024-p037-095,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p037-131,pass,pass,pass,fail,fail,fail,"conditions: VN tr.53 BPaL chỉ cho lao phổi/ngoài phổi NHẸ, mẩu không ghi; foreign: F-tb-018 (BPaL+Cfz cho thể nặng) khác quần thể. Sửa: thêm ""thể nhẹ"", bỏ cặp 018.",true,true,true,true
+A-162_2024-p037-174,pass,pass,pass,fail,pass,fail,"conditions: VN tr.55 ""+1 thuốc nhóm C"" và ""không dùng được Cfz thì thay bằng Cs""; mẩu bỏ sót nên biến thể cycloserine của F-tb-382 cũng hợp lệ → hai đáp án.",true,true,true,true
+A-162_2024-p037-175,pass,pass,pass,unsure,pass,unsure,"conditions: VN tr.55 phác đồ D2 còn ""+1 thuốc nhóm C"", mẩu chỉ ghi 4 thuốc nền; F-tb-383 có biến thể moxifloxacin/terizidone. Cần trọng tài.",true,true,true,true
+A-162_2024-p037-224,pass,pass,pass,fail,unsure,fail,conditions: bảng tr.61 ghi Bdq–Lfx–Lzd–Cfz-(Cs): Cs là tùy chọn nhưng mẩu bỏ; F-tb-386 liệt kê cả có/không Cs nên không rõ xung đột thật.,true,true,true,true
+A-162_2024-p037-231,pass,pass,pass,unsure,unsure,unsure,"conditions: ""nếu đủ điều kiện"" BPaL (≥14 tuổi, thể nhẹ) không nằm trong quần thể; foreign: F-tb-018 (thể nặng, BPaL+Cfz) và F-pilot-tbhiv-01-4 (nghiên cứu vận hành) lệch.",true,true,true,true
+A-162_2024-p037-270,pass,unsure,pass,pass,pass,unsure,"population: đoạn tái điều trị nằm dưới mục 3.1.3 b) bệnh gan mạn tính (tr.66-67); mẩu ghi ""sau nhiễm độc gan"" bỏ mục cha. F-tb-207 chung cho DILI, F-tb-256 bệnh gan mạn.",true,true,true,true
+A-162_2024-p037-294,pass,pass,pass,pass,unsure,unsure,"foreign: cả 5 bản ghi (F-tb-001, F-pilot-tbhiv-03-*) là lao nhạy thuốc người lớn nói chung, không riêng suy thận; chỉ F-pilot-tbhiv-03-2 có HRE. Cần trọng tài.",true,true,true,true
+A-162_2024-p037-311,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p037-312,pass,pass,pass,pass,pass,pass,Ghi chú: cùng mục tr.71 mẩu -311 ghi 4RHE còn -312 ghi 4HR (nội bộ VN không nhất quán).,true,true,true,true
+A-162_2024-p037-331,pass,pass,pass,fail,pass,fail,"conditions: VN tr.46 (B1/B2) ghi Corticosteroid ""Dexamethasone hoặc Prednisolone"" cho lao màng não, mẩu chỉ ghi dexamethasone (tr.72) → hai đáp án; F-tb-015 prednisolone khớp VN.",true,true,true,true
+A-162_2024-p109-257,pass,pass,pass,pass,pass,pass,Gợi ý (cross_batch_flags): WHO BCG 2018 (7ddc64fad8ae tr.23) có thể là giá trị nước ngoài còn thiếu; chưa tự kiểm.,na,na,na,na
+A-162_2024-p145-048,pass,pass,pass,pass,fail,fail,"foreign: F-tb-368 (WHO rec 7) cho người nghi lao/bệnh nặng/HIV tiến triển; VN nhánh B (không dấu hiệu, CD4 >200 hoặc không biết, tr.152 lưu đồ) là quần thể khác. Bỏ cặp.",na,na,na,na
+A-1740_2026-p001-076,pass,pass,pass,pass,unsure,unsure,foreign: F-pilot-hbv-04-1 (AASLD: HBeAg+ ALT ≥2x với HBV DNA ≥20.000) khác ngưỡng DNA >2000 của VN; F-026 khớp VN (cùng 1x). Cần trọng tài.,true,true,true,true
+A-1740_2026-p022-045,pass,pass,pass,pass,fail,fail,foreign: F-hepatitis-247/248 là bước chuyển/bậc hai (ghi chú từ -046); F-150/151 thêm 3TC/FTC mà VN không nêu → khác độ chi tiết. Mồi telbivudin không từng dùng ở đồng nhiễm HIV.,true,false,true,false
+A-1740_2026-p022-046,pass,pass,pass,pass,fail,fail,"foreign: F-150/151 là phác đồ ARV bước đầu, không phải bước chuyển; F-248 thêm 3TC/FTC nền VN không nêu. Mồi telbivudin hầu như không thể được chọn (cross_batch_flags).",true,false,true,false

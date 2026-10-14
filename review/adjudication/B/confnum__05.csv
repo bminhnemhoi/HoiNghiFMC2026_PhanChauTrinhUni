@@ -1,0 +1,20 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1840_2025-020,pass,pass,pass,pass,pass,pass,"p.9: oseltamivir 9–11 tháng 3,5 mg/kg/liều x2/ngày, 5 ngày. F-resp_infection-037/058/007 cùng câu hỏi (trẻ <12 tháng, 3–3,5 mg/kg).",true,false,true,false
+A-1840_2025-023,pass,pass,pass,pass,pass,pass,"p.9: sinh non 38–40 tuần 1,5 mg/kg/liều. F-resp_infection-040 (US) và -076 (UK, ≥36 tuần tuổi sau thụ thai) cùng câu hỏi.",na,na,na,na
+A-1840_2025-024,pass,pass,pass,pass,pass,pass,"p.9: sinh non >40 tuần 1,5 mg/kg/liều. F-resp_infection-041 (3 mg/kg, US) và -077 (UK) cùng câu hỏi.",na,na,na,na
+A-1840_2025-028,pass,pass,pass,pass,pass,pass,"p.9: zanamivir trẻ từ 7 tuổi, 10 mg x2/ngày. F-resp_infection-043 (≥7) và -062 (UK ≥5) cùng câu hỏi tuổi tối thiểu.",true,false,true,false
+A-1840_2025-043,pass,unsure,pass,pass,unsure,unsure,"p.11: PEP nội trú nguy cơ cao, phơi nhiễm ≤2 ngày, 10 ngày; mẩu chỉ ghi cân nặng. F-resp_infection-046 (7 ngày, ngoài ổ dịch; ổ dịch 14 ngày) có thể khác bối cảnh.",true,true,true,true
+A-1840_2025-097,pass,unsure,pass,pass,unsure,unsure,"p.11: PEP 23–40 kg, 10 ngày; mẩu thiếu bối cảnh nội trú nguy cơ cao. F-resp_infection-213 (7 ngày, IDSA ngoài ổ dịch, không chia cân) có thể khác bối cảnh.",true,true,true,true
+A-1840_2025-098,pass,unsure,pass,pass,unsure,unsure,"p.11: PEP 15–23 kg, 10 ngày; mẩu thiếu bối cảnh nội trú nguy cơ cao. F-resp_infection-213 (7 ngày, ngoài ổ dịch) có thể khác bối cảnh.",true,true,true,true
+A-1840_2025-099,pass,unsure,pass,pass,unsure,unsure,"p.11 ghi ""Dưới 10-15kg"" (mơ hồ), mẩu đọc 10–15 kg; F-resp_infection-212 ghi hàng ≤15 kg không cận dưới. Thiếu bối cảnh nội trú; F-resp_infection-213 (7 ngày) khác bối cảnh.",true,true,true,true
+A-1840_2025-100,pass,unsure,pass,pass,unsure,unsure,"p.11: PEP trẻ <12 tháng, 3 mg/kg/ngày x10 ngày; mẩu thiếu bối cảnh nội trú. F-resp_infection-213 (7 ngày, trẻ ≥3 tháng, ngoài ổ dịch) khác bối cảnh.",true,true,true,true
+A-1857_2022-004,pass,pass,pass,pass,pass,pass,"p.10 Bảng 4: BNP <35 pg/mL loại trừ suy tim (nghi suy tim). F-cardio_stroke-124 (NICE <100) cùng câu hỏi, nghi suy tim mạn chưa điều trị.",na,na,na,na
+A-1857_2022-005,pass,pass,pass,pass,pass,pass,"p.10 Bảng 4: NT-proBNP <125 pg/mL loại trừ suy tim. F-cardio_stroke-125 (NICE <400) cùng câu hỏi, nghi suy tim mạn chưa điều trị.",na,na,na,na
+A-1857_2022-011,pass,pass,pass,pass,pass,pass,"p.15: ivabradine khi NYHA II–IV, EF<35%, nhịp xoang, tần số >70. F-cardio_stroke-131 (ESC ≥75) cùng câu hỏi.",true,false,true,false
+A-1857_2022-018,pass,pass,pass,pass,unsure,unsure,"p.16 Bảng 6: enalapril khởi đầu 2,5 mg ngày 2 lần. F-cardio_stroke-140 cùng câu hỏi; F-cardio_stroke-097 (2,5 mg/ngày, formulary WHO) là liều/ngày, khác slot ""mỗi lần"", không phải hướng dẫn.",true,true,true,true
+A-1857_2022-039,pass,pass,pass,pass,pass,pass,p.16 Bảng 6: candesartan khởi đầu 4 mg ngày 1 lần. F-cardio_stroke-150 (4 hoặc 8 mg) cùng câu hỏi.,na,na,na,na
+A-1857_2022-068,pass,pass,pass,pass,pass,pass,"p.17: CRT khi EF ≤35%, nhịp xoang, QRS ≥130 ms, block nhánh trái. F-cardio_stroke-093 (≥150), -135 (≥120 có LBBB) cùng câu hỏi.",true,true,true,true
+A-1857_2022-077,pass,pass,pass,pass,unsure,unsure,"p.19: suy tim EF 41–49%, CRT khi cần tạo nhịp và tạo nhịp thất >40%. F-cardio_stroke-201 (≥20–40%, EF 36–50%, CRT hoặc tạo nhịp hệ dẫn truyền) rộng hơn quần thể/can thiệp.",false,false,true,false
+A-1857_2022-103,pass,pass,pass,pass,unsure,unsure,"p.25: suy tim cấp, AF >110, chưa dùng digoxin: tiêm TM 0,25–0,5 mg. F-cardio_stroke-101 (0,75–1 mg, formulary, liều nạp cấp cứu) có thể khác bước/quần thể.",na,na,na,na
+A-1857_2022-112,pass,pass,unsure,pass,unsure,unsure,"p.16 Bảng 6: ramipril 2,5 mg ngày 2 lần (đích 5 mg ngày 2 lần). Mẩu gộp khởi đầu và đích; F-cardio_stroke-148 (khởi đầu 1 lần) và -149 (đích 2 lần) mỗi bản ghi chỉ một giai đoạn.",true,false,true,false
+A-2131_2026-p001-009,pass,pass,pass,pass,fail,fail,"p.14: ERS/ATS 2021 %FEV1 thay đổi >10% so với trị số dự đoán. F-copd-131 (≥12% và ≥200 mL so với ban đầu, phân biệt hen) khác mẫu số và mục đích: gỡ.",true,false,true,false

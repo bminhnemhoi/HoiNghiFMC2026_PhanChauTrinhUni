@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p030-207,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-208,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-217,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-218,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-235,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-237,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-243,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-154 (EACS ≥30) là hiệu chỉnh liều TDF, bản ghi nói EACS không nêu ngưỡng khởi đầu → xung đột giả; bỏ cặp F-154. F-153 (≥50) trùng.",true,false,true,false
+A-5968_2021-p059-011,pass,unsure,pass,pass,pass,unsure,"population: 'người lớn' không có trên tr.60 (Sơ đồ 7 áp cho bệnh HIV tiến triển, gồm cả trẻ <5 tuổi theo tr.59); đề xuất bỏ nhãn tuổi. F-tb-219 là bệnh nhân nội trú, hợp sơ đồ.",na,na,na,na
+A-5968_2021-p059-021,pass,unsure,pass,pass,unsure,unsure,"population: 'người lớn' không có trên tr.60 (sơ đồ cho mọi tuổi). foreign: F-014 (EACS >200) định nghĩa thất bại vi rút, không hẳn ngưỡng hội chẩn chuyển phác đồ.",true,true,false,false
+A-5968_2021-p059-022,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-040,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-033/F-034 là ngừng duy trì sau viêm màng não cryptococcus; tr.61 là dự phòng sớm khi CrAg dương, đã loại trừ viêm màng não → khác bối cảnh (dự phòng ↔ điều trị).",na,na,na,na
+A-5968_2021-p059-042,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-252 (US >6 tuổi) là dự phòng thứ phát sau viêm màng não; tr.61 là dự phòng sớm (CrAg dương, không viêm màng não). F-138 cùng bối cảnh.",na,na,na,na
+A-5968_2021-p059-052,pass,unsure,pass,pass,pass,unsure,"population: 'người lớn' không có trên tr.62 cho phác đồ amphotericin B + flucytosine (liều mg/kg, không tách tuổi); đề xuất bỏ nhãn tuổi.",na,na,na,na
+A-5968_2021-p059-078,pass,pass,pass,pass,pass,pass,,false,false,true,false
+A-5968_2021-p059-087,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-090,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-111,pass,unsure,pass,pass,pass,unsure,"population: tr.63 ghi liều 200 mg kèm 2-5 mg/kg (trẻ em) trong cùng dòng; 3 lần/ngày áp cho cả trẻ, nhãn 'người lớn' hẹp hơn đoạn văn.",true,false,true,false
+A-5968_2021-p059-143,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-148,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-251 (US 4 lần/ngày) – ghi chú bản ghi: dùng ở người lớn, chưa có dữ liệu trẻ em; tr.64 là trẻ em (10 mg/kg x 3 lần). Xung đột giả; bỏ cặp F-251.",true,false,true,false
+A-5968_2021-p059-176,pass,pass,pass,unsure,pass,unsure,"conditions: tr.64 'ARV ≥12 tháng, lâm sàng ổn định, CD4 >350 hoặc TL HIV <1000'; mẩu chỉ ghi CD4>350, bỏ điều kiện thay thế TL HIV (hai lối ngừng).",true,false,true,false
+A-5968_2021-p059-179,pass,pass,pass,unsure,fail,fail,"foreign_population: F-042 (EACS >100) là bản ghi người lớn, mẩu là trẻ ≥5 tuổi. conditions: bỏ 'ARV ≥12 tháng, ổn định' và lối TL HIV <1000.",true,false,true,false
+A-5968_2021-p059-205,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-371,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-374,pass,pass,pass,unsure,pass,unsure,"conditions: Bảng 22 (tr.70): ngừng khi lâm sàng ổn định (ARV ≥12 tháng, không giai đoạn 2-4) với CD4 >350 và/hoặc TL <50; mẩu bỏ các điều kiện này. Cùng ô bảng với p059-379/-384.",true,false,true,false
+A-5968_2021-p059-376,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-379,pass,pass,pass,unsure,pass,unsure,"conditions: như p059-374 (ARV ≥12 tháng, ổn định, 'và/hoặc' TL HIV <50 không ghi). Quần thể 'phụ nữ mang thai' là nhãn con của cùng một ô bảng.",true,false,true,false
+A-5968_2021-p059-381,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-384,pass,pass,pass,unsure,pass,unsure,"conditions: như p059-374 (ARV ≥12 tháng, ổn định, 'và/hoặc' TL HIV <50 không ghi). 'Phụ nữ cho con bú' là nhãn con của cùng ô bảng.",true,false,true,false
+A-5968_2021-p059-386,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-388,pass,pass,pass,pass,unsure,unsure,foreign_population: F-041 (EACS <200) và F-043 (WHO) ghi 'người lớn'; mẩu là trẻ ≥5 tuổi/vị thành niên. Chưa rõ bản ghi áp cho nhóm tuổi này.,true,false,true,false
+A-5968_2021-p059-391,pass,pass,pass,unsure,unsure,unsure,"conditions: bỏ 'ARV ≥12 tháng, ổn định' và 'và/hoặc TL <50' (Bảng 22). foreign: F-042 là người lớn, mẩu là trẻ ≥5 tuổi.",true,false,true,false
+A-5968_2021-p059-400,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-401,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-402,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-405,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-431,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-443,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-466,pass,pass,pass,pass,unsure,unsure,"foreign_population: VN nói chung 'phác đồ DAAs' 12 tuần; F-hepatitis-100 (WHO) là sofosbuvir/daclatasvir 24 tuần, F-105 là SOF/VEL → khác phác đồ cụ thể.",na,na,na,na
+A-5968_2021-p059-514,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p088-119,pass,pass,pass,fail,unsure,fail,conditions: tr.99 có hai ý: '≥6 tháng/lần' và 'DNA HPV 3-5 năm; VIA/tế bào học 3 năm' (tùy xét nghiệm) – hai đáp án. foreign: bản ghi tách theo loại xét nghiệm; F-187 là Pap+HPV ≥30 tuổi.,na,na,na,na

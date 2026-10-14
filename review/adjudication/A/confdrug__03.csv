@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2388_2024-p065-187,pass,pass,pass,pass,pass,pass,"Mồi SOF+RBV: cross_batch_flags (SmPC WHO-PQ HP009) là quần thể chung, không phải BTM G4-G5; kho chỉ có SOF+RBV ở xơ gan mất bù, 2388 tr.80 không có RBV. Chưa kiểm được SmPC.",true,true,true,true
+A-2388_2024-p065-188,pass,pass,pass,pass,pass,pass,"Kiểu gen ""không phải 1a,1b,4"" hợp lý: ba phác đồ áp cho mọi kiểu gen, grazoprevir/elbasvir tách riêng.",na,na,na,na
+A-2388_2024-p065-189,pass,pass,pass,pass,pass,pass,Mồi SOF+RBV: xem ghi chú -187 (chưa kiểm được SmPC; khác quần thể G5D).,true,true,true,true
+A-2388_2024-p065-190,pass,pass,pass,pass,pass,pass,Foreign tổng quát (EASL/AASLD/WHO) partial; F-ckd-260 full trùng VN.,na,na,na,na
+A-2388_2024-p065-191,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p065-270,pass,pass,fail,pass,pass,fail,"Span VN nêu cả ""polymer gắn calcium trao đổi kali thế hệ mới"" (patiromer) và muối zirconium (SZC) nhưng vn chỉ có SPS/CPS; F-ckd-554 (patiromer, SZC) trùng: xung đột giả. Mã hóa đủ.",na,na,na,na
+A-2388_2024-p097-032,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p097-123,pass,pass,pass,pass,pass,pass,Mồi Ringer lactat: KDIGO tr.85 không ưu tiên dung dịch nào nhưng chỉ nêu NaCl/bicarbonat; không trùng.,true,true,true,true
+A-2388_2024-p097-382,pass,pass,pass,pass,pass,pass,"F-ckd-252 (2012, PCV13) đã bị thay bởi F-ckd-255 (2022); xung đột thật từ 255.",na,na,na,na
+A-2388_2024-p129-039,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-043,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p161-174,pass,pass,pass,unsure,pass,unsure,"Span: nhóm 1C chỉ khi có bằng chứng tiến triển nhanh; vn chỉ mã hóa 1D/1E nên F-ckd-408 (1C,1D,1E) lệch một phần do bỏ điều kiện 1C. Thêm 1C có điều kiện.",true,true,true,true
+A-2760_2023-p001-019,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-089,pass,pass,pass,pass,pass,pass,"Mồi albumin: không đạt TC3 theo tiền lệ P-dengue-03; 2760/2023 tr.15 xếp dung dịch albumin vào dịch chống sốc, tr.27 nêu Albumin 5%.",true,true,false,false
+A-2760_2023-p001-115,pass,fail,pass,pass,pass,fail,"Mẩu nằm ở mục C.1 ""SXHD nặng ở trẻ em"" nhưng quần thể ghi ""không phân tuổi"": bỏ điều kiện tuổi của mục cha. Sửa thành trẻ em < 16 tuổi.",na,na,na,na
+A-2760_2023-p001-117,pass,fail,pass,pass,unsure,fail,"Như -115: mục cha là trẻ em nhưng quần thể ""không phân tuổi"". Foreign WHO liệt kê dextran/HES/gelatin ngang nhau, không có khái niệm ""thay thế khi thiếu"".",na,na,na,na
+A-2760_2023-p001-253,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-154 (dopamine, quá tải dịch) partial, cùng tình huống.",true,true,true,true
+A-2760_2023-p001-258,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-330,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-149 (SEARO) chỉ nêu calcium gluconate, partial.",na,na,na,na
+A-2760_2023-p001-392,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-404,pass,pass,pass,pass,unsure,unsure,"Mẩu là SXHD thể não nặng, thuốc đặt hậu môn; foreign là chăm sóc tại nhà nhóm A (đường uống), metamizole ở F-dengue_hfmd-126. Khác mức nặng/đường dùng.",na,na,na,na
+A-2760_2023-p036-078,pass,pass,pass,pass,pass,pass,"""CPT"" = cao phân tử; khớp vn colloid.",na,na,na,na
+A-2760_2023-p036-273,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p036-341,pass,pass,pass,pass,unsure,unsure,F-dengue_hfmd-154 là sốc kèm quá tải dịch (dopamine); mẩu là không đáp ứng dịch truyền: khác tình huống. Xem lại hoặc bỏ cặp.,true,true,true,true
+A-2760_2023-p071-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p071-029,pass,pass,pass,pass,pass,pass,Foreign nhóm A tại nhà (partial) nhưng hạ sốt không đổi theo mức nặng.,na,na,na,na
+A-2760_2023-p071-158,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2855_2024-069,pass,pass,fail,pass,pass,fail,"Bảng 2 ghi ""24 tuần hoặc 12 tuần (+RBV)"": SOF/VEL + RBV 12 tuần là phác đồ VN nhưng vn bỏ RBV; F-hepatitis-233/235 (SOF+VEL+RBV) trùng: xung đột giả. Thêm phương án +RBV.",na,na,na,na
+A-2855_2024-070,pass,pass,fail,pass,pass,fail,Như -069: vn bỏ phương án +RBV; F-hepatitis-233/235 (SOF+VEL+RBV) và -234 (LDV+SOF+RBV) trùng nhánh +RBV của VN. Mã hóa đủ.,na,na,na,na
+A-2855_2024-071,pass,pass,fail,pass,fail,fail,"vn bỏ +RBV (Bảng 2: 24 tuần hoặc 12 tuần +RBV) và F-hepatitis-233 là hướng dẫn người lớn, mẩu là 12-17 tuổi. Xung đột giả; thêm RBV hoặc bỏ cặp.",na,na,na,na
+A-2855_2024-072,pass,pass,fail,pass,fail,fail,"vn bỏ +RBV; F-hepatitis-233/234 là quần thể người lớn, mẩu là 12-17 tuổi. Xung đột giả; bỏ cặp hoặc mã hóa lại.",na,na,na,na
+A-2855_2024-236,pass,pass,pass,pass,pass,pass,"Đã đối chiếu ảnh tr.21: thất bại SOF+RBV, mất bù: SOF/VEL 24 tuần (+RBV).",na,na,na,na
+A-2855_2024-237,pass,pass,pass,pass,pass,pass,"Đã đối chiếu ảnh tr.21 (SOF/DAC, SOF/LDV chung dòng). Mồi SOF/DAC+RBV là phác đồ VN ở Bảng 2 tr.13 (xơ gan mất bù lần đầu): không đạt TC3 theo cross_batch_flags.",true,true,false,false
+A-2855_2024-238,pass,pass,pass,pass,pass,pass,Mồi SOF/DAC+RBV trùng phác đồ VN lần đầu (Bảng 2 tr.13): TC3 sai.,true,true,false,false
+A-2855_2024-239,pass,pass,pass,pass,pass,pass,Mồi SOF/DAC+RBV trùng phác đồ VN lần đầu (Bảng 2 tr.13): TC3 sai.,true,true,false,false
+A-2892_2022-076,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-292_2024-080,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-292_2024-146,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-118 (algorithm ANS) partial, không nêu riêng tăng huyết áp.",true,true,true,true
+A-292_2024-211,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-292_2024-233,pass,pass,pass,pass,unsure,unsure,F-dengue_hfmd-119 là phác đồ khởi đầu milrinone+dobutamine; mẩu là bước tăng thêm khi còn sốc dù Dobutamine 20: khác bước.,na,na,na,na

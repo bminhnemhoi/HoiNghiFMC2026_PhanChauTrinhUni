@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1154_2024-222,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-223,pass,pass,pass,pass,pass,pass,Mồi 35 phút vượt khoảng 5–30 phút từng dùng cho thời gian truyền liều tấn công (TC2 sai).,true,false,true,false
+A-1154_2024-224,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-132/-215 (1 g/giờ) là tốc độ duy trì chung, trùng bước sau 4 giờ của Bộ Y tế (1 g/giờ): có thể là xung đột giả. Mồi 3 g/giờ ngoài khoảng 1–2 g/giờ (TC2).",true,false,true,false
+A-1154_2024-267,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-116 là TSG nặng/sản giật, không phải THA mạn; -267 WHO không nêu hạ HA động mạch trung bình. Chưa rõ cùng câu hỏi; -188 chấp nhận được.",true,true,true,true
+A-1154_2024-280,pass,pass,pass,pass,pass,pass,Mồi 32–33 tuần sau sinh vô lý cho mốc đánh giá lại HA (TC2 sai).,true,false,true,false
+A-1154_2024-287,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-194 (>40 U/L) là tiêu chuẩn tiền sản giật, không phải tiêu chuẩn HELLP; chưa rõ cùng câu hỏi.",true,true,true,true
+A-1154_2024-289,pass,pass,pass,pass,fail,fail,"foreign_population: F-hypertension-152 (<100000/µL) là dấu hiệu nặng của tiền sản giật, không phải tiêu chuẩn chẩn đoán HELLP. Đề xuất bỏ cặp. Mồi 200000/µL không dùng làm ngưỡng (TC2).",true,false,true,false
+A-1154_2024-292,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-297,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-265 (≥37 tuần) nói về TSG nặng đủ tháng, không phải HELLP; chưa rõ cùng câu hỏi.",true,true,true,true
+A-1154_2024-311,pass,pass,pass,pass,pass,pass,"Mồi 120/70 mmHg thấp hơn mức bình thường, không dùng làm ngưỡng điều trị (TC2 sai).",true,false,true,false
+A-1154_2024-369,pass,pass,pass,pass,pass,pass,Mồi 170 mg/ngày vượt khoảng 75–165 mg/ngày từng dùng (TC2 sai).,true,false,true,false
+A-1154_2024-370,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-372,pass,pass,pass,pass,fail,fail,"foreign_population: F-hypertension-239 (≤28 tuần) và -160 (≤20 tuần) là mốc muộn nhất, không phải thời điểm tốt nhất. Đề xuất bỏ hai cặp. Mồi 8,5 tuần quá chi tiết và quá sớm.",false,false,true,false
+A-1154_2024-389,pass,unsure,pass,unsure,pass,unsure,"population/conditions: liều ≥1 g/ngày chỉ khuyến cáo cho chế độ ăn canxi thấp hoặc nguy cơ cao không dùng aspirin (tr.25); mẩu ghi chung chung, không rõ canxi nguyên tố.",na,na,na,na
+A-1154_2024-390,pass,pass,unsure,pass,pass,unsure,"intervention: trang 25 in '<600 gram/ngày' (chắc là mg) nhưng mẩu ghi g/ngày, lệch bậc 1000 với F-166/-206 (mg). Cần quyết định đơn vị. Mồi 1200 g/ngày vô lý.",true,false,true,false
+A-1154_2024-393,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-394,pass,pass,pass,pass,pass,pass,Mồi 140 vượt khoảng điểm cắt xác định 85–110 (TC2 sai).,true,false,true,false
+A-1154_2024-395,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-396,pass,pass,pass,pass,pass,pass,Mồi 200 vượt khoảng điểm cắt xác định 85–110 (TC2 sai).,true,false,true,false
+A-1154_2024-403,pass,pass,pass,pass,pass,pass,"Mồi 140 mmHg trùng cận dưới THA độ 1 (bước liền kề) và không là ngưỡng 'bình thường' (TC2, TC3 sai).",true,false,false,false
+A-1154_2024-404,pass,pass,pass,pass,pass,pass,Mồi 90 mmHg trùng cận dưới THA độ 1 (bước liền kề) (TC3 sai); không là ngưỡng 'bình thường' (TC2).,true,false,false,false
+A-1154_2024-405,pass,pass,pass,pass,pass,pass,"Mồi 140–160 mmHg gần như trùng THA độ 1 (140–159) liền kề (TC2, TC3 sai).",true,false,false,false
+A-1154_2024-406,pass,pass,pass,pass,pass,pass,"Mồi 94 mmHg nằm trong khoảng THA độ 1 (90–99), không là mức tiền THA (TC2 sai).",true,false,true,false
+A-1154_2024-407,pass,pass,pass,pass,pass,pass,"Mồi 160–180 mmHg trùng cận dưới THA độ 2 (≥160) liền kề (TC2, TC3 sai).",true,false,false,false
+A-1154_2024-408,pass,pass,pass,pass,pass,pass,"Mồi 100–200 mmHg bắt đầu ở cận THA độ 2 (≥100) và tới 200 mmHg vô lý (TC2, TC3 sai).",true,false,false,false
+A-1154_2024-410,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-005,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-003 (AHA ≥130/80) là ngưỡng chẩn đoán THA người lớn, chưa rõ cùng câu hỏi với THA như yếu tố nguy cơ ĐTĐ thai kỳ (tr.10).",true,true,true,true
+A-1470_2024-013,pass,pass,pass,unsure,fail,fail,"foreign_population: F-pilot-controls-09-*/F-diabetes_obesity-016 là BMI thừa cân cho tầm soát ĐTĐ người lớn, không phải nhóm nguy cơ thấp khi khám thai (tr.12). conditions: 'thấp' cần cả 4 tiêu chí.",true,true,true,true
+A-1470_2024-104,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-017/-018 là tầm soát lặp lại ở người lớn nói chung (35–70 tuổi thừa cân), không phải phụ nữ sau ĐTĐ thai kỳ. Đề xuất bỏ cặp.",na,na,na,na
+A-1470_2024-134,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-079 (WHO ≥25 g/ngày) cho người lớn nói chung, không phải phụ nữ có thai. Đề xuất bỏ cặp.",true,true,true,true
+A-162_2024-p001-007,pass,pass,pass,pass,pass,pass,Mồi 1 tuần không từng là mốc ho nghi lao (khoảng 2–3 tuần) (TC2 sai).,true,false,true,false
+A-162_2024-p001-042,pass,pass,pass,pass,pass,pass,Mồi 1 lần không dùng cho chẩn đoán AFB (2–3 mẫu) (TC2 sai).,true,false,true,false
+A-162_2024-p001-043,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p001-044,pass,pass,pass,pass,pass,pass,Mồi 1 lần không dùng cho chẩn đoán AFB (2–3 mẫu) (TC2 sai).,true,false,true,false
+A-162_2024-p001-133,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-074,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-428 chỉ trẻ em, nói về giảm liều sau 4 tuần đầu (2–4 tuần), không phải thời gian dùng ở người lớn. Đề xuất bỏ cặp. Mồi 10–12 tuần ngoài khoảng 6–8.",true,false,true,false
+A-162_2024-p037-076,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-428 (2–4 tuần) là giai đoạn giảm liều sau 4 tuần đầu, cộng 4 tuần đầu = 6–8 tuần: xung đột giả. Đề xuất bỏ cặp. Mồi 10–12 tuần ngoài khoảng 6–8.",true,false,true,false
+A-162_2024-p037-159,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-406 (4–6 tháng) là khoảng chờ nuôi cấy dương tính, khớp mẩu A-…-160, không phải thời gian điều trị thêm (3 tháng). Đề xuất bỏ cặp.",na,na,na,na
+A-162_2024-p037-209,pass,pass,pass,pass,pass,pass,Mồi 14 tuần vượt mốc tối đa 8 tuần từng dùng cho bắt đầu ARV (TC2 sai).,true,false,true,false
+A-162_2024-p037-222,pass,pass,pass,pass,pass,pass,,true,true,true,true

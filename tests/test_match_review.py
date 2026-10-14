@@ -234,3 +234,26 @@ def test_not_found_sample_is_registered_size_and_drawn_once(tmp_path):
     assert not_found_guard("not_found", NOT_FOUND_SAMPLE, tmp_path) is None
     (tmp_path / "superseded__nf_162_2024__002.jsonl").write_text("", encoding="utf-8")
     assert "đã rút" in not_found_guard("not_found", NOT_FOUND_SAMPLE, tmp_path)
+
+
+def test_vetoed_pair_is_never_attached(tmp_path):
+    """A pair the AI context check removed (review/adjudication/pair_vetoes.jsonl, D51) is not attached even with a
+    'match' decision; a later row with lifted=true restores it."""
+    import json
+
+    a = _atom()
+    rec = {"record_id": "F-dengue_hfmd-001", "topic": "tốc độ truyền dịch giờ đầu, sốc dengue, người lớn",
+           "system": "WHO_global", "source": "WHO 2025 arboviral", "version_date": "2025-07", "url": "https://who.int/x",
+           "locator": "Table 4", "fetched_at": "2026-09-27", "page_sha256": "ab" * 32,
+           "values": [{"lo": 10, "hi": 20, "unit": "ml/kg/h"}]}
+    pairs = [{"atom_id": a["atom_id"], "record_id": rec["record_id"], "decision": "match"}]
+    key = (a["atom_id"], rec["record_id"])
+    out, _, n = review.attach([a], {rec["record_id"]: rec}, pairs, [], vetoes={key: "khác bước điều trị"})
+    assert out[0]["foreign"] == [] and n["foreign_vetoed"] == 1 and out[0]["conflict_status"] == "no_counterpart"
+    d = tmp_path / "review" / "adjudication"
+    d.mkdir(parents=True)
+    rows = [{"atom_id": key[0], "record_id": key[1], "reason": "r1", "source": "R"},
+            {"atom_id": "A-x", "record_id": "F-y", "reason": "r2", "source": "A=B"},
+            {"atom_id": key[0], "record_id": key[1], "lifted": True, "reason": "sửa lại"}]
+    (d / "pair_vetoes.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+    assert review.load_vetoes(tmp_path) == {("A-x", "F-y"): "r2"}

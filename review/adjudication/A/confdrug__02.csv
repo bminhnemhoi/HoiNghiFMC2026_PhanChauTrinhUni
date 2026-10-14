@@ -38,4 +38,4 @@ A-2388_2024-p065-016,pass,pass,pass,pass,fail,fail,"F-ckd-552 chỉ mã hóa ins
 A-2388_2024-p065-106,pass,pass,pass,pass,pass,pass,"Mồi telbivudine không đạt TC3 theo cross_batch_flags: APASL 2015 (PMC4722087) khuyến cáo 3.13.6.1 ""entecavir or telbivudine"" đầu tay ở người suy thận (chưa tự kiểm).",true,true,false,false
 A-2388_2024-p065-110,pass,pass,fail,pass,pass,fail,Span VN nêu Peg-IFN-α-2a/2b được phê duyệt (cùng đoạn); vn chỉ mã hóa interferon-alfa nên peginterferon-alfa (F-hepatitis-153/154) trùng: xung đột giả. Thêm peginterferon-alfa.,true,true,true,true
 A-2388_2024-p065-139,pass,pass,pass,pass,pass,pass,,na,na,na,na
-A-2388_2024-p065-186,pass,unsure,pass,pass,pass,unsure,"Quần thể ghi ""kiểu gen không phải 1a,1b,4"" nhưng cả ba phác đồ áp cho ""Tất cả"" kiểu gen (grazoprevir/elbasvir mới giới hạn 1a,1b,4). Sửa quần thể.",na,na,na,na
+A-2388_2024-p065-186,pass,pass,pass,pass,pass,pass,"Kiểu gen ""không phải 1a,1b,4"" hợp lý: ba phác đồ áp cho mọi kiểu gen, grazoprevir/elbasvir tách riêng. Chấp nhận.",na,na,na,na

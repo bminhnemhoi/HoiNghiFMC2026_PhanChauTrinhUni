@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5904_2019-p035-044,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5904_2019-p035-045,pass,pass,pass,pass,pass,pass,"Đạt (F-089 VA/DoD không phân nhóm, một phần quần thể nhưng cùng câu hỏi).",na,na,na,na
+A-5904_2019-p035-046,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-010 (GOLD, nhóm E) ghi LABA+LAMA chung, không xét phân nhóm bạch cầu ái toan ≥300/µl của mẩu (ICS+LABA). Chưa chắc cùng câu hỏi.",na,na,na,na
+A-5904_2019-p035-068,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5904_2019-p035-117,pass,pass,pass,pass,pass,pass,Đạt (F-255 WHO PEN bậc 1 là salbutamol: khác thật).,true,true,true,true
+A-5904_2019-p035-123,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5904_2019-p035-133,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5904_2019-p035-154,pass,pass,pass,pass,pass,pass,"Đã xem ảnh tr.58: bậc 2 duy trì ICS -> 1 lần/ngày, chuyển sang bud-form khi cần, thêm montelukast; khớp.",true,true,true,true
+A-5904_2019-p035-155,pass,pass,pass,pass,pass,pass,Đã xem ảnh tr.58; khớp.,true,true,true,true
+A-5904_2019-p035-180,pass,pass,pass,pass,unsure,unsure,foreign_population: F-258 (GINA) gồm prednisolone (trùng BYT) và prednisone (tương đương); khác biệt có thể không thật. GINA không chia vùng màu. Cần xác nhận.,true,true,true,true
+A-5968_2021-p001-175,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5968_2021-p030-028,pass,pass,pass,pass,pass,pass,Đạt. Ghi chú: F-hiv_pmtct-003 là EACS 12.0 đã bị 13.0 (F-280) thay; kiểm lọc bản cũ.,true,true,true,true
+A-5968_2021-p030-032,pass,pass,pass,pass,pass,pass,Đạt (đã xem ảnh tr.34: cột thay thế trẻ <10 tuổi khớp).,true,true,true,true
+A-5968_2021-p030-034,pass,pass,pass,pass,pass,pass,"Đạt (ảnh tr.34: trẻ sơ sinh, cột đặc biệt = AZT+3TC+LPV/r).",na,na,na,na
+A-5968_2021-p030-044,pass,pass,pass,unsure,pass,unsure,"conditions: ảnh tr.35: AZT/3TC/DTG là phác đồ chuyển sang; TDF+3TC+DTG chỉ là ""cân nhắc"" kèm hỗ trợ tuân thủ, nhưng gộp chung thành một tập giá trị. Nên tách điều kiện.",true,true,true,true
+A-5968_2021-p030-142,pass,pass,pass,pass,pass,pass,Đạt (F-050 WHO 2021 và F-052 WHO 2025 cùng được liệt kê; bản cũ/mới là chuỗi nước ngoài).,na,na,na,na
+A-5968_2021-p030-144,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5968_2021-p030-157,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-058 (BHIVA) AZT đơn trị, có thể chỉ áp cho trẻ không bú mẹ (BHIVA khuyến cáo không bú); mẩu là trẻ bú mẹ. Cần kiểm quần thể.",na,na,na,na
+A-5968_2021-p030-194,pass,pass,pass,pass,pass,pass,Đạt (F-011 là WHO 2021 đã bị F-012 thay).,true,true,true,true
+A-5968_2021-p030-195,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5968_2021-p030-196,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5968_2021-p030-198,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5968_2021-p030-201,pass,pass,pass,pass,fail,fail,"foreign_population: F-297 (WHO Bảng 3.3 hàng 1) là người lớn/vị thành niên/trẻ >30 kg thất bại TDF/TAF+DTG; mẩu là trẻ <10 tuổi thất bại ABC+3TC+DTG. Bỏ cặp F-297, tìm hàng trẻ nhỏ.",true,true,true,true
+A-5968_2021-p030-202,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5968_2021-p030-205,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5968_2021-p030-206,pass,pass,pass,pass,fail,fail,"foreign_population: F-301 mã hóa phác đồ ƯU TIÊN (DTG); mẩu là phác đồ THAY THẾ (ABC+3TC+LPV/r). Mục thay thế (ABC/TAF+3TC+DRV/r,ATV/r,LPV/r) chưa mã hóa. Bỏ cặp hoặc mã hóa thêm.",true,true,true,true
+A-5968_2021-p059-201,pass,pass,pass,pass,pass,pass,"Đạt (F-531 là bản WHO cũ, đã bị bản 2024 thay).",true,true,true,true
+A-5968_2021-p059-429,pass,pass,pass,pass,fail,fail,"foreign_population: F-027/028/029/030 là viêm gan B đơn nhiễm (entecavir); F-150/151 ghi TDF+3TC/FTC, mẩu chỉ ""TDF"" -> xung đột giả do quần thể/độ chi tiết. Sửa mã hóa hoặc bỏ cặp.",na,na,na,na
+A-5968_2021-p059-430,pass,pass,pass,pass,fail,fail,"foreign_population: F-248 ghi TDF+3TC/FTC còn mẩu chỉ ""TDF"" (cùng khuyến cáo giữ TDF trong phác đồ), khác độ chi tiết -> xung đột giả. Mã hóa đủ hai phía hoặc bỏ F-248.",na,na,na,na
+A-5968_2021-p059-432,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-186/187/192/193 là viêm gan B nói chung (entecavir/TAF), không nêu đồng nhiễm HIV; chỉ F-152 là đồng nhiễm. Chưa rõ entecavir có cùng quần thể.",na,na,na,na
+A-5968_2021-p059-452,pass,pass,pass,pass,pass,pass,Đạt (F-089/088/238 WHO có SOF/DAC giống BYT; G/P chỉ ở nước ngoài).,na,na,na,na
+A-5968_2021-p059-454,pass,pass,pass,pass,unsure,unsure,"foreign_population: các bản ghi nước ngoài là phác đồ HCV chung, không xét ARV đồng dùng (EFV); mẩu giới hạn người dùng EFV không chuyển được DTG. Khác bối cảnh, cần xác nhận.",na,na,na,na
+A-5968_2021-p059-456,pass,pass,pass,pass,unsure,unsure,foreign_population: F-088/089/090/091/238 không xét ARV đồng dùng (LPV/r); mẩu giới hạn người dùng LPV/r không chuyển được DTG. Cần xác nhận cùng bối cảnh.,na,na,na,na
+A-5968_2021-p059-470,pass,pass,pass,fail,pass,fail,"conditions: span ghi SOF/LDV ""chỉ điều trị cho kiểu gen 1,4,5,6"", mẩu không ghi điều kiện kiểu gen. Đề xuất ghi kiểu gen cho SOF/LDV hoặc tách mẩu.",na,na,na,na
+A-5968_2021-p059-509,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5968_2021-p117-128,pass,pass,pass,pass,pass,pass,"Đạt. Mồi ""TDF + etravirin"" chỉ 2 thuốc (nguồn 3 thuốc: TC1 sai) và không phải phác đồ ARV thực tế (thiếu 3TC/FTC: TC2 sai).",false,false,true,false
+A-5968_2021-p117-223,pass,pass,pass,pass,pass,pass,Đạt (WHO 2016 F-467 và IUSTI có azithromycin; CDC/WHO 2024 chỉ ceftriaxon: khác thật).,true,true,true,true
+A-5968_2021-p117-224,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5968_2021-p117-231,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5968_2021-p117-242,pass,pass,pass,pass,pass,pass,"Đạt (F-512/514 là phác đồ khác cho M. genitalium, vẫn cùng câu hỏi).",true,true,true,true

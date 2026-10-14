@@ -8,7 +8,7 @@ A-2892_2022-012,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-diabete
 A-2892_2022-051,pass,pass,pass,pass,pass,pass,,true,true,true,true
 A-2892_2022-055,pass,pass,pass,pass,pass,pass,"Mồi 44 vượt mọi ngưỡng BMI phẫu thuật đã biết (27,5–40): TC2 sai",true,false,true,false
 A-2892_2022-056,pass,pass,pass,pass,pass,pass,,na,na,na,na
-A-292_2024-036,pass,pass,pass,pass,pass,pass,Mồi 190/phút vượt mọi ngưỡng mạch đã ghi (130–180): TC2 sai,true,false,true,false
+A-292_2024-036,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-dengue_hfmd-117 (>150/phút) khớp mốc độ 2b nhóm 2 của Bộ Y tế (tr.11), không phải độ 3 (>170); hệ phân giai đoạn WPRO khác. Mồi 190 vượt 180 (TC2)",true,false,true,false
 A-292_2024-067,pass,pass,pass,pass,pass,pass,"Mồi 17 ngày: nguồn là khoảng 7–10 (TC1 sai), vượt thời gian nghỉ học đã dùng (TC2 sai)",false,false,true,false
 A-292_2024-129,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-117 (>150/phút) là tiêu chí chuyển ICU, không phải chỉ định đặt NKQ/thở máy. Đề xuất bỏ cặp F-dengue_hfmd-117. Mồi 210 vượt 180 (TC2)",true,false,true,false
 A-292_2024-256,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-116 (WPRO) là thời gian theo dõi tái khám ngoại trú độ 1 (7 ngày), không phải điều kiện xuất viện nội trú độ 1/2a. Đề xuất bỏ cặp F-dengue_hfmd-116",true,true,true,true
@@ -37,5 +37,5 @@ A-3192_2010-148,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-3192_2010-177,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-3192_2010-216,pass,pass,pass,pass,pass,pass,Mồi 160–180 ≈ độ 2 liền kề (160–179): TC3 sai,true,true,false,false
 A-3192_2010-217,pass,pass,pass,pass,pass,pass,Mồi 100–200 vượt mọi khoảng tâm trương (TC2) và trùm lên độ 2 (TC3),true,false,false,false
-A-3312_2024-p001-011,pass,pass,pass,pass,pass,pass,"Mồi 106 mg là số, nguồn là khoảng 81–100 (TC1); ngoài khoảng liều aspirin duy trì 75–100 (TC2)",false,false,true,false
+A-3312_2024-p001-011,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-063 là aspirin+ticagrelor, không phải aspirin+clopidogrel. Đề xuất bỏ cặp F-cardio_stroke-063. Mồi 106 mg: TC1 (nguồn là khoảng), TC2 sai",false,false,true,false
 A-3312_2024-p001-015,pass,pass,pass,pass,pass,pass,Mồi ABCD2 ≥4 trùng ngưỡng ≥4 của phác đồ aspirin+clopidogrel liền kề cùng mục (TC3 sai),true,true,false,false

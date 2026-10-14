@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2388_2024-p033-369,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p033-391,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p065-005,pass,pass,pass,pass,pass,pass,F-ckd-578 quần thể partial (BN hồi sức AKI) nhưng cùng quyết định ngưỡng pH nặng; chọn pass.,true,true,true,true
+A-2388_2024-p065-098,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p065-099,pass,pass,pass,pass,pass,pass,"F-hepatitis-017 (WHO 2015, >20000, mọi HBeAg) là bản cũ đã bị thay; vẫn cùng câu hỏi.",true,true,true,true
+A-2388_2024-p065-100,pass,pass,pass,pass,pass,pass,"Mồi 200000 trùng ngưỡng HBV-DNA >200.000 UI/ml (thai kỳ, cùng mục 4.12.1.2, tr.74) nên TC3 false.",true,true,false,false
+A-2388_2024-p065-103,pass,pass,pass,pass,pass,pass,"F-hepatitis-227 (AASLD >40) giá trị trùng, ứng với mẩu -102; xung đột đến từ F-ckd-282 (>30), cùng quần thể HBeAg+ ALT bình thường.",true,true,true,true
+A-2388_2024-p065-263,pass,pass,pass,pass,unsure,unsure,"F-ckd-066/065, F-hypertension-029/031/032 là đích HA điều trị BTM nói chung (partial); mẩu là chăm sóc hỗ trợ BTM cuối, mục tiêu tránh hạ HA. Cần trọng tài.",true,true,true,true
+A-2388_2024-p065-264,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p065-296,pass,pass,pass,pass,pass,pass,"F-ckd-437 là khoảng đo Hb tối đa 3 tháng, không phải TPTTBM; chấp nhận cùng câu hỏi tần suất xét nghiệm thiếu máu.",na,na,na,na
+A-2388_2024-p097-006,pass,pass,pass,pass,pass,pass,F-ckd-437 chỉ đo Hb tối đa 3 tháng (partial); chấp nhận cùng câu hỏi tần suất xét nghiệm máu.,na,na,na,na
+A-2388_2024-p097-031,pass,pass,pass,pass,pass,pass,Mồi 110 mmHg thấp hơn mọi đích HATT đã ghi (120/130) nên TC2 false.,true,false,true,false
+A-2388_2024-p097-072,pass,pass,pass,pass,pass,pass,"F-ckd-584 (>1,4) khuyến cáo chung, partial; cùng câu hỏi. Mồi ABI 1,2 nằm trong khoảng bình thường, TC2 false.",true,false,true,false
+A-2388_2024-p097-081,pass,pass,pass,pass,pass,pass,"Trang ghi PAD <140/90, BTM <130/80; mẩu lấy 130/80 cho PAD có BTM (chấp nhận). Mồi 120/70 thấp hơn mọi đích đã ghi, TC2 false.",true,false,true,false
+A-2388_2024-p097-094,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p097-100,pass,pass,pass,pass,pass,pass,"Mồi 29 là số đơn, giá trị nguồn là khoảng 30–44 nên TC1 false.",false,true,true,false
+A-2388_2024-p097-107,pass,pass,pass,pass,pass,pass,Mồi 15 thấp hơn các ngưỡng MLCT dự phòng đã dùng (30/45) nên TC2 false.,true,false,true,false
+A-2388_2024-p097-124,pass,pass,pass,pass,pass,pass,"Trang ghi chưa có khuyến cáo thống nhất, đây là phác đồ thường áp dụng; chấp nhận.",na,na,na,na
+A-2388_2024-p097-270,pass,pass,pass,pass,pass,pass,"Đã đối chiếu ảnh trang 121: hàng Erythromycin, CrCl <10, tối đa 2 g/ngày.",true,true,true,true
+A-2388_2024-p129-003,pass,pass,pass,pass,pass,pass,"F-ckd-165 (KDIGO ≥0,3) là định nghĩa TTTC chung (partial); chấp nhận cùng câu hỏi.",true,true,true,true
+A-2388_2024-p129-004,pass,pass,pass,pass,pass,pass,"Mồi 4 ngày trùng số với ""dừng lợi tiểu 4–6 ngày"" nhưng khác khe, không tính trùng.",true,true,true,true
+A-2388_2024-p129-036,pass,pass,pass,pass,pass,pass,"Mồi 120/70 thấp hơn mọi đích HA đã ghi, TC2 false.",true,false,true,false
+A-2388_2024-p129-037,pass,pass,pass,pass,pass,pass,"Mồi 110 mmHg thấp hơn mọi đích HATT đã ghi, TC2 false.",true,false,true,false
+A-2388_2024-p129-049,pass,pass,pass,pass,pass,pass,"Mồi 15 không phải ngưỡng metformin đã dùng (30/45/60), TC2 false.",true,false,true,false
+A-2388_2024-p129-050,pass,pass,pass,pass,pass,pass,"Mồi 30 trùng số với ngưỡng ngừng metformin nhưng khác khe, không tính trùng.",true,true,true,true
+A-2388_2024-p129-065,pass,pass,pass,pass,pass,pass,"Trang ghi 6,5 mg/kg hoặc 400 mg/ngày; mẩu lấy phương án theo cân. Mồi 8 mg/kg vượt liều đã ghi (TC2 false).",true,false,true,false
+A-2388_2024-p129-108,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p129-112,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p129-118,pass,pass,pass,pass,pass,pass,"F-hypertension-160/161 là aspirin dự phòng tiền sản giật chung (partial), vẫn cùng câu hỏi thời điểm bắt đầu. Mồi 22–24 tuần là khoảng (TC1 false) và muộn hơn mọi mốc (TC2 false).",false,false,true,false
+A-2388_2024-p129-131,pass,pass,pass,pass,pass,pass,"Mồi là khoảng 1,02–1,27 trong khi nguồn là một ngưỡng >1: TC1 false.",false,true,true,false
+A-2388_2024-p129-133,pass,pass,pass,pass,pass,pass,"Mồi 110 mmHg thấp hơn mọi đích HATT đã ghi, TC2 false.",true,false,true,false
+A-2388_2024-p129-135,pass,pass,pass,pass,pass,pass,"Mồi 1,5 g/ngày cao hơn mọi mục tiêu protein niệu đã ghi (1/0,5), TC2 false.",true,false,true,false
+A-2388_2024-p129-137,pass,pass,pass,pass,pass,pass,"Mồi 70 cao hơn mọi ngưỡng MLCT đã dùng (30/50), TC2 false.",true,false,true,false
+A-2388_2024-p129-138,pass,pass,pass,pass,pass,pass,"Mồi 10 thấp hơn mọi ngưỡng MLCT đã dùng (30/50), TC2 false.",true,false,true,false
+A-2388_2024-p129-140,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-ckd-350. Trang 150 in ""0,5 g/kg/ngày"" (lỗi in, nơi khác cùng văn bản dùng mg/kg) trùng 0,5 mg/kg/ngày của F-ckd-350: xung đột giả do đơn vị. Đề xuất đính chính đơn vị hoặc bỏ cặp.",true,true,true,true
+A-2388_2024-p129-172,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p129-173,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p161-100,pass,pass,pass,pass,pass,pass,"Đã xem ảnh trang 171: ô MMF ""kéo dài 2 năm"". F-ckd-319 (≥18 tháng) không riêng MMF nhưng cùng câu hỏi.",true,true,true,true
+A-2388_2024-p161-167,pass,unsure,pass,pass,pass,unsure,"Trang ghi "">50 tuổi"" (nhóm kia 18–49), mẩu ghi ""≥50 tuổi""; tuổi 50 không được nêu. Đề xuất sửa quần thể thành "">50 tuổi"". Mồi 110 mmHg trùng HATT <110/75 của nhóm 18–49 (cùng đoạn): TC3 false.",true,true,false,false
+A-2760_2023-p001-016,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-088 (CDC >65) partial, cùng câu hỏi tuổi người cao tuổi cần cân nhắc nhập viện.",true,true,true,true

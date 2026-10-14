@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3610_2015-p067-124,pass,pass,pass,pass,pass,pass,"Đạt (span ghi nguyên văn ""thuốc giảm đau tốt nhất là HTKNR""; F-285 paracetamol/codein vẫn cùng câu hỏi giảm đau rắn cắn).",true,true,true,true
+A-3610_2015-p067-145,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-3610_2015-p100-030,pass,pass,pass,pass,pass,pass,"Đạt (F-193: adrenalin dự phòng; BYT corticoid+kháng histamin, khác thật). Hydrocortison có ở TT51 nhưng khác slot (xử trí phản vệ).",true,true,true,true
+A-3610_2015-p100-063,pass,pass,pass,pass,fail,fail,"foreign_population: F-272 là giảm đau uống ở tuyến trạm/phòng khám, ghi rõ ""không phải sơ cứu""; mẩu là sơ cứu rắn lục. Đề xuất bỏ cặp F-272.",true,true,true,true
+A-3610_2015-p100-143,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-3610_2015-p133-009,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-3610_2015-p133-091,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-3610_2015-p133-095,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-3610_2015-p133-115,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-3610_2015-p166-006,pass,pass,pass,pass,pass,pass,"Đạt. Mồi loratadin: TT51/2017 tr.13 (A-TT51_2017-120) ghi loratadin là kháng H1 của BYT cho dị ứng/phản vệ lân cận -> trùng (theo cross_batch_flags, đã tự kiểm; nguồn là TT51 chứ không phải 3312).",true,true,false,false
+A-3610_2015-p166-105,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-3610_2015-p166-113,pass,pass,pass,pass,fail,fail,foreign_population: F-282 là vận mạch cho tụt huyết áp/sốc không đáp ứng dịch (không gắn mẩu này); mẩu là nhịp chậm không đáp ứng atropin. Đề xuất bỏ cặp F-282. Mồi dobutamin khác slot.,true,true,true,true
+A-3610_2015-p166-115,pass,pass,pass,pass,unsure,unsure,foreign_population: F-282 (vận mạch cho sốc không đáp ứng dịch) gần nhưng không phải nhịp chậm kèm tụt huyết áp sau atropin; cần xác nhận. Mồi glucagon là giá trị BYT bước liền kề (TT51-083).,true,true,false,false
+A-3610_2015-p199-160,pass,pass,pass,pass,pass,pass,"Đạt (F-280 khuyến cáo chung, rộng hơn nhưng cùng câu hỏi).",na,na,na,na
+A-3610_2015-p199-190,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-3610_2015-p199-191,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-3610_2015-p199-206,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5481_2020-p001-028,pass,pass,pass,pass,pass,pass,Đạt (ADA Bảng 2.8 cho cả một bước và hai bước; BYT chỉ một bước).,na,na,na,na
+A-5481_2020-p027-112,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5481_2020-p027-144,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-187 (ADA) áp cho nguy cơ tim mạch ""tăng""; mẩu là nguy cơ trung bình, ADA không nêu rõ nhóm này. F-278 (WHO) cùng chiều BYT. Cần xác nhận hoặc bỏ F-187.",na,na,na,na
+A-5481_2020-p027-145,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5481_2020-p027-146,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5481_2020-p027-170,pass,pass,pass,pass,fail,fail,"foreign_population: F-236 (ADA) là phụ nữ có kế hoạch mang thai (trước khi mang thai), khác thai phụ của mẩu. Đề xuất bỏ cặp F-236, giữ F-237.",na,na,na,na
+A-5481_2020-p053-117,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-253 (ADA) là nhóm sulfonylurea nói chung ""thận trọng"", mẩu là glipizide cụ thể (thời gian bán hủy ngắn). Khác độ chi tiết; cần xác nhận.",true,true,true,true
+A-5481_2020-p053-244,pass,pass,pass,pass,pass,pass,"Đạt (nhãn contraindicated vs not_indicated của nước ngoài là quy tắc ánh xạ nhãn, không phải lỗi mẩu).",na,na,na,na
+A-5642_2015-p001-029,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5642_2015-p001-030,pass,pass,pass,pass,fail,fail,"foreign_population: F-265 là thêm ampicillin vào ceftriaxon/cefotaxim ở người có nguy cơ Listeria (>60 tuổi, thai, suy giảm miễn dịch), mã hóa chỉ ""ampicillin"" -> xung đột giả. Bỏ cặp F-265.",true,true,true,true
+A-5642_2015-p001-037,pass,pass,pass,pass,fail,fail,"foreign_population: F-265 là ampicillin thêm vào ceftriaxon/cefotaxim (nguy cơ Listeria), mã hóa chỉ ""ampicillin"" -> phác đồ thật trùng BYT: xung đột giả. Sửa mã hóa hoặc bỏ cặp.",true,true,true,true
+A-5642_2015-p001-038,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5642_2015-p001-040,pass,pass,pass,pass,pass,pass,"Đạt (IDSA F-266 là viêm màng não/não thất sau can thiệp thần kinh, gần quần thể).",true,true,true,true
+A-5642_2015-p001-041,pass,pass,pass,pass,pass,pass,Đạt. Ampicillin là thuốc thêm vào C3G (cả BYT và F-265); mồi vancomycin là thuốc đi kèm ở hàng lân cận khác slot (cross_batch_flags: bộ chấm).,true,true,true,true
+A-5642_2015-p001-061,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na
+A-5642_2015-p030-072,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-272 (WHO) là điều trị tiếp sau sốt rét ác tính, khác bước second line sau thất bại của mẩu; F-275 đúng bước. Cân nhắc bỏ F-272.",true,true,true,true
+A-5642_2015-p030-077,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-256/257/258 là phương án thay thế ACT ở thai kỳ, không phải điều trị second line sau thất bại; F-258 chỉ thai 3 tháng giữa/cuối. Cần xác nhận hoặc bỏ.",true,true,true,true
+A-5642_2015-p030-082,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-267 (CDC nhi) ghi quinin+doxycyclin không nêu giới hạn tuổi, khác trẻ <8 tuổi; F-269 là điều trị tiếp sau sốt rét ác tính. F-277 đúng bước. Cân nhắc bỏ F-267/F-269.",true,true,true,true
+A-5642_2015-p059-291,pass,pass,pass,pass,pass,pass,"Đạt (đã xem ảnh tr.84: đề nghị = ceftazidim, imipenem; thay thế = meropenem). Mồi piperacillin-tazobactam là thuốc đề nghị của BYT ở hàng liền kề (Pseudomonas, cùng bảng) -> trùng.",true,true,false,false
+A-5642_2015-p059-292,pass,pass,pass,pass,pass,pass,Đạt (ảnh tr.84: meropenem ở cột thay thế). Mồi piperacillin-tazobactam là thuốc đề nghị BYT ở hàng Pseudomonas liền kề cùng bảng -> trùng.,true,true,false,false
+A-5904_2019-p035-040,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5904_2019-p035-042,pass,pass,pass,pass,pass,pass,Đạt.,true,true,true,true
+A-5904_2019-p035-043,pass,pass,pass,pass,pass,pass,Đạt.,na,na,na,na

@@ -1,0 +1,31 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3312_2024-p001-020,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-022 là aspirin+clopidogrel (75 mg), không phải aspirin+ticagrelor. Đề xuất bỏ cặp F-cardio_stroke-022. Mồi 106 mg: TC1, TC2 sai",false,false,true,false
+A-3312_2024-p001-076,pass,pass,pass,pass,fail,fail,equivalent_threshold: F-cardio_stroke-039 (<95%) ≡ ≤94% ở độ phân giải SpO2 nguyên (quy tắc 4b); xung đột giả,true,true,true,true
+A-3312_2024-p001-078,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-089,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-098,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-108,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p031-019,pass,pass,pass,pass,pass,pass,Mồi 110 mmHg vượt mọi mức giảm tối đa đã ghi (70–90): TC2 sai,true,false,true,false
+A-3312_2024-p061-023,pass,pass,pass,unsure,pass,unsure,conditions: tr.68 ghi tối thiểu 6 tháng nhưng tr.69 ghi 3 tháng khi yếu tố nguy cơ tạm thời đã giải quyết; mẩu không nêu điều kiện nguyên nhân,true,true,true,true
+A-3312_2024-p061-025,pass,pass,pass,unsure,pass,unsure,conditions: tr.68 ghi tối thiểu 6 tháng nhưng tr.69 ghi 3 tháng khi yếu tố nguy cơ tạm thời đã giải quyết; mẩu không nêu điều kiện nguyên nhân,true,true,true,true
+A-3312_2024-p061-047,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-cardio_stroke-043 là 'ít nhất 3 tháng' cho mọi HKTMN, còn mẩu chỉ nhóm không rõ nguyên nhân/tăng đông nhẹ; chưa chắc cùng câu hỏi. Mồi 15 tháng (TC1, TC2 sai)",false,false,true,false
+A-3312_2024-p061-048,pass,unsure,pass,pass,unsure,unsure,"population: span tách thành hai mẩu cùng giá trị (trùng p061-047). foreign: F-cardio_stroke-043 chung cho HKTMN, chưa chắc cùng câu hỏi. Mồi 15 tháng sai TC1, TC2",false,false,true,false
+A-3312_2024-p091-009,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-cardio_stroke-010 (NIHSS ≥6) là ngưỡng chung lấy huyết khối, không nêu DAWN/tuổi/lõi nhỏ; chưa chắc cùng câu hỏi",true,true,true,true
+A-3312_2024-p091-011,pass,pass,pass,unsure,unsure,unsure,"conditions: tr.95 ghi NIHSS ≥10 còn tr.109 ghi 10–19, mẩu ghi cả hai giá trị. foreign: F-cardio_stroke-010 (≥6) chung, không nêu DAWN, chưa chắc cùng câu hỏi",na,na,na,na
+A-3312_2024-p091-013,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-cardio_stroke-010 (NIHSS ≥6) là ngưỡng chung, không nêu DAWN/nhánh lõi <51 ml; chưa chắc cùng câu hỏi. Mồi 34 vượt khoảng NIHSS ngưỡng đã dùng (6–20): TC2 sai",true,false,true,false
+A-3312_2024-p091-015,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 là tài liệu khung, không nêu khung giờ chọn bệnh (ghi chú bản ghi). Đề xuất bỏ cặp F-cardio_stroke-120; giữ F-cardio_stroke-011",na,na,na,na
+A-3312_2024-p091-027,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p091-103,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-117 (0,9 mg/kg) là liều chuẩn quần thể chung, mẩu là liều 0,6 ở nguy cơ chảy máu chuyển dạng cao. Đề xuất bỏ cặp. Mồi 0,3 dưới mọi liều đã dùng: TC2 sai",true,false,true,false
+A-3312_2024-p091-166,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 là tài liệu khung, không nêu tiêu chí khung giờ. Đề xuất bỏ cặp F-cardio_stroke-120; F-cardio_stroke-009 (≤6 h) trùng giá trị, không xung đột",na,na,na,na
+A-3312_2024-p091-171,pass,pass,pass,pass,fail,fail,"foreign_population: cặp duy nhất F-cardio_stroke-120 là tài liệu khung (≤24 h), không nêu tiêu chí chọn bệnh theo khung giờ. Đề xuất bỏ cặp, gỡ mẩu nếu hết cặp",na,na,na,na
+A-3312_2024-p091-172,pass,pass,pass,pass,fail,fail,"foreign_population: cặp duy nhất F-cardio_stroke-120 là tài liệu khung (≤24 h), không nêu tiêu chí chọn bệnh theo khung giờ. Đề xuất bỏ cặp, gỡ mẩu nếu hết cặp",na,na,na,na
+A-3312_2024-p091-173,pass,pass,pass,pass,fail,fail,"foreign_population: cặp duy nhất F-cardio_stroke-120 là tài liệu khung (≤24 h), không nêu tiêu chí chọn bệnh theo khung giờ. Đề xuất bỏ cặp, gỡ mẩu nếu hết cặp",na,na,na,na
+A-3312_2024-p091-176,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-cardio_stroke-013 (mRS ≤1, 6–24 h) chung, không nêu chọn theo tưới máu; nhánh DAWN của Bộ Y tế cũng mRS ≤1 nên chưa chắc cùng câu hỏi",true,true,true,true
+A-3312_2024-p091-186,pass,pass,unsure,pass,fail,fail,"foreign_population: F-cardio_stroke-120 là tài liệu khung, không nêu khung giờ; đề xuất bỏ. conditions: tiêu đề mục ghi 24 giờ nhưng tiêu chí ghi 6 giờ (mở rộng 6–12), tr.110",na,na,na,na
+A-3312_2024-p091-187,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 là tài liệu khung, không nêu khung giờ chọn bệnh. Đề xuất bỏ cặp F-cardio_stroke-120; giữ F-cardio_stroke-011",na,na,na,na
+A-3312_2024-p091-189,pass,pass,pass,pass,pass,pass,Mồi NIHSS 2 thấp hơn mọi ngưỡng tối thiểu đã dùng (6–10): TC2 sai,true,false,true,false
+A-3312_2024-p091-191,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 là tài liệu khung, không nêu khung giờ chọn bệnh. Đề xuất bỏ cặp F-cardio_stroke-120; giữ F-cardio_stroke-064",na,na,na,na
+A-3312_2024-p091-195,pass,pass,pass,pass,pass,pass,"Lưu ý F-cardio_stroke-048 là mức sàn không hạ <140 (cùng số, khác chiều), không tạo xung đột; xung đột đến từ F-cardio_stroke-047. Mồi 100 mmHg quá thấp so với đích (TC2 sai)",true,false,true,false
+A-3312_2024-p091-237,pass,pass,pass,pass,fail,fail,foreign_population: F-cardio_stroke-012 (ASPECTS ≥3) so với nhánh CTP ≥6; ngưỡng tổng của Bộ Y tế là 3–5 nên xung đột giả. Đề xuất bỏ cặp F-cardio_stroke-012. Mồi 9 vượt khoảng đã dùng (TC2),true,false,true,false
+A-3312_2024-p121-013,pass,pass,pass,pass,pass,pass,Lưu ý tr.11 cùng văn bản ghi NIHSS ≤3 cho aspirin+clopidogrel (bài khác). Mồi NIHSS 7 vượt ngưỡng đột quỵ nhẹ đã dùng 3–5 (TC2 sai),true,false,true,false
+A-3312_2024-p121-041,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-084 (75–100 mg) là phác đồ dự phòng chung tuyến cơ sở, mẩu là hẹp nội sọ 50–99%. Đề xuất bỏ cặp. Mồi 550–600 vượt liều (TC1, TC2 sai)",false,false,true,false
