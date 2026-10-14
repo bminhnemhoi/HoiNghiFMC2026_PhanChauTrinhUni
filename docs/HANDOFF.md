@@ -339,7 +339,7 @@ việc chờ người dùng; phiên sau bắt đầu từ bước 1 của §12.
   `review_queue.py`: 0 lô chờ (14 lô "dở" r5/r6 và 2 lô superseded "dở" là cặp/mẩu đã gỡ hoặc quyết định D45 vô hiệu — KHỚP).
 - Attach 14/10 20:05: **1.042 xung đột (954 đủ điều kiện), 687 nhóm — DR2 ĐẠT**; concordant 2.784; indistinguishable 21.
 - Mồi: dấu "không có mồi" (`decoy_proposals none`, 21 mẩu decoy__01/02); 9 lô mới decoy__03–11 (231 mẩu thuốc/cat/lịch)
-  giao 9 agent Opus 20:10 (prompt `decoy_proposal.md`; báo cáo `review/decoys/<lô>.md` có mục "## Mẩu không có mồi").
+  giao 9 agent Opus ~20:05 (prompt `decoy_proposal.md`; báo cáo `review/decoys/<lô>.md` có mục "## Mẩu không có mồi").
 - Độ nhạy ghép (thí điểm): theo đăng ký gắn 62/91 (68,1%); bổ sung bỏ mẩu tìm lại nhầm 73,5% (D47).
 - Ollama tự nâng 0.34.4 → 0.35.1: nghiên cứu chính chạy mọi mô hình trên MỘT phiên bản, tắt tự cập nhật (D47).
 - KHÔNG chạy `batches superseded --status not_found` (mẫu 150 đã rút; mã nay từ chối).

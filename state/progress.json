@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-14T21:21:40+07:00",
+ "updated": "2026-10-14T21:22:09+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -1362,8 +1362,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "in_progress",
+   "history": [
+    {
+     "t": "2026-10-14T21:22:09+07:00",
+     "event": "start",
+     "note": ""
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
