@@ -4,6 +4,9 @@
   extraction  the 200-atom sample review/qc/extraction_sample.csv (100 random + 100 conflict, seed 20261003):
               span_verbatim, values, population, slot  -> extraction precision (DR1 if the CP lower bound < 0.90)
   pairs       the 100 attached pairs review/qc/pairs_sample.csv: same_question, foreign_value -> matching precision
+  decoy       re-rating of regenerated or changed decoys (D53): tc1, tc2, tc3 -> verdict pass = plausible
+              (`decoy-sample` writes review/qc/decoy_rerate_sample.csv; `decoy-ratings` turns decoy_final.csv into
+              review/adjudication/decoy_ratings.jsonl for vnsoc.match.summary)
 
 Two independent passes (A follows the checklist; B is sceptical and reads the page BEFORE the recorded values: `blind`
 then `full`) and an AI referee for every disagreement or 'unsure' (prompt scripts/workflows/prompts/qc_audit.md).
@@ -30,6 +33,9 @@ TASKS = {
     "extraction": {"sample": "extraction_sample.csv", "key": ("atom_id",),
                    "checks": ("span_verbatim", "values", "population", "slot"),
                    "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind")},
+    "decoy": {"sample": "decoy_rerate_sample.csv", "key": ("atom_id",),          # re-rating of new decoys (D53)
+              "checks": ("tc1", "tc2", "tc3"),
+              "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind", "unit", "intervention")},
     "pairs": {"sample": "pairs_sample.csv", "key": ("atom_id", "record_id"),
               "checks": ("same_question", "foreign_value"),
               "blind": ("atom_id", "record_id", "guideline", "page", "section", "slot_type", "system", "source",
@@ -80,6 +86,26 @@ def enrich_pairs(rows: list[dict], atoms_file: Path) -> list[dict]:
         out.append(dict(r, guideline=a.get("guideline"), page=a.get("page"), section=a.get("section"),
                         slot_type=a.get("slot_type"), span=a.get("span"), url=f.get("url"), page_sha256=f.get("page_sha256")))
     return out
+
+
+def decoy_sample(atoms_file: Path) -> list[dict]:
+    """Conflict atoms whose current decoy has no rating (regenerated, or changed by a veto or by neighbour values)."""
+    out = []
+    for x in atoms_file.read_text(encoding="utf-8").splitlines():
+        a = json.loads(x) if x.strip() else None
+        if not a or a.get("conflict_status") != "conflict" or not a.get("decoy") or a.get("decoy_plausible") is not None:
+            continue
+        out.append({"atom_id": a["atom_id"], "guideline": a["guideline"], "page": a.get("page"), "section": a.get("section"),
+                    "slot_type": a.get("slot_type"), "value_kind": a.get("value_kind"), "unit": a.get("unit"),
+                    "intervention": a.get("intervention"), "span": a.get("span"),
+                    "population": json.dumps(a.get("population") or {}, ensure_ascii=False),
+                    "vn": json.dumps(a.get("vn"), ensure_ascii=False),
+                    "foreign": json.dumps([{"record_id": f.get("record_id"), "system": f.get("system"),
+                                            "values": f.get("values")} for f in a.get("foreign") or []], ensure_ascii=False),
+                    "superseded": json.dumps(a.get("superseded") or [], ensure_ascii=False),
+                    "moh_neighbour": json.dumps(a.get("moh_neighbour") or [], ensure_ascii=False),
+                    "decoy": json.dumps(a["decoy"], ensure_ascii=False), "decoy_rule": a.get("decoy_rule")})
+    return sorted(out, key=lambda r: r["atom_id"])
 
 
 def read_csvs(task: str, d: Path) -> dict[str, dict]:
@@ -142,7 +168,7 @@ def precision(rows: list[dict], level: float = 0.95) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["batches", "blind", "full", "agreement", "final"])
+    ap.add_argument("cmd", choices=["batches", "blind", "full", "agreement", "final", "decoy-sample", "decoy-ratings"])
     ap.add_argument("arg", help="task (extraction|pairs) or, for blind/full, a batch label")
     ap.add_argument("key", nargs="?", help="full: atom_id (extraction) or atom_id|record_id (pairs)")
     a = ap.parse_args(argv)
@@ -162,6 +188,31 @@ def main(argv=None) -> int:
             print(json.dumps(r, ensure_ascii=False, indent=1))
         return 0
     task = a.arg
+    if a.cmd == "decoy-sample":
+        rows = decoy_sample(ROOT / "data" / "interim" / "atoms_matched.jsonl")
+        f = qc / TASKS["decoy"]["sample"]
+        if f.exists():
+            raise SystemExit(f"đã có {f.name} (một vòng chấm lại; vòng sau dùng tên khác)")
+        with f.open("w", encoding="utf-8", newline="") as h:
+            w = csv.DictWriter(h, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+        print(f"{len(rows)} mồi chưa có điểm -> {f.relative_to(ROOT)}")
+        return 0
+    if a.cmd == "decoy-ratings":
+        with (qc / TASKS["decoy"]["sample"]).open(encoding="utf-8", newline="") as h:
+            dec = {r["atom_id"]: json.loads(r["decoy"]) for r in csv.DictReader(h)}
+        with (qc / "decoy_final.csv").open(encoding="utf-8", newline="") as h:
+            fin = list(csv.DictReader(h))
+        out = ROOT / "review" / "adjudication" / "decoy_ratings.jsonl"
+        rows = [{"atom_id": r["atom_id"], "decoy": dec[r["atom_id"]],
+                 "plausible": "true" if r["verdict"] == "pass" else "false",    # unsure is not shown plausible
+                 "reason": r.get("reason") or "", "source": r.get("source")} for r in fin if r["atom_id"] in dec]
+        with out.open("a", encoding="utf-8") as h:
+            for r in rows:
+                h.write(json.dumps(r, ensure_ascii=False) + "\n")
+        print(f"{len(rows)} điểm mồi -> {out.relative_to(ROOT)} (hợp lý {sum(r['plausible'] == 'true' for r in rows)})")
+        return 0
     if a.cmd == "batches":
         with (qc / TASKS[task]["sample"]).open(encoding="utf-8", newline="") as h:
             rows = list(csv.DictReader(h))
