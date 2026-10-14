@@ -102,3 +102,6 @@
 - 2026-10-14T21:23:36+07:00 · T3.4 XONG · Công cụ duyệt + bảng tiêu chí + mẫu kiểm (100% xung đột, 200 mẩu QC, 100 cặp ghép) · review/ui/conflicts.html (1.042 mẩu xung đột, tĩnh, không gọi mạng, xuất CSV); review/qc/extraction_sample.csv 200 mẩu (100 ngẫu nhiên + 100 xung đột, seed 20261003); review/qc/pairs_sample.csv 100 cặp ngẫu nhiên; bảng tiêu chí review/adjudication_rubric.md. Kiểm kép AI (thay HG3.5): đợt num/bp A+B xong, trọng tài đang chạy
 - 2026-10-14T21:24:47+07:00 · T3.8 bỏ qua · Không có bác sĩ (HG1.11: đồng tác giả là sinh viên y/nha, không phải bác sĩ — người dùng xác nhận 27/9); bản đăng ký OSF jcwkd: 'There is no clinician review (DR12)'. Kiểm kép AI (A/B/trọng tài) thay thế, nêu rõ trong bài.
 - 2026-10-14T21:26:42+07:00 · thêm task R1.2a · Mẫu kiểm bộ chấm giữ riêng: rút 60 mẩu ngoài thí điểm (3 tầng × 20, Random(20261003)) sau đóng băng mẩu + chạy qwen3_8b A1/A3 VI/EN (~240 câu trả lời) + nhãn tham chiếu bằng kiểm toán AI không thấy nhãn bộ chấm
+- 2026-10-15T00:17:53+07:00 · T2.7 bắt đầu · Đóng băng kho hướng dẫn (15/10/2026)
+- 2026-10-15T00:17:54+07:00 · ĐÓNG BĂNG corpus: manifest_v1.jsonl
+- 2026-10-15T00:18:16+07:00 · T2.7 XONG · Đóng băng kho hướng dẫn (15/10/2026) · data/frozen/manifest_v1.jsonl + SHA256SUMS (25 văn bản trong kho, mọi PDF đã băm; không văn bản ban hành sau 15/10, DR7)
