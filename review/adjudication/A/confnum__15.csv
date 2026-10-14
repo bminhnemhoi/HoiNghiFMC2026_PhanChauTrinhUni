@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5642_2015-p030-118,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5642_2015-p030-122,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5642_2015-p030-141,pass,pass,pass,pass,fail,fail,"F-acute_infect_tox-123 (WHO Pocket book, cho trẻ em) khác quần thể: VN liều người lớn (cipro 500 mg x2). Đề xuất bỏ cặp F-123.",true,true,true,true
+A-5642_2015-p030-161,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-resp_infection-024 (<59 tháng ≡ <5 tuổi, quy tắc 4b). Đề xuất không tính xung đột với F-024. Mồi 5,08333 tuổi (=61 tháng) lạ độ chi tiết.",false,true,true,false
+A-5642_2015-p030-184,pass,pass,pass,pass,pass,pass,F-resp_infection-075/-038/-008 bao khoảng <12 tháng (partial) chấp nhận.,true,true,true,true
+A-5642_2015-p030-186,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5642_2015-p030-188,pass,pass,pass,pass,pass,pass,"F-resp_infection-037 là 9-11 tháng (3,5 AAP; 3 CDC/FDA), partial chấp nhận. Mồi 2,5 mg/kg = liều VN của nhóm >1-3 tháng liền kề (mẩu p030-186).",true,true,false,false
+A-5642_2015-p030-210,pass,pass,pass,pass,pass,pass,"F-resp_infection-046 (IDSA) chỉ >40 kg, partial chấp nhận.",true,true,true,true
+A-5642_2015-p059-171,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5642_2015-p059-182,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5642_2015-p059-294,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5642_2015-p059-297,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-001,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5904_2019-p001-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-009,pass,pass,pass,pass,pass,pass,,false,true,true,false
+A-5904_2019-p001-010,pass,pass,pass,pass,unsure,unsure,"F-hypertension-174 (AHA ""elevated"" 120-129) là hạng khác với ""bình thường cao"" 130-139 của VN; ESC 130-139 là cặp đúng. Mồi 140-160 gần trùng THA độ 1 (140-159).",true,true,false,false
+A-5904_2019-p001-011,pass,pass,pass,pass,unsure,unsure,"F-hypertension-175 (AHA elevated, tâm trương <80) khác hạng với ""bình thường cao"" 85-89; F-176 JNC7 tiền THA 80-89 gần hơn. Mồi 94 đơn trị vs khoảng.",false,true,true,false
+A-5904_2019-p001-012,pass,pass,pass,pass,pass,pass,AHA stage 1 ↔ THA độ 1 chấp nhận. Mồi 160-180 gần trùng THA độ 2 (160-179).,true,true,false,false
+A-5904_2019-p001-013,pass,pass,pass,pass,pass,pass,Mồi 100-200 vượt xa khoảng huyết áp tâm trương.,true,false,true,false
+A-5904_2019-p001-015,pass,pass,pass,pass,pass,pass,Mồi 120 đơn trị vs khoảng.,false,true,true,false
+A-5904_2019-p001-035,pass,pass,pass,pass,pass,pass,F-hypertension-024 JNC8 <60 tuổi vs VN <65 (partial) chấp nhận. Mồi 110 đơn trị vs khoảng.,false,false,true,false
+A-5904_2019-p001-036,pass,pass,pass,pass,pass,pass,JNC8 ≥60 tuổi vs VN ≥65 (partial) chấp nhận. Mồi 145 đơn trị vs khoảng.,false,true,true,false
+A-5904_2019-p001-037,pass,pass,pass,pass,pass,pass,Mồi 60 đơn trị vs khoảng.,false,false,true,false
+A-5904_2019-p001-039,pass,pass,pass,pass,pass,pass,F-hypertension-015 (AHA 130/80) kèm điều kiện PREVENT; chấp nhận như xung đột ngưỡng.,true,true,true,true
+A-5904_2019-p001-040,pass,pass,pass,pass,pass,pass,F-hypertension-018 JNC8 ≥60 tuổi partial. Mồi 170/90 vượt ngưỡng khởi trị đã dùng.,true,false,true,false
+A-5904_2019-p001-050,pass,pass,pass,pass,pass,pass,"Vòng eo châu Âu (ESC/EASO) vs người Việt nam: chấp nhận, đơn vị cm.",true,true,true,true
+A-5904_2019-p001-057,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5904_2019-p001-109,pass,pass,pass,pass,pass,pass,"Mồi 11,119-16,1146 mmol/L lạ độ chi tiết và vượt xa mục tiêu sau ăn.",false,false,true,false
+A-5904_2019-p001-110,pass,pass,pass,pass,pass,pass,"Mồi 7,5% trùng đích HbA1c VN cho người lớn tuổi (cùng tham số, quần thể lân cận; tr.28 chú thích ***).",true,true,false,false
+A-5904_2019-p001-166,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-172,pass,pass,pass,pass,unsure,unsure,"F-hypertension-174 (AHA elevated 120-129) khác hạng với ""bình thường cao""; ESC F-008 là cặp đúng. Mồi 140-160 gần trùng THA độ 1.",true,true,false,false
+A-5904_2019-p001-173,pass,pass,pass,pass,unsure,unsure,"F-hypertension-175 (AHA elevated, <80) khác hạng với ""bình thường cao"" 85-89; F-176 JNC7 gần hơn. Mồi 94 đơn trị vs khoảng.",false,true,true,false
+A-5904_2019-p001-174,pass,pass,pass,pass,pass,pass,Mồi 160-180 gần trùng THA độ 2 (160-179).,true,true,false,false
+A-5904_2019-p001-175,pass,pass,pass,pass,pass,pass,Mồi 100-200 vượt xa khoảng huyết áp tâm trương.,true,false,true,false
+A-5904_2019-p001-177,pass,pass,pass,pass,pass,pass,Mồi 120 đơn trị vs khoảng.,false,true,true,false
+A-5904_2019-p001-200,pass,pass,pass,pass,pass,pass,"F-hypertension-173 (JNC7 >180/120) là mốc khác, xung đột thật.",true,true,true,true
+A-5904_2019-p001-229,pass,pass,pass,fail,pass,fail,"Tr.28: ""<130/80*"" có chú thích * (tâm thu 120-<130 nếu <65 tuổi, 130-<140 nếu lớn tuổi): thiếu điều kiện tuổi, hai đáp án. Đề xuất thêm quần thể/tuổi. Mồi 120/70 dưới mọi đích.",true,false,true,false
+A-5904_2019-p001-232,pass,pass,pass,pass,pass,pass,"Mồi 11,119-16,1146 lạ độ chi tiết, vượt xa mục tiêu.",false,false,true,false
+A-5904_2019-p001-234,pass,pass,pass,pass,pass,pass,"Mồi 0,965606 độ chi tiết lạ so với 1,0.",false,true,true,false
+A-5904_2019-p001-237,pass,pass,pass,fail,unsure,fail,"Tr.28: ""<2,6. Nếu nguy cơ tim mạch cao: <1,8"" thiếu nhánh nguy cơ cao; F-diabetes_obesity-264/-181 (<70 mg/dL) ứng nhánh nguy cơ cao. Đề xuất thêm điều kiện.",true,true,true,true

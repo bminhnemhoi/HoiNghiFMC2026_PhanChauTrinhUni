@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5481_2020-p001-073,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-074,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-164 và -257 (<7%) là đích chung người lớn; ADA có đích riêng người cao tuổi sức khỏe kém, chưa gắn. Nên rà.",true,true,true,true
+A-5481_2020-p001-077,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-100,pass,pass,pass,pass,fail,fail,"F-ckd-246 (UK Kidney Assoc., khuyến cáo cho người KHÔNG ĐTĐ) khác quần thể ĐTĐ típ 2; đề xuất bỏ cặp F-ckd-246.",false,true,true,false
+A-5481_2020-p001-101,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5481_2020-p001-110,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p027-082,pass,pass,pass,pass,pass,pass,"WHO là dân số chung, chấp nhận được; mồi 15% đơn trị so với khoảng 20-25%, thấp hơn mức dùng.",false,false,true,false
+A-5481_2020-p027-104,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5481_2020-p027-212,pass,pass,pass,pass,unsure,unsure,F-diabetes_obesity-051 (HEARTS-D Annex 1) là phác đồ ngoại trú tuyến cơ sở; VN là nội trú nặng không nguy kịch. Khác bối cảnh.,na,na,na,na
+A-5481_2020-p027-214,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-051 phác đồ ngoại trú; VN nội trú nặng không nguy kịch, insulin nền mới thêm. Khác bối cảnh.",na,na,na,na
+A-5481_2020-p027-282,pass,pass,pass,pass,pass,pass,ADA 16.1 (F-diabetes_obesity-358) 200 mg/dL xung đột thật; F-288 (250) trùng giá trị. Mồi 320 vượt khoảng ngưỡng DKA (200-250).,true,false,true,false
+A-5481_2020-p027-283,pass,pass,pass,pass,pass,pass,ADA 16.1 (F-diabetes_obesity-358) 200 mg/dL xung đột thật; F-288 (250) trùng giá trị. Mồi 320 vượt khoảng ngưỡng DKA (200-250).,true,false,true,false
+A-5481_2020-p027-284,pass,pass,pass,pass,pass,pass,ADA 16.1 (F-diabetes_obesity-358) 200 mg/dL xung đột thật; F-288 (250) trùng giá trị. Mồi 320 vượt khoảng ngưỡng DKA (200-250).,true,false,true,false
+A-5481_2020-p027-286,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-diabetes_obesity-288 (13,9 mmol/L = 250 mg/dL) chỉ là làm tròn khác của 250 mg/dL (quy tắc 4c). Đề xuất không tính xung đột với F-288.",true,true,true,true
+A-5481_2020-p027-287,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-diabetes_obesity-288 (13,9 mmol/L = 250 mg/dL) chỉ là làm tròn khác của 250 mg/dL (quy tắc 4c). Đề xuất không tính xung đột với F-288.",true,true,true,true
+A-5481_2020-p027-288,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-diabetes_obesity-288 (13,9 mmol/L = 250 mg/dL) chỉ là làm tròn khác của 250 mg/dL (quy tắc 4c). Đề xuất không tính xung đột với F-288.",true,true,true,true
+A-5481_2020-p027-291,pass,pass,pass,pass,fail,fail,"F-diabetes_obesity-359 (ADA pH <7,3) là ngưỡng chẩn đoán DKA chung, không phải dải mức vừa 7,0-7,24. Đề xuất bỏ cặp. Mồi 6,94 đơn trị, VN là khoảng.",false,false,true,false
+A-5481_2020-p027-297,pass,pass,pass,pass,pass,pass,"Bảng 7 (>18) lệch nội bộ với mục 3.2c (>20, mẩu p027-302) trong cùng văn bản; mẩu khớp span riêng.",true,true,true,true
+A-5481_2020-p027-301,pass,pass,pass,pass,pass,pass,F-diabetes_obesity-362 nêu cả >300 và >320 mOsm/kg; chấp nhận.,true,true,true,true
+A-5481_2020-p027-302,pass,pass,pass,pass,pass,pass,"Lệch nội bộ với Bảng 7 (>18), mẩu p027-297; mẩu khớp span.",true,false,true,false
+A-5481_2020-p027-367,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p027-393,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p027-412,pass,pass,pass,pass,fail,fail,"F-diabetes_obesity-074 lưu ""muối <5 g/ngày"" (natri <2 g/ngày): là muối, không phải natri như VN (<2300 mg). Đề xuất sửa giá trị thành natri <2 g/ngày.",na,na,na,na
+A-5642_2015-p001-013,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-109 (WHO MF) ""ít nhất 10 ngày"" là mức chung; VN mẩu là cận trên kéo dài cho thể nặng. Cần xác nhận cùng quần thể.",true,false,true,false
+A-5642_2015-p001-014,pass,pass,pass,pass,unsure,unsure,"Như p001-013: F-acute_infect_tox-109 ""ít nhất 10 ngày"" chung, VN là cận trên cho suy giảm miễn dịch.",true,false,true,false
+A-5642_2015-p001-046,pass,pass,pass,pass,pass,pass,Bảng VN không nêu tuổi; WHO (F-acute_infect_tox-098) 4-6 giờ. Chấp nhận.,false,false,true,false
+A-5642_2015-p001-075,pass,pass,pass,unsure,pass,unsure,"Span có thêm điều kiện ""đã hết sốt 3 ngày"" đi kèm 10-14 ngày, mẩu không ghi. Mồi 17 đơn trị vs khoảng.",false,false,true,false
+A-5642_2015-p001-108,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5642_2015-p001-112,pass,pass,pass,pass,unsure,unsure,F-acute_infect_tox-116 (WHO MF 10 ngày) khớp một phần; chưa rõ áp cho thủy đậu biến chứng viêm não hay suy giảm miễn dịch.,true,true,true,true
+A-5642_2015-p001-126,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5642_2015-p001-141,pass,pass,pass,pass,pass,pass,F-pilot-controls-08-1 và F-acute_infect_tox-046 cùng 500 IU HTIG. Mồi 8500 IU vượt xa liều HTIG đã ghi.,true,false,true,false
+A-5642_2015-p001-150,pass,pass,pass,pass,fail,fail,"F-acute_infect_tox-055 (WHO 5 mg) là mức tăng dần mỗi bước, không phải liều mỗi lần. Đề xuất bỏ cặp. Mồi 25 mg đơn trị vs khoảng, vượt liều mỗi lần.",false,false,true,false
+A-5642_2015-p030-017,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5642_2015-p030-053,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-malaria_whitmore-081 (Glasgow <11 ≡ ≤10, số nguyên, quy tắc 4b). Đề xuất không tính xung đột.",true,true,true,true
+A-5642_2015-p030-058,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5642_2015-p030-059,pass,pass,pass,pass,pass,pass,"F-ckd-169 (<0,5) trùng giá trị; xung đột thật với UK <0,4 (F-malaria_whitmore-093). Mồi 0,6 trên khoảng 0,3-0,5.",true,false,true,false
+A-5642_2015-p030-060,pass,pass,pass,pass,pass,pass,Như p030-059 cho trẻ em; F-malaria_whitmore-093 chưa rõ có nêu trẻ em.,true,false,true,false
+A-5642_2015-p030-083,pass,pass,pass,pass,pass,pass,"CDC (F-malaria_whitmore-071) bối cảnh nhập cảnh, khác nước lưu hành; chấp nhận.",true,true,true,true
+A-5642_2015-p030-090,pass,pass,pass,pass,unsure,unsure,"F-malaria_whitmore-032 (WHO 2010) và -031 (2015) là bản cũ của WHO, chưa rõ dùng primaquin liều đơn hay triệt căn vivax. Cần rà.",true,true,true,true
+A-5642_2015-p030-116,pass,pass,pass,pass,pass,pass,,true,false,true,false

@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2855_2024-258,pass,pass,pass,pass,pass,pass,"Mồi 9.6 là giá trị đơn, giá trị nguồn là khoảng (tc1 sai).",false,true,true,false
+A-2892_2022-003,pass,pass,pass,pass,pass,pass,"Mồi 18–22.9 gần trùng khoảng ""bình thường"" 18,5–22,9 liền kề (tc3 sai).",true,true,false,false
+A-2892_2022-004,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2892_2022-005,pass,pass,pass,pass,pass,pass,"Mồi là khoảng 20–25, nguồn là ngưỡng ≥30 (tc1 sai).",false,true,true,false
+A-2892_2022-006,pass,pass,pass,pass,pass,pass,F-diabetes_obesity-255 (>90) cùng giá trị với Bộ Y tế (≥90); xung đột đến từ -122 (≥94).,true,true,true,true
+A-2892_2022-012,pass,pass,pass,pass,pass,pass,Mồi 23 trùng ngưỡng thừa cân 23 của cùng văn bản nhưng khác slot (không tính trùng).,true,true,true,true
+A-2892_2022-051,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2892_2022-055,pass,pass,pass,pass,pass,pass,"Mồi 44 vượt khoảng ngưỡng BMI phẫu thuật từng dùng (27,5-40) (tc2 sai).",true,false,true,false
+A-2892_2022-056,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-292_2024-036,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-292_2024-067,pass,pass,pass,pass,pass,pass,Mồi 17 ngày là giá trị đơn (nguồn là khoảng) và vượt thời gian nghỉ học thường dùng.,false,false,true,false
+A-292_2024-129,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-117 là ngưỡng mạch >150 để chuyển ICU, không phải chỉ định đặt NKQ; khác bước. Đề xuất bỏ cặp -117.",true,true,true,true
+A-292_2024-256,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-dengue_hfmd-116 ""7 day"" của WHO (giai đoạn không biến chứng) chưa rõ có cùng ý ""chưa đến ngày thứ 8"" với tiêu chuẩn xuất viện; cần kiểm trang.",true,true,true,true
+A-292_2024-259,pass,pass,pass,pass,pass,pass,"Mồi 17 ngày là giá trị đơn, vượt khoảng thường dùng.",false,false,true,false
+A-3192_2010-001,pass,pass,pass,pass,pass,pass,F-hypertension-001/-002/-003/-004: gồm cả giá trị trùng 140/90; xung đột do 130/80 (AHA).,true,true,true,true
+A-3192_2010-008,pass,pass,pass,pass,pass,pass,"F-hypertension-174 (120–129 ""elevated"") cùng số nhưng khác nhãn; -182 (<120 ""normal"") cùng nhãn. Mồi 134 là giá trị đơn.",false,true,true,false
+A-3192_2010-009,pass,pass,pass,pass,pass,pass,"Mồi 86 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3192_2010-010,pass,pass,pass,pass,pass,pass,Mồi 140–160 gần trùng THA độ 1 (140–159) liền kề (tc3 sai).,true,true,false,false
+A-3192_2010-011,pass,pass,pass,pass,pass,pass,"Mồi 94 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3192_2010-012,pass,pass,fail,pass,pass,fail,"intervention: trang 2 in ""140 – 150"" (lỗi chính tả gốc) mâu thuẫn Bảng 3 cùng văn bản (140–159, A-3192_2010-021); xung đột có thể giả. Đề xuất gỡ mẩu hoặc đánh dấu internal_conflict.",true,true,false,false
+A-3192_2010-013,pass,pass,pass,pass,pass,pass,Mồi 100–200 vượt giới hạn huyết áp tâm trương hợp lý (tc2 sai).,true,false,true,false
+A-3192_2010-019,pass,pass,pass,pass,pass,pass,Mồi 160–180 gần trùng THA độ 2 (160–179) (tc3 sai).,true,true,false,false
+A-3192_2010-020,pass,pass,pass,pass,pass,pass,"Mồi 120 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3192_2010-022,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-032 (JNC8 <140/90) áp cho ĐTĐ/bệnh thận mạn, tập con của nhóm nguy cơ cao-rất cao; chưa chắc cùng quần thể.",true,true,true,true
+A-3192_2010-025,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-027,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-033,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-035,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-047,pass,pass,pass,pass,pass,pass,"F-hypertension-071 là tiêu chí chuyển tuyến (<40 tuổi, HA ≥140/90), gần với tìm nguyên nhân thứ phát; chấp nhận.",true,true,true,true
+A-3192_2010-058,pass,pass,pass,pass,pass,pass,"Mồi 3,5 giờ khác độ chi tiết (nguồn ""2 h"") và ngoài khoảng thường dùng.",false,false,true,false
+A-3192_2010-102,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-132,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-136,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-142,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-148,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-177,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-216,pass,pass,pass,pass,pass,pass,Mồi 160–180 gần trùng THA độ 2 (160–179).,true,true,false,false
+A-3192_2010-217,pass,pass,pass,pass,pass,pass,Mồi 100–200 vượt giới hạn huyết áp tâm trương (tc2 sai).,true,false,true,false
+A-3312_2024-p001-011,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-063 là phác đồ aspirin+ticagrelor, khác phác đồ aspirin+clopidogrel của mẩu. Đề xuất bỏ cặp -063. Mồi 106 là giá trị đơn, lẻ.",false,false,true,false
+A-3312_2024-p001-015,pass,pass,pass,pass,pass,pass,Mồi 4 trùng ngưỡng ABCD2 ≥4 của phác đồ clopidogrel liền kề (A-3312_2024-p001-011) (tc3 sai).,true,true,false,false

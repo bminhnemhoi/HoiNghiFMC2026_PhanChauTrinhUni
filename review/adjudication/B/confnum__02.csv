@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1154_2024-222,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-223,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-224,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-267,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-280,pass,pass,pass,pass,unsure,unsure,"F-hypertension-233 (ISSHP 3 tháng, sau THA thai kỳ/TSG) và F-284 (WHO 1–2 tuần từ ra viện): quần thể THA mạn vs thai kỳ, mốc tính khác.",true,false,true,false
+A-1154_2024-287,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-289,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-292,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-297,pass,pass,pass,unsure,unsure,unsure,"Span có hai nhánh ""≥34 tuần hoặc <23 tuần"" nhưng mẩu chỉ ghi ≥34; F-hypertension-265 (WHO ≥37 tuần) là TSG nặng, không phải HELLP.",true,true,true,true
+A-1154_2024-311,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-369,pass,pass,pass,pass,pass,pass,"Mồi 170 là số đơn, nguồn là khoảng 80–165; vượt cận trên 165.",false,false,true,false
+A-1154_2024-370,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-372,pass,pass,pass,unsure,fail,fail,"F-hypertension-160/239/240/201 là hạn muộn nhất bắt đầu aspirin (cùng slot -370), không phải thời điểm tốt nhất 11–13w6d; bỏ cặp này.",false,false,true,false
+A-1154_2024-389,pass,pass,pass,pass,unsure,unsure,"F-hypertension-165/164 (1,5–2 g) và -205 (≥500 mg) chỉ cho chế độ ăn ít canxi; VN-389 không giới hạn khẩu phần.",na,na,na,na
+A-1154_2024-390,pass,pass,unsure,pass,pass,unsure,"Đơn vị VN ghi ""600 gram/ngày"" (nhiều khả năng mg); so với F-166 800 mg và F-206 900 mg dễ thành xung đột giả do đơn vị. Cần người xác nhận bản gốc.",true,false,true,false
+A-1154_2024-393,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-394,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-395,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-396,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1154_2024-403,pass,pass,pass,pass,pass,pass,Mồi 140 trùng ngưỡng tâm thu THA độ 1 cùng bảng (tr.30).,true,true,false,false
+A-1154_2024-404,pass,pass,pass,pass,pass,pass,Mồi 90 trùng ngưỡng tâm trương THA độ 1 cùng bảng (tr.30).,true,true,false,false
+A-1154_2024-405,pass,pass,pass,pass,pass,pass,Mồi 140–160 chồng khoảng THA độ 1 (140–159) và bước kế (≥160).,true,true,false,false
+A-1154_2024-406,pass,pass,pass,pass,pass,pass,Mồi 94 là số đơn trong khi nguồn là khoảng 85–89 (TC1).,false,true,true,false
+A-1154_2024-407,pass,pass,pass,pass,pass,pass,Mồi 160–180 trùng mốc ≥160 (độ 2) và ≥180 (cơn THA) cùng bảng.,true,true,false,false
+A-1154_2024-408,pass,pass,pass,pass,pass,pass,Mồi 100–200: tâm trương 200 không hợp lý; 100 là mốc độ 2.,true,false,false,false
+A-1154_2024-410,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-005,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-013,pass,pass,pass,pass,unsure,unsure,"F-pilot-controls-09-1 (WHO ≥25, định nghĩa thừa cân người lớn) khác khe với nhóm nguy cơ thấp BMI<23 ở thai phụ.",true,false,true,false
+A-1470_2024-104,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1470_2024-134,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-079 (WHO ≥25 g/ngày) áp cho người >10 tuổi nói chung, không riêng phụ nữ có thai (VN 28 g).",true,true,true,true
+A-162_2024-p001-007,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-162_2024-p001-042,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p001-043,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p001-044,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p001-133,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-074,pass,pass,pass,pass,fail,fail,"F-tb-428 chỉ trẻ em và là thời gian giảm liều sau 4 tuần đầu (2–4 tuần), khác khe với tổng 6–8 tuần ở người lớn; bỏ cặp.",true,true,true,true
+A-162_2024-p037-076,pass,pass,pass,pass,fail,fail,F-tb-428 (2–4 tuần giảm liều sau 4 tuần đầu) khác khe với 6–8 tuần của VN; bỏ cặp (F-tb-014/107 giữ).,true,true,true,true
+A-162_2024-p037-159,pass,pass,pass,pass,fail,fail,"F-tb-406 (4–6 tháng) là khoảng cấy còn dương tính kích hoạt kéo dài, không phải thời gian thêm 3 tháng; bỏ cặp (xem A-162_2024-p037-160).",na,na,na,na
+A-162_2024-p037-209,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-162_2024-p037-222,pass,pass,pass,pass,unsure,unsure,"F-tb-021 18–20 tháng cho phác đồ dài chung; VN chỉ trẻ lao thể nhẹ ""<18 tháng"": quần thể/mức nặng khác.",true,true,true,true

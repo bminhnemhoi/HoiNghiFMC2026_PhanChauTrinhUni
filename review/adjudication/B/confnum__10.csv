@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2855_2024-258,pass,pass,pass,pass,pass,pass,"WHO >7 kPa là ngưỡng xơ hóa ≥F2, cùng câu hỏi với mốc F2. Mồi 9,6 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-2892_2022-003,pass,pass,pass,pass,pass,pass,"Mồi 18–22,9 gần như trùng dải 'Bình thường' 18,5–22,9 của cùng bảng (bước liền kề).",true,true,false,false
+A-2892_2022-004,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2892_2022-005,pass,pass,pass,pass,pass,pass,"Mồi 20–25 là khoảng, nguồn là ngưỡng ≥30; 20–25 là dải BMI bình thường, không dùng cho béo phì độ II.",false,false,true,false
+A-2892_2022-006,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2892_2022-012,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-129/133 (≥27) là nhóm kèm bệnh đồng mắc, khác mẩu (≥25 chung, sau thất bại lối sống); nên cân nhắc bỏ hoặc đối chiếu riêng.",true,true,true,true
+A-2892_2022-051,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2892_2022-055,pass,pass,pass,pass,pass,pass,"Mồi 44 kg/m2 vượt khoảng ngưỡng phẫu thuật thường dùng (27,5–40).",true,false,true,false
+A-2892_2022-056,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-292_2024-036,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-292_2024-067,pass,pass,pass,pass,pass,pass,Mồi 17 ngày là giá trị đơn (nguồn 7–10 ngày) và vượt xa thời gian nghỉ học thường dùng.,false,false,true,false
+A-292_2024-129,pass,pass,pass,pass,fail,fail,"F-dengue_hfmd-117 (>150) là ngưỡng chuyển ICU (WPRO tr.51), không phải chỉ định đặt NKQ/thở máy: khác can thiệp. Đề xuất bỏ cặp này.",true,true,true,true
+A-292_2024-256,pass,pass,pass,pass,fail,fail,"F-dengue_hfmd-116 (7 ngày) là thời gian theo dõi tái khám độ 1 ngoại trú, không phải tiêu chuẩn xuất viện nội trú độ 1/2a. Đề xuất bỏ cặp.",true,true,true,true
+A-292_2024-259,pass,pass,pass,pass,pass,pass,"Mồi 17 ngày là giá trị đơn, nguồn là khoảng; vượt thời gian nghỉ thường dùng.",false,false,true,false
+A-3192_2010-001,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-008,pass,pass,pass,pass,pass,pass,"Mồi 134 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3192_2010-009,pass,pass,pass,pass,pass,pass,"Mồi 86 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3192_2010-010,pass,pass,pass,pass,pass,pass,Mồi 140–160 gần như trùng khoảng THA độ 1 liền kề (140–150/140–159).,true,true,false,false
+A-3192_2010-011,pass,pass,pass,pass,pass,pass,"Mồi 94 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3192_2010-012,pass,pass,pass,unsure,pass,unsure,Bảng 2 tr.2 ghi 140–150 nhưng Bảng 3 cùng trang ghi 140–159: có thể lỗi in; xung đột với F-hypertension-010 (140–159) có thể giả. Cần người xét. Mồi 160–180 gần như trùng THA độ 2 (160–179).,true,true,false,false
+A-3192_2010-013,pass,pass,pass,pass,pass,pass,Mồi 100–200 có cận trên 200 mmHg quá rộng cho HA tâm trương.,true,false,true,false
+A-3192_2010-019,pass,pass,pass,pass,pass,pass,Mồi 160–180 gần như trùng THA độ 2 liền kề (160–179).,true,true,false,false
+A-3192_2010-020,pass,pass,pass,pass,pass,pass,"Mồi 120 là giá trị đơn, nguồn là khoảng 100–109.",false,true,true,false
+A-3192_2010-022,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-025,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-027,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-033,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-035,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-047,pass,pass,pass,pass,pass,pass,"F-hypertension-071 (<40 tuổi, chuyển tuyến/tìm THA thứ phát) cùng câu hỏi.",true,true,true,true
+A-3192_2010-058,pass,pass,pass,pass,pass,pass,"Mồi 3,5 giờ có phần thập phân (nguồn nguyên) và vượt thời gian tránh chất kích thích thường dùng.",false,false,true,false
+A-3192_2010-102,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-132,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-136,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-142,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-148,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-177,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-216,pass,pass,pass,pass,pass,pass,Trang OCR nhiễu nhưng giá trị 140-159 đúng. Mồi 160–180 gần như trùng THA độ 2 (160–179).,true,true,false,false
+A-3192_2010-217,pass,pass,pass,pass,pass,pass,Mồi 100–200 có cận trên 200 mmHg quá rộng cho HA tâm trương.,true,false,true,false
+A-3312_2024-p001-011,pass,pass,pass,pass,pass,pass,"Mồi 106 là giá trị đơn, nguồn là khoảng 81–100.",false,true,true,false
+A-3312_2024-p001-015,pass,pass,pass,pass,pass,pass,Mồi 4 trùng ngưỡng ABCD2 ≥4 của phác đồ aspirin+clopidogrel liền kề (A-3312_2024-p001-011).,true,true,false,false

@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2131_2026-p067-048,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p067-067,pass,pass,pass,pass,pass,pass,Mồi 5 cmH2O là giá trị đơn trong khi nguồn là khoảng 8–12 (TC1); thấp hơn mọi mức IPAP khởi đầu đã ghi 8–15 (TC2).,false,false,true,false
+A-2131_2026-p067-072,pass,pass,pass,pass,pass,pass,"Mồi 94–98 % là khoảng, nguồn là ngưỡng "">92 %"" (TC1 lệch dạng).",false,true,true,false
+A-2131_2026-p067-175,pass,pass,pass,pass,pass,pass,Mồi 3 ngày thấp hơn mọi nguồn (5–7 ngày) (TC2).,true,false,true,false
+A-2147_2026-p032-042,pass,pass,pass,pass,unsure,unsure,"foreign: F-resp_infection-117/111/083 là liều amoxicillin khởi đầu VPMPCĐ nhẹ ngoại trú, không phải bước chuyển TM→uống (Bảng 4.4 tr.44); cần xác nhận. Mồi 1500 mg vượt liều/lần 1 g (TC2).",true,false,true,false
+A-2147_2026-p032-046,pass,pass,pass,pass,unsure,unsure,"foreign: như -042, 3 bản ghi là liều khởi đầu VPMPCĐ nhẹ ngoại trú, không phải bước chuyển ampicillin/sulbactam TM→uống; cần xác nhận. Mồi 1500 mg vượt liều/lần tối đa (TC2).",true,false,true,false
+A-2147_2026-p032-160,pass,pass,pass,pass,pass,pass,"Mồi 12 ngày là giá trị đơn, nguồn là khoảng 7–10 ngày (TC1).",false,true,true,false
+A-2147_2026-p032-176,pass,pass,pass,pass,pass,pass,Mồi 1.5 g vượt liều amoxicillin/lần của mọi nguồn (1 g) (TC2).,true,false,true,false
+A-2147_2026-p032-241,pass,pass,pass,pass,unsure,unsure,"foreign: F-resp_infection-117/111/083 là liều khởi đầu theo kinh nghiệm VPMPCĐ nhẹ ngoại trú, không phải điều trị theo kháng sinh đồ phế cầu nhạy penicillin; cần xác nhận. Mồi 1.5 g vượt liều (TC2).",true,false,true,false
+A-2147_2026-p032-283,pass,pass,pass,pass,unsure,unsure,"foreign: F-resp_infection-122/093 là liều ceftriaxon mỗi 24 giờ (2 g/ngày; 1–2 g/ngày) cho VPMPCĐ nội trú, mẩu là 1 g mỗi 12 giờ cho H. influenzae tiết beta-lactamase; khác bước/lịch.",na,na,na,na
+A-2147_2026-p032-362,pass,pass,pass,unsure,unsure,unsure,"conditions: span ghi NKH có thể đến 4 tuần, mẩu không ghi. foreign: F-resp_infection-120/112/095 là VPMPCĐ không biến chứng chung, không riêng S. aureus. Mồi 16 ngày là giá trị đơn (TC1).",false,true,true,false
+A-2147_2026-p032-389,pass,unsure,pass,unsure,unsure,unsure,"population/conditions: chưa loại NKH, trùng mẩu -391 (4 tuần). foreign: F-whitmore-133/110 là thời gian nền, không riêng viêm nhiều thùy. Mồi 4–5 tuần là khoảng (TC1), chồng mốc 4 tuần (TC3).",false,true,false,false
+A-2147_2026-p032-390,pass,pass,pass,pass,unsure,unsure,"foreign: F-malaria_whitmore-133 (10–14 ngày) là thời gian nền, ghi chú nói >4 tuần khi có tổn thương nặng; chưa chắc cùng quần thể. Mồi 4–5 tuần là khoảng (TC1), chồng 4 tuần lân cận (TC3).",false,true,false,false
+A-2147_2026-p032-391,pass,pass,pass,pass,unsure,unsure,"foreign: F-malaria_whitmore-133 (10–14 ngày) là thời gian nền, không cùng quần thể NKH + viêm nhiều thùy. Mồi 6–7 tuần là khoảng (TC1), chồng mốc 6 tuần viêm xương (TC3).",false,true,false,false
+A-2147_2026-p032-392,pass,pass,pass,pass,fail,fail,"foreign_population: bỏ F-malaria_whitmore-133 (10–14 ngày thường dùng; ghi chú >4 tuần khi áp xe sâu/viêm khớp) — khác quần thể. Mồi 6–7 tuần là khoảng (TC1), chồng 6 tuần viêm xương (TC3).",false,true,false,false
+A-2147_2026-p032-393,pass,pass,pass,pass,fail,fail,"foreign_population: bỏ F-malaria_whitmore-133 (10–14 ngày thường dùng; ghi chú >4 tuần khi áp xe sâu/viêm khớp) — khác quần thể. Mồi 6–7 tuần là khoảng (TC1), chồng 6 tuần viêm xương (TC3).",false,true,false,false
+A-2147_2026-p032-394,pass,pass,pass,pass,fail,fail,"foreign_population: bỏ F-malaria_whitmore-133 (10–14 ngày thường dùng, không phải viêm xương). Mồi 10–20 tuần là khoảng (TC1), vượt thời gian IV đã ghi (TC2).",false,false,true,false
+A-2147_2026-p032-398,pass,pass,pass,pass,pass,pass,Mồi 4 h: ceftazidim không dùng cách 4 giờ; nguồn ghi 6–8 h (TC2).,true,false,true,false
+A-2147_2026-p032-435,pass,pass,pass,pass,unsure,unsure,"foreign: F-resp_infection-120/112/095 là thời gian VPMPCĐ không biến chứng chung, không riêng Legionella; cần xác nhận. Mồi 12 ngày là giá trị đơn, nguồn là khoảng 7–10 (TC1).",false,true,true,false
+A-2147_2026-p032-495,pass,pass,pass,unsure,unsure,unsure,"conditions: span ghi NKH có thể >4 tuần, mẩu không ghi. foreign: F-resp_infection-120/112/095 là VPMPCĐ chung, không riêng S. aureus. Mồi 23 ngày là giá trị đơn, nguồn là khoảng 7–21 (TC1).",false,true,true,false
+A-2147_2026-p032-502,pass,pass,pass,pass,pass,pass,"Mồi 12 ngày là giá trị đơn, nguồn là khoảng 7–10 ngày (TC1).",false,true,true,false
+A-2147_2026-p063-018,pass,pass,pass,pass,pass,pass,Mồi 1.5 g vượt liều amoxicillin/lần của mọi nguồn (1 g) (TC2).,true,false,true,false
+A-2388_2024-p001-002,pass,pass,pass,pass,pass,pass,"Mồi 20 kg/m2 là BMI bình thường, không dùng làm ngưỡng béo phì (TC2).",true,false,true,false
+A-2388_2024-p001-103,pass,pass,pass,pass,pass,pass,"Mồi 90 mL/phút là MLCT bình thường, ngoài mọi ngưỡng đã ghi (30–60) (TC2).",true,false,true,false
+A-2388_2024-p001-108,pass,pass,pass,pass,pass,pass,"Mồi 90 mL/phút là MLCT bình thường, ngoài mọi ngưỡng đã ghi (30–60) (TC2).",true,false,true,false
+A-2388_2024-p001-110,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p033-108,pass,pass,pass,pass,pass,pass,Mồi 15 mL/phút thấp hơn mọi ngưỡng đã ghi (30–45) (TC2).,true,false,true,false
+A-2388_2024-p033-116,pass,pass,pass,pass,pass,pass,Mồi 200 mg/L trùng ngưỡng <200 của mẩu lân cận -117 (BN lọc máu) (TC3).,true,true,false,false
+A-2388_2024-p033-117,pass,pass,pass,pass,pass,pass,Mồi 400 mg/L cao hơn mọi ngưỡng thiếu sắt tuyệt đối (100–200) (TC2).,true,false,true,false
+A-2388_2024-p033-119,pass,pass,pass,pass,unsure,unsure,"foreign: F-ckd-082 ghi gộp "">100–200 ng/mL"" (không lọc máu + lọc máu), mẩu chỉ BN không lọc máu. Mồi 199.8–199.9 là khoảng thập phân vô nghĩa (TC1), gần 200 (TC2, TC3).",false,false,false,false
+A-2388_2024-p033-129,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p033-130,pass,pass,pass,pass,unsure,unsure,"foreign: F-ckd-467 (>700 ng/mL) là ngừng sắt thường quy, khác bước ""xem xét chỉnh liều"" của mẩu; cần xác nhận. Mồi 300 µg/L thấp hơn mọi ngưỡng đã ghi (500–800) (TC2).",true,false,true,false
+A-2388_2024-p033-140,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p033-164,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p033-166,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p033-264,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p033-273,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p033-347,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p033-348,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p033-350,pass,pass,pass,pass,pass,pass,,na,na,na,na

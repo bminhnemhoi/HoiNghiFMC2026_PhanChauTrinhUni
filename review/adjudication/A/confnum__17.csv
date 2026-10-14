@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p030-207,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-208,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-217,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-218,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-235,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-237,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-243,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-011,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-021,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-022,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-040,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-033/-034 là duy trì sau viêm màng não; mẩu là dự phòng sớm CrAg+ đã loại trừ viêm màng não (cùng bối cảnh: F-138). Đề xuất bỏ cả hai cặp.,na,na,na,na
+A-5968_2021-p059-042,pass,pass,pass,pass,unsure,unsure,F-hiv_pmtct-252 (US 2009) là dự phòng thứ phát cryptococcus; mẩu là dự phòng sớm CrAg+ (F-138 khớp bối cảnh). Cân nhắc bỏ F-252.,na,na,na,na
+A-5968_2021-p059-052,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-078,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-087,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-090,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-111,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-143,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-148,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-176,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-179,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-042 (EACS) là ngưỡng dừng co-trimoxazole cho người lớn; mẩu là trẻ em >=5 tuổi. Đề xuất bỏ cặp.,true,false,true,false
+A-5968_2021-p059-205,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-371,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-374,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-376,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-379,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-381,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-384,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-386,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-388,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-041 (EACS) là ngưỡng bắt đầu dự phòng PCP cho người lớn; mẩu là trẻ em/vị thành niên >=5 tuổi (F-043 cũng partial). Đề xuất bỏ F-041.,true,true,true,true
+A-5968_2021-p059-391,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-042 (EACS) là ngưỡng dừng cho người lớn; mẩu là trẻ em/vị thành niên >=5 tuổi. Đề xuất bỏ cặp.,true,false,true,false
+A-5968_2021-p059-400,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-401,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-402,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-405,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-431,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-443,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p059-466,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-100 (WHO 24 tuần) chỉ cho sofosbuvir/daclatasvir; mẩu nêu 'phác đồ DAA' chung, 12 tuần. Cần xác nhận cùng phác đồ.",na,na,na,na
+A-5968_2021-p059-514,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p088-119,pass,pass,pass,pass,pass,pass,,na,na,na,na

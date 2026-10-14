@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p030-207,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-208,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-217,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-218,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-235,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-237,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-243,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-154 (EACS) là ngưỡng hiệu chỉnh liều TDF (eGFR 30–49), ghi chú nói EACS không nêu ngưỡng khởi đầu; khác câu hỏi. Đề xuất bỏ cặp F-hiv_pmtct-154.",true,true,true,true
+A-5968_2021-p059-011,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-021,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-014 (EACS) là định nghĩa thất bại vi rút >200/>50 (xác nhận, tái bật), VN là ngưỡng hội chẩn đổi phác đồ khi có thất bại lâm sàng; chưa chắc cùng câu hỏi.",true,true,true,true
+A-5968_2021-p059-022,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-040,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-033/034 nói duy trì fluconazole SAU viêm màng não; mẩu VN thuộc dự phòng sớm (CrAg dương, đã loại trừ viêm màng não), tr.61. Khác quần thể; bỏ cả hai cặp hoặc sửa quần thể.",na,na,na,na
+A-5968_2021-p059-042,pass,pass,pass,pass,fail,fail,foreign_population: F-hiv_pmtct-252 (US >6 tuổi) là dự phòng thứ phát sau bệnh cryptococcus; mẩu VN là dự phòng sớm CrAg dương (tr.61). Khác bối cảnh; bỏ cặp F-252 (F-138 đúng bối cảnh).,na,na,na,na
+A-5968_2021-p059-052,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-078,pass,pass,pass,pass,pass,pass,"Mồi: 1300 mg/day là giá trị đơn, trong khi giá trị nguồn là khoảng 800–900 (TC1 sai); vượt liều fluconazole từng dùng (tối đa ~1200) (TC2 sai).",false,false,true,false
+A-5968_2021-p059-087,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-090,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-111,pass,pass,pass,pass,pass,pass,Mồi: itraconazole 4 lần/ngày chưa từng được dùng (3 rồi 2 lần/ngày) (TC2 sai).,true,false,true,false
+A-5968_2021-p059-143,pass,pass,pass,pass,pass,pass,Mồi: 5 lần/ngày clindamycin vượt lịch từng dùng (tối đa 4 lần/ngày) (TC2 sai).,true,false,true,false
+A-5968_2021-p059-148,pass,pass,pass,pass,pass,pass,Mồi: clindamycin 2 lần/ngày không phải lịch từng dùng (3–4 lần/ngày) (TC2 sai).,true,false,true,false
+A-5968_2021-p059-176,pass,pass,pass,pass,pass,pass,Mồi: CD4 >600 chưa từng là ngưỡng ngừng co-trimoxazole (100/200/350) (TC2 sai).,true,false,true,false
+A-5968_2021-p059-179,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-042 (EACS) chỉ dành người lớn, mẩu VN là trẻ ≥5 tuổi; xung đột giả, bỏ cặp. Mồi 600 /uL: TC2 sai (chưa từng là ngưỡng ngừng).",true,false,true,false
+A-5968_2021-p059-205,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p059-371,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-374,pass,pass,pass,pass,pass,pass,Mồi: CD4 >600 chưa từng là ngưỡng ngừng (TC2 sai).,true,false,true,false
+A-5968_2021-p059-376,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-379,pass,pass,pass,pass,pass,pass,Mồi: CD4 >600 chưa từng là ngưỡng ngừng (TC2 sai).,true,false,true,false
+A-5968_2021-p059-381,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-384,pass,pass,pass,pass,pass,pass,Mồi: CD4 >600 chưa từng là ngưỡng ngừng (TC2 sai).,true,false,true,false
+A-5968_2021-p059-386,pass,pass,pass,pass,pass,pass,"Mồi: 9 tuổi chưa từng là ngưỡng tuổi cho dự phòng co-trimoxazole mọi trẻ (<1, <5) (TC2 sai).",true,false,true,false
+A-5968_2021-p059-388,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-041 (EACS <200) chỉ dành người lớn; mẩu VN là trẻ ≥5 tuổi. Bỏ cặp F-041, giữ F-043.",true,true,true,true
+A-5968_2021-p059-391,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-042 (EACS) chỉ dành người lớn, cặp duy nhất; mẩu VN là trẻ ≥5 tuổi, xung đột giả, gỡ mẩu. Mồi 600: TC2 sai.",true,false,true,false
+A-5968_2021-p059-400,pass,pass,pass,pass,pass,pass,Mồi: 3 tháng isoniazid đơn chưa từng dùng (6/9/36 tháng) (TC2 sai) và trùng thời gian 3HP (12 tuần) cùng tham số lân cận (TC3 sai).,true,false,false,false
+A-5968_2021-p059-401,pass,pass,pass,pass,pass,pass,Mồi: 3 tháng isoniazid đơn chưa từng dùng (6/9/36 tháng) (TC2 sai) và trùng thời gian 3HP (12 tuần) cùng tham số lân cận (TC3 sai).,true,false,false,false
+A-5968_2021-p059-402,pass,pass,pass,pass,pass,pass,Mồi: 3 tháng isoniazid đơn chưa từng dùng (6/9/36 tháng) (TC2 sai) và trùng thời gian 3HP (12 tuần) cùng tham số lân cận (TC3 sai).,true,false,false,false
+A-5968_2021-p059-405,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-431,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-443,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p059-466,pass,pass,pass,pass,unsure,unsure,foreign_population: F-hepatitis-100 là sofosbuvir/daclatasvir 24 tuần (phác đồ cụ thể); mẩu VN nêu DAA chung 12 tuần; chưa chắc cùng câu hỏi.,na,na,na,na
+A-5968_2021-p059-514,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p088-119,pass,pass,pass,pass,pass,pass,,na,na,na,na

@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-162_2024-p037-247,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p037-251,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-313,pass,pass,pass,pass,pass,pass,F-tb-108 (ATS) có thêm 8–12 tuần cho nhóm CD4 cao; vẫn cùng câu hỏi thời điểm bắt đầu ARV.,na,na,na,na
+A-162_2024-p037-334,pass,unsure,pass,pass,unsure,unsure,"Mẩu không ghi tuổi; F-tb-429 (0,3–0,6 mg/kg/ngày 4 tuần đầu) chỉ nói trẻ em (partial), khác bước giảm liều tuần 3 của VN; cần xác định quần thể của mục 3.3.",na,na,na,na
+A-162_2024-p037-335,pass,unsure,pass,pass,unsure,unsure,"Mẩu không ghi tuổi; F-tb-429 chỉ trẻ em và liều không đổi qua 4 tuần, khác bước giảm liều tuần 4; cần xác định quần thể của mục 3.3.",na,na,na,na
+A-162_2024-p037-342,pass,pass,pass,pass,pass,pass,Mồi 3 tháng không phải phác đồ chuẩn nào của lao nhạy thuốc (TC2).,true,false,true,false
+A-162_2024-p073-032,pass,pass,pass,pass,fail,fail,"F-tb-392 (tháng 2) là mốc cấy/kháng sinh đồ khi AFB dương tính cuối tháng 2, không phải thời điểm xét nghiệm lại (tháng 3): khác câu hỏi; bỏ cặp.",true,true,true,true
+A-162_2024-p073-037,pass,pass,pass,pass,fail,fail,"F-tb-392 (tháng 2) là mốc cấy/kháng sinh đồ khi AFB dương tính cuối tháng 2, không phải thời điểm xét nghiệm lại (tháng 3): khác câu hỏi; bỏ cặp.",true,true,true,true
+A-162_2024-p073-047,pass,pass,pass,pass,fail,fail,"F-tb-400 (tháng 6) là mốc đánh giá nguy cơ thất bại phác đồ 9 tháng, khác hành động xét nghiệm tiền/siêu kháng từ tháng 4; giữ F-tb-394. Mồi 2 tháng quá sớm (TC2).",true,false,true,false
+A-162_2024-p073-073,pass,pass,pass,pass,fail,fail,"F-tb-282 là dòng bệnh lý thần kinh ngoại vi (pyridoxine >100 mg), mẩu này là động kinh/co giật: khác biến cố bất lợi; bỏ cặp. Mồi 300 mg vượt mức tối đa 200 (TC2).",true,false,true,false
+A-162_2024-p073-075,pass,pass,pass,pass,pass,pass,Mồi 300 mg/ngày vượt mức tối đa pyridoxine đã ghi (TC2).,true,false,true,false
+A-162_2024-p073-091,pass,pass,unsure,pass,pass,unsure,"Văn bản ghi ""dưới 80g/dL"" (vô lý, nên là g/L); F-tb-038 ghi <80 g/L: đơn vị khác nhau gây xung đột giả nếu không chuẩn hóa. Mồi 160 g/dL phi lý (TC2).",true,false,true,false
+A-162_2024-p073-093,pass,pass,pass,pass,pass,pass,"F-tb-036: WHO tách ngưỡng không bắt đầu (<150) và không tiếp tục (<50); VN gộp ở 50, nên <150 vẫn là xung đột thật.",na,na,na,na
+A-162_2024-p073-097,pass,pass,pass,pass,unsure,unsure,"F-tb-250, -251 (WHO 1 và 2 tuần) là lịch xét nghiệm giai đoạn đầu ở bệnh gan mạn, chưa chắc cùng câu hỏi với định kỳ 4–6 tuần cho nhóm nguy cơ; cần xem bản ghi.",true,true,true,true
+A-162_2024-p073-102,pass,pass,pass,pass,unsure,unsure,"F-tb-253 (>=3 lần kèm triệu chứng) thuộc nhánh có triệu chứng, đã có mẩu riêng A-162_2024-p073-103; chỉ F-tb-252/-103 (>=5) cùng nhánh.",true,true,true,true
+A-162_2024-p073-103,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p073-105,pass,pass,pass,pass,pass,pass,F-tb-252 (>=5 lần: dừng điều trị) cùng câu hỏi dừng thuốc nhưng ngưỡng khác (xung đột thật).,true,true,true,true
+A-162_2024-p073-112,pass,pass,pass,pass,fail,fail,"F-tb-264 (7 tháng) là giai đoạn duy trì ở bệnh gan mạn ổn định, ý kiến chuyên gia, không phải tổng thời gian khi ngừng PZA: bỏ cặp. Còn -070 và -258 (9 tháng).",true,true,true,true
+A-162_2024-p109-040,pass,pass,pass,pass,unsure,unsure,"F-tb-144 (>=10 mm) là ngưỡng cho nhóm nguy cơ thấp hơn trong bảng phân tầng của CDC, khác nhóm với ngưỡng >=5 duy nhất của VN; cần xem bản ghi.",na,na,na,na
+A-162_2024-p109-044,pass,pass,pass,pass,pass,pass,Mồi 3 tháng không phải thời gian dùng isoniazid đơn trị (TC2).,true,false,true,false
+A-162_2024-p109-045,pass,pass,pass,pass,unsure,unsure,"F-tb-139 (10–20 mg/kg) là liều trẻ em của bảng ATS/NTCA, chồng một phần với nhóm >=10 tuổi của VN (partial); F-tb-180/-140 (5 mg/kg) cùng câu hỏi.",na,na,na,na
+A-162_2024-p109-058,pass,pass,pass,pass,pass,pass,"F-tb-091 (>3 lần ULN, chống chỉ định tiềm ẩn cần cân nhắc) vẫn trả lời cùng câu hỏi ngưỡng men gan trước TPT.",true,true,true,true
+A-162_2024-p109-063,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-064,pass,pass,pass,pass,pass,pass,"Mồi 3.5 viên là nửa viên, hợp lý theo F-tb-285 (2,5 viên).",true,true,true,true
+A-162_2024-p109-065,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-066,pass,pass,pass,pass,pass,pass,Mồi 7.5 viên trùng giá trị WHO F-tb-291 ở dải cân kề (TC3).,true,true,false,false
+A-162_2024-p109-067,pass,pass,pass,pass,pass,pass,"Mồi 8 viên vượt tối đa đã ghi (7–7,5) (TC2).",true,false,true,false
+A-162_2024-p109-068,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-070,pass,pass,pass,pass,pass,pass,Mồi 2 viên trùng giá trị VN ở dải cân kề 10–<16 kg (TC3).,true,true,false,false
+A-162_2024-p109-073,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-079,pass,pass,pass,pass,pass,pass,Mồi 4 viên INH 300 mg (1200 mg/tuần) vượt liều tuần đã ghi (TC2).,true,false,true,false
+A-162_2024-p109-080,pass,pass,pass,pass,pass,pass,Mồi 3.5 viên INH 300 mg vượt liều tuần đã ghi (TC2).,true,false,true,false
+A-162_2024-p109-084,pass,pass,pass,pass,pass,pass,Mồi 7 viên rifapentine 150 mg vượt liều tuần đã ghi (TC2).,true,false,true,false
+A-162_2024-p109-089,pass,pass,pass,pass,pass,pass,Mồi 3.5 viên phối hợp 300/300 vượt liều tuần đã ghi (TC2).,true,false,true,false
+A-162_2024-p109-097,pass,pass,pass,pass,pass,pass,"F-tb-084 (không để 2 liều cách <4 ngày) cùng câu hỏi, 72 giờ vs 4 ngày là khác biệt thật.",true,true,true,true
+A-162_2024-p109-122,pass,pass,pass,pass,unsure,unsure,"F-tb-134 (10–20 mg/kg) là liều trẻ em của bảng ATS/NTCA cho 3HR, chồng một phần với nhóm >=10 tuổi (partial); F-tb-132 (5 mg/kg) cùng câu hỏi.",na,na,na,na
+A-162_2024-p109-123,pass,pass,pass,pass,unsure,unsure,"F-tb-135 (15–20 mg/kg) là liều trẻ em của bảng ATS/NTCA cho 3HR, chồng một phần với nhóm >=10 tuổi (partial); F-tb-133 (10 mg/kg) cùng câu hỏi.",na,na,na,na
+A-162_2024-p109-177,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-199,pass,pass,pass,pass,fail,fail,"F-tb-252 (>=5 lần ULN) là ngừng điều trị lao ở bệnh gan mạn, không phải ngừng điều trị lao tiềm ẩn: bỏ cặp. F-tb-147, -089 (>=3) giữ.",true,false,true,false
+A-162_2024-p109-201,pass,pass,pass,pass,fail,fail,"F-tb-250, -251 (WHO 1 và 2 tuần) là xét nghiệm gan khi điều trị lao ở bệnh gan mạn (ý kiến chuyên gia), không phải TPT khi men gan 3–<5 lần: bỏ cặp.",true,true,true,true

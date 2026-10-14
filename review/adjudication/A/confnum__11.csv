@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3312_2024-p001-020,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-022 (UK 75 mg) là aspirin trong phác đồ clopidogrel, mẩu là phác đồ ticagrelor. Đề xuất bỏ cặp -022. Mồi 106 là giá trị đơn, lẻ (tc1, tc2 sai).",false,false,true,false
+A-3312_2024-p001-076,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-cardio_stroke-039 (SpO2 <95 ≡ ≤94, đại lượng nguyên, quy tắc 4b) - xung đột giả.",true,true,true,true
+A-3312_2024-p001-078,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-089,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-098,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-108,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p031-019,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p061-023,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p061-025,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p061-047,pass,pass,pass,pass,pass,pass,"Mồi 15 tháng là giá trị đơn, nguồn là khoảng 6–12 (tc1 sai).",false,true,true,false
+A-3312_2024-p061-048,pass,pass,pass,pass,pass,pass,"Cùng span với A-3312_2024-p061-047 (tách theo ""hoặc""). Mồi là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3312_2024-p091-009,pass,pass,pass,pass,pass,pass,F-cardio_stroke-010 (NIHSS ≥6) cùng slot NIHSS tối thiểu nhưng là tiêu chí chung; chấp nhận.,true,true,true,true
+A-3312_2024-p091-011,pass,pass,pass,pass,pass,pass,F-cardio_stroke-010 tiêu chí chung (NIHSS ≥6); chấp nhận.,na,na,na,na
+A-3312_2024-p091-013,pass,pass,pass,pass,pass,pass,Mồi 34 vượt khoảng NIHSS ngưỡng chọn bệnh (tc2 sai).,true,false,true,false
+A-3312_2024-p091-015,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 (WHO <=24 h) là mốc tối đa chung của khung, bản ghi nói không nêu tiêu chí chọn bệnh theo khung giờ; không so được với tầng DEFUSE III 6–16 h. Bỏ -120.",na,na,na,na
+A-3312_2024-p091-027,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p091-103,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-cardio_stroke-117 là liều chuẩn 0,9 mg/kg cho nhồi máu não chung, mẩu hỏi nhóm nguy cơ chảy máu cao; chưa chắc cùng quần thể. Mồi 0,3 mg/kg không từng dùng (tc2 sai).",true,false,true,false
+A-3312_2024-p091-166,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 (<=24 h) là mốc tối đa chung, khác tầng lõi nhỏ <=6 h; xung đột giả. Bỏ cặp -120 (giữ -009).",na,na,na,na
+A-3312_2024-p091-171,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 (<=24 h) mốc tối đa chung, không phải cửa sổ tắc M2/M3. Bỏ cặp (mẩu hết xung đột).",na,na,na,na
+A-3312_2024-p091-172,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 mốc tối đa chung, không so được với nhánh ICA/M1 có mRS>1, ASPECTS<6. Bỏ cặp.",na,na,na,na
+A-3312_2024-p091-173,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 mốc tối đa chung, không so được với tắc ACA/VA/BA/PCA. Bỏ cặp.",na,na,na,na
+A-3312_2024-p091-176,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p091-186,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 (<=24 h) mốc tối đa chung, không phải cửa sổ lõi lớn; -009 (<=6 h) trùng giá trị. Bỏ -120.",na,na,na,na
+A-3312_2024-p091-187,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-011 (6–24 h) áp cho nhóm lõi nhỏ chọn theo hình ảnh, mẩu là lõi lớn; -120 mốc chung. Bỏ cả hai cặp.",na,na,na,na
+A-3312_2024-p091-189,pass,pass,pass,pass,pass,pass,Mồi 2 quá thấp cho ngưỡng NIHSS chọn bệnh lấy huyết khối thân nền (tc2 sai).,true,false,true,false
+A-3312_2024-p091-191,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-120 (<=24 h) mốc chung, không phải cửa sổ tắc thân nền; giữ -064, -015.",na,na,na,na
+A-3312_2024-p091-195,pass,pass,pass,pass,pass,pass,"F-cardio_stroke-047/-048: khuyến cáo không hạ <140 (ngược chiều Bộ Y tế), vẫn cùng câu hỏi. Mồi 100 quá thấp (tc2 sai).",true,false,true,false
+A-3312_2024-p091-237,pass,pass,pass,pass,fail,fail,"foreign_population: F-cardio_stroke-012 (ASPECTS ≥3, không giới hạn lõi) tương ứng ngưỡng 3 của nhánh ASPECTS 3–5, không phải ngưỡng ≥6 của nhánh CT tưới máu. Bỏ cặp.",true,true,true,true
+A-3312_2024-p121-013,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p121-041,pass,pass,pass,pass,pass,pass,"F-cardio_stroke-084 liều aspirin thấp chung cho dự phòng thứ phát, cùng slot (liều aspirin). Mồi 550–600 vượt liều 325 và là khoảng, nguồn là giá trị đơn.",false,false,true,false
+A-3312_2024-p121-047,pass,pass,pass,pass,pass,pass,"F-cardio_stroke-054/-023 (21 ngày): DAPT cho đột quỵ nhẹ/TIA nói chung, cùng slot thời gian DAPT; chấp nhận. Mồi 160 ngày vượt khoảng thường dùng.",true,false,true,false
+A-3312_2024-p121-064,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p121-065,pass,pass,pass,pass,pass,pass,Mồi 30 mg/dL thấp hơn mọi đích LDL từng dùng (tc2 sai).,true,false,true,false
+A-3312_2024-p121-074,pass,pass,pass,pass,pass,pass,"Mồi 16–25 ngày là khoảng, nguồn là ngưỡng "">14"" (tc1 sai).",false,true,true,false
+A-3377_2023-013,pass,pass,pass,pass,pass,pass,Mồi 2 g/dL dưới mọi ngưỡng thiếu máu nặng (tc2 sai).,true,false,true,false
+A-3377_2023-015,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-088 ghi g/L (80 g/L = 8 g/dL), khác đơn vị nhưng cùng ngưỡng hợp lệ.",true,true,true,true
+A-3377_2023-028,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-malaria_whitmore-080 (>2%, trẻ em, bối cảnh không lưu hành) và -076 (>2%, lan truyền thấp, bản 2010) khác bối cảnh; cần quyết định có giữ không.",true,true,true,true
+A-3377_2023-048,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-032 (<4 tuổi) thuộc bản 2010 đã bị thay nhưng cùng câu hỏi.,true,true,true,true
+A-3377_2023-051,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-030 nêu cả phụ nữ cho trẻ <1 tháng bú: cùng câu hỏi.,true,true,true,true
+A-3377_2023-053,pass,pass,pass,pass,pass,pass,,na,na,na,na

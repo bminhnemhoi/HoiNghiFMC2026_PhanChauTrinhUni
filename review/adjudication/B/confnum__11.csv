@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3312_2024-p001-020,pass,pass,pass,pass,fail,fail,"F-cardio_stroke-022 thuộc phác đồ aspirin+clopidogrel, không phải aspirin+ticagrelor: xung đột giả; giữ F-cardio_stroke-063. Mồi 106 là giá trị đơn, nguồn là khoảng.",false,true,true,false
+A-3312_2024-p001-076,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-cardio_stroke-039 (SpO2 ≤94 ≡ <95, quy tắc 4b).",true,true,true,true
+A-3312_2024-p001-078,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-089,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-098,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p001-108,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p031-019,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p061-023,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p061-025,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p061-047,pass,pass,pass,pass,pass,pass,Mồi 15 tháng là giá trị đơn (nguồn khoảng 6–12) và vượt thời gian kháng đông thường dùng.,false,false,true,false
+A-3312_2024-p061-048,pass,pass,pass,pass,pass,pass,Mồi 15 tháng là giá trị đơn (nguồn khoảng) và vượt thời gian kháng đông thường dùng.,false,false,true,false
+A-3312_2024-p091-009,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-010 (NIHSS ≥6) là ngưỡng LHK chung ở bệnh nhân tắc mạch lớn, không phải tiêu chí DAWN ≥80 tuổi, lõi <21 ml; cần xem có cùng câu hỏi.",true,true,true,true
+A-3312_2024-p091-011,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-010 (NIHSS ≥6) là ngưỡng chung, không gắn tiêu chí DAWN <80 tuổi/lõi <31 ml; cần xem có cùng câu hỏi.",na,na,na,na
+A-3312_2024-p091-013,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-010 (NIHSS ≥6) là ngưỡng chung, không gắn DAWN <80 tuổi/lõi <51 ml. Mồi 34 vượt khoảng ngưỡng NIHSS đã dùng (6–20).",true,false,true,false
+A-3312_2024-p091-015,pass,pass,pass,pass,fail,fail,"F-cardio_stroke-120 (WHO ≤24 h) là tài liệu khung, không nêu tiêu chí chọn theo khung giờ: xung đột giả; giữ F-cardio_stroke-011.",na,na,na,na
+A-3312_2024-p091-027,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p091-103,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-117 (0,9 mg/kg) là liều chuẩn chung <4,5 h, mẩu là nhóm nguy cơ chảy máu chuyển dạng cao; chưa chắc cùng câu hỏi. Mồi 0,3 mg/kg thấp hơn liều alteplase từng dùng.",true,false,true,false
+A-3312_2024-p091-166,pass,pass,pass,pass,fail,fail,"F-cardio_stroke-120 (WHO ≤24 h) là tài liệu khung, không nêu tiêu chí theo khung giờ: xung đột giả; F-cardio_stroke-009 (≤6 h) trùng giá trị.",na,na,na,na
+A-3312_2024-p091-171,pass,pass,pass,pass,fail,fail,"Nguồn nước ngoài duy nhất F-cardio_stroke-120 (WHO ≤24 h) là tài liệu khung, không cùng nhóm tắc M2/M3: xung đột giả. Đề xuất bỏ cặp/gỡ mẩu.",na,na,na,na
+A-3312_2024-p091-172,pass,pass,pass,pass,fail,fail,"Nguồn nước ngoài duy nhất F-cardio_stroke-120 (WHO ≤24 h) là tài liệu khung, không cùng nhóm ICA/M1 mRS>1: xung đột giả. Đề xuất bỏ cặp/gỡ mẩu.",na,na,na,na
+A-3312_2024-p091-173,pass,pass,pass,pass,fail,fail,"Nguồn nước ngoài duy nhất F-cardio_stroke-120 (WHO ≤24 h) là tài liệu khung, không cùng nhóm tắc ACA/VA/BA/PCA: xung đột giả. Đề xuất bỏ cặp/gỡ mẩu.",na,na,na,na
+A-3312_2024-p091-176,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p091-186,pass,pass,pass,pass,fail,fail,"F-cardio_stroke-120 (WHO ≤24 h) là tài liệu khung, không phải cửa sổ cho lõi lớn; F-cardio_stroke-009 (≤6 h) trùng giá trị. Đề xuất bỏ cặp 120.",na,na,na,na
+A-3312_2024-p091-187,pass,pass,pass,pass,fail,fail,"F-cardio_stroke-120 là tài liệu khung (xung đột giả); F-cardio_stroke-011 (6–24 h, ICA/M1 chọn theo tưới máu) không rõ là nhóm lõi lớn. Đề xuất bỏ cặp.",na,na,na,na
+A-3312_2024-p091-189,pass,pass,pass,pass,pass,pass,Mồi 2 thấp hơn nhiều ngưỡng NIHSS lấy huyết khối từng dùng (≥6–10).,true,false,true,false
+A-3312_2024-p091-191,pass,pass,pass,pass,fail,fail,F-cardio_stroke-120 (WHO ≤24 h) là tài liệu khung: xung đột giả; F-cardio_stroke-064 (≤24 h) và -015 (≤12 h) thuộc cùng câu hỏi.,na,na,na,na
+A-3312_2024-p091-195,pass,pass,pass,pass,pass,pass,"Mồi 100 mmHg là mức hạ huyết áp, thấp hơn mọi đích HATT sau tái tưới máu đã dùng.",true,false,true,false
+A-3312_2024-p091-237,pass,pass,pass,pass,fail,fail,Ngưỡng ≥6 chỉ là nhánh CTP; ngưỡng ASPECTS tối thiểu chung của VN là 3 (3–5) trùng F-cardio_stroke-012 (≥3): xung đột giả. Đề xuất gộp/gỡ. Mồi 9 hiếm dùng làm ngưỡng.,true,false,true,false
+A-3312_2024-p121-013,pass,pass,pass,pass,pass,pass,"Mồi 7 vượt ngưỡng NIHSS đột quỵ nhẹ đã dùng (≤3, ≤5).",true,false,true,false
+A-3312_2024-p121-041,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-084 (WHO 75–100 mg) là dự phòng sau nhồi máu não nói chung, mẩu là hẹp nội sọ 50–99%; chưa chắc cùng câu hỏi. Mồi là khoảng 550–600 vượt liều aspirin tối đa.",false,false,true,false
+A-3312_2024-p121-047,pass,pass,pass,pass,fail,fail,"F-cardio_stroke-054/-023 (21 ngày) là DAPT cho đột quỵ nhẹ/TIA, không phải hẹp nặng nội sọ 70–99%: khác quần thể. Mồi 160 ngày quá dài.",true,false,true,false
+A-3312_2024-p121-064,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3312_2024-p121-065,pass,pass,pass,pass,pass,pass,Mồi 30 mg/dL thấp hơn mọi đích LDL đã dùng.,true,false,true,false
+A-3312_2024-p121-074,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-034 (5–14 ngày) có thể là khuyến cáo chung sau đột quỵ rung nhĩ, chưa rõ nhóm nguy cơ chảy máu chuyển dạng cao. Mồi 16–25 là khoảng, nguồn là '>14'.",false,true,true,false
+A-3377_2023-013,pass,pass,pass,pass,pass,pass,Mồi 2 g/dL thấp hơn mọi ngưỡng thiếu máu nặng đã dùng (5–8).,true,false,true,false
+A-3377_2023-015,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-028,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-048,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-051,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-053,pass,pass,pass,pass,pass,pass,,na,na,na,na

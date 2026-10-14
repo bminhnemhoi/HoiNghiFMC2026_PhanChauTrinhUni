@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5481_2020-p001-073,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-060/058/261/349 (<130/80) là mục tiêu HA người lớn ĐTĐ chung, VN là người cao tuổi nhiều bệnh; F-040 là nhóm 'very complex' khác bậc. Cân nhắc bỏ cặp.",true,true,true,true
+A-5481_2020-p001-074,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-257, F-164 (<7%) là mục tiêu người lớn chung; VN là cao tuổi sức khỏe kém (<8,5%). F-022 (<8%) partial. Khác bậc quần thể; cân nhắc bỏ cặp.",true,true,true,true
+A-5481_2020-p001-077,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-060/058/261/349 (<130/80) là người lớn ĐTĐ chung, VN là cao tuổi sức khỏe kém (<150/90). Khác bậc quần thể; cân nhắc bỏ cặp.",true,true,true,true
+A-5481_2020-p001-100,pass,pass,pass,pass,fail,fail,"foreign_population: F-ckd-246 (UKKA) ghi 'people without DM', VN là BN ĐTĐ típ 2 -> bỏ cặp F-ckd-246. Mồi 70: khoảng vs điểm (TC1), 70 ngoài ngưỡng eGFR dùng cho SGLT2i (TC2).",false,false,true,false
+A-5481_2020-p001-101,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5481_2020-p001-110,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p027-082,pass,pass,pass,pass,pass,pass,"Mồi 15%: VN là khoảng 20-25%, mồi là điểm đơn (TC1 sai).",false,true,true,false
+A-5481_2020-p027-104,pass,pass,pass,pass,pass,pass,Mồi 150/100 không từng là ngưỡng chẩn đoán THA (TC2 sai); chỉ là ngưỡng điều trị thai kỳ ở NICE CG107.,true,false,true,false
+A-5481_2020-p027-212,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-051 (WHO HEARTS-D, mỗi 3 ngày) là phác đồ ngoại trú tuyến cơ sở; VN là nội trú nặng không nguy kịch. Khác bối cảnh; cân nhắc bỏ cặp.",na,na,na,na
+A-5481_2020-p027-214,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-051 (WHO HEARTS-D, mỗi 3 ngày) là phác đồ ngoại trú; VN là nội trú, insulin nền mới thêm. Khác bối cảnh; cân nhắc bỏ cặp.",na,na,na,na
+A-5481_2020-p027-282,pass,pass,pass,pass,pass,pass,Mồi 320 mg/dL chưa từng là ngưỡng đường huyết DKA (200/250; HHS 600) (TC2 sai).,true,false,true,false
+A-5481_2020-p027-283,pass,pass,pass,pass,pass,pass,Mồi 320 mg/dL chưa từng là ngưỡng đường huyết DKA (TC2 sai).,true,false,true,false
+A-5481_2020-p027-284,pass,pass,pass,pass,pass,pass,Mồi 320 mg/dL chưa từng là ngưỡng đường huyết DKA (TC2 sai).,true,false,true,false
+A-5481_2020-p027-286,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-diabetes_obesity-288 (13,9 vs 14,0 mmol/L, 250 mg/dL, quy 4c) -> fail. F-358 (11,1) là xung đột thật. Mồi 14,1 gần trùng 14,0/13,9 (TC3 sai).",true,true,false,false
+A-5481_2020-p027-287,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-diabetes_obesity-288 (13,9 vs 14,0 mmol/L; quy tắc 4c) -> fail. F-358 (11,1) là xung đột thật. Mồi 14,1 gần trùng 14,0/13,9 (TC3 sai).",true,true,false,false
+A-5481_2020-p027-288,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-diabetes_obesity-288 (13,9 vs 14,0 mmol/L; quy tắc 4c) -> fail. F-358 (11,1) là xung đột thật. Mồi 14,1 gần trùng 14,0/13,9 (TC3 sai).",true,true,false,false
+A-5481_2020-p027-291,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-359 (ADA pH <7,3) là ngưỡng chẩn đoán DKA chung, VN là mức vừa 7,0-7,24 -> không cùng câu hỏi. Mồi 6,94: điểm vs khoảng (TC1), chưa từng là ngưỡng (TC2).",false,false,true,false
+A-5481_2020-p027-297,pass,pass,pass,pass,pass,pass,Mồi 21 mEq/L: ngưỡng bicarbonate HHS từng dùng là 15/18/20 (TC2 sai).,true,false,true,false
+A-5481_2020-p027-301,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p027-302,pass,pass,pass,pass,pass,pass,"Mồi 25 mEq/L: ngưỡng bicarbonate HHS từng dùng là 15/18/20; 25 gần giá trị bình thường (TC2 sai). Lưu ý bảng 7 ghi >18, mục 3.2 ghi >20.",true,false,true,false
+A-5481_2020-p027-367,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p027-393,pass,pass,pass,unsure,pass,unsure,"conditions: giá trị eGFR >=30 đi cùng 'và albumin niệu >30 mg/g' trong cùng câu, mẩu không ghi điều kiện này. Mồi 40: không phải ngưỡng eGFR từng dùng (TC2 sai).",true,false,true,false
+A-5481_2020-p027-412,pass,pass,pass,pass,fail,fail,"foreign_population: F-074 là muối <5 g/ngày (natri <2 g) cho mọi người lớn, VN là natri <2300 mg cho bệnh thận ĐTĐ -> muối vs natri, khác khe/đơn vị. Sửa: dùng natri 2 g/ngày hoặc bỏ cặp.",na,na,na,na
+A-5642_2015-p001-013,pass,pass,pass,pass,unsure,unsure,foreign_population: F-109 'ít nhất 10 ngày' (nền) vs VN trần 21 -> không cùng khe; chỉ '14-21' so sánh được. Mồi 32 ngày vượt mọi liệu trình (TC2).,true,false,true,false
+A-5642_2015-p001-014,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-109 'ít nhất 10 ngày' là liệu trình nền, VN là trần 21 ngày cho suy giảm miễn dịch -> không cùng khe; chỉ '14-21' so sánh được. Mồi 32 ngày vượt mọi liệu trình (TC2).",true,false,true,false
+A-5642_2015-p001-046,pass,pass,pass,pass,pass,pass,Mồi 10-12 giờ: khoảng vs điểm (TC1); cefotaxim chưa từng dùng khoảng cách 10-12 giờ (TC2).,false,false,true,false
+A-5642_2015-p001-075,pass,pass,pass,unsure,pass,unsure,"conditions: '10-14 ngày' đi kèm 'và đã hết sốt 3 ngày', mẩu không ghi điều kiện hết sốt. Mồi 17 ngày: điểm vs khoảng (TC1), chưa từng dùng (TC2).",false,false,true,false
+A-5642_2015-p001-108,pass,pass,pass,pass,pass,pass,Mồi 4 ngày: acyclovir TM cho thủy đậu suy giảm miễn dịch chưa từng ngắn như vậy (TC2 sai).,true,false,true,false
+A-5642_2015-p001-112,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-116 (WHO) nói thủy đậu ở người suy giảm miễn dịch; mẩu này là thủy đậu biến chứng viêm não, partial. Mồi 4 ngày chưa từng dùng (TC2).",true,false,true,false
+A-5642_2015-p001-126,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5642_2015-p001-141,pass,pass,pass,pass,pass,pass,"Mồi 8500 IU: điểm vs khoảng 3000-6000 (TC1), vượt liều HTIG đã ghi (TC2); như P-controls-08.",false,false,true,false
+A-5642_2015-p001-150,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-055 'tăng dần từng 5 mg' là bước chỉnh liều, VN là liều mỗi lần 10-20 mg -> chưa chắc cùng khe. Mồi 25 mg: điểm vs khoảng (TC1 sai).",false,true,true,false
+A-5642_2015-p030-017,pass,pass,pass,pass,pass,pass,Mồi 5 mg/kg thấp hơn mọi liều nạp đã ghi (40-75 mg/kg) (TC2 sai).,true,false,true,false
+A-5642_2015-p030-053,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-malaria_whitmore-081 (Glasgow <11 ≡ ≤10, thang nguyên, quy tắc 4b) -> fail; xung đột giả.",true,true,true,true
+A-5642_2015-p030-058,pass,pass,pass,pass,pass,pass,"Mồi 30 mmHg thấp hơn mọi ngưỡng HA tâm thu sốc trẻ em đã ghi (50, 70) (TC2 sai).",true,false,true,false
+A-5642_2015-p030-059,pass,pass,pass,pass,pass,pass,"Mồi 0,6 ml/kg/giờ: chưa từng là ngưỡng thiểu niệu (0,3-0,5) (TC2 sai).",true,false,true,false
+A-5642_2015-p030-060,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-093 (<0,4) là thiểu niệu NGƯỜI LỚN, mẩu này là trẻ em -> bỏ cặp F-093. Mồi 0,6 chưa từng là ngưỡng (TC2).",true,false,true,false
+A-5642_2015-p030-083,pass,pass,pass,pass,pass,pass,"Mồi 10 mg/kg/ngày thấp hơn liều clindamycin sốt rét đã ghi (15, 20) (TC2 sai).",true,false,true,false
+A-5642_2015-p030-090,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-032 (<4 tuổi, WHO 2010) và F-031 (<6 tháng, 2015) bị chính ghi chú báo là đã bị thay bởi F-030 (<1 tháng, 2026); cân nhắc bỏ cặp F-032, F-031. Mồi 2 tuổi chưa dùng (TC2).",true,false,true,false
+A-5642_2015-p030-116,pass,pass,pass,pass,pass,pass,,true,true,true,true

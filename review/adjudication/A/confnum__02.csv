@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1154_2024-222,pass,pass,pass,pass,pass,pass,Mồi 8 g vượt khoảng liều tấn công đã ghi (4–6 g).,true,false,true,false
+A-1154_2024-223,pass,pass,pass,pass,pass,pass,Mồi 35 min vượt thời gian tiêm/truyền liều tấn công đã ghi (5–20 phút).,true,false,true,false
+A-1154_2024-224,pass,pass,pass,pass,pass,pass,Mồi 3 g/h vượt tốc độ duy trì đã ghi (1–2 g/h).,true,false,true,false
+A-1154_2024-267,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-280,pass,pass,pass,pass,unsure,unsure,F-hypertension-284 (1–2 tuần sau ra viện) và -233 (3 tháng) có thể là mốc khám lại khác mục đích so với đánh giá lại HA 6–8 tuần ở THA mạn; cần xem bản ghi gốc.,true,true,true,true
+A-1154_2024-287,pass,pass,pass,pass,unsure,unsure,"F-hypertension-194 (ALT/AST >40, Table 1) là tiêu chí cơ quan của tiền sản giật, chưa chắc là ngưỡng chẩn đoán HELLP; population_match=partial.",true,true,true,true
+A-1154_2024-289,pass,pass,pass,pass,unsure,unsure,"F-hypertension-152 (WHO <100.000) và -191 (ISSHP <150.000, tiêu chí cơ quan của tiền sản giật) chưa chắc cùng bối cảnh chẩn đoán HELLP; cần xem bản ghi.",true,false,true,false
+A-1154_2024-292,pass,pass,pass,pass,pass,pass,"Nước ngoài <34/<32 tuần cùng câu hỏi (tuổi thai dùng MgSO4 bảo vệ thần kinh). Mồi ""22 week"" là giá trị đơn, giá trị nguồn là khoảng 24–32 (TC1).",false,false,true,false
+A-1154_2024-297,pass,pass,pass,unsure,unsure,unsure,"Câu gốc còn nhánh ""hoặc <23 tuần"" không có trong giá trị, có thể gây hai đáp án; F-hypertension-265 (WHO >=37 tuần, THA nói chung) khác bối cảnh HELLP.",true,true,true,true
+A-1154_2024-311,pass,pass,pass,pass,pass,pass,"Mồi 120/70 là mức bình thường, không phải ngưỡng dùng thuốc (TC2).",true,false,true,false
+A-1154_2024-369,pass,pass,pass,pass,pass,pass,"Mồi 170 mg/ngày là giá trị đơn, giá trị nguồn là khoảng 80–165 (TC1).",false,false,true,false
+A-1154_2024-370,pass,pass,pass,pass,pass,pass,"Mồi 12 tuần trùng USPSTF ""sau 12 tuần"" (F-hypertension-162) ở mẩu kề cùng thuốc (TC3).",true,true,false,false
+A-1154_2024-372,pass,pass,pass,pass,fail,fail,"F-hypertension-160, -239, -240, -201 là hạn muộn nhất bắt đầu (<16, <=20, <=28 tuần), không phải thời điểm tốt nhất bắt đầu -> xung đột giả; giữ -161, -162. Mồi 8.5 là giá trị đơn, ngoài khoảng.",false,false,true,false
+A-1154_2024-389,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1154_2024-390,pass,pass,unsure,pass,pass,unsure,"Văn bản gốc ghi ""<600 gram/ngày"" (nhiều khả năng là mg, lỗi nguồn); nước ngoài tính mg (F-hypertension-166, -206) nên đơn vị so sánh không chắc. Mồi 1200 g/ngày phi lý.",true,false,true,false
+A-1154_2024-393,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-394,pass,pass,pass,pass,unsure,unsure,"F-hypertension-271 (ISSHP >38, mục Angiogenic imbalance) là mốc nguy cơ cao chung, chưa chắc là điểm cắt ""xác định"" 85 theo Elecsys; cần xem bản ghi. Mồi 140 vượt các điểm cắt 85/110.",true,false,true,false
+A-1154_2024-395,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-396,pass,pass,pass,pass,unsure,unsure,"F-hypertension-271 (>38) là mốc nguy cơ chung, chưa chắc là điểm cắt ""xác định"" 110 theo Elecsys. Mồi 200 vượt xa điểm cắt đã ghi (TC2).",true,false,true,false
+A-1154_2024-403,pass,pass,pass,pass,pass,pass,Mồi 140 mmHg trùng ngưỡng THA (bước kề) trong cùng bảng phân độ (TC3).,true,true,false,false
+A-1154_2024-404,pass,pass,pass,pass,pass,pass,Mồi 90 mmHg trùng mốc tâm trương của THA độ 1 (bước kề) (TC3).,true,true,false,false
+A-1154_2024-405,pass,pass,pass,pass,pass,pass,Mồi 140–160 chồng lên THA độ 1 (140–159) của cùng bảng (TC3).,true,true,false,false
+A-1154_2024-406,pass,pass,pass,pass,pass,pass,"Mồi 94 là giá trị đơn, nguồn là khoảng 85–89 (TC1).",false,true,true,false
+A-1154_2024-407,pass,pass,pass,pass,pass,pass,Mồi 160–180 trùng THA độ 2 (>=160) kề bên (TC3).,true,true,false,false
+A-1154_2024-408,pass,pass,pass,pass,pass,pass,Mồi 100–200 vượt mọi ngưỡng tâm trương và trùng độ 2 (>=100).,true,false,false,false
+A-1154_2024-410,pass,pass,pass,pass,pass,pass,Mồi 110 mmHg trùng ngưỡng tâm trương độ 3 của ESC/ESH (bước kề) (TC3).,true,true,false,false
+A-1470_2024-005,pass,pass,pass,pass,pass,pass,Mồi 150/100 không phải ngưỡng định nghĩa THA nào đã ghi (TC2).,true,false,true,false
+A-1470_2024-013,pass,pass,pass,pass,pass,pass,"Mồi 21 kg/m2 là BMI bình thường, dưới ngưỡng đã dùng (TC2), như tiền lệ P-controls-09.",true,false,true,false
+A-1470_2024-104,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1470_2024-134,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-079 (WHO >=25 g/ngày) là khuyến cáo cho người lớn nói chung, không riêng phụ nữ có thai (partial).",true,true,true,true
+A-162_2024-p001-007,pass,pass,pass,pass,pass,pass,Mồi 1 tuần ngắn hơn mọi ngưỡng ho nghi lao đã ghi (TC2).,true,false,true,false
+A-162_2024-p001-042,pass,pass,pass,pass,pass,pass,"Mồi ""1 times"": không nguồn nào khuyến cáo 1 lần nhuộm soi (TC2).",true,false,true,false
+A-162_2024-p001-043,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p001-044,pass,pass,pass,pass,pass,pass,"Mồi ""1 times"": không nguồn nào khuyến cáo 1 lần (TC2).",true,false,true,false
+A-162_2024-p001-133,pass,pass,pass,unsure,pass,unsure,"Câu gốc còn nhánh ""hoặc lâm sàng giai đoạn 3–4"" ngoài CD4 <100, giá trị đơn lẻ không đủ. F-tb-218 (WHO <200, không tách nội/ngoại trú) cùng câu hỏi.",na,na,na,na
+A-162_2024-p037-074,pass,pass,pass,pass,pass,pass,"F-tb-428 (2–4 tuần) population_match=partial, vẫn cùng câu hỏi thời gian corticosteroid.",true,true,true,true
+A-162_2024-p037-076,pass,pass,pass,pass,pass,pass,"F-tb-107, -428 partial (nguồn không riêng trẻ em) nhưng cùng câu hỏi.",true,true,true,true
+A-162_2024-p037-159,pass,pass,pass,pass,fail,fail,"F-tb-406 (4–6 tháng) là cửa sổ cấy còn dương tính để kéo dài phác đồ, không phải thời gian kéo dài thêm (VN 3 tháng): xung đột giả; bỏ cặp.",na,na,na,na
+A-162_2024-p037-209,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-019 và -018 (<=2 tuần) có thể áp cho người suy giảm miễn dịch nặng, hẹp hơn nhóm Hr-TB/HIV nói chung (partial). Mồi 14 tuần vượt ""tối đa 8 tuần"" (TC2).",true,false,true,false
+A-162_2024-p037-222,pass,pass,pass,pass,unsure,unsure,"F-tb-021 (WHO 18–20 tháng) là phác đồ dài chung, mẩu là thể nhẹ ở trẻ em (partial). Mồi là khoảng, nguồn là ""<18"" (TC1).",false,true,true,false
