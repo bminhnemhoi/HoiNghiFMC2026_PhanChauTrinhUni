@@ -42,6 +42,19 @@ def test_batches_hold_only_conflict_atoms(tmp_path):
     assert ids == ["A-1", "A-3", "A-5", "A-7", "A-9"]
 
 
+
+def test_batches_by_value_kind_wave_and_no_overwrite(tmp_path):
+    """A wave of num/bp atoms (decoys final by rule) gets its own prefix; a second run with the same prefix is refused."""
+    import pytest
+
+    atoms = [{"atom_id": f"A-{i}", "conflict_status": "conflict", "value_kind": k, "vn": [], "foreign": []}
+             for i, k in enumerate(["num", "drugs", "bp", "cat", "num"])]
+    files = adj.write_batches(atoms, tmp_path, size=10, prefix="confnum", kinds={"num", "bp"})
+    assert [f.name for f in files] == ["confnum__01.jsonl"] and len(files[0].read_text(encoding="utf-8").splitlines()) == 3
+    with pytest.raises(SystemExit):
+        adj.write_batches(atoms, tmp_path, size=10, prefix="confnum", kinds={"num", "bp"})
+    assert adj.write_batches(atoms, tmp_path, size=10, prefix="confcat", kinds={"drugs", "cat"})[0].name == "confcat__01.jsonl"
+
 def test_decoy_plausibility_disagreement_goes_to_the_referee():
     A = {"a1": _row("a1", "pass", decoy="true"), "a2": _row("a2", "pass", decoy="na")}
     B = {"a1": _row("a1", "pass", decoy="false"), "a2": _row("a2", "pass", decoy="na")}
