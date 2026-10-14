@@ -19,3 +19,23 @@ A-3377_2023-114,pass,pass,pass,pass,fail,fail,"F-262 (WHO) là thuốc uống ti
 A-3377_2023-117,pass,pass,pass,pass,unsure,unsure,F-263/264/261 là người lớn nói chung (không riêng thai); atovaquon-proguanil và quinin+doxycyclin không dùng cho thai (xem F-266) nên khó coi cùng quần thể.,true,true,true,true
 A-3377_2023-119,pass,pass,pass,pass,pass,pass,"F-262/266 thai kỳ, thuốc uống tiếp theo khi không có ACT; cùng câu hỏi. Mồi quinin+azithromycin không trùng.",true,true,true,true
 A-3377_2023-134,pass,pass,pass,pass,fail,fail,"F-259 (WHO: artemether ưu tiên khi không có artesunat) áp cho sốt rét ác tính chung, không phải thai <3 tháng; tr.12 Bộ Y tế cấm artemether ở 3 tháng đầu. Đề xuất bỏ cặp 259; F-044/045/046 giữ.",na,na,na,na
+A-3377_2023-230,pass,pass,pass,pass,pass,pass,"F-267 (US, <8 tuổi) tạo xung đột doxycyclin; F-268 (≤12 tuổi) rộng hơn; F-269 là bước tiếp sau sốt rét ác tính nhưng giá trị trùng Bộ Y tế. Mồi quinin+azithromycin không trùng.",true,true,true,true
+A-3377_2023-238,pass,pass,pass,pass,pass,pass,F-270 (tetracyclin) cùng người lớn; F-272 là bước tiếp sau sốt rét ác tính (partial) nhưng xung đột còn nhờ F-270. Mồi không trùng.,true,true,true,true
+A-3377_2023-239,pass,pass,pass,pass,pass,pass,"F-273 (≥8 tuổi, tetracyclin) cùng quần thể; F-274 >12 tuổi và F-272 hẹp/khác bước nhưng không quyết định xung đột.",true,true,true,true
+A-3377_2023-322,pass,pass,pass,pass,fail,fail,"Chỉ F-258 (WHO 2010, thai 3 tháng giữa/cuối) cho giá trị khác (artesunat+clindamycin); F-008/010/pilot-3 (3 tháng đầu) trùng Bộ Y tế. Xung đột giả: bỏ F-258, mẩu mất xung đột.",true,true,true,true
+A-3377_2023-327,pass,pass,fail,unsure,pass,fail,"Span: quinin sulfat + doxycyclin hoặc clindamycin; vn ghi 'doxycycline' thiếu quinin (thiếu thuốc nền, cf. cross_batch_flags). Doxycyclin không dùng <8 tuổi/thai mà mẩu không ghi. Sửa mã hóa quinine+doxycycline.",true,true,true,true
+A-3610_2015-p001-008,pass,pass,pass,pass,fail,fail,"F-282 (WHO) nói tụt huyết áp/sốc không đáp ứng dịch truyền, không phải nhịp chậm sau atropin; khác tình huống, xung đột (dopamin) là giả. Đề xuất bỏ cặp F-282.",na,na,na,na
+A-3610_2015-p001-015,pass,pass,pass,pass,pass,pass,F-282 cùng tình huống tụt HA sau bù dịch; thuốc vận mạch chung. Mồi vasopressin không có trên tr.9 hay trong F-282.,true,true,true,true
+A-3610_2015-p001-017,pass,pass,pass,pass,pass,pass,"F-282 khuyến cáo chung, không theo cơ chế nhưng bao gồm tụt HA giãn mạch; chấp nhận. Mồi vasopressin không trùng.",true,true,true,true
+A-3610_2015-p001-021,pass,pass,pass,pass,fail,fail,"F-238 full (lorazepam) cùng câu hỏi; F-250/252/253 là ngộ độc đặc hiệu (phosphua, DDT, endosulfan), hẹp hơn mẩu chung (clonazepam từ F-253). Đề xuất bỏ cặp 250/252/253.",true,true,true,true
+A-3610_2015-p001-046,pass,pass,pass,pass,pass,pass,F-248 than hoạt (không sorbitol) cùng câu hỏi hấp phụ uống; xung đột ở sorbitol. Mồi than hoạt+lactulose không thấy ở tr.12.,true,true,true,true
+A-3610_2015-p001-103,pass,pass,pass,pass,pass,pass,F-279 cùng barbiturat tụt HA; xung đột ở Ringer lactat. Không có mồi.,na,na,na,na
+A-3610_2015-p034-058,pass,pass,pass,pass,pass,pass,"F-239 khuyến cáo chung khi nghi ngộ độc, rộng hơn, bao gồm nereistoxin; xung đột lorazepam. Mồi levetiracetam không trùng.",true,true,true,true
+A-3610_2015-p034-069,pass,pass,pass,pass,pass,pass,"F-282 chung (sốc sau bù dịch), bao gồm ngộ độc nereistoxin; chấp nhận. Mồi vasopressin không có tr.46.",true,true,true,true
+A-3610_2015-p034-126,pass,pass,pass,pass,pass,pass,F-250 phosphua đặc hiệu trùng giá trị; F-238 chung tạo xung đột lorazepam. Mồi levetiracetam không trùng.,true,true,true,true
+A-3610_2015-p034-150,pass,pass,pass,pass,pass,pass,F-238 chung (lorazepam) bao gồm fluoroacetat. Mồi levetiracetam không trùng.,true,true,true,true
+A-3610_2015-p034-154,pass,pass,pass,pass,pass,pass,F-240 phenobarbital hàng hai sau diazepam thất bại: cùng bước. Mồi ketamine không có tr.63.,true,true,true,true
+A-3610_2015-p067-028,pass,pass,pass,pass,pass,pass,F-282 chung (tụt HA sau bù dịch) cùng bước. Mồi vasopressin không có tr.70.,true,true,true,true
+A-3610_2015-p067-038,pass,pass,pass,pass,pass,pass,"F-252/253 là clo hữu cơ (DDT, endosulfan) thuộc nhóm; F-239 chung; cùng câu hỏi. Mồi levetiracetam không trùng.",true,true,true,true
+A-3610_2015-p067-043,pass,pass,pass,pass,pass,pass,F-240 (hàng hai khi diazepam thất bại) cùng bước sau benzodiazepin. Mồi ketamine không thấy ở tr.74.,true,true,true,true
+A-3610_2015-p067-047,pass,pass,pass,pass,pass,pass,"F-282 chung, cùng bước vận mạch. Mồi vasopressin không có tr.75.",true,true,true,true

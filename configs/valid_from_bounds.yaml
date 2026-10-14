@@ -1,0 +1,11 @@
+# Ngày hiệu lực (valid_from) cho văn bản mà PDF chính thức KHÔNG ghi ngày ký (bản ký số để trống "ngày tháng năm").
+# Bản đăng ký (§2.6 dòng 83, §3.1 mục 2 dòng 429) chỉ yêu cầu mỗi mẩu có ngày hiệu lực ≤ ngày đóng băng (15/10/2026),
+# kiểm bằng atom_flags.freeze_problems. Ở đây ghi một CẬN TRÊN có chứng cứ, không phải ngày ký; vnsoc.match.summary điền
+# vào mẩu chưa có valid_from và ghi cơ sở ở extraction.valid_from_basis. Quyết định: docs/DECISIONS.md D50.
+"162/2024":
+  valid_from: "2024-01-22"
+  basis: >-
+    cận trên: ngày trang chính thức của Bệnh viện Thống Nhất (bvtn.org.vn, mục Tài liệu chuyên môn) đăng 'Quyết định
+    số 162/QĐ-BYT…' (ghi trong data/interim/manifest.jsonl, notes); PDF tr.1 để trống số và ngày ('Số: /QĐ-BYT',
+    'ngày tháng năm 2024'), dấu văn thư tiếp nhận 25/01/2024; Điều 3: hiệu lực kể từ ngày ký. Ngày ký thật chưa xác
+    nhận từ nguồn chính thức.

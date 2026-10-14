@@ -30,6 +30,15 @@ def test_status_and_tolerance_are_recomputed_never_hand_set():
     assert "family_id" not in out[0]                     # the schema field is conflict_family (vnsoc.schemas.Atom)
 
 
+
+def test_valid_from_upper_bound_fills_only_missing_dates():
+    """A document whose PDF carries no signing date gets the evidenced upper bound of configs/valid_from_bounds.yaml,
+    with its basis; a date read from the document is never overridden (D50)."""
+    bounds = {"1/2026": {"valid_from": "2026-01-22", "basis": "cận trên:  ngày đăng"}}
+    out = finalize_all([_atom("A-1", 10, [20]), _atom("A-2", 10, [20], valid_from="2026-01-05")], bounds)
+    assert out[0]["valid_from"] == "2026-01-22" and out[0]["extraction"]["valid_from_basis"] == "cận trên: ngày đăng"
+    assert out[1]["valid_from"] == "2026-01-05" and "valid_from_basis" not in (out[1].get("extraction") or {})
+
 def test_restates_and_internal_conflict_are_not_confirmatory():
     assert eligible(_atom("A", 1, []))
     assert not eligible(_atom("A", 1, [], extraction={"restates": {"atom_id": "A-0"}}))

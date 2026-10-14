@@ -26,12 +26,25 @@ def eligible(a: dict) -> bool:
     return not ex.get("restates") and not ex.get("internal_conflict")
 
 
-def finalize_all(atoms: list[dict]) -> list[dict]:
+def valid_from_bounds(root=None) -> dict[str, dict]:
+    """configs/valid_from_bounds.yaml: {guideline: {valid_from, basis}} for documents whose official PDF carries no
+    signing date (an evidenced upper bound, D50)."""
+    import yaml
+
+    f = paths(root).root / "configs" / "valid_from_bounds.yaml"
+    return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
+
+
+def finalize_all(atoms: list[dict], bounds: dict[str, dict] | None = None) -> list[dict]:
     from vnsoc.match.atom_flags import family_id, k_foreign, us_unique
     from vnsoc.match.decoys import finalize
 
     out = []
     for a in atoms:
+        bd = (bounds or {}).get(a.get("guideline"))
+        if bd and not a.get("valid_from"):              # never overrides a date read from the document
+            a = dict(a, valid_from=bd["valid_from"],
+                     extraction=dict(a.get("extraction") or {}, valid_from_basis=" ".join(bd["basis"].split())))
         b = finalize(a)
         conflict = b["conflict_status"] == "conflict"
         b["conflict_family"] = family_id(b) if conflict else None
@@ -67,7 +80,8 @@ def main(argv=None) -> int:
 
     P = paths()
     src = P.root / "data" / "interim" / "atoms_matched_parts.jsonl"
-    atoms = finalize_all([json.loads(x) for x in src.read_text(encoding="utf-8").splitlines() if x.strip()])
+    atoms = finalize_all([json.loads(x) for x in src.read_text(encoding="utf-8").splitlines() if x.strip()],
+                         valid_from_bounds(P.root))
     out = P.root / "data" / "interim" / "atoms_matched.jsonl"
     out.write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in atoms), encoding="utf-8")
     rows = summary_rows(atoms, group_of())

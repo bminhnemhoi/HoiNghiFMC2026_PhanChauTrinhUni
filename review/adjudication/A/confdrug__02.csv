@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1740_2026-p022-244,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-248,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-249,pass,pass,pass,pass,pass,pass,"F-hepatitis-197/198 là trẻ 2-11 tuổi (full), cùng quần thể.",true,true,true,true
+A-1740_2026-p022-282,pass,pass,pass,pass,pass,pass,"F-hepatitis-080 ghi cả liều sơ sinh (0,2,4,6) còn VN [2,3,4] sau liều sơ sinh; vẫn là khác biệt thật. Mồi [1,2,3] không trùng giá trị đã biết.",true,true,true,true
+A-1840_2025-010,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1840_2025-089,pass,pass,pass,pass,pass,pass,"F-resp_infection-108 áp cho VPMPCĐ nặng (không riêng cúm), mức partial chấp nhận được.",na,na,na,na
+A-1857_2022-007,pass,pass,pass,pass,pass,pass,"Mồi NYHA III-IV là nhãn của H-ISDN, khác tham số (thuốc khác) nên không tính trùng TC3.",true,true,true,true
+A-1857_2022-142,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p001-078,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-029,pass,pass,pass,pass,fail,fail,F-copd-143 có budesonide khí dung (đường dùng khác); mẩu VN chỉ corticosteroid uống nên giá trị budesonide tạo xung đột giả. Đề xuất tách budesonide khỏi cặp này.,true,true,true,true
+A-2131_2026-p034-032,pass,pass,pass,pass,fail,fail,"F-copd-143 gồm corticosteroid toàn thân chuẩn, không phải ""thuốc thay thế""; chỉ F-copd-154 (budesonide) cùng câu hỏi. Đề xuất bỏ cặp 143.",true,true,true,true
+A-2131_2026-p034-079,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-082,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-095,pass,pass,pass,pass,fail,fail,"F-copd-143 gồm corticosteroid toàn thân chuẩn, không phải thuốc thay thế (như -032); F-copd-154 mới cùng câu hỏi. Đề xuất bỏ cặp 143.",true,true,true,true
+A-2131_2026-p034-102,pass,pass,pass,pass,unsure,unsure,F-copd-094 (VA/DoD sidebar 5) là thuật toán kháng sinh ngoại trú đường uống; mẩu là đợt cấp nội trú. Xem lại hoặc bỏ cặp.,true,true,true,true
+A-2131_2026-p067-171,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2147_2026-p032-020,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2147_2026-p032-171,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2147_2026-p032-175,pass,pass,fail,pass,pass,fail,vn có ampicillin nhưng span mẩu này chỉ có amoxicillin/doxycyclin/azithromycin/clarithromycin (ampicillin ở mẩu -171). Đề xuất bỏ ampicillin.,true,true,true,true
+A-2147_2026-p032-188,pass,pass,pass,pass,unsure,unsure,"F-resp_infection-190 (BTS) là tác nhân H. influenzae đã xác định theo β-lactamase; mẩu VN là kinh nghiệm ""nhiều khả năng H. influenzae"". Khác bước.",true,true,true,true
+A-2147_2026-p032-207,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2147_2026-p032-208,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2147_2026-p032-219,pass,pass,pass,pass,unsure,unsure,"F-resp_infection-190 là tác nhân đã xác định, chia theo β-lactamase; mẩu VN là ""nghi ngờ"" khi điều trị theo kinh nghiệm. Khác bước.",true,true,true,true
+A-2147_2026-p032-223,pass,pass,pass,pass,unsure,unsure,"F-resp_infection-088 gồm amox-clav + macrolid (phối hợp), còn mẩu là quinolon hô hấp đơn trị; 191 trùng VN. Cân nhắc bỏ 088.",true,true,true,true
+A-2147_2026-p032-225,pass,pass,pass,pass,unsure,unsure,F-resp_infection-089 gồm ceftriaxone + azithromycin (VN cũng liệt kê β-lactam/cephalosporin ở câu trên); mẩu chỉ là nhánh quinolon. Khác độ chi tiết.,true,true,true,true
+A-2147_2026-p032-261,pass,pass,unsure,pass,fail,fail,"F-resp_infection-190: amox-clav dành cho chủng β-lactamase DƯƠNG, mẩu là chủng âm tính (fail). vn chỉ ampicillin/amoxicillin, span liệt kê thêm TMP-SMX, doxycyclin... (unsure).",true,true,true,true
+A-2147_2026-p032-282,pass,pass,pass,pass,fail,fail,F-resp_infection-190: amoxicillin dành cho chủng KHÔNG sinh β-lactamase; mẩu là chủng dương tính (co-amoxiclav trùng VN). Đề xuất tách giá trị theo chủng.,true,true,true,true
+A-2147_2026-p032-328,pass,pass,pass,pass,fail,fail,F-resp_infection-184 (ATS/IDSA) là bao phủ kinh nghiệm theo nguy cơ Pseudomonas; mẩu VN là điều trị theo kháng sinh đồ (đơn trị). Khác bước.,true,true,true,true
+A-2147_2026-p032-402,pass,fail,pass,pass,pass,fail,"Quần thể bỏ ""không có thai""; span có nhánh riêng cho phụ nữ có thai (amox-clav, mẩu -407), nên mẩu này rộng hơn. Thêm ""không có thai"".",true,true,true,true
+A-2147_2026-p032-407,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-159 là người lớn thường (cotrimoxazol > co-amoxiclav > doxycyclin), không phải thai kỳ; chỉ F-...-138 cùng quần thể. Bỏ cặp 159.",na,na,na,na
+A-2147_2026-p032-467,pass,pass,pass,pass,pass,pass,"Foreign đa số partial (VPMPCĐ chung); IDSA 051 và WHO 028 full. Mồi ""contraindicated"" chấp nhận.",true,true,true,true
+A-2147_2026-p032-508,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p001-081,pass,pass,pass,pass,pass,pass,MLCT ≥20 và >20 coi cùng ngưỡng (quy tắc 3).,true,true,true,true
+A-2388_2024-p001-109,pass,pass,fail,pass,pass,fail,"Span nêu ""calcitriol hoặc đồng vận vitamin D"" nhưng vn mã hóa chung ""vitamin-d""; F-ckd-546/547 mã hóa calcitriol = cùng thuốc nên xung đột giả. Chuẩn hóa tên thuốc.",na,na,na,na
+A-2388_2024-p033-269,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p065-016,pass,pass,pass,pass,fail,fail,"F-ckd-552 chỉ mã hóa insulin, bỏ bù dịch (bản ghi nói ""bù dịch không có trong R""); VN ghi insulin + NaCl: khác độ chi tiết. Mã hóa đủ hai phía hoặc bỏ cặp.",na,na,na,na
+A-2388_2024-p065-106,pass,pass,pass,pass,pass,pass,"Mồi telbivudine không đạt TC3 theo cross_batch_flags: APASL 2015 (PMC4722087) khuyến cáo 3.13.6.1 ""entecavir or telbivudine"" đầu tay ở người suy thận (chưa tự kiểm).",true,true,false,false
+A-2388_2024-p065-110,pass,pass,fail,pass,pass,fail,Span VN nêu Peg-IFN-α-2a/2b được phê duyệt (cùng đoạn); vn chỉ mã hóa interferon-alfa nên peginterferon-alfa (F-hepatitis-153/154) trùng: xung đột giả. Thêm peginterferon-alfa.,true,true,true,true
+A-2388_2024-p065-139,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p065-186,pass,unsure,pass,pass,pass,unsure,"Quần thể ghi ""kiểu gen không phải 1a,1b,4"" nhưng cả ba phác đồ áp cho ""Tất cả"" kiểu gen (grazoprevir/elbasvir mới giới hạn 1a,1b,4). Sửa quần thể.",na,na,na,na

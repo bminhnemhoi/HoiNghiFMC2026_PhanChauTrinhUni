@@ -8,10 +8,34 @@ A-5904_2019-p001-297,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-5904_2019-p001-307,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-5904_2019-p001-313,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-5904_2019-p001-315,pass,pass,pass,pass,pass,pass,,na,na,na,na
-A-5904_2019-p035-001,pass,pass,pass,pass,pass,pass,,true,true,true,true
-A-5904_2019-p035-002,pass,fail,pass,pass,pass,fail,"population: tr.36 chỉ cho số <5 g/ngày chung ('mọi người'); nhóm tim mạch/ĐTĐ chỉ 'nghiêm ngặt hơn', không có số riêng. Gỡ mẩu hoặc gộp với p035-001.",true,true,true,true
+A-5904_2019-p035-001,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5904_2019-p035-002,pass,fail,pass,pass,pass,fail,"population: tr.36 chỉ cho số <5 g/ngày chung ('mọi người'); nhóm tim mạch/ĐTĐ chỉ 'nghiêm ngặt hơn', không có số riêng. Gỡ mẩu hoặc gộp với p035-001.",true,false,true,false
 A-5904_2019-p035-059,pass,pass,pass,pass,pass,pass,,false,true,false,false
 A-5904_2019-p035-070,pass,pass,pass,pass,pass,pass,,true,false,true,false
 A-5904_2019-p035-072,pass,pass,pass,pass,pass,pass,,true,false,true,false
 A-5904_2019-p035-144,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-5904_2019-p035-168,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-279 (GINA, 2–3 ngày) hỏi thời điểm liên hệ thầy thuốc khi tăng thuốc không đáp ứng; VN 24 giờ là tiêu chí vào vùng đỏ cấp cứu (vùng vàng đã 'gọi thầy thuốc').",na,na,na,na
+A-5968_2021-p001-017,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-061 (EACS >50, VL mẹ khi sinh, xếp trẻ nguy cơ cao) khác quyết định và thời điểm so với chỉ định NAT lúc sinh, VL trước sinh (tr.13). F-055 (>1000) trùng.",true,false,true,false
+A-5968_2021-p001-038,pass,pass,pass,unsure,pass,unsure,"conditions: tr.15 ghi 18 tháng VÀ đã ngừng bú ≥3 tháng; mẩu chỉ ghi 18 tháng, nếu ngừng bú muộn hơn mốc 15 tháng thì tuổi xét nghiệm lớn hơn 18.",true,false,true,false
+A-5968_2021-p001-144,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-075 (EACS 7 ngày) dành cho nữ; tr.24 mục 9.2 là khách hàng đủ tiêu chuẩn PrEP tình huống (2 ngày), nữ ở tr.25 là 7 ngày. Xung đột giả; bỏ cặp F-075.",na,na,na,na
+A-5968_2021-p001-157,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p001-160,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p001-165,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-037,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-038,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-041,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-042,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-043,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-051,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-052,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-122,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-126,pass,pass,pass,pass,pass,pass,,false,false,true,false
+A-5968_2021-p030-138,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-139,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-061 (EACS >50, VL mẹ khi sinh) khác thời điểm với 'VL trước sinh 4 tuần' của tr.41; F-055 (>1000, 4 tuần trước sinh) cùng câu hỏi.",true,false,true,false
+A-5968_2021-p030-140,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p030-149,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-155,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-158,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-173,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-177,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-191,pass,pass,pass,pass,pass,pass,,true,true,false,false
