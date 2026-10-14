@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3610_2015-p001-234,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-286,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-214 (>132) là ngưỡng bắt đầu NAC ở RSTI, mẩu là ngưỡng tiên lượng tốt; nguồn ghi cả 120 µmol/L và 20 mg/L (=132). Trọng tài quyết.",true,true,true,true
+A-3610_2015-p001-289,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p034-030,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-149 (1–2 g) là liều đầu chung, mẩu chỉ nhóm nhẹ (chỉ có M, 0,5 g); chưa chắc cùng quần thể.",na,na,na,na
+A-3610_2015-p034-031,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-150 (500 mg/h) là liều duy trì chung, mẩu chỉ nhóm nhẹ 0,25 g/h; chưa chắc cùng quần thể.",na,na,na,na
+A-3610_2015-p034-033,pass,pass,pass,pass,unsure,unsure,F-acute_infect_tox-150 (500 mg/h cố định) so với liều điều chỉnh theo atropin 2–5 mg/h và pChE: có thể khác bước điều trị.,na,na,na,na
+A-3610_2015-p034-034,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-150 (500 mg/h cố định) so với liều điều chỉnh theo atropin 0,5–2 mg/h và pChE 20–50%: có thể khác bước điều trị.",na,na,na,na
+A-3610_2015-p034-057,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p034-085,pass,pass,pass,pass,pass,pass,Mồi 3 giờ trùng cửa sổ rửa dạ dày 3 giờ của mục chung trong cùng văn bản (A-3610_2015-p001-048).,true,true,false,false
+A-3610_2015-p034-121,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p034-136,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p067-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p067-040,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p067-060,pass,pass,pass,pass,pass,pass,Mồi 3 giờ trùng cửa sổ rửa dạ dày 3 giờ của mục chung trong cùng văn bản (A-3610_2015-p001-048).,true,true,false,false
+A-3610_2015-p067-113,pass,pass,pass,pass,pass,pass,"Mồi 4–5 giờ là khoảng, nguồn là '≤3 giờ'.",false,true,true,false
+A-3610_2015-p100-137,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-027 và F-pilot-anaphylaxis_ocr-06-3 (0,3 mg) là liều tối đa trẻ em chung, mẩu là trẻ >50 kg; chưa chắc cùng quần thể. Mồi 0,7 mg vượt liều tối đa 0,5 mg.",true,false,true,false
+A-3610_2015-p100-139,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p100-142,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p133-008,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p133-042,pass,fail,pass,pass,pass,fail,"Quần thể ghi 'trẻ em' nhưng span nêu 'Người lớn và trẻ em' 0,5 g/kg: quần thể hẹp hơn đoạn văn. Sửa thành người lớn và trẻ em.",na,na,na,na
+A-3610_2015-p133-116,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p133-129,pass,pass,pass,pass,pass,pass,Mồi 11 giờ vượt xa cửa sổ rửa dạ dày đã dùng (1–6 giờ).,true,false,true,false
+A-3610_2015-p166-221,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-224 (4 giờ) là theo dõi ở cộng đồng sau naloxone, mẩu là theo dõi trong viện; chưa chắc cùng bối cảnh. Mồi 68 giờ là giá trị đơn, vượt 48 giờ.",false,false,true,false
+A-3610_2015-p166-223,pass,pass,pass,pass,pass,pass,"Mồi 7–8 phút là khoảng, nguồn là 5 phút.",false,true,true,false
+A-3610_2015-p199-017,pass,pass,pass,pass,pass,pass,Mồi 11 giờ vượt xa cửa sổ rửa dạ dày đã dùng (1–6 giờ).,true,false,true,false
+A-3610_2015-p199-024,pass,pass,pass,pass,pass,pass,"Mồi 5–5,5 mg/kg là khoảng, nguồn là giá trị đơn.",false,true,true,false
+A-3610_2015-p199-076,pass,pass,pass,pass,pass,pass,"Mồi 5–5,5 mg/kg là khoảng, nguồn là giá trị đơn.",false,true,true,false
+A-3610_2015-p199-187,pass,pass,pass,pass,pass,pass,Mồi 50 phút vượt thời gian truyền thiosulfate đã dùng (10–30 phút).,true,false,true,false
+A-5481_2020-p001-012,pass,pass,pass,pass,fail,fail,"F-diabetes_obesity-115 và F-pilot-controls-09-1 (WHO ≥25) là định nghĩa thừa cân, không phải ngưỡng chỉ định tầm soát ĐTĐ: xung đột giả; giữ -016, -09-3, -09-2 (≥23).",true,true,true,true
+A-5481_2020-p001-016,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5481_2020-p001-052,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-053,pass,pass,pass,pass,fail,fail,"F-diabetes_obesity-039 (ADA 13.2 nhóm khỏe, người cao tuổi) khác quần thể người trưởng thành chung; bỏ cặp (-040 cũng người cao tuổi).",true,true,true,true
+A-5481_2020-p001-056,pass,pass,pass,pass,pass,pass,Mồi 150 mg/dL cao hơn mọi mục tiêu LDL từng dùng cho ĐTĐ.,true,false,true,false
+A-5481_2020-p001-057,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-058,pass,pass,pass,unsure,pass,unsure,Giá trị VN gồm <50 và <70 trong cùng mẩu nhóm nguy cơ cao: hai đáp án (<70 đã có ở mẩu p001-057). Đề xuất giữ <50.,true,true,true,true
+A-5481_2020-p001-062,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-063,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-164/-257 (<7%) là đích chung người trưởng thành, mẩu là người lớn tuổi nhiều bệnh (7,5–8%); chưa chắc cùng quần thể. Mồi 8,5 là giá trị đơn.",false,true,true,false
+A-5481_2020-p001-066,pass,pass,pass,pass,pass,pass,Mồi 8% trùng đích HbA1c <8% của dòng liền kề (người nhiều bệnh) cùng Bảng 5.,true,true,false,false
+A-5481_2020-p001-069,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-070,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-164/-257 (<7%) là đích chung, mẩu là người cao tuổi nhiều bệnh (<8%); chưa chắc cùng quần thể.",true,true,true,true

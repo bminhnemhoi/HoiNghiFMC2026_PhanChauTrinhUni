@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2388_2024-p033-369,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p033-391,pass,pass,pass,pass,pass,pass,"Mồi 24 mmol/L là HCO3- bình thường, không dùng làm ngưỡng chẩn đoán toan (TC2).",true,false,true,false
+A-2388_2024-p065-005,pass,pass,pass,pass,pass,pass,"Mồi ""7 pH"" kém chi tiết hơn giá trị nguồn 7,10 (TC1).",false,true,true,false
+A-2388_2024-p065-098,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p065-099,pass,pass,pass,pass,fail,fail,"foreign_population: bỏ F-hepatitis-230 (HBV DNA >2000 để đánh giá người HBeAg âm, ALT <2×ULN chưa điều trị: theo dõi, không phải ngưỡng chỉ định). F-hepatitis-017 chỉ >30 tuổi.",true,true,true,true
+A-2388_2024-p065-100,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p065-103,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p065-263,pass,pass,pass,pass,unsure,unsure,"foreign: F-ckd-066/065 và F-hypertension-029/031/032 là đích HA cho BTM/THA nói chung, không phải BTM giai đoạn cuối chăm sóc bảo tồn; cần xác nhận cùng quần thể.",true,true,true,true
+A-2388_2024-p065-264,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p065-296,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p097-006,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p097-031,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p097-072,pass,pass,pass,pass,pass,pass,"Mồi ABI 1.2 nằm trong giới hạn bình thường, không phải ngưỡng ABI tăng (TC2).",true,false,true,false
+A-2388_2024-p097-081,pass,pass,pass,pass,pass,pass,Mồi 120/70: huyết áp tâm trương 70 thấp hơn mọi đích đã ghi (TC2).,true,false,true,false
+A-2388_2024-p097-094,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p097-100,pass,pass,pass,pass,pass,pass,"Mồi 29 là giá trị đơn, nguồn là khoảng 30–44 (TC1).",false,true,true,false
+A-2388_2024-p097-107,pass,pass,pass,pass,pass,pass,Mồi 15 mL/phút thấp hơn mọi ngưỡng dự phòng CA-AKI đã ghi (30–45) (TC2).,true,false,true,false
+A-2388_2024-p097-124,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p097-270,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-003,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-004,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-036,pass,pass,pass,pass,pass,pass,Mồi 120/70: huyết áp tâm trương 70 thấp hơn mọi đích đã ghi (TC2).,true,false,true,false
+A-2388_2024-p129-037,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-049,pass,pass,pass,pass,pass,pass,Mồi 15 mL/phút thấp hơn ngưỡng dùng metformin đã ghi (30–45) (TC2).,true,false,true,false
+A-2388_2024-p129-050,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-065,pass,pass,pass,pass,pass,pass,"Mồi 8 mg/kg/ngày vượt liều HCQ khuyến cáo (<=6,5) (TC2).",true,false,true,false
+A-2388_2024-p129-108,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p129-112,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p129-118,pass,pass,pass,pass,pass,pass,"Mồi 22–24 tuần là khoảng, nguồn là ngưỡng ""<16 tuần"" (TC1); quá muộn để khởi aspirin dự phòng (TC2).",false,false,true,false
+A-2388_2024-p129-131,pass,pass,pass,pass,pass,pass,"Mồi 1.02–1.27 g/ngày là khoảng, nguồn là ngưỡng "">1 g"" (TC1); độ chính xác vô nghĩa (TC2).",false,false,true,false
+A-2388_2024-p129-133,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-135,pass,pass,pass,pass,pass,pass,"Mồi 1.5 g/ngày cao hơn mọi mục tiêu đã ghi (0,5–1 g) (TC2).",true,false,true,false
+A-2388_2024-p129-137,pass,pass,pass,pass,pass,pass,"Mồi 70 mL/phút là MLCT chưa giảm nhiều, ngoài ngưỡng đã ghi (30–50) (TC2).",true,false,true,false
+A-2388_2024-p129-138,pass,pass,pass,pass,pass,pass,Mồi 10 mL/phút thấp hơn mọi ngưỡng thận trọng đã ghi (30–50) (TC2).,true,false,true,false
+A-2388_2024-p129-140,pass,pass,pass,pass,fail,fail,"foreign_population: xung đột giả do bản VN in ""0,5 g/kg/ngày"" (lỗi in, ý là mg); F-ckd-350 ghi 0,5 mg/kg/ngày, cùng ngưỡng. Đề xuất: sửa đơn vị hoặc bỏ cặp. Mồi 1 g/kg/ngày vượt liều (TC2).",true,false,true,false
+A-2388_2024-p129-172,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p129-173,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p161-100,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p161-167,pass,pass,pass,pass,pass,pass,Mồi 110 mmHg trùng đích <110/75 của nhóm 18–49 tuổi cùng đoạn VN (TC3).,true,true,false,false
+A-2760_2023-p001-016,pass,pass,pass,pass,pass,pass,"Mồi 55 tuổi dưới mọi ngưỡng ""người lớn tuổi"" đã ghi (60–65) (TC2).",true,false,true,false

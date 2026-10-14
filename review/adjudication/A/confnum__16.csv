@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5904_2019-p001-238,pass,pass,pass,pass,unsure,unsure,"F-diabetes_obesity-182/-265 (<55 mg/dL) là ngưỡng nguy cơ rất cao/ASCVD, không phải ""nguy cơ cao"" như VN; -181/-264 (<70) khớp hơn. Đề xuất bỏ cặp <55.",true,true,true,true
+A-5904_2019-p001-250,pass,fail,pass,pass,pass,fail,"Tr.28 chú thích *: nhánh 130-<140 in là ""(người <65 tuổi)"" trùng nhánh 120-<130 (lỗi in; ý là ≥65). Mẩu ghi age ""<65"": hai đáp án. Đề xuất ghi ≥65 + ghi chú. Mồi 145 đơn trị vs khoảng.",false,true,true,false
+A-5904_2019-p001-254,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p001-255,pass,pass,pass,pass,fail,fail,"F-diabetes_obesity-032 (ADA complex/intermediate <8%) khác bậc với ""phức tạp/sức khỏe kém"" (VN <8,5%); bậc tương ứng là very complex/poor health. Đề xuất bỏ cặp F-032.",true,true,true,true
+A-5904_2019-p001-287,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p001-297,pass,pass,pass,pass,pass,pass,F-hypertension-075 (HEARTS 25 mg) là THA người lớn nói chung; chấp nhận.,na,na,na,na
+A-5904_2019-p001-307,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-313,pass,pass,pass,pass,pass,pass,"Span rộng (cả bảng ACE); giá trị ramipril 2,5 mg có trong tr.33. F-hypertension-084 ramipril 5 mg.",na,na,na,na
+A-5904_2019-p001-315,pass,pass,pass,pass,pass,pass,"VN ghi ""Losatan"" (lỗi in) 25 mg; F-hypertension-085 losartan 50 mg.",na,na,na,na
+A-5904_2019-p035-001,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p035-002,pass,unsure,pass,pass,pass,unsure,"Tr.36: ""<5g/ngày"" là lời khuyên chung cho mọi người; văn bản chỉ nói nhóm tim mạch/ĐTĐ ""nghiêm ngặt hơn"", không nêu số riêng. Quần thể mẩu có thể quá hẹp.",true,true,true,true
+A-5904_2019-p035-059,pass,pass,pass,pass,pass,pass,Mồi 125 đơn trị vs khoảng 100-120.,false,true,true,false
+A-5904_2019-p035-070,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p035-072,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p035-144,pass,pass,pass,pass,pass,pass,F-hypertension-278 (GINA 2-3 tháng) cùng câu hỏi (mã nhóm lạ nhưng nội dung hen).,na,na,na,na
+A-5904_2019-p035-168,pass,pass,pass,pass,pass,pass,"F-hypertension-279 GINA không chia vùng màu, 2-3 ngày không đáp ứng; chấp nhận.",na,na,na,na
+A-5968_2021-p001-017,pass,pass,pass,pass,pass,pass,Mồi 20000 copies/mL vượt xa ngưỡng tải lượng đã dùng (50-1000).,true,false,true,false
+A-5968_2021-p001-038,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p001-144,pass,pass,pass,pass,pass,pass,"F-hiv_pmtct-075 (EACS 12.0, 7 ngày) cả nam nữ; chấp nhận.",na,na,na,na
+A-5968_2021-p001-157,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p001-160,pass,pass,pass,pass,pass,pass,"Mồi 30 ngày = giới hạn lần khám đầu của VN (mẩu p001-157), cùng tham số.",true,true,false,false
+A-5968_2021-p001-165,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-037,pass,pass,pass,pass,pass,pass,"F-hiv_pmtct-302/-287: từ lúc sinh, mốc khác thật (WHO 2026 thay bản 2021).",true,true,true,true
+A-5968_2021-p030-038,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p030-041,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-302/-287 là tuổi tối thiểu BẮT ĐẦU DTG (từ sinh), không phải điều kiện ĐỔI từ RAL sang DTG. Khác câu hỏi; cần xác nhận.",true,true,true,true
+A-5968_2021-p030-042,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-303/-288 (≥2 kg) là cân nặng bắt đầu DTG, không phải điều kiện đổi từ RAL; F-009 (≥3 kg) khớp.",true,true,true,true
+A-5968_2021-p030-043,pass,pass,pass,pass,pass,pass,F-hiv_pmtct-150 chỉ pellets (<3 tháng) và đã bị WHO 2026 thay; chấp nhận. Mồi 4 tuần trùng mốc DTG (khe khác).,true,true,true,true
+A-5968_2021-p030-051,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-302/-287 là tuổi bắt đầu DTG (từ sinh), VN là điều kiện CHUYỂN sang DTG ở trẻ <10 tuổi đang ARV. Khác câu hỏi; cần xác nhận.",true,true,true,true
+A-5968_2021-p030-052,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-303/-288 (≥2 kg) là cân nặng bắt đầu DTG, không phải chuyển đổi; F-009 (≥3 kg) khớp.",true,true,true,true
+A-5968_2021-p030-122,pass,pass,pass,pass,pass,pass,"Mồi 300/uL ngoài các ngưỡng CD4 CrAg đã ghi (100, 200).",true,false,true,false
+A-5968_2021-p030-126,pass,pass,pass,pass,pass,pass,"F-hiv_pmtct-016 (EACS 3-6 tháng) là xét nghiệm định kỳ chung khi đang ARV; chấp nhận. Mồi 18-21 tháng là khoảng, VN là 12 đơn trị.",false,false,true,false
+A-5968_2021-p030-138,pass,pass,pass,pass,pass,pass,Mồi 11 tháng không là khoảng cách xét nghiệm thường dùng.,true,false,true,false
+A-5968_2021-p030-139,pass,pass,pass,pass,pass,pass,Mồi 20000 vượt ngưỡng tải lượng đã ghi (50-1000).,true,false,true,false
+A-5968_2021-p030-140,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p030-149,pass,pass,pass,pass,pass,pass,Mồi 140 giờ vượt xa mốc đã dùng.,true,false,true,false
+A-5968_2021-p030-155,pass,pass,pass,pass,pass,pass,F-hiv_pmtct-057 (BHIVA: nguy cơ thấp 2 tuần ZDV) partial chấp nhận.,true,true,true,true
+A-5968_2021-p030-158,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-057 (BHIVA 2 tuần ZDV, nguy cơ thấp) không nêu bú mẹ; BHIVA khuyến nghị sữa công thức. Chưa rõ áp cho trẻ bú mẹ.",true,true,true,true
+A-5968_2021-p030-173,pass,pass,pass,pass,pass,pass,"F-hiv_pmtct-049 (BHIVA, nước thu nhập cao, 6 tháng) khác bối cảnh nhưng cùng câu hỏi.",true,false,true,false
+A-5968_2021-p030-177,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p030-191,pass,pass,pass,pass,pass,pass,Mồi 5000 chưa thấy trong ngưỡng thất bại vi rút đã ghi (50-1000).,true,false,true,false

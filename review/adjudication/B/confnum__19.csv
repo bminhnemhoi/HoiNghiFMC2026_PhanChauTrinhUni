@@ -1,0 +1,38 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p117-396,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-411,pass,pass,pass,pass,pass,pass,Mồi: FTC cách 3 ngày chưa từng là lịch giãn liều (1/2/4 ngày) (TC2 sai).,true,false,true,false
+A-5968_2021-p117-413,pass,pass,pass,pass,pass,pass,Mồi: FTC cách 7 ngày chưa từng là lịch giãn liều (TC2 sai).,true,false,true,false
+A-6101_2019-006,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-125 (≥8 tuần, thần kinh/phình mạch) và -120 (≥4 tuần, ổ sâu) theo thể bệnh, mẩu VN là mức tối thiểu cho mọi thể. Bỏ cặp F-125, F-120. Mồi 2,57143 tuần có 5 chữ số thập phân, khác độ chi tiết (TC1 sai).",false,true,true,false
+A-6101_2019-007,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-117 (6 tháng, thể thần kinh) là thể riêng; mẩu VN là tối thiểu cho mọi thể. Bỏ cặp F-117.",na,na,na,na
+A-6101_2019-026,pass,pass,pass,pass,fail,fail,"foreign_population: mẩu VN là mốc kéo dài ""có thể tới 4–8 tuần""; F-malaria_whitmore-110/133 là thời gian tối thiểu/thường dùng 10–14 ngày; F-125/120 theo thể bệnh. Không cùng câu hỏi. Mồi 10 tuần là giá trị đơn, nguồn là khoảng (TC1 sai).",false,true,true,false
+A-6101_2019-027,pass,pass,pass,pass,fail,fail,"foreign_population: như mẩu 026, F-110/133 là mức tối thiểu, F-125/120 theo thể bệnh, mẩu VN là mốc kéo dài tới 4–8 tuần cho sốc. Mồi 10 tuần: TC1 sai (nguồn là khoảng).",false,true,true,false
+A-6101_2019-041,pass,pass,pass,pass,pass,pass,"Mồi: 2,57143 tuần có 5 chữ số thập phân, khác độ chi tiết nguồn (TC1 sai).",false,true,true,false
+A-6101_2019-045,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133 (10–14 ngày) và -110 (≥14 ngày) là khoảng chung, không phải viêm tủy xương (F-118 đúng). Bỏ cặp F-133, F-110. Mồi 10–20 tuần: khoảng, nguồn là điểm (TC1 sai), không hợp lý (TC2 sai).",false,false,true,false
+A-6101_2019-046,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-115 (≥3 tháng) và -134 (≥12 tuần) là mức tối thiểu chung, mẩu VN là viêm tủy xương 6 tháng (F-119, F-157 đúng). Bỏ cặp F-115, F-134.",true,true,true,true
+A-6101_2019-047,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-115 (≥3 tháng) và -134 (≥12 tuần) là mức tối thiểu chung, mẩu VN là thể thần kinh trung ương 6 tháng (F-117, F-156 đúng). Bỏ cặp F-115, F-134.",true,true,true,true
+A-6101_2019-048,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133 (10–14 ngày) và -110 (≥14 ngày) là khoảng chung, không phải áp xe tạng (F-120 đúng). Bỏ cặp F-133, F-110. Mồi 6–7 tuần: khoảng, nguồn là điểm (TC1 sai).",false,true,true,false
+A-6101_2019-050,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133 và -110 là khoảng chung, không phải viêm khớp nhiễm khuẩn (F-120 đúng). Bỏ cặp F-133, F-110. Mồi 6–7 tuần: TC1 sai.",false,true,true,false
+A-6101_2019-052,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133 và -110 là khoảng chung, không phải phình mạch (F-125 đúng). Bỏ cặp F-133, F-110. Mồi 14–16 tuần: khoảng (TC1 sai), quá dài (TC2 sai).",false,false,true,false
+A-6101_2019-067,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-133 và -110 là khoảng chung, không phải thể thần kinh (F-116 đúng). Bỏ cặp F-133, F-110. Mồi 14–16 tuần: TC1, TC2 sai.",false,false,true,false
+A-678_2025-003,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-105 (≤12 giờ) là cho trẻ sinh từ mẹ HBsAg dương; mẩu VN là mọi trẻ sơ sinh (F-106, F-107, F-108 đúng). Bỏ cặp F-105. Mồi 36 giờ chưa từng là mốc (TC2 sai).",true,false,true,false
+A-678_2025-012,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-678_2025-013,pass,pass,pass,pass,pass,pass,Mồi: tải lượng HIV mẹ 20000 copies/mL chưa từng là ngưỡng nguy cơ cao (50/1000) (TC2 sai).,true,false,true,false
+A-678_2025-038,pass,pass,pass,pass,pass,pass,"Mồi: 5–6 tháng là khoảng, nguồn là điểm (TC1 sai) và không phải thời gian tenofovir sau sinh (≤3 tháng) (TC2 sai).",false,false,true,false
+A-678_2025-044,pass,pass,pass,pass,pass,pass,Mồi: 36 giờ chưa từng là mốc tiêm vắc xin VGB sơ sinh (12/24 giờ) (TC2 sai).,true,false,true,false
+A-678_2025-047,pass,pass,pass,pass,pass,pass,Mồi: 36 giờ chưa từng là mốc tiêm HBIG (12/24 giờ) (TC2 sai).,true,false,true,false
+A-678_2025-077,pass,pass,pass,pass,pass,pass,Mồi: 19 ngày chưa từng là mốc khoảng cách tối đa giữa hai mũi benzathine penicillin (9/14 ngày) (TC2 sai).,true,false,true,false
+A-678_2025-111,pass,pass,pass,pass,pass,pass,Mồi: 10 tuần chưa từng là thời gian dự phòng ARV trẻ nguy cơ thấp (2/4/6 tuần) (TC2 sai).,true,false,true,false
+A-678_2025-113,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-057 (BHIVA, zidovudine 2 tuần, mẹ ARV ≥10 tuần) không rõ có áp cho trẻ bú mẹ như mẩu VN. Mồi 10 tuần: TC2 sai.",true,false,true,false
+A-678_2025-119,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-051 là TỔNG 12 tuần, còn mẩu VN là giai đoạn 6 tuần tiếp theo (F-276 = 6 tuần, đã khớp). Xung đột giả, bỏ cặp F-051.",na,na,na,na
+A-678_2025-128,pass,pass,pass,pass,pass,pass,Mồi: HBV DNA 200 IU/mL chưa từng là ngưỡng chỉ định điều trị (2000/20000) (TC2 sai).,true,false,true,false
+A-678_2025-140,pass,pass,pass,pass,pass,pass,"Mồi: 3,71429 tuần có 5 chữ số thập phân, khác độ chi tiết nguồn (TC1 sai).",false,true,true,false
+A-678_2025-146,pass,pass,pass,pass,fail,fail,"foreign_population: F-hiv_pmtct-068 (≥18 tháng tuổi) là mốc tuổi xét nghiệm; mẩu VN là khoảng 3 tháng sau ngừng bú (F-258 = 3 tháng, đã khớp). Khác slot, bỏ cặp F-068.",na,na,na,na
+A-TT51_2017-018,pass,pass,pass,pass,pass,pass,Mồi: theo dõi 36 giờ chưa từng là mốc phản vệ (6/12/24 giờ) (TC2 sai).,true,false,true,false
+A-TT51_2017-022,pass,pass,pass,pass,pass,pass,Mồi: 36 giờ chưa từng là mốc theo dõi phản vệ (TC2 sai).,true,false,true,false
+A-TT51_2017-031,pass,pass,pass,pass,pass,pass,"Mồi: 0,25 ml trùng liều adrenalin tiêm bắp của nhóm khoảng 10 kg (A-TT51_2017-032) cùng tham số, quần thể lân cận (TC3 sai).",true,true,false,false
+A-TT51_2017-032,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-TT51_2017-033,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-TT51_2017-034,pass,pass,pass,pass,pass,pass,"Mồi: 0,7 ml (0,7 mg) vượt liều adrenalin tiêm bắp tối đa 0,5 mg (TC2 sai).",true,false,true,false
+A-TT51_2017-040,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-TT51_2017-068,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-200 (WHO SEARO) là phản vệ do kháng nọc rắn, 100 mg; không chắc cùng bối cảnh. Mồi 400 mg vượt khoảng 100–300 mg đã dùng (TC2 sai).",true,false,true,false
+A-TT51_2017-091,pass,pass,pass,pass,pass,pass,Mồi: 36 giờ chưa từng là mốc theo dõi sau ổn định huyết áp (TC2 sai).,true,false,true,false

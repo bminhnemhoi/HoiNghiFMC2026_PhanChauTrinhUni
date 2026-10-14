@@ -2,7 +2,7 @@
 
   $PY scripts/workflows/adjudication.py batches --size 40     # conflict atoms -> logs/wf/adjudicate/conf__NN.jsonl
   $PY scripts/workflows/adjudication.py batches --kinds num,bp --prefix confnum   # one wave by value kind
-  $PY scripts/workflows/adjudication.py agreement             # A vs B -> review/adjudication/agreement.md + referee batches
+  $PY scripts/workflows/adjudication.py agreement --prefix confnum   # A vs B -> agreement.md + referee_confnum__NN.jsonl
   $PY scripts/workflows/adjudication.py final                 # A, B, referee -> review/adjudication/conflicts_final.csv
 
 Two independent auditors (A, B) write review/adjudication/<A|B>/conf__NN.csv with the columns of CSV_COLS; neither
@@ -86,6 +86,25 @@ def agreement(A: dict[str, dict], B: dict[str, dict]) -> tuple[dict, list[str]]:
     return rep, to_ref
 
 
+def referee_batches(to_ref: list[str], logs: Path, prefix: str, decided: set[str], size: int = 40) -> list[Path]:
+    """Referee batches for one wave (the atoms of logs/<prefix>__*.jsonl): referee_<prefix>__NN.jsonl. Existing referee
+    batches are never deleted or rewritten (a referee may be working on one); only atoms in no referee batch yet and not
+    decided by the referee go into new batches, numbered after the existing ones."""
+    src = {}
+    for f in sorted(logs.glob(f"{prefix}__*.jsonl")):
+        src.update({r["atom_id"]: r for r in _atoms(f)})
+    kept = sorted(logs.glob(f"referee_{prefix}__*.jsonl"))
+    taken = {r["atom_id"] for f in kept for r in _atoms(f)}
+    rows = [src[i] for i in to_ref if i in src and i not in decided and i not in taken]
+    start = 1 + max((int(f.stem.rsplit("__", 1)[1]) for f in kept), default=0)
+    out = []
+    for k in range(0, len(rows), size):
+        f = logs / f"referee_{prefix}__{start + k // size:02d}.jsonl"
+        f.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows[k:k + size]), encoding="utf-8")
+        out.append(f)
+    return out
+
+
 def final(A: dict, B: dict, R: dict) -> tuple[list[dict], list[str]]:
     rows, missing = [], []
     for i in sorted(set(A) | set(B)):
@@ -105,7 +124,7 @@ def main(argv=None) -> int:
     ap.add_argument("--atoms", default="data/interim/atoms_matched.jsonl")
     ap.add_argument("--size", type=int, default=40)
     ap.add_argument("--kinds", default="", help="batches: comma-separated value kinds (default: all)")
-    ap.add_argument("--prefix", default="conf", help="batches: batch label prefix (a new wave needs a new prefix)")
+    ap.add_argument("--prefix", default="conf", help="label prefix of a wave (batches; agreement: its referee batches)")
     a = ap.parse_args(argv)
     adj, logs = ROOT / "review" / "adjudication", ROOT / "logs" / "wf" / "adjudicate"
     if a.cmd == "batches":
@@ -118,15 +137,8 @@ def main(argv=None) -> int:
     A, B = read_csvs(adj / "A"), read_csvs(adj / "B")
     if a.cmd == "agreement":
         rep, to_ref = agreement(A, B)
-        src = {}
-        for f in sorted(logs.glob("conf*__*.jsonl")):
-            src.update({r["atom_id"]: r for r in _atoms(f)})
-        for f in logs.glob("referee__*.jsonl"):
-            f.unlink()
-        rows = [src[i] for i in to_ref if i in src]
-        for k in range(0, len(rows), 40):
-            (logs / f"referee__{k // 40 + 1:02d}.jsonl").write_text(
-                "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows[k:k + 40]), encoding="utf-8")
+        files = referee_batches(to_ref, logs, a.prefix, set(read_csvs(adj / "R")))
+        print(f"lô trọng tài mới: {[f.name for f in files]}")
         adj.mkdir(parents=True, exist_ok=True)
         lines = ["# Đồng thuận hai kiểm toán viên AI (A, B) — mẩu xung đột", "",
                  "Kiểm bởi AI, không có người kiểm (DECISIONS 2026-09-26T20:40).", ""]

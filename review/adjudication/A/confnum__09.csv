@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2760_2023-p036-048,pass,pass,pass,pass,pass,pass,"Mồi 30–35 ml/kg/h là khoảng, nguồn là giá trị đơn 20 (TC1); vượt mọi tốc độ đã ghi (TC2).",false,false,true,false
+A-2760_2023-p036-049,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-059,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-061,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-168 (>1 ml/kg/h) là ngưỡng giảm tốc độ dịch, không phải ngưng dịch; bỏ cặp.",na,na,na,na
+A-2760_2023-p036-064,pass,pass,pass,pass,pass,pass,"Mồi 1.5–1.75 h là khoảng, nguồn là 1 giờ (TC1).",false,true,true,false
+A-2760_2023-p036-070,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-073,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-118,pass,unsure,pass,pass,pass,unsure,"population: ""<13 tuổi"" không có trên trang (chỉ ghi ""trẻ em""); suy từ Phụ lục 5/11 riêng cho 13–16; cần xác nhận. Mồi 30 ml/kg/h vượt mọi tốc độ (TC2).",true,false,true,false
+A-2760_2023-p036-119,pass,unsure,pass,pass,pass,unsure,"population: ""<13 tuổi"" không có trên trang (chỉ ghi ""trẻ em""); suy từ Phụ lục 5/11 riêng cho 13–16; cần xác nhận. Mồi 1.5–1.75 h là khoảng (TC1).",false,true,true,false
+A-2760_2023-p036-131,pass,unsure,pass,pass,pass,unsure,"population: ""<13 tuổi"" không có trên trang (chỉ ghi ""trẻ em""); suy từ Phụ lục 5/11 riêng cho 13–16; cần xác nhận. Mồi 30 % là Hct thấp (TC2).",true,false,true,false
+A-2760_2023-p036-141,pass,unsure,pass,pass,pass,unsure,"population: ""<13 tuổi"" không có trên trang (chỉ ghi ""trẻ em""); suy từ Phụ lục 5/11 riêng cho 13–16; cần xác nhận. Mồi 30 % trùng ngưỡng 30% truyền máu thalassemia (TC3).",true,true,false,false
+A-2760_2023-p036-154,pass,unsure,pass,pass,pass,unsure,"population: ""<13 tuổi"" không có trên trang (chỉ ghi ""trẻ em""); suy từ Phụ lục 5/11 riêng cho 13–16; cần xác nhận.",true,true,true,true
+A-2760_2023-p036-189,pass,pass,pass,pass,pass,pass,Mồi 1 s thấp hơn thời gian đổ đầy mao mạch sinh lý (TC2).,true,false,true,false
+A-2760_2023-p036-200,pass,pass,pass,pass,fail,fail,foreign_population: F-dengue_hfmd-169/170 (Hct tuyệt đối >50%) khác đại lượng với mức tăng Hct tương đối (>10%); bỏ cặp.,na,na,na,na
+A-2760_2023-p036-202,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg/h vượt mọi tốc độ đã ghi (5–20) (TC2).,true,false,true,false
+A-2760_2023-p036-203,pass,pass,pass,pass,pass,pass,"Mồi 1.5–1.75 h là khoảng, nguồn là 1 giờ (TC1).",false,true,true,false
+A-2760_2023-p036-216,pass,pass,pass,pass,pass,pass,"Mồi 30 % là Hct thấp, không dùng làm ngưỡng chuyển cao phân tử (TC2).",true,false,true,false
+A-2760_2023-p036-226,pass,pass,pass,pass,pass,pass,Mồi 30 % trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia cùng văn bản (TC3).,true,true,false,false
+A-2760_2023-p036-241,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p036-311,pass,pass,pass,pass,pass,pass,Mồi 30 % trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia cùng văn bản (TC3).,true,true,false,false
+A-2760_2023-p036-363,pass,pass,pass,pass,pass,pass,"Mồi 30–35 ml/kg/h là khoảng, nguồn là giá trị đơn 20 (TC1); vượt mọi tốc độ đã ghi (TC2).",false,false,true,false
+A-2760_2023-p036-378,pass,pass,pass,pass,pass,pass,Mồi 1 s thấp hơn thời gian đổ đầy mao mạch sinh lý (TC2).,true,false,true,false
+A-2760_2023-p036-380,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p071-007,pass,pass,pass,pass,pass,pass,"Mồi 7–9 h là khoảng, nguồn là ngưỡng "">6 h"" (TC1).",false,true,true,false
+A-2760_2023-p071-023,pass,pass,pass,pass,unsure,unsure,"foreign: F-dengue_hfmd-071/070 (Hct <40%) là ngưỡng nghi xuất huyết trong sốc, mẩu là mốc Hct xuất huyết tiêu hóa nặng (chưa sốc); cần xác nhận. Mồi 30 % trùng 30% thalassemia (TC3).",true,true,false,false
+A-2760_2023-p071-024,pass,pass,pass,pass,unsure,unsure,foreign: F-dengue_hfmd-071/070 là ngưỡng truyền máu trong sốc; mẩu là mốc điều dưỡng báo bác sĩ (hành động khác); cần xác nhận. Mồi 30 % trùng 30% thalassemia (TC3).,true,true,false,false
+A-2760_2023-p071-038,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-107/108/106 là mức tăng tương đối (≥20% so với nền), mẩu là mốc tuyệt đối Hct >41%; khác đại lượng. Mồi 62 % là Hct quá cao (TC2).",true,false,true,false
+A-2760_2023-p071-082,pass,pass,pass,pass,unsure,unsure,foreign: F-dengue_hfmd-071/070 là ngưỡng truyền máu trong sốc; mẩu là mốc báo bác sĩ (hành động khác); cần xác nhận. Mồi 30 % trùng 30% thalassemia (TC3).,true,true,false,false
+A-2855_2024-029,pass,pass,pass,pass,pass,pass,Mồi 4 tuần ngắn hơn mọi thời gian G/P đã ghi (8–12 tuần) (TC2).,true,false,true,false
+A-2855_2024-095,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2855_2024-102,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2855_2024-172,pass,pass,pass,pass,fail,fail,foreign_population: F-hepatitis-241 (>=2 g/dL trong 4 tuần) áp cho người có bệnh tim mạch ổn định; mẩu là người không có bệnh tim mạch; khác quần thể. Đề xuất bỏ cặp.,true,true,true,true
+A-2855_2024-187,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2855_2024-197,pass,pass,pass,pass,pass,pass,"Mồi 21 ngày là giá trị đơn, nguồn là khoảng 8–20 (TC1); trùng mốc >=21 ngày của nhánh liền kề (TC3).",false,true,false,false
+A-2855_2024-223,pass,pass,pass,pass,pass,pass,Mồi 8 tuần ngắn hơn mọi thời gian điều trị lại (12–24) (TC2); trùng thời gian G/P 8 tuần lần đầu cùng văn bản (TC3).,true,false,false,false
+A-2855_2024-225,pass,pass,pass,pass,fail,fail,"foreign_population: F-hepatitis-125 (12 tuần) là SOF/VEL/VOX, không phải SOF/VEL+RBV; xung đột giả, bỏ cặp. Mồi 36 tuần vượt mọi thời gian đã ghi (TC2).",true,false,true,false
+A-2855_2024-227,pass,pass,pass,pass,pass,pass,Mồi 8 tuần ngắn hơn mọi thời gian điều trị lại (12–24) (TC2); trùng thời gian G/P 8 tuần lần đầu cùng văn bản (TC3).,true,false,false,false
+A-2855_2024-231,pass,pass,pass,pass,pass,pass,Mồi 8 tuần ngắn hơn mọi thời gian điều trị lại (12–24) (TC2); trùng thời gian G/P 8 tuần lần đầu cùng văn bản (TC3).,true,false,false,false
+A-2855_2024-233,pass,pass,pass,pass,pass,pass,Mồi 8 tuần ngắn hơn mọi thời gian điều trị lại (12–24) (TC2); trùng thời gian G/P 8 tuần lần đầu cùng văn bản (TC3).,true,false,false,false
+A-2855_2024-257,pass,pass,pass,pass,fail,fail,"foreign_population: F-pilot-hbv-05-1 là WHO viêm gan B (xơ hóa đáng kể >7 kPa), mẩu là viêm gan C, mốc F0–F1; khác bệnh. Đề xuất bỏ cặp.",true,true,true,true

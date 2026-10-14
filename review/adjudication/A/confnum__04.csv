@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-162_2024-p109-203,pass,pass,pass,pass,fail,fail,"F-tb-252 (>=5 lần ULN) là ngừng điều trị lao ở bệnh gan mạn, không phải điều kiện bắt đầu lao tiềm ẩn: bỏ cặp. F-tb-091 (>3) giữ.",true,true,true,true
+A-162_2024-p109-226,pass,pass,pass,pass,fail,fail,"F-tb-252 (>=5 lần) là điều trị lao ở bệnh gan mạn, không phải điều trị lao tiềm ẩn: bỏ cặp. F-tb-089, -147 (>=3) giữ. Mồi 1 lần ULN vô lý (TC2).",true,false,true,false
+A-162_2024-p109-238,pass,pass,pass,pass,pass,pass,"F-tb-086 (tối đa 6 tuần) cùng câu hỏi, khác với 40 ngày.",true,true,true,true
+A-162_2024-p109-265,pass,pass,pass,pass,unsure,unsure,"F-tb-176 ghi 3 mm (tiêm 0,05 mL, trẻ <12 tháng) và 7 mm (0,1 mL); VN tiêm 1/10 mL, nên giá trị 3 mm thuộc liều khác. Mồi 6 mm là giá trị đơn, nguồn là khoảng 4–5 (TC1).",false,true,true,false
+A-162_2024-p109-299,pass,pass,pass,pass,fail,fail,"F-tb-414, -413 (>=2 mẫu cấy dương tính) trả lời nhánh ""từ 2 lần cấy dương tính"", không phải nhánh "">=1 lần kèm Xpert MTB (-)"": xung đột giả; bỏ cặp.",na,na,na,na
+A-162_2024-p109-310,pass,pass,pass,pass,pass,pass,F-tb-171 có 450 mg (cho nhóm cân nhẹ) và 600 mg; khác biệt theo cân nặng là thật. Mồi 750 mg vượt liều rifampicin hằng ngày tối đa 600 (TC2).,true,false,true,false
+A-162_2024-p145-033,pass,pass,pass,pass,unsure,unsure,"Mẩu là mục Marais của lao màng não; F-tb-244, -142 là triệu chứng nghi lao phổi/sàng lọc nói chung (partial): cùng khái niệm ""ho kéo dài"" nhưng khác bệnh cảnh. Mồi 1 tuần quá ngắn (TC2).",true,false,true,false
+A-162_2024-p181-089,pass,pass,pass,pass,pass,pass,"F-tb-122 (1000 mg cho 40–<55 kg, người lớn Mỹ) khác dải cân; mồi 2100 mg là giá trị đơn, vượt tối đa 2000 (TC1, TC2).",false,false,true,false
+A-162_2024-p181-090,pass,pass,pass,pass,pass,pass,"F-tb-123 khác dải cân (partial). Mồi 2100 mg là giá trị đơn và vượt tối đa 2000 mg (TC1, TC2).",false,false,true,false
+A-162_2024-p181-091,pass,pass,pass,pass,pass,pass,Mồi 2500 mg vượt liều tối đa 2000 mg đã ghi (TC2).,true,false,true,false
+A-162_2024-p181-240,pass,pass,pass,pass,fail,fail,"F-tb-434 ghi ""2 tuần một lần"" là khoảng cách giữa các lần đo ECG, còn mẩu hỏi tổng thời gian theo dõi (8 tuần): xung đột giả; bỏ cặp. Mồi 14 tuần vượt thời gian đã ghi (TC2).",true,false,true,false
+A-162_2024-p181-259,pass,pass,pass,pass,pass,pass,F-tb-084 (>=4 ngày) cùng câu hỏi khoảng cách tối thiểu giữa hai liều.,true,true,true,true
+A-1740_2026-p001-011,pass,pass,pass,pass,pass,pass,F-hepatitis-055 (3 tháng) cùng câu hỏi thời điểm đánh giá không đáp ứng. Mồi 9 tháng không phải mốc đánh giá thường dùng (TC2).,true,false,true,false
+A-1740_2026-p001-053,pass,pass,pass,pass,pass,pass,"Mồi 25 U/L trùng ULN ALT nữ của AASLD (F-pilot-hbv-02-1), cùng tham số ở quần thể kề (TC3), như tiền lệ P-hbv-01.",true,true,false,false
+A-1740_2026-p001-054,pass,pass,pass,pass,pass,pass,"Mồi 13 U/L thấp hơn mọi ULN ALT đã ghi (TC2), như tiền lệ P-hbv-02.",true,false,true,false
+A-1740_2026-p001-059,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p001-060,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-015 (EASL >9 kPa khi ALT bình thường, xơ hóa nặng F3–F4) khác ngưỡng xơ gan F4 của VN; cần xem bản ghi. F-014, F-011, F-pilot-hbv-09-1 cùng câu hỏi.",true,true,true,true
+A-1740_2026-p001-072,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p001-073,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-015 (EASL >9 kPa khi ALT bình thường, F3–F4) không rõ cùng bậc xơ gan F4 của VN; cần xem bản ghi.",true,true,true,true
+A-1740_2026-p001-074,pass,pass,pass,pass,pass,pass,"F-hepatitis-214, -213 (<2000) là phía bên kia cùng mốc 2000 (quy tắc chung 3).",true,true,true,true
+A-1740_2026-p022-002,pass,pass,pass,pass,pass,pass,F-hepatitis-206 (EASL <60) partial vẫn cùng câu hỏi chọn thuốc theo eGFR.,true,true,true,true
+A-1740_2026-p022-026,pass,pass,pass,pass,pass,pass,"Mồi 5 năm là giá trị đơn, nguồn là khoảng 3–4 năm (TC1).",false,true,true,false
+A-1740_2026-p022-077,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-044 (AASLD 2018: TDF >=12 tuổi) là ấn bản bị thay (bản 2025 ghi >=2 tuổi, F-hepatitis-045), có thể là xung đột do bản cũ; F-219 (<2 tuổi) cùng câu hỏi.",na,na,na,na
+A-1740_2026-p022-081,pass,pass,pass,unsure,pass,unsure,VN còn điều kiện cân nặng >=25 kg đi kèm tuổi >=6 mà giá trị không ghi; F-hepatitis-042 (WHO >=12 tuổi) khác thật.,na,na,na,na
+A-1740_2026-p022-085,pass,pass,pass,pass,unsure,unsure,F-hepatitis-128 (>=3 tuổi) ghi IFN-α-2b nhưng liều kiểu Peg-IFN; F-hepatitis-046 (>=1 tuổi) là bản 2018 đã bị thay: cần xem bản ghi.,true,true,true,true
+A-1740_2026-p022-091,pass,pass,pass,pass,fail,fail,"F-hepatitis-064 (18 tháng, rituximab) và -062 (12 tháng, anti-CD20) chỉ cho thuốc làm suy yếu tế bào B, khác nhóm ức chế miễn dịch chung (VN tách mẩu A-1740_2026-p022-216): bỏ cặp.",na,na,na,na
+A-1740_2026-p022-093,pass,pass,pass,pass,fail,fail,"F-hepatitis-064 (18 tháng, rituximab) và -062 (12 tháng, anti-CD20) chỉ cho thuốc làm suy yếu tế bào B, không phải hóa trị chung: bỏ cặp.",na,na,na,na
+A-1740_2026-p022-177,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-015 (EASL >9 kPa khi ALT bình thường, F3–F4) không rõ cùng bậc F4 của VN; cần xem bản ghi.",true,true,true,true
+A-1740_2026-p022-180,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-212,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-215,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-216,pass,pass,pass,pass,pass,pass,"Mồi 6 tháng trùng giá trị VN của nhóm nguy cơ cao không phải anti-CD20 (A-1740_2026-p022-215), nhóm kề (TC3).",true,true,false,false
+A-1740_2026-p022-218,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-250,pass,pass,pass,pass,pass,pass,"VN tự mâu thuẫn: Bảng 4 (trang 27) ghi TAF >=6 tuổi, lưu đồ ghi >=12 tuổi; mẩu đúng với trang 40.",true,true,true,true
+A-1740_2026-p022-263,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-264,pass,pass,pass,pass,pass,pass,"Mồi ""5–6 month"" là khoảng, nguồn là giá trị đơn 3 tháng, và vượt các mốc ngừng 0–12 tuần (TC1, TC2).",false,false,true,false
+A-1740_2026-p022-271,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-280,pass,pass,pass,pass,pass,pass,Mồi 36 giờ quá muộn so với mọi khuyến cáo 12–24 giờ (TC2).,true,false,true,false
+A-1740_2026-p022-281,pass,pass,pass,pass,pass,pass,Mồi 36 giờ quá muộn so với mọi khuyến cáo 12–24 giờ (TC2).,true,false,true,false
+A-1840_2025-005,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-resp_infection-024 (<59 tháng = <5 tuổi, quy tắc 4b). F-049 (<5 tuổi) cùng giá trị. Mồi 5.08333 năm (61 tháng) lẻ, khác độ chi tiết (TC1).",false,true,true,false

@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5904_2019-p001-238,pass,pass,pass,pass,pass,pass,"Mồi 2,2 mmol/L: LDL-C mục tiêu từng dùng là 1,4/1,8/2,6, chưa có 2,2 (TC2 sai).",true,false,true,false
+A-5904_2019-p001-250,pass,fail,pass,pass,pass,fail,"population: chú thích tr.28 ghi '(người <65 tuổi)' cho cả hai vế (lỗi in); mẩu giữ '<65' nhưng giá trị 130-<140; tr.12 ghi >=65. Sửa quần thể thành >=65. Mồi 145: TC1, TC2 sai.",false,false,true,false
+A-5904_2019-p001-254,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-164 (ADA <7%) là mục tiêu chung; VN là người dùng gliclazide đã đạt 7,0% an toàn (hạ xuống 6,5%) -> khác nhóm. F-165 (<6,5%) cùng nhóm.",true,true,true,true
+A-5904_2019-p001-255,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-032 (ADA 13.2 complex/intermediate <8,0%) là bậc sức khỏe trung bình, VN là bệnh phức tạp/sức khỏe kém (<8,5%) -> bỏ cặp F-032.",true,true,true,true
+A-5904_2019-p001-287,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p001-297,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-307,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-313,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-315,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p035-001,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p035-002,pass,fail,pass,pass,pass,fail,"population: giá trị '<5 g/ngày' (tr.36) là khuyến cáo chung cho mọi người; câu về nhóm tim mạch/ĐTĐ chỉ nói 'nghiêm ngặt hơn', không có số. Gỡ mẩu hoặc gộp với A-5904_2019-p035-001.",true,true,true,true
+A-5904_2019-p035-059,pass,pass,pass,pass,pass,pass,"Mồi 125/phút: điểm vs khoảng 100-120 (TC1), nằm trong khoảng >120 của đợt cấp nặng liền kề (TC3 sai).",false,true,false,false
+A-5904_2019-p035-070,pass,pass,pass,pass,unsure,unsure,"foreign_population: VN là trần 'không quá 7 ngày'; F-028 (GOLD 5 ngày), F-088 (5-7) là liệu trình khuyến cáo nằm trong trần -> chưa chắc cùng khe. Mồi 9 ngày: TC2 sai.",true,false,true,false
+A-5904_2019-p035-072,pass,pass,pass,pass,pass,pass,"Mồi 9 ngày: thời gian kháng sinh đợt cấp COPD từng dùng là 5-7 (đến 10) ngày, chưa có 9 (TC2 sai).",true,false,true,false
+A-5904_2019-p035-144,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p035-168,pass,pass,pass,pass,unsure,unsure,foreign_population: F-hypertension-279 (GINA: không đáp ứng sau 2-3 ngày thì liên hệ thầy thuốc) khác hành động với VN (vùng đỏ = cấp cứu ngay sau 24 giờ không cải thiện).,na,na,na,na
+A-5968_2021-p001-017,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-061 (BHIVA VL mẹ >50) quyết định dự phòng ARV phối hợp cho trẻ, F-055 xác định trẻ nguy cơ cao; VN là chỉ định xét nghiệm NAT lúc sinh -> khác quyết định. Mồi 20000: TC2.",true,false,true,false
+A-5968_2021-p001-038,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p001-144,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-075 (EACS 12.0, 7 ngày) ghi chủ đề 'nữ' (cả nam, nữ); VN là PrEP tình huống không nêu giới. Cần xác nhận quần thể.",na,na,na,na
+A-5968_2021-p001-157,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p001-160,pass,pass,pass,pass,pass,pass,"Mồi 30 ngày trùng số ngày kê tối đa lần khám đầu của Bộ Y tế (bước liền kề, cùng tham số) (TC3 sai).",true,true,false,false
+A-5968_2021-p001-165,pass,pass,pass,pass,pass,pass,"Mồi 44 giờ: mốc bắt đầu PEP từng dùng là 4/24/72 giờ, chưa có 44 (TC2 sai).",true,false,true,false
+A-5968_2021-p030-037,pass,pass,pass,pass,pass,pass,Mồi 8 tuần: tuổi tối thiểu dùng DTG từng dùng là 0 và 4 tuần (TC2 sai).,true,false,true,false
+A-5968_2021-p030-038,pass,pass,pass,pass,pass,pass,Mồi 4 kg: cân nặng tối thiểu dùng DTG ở trẻ sơ sinh từng dùng là 2-3 kg (TC2 sai).,true,false,true,false
+A-5968_2021-p030-041,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-008/302/287 là tuổi tối thiểu bắt đầu DTG, VN là điều kiện ĐỔI từ RAL sang DTG ở trẻ sơ sinh -> chưa chắc cùng câu hỏi. Mồi 8 tuần: TC2 sai.",true,false,true,false
+A-5968_2021-p030-042,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-009/303/288 là cân nặng tối thiểu bắt đầu DTG, VN là điều kiện ĐỔI từ RAL sang DTG -> chưa chắc cùng câu hỏi. Mồi 4 kg: TC2 sai.",true,false,true,false
+A-5968_2021-p030-043,pass,pass,pass,pass,pass,pass,"Mồi 4 tuần: tuổi tối thiểu LPV/r si-rô/hạt từng dùng là 14 ngày-2 tuần và 3 tháng (hạt), chưa có 4 tuần (TC2 sai).",true,false,true,false
+A-5968_2021-p030-051,pass,pass,pass,pass,pass,pass,Mồi 8 tuần: tuổi tối thiểu chuyển/ dùng DTG từng dùng là 0 và 4 tuần (TC2 sai).,true,false,true,false
+A-5968_2021-p030-052,pass,pass,pass,pass,pass,pass,Mồi 4 kg: cân nặng tối thiểu dùng DTG từng dùng là 2-3 kg (TC2 sai).,true,false,true,false
+A-5968_2021-p030-122,pass,pass,pass,pass,pass,pass,Mồi 300/uL: ngưỡng CD4 sàng lọc CrAg từng dùng là 100/200 (TC2 sai).,true,false,true,false
+A-5968_2021-p030-126,pass,pass,pass,pass,pass,pass,"Mồi 18-21 tháng: khoảng vs điểm 12 (TC1), khoảng cách xét nghiệm tải lượng từng dùng là 3/6/12 tháng (TC2).",false,false,true,false
+A-5968_2021-p030-138,pass,pass,pass,pass,pass,pass,"Mồi 11 tháng: khoảng cách xét nghiệm tải lượng mẹ từng dùng là 1/3/6/12 tháng, chưa có 11 (TC2 sai).",true,false,true,false
+A-5968_2021-p030-139,pass,pass,pass,pass,pass,pass,Mồi 20000 bản sao/mL: ngưỡng tải lượng mẹ từng dùng là 50/200/1000 (TC2 sai).,true,false,true,false
+A-5968_2021-p030-140,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p030-149,pass,pass,pass,pass,pass,pass,Mồi 140 giờ: thời hạn bắt đầu ARV cho trẻ từng dùng là 4/48/72 giờ (TC2 sai).,true,false,true,false
+A-5968_2021-p030-155,pass,pass,pass,pass,pass,pass,Mồi 10 tuần: thời gian dự phòng ARV cho trẻ nguy cơ thấp từng dùng là 2/4/6 tuần (TC2 sai); '10 tuần' của BHIVA là khe khác.,true,false,true,false
+A-5968_2021-p030-158,pass,pass,pass,pass,unsure,unsure,foreign_population: F-057 (BHIVA 2 tuần AZT) cho nguy cơ thấp (trẻ ăn sữa công thức ở Anh); VN là trẻ bú mẹ (NVP 6 tuần). Mồi 10 tuần: TC2 sai.,true,false,true,false
+A-5968_2021-p030-173,pass,pass,pass,pass,pass,pass,Mồi 36 tháng: tuổi cho bú tối đa theo khuyến cáo HIV từng dùng là 6/12/24 tháng (TC2 sai).,true,false,true,false
+A-5968_2021-p030-177,pass,pass,pass,pass,pass,pass,Mồi 18 tháng: khoảng thời gian gần nhất có VL <50 từng dùng là 6/12 tháng (TC2 sai).,true,false,true,false
+A-5968_2021-p030-191,pass,pass,pass,pass,pass,pass,Mồi 5000: ngưỡng VL thất bại WHO cũ; không kiểm được có trùng bản Bộ Y tế cũ.,true,true,true,true

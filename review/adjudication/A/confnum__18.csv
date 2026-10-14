@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p088-122,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-125,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-182 gộp cả 25–49 và 50–65 (nhóm 50–65 thuộc mẩu -126); chỉ F-181 trả lời 25–49 và trùng giá trị. Đề xuất bỏ F-182 khỏi mẩu này.,true,false,true,false
+A-5968_2021-p088-126,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-182 gồm 25–49 và 50–65; phần 50–65 trùng Bộ Y tế, phần 25–49 là slot khác (-125) nên xung đột giả. Đề xuất bỏ cặp.",true,false,true,false
+A-5968_2021-p088-130,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p088-158,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-162,pass,pass,pass,pass,fail,fail,"F-diabetes_obesity-269/-213 là >=150 phút/TUẦN (quần thể ĐTĐ); mẩu 30 phút/NGÀY, tương đương ~150 phút/tuần: khác đại lượng, không phải xung đột. Đề xuất bỏ cặp.",na,na,na,na
+A-5968_2021-p088-164,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-165,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-177,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p088-178,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-185,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p088-209,pass,unsure,pass,pass,pass,unsure,"Bảng 27 chia hàng CD4 <200 và >=200; ô thương hàn 'nhắc lại 3 năm' thuộc hàng <200, mẩu không ghi. F-253 có cả Ty21a uống (không dùng cho HIV). Xem ảnh tr.107.",true,true,true,true
+A-5968_2021-p088-234,pass,pass,pass,pass,pass,pass,,false,false,true,false
+A-5968_2021-p117-049,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-082,pass,pass,pass,pass,unsure,unsure,F-hiv_pmtct-150 (>=3 tháng) là pellets 40/10 mg; mẩu nói 'dạng gói' - chưa chắc cùng chế phẩm.,true,true,true,true
+A-5968_2021-p117-088,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-089,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-095,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-137,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-175,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-178,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-192,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-193,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-211,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-451 là cột 10–<15 kg (khác nhóm 14–19,9 kg của mẩu; chỉ trùng 14–<15 kg); F-452 (15–<20 kg) có cùng giá trị 10 ml. Đề xuất bỏ F-451.",true,true,true,true
+A-5968_2021-p117-214,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-460 là cột 10–<15 kg (0,5 viên), khác nhóm 14–19,9 kg của mẩu; F-461 (15–<20 kg) trùng 1 viên. Đề xuất bỏ F-460.",true,true,true,true
+A-5968_2021-p117-225,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-226,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-241,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-255,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-271,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p117-272,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-538/-539 là clotrimazole 500 mg liều duy nhất; mẩu là viên 100 mg nhiều ngày (7 tối). Giữ F-535/-537 (nhiều ngày). Đề xuất bỏ 538/539.,na,na,na,na
+A-5968_2021-p117-279,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-280,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-294,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-295,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-299,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-319,pass,pass,pass,pass,unsure,unsure,"Mẩu (valaciclovir 500 mg, herpes tái phát) không nêu HIV, HIV chỉ ghi cho famciclovir; F-hiv_pmtct-577 (1 g x2/ngày) là phác đồ cho người nhiễm HIV. Cần xác nhận quần thể.",na,na,na,na
+A-5968_2021-p117-369,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-370,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-378,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-609 (erythromycin 7 ngày) chỉ cho niệu đạo/cổ tử cung, không phải hậu môn trực tràng; F-608 khớp. Đề xuất bỏ F-609. Mồi 21 ngày có trong span (doxycyclin LGV).",true,true,false,false

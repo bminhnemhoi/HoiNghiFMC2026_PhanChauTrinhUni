@@ -37,5 +37,5 @@ A-2388_2024-p129-140,pass,pass,pass,pass,unsure,unsure,"Đơn vị VN ghi ""g/kg
 A-2388_2024-p129-172,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-2388_2024-p129-173,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-2388_2024-p161-100,pass,pass,pass,pass,pass,pass,F-ckd-319 partial (18 tháng–4 năm) cùng slot thời gian duy trì.,true,true,true,true
-A-2388_2024-p161-167,pass,unsure,pass,pass,pass,unsure,"span ghi ""<120 mmHg cho người > 50 tuổi"" và ""18–49 tuổi"" nhưng quần thể mẩu là "">= 50 tuổi""; tuổi đúng 50 không nằm trong cả hai nhóm. Đề xuất ghi >50.",true,false,false,false
+A-2388_2024-p161-167,pass,unsure,pass,pass,pass,unsure,"span ghi ""<120 mmHg cho người > 50 tuổi"" và ""18–49 tuổi"" nhưng quần thể mẩu là "">= 50 tuổi""; tuổi đúng 50 không nằm trong cả hai nhóm. Đề xuất ghi >50.",true,true,false,false
 A-2760_2023-p001-016,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-088 partial (CDC >65, yếu tố xã hội), cùng slot ngưỡng tuổi nhập viện.",true,true,true,true

@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2760_2023-p001-017,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-038,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-048,pass,pass,pass,pass,pass,pass,F-015 (CDC 10 ml/kg/h) partial; cùng slot tốc độ khởi đầu.,na,na,na,na
+A-2760_2023-p001-053,pass,pass,pass,pass,pass,pass,"F-168 partial (CDC >1 ml/kg/h, mọi tuổi) cùng slot.",true,false,true,false
+A-2760_2023-p001-065,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-066,pass,pass,pass,pass,pass,pass,"Span ghi ""hiệu áp = 25 mmHg"" (nguyên văn); ghi nhận có thể là ký hiệu bị mất, nhưng mẩu khớp span. Cặp nước ngoài <=20/<20.",true,true,true,true
+A-2760_2023-p001-074,pass,pass,pass,pass,pass,pass,F-026 partial (SEARO 10 ml/kg/h).,true,false,true,false
+A-2760_2023-p001-075,pass,pass,pass,pass,pass,pass,"F-027 CDC partial (20 ml/kg trong 15–30 phút, gộp tuổi).",false,false,true,false
+A-2760_2023-p001-081,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-083,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-086,pass,pass,pass,pass,pass,pass,F-168 partial (CDC >1 ml/kg/h).,true,false,true,false
+A-2760_2023-p001-096,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-098,pass,pass,pass,pass,pass,pass,"F-044 SEARO 10 ml/kg (độ IV, partial) cùng slot liều dịch đầu.",true,false,true,false
+A-2760_2023-p001-111,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-156,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p001-170,pass,pass,pass,pass,pass,pass,Tiêu chí ra sốc (<2 s) và ngưỡng chẩn đoán sốc nước ngoài (>2/3 s) cùng một mốc CRT.,true,false,true,false
+A-2760_2023-p001-185,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-189,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-191,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p001-198,pass,pass,pass,pass,pass,pass,Nhóm thalassemia; nguồn nước ngoài tổng quát (không tách thalassemia) partial.,true,false,true,false
+A-2760_2023-p001-199,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-202,pass,pass,pass,pass,unsure,unsure,F-dengue_hfmd-089 (CDC <90 mmHg) chỉ áp cho trẻ >=10 tuổi; VN là trẻ >1 tuổi (<70). Cần xác nhận cùng nhóm tuổi.,true,false,true,false
+A-2760_2023-p001-206,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-228,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-264,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p001-302,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p001-323,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p001-324,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-327,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-431,pass,pass,pass,pass,pass,pass,F-pilot-dengue-01-1/2 trùng nội dung với F-030/031.,true,false,true,false
+A-2760_2023-p001-434,pass,pass,pass,pass,pass,pass,"F-056/055 (10 ml/kg/h) trùng giá trị VN, không tính xung đột; xung đột với F-034/035.",true,true,false,false
+A-2760_2023-p001-443,pass,pass,pass,pass,pass,pass,F-072 partial (ngưỡng Hct theo giới).,true,true,false,false
+A-2760_2023-p001-445,pass,pass,pass,pass,fail,fail,VN là mức GIẢM Hct tương đối (<20% so với lúc vào sốc); F-dengue_hfmd-169/170 là Hct tuyệt đối >50% (bolus keo thứ 3). Không cùng câu hỏi; bỏ cặp 169/170.,na,na,na,na
+A-2760_2023-p001-470,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p001-535,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-106/107/108 (>=20%) là tiêu chí cô đặc máu chung (DHF), partial; cùng slot Hct tăng.",na,na,na,na
+A-2760_2023-p036-005,pass,pass,pass,pass,pass,pass,F-099/098/097 (48 h) và F-101/100 (24 h); cùng slot.,true,true,true,true
+A-2760_2023-p036-014,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p036-027,pass,pass,pass,pass,pass,pass,"Phụ lục 4 ghi ""trẻ em""; quần thể dưới 13 tuổi theo cấu trúc Phụ lục 4/5, chấp nhận.",true,false,true,false
+A-2760_2023-p036-028,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-038,pass,pass,pass,pass,pass,pass,"F-095/096 (>=0,5) trùng VN; xung đột với F-168 (>1).",na,na,na,na

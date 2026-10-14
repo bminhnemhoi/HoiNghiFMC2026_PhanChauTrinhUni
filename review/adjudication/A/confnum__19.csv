@@ -1,0 +1,38 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p117-396,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-411,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-413,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-6101_2019-006,pass,pass,pass,pass,fail,fail,F-malaria_whitmore-125 (TKTW/phình mạch >=8 tuần) và -120 (áp xe sâu >=4 tuần) là nhóm riêng; mẩu là 'mọi trường hợp'. Đề xuất bỏ 125 và 120.,false,true,true,false
+A-6101_2019-007,pass,pass,pass,pass,fail,fail,"Xung đột chỉ do F-malaria_whitmore-117 (6 tháng, nhóm TKTW/phình mạch); mẩu 'mọi trường hợp' (3 tháng). F-115/-121/-134/-155 trùng giá trị. Đề xuất bỏ F-117.",na,na,na,na
+A-6101_2019-026,pass,pass,pass,pass,fail,fail,"F-whitmore-110/-133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4–8 tuần; F-125/-120 là nhóm nhiễm trùng riêng. Đề xuất bỏ 4 cặp.",false,true,true,false
+A-6101_2019-027,pass,pass,pass,pass,fail,fail,"F-whitmore-110/-133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4–8 tuần (sốc); F-125/-120 là nhóm nhiễm trùng riêng. Đề xuất bỏ 4 cặp.",false,true,true,false
+A-6101_2019-041,pass,pass,pass,pass,pass,pass,,false,true,true,false
+A-6101_2019-045,pass,pass,pass,pass,fail,fail,Xung đột chỉ do F-malaria_whitmore-133/-110 (khuyến cáo chung); dòng viêm tủy xương F-118 (>=6 tuần) trùng giá trị. Đề xuất bỏ F-133/-110.,false,false,true,false
+A-6101_2019-046,pass,pass,pass,pass,fail,fail,Xung đột chỉ do F-whitmore-115/-134/-155 (duy trì chung >=3 tháng); dòng viêm tủy xương F-119/-157 (6 tháng) trùng giá trị. Đề xuất bỏ F-115/-134/-155.,true,false,true,false
+A-6101_2019-047,pass,pass,pass,pass,fail,fail,Xung đột chỉ do F-whitmore-115/-134/-155 (duy trì chung); dòng TKTW F-117/-156 (6 tháng) trùng giá trị. Đề xuất bỏ F-115/-134/-155.,true,false,true,false
+A-6101_2019-048,pass,pass,pass,pass,fail,fail,Xung đột chỉ do F-malaria_whitmore-133/-110 (chung); dòng áp xe sâu F-120 (>=4 tuần) trùng giá trị. Đề xuất bỏ F-133/-110.,false,true,true,false
+A-6101_2019-050,pass,pass,pass,pass,fail,fail,Xung đột chỉ do F-malaria_whitmore-133/-110 (chung); dòng viêm khớp/áp xe sâu F-120 (>=4 tuần) trùng giá trị. Đề xuất bỏ F-133/-110.,false,true,true,false
+A-6101_2019-052,pass,pass,pass,pass,fail,fail,Xung đột chỉ do F-malaria_whitmore-133/-110 (chung); dòng phình mạch F-125 (>=8 tuần) trùng giá trị. Đề xuất bỏ F-133/-110.,false,false,true,false
+A-6101_2019-067,pass,pass,pass,pass,fail,fail,Xung đột chỉ do F-malaria_whitmore-133/-110 (chung); dòng TKTW F-116 (>=8 tuần) trùng giá trị. Đề xuất bỏ F-133/-110.,false,false,true,false
+A-678_2025-003,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-105 và F-hepatitis-077 (<=12 h) là cho trẻ mẹ HBsAg dương; mẩu là mọi trẻ sơ sinh. F-106 (<=24 h, mẹ âm) khớp. Đề xuất bỏ 105/077.",true,false,true,false
+A-678_2025-012,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-678_2025-013,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-678_2025-038,pass,pass,pass,pass,pass,pass,,false,false,true,false
+A-678_2025-044,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-678_2025-047,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-678_2025-077,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-678_2025-111,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-678_2025-113,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-057 (EACS zidovudine 2 tuần, mẹ ARV >=10 tuần, VL<50) không nêu bú mẹ; mẩu là nguy cơ thấp CÓ bú mẹ (NVP 6 tuần). Cần xác nhận quần thể.",true,false,true,false
+A-678_2025-119,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-051 là TỔNG 12 tuần; mẩu là giai đoạn tiếp theo (6 tuần), đã có F-276 (thêm 6 tuần) tách ra khớp. Đề xuất bỏ F-051.",na,na,na,na
+A-678_2025-128,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-678_2025-140,pass,pass,pass,pass,pass,pass,,false,true,true,false
+A-678_2025-146,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-068 (>=18 tháng) là tuổi xét nghiệm kháng thể, không phải khoảng sau khi ngừng bú; F-258 (>=3 tháng) khớp và trùng giá trị. Đề xuất bỏ F-068.",na,na,na,na
+A-TT51_2017-018,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-TT51_2017-022,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-TT51_2017-031,pass,pass,pass,pass,unsure,unsure,"Mẩu theo cân nặng (<10 kg); F-acute_infect_tox-032/-033 (WHO 2009: 120/50 ug) và F-pilot-anaphylaxis-03-1 (<6 tháng) theo tuổi, khác khung. Cần chọn bản ghi đúng khung.",true,true,false,false
+A-TT51_2017-032,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-TT51_2017-033,pass,pass,pass,pass,unsure,unsure,20 kg nằm ranh 6 tuổi: F-acute_infect_tox-020/-002/-031 (6–12 t) và -021/-003/-032 (<=6 t) khác khung; cần chọn bản ghi theo cân nặng.,true,true,true,true
+A-TT51_2017-034,pass,pass,pass,pass,unsure,unsure,">30 kg: F-acute_infect_tox-030/-003 và F-pilot-ocr-03-1/-03-2 (500 ug, >12 t/người lớn) khác khung tuổi; F-020/-002 (0,3 mg, 6–12 t) khớp. Cần chọn.",true,false,true,false
+A-TT51_2017-040,pass,pass,pass,pass,unsure,unsure,"F-acute_infect_tox-035 (500 ug, WHO 2009 bước 1) là liều TM khởi đầu; mẩu là sau thất bại tiêm bắp, chưa có đường TM; F-007 (50 ug) khớp hơn.",na,na,na,na
+A-TT51_2017-068,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-TT51_2017-091,pass,pass,pass,pass,pass,pass,,true,false,true,false

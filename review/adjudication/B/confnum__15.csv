@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5642_2015-p030-118,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5642_2015-p030-122,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5642_2015-p030-141,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-123 (Pocket book, ciprofloxacin trẻ em 15 mg/kg x3 ngày) là trẻ em; VN dùng liều cố định người lớn, không nêu tuổi. Cân nhắc bỏ F-123 hoặc ghi rõ quần thể.",true,true,true,true
+A-5642_2015-p030-161,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-resp_infection-024 (WHO <59 tháng ≡ <5 tuổi, quy tắc 4b) -> fail. Mồi 5,08333 tuổi: độ chính xác lạ (TC1), không phải ngưỡng từng dùng (TC2).",false,false,true,false
+A-5642_2015-p030-184,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5642_2015-p030-186,pass,pass,pass,pass,pass,pass,Mồi 2 mg/kg trùng liều Bộ Y tế bậc tuổi liền kề (0-1 tháng) cùng tham số (TC3 sai).,true,true,false,false
+A-5642_2015-p030-188,pass,pass,pass,pass,pass,pass,"Mồi 2,5 mg/kg trùng liều Bộ Y tế bậc tuổi liền kề (>1-3 tháng) cùng tham số (TC3 sai).",true,true,false,false
+A-5642_2015-p030-210,pass,pass,pass,pass,pass,pass,"Mồi 13 ngày: thời gian dự phòng từng dùng là 7/10/14 ngày, chưa có 13 (TC2 sai).",true,false,true,false
+A-5642_2015-p059-171,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5642_2015-p059-182,pass,pass,pass,pass,pass,pass,"Mồi 17-19 ngày: chưa từng là thời gian quinolon cho thương hàn (10-14, tối đa 21) (TC2 sai).",true,false,true,false
+A-5642_2015-p059-294,pass,pass,pass,pass,pass,pass,Mồi 10 giờ: ceftazidim chỉ dùng mỗi 6/8 giờ (TC2 sai).,true,false,true,false
+A-5642_2015-p059-297,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-001,pass,pass,pass,pass,pass,pass,Mồi 150/100: chưa từng là ngưỡng chẩn đoán/quản lý THA người trưởng thành (TC2 sai).,true,false,true,false
+A-5904_2019-p001-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-009,pass,pass,pass,pass,pass,pass,"Mồi 86: điểm vs khoảng 80-84 (TC1), nằm trong khoảng 85-89 của bậc HA bình thường cao liền kề (TC3 sai).",false,true,false,false
+A-5904_2019-p001-010,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-174 (AHA 'elevated' 120-129) tương ứng 'HA bình thường' của VN, không phải 'bình thường cao'. Mồi 140-160 chồng khoảng THA độ 1 liền kề (TC3 sai).",true,true,false,false
+A-5904_2019-p001-011,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-175 (AHA elevated <80) khác bậc với 'bình thường cao' 85-89; F-176 (JNC7 tiền THA 80-89) tương ứng hơn. Mồi 94: điểm (TC1), nằm trong THA độ 1 (TC3 sai).",false,true,false,false
+A-5904_2019-p001-012,pass,pass,pass,pass,pass,pass,Mồi 160-180 chồng khoảng THA độ 2 liền kề (160-179) (TC3 sai).,true,true,false,false
+A-5904_2019-p001-013,pass,pass,pass,pass,pass,pass,"Mồi 100-200 mmHg tâm trương vượt mọi ngưỡng (TC2 sai), chồng THA độ 2-3 liền kề (TC3 sai).",true,false,false,false
+A-5904_2019-p001-015,pass,pass,pass,pass,pass,pass,Mồi 120 mmHg: điểm vs khoảng 100-109 (TC1 sai).,false,true,true,false
+A-5904_2019-p001-035,pass,pass,pass,pass,pass,pass,"Mồi 110: điểm vs khoảng 120-<130 (TC1), thấp hơn mọi mục tiêu HATT đã ghi (TC2).",false,false,true,false
+A-5904_2019-p001-036,pass,pass,pass,pass,pass,pass,"Mồi 145: điểm vs khoảng 130-<140 (TC1); mục tiêu HATT từng dùng là <130/<140/<150, không có 145 (TC2).",false,false,true,false
+A-5904_2019-p001-037,pass,pass,pass,pass,pass,pass,"Mồi 60: điểm vs khoảng 70-<80 (TC1), dưới mọi mục tiêu HATTr đã ghi (TC2).",false,false,true,false
+A-5904_2019-p001-039,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p001-040,pass,pass,pass,pass,pass,pass,"Mồi 170/90: ngưỡng khởi trị người cao tuổi từng dùng là 150/160, chưa có 170 (TC2 sai).",true,false,true,false
+A-5904_2019-p001-050,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-diabetes_obesity-122 (EASO >=94 cm) là định nghĩa béo bụng, không phải mục tiêu duy trì; F-hypertension-056 (ESC <94) là châu Âu, VN dành người Việt (ngưỡng châu Á).",true,true,true,true
+A-5904_2019-p001-057,pass,pass,pass,pass,pass,pass,"Mồi 3,5 giờ: thời gian kiêng chất kích thích từng dùng là 30 phút-2 giờ (TC2 sai).",true,false,true,false
+A-5904_2019-p001-109,pass,pass,pass,pass,pass,pass,"Mồi 11,119-16,1146 mmol/L: khoảng với độ chính xác lạ so với điểm <10 (TC1), chưa từng là mục tiêu glucose sau ăn (TC2).",false,false,true,false
+A-5904_2019-p001-110,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-165 (ADA 6.4 <6,5%) chỉ cho bệnh nhân chọn lọc; VN 'đa số trường hợp' (<7%) -> bỏ cặp F-165.",true,true,true,true
+A-5904_2019-p001-166,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-172,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-174 (AHA 'elevated' 120-129) tương ứng 'HA bình thường' của VN, không phải 'bình thường cao'. Mồi 140-160 chồng khoảng THA độ 1 liền kề (TC3 sai).",true,true,false,false
+A-5904_2019-p001-173,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-175 (AHA elevated <80) khác bậc với 'bình thường cao' 85-89; F-176 (JNC7) tương ứng hơn. Mồi 94: điểm (TC1), nằm trong THA độ 1 (TC3 sai).",false,true,false,false
+A-5904_2019-p001-174,pass,pass,pass,pass,pass,pass,Mồi 160-180 chồng khoảng THA độ 2 liền kề (160-179) (TC3 sai).,true,true,false,false
+A-5904_2019-p001-175,pass,pass,pass,pass,pass,pass,"Mồi 100-200 mmHg tâm trương vượt mọi ngưỡng (TC2 sai), chồng THA độ 2-3 liền kề (TC3 sai).",true,false,false,false
+A-5904_2019-p001-177,pass,pass,pass,pass,pass,pass,Mồi 120 mmHg: điểm vs khoảng 100-109 (TC1 sai).,false,true,true,false
+A-5904_2019-p001-200,pass,pass,pass,pass,pass,pass,"Mồi 180/100: ngưỡng cấp cứu THA từng dùng là 180/110, 180/120, 200/120; chưa có 180/100 (TC2 sai).",true,false,true,false
+A-5904_2019-p001-229,pass,pass,pass,unsure,pass,unsure,"conditions: bảng ghi '<130/80*' nhưng chú thích * (tr.28) chia theo tuổi: HATT 120-<130 (<65), 130-<140 (>=65), HATTr 70-<80. Mồi 120/70: dưới mọi mục tiêu đã ghi (TC2).",true,false,true,false
+A-5904_2019-p001-232,pass,pass,pass,pass,pass,pass,"Mồi 11,119-16,1146 mmol/L: khoảng với độ chính xác lạ so với điểm <10 (TC1), chưa từng là mục tiêu (TC2).",false,false,true,false
+A-5904_2019-p001-234,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-189 (ADA <40 mg/dL) là ngưỡng HDL thấp (nguy cơ), VN là mục tiêu >1,0 mmol/L; 40 mg/dL≈1,03 lệch ~3% (quy tắc 4c chưa chắc áp). Mồi 0,965606: TC1, TC2 sai.",false,false,true,false
+A-5904_2019-p001-237,pass,pass,pass,fail,unsure,fail,"conditions: bảng tr.28 ghi 'LDL <2,6. Nếu nguy cơ tim mạch cao: <1,8' mà mẩu bỏ vế sau; F-264/F-181 (<70 mg/dL=1,8) ứng vế sau. Sửa quần thể 'nguy cơ không cao'. Mồi 3,5: TC2 sai.",true,false,true,false

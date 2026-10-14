@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2760_2023-p001-017,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-038,pass,pass,pass,pass,pass,pass,"Mồi 7–9 h là khoảng, nguồn là ngưỡng "">6 h"" (TC1).",false,true,true,false
+A-2760_2023-p001-048,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-053,pass,pass,pass,pass,pass,pass,"Mồi 0.2 ml/kg/h là một giá trị, nguồn là khoảng 0,5–1 (TC1); thấp hơn ngưỡng thiểu niệu (TC2).",false,false,true,false
+A-2760_2023-p001-065,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-066,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-074,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg/h vượt mọi tốc độ đã ghi (5–20) (TC2).,true,false,true,false
+A-2760_2023-p001-075,pass,pass,pass,pass,pass,pass,"Mồi 1.5–1.75 h là khoảng, nguồn là 1 giờ (TC1).",false,true,true,false
+A-2760_2023-p001-081,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-083,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-086,pass,pass,pass,pass,pass,pass,"Mồi 0.2 ml/kg/h là một giá trị, nguồn là khoảng 0,5–1 (TC1); thấp hơn ngưỡng thiểu niệu (TC2).",false,false,true,false
+A-2760_2023-p001-096,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg/h vượt mọi tốc độ đã ghi (5–20) (TC2).,true,false,true,false
+A-2760_2023-p001-098,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg vượt thể tích bolus đã ghi (10–20) (TC2).,true,false,true,false
+A-2760_2023-p001-111,pass,pass,pass,pass,pass,pass,"Mồi 30 % là Hct thấp, không dùng làm ngưỡng chuyển cao phân tử (TC2).",true,false,true,false
+A-2760_2023-p001-156,pass,pass,pass,pass,pass,pass,Mồi 30 % trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia cùng văn bản (-199) (TC3).,true,true,false,false
+A-2760_2023-p001-170,pass,pass,pass,pass,pass,pass,"Mồi 1 s thấp hơn thời gian đổ đầy mao mạch sinh lý, không dùng làm tiêu chí (TC2).",true,false,true,false
+A-2760_2023-p001-185,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg/h vượt mọi tốc độ đã ghi (5–20) (TC2).,true,false,true,false
+A-2760_2023-p001-189,pass,pass,pass,pass,pass,pass,"Mồi 30 % là Hct thấp, không dùng làm ngưỡng chuyển cao phân tử (TC2).",true,false,true,false
+A-2760_2023-p001-191,pass,pass,pass,pass,pass,pass,Mồi 30 % trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia cùng văn bản (-199) (TC3).,true,true,false,false
+A-2760_2023-p001-198,pass,pass,pass,pass,pass,pass,"Mồi 25 ml/kg là giá trị đơn, nguồn là khoảng 15–20 (TC1); vượt mọi liều đã ghi (TC2).",false,false,true,false
+A-2760_2023-p001-199,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-071/070 (Hct <40%) là ngưỡng nghi xuất huyết trong sốc, không phải truyền máu sớm ở trẻ thalassemia; xung đột giả, bỏ cặp.",true,true,true,true
+A-2760_2023-p001-202,pass,pass,pass,pass,unsure,unsure,"foreign: F-dengue_hfmd-089 (<90 mmHg) là ngưỡng tụt HA cho trẻ ≥10 tuổi, không phải ""tụt HA nặng"" cho trẻ >1 tuổi; cần xác nhận. Mồi 50 mmHg thấp hơn mọi ngưỡng đã ghi (TC2).",true,false,true,false
+A-2760_2023-p001-206,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg vượt thể tích bolus đã ghi (10–20) (TC2).,true,false,true,false
+A-2760_2023-p001-228,pass,pass,pass,pass,pass,pass,"Mồi 30 % là Hct thấp, không dùng làm ngưỡng chuyển cao phân tử (TC2).",true,false,true,false
+A-2760_2023-p001-264,pass,pass,pass,pass,pass,pass,Mồi 30 % trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia cùng văn bản (-199) (TC3).,true,true,false,false
+A-2760_2023-p001-302,pass,pass,pass,pass,pass,pass,Mồi 30 % trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia cùng văn bản (-199) (TC3).,true,true,false,false
+A-2760_2023-p001-323,pass,pass,pass,pass,pass,pass,"Mồi 7.6 pH là kiềm máu, không dùng làm ngưỡng toan chuyển hóa (TC2).",true,false,true,false
+A-2760_2023-p001-324,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-327,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-431,pass,pass,pass,pass,pass,pass,"Mồi 20–25 ml/kg/h là khoảng, nguồn là giá trị đơn 15 (TC1); vượt mọi tốc độ ở người lớn đã ghi (5–15) (TC2).",false,false,true,false
+A-2760_2023-p001-434,pass,pass,pass,pass,pass,pass,"Mồi 13–15 ml/kg/h là khoảng (TC1), chồng giá trị 15 ml/kg/h của bước giờ đầu liền kề (TC3).",false,true,false,false
+A-2760_2023-p001-443,pass,pass,pass,pass,pass,pass,Mồi 30 % trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia cùng văn bản (-199) (TC3).,true,true,false,false
+A-2760_2023-p001-445,pass,pass,pass,pass,fail,fail,foreign_population: F-dengue_hfmd-169/170 (Hct tuyệt đối >50%) khác đại lượng với mức giảm Hct tương đối (<20%); xung đột giả. Đề xuất bỏ cặp.,na,na,na,na
+A-2760_2023-p001-470,pass,pass,pass,pass,pass,pass,"Mồi 10 ml/kg trùng liều bolus đầu 10 ml/kg của F-dengue_hfmd-044 (cùng tham số, quần thể sốc nặng khác) (TC3).",true,true,false,false
+A-2760_2023-p001-535,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-005,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p036-014,pass,pass,pass,pass,pass,pass,"Mồi 55 tuổi dưới mọi ngưỡng ""người lớn tuổi"" đã ghi (60–65) (TC2).",true,false,true,false
+A-2760_2023-p036-027,pass,unsure,pass,pass,pass,unsure,"population: Phụ lục 4 (tr.40) chỉ ghi ""trẻ em""; ""<13 tuổi"" suy từ Phụ lục 5/11 riêng cho 13–16, không có trên trang; cần xác nhận. Mồi 30–35 là khoảng (TC1), vượt tốc độ đã ghi (TC2).",false,false,true,false
+A-2760_2023-p036-028,pass,unsure,pass,pass,pass,unsure,"population: Phụ lục 4 (tr.40) chỉ ghi ""trẻ em""; ""<13 tuổi"" suy từ Phụ lục 5/11 riêng cho 13–16, không có trên trang; cần xác nhận.",na,na,na,na
+A-2760_2023-p036-038,pass,unsure,pass,pass,fail,fail,"foreign: F-dengue_hfmd-168 (>1 ml/kg/h) là ngưỡng giảm tốc độ dịch, không phải ngưng dịch; bỏ cặp. population: ""<13 tuổi"" không có trên tr.40 (chỉ ghi ""trẻ em""); cần xác nhận.",na,na,na,na

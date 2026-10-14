@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3610_2015-p001-234,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-286,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-214 (>132 µmol/L = 20 mg/L, ngưỡng bắt đầu NAC) khác bước với ngưỡng tiên lượng; Bộ Y tế ghi cùng 20 mg/L nhưng 120 µmol/L (quy đổi lệch).",true,true,true,true
+A-3610_2015-p001-289,pass,pass,pass,pass,pass,pass,F-acute_infect_tox-214: 132 µmol/L (20 mg/L) khác thật với 66 µmol/L (10 mg/L).,na,na,na,na
+A-3610_2015-p034-030,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-149 (1–2 g) là liều nạp chung, mẩu là bậc nhẹ chỉ hội chứng M (0,5 g); khác bậc mức độ.",na,na,na,na
+A-3610_2015-p034-031,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-150 (500 mg/giờ) là liều duy trì chung, mẩu là bậc nhẹ; khác bậc.",na,na,na,na
+A-3610_2015-p034-033,pass,pass,pass,pass,unsure,unsure,foreign_population: F-acute_infect_tox-150 (500 mg/giờ) không chia theo nhu cầu atropin/pChE; khác pha điều chỉnh.,na,na,na,na
+A-3610_2015-p034-034,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-150 (500 mg/giờ) không chia theo atropin 0,5–2 mg/giờ/pChE 20–50%; khác pha điều chỉnh.",na,na,na,na
+A-3610_2015-p034-057,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p034-085,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p034-121,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p034-136,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p067-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p067-040,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p067-060,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p067-113,pass,pass,pass,pass,pass,pass,"Mồi 4–5 giờ là khoảng, nguồn là ngưỡng ""<=3 giờ"" (tc1 sai).",false,true,true,false
+A-3610_2015-p100-137,pass,pass,pass,pass,fail,fail,"foreign_population: F-acute_infect_tox-027 (0,3 mg, trẻ >6 tuổi) và F-pilot-anaphylaxis_ocr-06-3 (trẻ >30 kg) khác nhóm trẻ >50 kg của mẩu. Bỏ cặp. Mồi 0,7 mg vượt liều tối đa (tc2 sai).",true,false,true,false
+A-3610_2015-p100-139,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p100-142,pass,pass,pass,pass,pass,pass,F-acute_infect_tox-010 (10 ml/kg) áp cho trẻ em có tụt huyết áp; chấp nhận.,true,true,true,true
+A-3610_2015-p133-008,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p133-042,pass,fail,pass,pass,unsure,fail,"population: mẩu ghi chỉ ""trẻ em"" nhưng span nêu ""người lớn và trẻ em"". foreign_population: F-acute_infect_tox-160 là liều 1 g/kg cho trẻ ≤1 tuổi, khác nhóm tuổi và phác đồ đa liều.",na,na,na,na
+A-3610_2015-p133-116,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p133-129,pass,pass,pass,pass,pass,pass,Mồi 11 giờ vượt khoảng rửa dạ dày từng dùng (tc2 sai).,true,false,true,false
+A-3610_2015-p166-221,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-224 (4 giờ) là quản lý quá liều opioid tại cộng đồng, mẩu là theo dõi trong viện 24–48 giờ; khác bối cảnh. Mồi 68 giờ là giá trị đơn, vượt khoảng.",false,false,true,false
+A-3610_2015-p166-223,pass,pass,pass,pass,pass,pass,"Mồi 7–8 phút là khoảng, nguồn là giá trị đơn (tc1 sai).",false,true,true,false
+A-3610_2015-p199-017,pass,pass,pass,pass,pass,pass,Mồi 11 giờ vượt khoảng rửa dạ dày từng dùng (tc2 sai).,true,false,true,false
+A-3610_2015-p199-024,pass,pass,pass,pass,pass,pass,"Mồi 5–5,5 mg/kg là khoảng, nguồn là giá trị đơn (tc1 sai).",false,true,true,false
+A-3610_2015-p199-076,pass,pass,pass,pass,pass,pass,"Mồi 5–5,5 mg/kg là khoảng, nguồn là giá trị đơn (tc1 sai).",false,true,true,false
+A-3610_2015-p199-187,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-012,pass,pass,pass,pass,pass,pass,"F-diabetes_obesity-115 và F-pilot-controls-09-1 là định nghĩa thừa cân của WHO (≥25), không phải ngưỡng tầm soát, nhưng cùng khái niệm ""thừa cân"" mà Bộ Y tế dùng; chấp nhận.",true,true,true,true
+A-5481_2020-p001-016,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-015 (USPSTF 35–70 tuổi) chỉ áp cho người thừa cân/béo phì, mẩu là mọi người >=45 tuổi. Bỏ cặp -015 (giữ -014 và pilot-dm-03-1).",na,na,na,na
+A-5481_2020-p001-052,pass,pass,pass,pass,pass,pass,"Mồi 202 mg/dL vượt đích đỉnh sau ăn từng dùng, gần ngưỡng chẩn đoán 200 (tc2 sai).",true,false,true,false
+A-5481_2020-p001-053,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-039 và -040 (ADA §13) áp cho người cao tuổi, không phải ĐTĐ người trưởng thành chung. Bỏ hai cặp. Mồi 150/100 giữ được.",true,true,true,true
+A-5481_2020-p001-056,pass,pass,pass,pass,pass,pass,Mồi 150 mg/dL cao hơn mọi đích LDL cho ĐTĐ từng dùng (tc2 sai).,true,false,true,false
+A-5481_2020-p001-057,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-058,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-062,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5481_2020-p001-063,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-257 và -164 (<7%) là mục tiêu chung người lớn, mẩu là người lớn tuổi nhiều bệnh (7,5–8%). Bỏ hai cặp. Mồi 8,5% là giá trị đơn (tc1 sai).",false,true,true,false
+A-5481_2020-p001-066,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-021, -257, -164 là mục tiêu người lớn chung, mẩu là người cao tuổi khỏe mạnh. Giữ -031 (ADA §13). Bỏ ba cặp.",true,true,true,true
+A-5481_2020-p001-069,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-060, -058, -261, -349 là mục tiêu huyết áp ĐTĐ người lớn chung, mẩu là người cao tuổi; chỉ -039 (ADA §13) cùng quần thể.",true,true,true,true
+A-5481_2020-p001-070,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-021, -257, -164 là mục tiêu người lớn chung, mẩu là người cao tuổi nhiều bệnh; giữ -032, -022.",true,true,true,true

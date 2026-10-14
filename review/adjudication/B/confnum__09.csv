@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2760_2023-p036-048,pass,pass,pass,pass,pass,pass,"F-024/025/026 partial (sốc còn bù, 5–20 ml/kg/h).",true,false,true,false
+A-2760_2023-p036-049,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-059,pass,pass,pass,pass,pass,pass,"F-095/096 (>=0,5) trùng VN; xung đột với F-168 (>1).",na,na,na,na
+A-2760_2023-p036-061,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-064,pass,pass,pass,pass,pass,pass,"F-027 CDC partial (20 ml/kg trong 15–30 phút), sốc chung.",false,false,true,false
+A-2760_2023-p036-070,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-073,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-118,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p036-119,pass,pass,pass,pass,pass,pass,F-027 CDC partial.,false,false,true,false
+A-2760_2023-p036-131,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p036-141,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p036-154,pass,pass,pass,pass,pass,pass,"Span ghi ""HA kẹt 25 mmHg"" (nguyên văn); nước ngoài <=20.",true,true,true,true
+A-2760_2023-p036-189,pass,pass,pass,pass,pass,pass,"CRT <2 s là tiêu chí hồi phục khi đổi dịch; nước ngoài >2/3 s là ngưỡng sốc, cùng một mốc CRT.",true,false,true,false
+A-2760_2023-p036-200,pass,pass,pass,pass,fail,fail,VN là mức TĂNG Hct tương đối (>10% so với trị số ngay trước) để quay lại cao phân tử; F-dengue_hfmd-169/170 là Hct tuyệt đối >50%. Không cùng câu hỏi; bỏ cặp 169/170.,na,na,na,na
+A-2760_2023-p036-202,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p036-203,pass,pass,pass,pass,pass,pass,,false,false,true,false
+A-2760_2023-p036-216,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p036-226,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p036-241,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p036-311,pass,pass,pass,pass,pass,pass,"F-071/070 (<40%) và F-072 theo giới, cùng slot Hct truyền máu.",true,true,false,false
+A-2760_2023-p036-363,pass,pass,pass,pass,unsure,unsure,"VN: sốc ""mọi tuổi"" ở tuyến cơ sở; F-pilot-dengue-01-1/2 là sốc còn bù người lớn 5–10 ml/kg/h (khác độ nặng/tuổi). Cần xác nhận cùng quần thể.",true,false,true,false
+A-2760_2023-p036-378,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p036-380,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p071-007,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2760_2023-p071-023,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p071-024,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2760_2023-p071-038,pass,pass,pass,pass,fail,fail,VN là Hct tuyệt đối >41% (cô đặc máu); F-dengue_hfmd-106/107/108 là mức tăng tương đối >=20% so với nền. Không cùng đại lượng; bỏ cặp 106/107/108.,true,false,true,false
+A-2760_2023-p071-082,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-2855_2024-029,pass,pass,pass,pass,pass,pass,"Bảng 1 trang 12: G/P 8 tuần cho >=18 tuổi, khớp. F-102 (12 tuần, xơ gan còn bù) partial.",true,false,true,false
+A-2855_2024-095,pass,pass,pass,pass,pass,pass,"F-242 (<10 g/dL, chống chỉ định tương đối) partial.",true,true,true,true
+A-2855_2024-102,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2855_2024-172,pass,pass,pass,pass,fail,fail,F-hepatitis-241 áp cho người có tiền sử bệnh tim mạch ổn định (giảm >=2 g/dL); VN là người KHÔNG có bệnh tim mạch. Khác quần thể; bỏ cặp 241.,true,false,true,false
+A-2855_2024-187,pass,pass,pass,pass,pass,pass,"Hình trang 19: bỏ thuốc <=7 ngày tiếp tục, >=8 ngày xét nghiệm lại; F-245 (<7 ngày) partial, cùng mốc.",true,true,true,true
+A-2855_2024-197,pass,pass,pass,pass,pass,pass,Hình trang 19: nhánh 8–20 ngày; nhánh liền kề >=21 ngày.,true,true,false,false
+A-2855_2024-223,pass,pass,pass,pass,pass,pass,"Bảng 7 trang 21 khớp (SOF+RBV thất bại, G/P 12 tuần). F-135 (G/P 16 tuần) partial.",true,true,false,false
+A-2855_2024-225,pass,pass,pass,pass,fail,fail,VN là SOF/VEL + RBV 24 tuần; F-hepatitis-125 là SOF/VEL/VOX 12 tuần (thuốc khác). Không cùng can thiệp; bỏ cặp 125.,true,false,true,false
+A-2855_2024-227,pass,pass,pass,pass,pass,pass,"Bảng 7: dòng SOF/DAC và SOF/LDV gộp ô; mẩu tách riêng SOF/DAC, giá trị đúng. F-135 partial.",true,true,false,false
+A-2855_2024-231,pass,pass,pass,pass,pass,pass,"Bảng 7: dòng SOF/DAC và SOF/LDV gộp ô; mẩu tách riêng SOF/LDV, giá trị đúng. F-135 partial.",true,true,false,false
+A-2855_2024-233,pass,pass,pass,pass,pass,pass,F-135 partial (G/P 16 tuần sau thất bại phác đồ có sofosbuvir).,true,true,false,false
+A-2855_2024-257,pass,pass,pass,pass,pass,pass,"F-pilot-hbv-05-1 (>7 kPa, F2 trở lên) là cùng mốc F1/F2.",true,true,true,true

@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1840_2025-020,pass,pass,pass,pass,pass,pass,"Mồi 4 mg/kg vượt khoảng 3–3,5 mg/kg đã ghi (TC2).",true,false,true,false
+A-1840_2025-023,pass,pass,pass,pass,pass,pass,"F-resp_infection-076 (UKHSA 3 mg/kg, mốc 36 tuần sau thụ thai) cùng nhóm trẻ sinh non; khác biệt là thật.",na,na,na,na
+A-1840_2025-024,pass,pass,pass,pass,pass,pass,"F-resp_infection-077 (UKHSA 3 mg/kg, mốc 36 tuần) và F-041 (IDSA 3 mg/kg) cùng nhóm; khác biệt là thật.",na,na,na,na
+A-1840_2025-028,pass,pass,pass,pass,pass,pass,Mồi 9 tuổi vượt ngưỡng tuổi 5–7 đã ghi (TC2).,true,false,true,false
+A-1840_2025-043,pass,pass,pass,pass,pass,pass,Mồi 13 ngày không nằm trong thời gian dự phòng sau phơi nhiễm đã ghi (7–10 ngày) (TC2).,true,false,true,false
+A-1840_2025-097,pass,pass,pass,pass,pass,pass,Mồi 13 ngày không nằm trong thời gian dự phòng đã ghi (7–10 ngày) (TC2).,true,false,true,false
+A-1840_2025-098,pass,pass,pass,pass,pass,pass,Mồi 13 ngày không nằm trong thời gian dự phòng đã ghi (7–10 ngày) (TC2).,true,false,true,false
+A-1840_2025-099,pass,pass,pass,pass,pass,pass,Mồi 13 ngày không nằm trong thời gian dự phòng đã ghi (7–10 ngày) (TC2).,true,false,true,false
+A-1840_2025-100,pass,pass,pass,pass,pass,pass,Mồi 13 ngày không nằm trong thời gian dự phòng đã ghi (7–10 ngày) (TC2).,true,false,true,false
+A-1857_2022-004,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1857_2022-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1857_2022-011,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1857_2022-018,pass,pass,pass,pass,fail,fail,"F-cardio_stroke-097 (WHO Model Formulary: 2,5 mg/NGÀY) là liều mỗi ngày, mẩu hỏi liều mỗi lần (ngày 2 lần); sai loại giá trị. F-140 (2,5 mg) giữ.",true,true,true,true
+A-1857_2022-039,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1857_2022-068,pass,pass,pass,pass,pass,pass,F-cardio_stroke-135 (>=120 ms) partial vẫn cùng câu hỏi ngưỡng QRS cho CRT.,true,true,true,true
+A-1857_2022-077,pass,pass,pass,pass,pass,pass,"Mồi ""43–63 %"" là khoảng, nguồn là giá trị đơn >40% (TC1), và vượt mốc 20–40% đã ghi (TC2).",false,false,true,false
+A-1857_2022-103,pass,pass,pass,pass,pass,pass,"F-cardio_stroke-101 (WHO formulary, 0,75–1 mg nạp cấp cứu) partial, không riêng suy tim cấp; vẫn cùng câu hỏi liều tiêm tĩnh mạch ban đầu.",na,na,na,na
+A-1857_2022-112,pass,pass,pass,pass,pass,pass,"F-cardio_stroke-148 (1 lần/ngày) là liều khởi đầu, -149 là liều đích; xem là cùng câu hỏi. Mồi 3 lần/ngày không phải lịch ramipril nào (TC2).",true,false,true,false
+A-2131_2026-p001-009,pass,pass,pass,pass,fail,fail,"F-copd-131 (GINA >=12% và >=200 mL so với ban đầu, chẩn đoán phân biệt hen) khác phép đo (so với trị số dự đoán) và khác mục đích: xung đột giả; bỏ cặp.",true,true,true,true
+A-2131_2026-p001-046,pass,pass,pass,pass,fail,fail,"F-copd-115 (500–1000 mcg) là hàng BDP hạt chuẩn của GINA, khác dạng hạt với hàng BDP (HFA) của VN; F-copd-112 (200–400) giữ: bỏ F-copd-115.",na,na,na,na
+A-2131_2026-p001-047,pass,pass,pass,pass,fail,fail,"F-copd-116 (>1000 mcg) là hàng BDP hạt chuẩn của GINA, khác dạng hạt với hàng BDP (HFA) của VN (F-copd-113 >400 giữ): bỏ F-copd-116.",na,na,na,na
+A-2131_2026-p001-064,pass,pass,pass,pass,pass,pass,F-copd-173 (chờ >=60 giây giữa các nhát xịt MDI) partial nhưng cùng câu hỏi khoảng chờ giữa liều.,na,na,na,na
+A-2131_2026-p001-115,pass,pass,pass,pass,pass,pass,"Mồi ""0.7 week"" (5 ngày) là giá trị đơn, nguồn là khoảng 2–3 tuần, và quá sớm so với mốc làm lại ECG (TC1, TC2).",false,false,true,false
+A-2131_2026-p001-116,pass,pass,pass,pass,pass,pass,Mồi 430 ms thấp hơn mọi ngưỡng QTc chống chỉ định đã ghi (450–470) (TC2).,true,false,true,false
+A-2131_2026-p001-117,pass,pass,pass,unsure,pass,unsure,"Câu gốc có hai nhánh (""kéo dài thêm khoảng QT hoặc QTc >450""), giá trị chỉ ghi nhánh QTc. Mồi 430 ms thấp hơn mọi ngưỡng đã ghi (TC2).",true,false,true,false
+A-2131_2026-p001-135,pass,pass,pass,pass,pass,pass,"F-copd-149 (SaO2 88%) đúng nhánh kèm tăng áp phổi/suy tim/đa hồng cầu; VA/DoD 88–90, ATS 89 partial.",true,true,true,true
+A-2131_2026-p001-143,pass,pass,pass,pass,pass,pass,"F-copd-081 (ATS >45 mmHg) và F-025 (GOLD >53) partial, vẫn cùng câu hỏi ngưỡng PaCO2 ban ngày.",true,true,true,true
+A-2131_2026-p001-161,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2131_2026-p001-182,pass,pass,pass,pass,pass,pass,"F-copd-036 (GOLD PaO2 70–80 mmHg cho mức trung bình) khác thật với VN (<=60).  Mồi ""40–50"" là khoảng, nguồn là ngưỡng <=60 (TC1), thấp hơn mọi giá trị đã ghi (TC2).",false,false,true,false
+A-2131_2026-p034-010,pass,pass,pass,pass,fail,fail,"F-copd-040 (GOLD >24/phút) thuộc dòng suy hô hấp ĐE DỌA TÍNH MẠNG, còn mẩu này là mức KHÔNG đe dọa tính mạng (25<RR<=30): khác bậc, bỏ cặp. Mồi 31 là giá trị đơn, nguồn là khoảng (TC1).",false,true,true,false
+A-2131_2026-p034-014,pass,pass,pass,pass,pass,pass,"F-copd-040 cùng bậc đe dọa tính mạng (GOLD >24 so với VN >30), khác biệt thật.",true,true,true,true
+A-2131_2026-p034-023,pass,pass,pass,pass,pass,pass,"F-copd-069, -063 (WHO PEN mỗi 20 phút) partial nhưng cùng câu hỏi. Mồi 1.66667 giờ (100 phút) không phải khoảng cách liều nào đã ghi (TC1, TC2).",false,false,true,false
+A-2131_2026-p034-031,pass,pass,pass,pass,pass,pass,Mồi 3 ngày ngắn hơn mọi thời gian corticosteroid đã ghi (5–7 ngày) (TC2).,true,false,true,false
+A-2131_2026-p034-127,pass,pass,pass,pass,pass,pass,F-copd-171 (WHO <=2 ngày) partial nhưng cùng câu hỏi cửa sổ điều trị cúm.,true,true,true,true
+A-2131_2026-p034-146,pass,pass,pass,pass,pass,pass,Mồi 12 ngày vượt thời gian kháng sinh đã ghi (5–10 ngày) (TC2).,true,false,true,false
+A-2131_2026-p034-153,pass,pass,pass,pass,pass,pass,"F-copd-105 (BTS >6,5 kPa ~ 49 mmHg) cùng câu hỏi, khác biệt thật. Mồi 41 mmHg là PaCO2 bình thường, không phải ngưỡng chỉ định (TC2).",true,false,true,false
+A-2131_2026-p034-168,pass,pass,pass,pass,pass,pass,"F-copd-049 (GOLD >12 tuần; 12–16 tuần) cùng câu hỏi mốc tái khám muộn. Mồi ""6–10 week"" là khoảng, nguồn là giá trị đơn (TC1).",false,true,true,false
+A-2131_2026-p034-271,pass,pass,pass,pass,pass,pass,"F-copd-081 (>45) và F-copd-025 (>53, partial) cùng câu hỏi ngưỡng PaCO2 thở máy tại nhà.",na,na,na,na
+A-2131_2026-p067-046,pass,pass,pass,pass,pass,pass,"F-copd-105 (>6,5 kPa) khác thật. Mồi 41 mmHg là PaCO2 bình thường, không phải ngưỡng chỉ định (TC2).",true,false,true,false
+A-2131_2026-p067-047,pass,pass,pass,pass,pass,pass,,true,true,true,true

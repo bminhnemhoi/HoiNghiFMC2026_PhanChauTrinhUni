@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3377_2023-062,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-286/-287 (14 ngày) thuộc bản WHO 2010 cũ, vẫn cùng câu hỏi.",true,true,true,true
+A-3377_2023-065,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-100,pass,pass,pass,pass,pass,pass,"Mồi 3,6 mg/kg chưa từng dùng cho artesunat tiêm (tc2 sai).",true,false,true,false
+A-3377_2023-109,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-309 (12 giờ sau 48 giờ truyền) chồng lên đoạn ngày 2–7. Mồi 4 giờ không phải khoảng cách liều quinin (tc2 sai).,true,false,true,false
+A-3377_2023-122,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-128,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-282 nêu cho trẻ nhỏ (trớ trong 1 giờ), mẩu nói chung; chấp nhận.",na,na,na,na
+A-3377_2023-148,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-005 (5 ngày) là bối cảnh du khách Mỹ nhưng cùng thuốc/slot.,true,true,true,true
+A-3377_2023-149,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-186,pass,pass,pass,pass,pass,pass,"Bảng 4 trang 16: cột 14 ngày, ≥15 tuổi = 2 viên/ngày (khớp). CDC 30 mg base quy đổi được.",na,na,na,na
+A-3377_2023-192,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3377_2023-193,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-313/-314 (8 tuần) là phác đồ hằng tuần; chấp nhận cùng câu hỏi thời gian.,true,true,true,true
+A-3377_2023-194,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-195,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3377_2023-220,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-malaria_whitmore-064 (600 mg/lần mỗi 8 giờ) và -061 (650 mg/lần) là liều mỗi lần, mẩu là viên/ngày; cần quy về liều/ngày. Mồi 4,8 viên khác độ chi tiết.",false,true,true,false
+A-3377_2023-221,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-231,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-236,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-069 ghi trẻ >12 tuổi cũng 200 mg/ngày nên so được với nhóm 12–<15 tuổi.,na,na,na,na
+A-3377_2023-237,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-malaria_whitmore-067 là 100 mg mỗi lần x 2 lần/ngày (liều mỗi lần), mẩu là 1 viên/ngày; quy về liều/ngày trước khi so.",na,na,na,na
+A-3377_2023-240,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-231/-232 là phía ""<8 tuổi"" của cùng mốc 8 tuổi (quy tắc 3).",true,true,true,true
+A-3377_2023-251,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-269,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-216 (0,75 viên) áp cho 8–<11 kg, nhóm con của 8–<17 kg; -217 (11–<17 kg) trùng 1 viên. Mồi 1,3 viên khác độ chi tiết.",false,true,true,false
+A-3377_2023-272,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-220 (3 viên, 36–<75 kg) chồng 60–<75 kg. Mồi 5 viên trùng giá trị nhóm ≥80 kg liền kề (tc3 sai).",true,true,false,false
+A-3377_2023-273,pass,pass,pass,pass,pass,pass,Mồi 6 viên vượt số viên từng dùng (tc2 sai).,true,false,true,false
+A-3377_2023-281,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-309 (12 giờ sau 48 giờ) chồng đoạn ngày 2–7. Mồi 4 giờ không phải khoảng cách liều (tc2 sai).,true,false,true,false
+A-3377_2023-313,pass,pass,pass,pass,fail,fail,"foreign_population: F-malaria_whitmore-036, -040, F-pilot-malaria_ocr-07-1 (3 mg/kg) áp cho trẻ <20 kg, khác quần thể của mẩu (>=20 kg; dòng <20 kg là A-3377_2023-100). Bỏ các cặp này.",true,false,true,false
+A-3377_2023-318,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-032 (<4 tuổi) bản 2010 đã bị thay; cùng câu hỏi.,true,true,true,true
+A-3377_2023-325,pass,pass,pass,pass,pass,pass,Mồi 4 giờ không phải khoảng cách liều quinin (tc2 sai).,true,false,true,false
+A-3377_2023-328,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-068 (2,2 mg/kg mỗi lần, trẻ em) so được với liều mỗi lần 3 mg/kg.",true,true,true,true
+A-3377_2023-330,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-048,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-161 (1 giờ, chỉ khi lượng đe dọa tính mạng) không chia nhóm phụ như mẩu (đã uống than hoạt, ≤3 giờ); chỉ tương ứng mốc 60 phút.",true,true,true,true
+A-3610_2015-p001-049,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-161 (1 giờ) không chia nhóm phụ (thuốc liệt ruột, ≤6 giờ). Mồi 11 giờ vượt khoảng rửa dạ dày (tc2 sai).",true,false,true,false
+A-3610_2015-p001-050,pass,pass,pass,pass,unsure,unsure,foreign_population: F-acute_infect_tox-161 (1 giờ) không chia nhóm phụ (uống số lượng lớn). Mồi 11 giờ vượt khoảng (tc2 sai).,true,false,true,false
+A-3610_2015-p001-051,pass,pass,pass,pass,unsure,unsure,foreign_population: F-acute_infect_tox-161 (1 giờ) không chia nhóm phụ (tụt huyết áp). Mồi 11 giờ vượt khoảng (tc2 sai).,true,false,true,false
+A-3610_2015-p001-095,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p001-137,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p001-206,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-214 (20 mg/L = 132 µmol/L, lấy máu rồi mới quyết NAC); Bộ Y tế ghi cả 20 mg/L nhưng quy ra 120 µmol/L nên xung đột có thể do quy đổi; cần trọng tài.",true,true,true,true
+A-3610_2015-p001-208,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-214 (>132 µmol/L = 20 mg/L), Bộ Y tế ghi cùng 20 mg/L nhưng 120 µmol/L; có thể xung đột giả do quy đổi; cần trọng tài.",true,true,true,true
+A-3610_2015-p001-212,pass,pass,pass,pass,pass,pass,F-acute_infect_tox-216 (<66 µmol/L=10 mg/L) khác thật với 20 mg/L của Bộ Y tế.,true,true,true,true
+A-3610_2015-p001-214,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-218,pass,pass,pass,pass,pass,pass,,true,true,true,true

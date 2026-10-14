@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-162_2024-p109-203,pass,pass,pass,pass,fail,fail,"F-tb-252 (≥5 lần ULN) là ngừng điều trị lao ở bệnh gan mạn, không phải quyết định bắt đầu điều trị lao tiềm ẩn; bỏ cặp (F-tb-091 giữ).",true,true,true,true
+A-162_2024-p109-226,pass,pass,pass,pass,fail,fail,"F-tb-252 (≥5 lần ULN, bệnh gan mạn đang điều trị lao) khác bối cảnh với ngừng điều trị lao tiềm ẩn có triệu chứng; bỏ cặp. Mồi 1 lần ULN = giới hạn bình thường.",true,false,true,false
+A-162_2024-p109-238,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-265,pass,pass,pass,pass,unsure,unsure,"F-tb-176: 3 mm ứng với 0,05 mL (<12 tháng) và 7 mm ứng với 0,1 mL; VN ghi 1/10 mL, 4–5 mm: thể tích/tuổi chưa khớp rõ.",true,true,true,true
+A-162_2024-p109-299,pass,pass,pass,pass,unsure,unsure,"F-tb-413/414 là tiêu chuẩn chẩn đoán (≥2 mẫu), không phải yếu tố quyết định điều trị; VN còn nhánh ≥1 mẫu kèm Xpert MTB âm.",na,na,na,na
+A-162_2024-p109-310,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-162_2024-p145-033,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-162_2024-p181-089,pass,pass,pass,pass,pass,pass,"Dải VN 40–<50 kg nằm trọn trong dải Mỹ 40–<55 kg (F-tb-122), nên so được.",true,false,true,false
+A-162_2024-p181-090,pass,pass,pass,pass,unsure,unsure,Dải VN 50–<65 kg vắt hai dải Mỹ 40–<55 và 55–75 kg (F-tb-123); chỉ đúng một phần.,true,false,true,false
+A-162_2024-p181-091,pass,pass,pass,pass,unsure,unsure,Dải VN ≥65 kg vắt hai dải Mỹ 55–75 và >75 kg (F-tb-124); chỉ đúng một phần.,true,false,true,false
+A-162_2024-p181-240,pass,pass,pass,pass,fail,fail,"F-tb-434 ghi ""2 tuần một lần trong 8 tuần đầu"" = chính là VN; giá trị 2 tuần là khoảng cách đo, không phải thời gian theo dõi 8 tuần: xung đột giả do trích sai khe.",true,true,true,true
+A-162_2024-p181-259,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p001-011,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1740_2026-p001-053,pass,pass,pass,pass,pass,pass,"Mồi 25 U/L trùng ULN ALT của nữ theo AASLD (F-pilot-hbv-02-1), tham số cùng loại ở quần thể kế bên.",true,false,false,false
+A-1740_2026-p001-054,pass,pass,pass,pass,pass,pass,Mồi 13 U/L thấp hơn mọi ULN đã công bố của ALT nữ.,true,false,true,false
+A-1740_2026-p001-059,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p001-060,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p001-072,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p001-073,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p001-074,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-002,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-026,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-077,pass,pass,pass,pass,pass,pass,"F-hepatitis-219 là suy từ phạm vi khuyến cáo (<2 tuổi), không phải mức tuổi tối thiểu nêu rõ.",na,na,na,na
+A-1740_2026-p022-081,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-085,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-128 (≥3 tuổi) ghi liều kiểu Peg-IFN, không chắc cùng thuốc IFN-α-2b của VN; F-046 (2018, ≥1 tuổi) cùng thuốc.",true,true,true,true
+A-1740_2026-p022-091,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-064/062 (≥18 và ≥12 tháng) là nhóm ức chế tế bào B; mẩu VN chung 6–12 tháng, chưa tách nguy cơ/loại thuốc.",na,na,na,na
+A-1740_2026-p022-093,pass,pass,pass,pass,unsure,unsure,"F-hepatitis-064/062 (≥18 và ≥12 tháng) là nhóm ức chế tế bào B; mẩu VN chung 6–12 tháng, chưa tách nguy cơ/loại thuốc.",na,na,na,na
+A-1740_2026-p022-177,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-180,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-212,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-215,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-216,pass,pass,pass,pass,pass,pass,Mồi 6 tháng trùng giá trị VN của nhóm nguy cơ kế bên (mẩu -212/-215).,true,true,false,false
+A-1740_2026-p022-218,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-250,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-263,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1740_2026-p022-264,pass,pass,pass,pass,pass,pass,"Mồi 5–6 tháng là khoảng, nguồn là số đơn 3 tháng; ngoài khoảng dự phòng sau sinh thường dùng.",false,false,true,false
+A-1740_2026-p022-271,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-280,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1740_2026-p022-281,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1840_2025-005,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-resp_infection-024 (<59 tháng ≡ <5 tuổi, quy tắc 4b); F-resp_infection-079 (<6 tháng) là nhóm trẻ nhỏ hơn.",false,false,true,false

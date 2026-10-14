@@ -1,6 +1,6 @@
 atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
 A-2131_2026-p067-048,pass,pass,pass,pass,pass,pass,,true,true,true,true
-A-2131_2026-p067-067,pass,pass,pass,pass,pass,pass,"F-copd-134 partial (AHRF cấp, IPAP khởi đầu 15) nhưng cùng slot.",false,false,true,false
+A-2131_2026-p067-067,pass,pass,pass,pass,pass,pass,"F-copd-134 partial (AHRF cấp, IPAP khởi đầu 15) nhưng cùng slot.",true,false,true,false
 A-2131_2026-p067-072,pass,pass,pass,pass,pass,pass,,true,true,true,true
 A-2131_2026-p067-175,pass,pass,pass,pass,pass,pass,,true,false,true,false
 A-2147_2026-p032-042,pass,pass,pass,pass,pass,pass,,true,false,true,false
@@ -10,11 +10,11 @@ A-2147_2026-p032-176,pass,pass,pass,pass,pass,pass,,true,false,true,false
 A-2147_2026-p032-241,pass,pass,pass,pass,pass,pass,"F-resp_infection-117/111/083 là liều amoxicillin uống chung, cùng thuốc/đường.",true,false,true,false
 A-2147_2026-p032-283,pass,pass,pass,unsure,pass,unsure,"conditions: giá trị 1 g mỗi 12h, mẩu không ghi khoảng cách liều; F-122/093 là mỗi 24h (2 g/ngày) nên khó so cùng đơn vị. Đề xuất ghi tần suất.",na,na,na,na
 A-2147_2026-p032-362,pass,pass,pass,pass,unsure,unsure,"F-resp_infection-120/112/095 là thời gian CAP không biến chứng chung, không đặc hiệu S. aureus; cần xác nhận cùng quần thể.",true,true,true,true
-A-2147_2026-p032-389,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 (10–14 ngày, thường dùng chung) và -110 (>=14 ngày chung) không theo mức độ tổn thương nhiều thùy; bỏ cặp 133/110, giữ 143.",true,false,false,false
+A-2147_2026-p032-389,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 (10–14 ngày, thường dùng chung) và -110 (>=14 ngày chung) không theo mức độ tổn thương nhiều thùy; bỏ cặp 133/110, giữ 143.",true,true,false,false
 A-2147_2026-p032-390,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 là thời gian chung thông thường, không đúng quần thể nhiễm khuẩn huyết + viêm phổi 1 thùy; bỏ cặp 133, giữ 143.",true,true,false,false
-A-2147_2026-p032-391,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 chung, không đúng quần thể nhiều thùy + nhiễm khuẩn huyết; bỏ cặp 133, giữ 144.",true,false,false,false
-A-2147_2026-p032-392,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 (10–14 ngày) là thời gian thông thường; chính ghi chú nói kéo dài >4 tuần cho viêm khớp; bỏ cặp 133, giữ 120.",true,false,false,false
-A-2147_2026-p032-393,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 chung, ghi chú nêu kéo dài khi áp xe sâu; bỏ cặp 133, giữ 120.",true,false,false,false
+A-2147_2026-p032-391,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 chung, không đúng quần thể nhiều thùy + nhiễm khuẩn huyết; bỏ cặp 133, giữ 144.",true,true,false,false
+A-2147_2026-p032-392,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 (10–14 ngày) là thời gian thông thường; chính ghi chú nói kéo dài >4 tuần cho viêm khớp; bỏ cặp 133, giữ 120.",true,true,false,false
+A-2147_2026-p032-393,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 chung, ghi chú nêu kéo dài khi áp xe sâu; bỏ cặp 133, giữ 120.",true,true,false,false
 A-2147_2026-p032-394,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-133 chung, không đúng quần thể viêm xương; bỏ cặp 133, giữ 118.",true,false,true,false
 A-2147_2026-p032-398,pass,pass,pass,pass,pass,pass,F-130 partial (bối cảnh khẩn cấp Mỹ) nhưng cùng slot khoảng cách liều.,true,false,true,false
 A-2147_2026-p032-435,pass,pass,pass,pass,unsure,unsure,"F-resp_infection-120/112/095 là CAP không biến chứng chung, không đặc hiệu Legionella; cần xác nhận.",true,true,true,true
@@ -26,7 +26,7 @@ A-2388_2024-p001-103,pass,pass,pass,pass,pass,pass,,true,false,true,false
 A-2388_2024-p001-108,pass,pass,pass,pass,pass,pass,,true,false,true,false
 A-2388_2024-p001-110,pass,pass,pass,pass,pass,pass,F-ckd-050 trùng giá trị VN (<18); xung đột với F-231/051/424 (<22).,true,false,true,false
 A-2388_2024-p033-108,pass,pass,pass,pass,pass,pass,"F-ckd-573 partial (MRA steroid cho THA kháng trị, eGFR>=45) vẫn cùng slot ngưỡng eGFR.",true,false,true,false
-A-2388_2024-p033-116,pass,pass,pass,pass,unsure,unsure,Đơn vị VN ghi mg/L; ferritin thường µg/L (=ng/mL). F-ckd-080/102 cùng số 100; nếu chỉ lệch đơn vị in thì xung đột giả. Trọng tài xem trang 40.,true,false,false,false
+A-2388_2024-p033-116,pass,pass,pass,pass,unsure,unsure,Đơn vị VN ghi mg/L; ferritin thường µg/L (=ng/mL). F-ckd-080/102 cùng số 100; nếu chỉ lệch đơn vị in thì xung đột giả. Trọng tài xem trang 40.,true,true,false,false
 A-2388_2024-p033-117,pass,pass,pass,pass,unsure,unsure,"Đơn vị VN mg/L (có thể lỗi in, µg/L); F-ckd-081 cùng số 200 ng/mL. Cần xác nhận xung đột có thật không.",true,false,true,false
 A-2388_2024-p033-119,pass,pass,pass,pass,unsure,unsure,Đơn vị VN mg/L so với ng/mL của F-ckd-082 (>100–200); nghi lỗi đơn vị trong văn bản. Cần xác nhận.,false,false,false,false
 A-2388_2024-p033-129,pass,pass,pass,pass,pass,pass,"F-ckd-097 (800, bản cũ Renal Association) trùng VN; xung đột với F-096/467.",true,true,true,true

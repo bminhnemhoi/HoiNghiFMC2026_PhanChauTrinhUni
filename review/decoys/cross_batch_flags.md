@@ -24,3 +24,18 @@ Agent đề xuất mồi (AI, không phải bác sĩ) nêu khi kiểm một lô 
 | Văn bản | Ghi chú của agent | Nêu bởi |
 |---|---|---|
 | 2855/2024 | bản cũ 2065/2021 (Bảng 2 tr.7, Bảng 7 tr.12) chưa gắn vào `superseded` của các mẩu 2855/2024 — kiểm manifest/chuỗi thay thế | decoy__05 |
+
+Kết luận của người điều phối (14/10): chuỗi đúng (manifest: 2855/2024 thay 2065/2021; 330 dòng ứng viên bản cũ). A-2855_2024-069…072
+là `not_found` không thuộc mẫu ngẫu nhiên 150 → theo thiết kế đăng ký (§3.3 bước 2, 4) coi là không có giá trị cũ; mẫu 150 ước
+lượng tỷ lệ lệch bị bỏ sót. A-2855_2024-236…238 là `changed`, đã xét ở `superseded__r4_2855_2024__004`. Không cần sửa.
+
+## Thêm sau decoy__04/08 (14/10)
+
+| Mẩu | Ghi chú | Nêu bởi |
+|---|---|---|
+| A-5642_2015-p001-030, -037 | F-acute_infect_tox-265 (WHO) mã hóa `key_drugs` chỉ "ampicillin" trong khi text là "thêm vào ceftriaxon/cefotaxim" → phác đồ thật trùng Bộ Y tế (ampicillin + C3G): xung đột giả; bộ chấm (đọc thuốc nền trong text) cho câu trả lời đúng Bộ Y tế nhãn 5. Sửa: mã hóa đủ phác đồ hai phía (D45(3)) hoặc bỏ cặp | decoy__08 + người điều phối (kiểm bộ chấm 1.3.3) |
+| A-5642_2015-p001-041 | mẩu Listeria "ampicillin" (thêm vào C3G) ↔ cùng bản ghi -265: bộ chấm đọc "vancomycin + ceftriaxon" là mồi | decoy__08 |
+| A-2388_2024-p001-109 | span Bộ Y tế có calcitriol nhưng tập giá trị thiếu calcitriol | decoy__04 |
+| A-2388_2024-p001-110 | câu ngay sau span có Peg-IFN | decoy__04 |
+| A-2388_2024-p065-016 | "insulin + NaCl" (Bộ Y tế) ↔ "insulin" (SRLF): có thể chỉ khác độ chi tiết | decoy__04 |
+| A-1857_2022-007 | mồi NYHA III–IV là nhãn của H-ISDN ở bối cảnh lân cận (TC3) | decoy__04 |

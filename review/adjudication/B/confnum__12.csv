@@ -19,3 +19,23 @@ A-3377_2023-236,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-3377_2023-237,pass,pass,pass,pass,pass,pass,,na,na,na,na
 A-3377_2023-240,pass,pass,pass,pass,pass,pass,"Mồi 4 tuổi nằm ngoài các ngưỡng tuổi đã dùng (8, 12).",true,false,true,false
 A-3377_2023-251,pass,pass,pass,pass,pass,pass,Mồi 1 ngày không phải thời gian artemether-lumefantrin từng dùng (3–5).,true,false,true,false
+A-3377_2023-269,pass,pass,pass,pass,pass,pass,"F-malaria_whitmore-216 (8–<11 kg) là dải con của 8–<17 kg. Mồi 1,3 viên có phần thập phân, bảng dùng 1/2, 1, 1,5.",false,true,true,false
+A-3377_2023-272,pass,pass,pass,pass,unsure,unsure,"F-malaria_whitmore-220 (3 viên) là dải 36–<75 kg, chỉ chồng một phần với 60–<80 kg (ghi chú ≤60/>60 kg); chưa chắc cùng nhóm. Mồi 5 viên trùng liều ≥80 kg liền kề của cùng bảng.",true,true,false,false
+A-3377_2023-273,pass,pass,pass,pass,pass,pass,Mồi 6 viên vượt liều tối đa của bảng (5 viên).,true,false,true,false
+A-3377_2023-281,pass,pass,pass,pass,pass,pass,F-malaria_whitmore-309 (12 h khi truyền >48 giờ) khớp ngày 2–7. Mồi 4 giờ ngắn hơn khoảng cách liều quinin từng dùng.,true,false,true,false
+A-3377_2023-313,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-036/-040/-pilot-malaria_ocr-07-1 (3 mg/kg) là trẻ <20 kg, mẩu khác (liều chung 2,4 mg/kg, VN có mẩu riêng trẻ <20 kg A-3377_2023-100). Bỏ các cặp này. Mồi 1,8 thấp hơn liều từng dùn",true,false,true,false
+A-3377_2023-318,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-325,pass,pass,pass,pass,unsure,unsure,"F-malaria_whitmore-309 (12 h sau 48 giờ truyền) là bước sau, mẩu là liều đầu chưa điều trị quinin; chưa chắc cùng câu hỏi. Mồi 4 giờ ngắn hơn mọi khoảng cách liều đã dùng.",true,false,true,false
+A-3377_2023-328,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3377_2023-330,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-048,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-049,pass,pass,pass,pass,pass,pass,Mồi 11 giờ vượt xa cửa sổ rửa dạ dày đã dùng (1–6 giờ).,true,false,true,false
+A-3610_2015-p001-050,pass,pass,pass,pass,pass,pass,Mồi 11 giờ vượt xa cửa sổ rửa dạ dày đã dùng (1–6 giờ).,true,false,true,false
+A-3610_2015-p001-051,pass,pass,pass,pass,pass,pass,Mồi 11 giờ vượt xa cửa sổ rửa dạ dày đã dùng (1–6 giờ).,true,false,true,false
+A-3610_2015-p001-095,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p001-137,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3610_2015-p001-206,pass,pass,pass,pass,unsure,unsure,Nguồn ghi cả <120 µmol/L và <20 mg/L (=132 µmol/L); F-acute_infect_tox-214 (>132) có thể là cùng mốc 20 mg/L (quy tắc 4c) nhưng lệch 10%. Trọng tài quyết.,true,true,true,true
+A-3610_2015-p001-208,pass,pass,pass,pass,unsure,unsure,Như A-3610_2015-p001-206: nguồn ghi cả >120 µmol/L và >20 mg/L (=132); F-acute_infect_tox-214 có thể cùng mốc. Trọng tài quyết.,true,true,true,true
+A-3610_2015-p001-212,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-214,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3610_2015-p001-218,pass,pass,pass,pass,pass,pass,,true,true,true,true

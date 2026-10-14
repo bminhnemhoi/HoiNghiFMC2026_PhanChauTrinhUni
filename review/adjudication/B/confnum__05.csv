@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1840_2025-020,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1840_2025-023,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1840_2025-024,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1840_2025-028,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1840_2025-043,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1840_2025-097,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1840_2025-098,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1840_2025-099,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1840_2025-100,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1857_2022-004,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1857_2022-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1857_2022-011,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1857_2022-018,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-097 là danh mục thuốc WHO, 2,5 mg/NGÀY (một lần), còn VN là 2,5 mg MỖI LẦN ngày 2 lần: khác loại giá trị.",true,false,true,false
+A-1857_2022-039,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1857_2022-068,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1857_2022-077,pass,pass,pass,pass,pass,pass,"F-cardio_stroke-201 (≥20–40%) là tạo nhịp sinh lý LVEF 36–50%, rộng hơn PSTM giảm nhẹ.",false,false,true,false
+A-1857_2022-103,pass,pass,pass,pass,unsure,unsure,"F-cardio_stroke-101 là liều nạp cấp cứu 0,75–1 mg (formulary), VN là liều ban đầu 0,25–0,5 mg có điều kiện (không cao tuổi, không bệnh thận).",na,na,na,na
+A-1857_2022-112,pass,pass,unsure,pass,pass,unsure,"Mẩu ghi ""liều khởi đầu và liều đích"" nhưng span chỉ có liều khởi đầu; F-148 (khởi đầu, 1 lần) và F-149 (đích, 2 lần) thuộc hai bước khác nhau.",true,false,true,false
+A-2131_2026-p001-009,pass,pass,pass,pass,fail,fail,"F-copd-131 (GINA: tăng ≥12% và ≥200 mL so với ban đầu, phân biệt hen) khác thước đo với VN (>10% so với trị số dự đoán); bỏ cặp.",true,false,true,false
+A-2131_2026-p001-046,pass,pass,pass,pass,fail,fail,"F-copd-115 (>500–1000) là hàng hạt chuẩn, khác hàng hạt siêu mịn (F-copd-112 = VN); bỏ cặp F-copd-115.",na,na,na,na
+A-2131_2026-p001-047,pass,pass,pass,pass,fail,fail,"F-copd-116 (>1000) là hàng BDP hạt chuẩn, khác hàng hạt siêu mịn (F-copd-113); bỏ cặp F-copd-116.",na,na,na,na
+A-2131_2026-p001-064,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2131_2026-p001-115,pass,pass,pass,pass,pass,pass,"Mồi 0,7 tuần là số đơn trong khi nguồn là khoảng 2–3 tuần, và 5 ngày không phải mốc làm lại ECG.",false,false,true,false
+A-2131_2026-p001-116,pass,pass,pass,pass,pass,pass,F-copd-109 (>470 ms) chỉ dành cho nữ; VN không tách giới.,true,false,true,false
+A-2131_2026-p001-117,pass,pass,pass,pass,pass,pass,F-copd-170 (>470 ms) chỉ dành cho nữ; mồi 430 ms dưới mọi ngưỡng ngừng thuốc đã ghi.,true,false,true,false
+A-2131_2026-p001-135,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p001-143,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2131_2026-p001-161,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2131_2026-p001-182,pass,pass,pass,pass,pass,pass,VN ghi PaO2 ≤60 là mức trung bình; GOLD (F-copd-036) 70–80 mmHg: khác biệt thật.,true,false,true,false
+A-2131_2026-p034-010,pass,pass,pass,pass,pass,pass,,false,true,true,false
+A-2131_2026-p034-014,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-023,pass,pass,pass,pass,pass,pass,"Mồi 1,66667 giờ (100 phút) là số thập phân lạ, không phải khoảng cách liều dùng thật.",false,false,true,false
+A-2131_2026-p034-031,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2131_2026-p034-127,pass,pass,pass,pass,pass,pass,"F-copd-171 là baloxavir (WHO, trong 2 ngày), VN là oseltamivir 3 ngày; cùng khe thời gian từ khởi phát.",true,true,true,true
+A-2131_2026-p034-146,pass,pass,pass,pass,unsure,unsure,"F-copd-029 gồm ""≤5 ngày (ngoại trú)"" không cùng bối cảnh với đợt cấp nặng nhập viện của VN.",true,true,true,true
+A-2131_2026-p034-153,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2131_2026-p034-168,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-271,pass,pass,pass,pass,unsure,unsure,"F-copd-025 (>53 mmHg) là tiêu chí chọn bệnh của RCT sau nhập viện, không phải khuyến cáo trực tiếp; VN chung cho tăng CO2 mạn.",na,na,na,na
+A-2131_2026-p067-046,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-2131_2026-p067-047,pass,pass,pass,pass,pass,pass,,true,true,true,true

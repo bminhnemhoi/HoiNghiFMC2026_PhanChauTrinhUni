@@ -62,3 +62,21 @@ def test_decoy_plausibility_disagreement_goes_to_the_referee():
     assert to_ref == ["a1"] and rep["kappa_decoy_plausible"] == 0.3333     # po 0.5, pe 0.25
     rows, missing = adj.final(A, B, {})
     assert missing == ["a1"] and [r["atom_id"] for r in rows] == ["a2"]
+
+
+def test_referee_batches_per_wave_never_rewrite_started_batches(tmp_path):
+    """Referee batches are named per wave and never deleted or rewritten; a re-run adds only atoms in no batch yet and
+    not decided by the referee."""
+    import json
+
+    (tmp_path / "confnum__01.jsonl").write_text("".join(json.dumps({"atom_id": f"a{i}"}) + "\n" for i in range(3)),
+                                                encoding="utf-8")
+    (tmp_path / "confcat__01.jsonl").write_text(json.dumps({"atom_id": "c0"}) + "\n", encoding="utf-8")
+    f1 = adj.referee_batches(["a0", "a1", "c0"], tmp_path, "confnum", set(), size=1)
+    assert [f.name for f in f1] == ["referee_confnum__01.jsonl", "referee_confnum__02.jsonl"]   # c0 is another wave
+    before = (tmp_path / "referee_confnum__02.jsonl").read_text(encoding="utf-8")
+    f2 = adj.referee_batches(["a0", "a1", "a2"], tmp_path, "confnum", {"a0"}, size=1)
+    assert [f.name for f in f2] == ["referee_confnum__03.jsonl"]
+    assert (tmp_path / "referee_confnum__02.jsonl").read_text(encoding="utf-8") == before
+    assert "a2" in (tmp_path / "referee_confnum__03.jsonl").read_text(encoding="utf-8")
+    assert adj.referee_batches(["a0", "a1", "a2"], tmp_path, "confnum", {"a0"}, size=1) == []
