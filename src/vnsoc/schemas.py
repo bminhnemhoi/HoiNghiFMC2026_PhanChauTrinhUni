@@ -158,7 +158,10 @@ class Atom(Strict):
     aggressive_higher: bool | None = None     # override of the slot convention for foreign_direction
     tolerance: float | None = None
     conflict_status: ConflictStatus | None = None
-    conflict_family: str | None = None
+    conflict_family: str | None = None       # mechanical family (atom_flags.family_id), set by vnsoc.match.summary
+    k_foreign: int | None = None              # derived by vnsoc.match.summary (atom_flags.k_foreign), never hand-set
+    us_unique: bool | None = None             # derived by vnsoc.match.summary (atom_flags.us_unique)
+    confirmatory_eligible: bool | None = None  # derived: False for extraction.restates / internal_conflict (D38)
     span_verified: bool = False
     context_checked: Literal["pass", "fail", "pending"] = "pending"
     moh_lags_evidence: bool | None = None     # clinician only

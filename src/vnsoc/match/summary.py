@@ -4,7 +4,7 @@
                                   #   + results/tables/conflict_summary.csv (+ DR2 line on stdout)
 
 atoms_matched.jsonl is the attach output re-finalized (tolerance and conflict_status recomputed with vnsoc.grade, never
-hand-set) with the derived fields the analysis reads: family_id (mechanical conflict family, prereg §1.1), k_foreign,
+hand-set) with the derived fields the analysis reads: conflict_family (the mechanical family_id, prereg §1.1), k_foreign,
 us_unique, and `confirmatory_eligible` (False for extraction.restates and extraction.internal_conflict atoms, D38 and
 protocol §5.8). The summary counts atoms by guideline, disease group and slot type, and conflict families; DR2 asks for
 ≥ 400 conflict atoms and ≥ 25 families before the corpus freeze.
@@ -34,7 +34,7 @@ def finalize_all(atoms: list[dict]) -> list[dict]:
     for a in atoms:
         b = finalize(a)
         conflict = b["conflict_status"] == "conflict"
-        b["family_id"] = family_id(b) if conflict else None
+        b["conflict_family"] = family_id(b) if conflict else None
         b["k_foreign"] = k_foreign(b) if conflict else 0
         b["us_unique"] = bool(us_unique(b)) if conflict else False
         b["confirmatory_eligible"] = eligible(b)
@@ -51,8 +51,8 @@ def summary_rows(atoms: list[dict], groups: dict[str, str]) -> list[dict]:
             by[key][a["conflict_status"]] += 1
             if a["conflict_status"] == "conflict" and eligible(a):
                 by[key]["conflict_eligible"] += 1
-                if a.get("family_id"):
-                    fams[key].add(a["family_id"])
+                if a.get("conflict_family"):
+                    fams[key].add(a["conflict_family"])
     rows = []
     for (dim, val), c in sorted(by.items()):
         rows.append({"dimension": dim, "value": val, "atoms": sum(v for k, v in c.items() if k != "conflict_eligible"),

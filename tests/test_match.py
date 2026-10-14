@@ -25,8 +25,9 @@ def _atom(aid, vn, foreign, decoy=None, **kw):
 def test_status_and_tolerance_are_recomputed_never_hand_set():
     out = finalize_all([_atom("A-1", 10, [20]), _atom("A-2", 10, [10]), _atom("A-3", 10, [])])
     assert [a["conflict_status"] for a in out] == ["conflict", "concordant", "no_counterpart"]
-    assert out[0]["tolerance"] == 5.0 and out[0]["k_foreign"] == 1 and out[0]["family_id"]
-    assert out[1]["family_id"] is None and out[1]["k_foreign"] == 0
+    assert out[0]["tolerance"] == 5.0 and out[0]["k_foreign"] == 1 and out[0]["conflict_family"]
+    assert out[1]["conflict_family"] is None and out[1]["k_foreign"] == 0
+    assert "family_id" not in out[0]                     # the schema field is conflict_family (vnsoc.schemas.Atom)
 
 
 def test_restates_and_internal_conflict_are_not_confirmatory():
@@ -59,7 +60,7 @@ def test_matched_file_invariants():
             if conflict_status(b) == "conflict":                 # the decoy never turns a conflict indistinguishable
                 assert a["conflict_status"] == "conflict", a["atom_id"]
         if a["conflict_status"] == "conflict":
-            assert a.get("family_id") and a.get("k_foreign", 0) >= 1, a["atom_id"]
+            assert a.get("conflict_family") and a.get("k_foreign", 0) >= 1, a["atom_id"]
 
 
 def test_sensitivity_flags_pilot_refound_as_another_recommendation():

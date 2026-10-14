@@ -46,3 +46,7 @@ lượng tỷ lệ lệch bị bỏ sót. A-2855_2024-236…238 là `changed`, �
 | A-1019_2025-100 | AWaRe 2022 tr.138 (gentamicin, ofloxacin, tetracyclin nhỏ mắt) chưa được ghi làm giá trị nước ngoài | decoy__03 |
 | A-1740_2026-p022-046 | mồi telbivudin cho "thuốc tiếp tục dùng" khi người bệnh chưa từng dùng → gần như không thể được chọn (decoy_plausible) | decoy__03 |
 | A-1019_2025-112 | mồi ertapenem + vancomycin có thể suy ra từ 2147/2026 tr.49 (viêm phổi nặng ICU người lớn) — TC3 | decoy__03 |
+| A-3610_2015-* (mồi loratadin, decoy__07) | trùng giá trị Bộ Y tế lân cận (3312 tr.717) — TC3 | decoy__11 |
+| (bộ chấm) | "Penicillin G benzathin" được đọc thành benzylpenicillin — kiểm bộ chấm trước khi đóng băng (R1.2b) | decoy__11 |
+| A-678_2025 lịch [1, 2, 3] tháng (mồi) | gần lịch Green Book 4-8-12-16 tuần — decoy_plausible | decoy__11 |
+| F-hiv_pmtct-590, -598 | có thể gây xung đột giả (agent nêu, chưa kiểm) | decoy__11 |

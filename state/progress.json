@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-14T20:19:57+07:00",
+ "updated": "2026-10-14T21:21:40+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -1313,7 +1313,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "in_progress",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-02T02:00:21+07:00",
@@ -1324,6 +1324,11 @@
      "t": "2026-10-14T19:43:25+07:00",
      "event": "start",
      "note": ""
+    },
+    {
+     "t": "2026-10-14T21:21:40+07:00",
+     "event": "done",
+     "note": "Attach 14/10 23:20: 1.042 xung đột (954 đủ điều kiện), 687 nhóm — DR2 ĐẠT; 784 có mồi (182 agent_proposed), 258 không có mồi; indistinguishable 21 không đổi vì mồi; tập H1 tạm 708 mẩu/519 nhóm; độ nhạy ghép (thí điểm) gắn 62/91 = 68,1% (bổ sung 73,5%); D47, D48"
     }
    ],
    "note": "",
