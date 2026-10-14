@@ -102,14 +102,18 @@ def main(argv=None) -> int:
         A, B, R = read_csvs(adj / "A"), read_csvs(adj / "B"), read_csvs(adj / "R")
         todo = sorted(i for i, f in final.items() if f["verdict"] != "pass" and i in atoms)
         logs.mkdir(parents=True, exist_ok=True)
-        rows = [dict(card_data(atoms[i]), final=final[i], audit_A=A.get(i), audit_B=B.get(i), referee=R.get(i)) for i in todo]
+        # the referee row only when the final verdict IS the referee's: a referee row from an earlier pairing (D49)
+        # must not override an A=B agreement
+        rows = [dict(card_data(atoms[i]), final=final[i], audit_A=A.get(i), audit_B=B.get(i),
+                     referee=R.get(i) if final[i].get("source") == "referee" else None) for i in todo]
         for k in range(0, len(rows), 40):
             (logs / f"actions__{k // 40 + 1:02d}.jsonl").write_text(
                 "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows[k:k + 40]), encoding="utf-8")
         print(f"{len(rows)} mẩu fail/unsure -> {logs} ({-(-len(rows) // 40)} lô)")
         return 0
     if cmd == ["apply"]:
-        rows = [r for f in sorted((adj / "actions").glob("*.jsonl")) for r in _jsonl(f)]
+        rows = list({r["atom_id"]: r for f in sorted((adj / "actions").glob("*.jsonl"))   # a later file wins
+                     for r in _jsonl(f)}.values())
         ok, probs = validate(rows, atoms, final)
         for p in probs:
             print("LỖI", p)

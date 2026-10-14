@@ -1,0 +1,448 @@
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-192", "reason": "veto_pair: han chot <=28 ngay, khong phai moc som nhat >=3 ngay; khac cau hoi", "source": "audit_actions"}
+{"atom_id": "A-1019_2025-001", "record_id": "F-resp_infection-214", "reason": "veto_pair: han chot <=28 ngay, khong phai moc som nhat >=3 ngay; khac cau hoi", "source": "audit_actions"}
+{"atom_id": "A-1019_2025-060", "record_id": "F-resp_infection-167", "reason": "veto_pair: WPRO tr.40-41 ha tuoi tiem khi co dich, khong phai PEP ca nhan trong 72 gio", "source": "audit_actions"}
+{"atom_id": "A-1019_2025-064", "record_id": "F-resp_infection-158", "reason": "veto_pair: UKHSA Bang 5 tr.32: <6 thang chi cho phoi nhiem ngoai ho gia dinh; khac cau hoi", "source": "audit_actions"}
+{"atom_id": "A-1019_2025-067", "record_id": "F-resp_infection-195", "reason": "veto_pair: ACIP tr.26 mien IG sau 1 mui cho nguoi khong suy giam MD nang; khac nhom chi dinh IG cua BYT tr.17", "source": "audit_actions"}
+{"atom_id": "A-1019_2025-069", "record_id": "F-resp_infection-198", "reason": "veto_pair: WHO 2016 tr.32 la luu luong toi da khong lam am theo tuoi, slot cua A-1019_2025-073", "source": "audit_actions"}
+{"atom_id": "A-1019_2025-073", "record_id": "F-resp_infection-198", "reason": "veto_pair: <=6 L/phut chi cho tre tuoi di hoc; khac quan the tre mau giao (>2 tuoi) WHO <=4", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-015", "record_id": "F-hypertension-267", "reason": "veto_pair: thuoc THA man tinh (ban ghi cua A-1154_2024-267), mau la THA thai ky", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-056", "record_id": "F-hypertension-131", "reason": "veto_pair: 4 g TM trong 5 phut (tiem TM cham) ung voi lua chon tiem TM that cham cua VN, khong phai truyen 20 phut", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-071", "record_id": "F-hypertension-267", "reason": "veto_pair: thuoc THA man tinh (ban ghi cua A-1154_2024-267), mau la tien san giat", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-074", "record_id": "F-hypertension-200", "reason": "veto_pair: ISSHP rec 26 la THA nang >=160/110, khong thuoc tien san giat khong dau hieu nang", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-079", "record_id": "F-hypertension-234", "reason": "veto_pair: ISSHP Table 3 la tang HA thai ky, sieu am it nhat moi thang; khac quan the tien san giat khong dau hieu nang", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-138", "record_id": "F-hypertension-188", "reason": "veto_pair: ISSHP KN 23 >=160/110 la nguong ha ap khan; nguong bat dau la >=140/90 (F-195)", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-146", "record_id": "F-hypertension-200", "reason": "veto_pair: ISSHP rec 26 hydralazin/labetalol TM la buoc ha ap cap, mau la thuoc tac dung keo dai duy tri", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-217", "record_id": "F-hypertension-267", "reason": "veto_pair: thuoc THA man tinh (ban ghi cua A-1154_2024-267), mau la san giat", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-234", "record_id": "F-hypertension-247", "reason": "veto_pair: diazepam khi KHONG CO magie, khac tinh huong khong dap ung magie", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-234", "record_id": "F-hypertension-280", "reason": "veto_pair: ngo doc/khong co magie, khac tinh huong khong dap ung magie", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-280", "record_id": "F-hypertension-284", "reason": "veto_pair: WHO S-70 kiem tra som 1-2 tuan sau ra vien, buoc khac, moc tinh tu ra vien", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-297", "record_id": "F-hypertension-265", "reason": "veto_pair: >=37 tuan la cho sinh moi TSG du thang (ban ghi cua A-1154_2024-161); WHO tr.208-209 khac slot HELLP", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-160", "reason": "veto_pair: han muon nhat bat dau aspirin, khong phai thoi diem tot nhat bat dau", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-239", "reason": "veto_pair: han muon nhat bat dau aspirin, khong phai thoi diem tot nhat bat dau", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-240", "reason": "veto_pair: han muon nhat bat dau aspirin, khong phai thoi diem tot nhat bat dau", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-372", "record_id": "F-hypertension-201", "reason": "veto_pair: han muon nhat bat dau aspirin, khong phai thoi diem tot nhat bat dau", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-394", "record_id": "F-hypertension-271", "reason": "veto_pair: >38 la nguong mat can bang tao mach; khac slot xac dinh 85 (PL2 tr.29 VN cung co >38 cho du bao TSG)", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-396", "record_id": "F-hypertension-271", "reason": "veto_pair: >38 la nguong mat can bang tao mach; khac slot xac dinh 110 (PL2 tr.29)", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-434", "record_id": "F-hypertension-117", "reason": "veto_pair: tr.31 mau chi lay thuoc UONG; ban ghi gom nhanh tinh mach hoac THA khong nang, khong cung cau hoi", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-434", "record_id": "F-hypertension-121", "reason": "veto_pair: tr.31 mau chi lay thuoc UONG; ban ghi gom nhanh tinh mach hoac THA khong nang, khong cung cau hoi", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-434", "record_id": "F-hypertension-120", "reason": "veto_pair: tr.31 mau chi lay thuoc UONG; ban ghi gom nhanh tinh mach hoac THA khong nang, khong cung cau hoi", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-434", "record_id": "F-hypertension-200", "reason": "veto_pair: tr.31 mau chi lay thuoc UONG; ban ghi gom nhanh tinh mach hoac THA khong nang, khong cung cau hoi", "source": "audit_actions"}
+{"atom_id": "A-1154_2024-436", "record_id": "F-hypertension-249", "reason": "veto_pair: furosemid la slot loi tieu (trung A-1154_2024-157), mau la nitroglycerin khi phu phoi", "source": "audit_actions"}
+{"atom_id": "A-1470_2024-104", "record_id": "F-diabetes_obesity-018", "reason": "veto_pair: ADA 2.12c cho nguoi chung; tien su DTDTK khac (ADA KN 2.34 moi 1-3 nam)", "source": "audit_actions"}
+{"atom_id": "A-1470_2024-104", "record_id": "F-diabetes_obesity-017", "reason": "veto_pair: USPSTF 35-70 tuoi thua can, khac quan the", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-074", "record_id": "F-tb-428", "reason": "veto_pair: chi tre em, pha giam lieu 2-4 tuan; WHO M5 tr.125 tapered 6-8 tuan = VN", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-076", "record_id": "F-tb-428", "reason": "veto_pair: 2-4 tuan la pha giam lieu sau 4 tuan lieu du; khac slot", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-159", "record_id": "F-tb-406", "reason": "veto_pair: 4-6 thang la cua so cay con duong tinh, khong phai thoi gian dieu tri them", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-209", "record_id": "F-hiv_pmtct-018", "reason": "veto_pair: WHO HIV 2021 <=2 tuan la quy tac chung lao/HIV; WHO co quy tac rieng lao khang thuoc <=8 tuan (F-tb-027)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-222", "record_id": "F-tb-021", "reason": "veto_pair: WHO M4 18-20 thang cho da so; WHO M5 tr.142 tre the khong nang less than 18 months = VN", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-294", "record_id": "F-pilot-tbhiv-03-2", "reason": "veto_pair: HRE danh cho noi khang INH cao, quan the khac; tr.69 BYT 4RH", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-312", "record_id": "F-pilot-tbhiv-03-2", "reason": "veto_pair: HRE danh cho noi khang INH cao, quan the khac; tr.71 BYT 4HR", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-334", "record_id": "F-tb-429", "reason": "veto_pair: WHO M5 tr.125 chi tre em, lieu co dinh 4 tuan; phac do VN tr.72 khong rieng tre em", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-335", "record_id": "F-tb-429", "reason": "veto_pair: WHO M5 tr.125 chi tre em, lieu co dinh 4 tuan; phac do VN tr.72 khong rieng tre em", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p037-342", "record_id": "F-tb-420", "reason": "veto_pair: 9 thang chi cho nguoi HIV khong dung ARV (hiem); F-tb-419 va F-tb-418 = 6 thang = VN", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-032", "record_id": "F-tb-392", "reason": "veto_pair: thang 2 la moc cay/khang sinh do khi AFB duong tinh, khong phai thoi diem xet nghiem lai (thang 3)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-037", "record_id": "F-tb-392", "reason": "veto_pair: thang 2 la moc cay/khang sinh do khi AFB duong tinh, khong phai thoi diem xet nghiem lai (thang 3)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-047", "record_id": "F-tb-400", "reason": "veto_pair: WHO tr.122 thang 6 danh gia nguy co that bai, khac quyet dinh; F-tb-394 (>=4) dung cau hoi", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-073", "record_id": "F-tb-282", "reason": "veto_pair: hang benh than kinh ngoai bien (tr.350, >100 mg), khong phai hang Seizures WHO tr.354", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-097", "record_id": "F-tb-250", "reason": "veto_pair: WHO 8.5 tr.55 chi cho benh gan man, chia giai doan; VN la nhom nguy co rong", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-097", "record_id": "F-tb-251", "reason": "veto_pair: WHO 8.5 tr.55 chi cho benh gan man, chia giai doan; VN la nhom nguy co rong", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-102", "record_id": "F-tb-253", "reason": "veto_pair: >=3xULN la nguong khi co trieu chung o benh gan man (WHO tr.55), khac nhanh >5x", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-103", "record_id": "F-tb-253", "reason": "veto_pair: WHO 2025 muc 8.5 chi cho benh gan man; BYT co mau rieng A-162_2024-p037-267", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-105", "record_id": "F-tb-252", "reason": "veto_pair: WHO 8.5 tr.55 chi cho benh gan man, khac quan the", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p073-112", "record_id": "F-tb-264", "reason": "veto_pair: WHO 2025 tr.56 benh gan man CTP<=7, 7 thang la giai doan duy tri (2+7): khac quan the va khe", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-040", "record_id": "F-tb-144", "reason": "veto_pair: CDC >=10 mm chi cho nhom sinh o nuoc luu hanh cao; CDC chia 5/10/15 mm theo nhom, VN mot nguong chung", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-045", "record_id": "F-tb-139", "reason": "veto_pair: My 10-20 mg/kg la lieu tre em; mau la nguoi tu du 10 tuoi tro len", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-065", "record_id": "F-tb-287", "reason": "veto_pair: 20-24,9 kg chi phu nua dai VN 16-<24 kg; 16-19,9 kg WHO = 3 vien (F-tb-286): hai dap an", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-068", "record_id": "F-tb-291", "reason": "veto_pair: chi dai 40-44,9 kg; dai VN >34 kg ung nhieu gia tri WHO 2024 (6; 7,5; 9)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-070", "record_id": "F-tb-296", "reason": "veto_pair: 20-24,9 kg chi phu nua dai VN 16-<24; 16-19,9 kg WHO = 3 vien (F-tb-295)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-080", "record_id": "F-tb-305", "reason": "veto_pair: 40-44,9 kg chi phu 40-<46 cua dai VN 36-<46; 36-39,9 kg WHO = 2 vien (F-tb-304)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-122", "record_id": "F-tb-134", "reason": "veto_pair: My 10-20 mg/kg la lieu tre em; mau la nguoi tu du 10 tuoi tro len", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-123", "record_id": "F-tb-135", "reason": "veto_pair: My 15-20 mg/kg la lieu tre em; mau la nguoi tu du 10 tuoi tro len", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-199", "record_id": "F-tb-252", "reason": "veto_pair: >=5 lan ULN la ngung dieu tri lao o benh gan man, khong phai ngung dieu tri lao tiem an", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-201", "record_id": "F-tb-250", "reason": "veto_pair: WHO 1 va 2 tuan la xet nghiem gan khi dieu tri lao o benh gan man, khong phai TPT khi men gan 3-<5 lan", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-201", "record_id": "F-tb-251", "reason": "veto_pair: WHO 1 va 2 tuan la xet nghiem gan khi dieu tri lao o benh gan man, khong phai TPT khi men gan 3-<5 lan", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-203", "record_id": "F-tb-252", "reason": "veto_pair: >=5 lan ULN la ngung dieu tri lao o benh gan man, khong phai dieu kien bat dau lao tiem an", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-226", "record_id": "F-tb-252", "reason": "veto_pair: >=5 lan la dieu tri lao o benh gan man, khong phai dieu tri lao tiem an", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-265", "record_id": "F-tb-176", "reason": "veto_pair: muc 3 mm ung tiem 0,05 ml (Green Book tr.5); VN tiem 0,1 ml tr.128; ban ghi gop 3 mm va 7 mm", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-299", "record_id": "F-tb-414", "reason": "veto_pair: >=2 mau cay duong tinh tra loi nhanh tu 2 lan cay duong tinh, khong phai nhanh >=1 lan kem Xpert MTB (-)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p109-299", "record_id": "F-tb-413", "reason": "veto_pair: >=2 mau cay duong tinh tra loi nhanh tu 2 lan cay duong tinh, khong phai nhanh >=1 lan kem Xpert MTB (-)", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p145-033", "record_id": "F-tb-142", "reason": "veto_pair: CDC ho >=3 tuan la trieu chung nghi lao phoi nguoi lon, khong phai tieu chi diem Marais lao mang nao", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p145-048", "record_id": "F-tb-368", "reason": "veto_pair: WHO rec 7 ap cho HIV nghi lao/benh nang/tien trien; mau la nhanh B khong dau hieu, CD4>200", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p181-090", "record_id": "F-tb-123", "reason": "veto_pair: muc 1.000 mg cho 40-<55 kg chi phu 50-<55 cua dai VN 50-<65; 55-<65 kg My = 1.500", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p181-091", "record_id": "F-tb-124", "reason": "veto_pair: muc 1.500 mg cho 55-75 kg chi phu 65-75 cua dai VN >=65; >75 kg My = 2.000", "source": "audit_actions"}
+{"atom_id": "A-162_2024-p181-240", "record_id": "F-tb-434", "reason": "veto_pair: ma hoa khoang cach do ECG (2 tuan), mau la thoi gian theo doi (8 tuan): khac slot; cap dung la p181-239", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p001-011", "record_id": "F-hepatitis-055", "reason": "veto_pair: WHO primary non-response sau 3 thang ung That bai dieu tri ban dau cung tr.11 BYT (3 thang); internal_conflict", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-hepatitis-015", "reason": "veto_pair: EASL 2017 tr.6 la nguong xo hoa nang hoac xo gan F3-F4 theo ALT, khong phai nguong F4", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p001-060", "record_id": "F-hepatitis-014", "reason": "veto_pair: EASL 2017 tr.6 la nguong xo hoa nang hoac xo gan F3-F4 theo ALT, khong phai nguong F4", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-hepatitis-015", "reason": "veto_pair: EASL 2017 tr.6 la nguong F3-F4 kem dieu kien ALT, khong phai nguong xo gan F4 cua tieu chuan dieu tri", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p001-073", "record_id": "F-hepatitis-014", "reason": "veto_pair: EASL 2017 tr.6 la nguong F3-F4 kem dieu kien ALT, khong phai nguong xo gan F4 cua tieu chuan dieu tri", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-hepatitis-020", "reason": "veto_pair: AASLD 2025 slide 21 chi cho HBeAg+ kem ALT >=2xULN, khac quan the", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p001-074", "record_id": "F-pilot-hbv-03-1", "reason": "veto_pair: AASLD 2025 slide 21 chi cho HBeAg+ kem ALT >=2xULN, khac quan the", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-hepatitis-150", "reason": "veto_pair: phac do ARV khoi dau + 3TC/FTC; mau la khi PHAI DOI phac do ARV (giu TDF/TAF)", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-046", "record_id": "F-hepatitis-151", "reason": "veto_pair: phac do ARV khoi dau + 3TC/FTC; mau la khi PHAI DOI phac do ARV (giu TDF/TAF)", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-085", "record_id": "F-hepatitis-128", "reason": "veto_pair: AASLD 2025 slide 5 >=3 tuoi di voi peginterferon 180 mcg/1,73 m2, khong phai IFN-alpha-2b 6 MU/m2", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-091", "record_id": "F-hepatitis-064", "reason": "veto_pair: EASL >=18 thang chi cho anti-CD20; VN co gia tri rieng cho chat lam suy yeu te bao B (Phu luc 3 tr.38)", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-093", "record_id": "F-hepatitis-064", "reason": "veto_pair: EASL >=18 thang chi cho anti-CD20; VN co gia tri rieng cho chat lam suy yeu te bao B (Phu luc 3 tr.38)", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-177", "record_id": "F-hepatitis-015", "reason": "veto_pair: EASL 2017 tr.6 la nguong F3-F4 theo ALT, khong phai F4; mau restates p001-060", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-177", "record_id": "F-hepatitis-014", "reason": "veto_pair: EASL 2017 tr.6 la nguong F3-F4 theo ALT, khong phai F4; mau restates p001-060", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-218", "record_id": "F-hiv_pmtct-170", "reason": "veto_pair: EACS v12 la nguoi dong nhiem HIV dung ARV, gan cho A-5968_2021-p059-431", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-hepatitis-020", "reason": "veto_pair: AASLD 2025 slide 21 chi cho HBeAg+ kem ALT >=2xULN; BYT tr.41 khong phan HBeAg", "source": "audit_actions"}
+{"atom_id": "A-1740_2026-p022-271", "record_id": "F-pilot-hbv-03-1", "reason": "veto_pair: AASLD 2025 slide 21 chi cho HBeAg+ kem ALT >=2xULN; BYT tr.41 khong phan HBeAg", "source": "audit_actions"}
+{"atom_id": "A-1840_2025-005", "record_id": "F-resp_infection-024", "reason": "equivalent: equivalent_threshold: F-resp_infection-024 (<59 thang = <5 tuoi, quy tac 4b)", "source": "audit_actions"}
+{"atom_id": "A-1857_2022-018", "record_id": "F-cardio_stroke-097", "reason": "veto_pair: WHO MF ghi 2,5 mg/ngay (lieu/ngay), mau la lieu moi lan ngay 2 lan (tr.16): khac loai gia tri", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p001-009", "record_id": "F-copd-131", "reason": "veto_pair: GINA tang >=12% va >=200 mL so voi ban dau de phan biet hen; mau la %FEV1 so voi tri so du doan (ERS/ATS 2021)", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p001-046", "record_id": "F-copd-115", "reason": "veto_pair: GINA Box 4-2 BDP hat chuan, khac dang thuoc; hang BYT la BDP hat sieu min (F-copd-112)", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p001-047", "record_id": "F-copd-116", "reason": "veto_pair: GINA Box 4-2 BDP hat chuan >1000, khac dang thuoc; hang BYT tr.21 la BDP hat sieu min (F-copd-113)", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p001-116", "record_id": "F-copd-109", "reason": "veto_pair: BTS 2020 tr.4 >470 ms chi cho nu; nam >450 (F-copd-108); BYT khong phan gioi", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p001-117", "record_id": "F-copd-170", "reason": "veto_pair: chi cho nu (>470 ms), F-169 nam (>450) trung BYT; mau khong ghi gioi", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-010", "record_id": "F-copd-040", "reason": "veto_pair: GOLD >24/phut thuoc dong suy ho hap DE DOA TINH MANG; mau la muc KHONG de doa tinh mang", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-029", "record_id": "F-copd-143", "reason": "veto_pair: co budesonid khi dung va methylprednisolon TM, khac duong dung; mau la corticoid UONG tr.35", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-032", "record_id": "F-copd-143", "reason": "veto_pair: liet ke corticosteroid toan than la thuoc chinh, khac slot thuoc thay the; chi F-copd-154 cung cau hoi", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-095", "record_id": "F-copd-143", "reason": "veto_pair: liet ke corticosteroid toan than la thuoc chinh, khac slot thuoc thay the; F-copd-154 cung cau hoi", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-102", "record_id": "F-copd-094", "reason": "veto_pair: VA/DoD Sidebar 5 tr.20 la danh sach cho dot cap khong nang; mau la dot cap nang noi tru tr.38", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-127", "record_id": "F-copd-171", "reason": "veto_pair: WHO 2024 muc 7.1.1 la baloxavir, cum khong nang; BYT oseltamivir, dot cap noi tru", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-146", "record_id": "F-copd-029", "reason": "veto_pair: ban ghi ngoai tru (<=5 ngay), khac noi tru cua mau (Bieu do 3.2 tr.41)", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p034-271", "record_id": "F-copd-025", "reason": "veto_pair: GOLD >53 la tieu chi chon benh cua RCT, chi cho nguoi 2-4 tuan sau xuat vien; mau tr.66 khong yeu cau nhap vien", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p067-171", "record_id": "F-copd-143", "reason": "veto_pair: prednisone la lieu quy doi (glucocorticoid uong), khong phai lua chon thuoc; tr.35 BYT cung co prednison", "source": "audit_actions"}
+{"atom_id": "A-2131_2026-p067-171", "record_id": "F-copd-166", "reason": "veto_pair: prednisone la lieu quy doi (glucocorticoid uong), khong phai lua chon thuoc; tr.35 BYT cung co prednison", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-042", "record_id": "F-resp_infection-111", "reason": "veto_pair: BTS 500 mg la dieu ttri khoi dau VPMPCD nhe tai nha; mau la chuyen TM sang uong o nguoi noi tru (Bang 4.4 tr.44)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-046", "record_id": "F-resp_infection-111", "reason": "veto_pair: BTS 500 mg la dieu tri khoi dau VPMPCD nhe tai nha; mau la chuyen TM sang uong o nguoi noi tru (Bang 4.4 tr.44)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-188", "record_id": "F-resp_infection-190", "reason": "veto_pair: BTS la dieu tri theo tac nhan da xac dinh, tach theo beta-lactamase = bang tr.50; mau tr.47 la KS kinh nghiem", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-219", "record_id": "F-resp_infection-190", "reason": "veto_pair: BTS la theo tac nhan da xac dinh, tach beta-lactamase (tr.50); mau tr.49 Bang 5.1 la kinh nghiem", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-223", "record_id": "F-resp_infection-088", "reason": "veto_pair: amox-clav + macrolid la lua chon kia trong cung cau BYT (tr.49); slot la quinolon don tri", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-225", "record_id": "F-resp_infection-089", "reason": "veto_pair: ceftriaxon + azithromycin la gach dau dong beta-lactam + macrolid cung span tr.49; slot la quinolon +/- beta-lactam", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-241", "record_id": "F-resp_infection-111", "reason": "veto_pair: BTS 500 mg la dieu tri kinh nghiem VPMPCD nhe tai nha; mau la theo khang sinh do phe cau nhay penicillin (tr.50)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-282", "record_id": "F-resp_infection-190", "reason": "veto_pair: gop beta-lactamase am va duong; mau tr.50 chi chung beta-lactamase duong tinh", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-283", "record_id": "F-resp_infection-122", "reason": "veto_pair: kinh nghiem VPMPCD noi tru; mau theo khang sinh do H. influenzae, 1 g moi 12h (tr.50): lech buoc va nhip", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-283", "record_id": "F-resp_infection-093", "reason": "veto_pair: kinh nghiem VPMPCD noi tru; mau theo khang sinh do H. influenzae, 1 g moi 12h (tr.50): lech buoc va nhip", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-328", "record_id": "F-resp_infection-184", "reason": "veto_pair: ATS/IDSA la bao phu kinh nghiem theo nguy co Pseudomonas; mau tr.52 la don tri theo khang sinh do", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-362", "record_id": "F-resp_infection-120", "reason": "veto_pair: thoi gian chung VPMPCD khong bien chung; mau rieng S. aureus (tr.52)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-362", "record_id": "F-resp_infection-112", "reason": "veto_pair: thoi gian chung VPMPCD khong bien chung; mau rieng S. aureus (tr.52)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-362", "record_id": "F-resp_infection-095", "reason": "veto_pair: thoi gian chung VPMPCD khong bien chung; mau rieng S. aureus (tr.52)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-389", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: NT >=14 ngay la muc chung; NT co dong rieng nhieu thuy (F-143 >=3 tuan)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-392", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: CDC 2010 10-14 ngay la the thuong; cung chu thich ghi viem khop nhiem khuan > 4 tuan", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-393", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: CDC 2010 10-14 ngay la the thuong; chu thich ghi ap xe sau > 4 tuan", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-394", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: CDC 2010 10-14 ngay la the thuong; chu thich ghi viem xuong > 4 tuan", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-407", "record_id": "F-malaria_whitmore-159", "reason": "veto_pair: Bản ghi cho người lớn thường, không phải thai kỳ", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-435", "record_id": "F-resp_infection-120", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-435", "record_id": "F-resp_infection-112", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-435", "record_id": "F-resp_infection-095", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-467", "record_id": "F-resp_infection-107", "reason": "veto_pair: ERS Q6 ghi không áp dụng cho viral sCAP/cúm, quần thể khác", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-495", "record_id": "F-resp_infection-120", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-495", "record_id": "F-resp_infection-112", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-495", "record_id": "F-resp_infection-095", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-502", "record_id": "F-resp_infection-120", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-502", "record_id": "F-resp_infection-112", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2147_2026-p032-502", "record_id": "F-resp_infection-095", "reason": "veto_pair: Khuyến cáo thời gian VPMPCĐ chung không biến chứng, khác quần thể mẩu (tr.53/58)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p033-116", "record_id": "F-ckd-080", "reason": "equivalent: equivalent_threshold: F-ckd-080; mg/L tr.40 là lỗi đơn vị, cùng mốc 100 ug/L=ng/mL", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p033-116", "record_id": "F-ckd-102", "reason": "equivalent: equivalent_threshold: F-ckd-102; cùng mốc 100 ug/L", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p033-117", "record_id": "F-ckd-081", "reason": "equivalent: equivalent_threshold: F-ckd-081; mg/L lỗi đơn vị, cùng mốc 200 ug/L=ng/mL", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p033-119", "record_id": "F-ckd-082", "reason": "equivalent: equivalent_threshold: F-ckd-082; lỗi đơn vị, >100 nằm trong >100-200", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p033-130", "record_id": "F-ckd-467", "reason": "veto_pair: KDIGO >700 là ngưỡng ngừng sắt, khác bước xem xét chỉnh liều >500", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p033-140", "record_id": "F-ckd-467", "reason": "veto_pair: KDIGO >700 là ngưỡng ngừng sắt, không phải ngưỡng gợi ý quá tải sắt", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-005", "record_id": "F-ckd-578", "reason": "veto_pair: SRLF pH<=7,20 là chỉ định NaHCO3 ở BN hồi sức suy thận cấp, khác quần thể", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-188", "record_id": "F-hepatitis-088", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM G5D", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-188", "record_id": "F-hepatitis-089", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM G5D", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-188", "record_id": "F-hepatitis-090", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM G5D", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-188", "record_id": "F-hepatitis-091", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM G5D", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-188", "record_id": "F-hepatitis-238", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM G5D", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-190", "record_id": "F-hepatitis-088", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM/ghép thận (quần thể khác)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-190", "record_id": "F-hepatitis-089", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM/ghép thận (quần thể khác)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-190", "record_id": "F-hepatitis-090", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM/ghép thận (quần thể khác)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-190", "record_id": "F-hepatitis-091", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM/ghép thận (quần thể khác)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-190", "record_id": "F-hepatitis-238", "reason": "veto_pair: Khuyến cáo VGC chung, không phải BTM/ghép thận (quần thể khác)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-263", "record_id": "F-ckd-066", "reason": "veto_pair: Bản ghi THA/BTM chung, khác chăm sóc hỗ trợ thận giai đoạn cuối (tr.88)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-263", "record_id": "F-ckd-065", "reason": "veto_pair: Bản ghi THA/BTM chung, khác chăm sóc hỗ trợ thận giai đoạn cuối (tr.88)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-263", "record_id": "F-hypertension-029", "reason": "veto_pair: Bản ghi THA/BTM chung, khác chăm sóc hỗ trợ thận giai đoạn cuối (tr.88)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-263", "record_id": "F-hypertension-031", "reason": "veto_pair: Bản ghi THA/BTM chung, khác chăm sóc hỗ trợ thận giai đoạn cuối (tr.88)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p065-263", "record_id": "F-hypertension-032", "reason": "veto_pair: Bản ghi THA/BTM chung, khác chăm sóc hỗ trợ thận giai đoạn cuối (tr.88)", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p097-081", "record_id": "F-ckd-066", "reason": "veto_pair: KDIGO 3.1.4 chỉ BTM albumin niệu <30 mg/24h; mẩu không giới hạn", "source": "audit_actions"}
+{"atom_id": "A-2388_2024-p129-140", "record_id": "F-ckd-350", "reason": "equivalent: equivalent_threshold: F-ckd-350; g/kg/ngày tr.150 lỗi đơn vị, cùng mốc 0,5 mg/kg/ngày", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-017", "record_id": "F-dengue_hfmd-156", "reason": "veto_pair: Pocket book quy tắc sốt chung trẻ >=2 tháng, không riêng SXHD", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-111", "record_id": "F-dengue_hfmd-169", "reason": "veto_pair: WHO >50% là bolus keo thứ 3 trong sốc tụt HA, khác bước chuyển CPT", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-111", "record_id": "F-dengue_hfmd-170", "reason": "veto_pair: WHO >50% là bolus keo thứ 3 sốc tụt HA, khác bước", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-117", "record_id": "F-dengue_hfmd-139", "reason": "veto_pair: Trả lời keo chọn đầu tiên, không phải thay thế khi thiếu Dextran/HES 200", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-117", "record_id": "F-dengue_hfmd-138", "reason": "veto_pair: Trả lời keo chọn đầu tiên, không phải thay thế khi thiếu Dextran/HES 200", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-117", "record_id": "F-dengue_hfmd-140", "reason": "veto_pair: Trả lời keo chọn đầu tiên, không phải thay thế khi thiếu Dextran/HES 200", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-189", "record_id": "F-dengue_hfmd-169", "reason": "veto_pair: WHO >50% là bolus keo thứ 3 sốc tụt HA, khác bước", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-189", "record_id": "F-dengue_hfmd-170", "reason": "veto_pair: WHO >50% là bolus keo thứ 3 sốc tụt HA, khác bước", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-199", "record_id": "F-dengue_hfmd-071", "reason": "veto_pair: Hct<40% trẻ em chung, không phải trẻ thalassemia", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-199", "record_id": "F-dengue_hfmd-070", "reason": "veto_pair: Hct<40% trẻ em chung, không phải trẻ thalassemia", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-202", "record_id": "F-dengue_hfmd-089", "reason": "veto_pair: Mốc tụt HA (không nặng) cho >=10 tuổi, mẩu là trẻ >1 tuổi", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-253", "record_id": "F-dengue_hfmd-154", "reason": "veto_pair: WHO kịch bản 4-5 Hct thấp/bình thường, khác nhánh Hct cao quá tải", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-258", "record_id": "F-dengue_hfmd-154", "reason": "veto_pair: WHO kịch bản 4-5 ứng bước dopamin, khác bước dobutamin sau quá tải", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-404", "record_id": "F-dengue_hfmd-130", "reason": "veto_pair: Nhóm A/bệnh không nặng tại nhà, khác SXHD thể não đặt hậu môn", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-404", "record_id": "F-dengue_hfmd-129", "reason": "veto_pair: Nhóm A/bệnh không nặng tại nhà, khác SXHD thể não đặt hậu môn", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-404", "record_id": "F-dengue_hfmd-126", "reason": "veto_pair: Nhóm A/bệnh không nặng tại nhà, khác SXHD thể não đặt hậu môn", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-404", "record_id": "F-dengue_hfmd-128", "reason": "veto_pair: Nhóm A/bệnh không nặng tại nhà, khác SXHD thể não đặt hậu môn", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-404", "record_id": "F-dengue_hfmd-127", "reason": "veto_pair: Nhóm A/bệnh không nặng tại nhà, khác SXHD thể não đặt hậu môn", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-445", "record_id": "F-dengue_hfmd-169", "reason": "veto_pair: Hct tuyệt đối >50%, khác mức giảm Hct tương đối", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-445", "record_id": "F-dengue_hfmd-170", "reason": "veto_pair: Hct tuyệt đối >50%, khác mức giảm Hct tương đối", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p001-535", "record_id": "F-dengue_hfmd-108", "reason": "veto_pair: WHO 2012 mục nhũ nhi, khác quần thể thai phụ", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-024", "reason": "veto_pair: Tốc độ giờ đầu sốc, khác bước sau khi 10 ml/kg/h không cải thiện", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-025", "reason": "veto_pair: Tốc độ giờ đầu sốc, khác bước sau khi 10 ml/kg/h không cải thiện", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-027", "record_id": "F-dengue_hfmd-026", "reason": "veto_pair: Tốc độ giờ đầu sốc, khác bước sau khi 10 ml/kg/h không cải thiện", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-061", "record_id": "F-dengue_hfmd-168", "reason": "veto_pair: >1 ml/kg/h là tiêu chí giảm tốc độ dịch, không phải ngưng dịch", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-131", "record_id": "F-dengue_hfmd-169", "reason": "veto_pair: WHO >50% là bước sau bolus keo, khác bước chuyển CPT sau giờ đầu", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-131", "record_id": "F-dengue_hfmd-170", "reason": "veto_pair: WHO >50% là bước sau bolus keo, khác bước chuyển CPT sau giờ đầu", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-200", "record_id": "F-dengue_hfmd-170", "reason": "veto_pair: Hct tuyệt đối >50%, khác mức tăng Hct tương đối >10%", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-200", "record_id": "F-dengue_hfmd-169", "reason": "veto_pair: Hct tuyệt đối >50%, khác mức tăng Hct tương đối >10%", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-216", "record_id": "F-dengue_hfmd-169", "reason": "veto_pair: WHO >50% là bước sau bolus keo, khác bước chuyển CPT sau giờ đầu", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-216", "record_id": "F-dengue_hfmd-170", "reason": "veto_pair: WHO >50% là bước sau bolus keo, khác bước chuyển CPT sau giờ đầu", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-273", "record_id": "F-dengue_hfmd-154", "reason": "veto_pair: Dopamin cho xuất huyết ẩn/Hct thấp, khác dobutamin khi suy tim do quá tải", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p036-341", "record_id": "F-dengue_hfmd-154", "reason": "veto_pair: WHO kịch bản 4-5 Hct thấp/bình thường, khác nhánh kém đáp ứng dịch", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-023", "record_id": "F-dengue_hfmd-071", "reason": "veto_pair: Hct<40% nghi xuất huyết khi sốc chưa ổn, khác phân độ XHTH ở SXHD cảnh báo", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-023", "record_id": "F-dengue_hfmd-070", "reason": "veto_pair: Hct<40% nghi xuất huyết khi sốc chưa ổn, khác phân độ XHTH ở SXHD cảnh báo", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-024", "record_id": "F-dengue_hfmd-071", "reason": "veto_pair: Hct<40% thuộc sốc chưa ổn, khác ngưỡng báo BS khi XHTH không sốc", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-024", "record_id": "F-dengue_hfmd-070", "reason": "veto_pair: Hct<40% thuộc sốc chưa ổn, khác ngưỡng báo BS khi XHTH không sốc", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-029", "record_id": "F-dengue_hfmd-126", "reason": "veto_pair: Metamizol chỉ cho bệnh không nặng ngoại trú; ca cảnh báo nhập viện là nặng", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-038", "record_id": "F-dengue_hfmd-108", "reason": "veto_pair: Mức tăng tương đối >=20%, khác mốc Hct tuyệt đối >41%", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-038", "record_id": "F-dengue_hfmd-107", "reason": "veto_pair: Mức tăng tương đối >=20%, khác mốc Hct tuyệt đối >41%", "source": "audit_actions"}
+{"atom_id": "A-2760_2023-p071-038", "record_id": "F-dengue_hfmd-106", "reason": "veto_pair: Mức tăng tương đối >=20%, khác mốc Hct tuyệt đối >41%", "source": "audit_actions"}
+{"atom_id": "A-2855_2024-172", "record_id": "F-hepatitis-241", "reason": "veto_pair: WHO Hb giảm >=2 g/dL dành cho BN bệnh tim mạch; mẩu không bệnh tim", "source": "audit_actions"}
+{"atom_id": "A-2855_2024-225", "record_id": "F-hepatitis-125", "reason": "veto_pair: 12 tuần là SOF/VEL/VOX, không phải SOF/VEL+RBV", "source": "audit_actions"}
+{"atom_id": "A-2855_2024-237", "record_id": "F-hepatitis-137", "reason": "veto_pair: Bản ghi gộp LDV/SOF+RBV cho KG 1,4,5,6 thất bại sofosbuvir-based, khác thất bại SOF/DAC", "source": "audit_actions"}
+{"atom_id": "A-2855_2024-238", "record_id": "F-hepatitis-137", "reason": "veto_pair: Bản ghi gộp LDV/SOF+RBV cho KG 1,4,5,6 sofosbuvir-based, khác thất bại SOF/LDV", "source": "audit_actions"}
+{"atom_id": "A-2855_2024-239", "record_id": "F-hepatitis-137", "reason": "veto_pair: Bản ghi gộp LDV/SOF+RBV cho KG 1,4,5,6 sofosbuvir-based, khác thất bại SOF/VEL", "source": "audit_actions"}
+{"atom_id": "A-2855_2024-257", "record_id": "F-pilot-hbv-05-1", "reason": "veto_pair: WHO viêm gan B (xơ hóa >7 kPa), khác viêm gan C F0-F1", "source": "audit_actions"}
+{"atom_id": "A-2855_2024-258", "record_id": "F-pilot-hbv-05-1", "reason": "veto_pair: WHO viêm gan B (>=F2 >7 kPa), khác khoảng F2 viêm gan C", "source": "audit_actions"}
+{"atom_id": "A-2892_2022-012", "record_id": "F-diabetes_obesity-129", "reason": "veto_pair: BMI>=27 chỉ cho người có bệnh đồng mắc; mẩu không giới hạn", "source": "audit_actions"}
+{"atom_id": "A-2892_2022-012", "record_id": "F-diabetes_obesity-133", "reason": "veto_pair: BMI>=27 chỉ cho người có bệnh đồng mắc; mẩu không giới hạn", "source": "audit_actions"}
+{"atom_id": "A-292_2024-129", "record_id": "F-dengue_hfmd-117", "reason": "veto_pair: WPRO >150 là ngưỡng chuyển ICU/giai đoạn RLTKTV, khác chỉ định đặt NKQ", "source": "audit_actions"}
+{"atom_id": "A-292_2024-146", "record_id": "F-dengue_hfmd-118", "reason": "veto_pair: WPRO liệt kê thuốc tăng co bóp cho cả giai đoạn RLTKTV, không riêng tăng HA", "source": "audit_actions"}
+{"atom_id": "A-292_2024-233", "record_id": "F-dengue_hfmd-119", "reason": "veto_pair: milrinon/dobutamin là thuốc ban đầu ở suy tim phổi, không phải phối hợp khi còn sốc", "source": "audit_actions"}
+{"atom_id": "A-292_2024-256", "record_id": "F-dengue_hfmd-116", "reason": "equivalent: equivalent_threshold: F-dengue_hfmd-116; chưa đến ngày 8 = theo dõi 7 ngày đầu (đại lượng nguyên)", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p001-011", "record_id": "F-cardio_stroke-063", "reason": "veto_pair: Aspirin 75-100 thuộc phác đồ kép ticagrelor, khác phác đồ clopidogrel", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p001-020", "record_id": "F-cardio_stroke-022", "reason": "veto_pair: Aspirin 75 mg thuộc phác đồ clopidogrel, khác phác đồ ticagrelor", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p001-076", "record_id": "F-cardio_stroke-039", "reason": "equivalent: equivalent_threshold: F-cardio_stroke-039; SpO2 <95 = <=94 (đại lượng nguyên, quy tắc 4b)", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p061-023", "record_id": "F-cardio_stroke-043", "reason": "veto_pair: UK 3.9B heparin rồi warfarin, không phải dabigatran", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p061-025", "record_id": "F-cardio_stroke-043", "reason": "veto_pair: UK 3.9B heparin rồi warfarin, không phải rivaroxaban", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-009", "record_id": "F-cardio_stroke-010", "reason": "veto_pair: NIHSS>=6 là ngưỡng chung/DEFUSE III, không phải nhánh DAWN >=80 tuổi", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-011", "record_id": "F-cardio_stroke-010", "reason": "veto_pair: NIHSS>=6 là ngưỡng chung/DEFUSE III, không phải nhánh DAWN <80 tuổi lõi<31ml", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-013", "record_id": "F-cardio_stroke-010", "reason": "veto_pair: NIHSS>=6 là ngưỡng chung/DEFUSE III, không phải nhánh DAWN lõi<51ml", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-015", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: WHO <=24 h là mốc tối đa chung, không so được với tầng DEFUSE III 6-16 h", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-085", "record_id": "F-cardio_stroke-185", "reason": "veto_pair: ESO slide 33 chỉ cho đột quỵ lúc thức giấc/không rõ khởi phát, đã có mẩu riêng", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-103", "record_id": "F-cardio_stroke-117", "reason": "veto_pair: ESO 0,9 mg/kg là liều chuẩn, không phải nhóm nguy cơ chảy máu chuyển dạng cao", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-166", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: WHO <=24 h là mốc tối đa chung, khác tầng lõi nhỏ <=6 h", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-171", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: WHO <=24 h mốc tối đa chung, không phải cửa sổ tắc M2/M3", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-172", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: WHO <=24 h mốc tối đa chung, không so được với nhánh ICA/M1 mRS>1 ASPECTS<6", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-173", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: WHO <=24 h là mốc tối đa chung, không so được với nhánh của mẩu", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-186", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: WHO <=24 h là mốc tối đa chung, không so được với nhánh của mẩu", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-187", "record_id": "F-cardio_stroke-011", "reason": "veto_pair: 6-24 h áp cho nhóm lõi nhỏ chọn theo hình ảnh; 120 là mốc chung", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-187", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: 6-24 h áp cho nhóm lõi nhỏ chọn theo hình ảnh; 120 là mốc chung", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-191", "record_id": "F-cardio_stroke-120", "reason": "veto_pair: WHO <=24 h là mốc tối đa chung, không so được với nhánh của mẩu", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p091-237", "record_id": "F-cardio_stroke-012", "reason": "veto_pair: ASPECTS>=3 ứng nhánh ASPECTS 3-5 của Bộ Y tế, không phải nhánh CTP ASPECTS>=6", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p121-041", "record_id": "F-cardio_stroke-084", "reason": "veto_pair: HEARTS 75-100 là aspirin dự phòng chung, khác hẹp nội sọ 50-99%", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p121-047", "record_id": "F-cardio_stroke-054", "reason": "veto_pair: 21 ngày là DAPT sau đột quỵ nhẹ/TIA chung, khác hẹp nặng 70-99% nội sọ", "source": "audit_actions"}
+{"atom_id": "A-3312_2024-p121-047", "record_id": "F-cardio_stroke-023", "reason": "veto_pair: 21 ngày là DAPT sau đột quỵ nhẹ/TIA chung, khác hẹp nặng 70-99% nội sọ", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-028", "record_id": "F-malaria_whitmore-080", "reason": "veto_pair: UK >2% chỉ cho trẻ em; mẩu không tách tuổi", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-068", "record_id": "F-malaria_whitmore-258", "reason": "veto_pair: WHO 2010 thai 3 tháng giữa/cuối, khác thai 3 tháng đầu", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-079", "record_id": "F-malaria_whitmore-252", "reason": "veto_pair: WHO 2015 cho thai 3 tháng đầu, mẩu là thai >3 tháng", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-109", "record_id": "F-malaria_whitmore-309", "reason": "veto_pair: UK 12 giờ là bước sau 48 giờ truyền, khác liều duy trì đầu", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-114", "record_id": "F-malaria_whitmore-262", "reason": "veto_pair: WHO điều trị uống tiếp theo, khác bước thuốc tiêm đặc hiệu", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-117", "record_id": "F-malaria_whitmore-263", "reason": "veto_pair: CDC/UK quần thể chung không mang thai, khác thai >3 tháng", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-117", "record_id": "F-malaria_whitmore-264", "reason": "veto_pair: CDC/UK quần thể chung không mang thai, khác thai >3 tháng", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-122", "record_id": "F-malaria_whitmore-329", "reason": "veto_pair: Dextrose 5/10% là truyền duy trì sau hạ đường huyết, khác phòng ngừa ở thai phụ", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-128", "record_id": "F-malaria_whitmore-282", "reason": "veto_pair: WHO tr.188 uống lại trong 1 giờ chỉ cho trẻ nhỏ/nhũ nhi; mẩu áp mọi người bệnh", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-045", "reason": "veto_pair: Điều trị SR ác tính đã xác định/thiếu artesunat, khác liều đầu trước chuyển tuyến", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-044", "reason": "veto_pair: Điều trị SR ác tính đã xác định/thiếu artesunat, khác liều đầu trước chuyển tuyến", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-046", "reason": "veto_pair: Điều trị SR ác tính đã xác định/thiếu artesunat, khác liều đầu trước chuyển tuyến", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-259", "reason": "veto_pair: Điều trị SR ác tính đã xác định/thiếu artesunat, khác liều đầu trước chuyển tuyến", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-134", "record_id": "F-malaria_whitmore-260", "reason": "veto_pair: Điều trị SR ác tính đã xác định/thiếu artesunat, khác liều đầu trước chuyển tuyến", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-148", "record_id": "F-malaria_whitmore-005", "reason": "veto_pair: CDC 5 ngày là liệu trình điều trị AL ở Mỹ, khác thuốc phối hợp tự điều trị", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-186", "record_id": "F-malaria_whitmore-020", "reason": "veto_pair: CDC 30 mg/ngày x14 ngày cho G6PD bình thường, khác cột 14 ngày của mẩu", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-193", "record_id": "F-malaria_whitmore-314", "reason": "veto_pair: UK thiếu G6PD nhẹ-vừa không theo %, phác đồ trùng nhóm <30% của VN", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-272", "record_id": "F-malaria_whitmore-221", "reason": "veto_pair: UK >75 kg chỉ chồng một phần 60-<80 kg; hai đáp án UK", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-313", "record_id": "F-malaria_whitmore-036", "reason": "veto_pair: 3 mg/kg áp cho trẻ <20 kg, khác quần thể >=20 kg", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-313", "record_id": "F-malaria_whitmore-040", "reason": "veto_pair: 3 mg/kg áp cho trẻ <20 kg, khác quần thể >=20 kg", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-313", "record_id": "F-pilot-malaria_ocr-07-1", "reason": "veto_pair: 3 mg/kg áp cho trẻ <20 kg, khác quần thể >=20 kg", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-322", "record_id": "F-malaria_whitmore-258", "reason": "veto_pair: WHO 2010 thai 3 tháng giữa/cuối, khác thai <3 tháng", "source": "audit_actions"}
+{"atom_id": "A-3377_2023-325", "record_id": "F-malaria_whitmore-309", "reason": "veto_pair: UK 12 giờ chỉ cho pha truyền TM >48 giờ, khác pha đầu", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p001-008", "record_id": "F-acute_infect_tox-282", "reason": "veto_pair: IMAI vận mạch cho sốc/tụt HA không đáp ứng dịch, không phải nhịp chậm kháng atropin", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p001-021", "record_id": "F-acute_infect_tox-253", "reason": "veto_pair: PIM endosulfan (clonazepam) là chất độc riêng, hẹp hơn xử trí chung co giật ngộ độc", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p001-206", "record_id": "F-acute_infect_tox-214", "reason": "equivalent: equivalent_threshold: F-acute_infect_tox-214; cùng mốc 20 mg/L, 120 umol/L là quy đổi sai tr.30", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p001-208", "record_id": "F-acute_infect_tox-214", "reason": "equivalent: equivalent_threshold: F-acute_infect_tox-214; cùng mốc 20 mg/L, 120 umol/L là quy đổi sai tr.30", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p001-286", "record_id": "F-acute_infect_tox-214", "reason": "veto_pair: ANZ >132 là ngưỡng bắt đầu NAC, mẩu là ngưỡng tiên lượng tốt (tr.33)", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p100-030", "record_id": "F-acute_infect_tox-193", "reason": "veto_pair: SEARO adrenalin + kháng H1 là dự phòng chung, không phải chọn corticoid", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p100-137", "record_id": "F-acute_infect_tox-027", "reason": "veto_pair: A=B (kết luận cuối): 0,3 mg cho trẻ > 6 tuổi — khác nhóm trẻ > 50 kg của mẩu", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p100-137", "record_id": "F-pilot-anaphylaxis_ocr-06-3", "reason": "veto_pair: A=B (kết luận cuối): nhóm trẻ > 30 kg — khác nhóm trẻ > 50 kg của mẩu", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p100-142", "record_id": "F-acute_infect_tox-010", "reason": "veto_pair: RCUK 10 ml/kg chỉ trẻ em; mẩu không tách tuổi", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p166-113", "record_id": "F-acute_infect_tox-282", "reason": "veto_pair: IMAI vận mạch cho sốc/tụt HA không đáp ứng dịch, không phải nhịp chậm kháng atropin", "source": "audit_actions"}
+{"atom_id": "A-3610_2015-p166-115", "record_id": "F-acute_infect_tox-282", "reason": "veto_pair: IMAI vận mạch cho sốc/tụt HA không đáp ứng dịch, không phải nhịp chậm kháng atropin", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-016", "record_id": "F-diabetes_obesity-015", "reason": "veto_pair: USPSTF 35-70 tuổi chỉ cho người thừa cân/béo phì, mẩu là mọi người", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-056", "record_id": "F-diabetes_obesity-181", "reason": "veto_pair: ADA 10.20 nhóm 40-75 tuổi nguy cơ cao hơn, ứng bậc nguy cơ cao khác của mẩu", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-062", "record_id": "F-diabetes_obesity-021", "reason": "veto_pair: đích HbA1c chung người lớn, không phải nhóm của mẩu (tr.21)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-062", "record_id": "F-diabetes_obesity-257", "reason": "veto_pair: đích HbA1c chung người lớn, không phải nhóm của mẩu (tr.21)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-062", "record_id": "F-diabetes_obesity-164", "reason": "veto_pair: đích HbA1c chung người lớn, không phải nhóm của mẩu (tr.21)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-257", "reason": "veto_pair: đích HbA1c chung người lớn, không phải nhóm của mẩu (tr.21)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-063", "record_id": "F-diabetes_obesity-164", "reason": "veto_pair: đích HbA1c chung người lớn, không phải nhóm của mẩu (tr.21)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-066", "record_id": "F-diabetes_obesity-257", "reason": "veto_pair: đích chung; ADA có đích riêng -031 cho nhóm khỏe", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-066", "record_id": "F-diabetes_obesity-164", "reason": "veto_pair: đích chung; ADA có đích riêng -031 cho nhóm khỏe", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-070", "record_id": "F-diabetes_obesity-257", "reason": "veto_pair: đích chung; ADA có đích riêng -032", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-070", "record_id": "F-diabetes_obesity-164", "reason": "veto_pair: đích chung; ADA có đích riêng -032", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-074", "record_id": "F-diabetes_obesity-257", "reason": "veto_pair: đích chung, không cho người cao tuổi sức khỏe kém", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-074", "record_id": "F-diabetes_obesity-164", "reason": "veto_pair: đích chung, không cho người cao tuổi sức khỏe kém", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-077", "record_id": "F-diabetes_obesity-349", "reason": "veto_pair: ADA <130/80 đích chung; ADA có đích riêng -040 (<140/90) cho nhóm sức khỏe kém", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-077", "record_id": "F-diabetes_obesity-058", "reason": "veto_pair: <130/80 đích người lớn chung, không cho nhóm sức khỏe kém (Bảng 5 tr.21)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-077", "record_id": "F-diabetes_obesity-060", "reason": "veto_pair: <130/80 đích chung, không cho nhóm sức khỏe kém", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-077", "record_id": "F-diabetes_obesity-261", "reason": "veto_pair: <130/80 đích chung, không cho nhóm sức khỏe kém", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-100", "record_id": "F-ckd-246", "reason": "veto_pair: UK Kidney Assoc. khuyến cáo cho người KHÔNG ĐTĐ, khác quần thể ĐTĐ típ 2", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p001-101", "record_id": "F-ckd-044", "reason": "veto_pair: KDIGO 3.7.2 ACR>=200 cho BTM nói chung; ĐTĐ típ 2+BTM là 3.7.1 (không ngưỡng ACR)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-082", "record_id": "F-diabetes_obesity-076", "reason": "veto_pair: WHO khẩu phần dân số chung, không phải BN ĐTĐ", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-082", "record_id": "F-diabetes_obesity-347", "reason": "veto_pair: WHO khẩu phần dân số chung/phòng tăng cân, không phải BN ĐTĐ", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-144", "record_id": "F-diabetes_obesity-187", "reason": "veto_pair: ADA 10.36 áp cho nguy cơ tim mạch tăng, khác nguy cơ trung bình (tr.36)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-170", "record_id": "F-diabetes_obesity-236", "reason": "veto_pair: ADA 12.8 phụ nữ có kế hoạch mang thai, khác thai phụ của mẩu", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-212", "record_id": "F-diabetes_obesity-051", "reason": "veto_pair: WHO Annex 1 phác đồ NPH ngoại trú, khác BN nội trú nặng không nguy kịch (tr.40)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-214", "record_id": "F-diabetes_obesity-051", "reason": "veto_pair: WHO Annex 1 phác đồ NPH ngoại trú, khác BN nội trú nặng không nguy kịch (tr.40)", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-286", "record_id": "F-diabetes_obesity-288", "reason": "equivalent: equivalent_threshold: 250 mg/dL=13,9 mmol/L, quy tắc 4c", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-287", "record_id": "F-diabetes_obesity-288", "reason": "equivalent: equivalent_threshold: 250 mg/dL=13,9 mmol/L, quy tắc 4c", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-288", "record_id": "F-diabetes_obesity-288", "reason": "equivalent: equivalent_threshold: 250 mg/dL=13,9 mmol/L, quy tắc 4c", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-291", "record_id": "F-diabetes_obesity-359", "reason": "veto_pair: ADA pH<7,3 là ngưỡng chẩn đoán DKA chung, không phải dải mức vừa 7,0-7,24", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p027-412", "record_id": "F-diabetes_obesity-074", "reason": "veto_pair: WHO <5 g muối/ngày dân số chung, khác natri <2300 mg và quần thể bệnh thận ĐTĐ", "source": "audit_actions"}
+{"atom_id": "A-5481_2020-p053-117", "record_id": "F-diabetes_obesity-253", "reason": "veto_pair: ADA 'thận trọng' cho cả nhóm SU; riêng glipizide ADA ghi may be preferred (khớp tr.60)", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p001-013", "record_id": "F-acute_infect_tox-109", "reason": "veto_pair: WHO '>=10 ngày' là mức tối thiểu chung, không phải mức trần; 14-21 trùng 21", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p001-014", "record_id": "F-acute_infect_tox-109", "reason": "veto_pair: WHO '>=10 ngày' là mức tối thiểu chung, không phải mức trần; 14-21 trùng 21", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p001-030", "record_id": "F-acute_infect_tox-265", "reason": "veto_pair: F-265 là thêm ampicillin vào C3G khi nguy cơ Listeria, mã hóa chỉ ampicillin: xung đột giả", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p001-037", "record_id": "F-acute_infect_tox-265", "reason": "veto_pair: F-265 là ampicillin thêm vào C3G (Listeria), mã hóa chỉ ampicillin: trùng phác đồ BYT, xung đột giả", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p001-112", "record_id": "F-acute_infect_tox-116", "reason": "veto_pair: WHO tr.162 là người suy giảm miễn dịch/nguy cơ đặc biệt, không phải thủy đậu biến chứng viêm não", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-053", "record_id": "F-malaria_whitmore-081", "reason": "equivalent: equivalent_threshold: Glasgow nguyên <=10 = <11, quy tắc 4b", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-060", "record_id": "F-malaria_whitmore-093", "reason": "veto_pair: UK 2016 Box 3 là người lớn, mẩu là trẻ em", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-072", "record_id": "F-malaria_whitmore-272", "reason": "veto_pair: WHO 2026 điều trị tiếp sau SR ác tính, khác bước thay thế khi thất bại (tr.36)", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-077", "record_id": "F-malaria_whitmore-258", "reason": "veto_pair: WHO Box 1 khởi trị thai 3 tháng giữa/cuối, không phải thay thế khi thất bại", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-077", "record_id": "F-malaria_whitmore-256", "reason": "veto_pair: CDC phương án thay AL ban đầu, không phải thay thế khi thất bại", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-082", "record_id": "F-malaria_whitmore-267", "reason": "veto_pair: CDC bảng nhi khởi trị, khác bước thay thế khi thất bại (tr.36)", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-141", "record_id": "F-acute_infect_tox-123", "reason": "veto_pair: WHO Pocket book liều trẻ em, mẩu là fluoroquinolon liều người lớn (tr.46)", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p030-161", "record_id": "F-resp_infection-024", "reason": "equivalent: equivalent_threshold: <59 tháng = <5 tuổi, quy tắc 4b", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p059-182", "record_id": "F-acute_infect_tox-085", "reason": "veto_pair: AWaRe nhóm nặng (nguy kịch, thủng ruột, sốc; tr.203)", "source": "audit_actions"}
+{"atom_id": "A-5642_2015-p059-182", "record_id": "F-acute_infect_tox-070", "reason": "veto_pair: Bảng 2 thương hàn nặng, khác thể không biến chứng", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-050", "record_id": "F-diabetes_obesity-122", "reason": "veto_pair: EASO ngưỡng người Europid, mẩu là người Việt Nam", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-110", "record_id": "F-diabetes_obesity-165", "reason": "veto_pair: ADA 6.4 <6,5% nhóm chọn lọc, không phải đa số", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-234", "record_id": "F-diabetes_obesity-189", "reason": "equivalent: equivalent_threshold: ADA <1,0 mmol/L (40 mg/dL) cùng mốc với BYT", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-237", "record_id": "F-diabetes_obesity-181", "reason": "veto_pair: ADA 10.20 nhóm nguy cơ cao hơn 40-75 tuổi, không phải mục tiêu chung", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-238", "record_id": "F-diabetes_obesity-182", "reason": "veto_pair: <55 mg/dL cho người đã có bệnh tim mạch xơ vữa (thứ phát), không phải nguy cơ cao", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-238", "record_id": "F-diabetes_obesity-265", "reason": "veto_pair: <55 mg/dL cho người đã có bệnh tim mạch xơ vữa (thứ phát), không phải nguy cơ cao", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-254", "record_id": "F-diabetes_obesity-164", "reason": "veto_pair: ADA 6.3a <7% là đích chung, không phải nhóm dùng gliclazide đã đạt 7% an toàn", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p001-255", "record_id": "F-diabetes_obesity-032", "reason": "veto_pair: ADA Bảng 13.2 complex/intermediate ứng mức 7,5% BYT, không ứng nhóm sức khỏe kém", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p035-046", "record_id": "F-copd-010", "reason": "veto_pair: GOLD nhóm E chung ghi LABA+LAMA, không phân tầng bạch cầu ái toan >=300 (GOLD tr.75 khuyên LABA+LAMA+ICS)", "source": "audit_actions"}
+{"atom_id": "A-5904_2019-p035-155", "record_id": "F-hypertension-257", "reason": "veto_pair: GINA Box 4-13 hạ bậc từ ICS liều thấp duy trì, khác thuốc hiện tại của mẩu (tr.58)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p001-017", "record_id": "F-hiv_pmtct-061", "reason": "veto_pair: BHIVA tr.29 là ngưỡng xếp trẻ nguy cơ cao dự phòng phối hợp, không phải chỉ định NAT lúc sinh", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p030-201", "record_id": "F-hiv_pmtct-297", "reason": "veto_pair: WHO Bảng 3.3 hàng 1 là người lớn/trẻ >30 kg thất bại TDF/TAF+DTG; mẩu là trẻ <10 tuổi thất bại ABC+3TC+DTG", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p030-206", "record_id": "F-hiv_pmtct-301", "reason": "veto_pair: F-301 mã hóa phác đồ ƯU TIÊN (DTG); mẩu là phác đồ THAY THẾ (ABC+3TC+LPV/r)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p030-243", "record_id": "F-hiv_pmtct-154", "reason": "veto_pair: EACS tr.54 là bảng hiệu chỉnh liều, không nêu ngưỡng khởi đầu TDF", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-011", "record_id": "F-tb-219", "reason": "veto_pair: <200 là định nghĩa HIV tiến triển; người sàng lọc lao dương tính WHO 2025 dùng LF-LAM không cần ngưỡng CD4 (tr.PDF 66)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-040", "record_id": "F-hiv_pmtct-033", "reason": "veto_pair: duy trì/dự phòng thứ phát sau viêm màng não; mẩu là dự phòng sớm CrAg+ đã loại trừ viêm màng não (tr.61)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-040", "record_id": "F-hiv_pmtct-034", "reason": "veto_pair: duy trì/dự phòng thứ phát sau viêm màng não; mẩu là dự phòng sớm CrAg+ đã loại trừ viêm màng não (tr.61)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-042", "record_id": "F-hiv_pmtct-252", "reason": "veto_pair: CDC 2009 là dự phòng thứ phát sau bệnh cryptococcus; mẩu là dự phòng sớm CrAg+ (tr.61); F-138 giữ", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-111", "record_id": "F-hiv_pmtct-161", "reason": "veto_pair: giá trị '2 lần/ngày' là bước duy trì sau 3 ngày (tr.63), không phải tấn công", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-176", "record_id": "F-hiv_pmtct-042", "reason": "veto_pair: EACS '>100' chỉ áp khi HIV-VL không phát hiện, ứng nhánh tải lượng <1000 của BYT, không phải CD4 >350 đơn thuần", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-179", "record_id": "F-hiv_pmtct-042", "reason": "veto_pair: EACS ngưỡng dừng co-trimoxazole cho người lớn; mẩu là trẻ >=5 tuổi", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-374", "record_id": "F-hiv_pmtct-042", "reason": "veto_pair: EACS '>100 và VL không phát hiện' ứng nhánh tải lượng <50 của Bảng 22 tr.70, không phải CD4 >350 đơn thuần", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-379", "record_id": "F-hiv_pmtct-042", "reason": "veto_pair: EACS '>100 và VL không phát hiện' ứng nhánh tải lượng <50 của Bảng 22 tr.70, không phải CD4 >350 đơn thuần", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-384", "record_id": "F-hiv_pmtct-042", "reason": "veto_pair: EACS '>100 và VL không phát hiện' ứng nhánh tải lượng <50 của Bảng 22 tr.70, không phải CD4 >350 đơn thuần", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-388", "record_id": "F-hiv_pmtct-041", "reason": "veto_pair: EACS <200 là ngưỡng bắt đầu cho người lớn; mẩu là trẻ >=5 tuổi (Bảng 22 tr.70)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-391", "record_id": "F-hiv_pmtct-042", "reason": "veto_pair: EACS >100 kèm VL không phát hiện là tiêu chuẩn ngừng ở người lớn; mẩu là trẻ >=5 tuổi (tr.70)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-429", "record_id": "F-hepatitis-027", "reason": "veto_pair: viêm gan B mạn đơn nhiễm (entecavir/Peg-IFN/TAF), không phải đồng nhiễm HIV/HBV; F-150/151 giữ", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-429", "record_id": "F-hepatitis-028", "reason": "veto_pair: viêm gan B mạn đơn nhiễm (entecavir/Peg-IFN/TAF), không phải đồng nhiễm HIV/HBV; F-150/151 giữ", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-429", "record_id": "F-hepatitis-029", "reason": "veto_pair: viêm gan B mạn đơn nhiễm (entecavir/Peg-IFN/TAF), không phải đồng nhiễm HIV/HBV; F-150/151 giữ", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-429", "record_id": "F-hepatitis-030", "reason": "veto_pair: viêm gan B mạn đơn nhiễm (entecavir/Peg-IFN/TAF), không phải đồng nhiễm HIV/HBV; F-150/151 giữ", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-430", "record_id": "F-hepatitis-248", "reason": "veto_pair: WHO 2016 tr.202 ghi TDF + 3TC/FTC; BYT chỉ nêu TDF, 3TC/FTC là thuốc nền: khác độ chi tiết", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-432", "record_id": "F-hepatitis-186", "reason": "veto_pair: mục entecavir thuộc quần thể HBV đơn nhiễm; F-152 (WHO 2024 tr.102) cho đồng nhiễm HIV chọn TAF", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-432", "record_id": "F-hepatitis-192", "reason": "veto_pair: mục entecavir thuộc quần thể HBV đơn nhiễm; F-152 (WHO 2024 tr.102) cho đồng nhiễm HIV chọn TAF", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-432", "record_id": "F-hepatitis-187", "reason": "veto_pair: mục entecavir thuộc quần thể HBV đơn nhiễm; F-152 (WHO 2024 tr.102) cho đồng nhiễm HIV chọn TAF", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-432", "record_id": "F-hepatitis-193", "reason": "veto_pair: mục entecavir thuộc quần thể HBV đơn nhiễm; F-152 (WHO 2024 tr.102) cho đồng nhiễm HIV chọn TAF", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-454", "record_id": "F-hepatitis-088", "reason": "veto_pair: phác đồ HCV chung, không xét người dùng EFV (tr.76-77: SOF/VEL không dùng với EFV, DAC 90 mg)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-454", "record_id": "F-hepatitis-089", "reason": "veto_pair: phác đồ HCV chung, không xét người dùng EFV (tr.76-77: SOF/VEL không dùng với EFV, DAC 90 mg)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-454", "record_id": "F-hepatitis-090", "reason": "veto_pair: phác đồ HCV chung, không xét người dùng EFV (tr.76-77: SOF/VEL không dùng với EFV, DAC 90 mg)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-454", "record_id": "F-hepatitis-091", "reason": "veto_pair: phác đồ HCV chung, không xét người dùng EFV (tr.76-77: SOF/VEL không dùng với EFV, DAC 90 mg)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-454", "record_id": "F-hepatitis-238", "reason": "veto_pair: phác đồ HCV chung, không xét người dùng EFV (tr.76-77: SOF/VEL không dùng với EFV, DAC 90 mg)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-456", "record_id": "F-hepatitis-088", "reason": "veto_pair: mục G/P là phác đồ chung, không xét người dùng LPV/r không chuyển được DTG (tr.76)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-456", "record_id": "F-hepatitis-089", "reason": "veto_pair: mục G/P là phác đồ chung, không xét người dùng LPV/r không chuyển được DTG (tr.76)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-456", "record_id": "F-hepatitis-090", "reason": "veto_pair: mục G/P là phác đồ chung, không xét người dùng LPV/r không chuyển được DTG (tr.76)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-456", "record_id": "F-hepatitis-091", "reason": "veto_pair: mục G/P là phác đồ chung, không xét người dùng LPV/r không chuyển được DTG (tr.76)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p059-456", "record_id": "F-hepatitis-238", "reason": "veto_pair: mục G/P là phác đồ chung, không xét người dùng LPV/r không chuyển được DTG (tr.76)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p088-125", "record_id": "F-hiv_pmtct-182", "reason": "veto_pair: F-182 gộp 25-49 và 50-65; nhóm 50-65 chưa từng sàng lọc thuộc mẩu -126; F-181 trả lời đúng", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p088-126", "record_id": "F-hiv_pmtct-182", "reason": "veto_pair: F-182 kèm 25-49 tuổi là nhóm của mẩu p088-125, không áp cho phụ nữ 50-65 chưa từng sàng lọc", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p088-162", "record_id": "F-diabetes_obesity-269", "reason": "veto_pair: >=150 phút/TUẦN cho ĐTĐ; mẩu 30 phút/NGÀY ở người nhiễm HIV thừa cân: khác quần thể và đơn vị", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p088-162", "record_id": "F-diabetes_obesity-213", "reason": "veto_pair: >=150 phút/TUẦN cho ĐTĐ; mẩu 30 phút/NGÀY ở người nhiễm HIV thừa cân: khác quần thể và đơn vị", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p088-209", "record_id": "F-hiv_pmtct-253", "reason": "veto_pair: giá trị 5 năm là Ty21a uống (sống, không dùng cho suy giảm miễn dịch); BYT là vắc xin tiêm (tr.107)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p088-234", "record_id": "F-hiv_pmtct-254", "reason": "veto_pair: ACIP chỉ mô tả 'usually occurs between 18 and 25' (PDF tr.60), không phải khuyến cáo tuổi chuyển tiếp", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-082", "record_id": "F-hiv_pmtct-150", "reason": "veto_pair: pellets >=3 tháng tương ứng 'viên bao phim <3 tháng' tr.126, khác dạng gói của mẩu", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-193", "record_id": "F-hiv_pmtct-310", "reason": "veto_pair: WHO >=10 kg là ngưỡng chuyển viên chịu nhiệt khi nuốt được, khác ngưỡng không khuyến khích do nguồn cung >14 kg (tr.131)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-211", "record_id": "F-hiv_pmtct-451", "reason": "veto_pair: khung WHO 10-<15 kg; 5 ml là liều BYT khung 10-13,9 kg, khác khung 14-19,9 kg của mẩu (tr.132)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-214", "record_id": "F-hiv_pmtct-460", "reason": "veto_pair: khung WHO 10-<15 kg (0,5 viên), khác khung 14-19,9 kg của mẩu (tr.132)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-271", "record_id": "F-hiv_pmtct-535", "reason": "veto_pair: lẫn giá trị clotrimazol và miconazole 400 mg khác phác đồ miconazol 200 mg x 3 tối (tr.134)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-271", "record_id": "F-hiv_pmtct-537", "reason": "veto_pair: lẫn giá trị clotrimazol và miconazole 400 mg khác phác đồ miconazol 200 mg x 3 tối (tr.134)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-272", "record_id": "F-hiv_pmtct-538", "reason": "veto_pair: clotrimazole 500 mg liều duy nhất; mẩu là viên 100 mg x 7 tối (tr.134)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-272", "record_id": "F-hiv_pmtct-539", "reason": "veto_pair: clotrimazole 500 mg liều duy nhất; mẩu là viên 100 mg x 7 tối (tr.134)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-289", "record_id": "F-hiv_pmtct-515", "reason": "veto_pair: moxifloxacin (đột biến kháng macrolid) của F-515 và minocyclin/sitafloxacin/pristinamycin của F-512 khác quần thể/bước", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-289", "record_id": "F-hiv_pmtct-512", "reason": "veto_pair: moxifloxacin (đột biến kháng macrolid) của F-515 và minocyclin/sitafloxacin/pristinamycin của F-512 khác quần thể/bước", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-292", "record_id": "F-hiv_pmtct-467", "reason": "veto_pair: mục ceftriaxon đơn trị có điều kiện 'khi dữ liệu kháng thuốc xác nhận nhạy'", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-293", "record_id": "F-hiv_pmtct-473", "reason": "veto_pair: cefixim đơn trị có điều kiện 'khi dữ liệu kháng thuốc xác nhận nhạy'; WHO kép trùng BYT", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-294", "record_id": "F-hiv_pmtct-487", "reason": "veto_pair: lậu không biến chứng niệu đạo/cổ tử cung; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-294", "record_id": "F-hiv_pmtct-488", "reason": "veto_pair: lậu không biến chứng niệu đạo/cổ tử cung; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-294", "record_id": "F-hiv_pmtct-489", "reason": "veto_pair: lậu không biến chứng niệu đạo/cổ tử cung; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-294", "record_id": "F-hiv_pmtct-490", "reason": "veto_pair: lậu không biến chứng niệu đạo/cổ tử cung; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-295", "record_id": "F-hiv_pmtct-491", "reason": "veto_pair: lậu không biến chứng/tiết dịch niệu đạo; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-295", "record_id": "F-hiv_pmtct-492", "reason": "veto_pair: lậu không biến chứng/tiết dịch niệu đạo; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-295", "record_id": "F-hiv_pmtct-493", "reason": "veto_pair: lậu không biến chứng/tiết dịch niệu đạo; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-295", "record_id": "F-hiv_pmtct-494", "reason": "veto_pair: lậu không biến chứng/tiết dịch niệu đạo; tr.136 là hội chứng đau bụng dưới (PID)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-309", "record_id": "F-hiv_pmtct-551", "reason": "veto_pair: aciclovir không phân tầng ứng phác đồ ưu tiên của BYT (tr.137), không phải thay thế", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-309", "record_id": "F-hiv_pmtct-550", "reason": "veto_pair: aciclovir không phân tầng ứng phác đồ ưu tiên của BYT (tr.137), không phải thay thế", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-327", "record_id": "F-hiv_pmtct-565", "reason": "veto_pair: famciclovir (WHO tầng kém ưu tiên; CDC không phân tầng) ứng phác đồ thay thế của BYT (tr.137)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-327", "record_id": "F-hiv_pmtct-568", "reason": "veto_pair: famciclovir (WHO tầng kém ưu tiên; CDC không phân tầng) ứng phác đồ thay thế của BYT (tr.137)", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-332", "record_id": "F-hiv_pmtct-568", "reason": "veto_pair: aciclovir/valaciclovir là thuốc BYT xếp ưu tiên (tr.137), khác bước", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-332", "record_id": "F-hiv_pmtct-565", "reason": "veto_pair: aciclovir/valaciclovir là thuốc BYT xếp ưu tiên (tr.137), khác bước", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-367", "record_id": "F-hiv_pmtct-467", "reason": "veto_pair: ceftriaxon đơn trị có điều kiện (kháng thuốc nhạy/giám sát độ nhạy), không phải phác đồ ưu tiên kép", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-367", "record_id": "F-hiv_pmtct-470", "reason": "veto_pair: ceftriaxon đơn trị có điều kiện (kháng thuốc nhạy/giám sát độ nhạy), không phải phác đồ ưu tiên kép", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-368", "record_id": "F-hiv_pmtct-476", "reason": "veto_pair: 476 ceftriaxon đơn trị/dị ứng beta-lactam/ciprofloxacin; 472 mục đơn trị có điều kiện, hội chứng niệu đạo", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-368", "record_id": "F-hiv_pmtct-472", "reason": "veto_pair: 476 ceftriaxon đơn trị/dị ứng beta-lactam/ciprofloxacin; 472 mục đơn trị có điều kiện, hội chứng niệu đạo", "source": "audit_actions"}
+{"atom_id": "A-5968_2021-p117-378", "record_id": "F-hiv_pmtct-609", "reason": "veto_pair: niệu đạo/cổ tử cung (7 ngày), không phải hậu môn trực tràng; F-608 giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-125", "reason": "veto_pair: nhóm riêng (TKTW/phình mạch >=8 tuần; áp xe sâu >=4 tuần); mẩu là mọi trường hợp", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-006", "record_id": "F-malaria_whitmore-120", "reason": "veto_pair: nhóm riêng (TKTW/phình mạch >=8 tuần; áp xe sâu >=4 tuần); mẩu là mọi trường hợp", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-007", "record_id": "F-malaria_whitmore-117", "reason": "veto_pair: 6 tháng cho nhiễm trùng thần kinh trung ương/phình mạch (nhóm con); mẩu là mọi trường hợp", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần; 125/120 là nhóm nhiễm trùng riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần; 125/120 là nhóm nhiễm trùng riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-125", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần; 125/120 là nhóm nhiễm trùng riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-026", "record_id": "F-malaria_whitmore-120", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần; 125/120 là nhóm nhiễm trùng riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần (sốc); 125/120 nhóm riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần (sốc); 125/120 nhóm riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-125", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần (sốc); 125/120 nhóm riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-027", "record_id": "F-malaria_whitmore-120", "reason": "veto_pair: 110/133 là thời gian tối thiểu/thường dùng, mẩu là mức 'có thể tới' 4-8 tuần (sốc); 125/120 nhóm riêng", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-045", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-046", "record_id": "F-malaria_whitmore-115", "reason": "veto_pair: tối thiểu chung (>=3 tháng, >=12 tuần); cùng nguồn ghi 6 tháng cho viêm tủy xương (F-119, F-157)", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-046", "record_id": "F-malaria_whitmore-155", "reason": "veto_pair: tối thiểu chung (>=3 tháng, >=12 tuần); cùng nguồn ghi 6 tháng cho viêm tủy xương (F-119, F-157)", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-046", "record_id": "F-malaria_whitmore-134", "reason": "veto_pair: tối thiểu chung (>=3 tháng, >=12 tuần); cùng nguồn ghi 6 tháng cho viêm tủy xương (F-119, F-157)", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-047", "record_id": "F-malaria_whitmore-115", "reason": "veto_pair: tối thiểu chung (>=3 tháng, >=12 tuần); cùng nguồn ghi 6 tháng cho thể thần kinh (F-117, F-156)", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-047", "record_id": "F-malaria_whitmore-155", "reason": "veto_pair: tối thiểu chung (>=3 tháng, >=12 tuần); cùng nguồn ghi 6 tháng cho thể thần kinh (F-117, F-156)", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-047", "record_id": "F-malaria_whitmore-134", "reason": "veto_pair: tối thiểu chung (>=3 tháng, >=12 tuần); cùng nguồn ghi 6 tháng cho thể thần kinh (F-117, F-156)", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-048", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-050", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-050", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-052", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-052", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-067", "record_id": "F-malaria_whitmore-133", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-6101_2019-067", "record_id": "F-malaria_whitmore-110", "reason": "veto_pair: mức chung (10-14 ngày, >=14 ngày) cho thể thường, khác nhóm của mẩu; dòng riêng của nhóm vẫn giữ", "source": "audit_actions"}
+{"atom_id": "A-678_2025-003", "record_id": "F-hiv_pmtct-105", "reason": "veto_pair: US <=12 giờ chỉ cho trẻ có mẹ HBsAg dương; mẩu là mọi trẻ sơ sinh (tr.4)", "source": "audit_actions"}
+{"atom_id": "A-678_2025-003", "record_id": "F-hepatitis-077", "reason": "veto_pair: US <=12 giờ chỉ cho trẻ có mẹ HBsAg dương; mẩu là mọi trẻ sơ sinh (tr.4)", "source": "audit_actions"}
+{"atom_id": "A-678_2025-058", "record_id": "F-hiv_pmtct-590", "reason": "veto_pair: F-590 gộp mọi bậc (procain, ceftriaxon, erythromycin) khác thuốc đầu tay; giữ -591, -593", "source": "audit_actions"}
+{"atom_id": "A-678_2025-061", "record_id": "F-hiv_pmtct-590", "reason": "veto_pair: BPG của -590 là bước đầu tay; ceftriaxon, erythromycin của -590/-592 là bước sau", "source": "audit_actions"}
+{"atom_id": "A-678_2025-061", "record_id": "F-hiv_pmtct-592", "reason": "veto_pair: BPG của -590 là bước đầu tay; ceftriaxon, erythromycin của -590/-592 là bước sau", "source": "audit_actions"}
+{"atom_id": "A-678_2025-065", "record_id": "F-hiv_pmtct-592", "reason": "veto_pair: BPG và procaine là các bước trước (tr.10); mẩu là bước hiếm khi không dùng được cả hai penicillin", "source": "audit_actions"}
+{"atom_id": "A-678_2025-065", "record_id": "F-hiv_pmtct-590", "reason": "veto_pair: BPG và procaine là các bước trước (tr.10); mẩu là bước hiếm khi không dùng được cả hai penicillin", "source": "audit_actions"}
+{"atom_id": "A-678_2025-073", "record_id": "F-hiv_pmtct-598", "reason": "veto_pair: F-598 gộp procaine, erythromycin (bước thay thế) khác thuốc đầu tay; giữ -599, -601", "source": "audit_actions"}
+{"atom_id": "A-678_2025-078", "record_id": "F-hiv_pmtct-600", "reason": "veto_pair: BPG của -598 là đầu tay; erythromycin của -598/-600 là bước sau", "source": "audit_actions"}
+{"atom_id": "A-678_2025-078", "record_id": "F-hiv_pmtct-598", "reason": "veto_pair: BPG của -598 là đầu tay; erythromycin của -598/-600 là bước sau", "source": "audit_actions"}
+{"atom_id": "A-678_2025-081", "record_id": "F-hiv_pmtct-600", "reason": "veto_pair: BPG, procaine là các bước trước (tr.11); mẩu là bước hiếm erythromycin; mẩu có internal_conflict", "source": "audit_actions"}
+{"atom_id": "A-678_2025-081", "record_id": "F-hiv_pmtct-598", "reason": "veto_pair: BPG, procaine là các bước trước (tr.11); mẩu là bước hiếm erythromycin; mẩu có internal_conflict", "source": "audit_actions"}
+{"atom_id": "A-678_2025-119", "record_id": "F-hiv_pmtct-051", "reason": "veto_pair: F-051 là TỔNG 12 tuần; mẩu là giai đoạn tiếp theo 6 tuần; F-276 khớp", "source": "audit_actions"}
+{"atom_id": "A-678_2025-136", "record_id": "F-hepatitis-080", "reason": "veto_pair: CDC [0,2,4,6] gồm liều sơ sinh; mẩu là 3 mũi sau liều sơ sinh (tr.17)", "source": "audit_actions"}
+{"atom_id": "A-678_2025-146", "record_id": "F-hiv_pmtct-068", "reason": "veto_pair: F-068 (>=18 tháng) là tuổi xét nghiệm, không phải khoảng sau ngừng bú; F-258 khớp", "source": "audit_actions"}
+{"atom_id": "A-TT51_2017-021", "record_id": "F-acute_infect_tox-278", "reason": "veto_pair: kháng histamin bổ trợ trong sốc phản vệ (WHO IMAI), không phải phản vệ nhẹ độ I", "source": "audit_actions"}
+{"atom_id": "A-TT51_2017-022", "record_id": "F-acute_infect_tox-017", "reason": "veto_pair: RCUK/EU cho phản vệ đã dùng adrenalin; độ I chỉ da-niêm mạc, không tiêm adrenalin (tr.7-8)", "source": "audit_actions"}
+{"atom_id": "A-TT51_2017-022", "record_id": "F-acute_infect_tox-018", "reason": "veto_pair: RCUK/EU cho phản vệ đã dùng adrenalin; độ I chỉ da-niêm mạc, không tiêm adrenalin (tr.7-8)", "source": "audit_actions"}
+{"atom_id": "A-TT51_2017-032", "record_id": "F-pilot-anaphylaxis-03-2", "reason": "veto_pair: WAO 'infants under 10 kg' ứng hàng <10 kg (0,2 ml) tr.9, không phải 'khoảng 10 kg'", "source": "audit_actions"}
+{"atom_id": "A-TT51_2017-033", "record_id": "F-acute_infect_tox-021", "reason": "veto_pair: WAO 1-5 tuổi và WHO MF <=6 tuổi khác nhóm; trẻ ~20 kg ở ranh giới 6 tuổi (6-12 tuổi cùng nguồn 0,3/0,25 mg)", "source": "audit_actions"}
+{"atom_id": "A-TT51_2017-033", "record_id": "F-acute_infect_tox-032", "reason": "veto_pair: WAO 1-5 tuổi và WHO MF <=6 tuổi khác nhóm; trẻ ~20 kg ở ranh giới 6 tuổi (6-12 tuổi cùng nguồn 0,3/0,25 mg)", "source": "audit_actions"}
+{"atom_id": "A-TT51_2017-050", "record_id": "F-acute_infect_tox-276", "reason": "veto_pair: WHO IMAI dành cho thanh thiếu niên/người lớn, mẩu là trẻ em", "source": "audit_actions"}
