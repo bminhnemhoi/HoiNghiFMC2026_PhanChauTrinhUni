@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-14T21:22:09+07:00",
+ "updated": "2026-10-14T21:23:36+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -1362,12 +1362,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "in_progress",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-14T21:22:09+07:00",
      "event": "start",
      "note": ""
+    },
+    {
+     "t": "2026-10-14T21:23:36+07:00",
+     "event": "done",
+     "note": "review/ui/conflicts.html (1.042 mẩu xung đột, tĩnh, không gọi mạng, xuất CSV); review/qc/extraction_sample.csv 200 mẩu (100 ngẫu nhiên + 100 xung đột, seed 20261003); review/qc/pairs_sample.csv 100 cặp ngẫu nhiên; bảng tiêu chí review/adjudication_rubric.md. Kiểm kép AI (thay HG3.5): đợt num/bp A+B xong, trọng tài đang chạy"
     }
    ],
    "note": "",
