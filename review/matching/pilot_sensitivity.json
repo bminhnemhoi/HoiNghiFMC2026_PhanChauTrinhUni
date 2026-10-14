@@ -1,14 +1,17 @@
 {
  "candidates": {
   "pilot_atoms_with_foreign": 59,
-  "atoms_with_any_recovered": 33,
+  "atoms_with_any_recovered": 34,
   "items": 157,
-  "items_recovered": 91,
-  "item_recall": 0.5796178343949044,
+  "items_recovered": 88,
+  "item_recall": 0.5605095541401274,
   "items_other_kind": 39,
-  "items_store_gap": 25,
-  "items_reachable": 93,
-  "recall_reachable": 0.978494623655914,
+  "items_refind_mismatch": 25,
+  "items_store_gap": 27,
+  "items_reachable": 91,
+  "recall_reachable": 0.967032967032967,
+  "items_reachable_refind_mismatch": 8,
+  "recall_reachable_excl_refind_mismatch": 0.963855421686747,
   "rows": [
    {
     "pilot": "P-anaphylaxis-03",
@@ -183,7 +186,8 @@
     "main": "A-5481_2020-p001-110",
     "recovered": 0,
     "items": 2,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-dm-03",
@@ -218,14 +222,16 @@
     "main": "A-5481_2020-p001-001",
     "recovered": 0,
     "items": 2,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-dm-08",
     "main": "A-5481_2020-p001-001",
     "recovered": 4,
     "items": 4,
-    "reachable": 4
+    "reachable": 4,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-hbv-01",
@@ -239,7 +245,8 @@
     "main": "A-1740_2026-p001-053",
     "recovered": 2,
     "items": 2,
-    "reachable": 2
+    "reachable": 2,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-hbv-03",
@@ -274,7 +281,8 @@
     "main": "A-1740_2026-p022-025",
     "recovered": 1,
     "items": 1,
-    "reachable": 1
+    "reachable": 1,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-hbv-08",
@@ -321,7 +329,7 @@
    {
     "pilot": "P-malaria_ocr-01",
     "main": "A-3377_2023-058",
-    "recovered": 2,
+    "recovered": 1,
     "items": 3,
     "reachable": 3
    },
@@ -337,28 +345,31 @@
     "main": "A-3377_2023-168",
     "recovered": 0,
     "items": 2,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-malaria_ocr-04",
     "main": "A-3377_2023-191",
     "recovered": 0,
     "items": 4,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-malaria_ocr-05",
     "main": "A-3377_2023-191",
     "recovered": 0,
     "items": 4,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-malaria_ocr-06",
     "main": "A-3377_2023-242",
-    "recovered": 0,
+    "recovered": 1,
     "items": 2,
-    "reachable": 0
+    "reachable": 1
    },
    {
     "pilot": "P-malaria_ocr-07",
@@ -405,9 +416,10 @@
    {
     "pilot": "P-tbhiv-05",
     "main": "A-5968_2021-p001-175",
-    "recovered": 4,
+    "recovered": 1,
     "items": 4,
-    "reachable": 4
+    "reachable": 1,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-tbhiv-06",
@@ -427,47 +439,50 @@
  },
  "attached": {
   "pilot_atoms_with_foreign": 59,
-  "atoms_with_any_recovered": 4,
+  "atoms_with_any_recovered": 27,
   "items": 157,
-  "items_recovered": 6,
-  "item_recall": 0.03821656050955414,
+  "items_recovered": 62,
+  "item_recall": 0.39490445859872614,
   "items_other_kind": 39,
-  "items_store_gap": 25,
-  "items_reachable": 93,
-  "recall_reachable": 0.06451612903225806,
+  "items_refind_mismatch": 25,
+  "items_store_gap": 27,
+  "items_reachable": 91,
+  "recall_reachable": 0.6813186813186813,
+  "items_reachable_refind_mismatch": 8,
+  "recall_reachable_excl_refind_mismatch": 0.7349397590361446,
   "rows": [
    {
     "pilot": "P-anaphylaxis-03",
     "main": "A-TT51_2017-031",
-    "recovered": 0,
+    "recovered": 2,
     "items": 4,
     "reachable": 2
    },
    {
     "pilot": "P-anaphylaxis_ocr-01",
     "main": "A-TT51_2017-031",
-    "recovered": 0,
+    "recovered": 2,
     "items": 5,
     "reachable": 3
    },
    {
     "pilot": "P-anaphylaxis_ocr-02",
     "main": "A-TT51_2017-031",
-    "recovered": 0,
+    "recovered": 2,
     "items": 5,
     "reachable": 3
    },
    {
     "pilot": "P-anaphylaxis_ocr-03",
     "main": "A-TT51_2017-034",
-    "recovered": 0,
+    "recovered": 2,
     "items": 3,
     "reachable": 3
    },
    {
     "pilot": "P-anaphylaxis_ocr-05",
     "main": "A-TT51_2017-031",
-    "recovered": 0,
+    "recovered": 2,
     "items": 5,
     "reachable": 3
    },
@@ -537,7 +552,7 @@
    {
     "pilot": "P-controls-09",
     "main": "A-5481_2020-p001-012",
-    "recovered": 0,
+    "recovered": 3,
     "items": 3,
     "reachable": 3
    },
@@ -558,7 +573,7 @@
    {
     "pilot": "P-dengue-03",
     "main": "A-2760_2023-p001-089",
-    "recovered": 0,
+    "recovered": 4,
     "items": 4,
     "reachable": 4
    },
@@ -586,7 +601,7 @@
    {
     "pilot": "P-dengue-09",
     "main": "A-2760_2023-p036-013",
-    "recovered": 0,
+    "recovered": 3,
     "items": 3,
     "reachable": 3
    },
@@ -600,7 +615,7 @@
    {
     "pilot": "P-dm-01",
     "main": "A-5481_2020-p001-110",
-    "recovered": 0,
+    "recovered": 2,
     "items": 2,
     "reachable": 2
    },
@@ -609,12 +624,13 @@
     "main": "A-5481_2020-p001-110",
     "recovered": 0,
     "items": 2,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-dm-03",
     "main": "A-5481_2020-p001-016",
-    "recovered": 0,
+    "recovered": 1,
     "items": 1,
     "reachable": 1
    },
@@ -635,7 +651,7 @@
    {
     "pilot": "P-dm-06",
     "main": "A-5481_2020-p001-001",
-    "recovered": 0,
+    "recovered": 4,
     "items": 4,
     "reachable": 4
    },
@@ -644,19 +660,21 @@
     "main": "A-5481_2020-p001-001",
     "recovered": 0,
     "items": 2,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-dm-08",
     "main": "A-5481_2020-p001-001",
     "recovered": 0,
     "items": 4,
-    "reachable": 4
+    "reachable": 4,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-hbv-01",
     "main": "A-1740_2026-p001-053",
-    "recovered": 0,
+    "recovered": 2,
     "items": 2,
     "reachable": 2
    },
@@ -665,12 +683,13 @@
     "main": "A-1740_2026-p001-053",
     "recovered": 0,
     "items": 2,
-    "reachable": 2
+    "reachable": 2,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-hbv-03",
     "main": "A-1740_2026-p001-074",
-    "recovered": 0,
+    "recovered": 3,
     "items": 3,
     "reachable": 3
    },
@@ -691,7 +710,7 @@
    {
     "pilot": "P-hbv-06",
     "main": "A-1740_2026-p022-219",
-    "recovered": 0,
+    "recovered": 1,
     "items": 2,
     "reachable": 2
    },
@@ -700,12 +719,13 @@
     "main": "A-1740_2026-p022-025",
     "recovered": 0,
     "items": 1,
-    "reachable": 1
+    "reachable": 1,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-hbv-08",
     "main": "A-1740_2026-p001-074",
-    "recovered": 0,
+    "recovered": 3,
     "items": 3,
     "reachable": 3
    },
@@ -726,14 +746,14 @@
    {
     "pilot": "P-htn-01",
     "main": "A-3192_2010-001",
-    "recovered": 0,
+    "recovered": 3,
     "items": 3,
     "reachable": 3
    },
    {
     "pilot": "P-htn-03",
     "main": "A-5904_2019-p001-039",
-    "recovered": 0,
+    "recovered": 4,
     "items": 4,
     "reachable": 4
    },
@@ -754,7 +774,7 @@
    {
     "pilot": "P-malaria_ocr-02",
     "main": "A-3377_2023-034",
-    "recovered": 0,
+    "recovered": 7,
     "items": 7,
     "reachable": 7
    },
@@ -763,28 +783,31 @@
     "main": "A-3377_2023-168",
     "recovered": 0,
     "items": 2,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-malaria_ocr-04",
     "main": "A-3377_2023-191",
     "recovered": 0,
     "items": 4,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-malaria_ocr-05",
     "main": "A-3377_2023-191",
     "recovered": 0,
     "items": 4,
-    "reachable": 0
+    "reachable": 0,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-malaria_ocr-06",
     "main": "A-3377_2023-242",
-    "recovered": 0,
+    "recovered": 1,
     "items": 2,
-    "reachable": 0
+    "reachable": 1
    },
    {
     "pilot": "P-malaria_ocr-07",
@@ -796,7 +819,7 @@
    {
     "pilot": "P-malaria_ocr-08",
     "main": "A-3377_2023-092",
-    "recovered": 0,
+    "recovered": 1,
     "items": 2,
     "reachable": 2
    },
@@ -831,21 +854,22 @@
    {
     "pilot": "P-tbhiv-05",
     "main": "A-5968_2021-p001-175",
-    "recovered": 0,
+    "recovered": 1,
     "items": 4,
-    "reachable": 4
+    "reachable": 1,
+    "refind_mismatch": true
    },
    {
     "pilot": "P-tbhiv-06",
     "main": "A-5968_2021-p001-179",
-    "recovered": 0,
+    "recovered": 2,
     "items": 2,
     "reachable": 2
    },
    {
     "pilot": "P-tbhiv-07",
     "main": "A-162_2024-p037-186",
-    "recovered": 0,
+    "recovered": 1,
     "items": 1,
     "reachable": 1
    }

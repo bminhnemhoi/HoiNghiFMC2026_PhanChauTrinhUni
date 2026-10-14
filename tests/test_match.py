@@ -60,3 +60,25 @@ def test_matched_file_invariants():
                 assert a["conflict_status"] == "conflict", a["atom_id"]
         if a["conflict_status"] == "conflict":
             assert a.get("family_id") and a.get("k_foreign", 0) >= 1, a["atom_id"]
+
+
+def test_sensitivity_flags_pilot_refound_as_another_recommendation():
+    """The registered split (reachable / store gap / other kind) is unchanged; a pilot atom re-found as a main atom of
+    the same kind with no MoH value in common (P-dm-08: 5,1 mmol/L in pregnancy vs the non-pregnant 126 mg/dL atom) is
+    flagged refind_mismatch, and recall over reachable items is also reported without such rows (D47)."""
+    from vnsoc.match.sensitivity import measure
+
+    f = [{"system": "US", "values": [{"lo": 5.1, "hi": 5.1, "unit": "mmol/L", "cmp": ">="}]}]
+    pilot_ok = {"atom_id": "P-1", "value_kind": "num", "vn": [{"lo": 5.1, "hi": 5.1, "unit": "mmol/L", "cmp": ">="}],
+                "foreign": f}
+    pilot_bad = dict(pilot_ok, atom_id="P-2")
+    mains = {"A-1": {"atom_id": "A-1", "value_kind": "num", "vn": [{"lo": 5.1, "hi": 5.1, "unit": "mmol/L", "cmp": ">="}]},
+             "A-2": {"atom_id": "A-2", "value_kind": "num", "vn": [{"lo": 7.0, "hi": 7.0, "unit": "mmol/L", "cmp": ">="}]}}
+    reach = {"A-1": [("US", {"lo": 5.1, "hi": 5.1, "unit": "mmol/L", "cmp": ">="})],
+             "A-2": [("US", {"lo": 5.1, "hi": 5.1, "unit": "mmol/L", "cmp": ">="})]}
+    offered = {"A-1": reach["A-1"], "A-2": []}                         # the reviewer rightly refused the A-2 pair
+    out = measure([pilot_ok, pilot_bad], mains, {"P-1": "A-1", "P-2": "A-2"}, offered, reach)
+    assert out["items_reachable"] == 2 and out["items_recovered"] == 1 and out["recall_reachable"] == 0.5   # registered
+    assert out["items_refind_mismatch"] == 1 and out["items_reachable_refind_mismatch"] == 1
+    assert out["recall_reachable_excl_refind_mismatch"] == 1.0
+    assert [r.get("refind_mismatch", False) for r in out["rows"]] == [False, True]

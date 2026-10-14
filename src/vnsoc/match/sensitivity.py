@@ -8,7 +8,11 @@ gap 0 (vnsoc.grade._gap, the conflict-status definition). Items are first split 
                differently by the main extraction): no record of the pilot's kind can be its counterpart
   reachable    a record of the atom's disease group passing the hard filters (vnsoc.match.candidates.compatible)
                carries the value — anything else is a store gap
-and two stages are measured, overall and over reachable items:
+and two stages are measured, overall and over reachable items (the registered split, prereg §3.3 'Matching quality').
+Additionally reported (not registered; D47): rows whose re-found main atom has the same kind but no MoH value item in
+common with the pilot atom (gap 0) — the re-find paired the pilot with ANOTHER recommendation (P-dm-08, fasting glucose
+in pregnancy ≥ 5,1 mmol/L, paired with the non-pregnant ≥ 126 mg/dL atom) — are flagged `refind_mismatch`, and recall
+over reachable items is also given without them (`recall_reachable_excl_refind_mismatch`):
   candidates  records proposed by code for the main atom (data/interim/match_candidates.jsonl)
   attached    foreign values attached after AI review and code checks (data/interim/atoms_matched_parts.jsonl)
 
@@ -47,12 +51,26 @@ def recovered(pilot: dict, offered: list[tuple[str, dict]], main: dict) -> tuple
     return hit, len(items)
 
 
+def same_moh_value(pilot: dict, main: dict) -> bool:
+    """The re-found main atom states at least one MoH value item of the pilot atom (gap 0, conflict-status definition)."""
+    from vnsoc.grade import _gap
+
+    for v in pilot.get("vn") or []:
+        for w in main.get("vn") or []:
+            try:
+                if _gap(v, w, main) == 0:
+                    return True
+            except Exception:  # noqa: BLE001 - unconvertible units: not the same value
+                continue
+    return False
+
+
 def measure(pilots: list[dict], mains: dict, matches: dict, offered_by_atom: dict,
             reachable_by_atom: dict | None = None) -> dict:
     """Recovery of the pilot's foreign items; with `reachable_by_atom` (all compatible store values of each main
     atom) items are split into other_kind / store gap / reachable, and recall is also given over reachable items.
     An item counts as recovered only if reachable (a recovered item is always reachable)."""
-    tot = hit = atoms = atoms_any = other_kind = reach = 0
+    tot = hit = atoms = atoms_any = other_kind = reach = mismatch = mm_hit = mm_reach = 0
     rows = []
     for p in pilots:
         mid = matches.get(p["atom_id"])
@@ -66,15 +84,23 @@ def measure(pilots: list[dict], mains: dict, matches: dict, offered_by_atom: dic
         elif reachable_by_atom is not None:
             row["reachable"] = recovered(p, reachable_by_atom.get(mid, []), mains[mid])[0]
             reach += row["reachable"]
+        if p.get("value_kind") == mains[mid].get("value_kind") and not same_moh_value(p, mains[mid]):
+            row["refind_mismatch"] = True                  # additional split (D47): another recommendation
+            mismatch += n
+            mm_hit, mm_reach = mm_hit + h, mm_reach + row.get("reachable", 0)
         atoms += 1
         atoms_any += h > 0
         hit, tot = hit + h, tot + n
         rows.append(row)
     out = {"pilot_atoms_with_foreign": atoms, "atoms_with_any_recovered": atoms_any, "items": tot,
-           "items_recovered": hit, "item_recall": (hit / tot) if tot else None, "items_other_kind": other_kind}
+           "items_recovered": hit, "item_recall": (hit / tot) if tot else None, "items_other_kind": other_kind,
+           "items_refind_mismatch": mismatch}
     if reachable_by_atom is not None:
         out.update({"items_store_gap": tot - other_kind - reach, "items_reachable": reach,
-                    "recall_reachable": (hit / reach) if reach else None})
+                    "recall_reachable": (hit / reach) if reach else None,
+                    "items_reachable_refind_mismatch": mm_reach,
+                    "recall_reachable_excl_refind_mismatch": ((hit - mm_hit) / (reach - mm_reach)) if reach > mm_reach
+                    else None})
     return out | {"rows": rows}
 
 
@@ -113,6 +139,10 @@ def main(argv=None) -> int:
         print(f"{k}: {v['items_recovered']}/{v['items']} giá trị nước ngoài của thí điểm tìm lại; trong số với tới được"
               f" (cùng kiểu, có trong kho, qua bộ lọc): {v['items_recovered']}/{v['items_reachable']}"
               f" ({'—' if r is None else f'{r:.1%}'}); khác kiểu: {v['items_other_kind']}; kho thiếu: {v['items_store_gap']}")
+        x = v["recall_reachable_excl_refind_mismatch"]
+        print(f"   bổ sung (D47): bỏ mẩu tìm lại nhầm (khác khuyến cáo; {v['items_refind_mismatch']} giá trị) -> "
+              f"với tới được còn {v['items_reachable'] - v['items_reachable_refind_mismatch']}, "
+              f"recall {'—' if x is None else f'{x:.1%}'}")
     return 0
 
 
