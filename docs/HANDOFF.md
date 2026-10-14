@@ -332,34 +332,26 @@ D13–D30 chờ quyết; khuyến nghị chấp nhận mặc định; Claude ch�
 biến `prereg/submitted/` (T2.11 xong). Từ nay mọi thay đổi so với bản đăng ký → `prereg/addenda/` + DECISIONS. Không còn
 việc chờ người dùng; phiên sau bắt đầu từ bước 1 của §12.
 
-## 13. Phiên 14/10/2026 (từ 19:42)
+## 13. Phiên 14/10/2026 (từ 19:42) — trạng thái ~23:05
 
-**Xong (đã commit):** T5.0 (D47), T3.3 (D48), T3.4 (trang duyệt + mẫu QC seed 20261003), T3.8 bỏ qua (không có bác sĩ, DR12).
-Xét cặp r7/r8 + bản cũ D45 hết; attach 21:15: **1.042 xung đột (954 đủ điều kiện), 687 nhóm, DR2 ĐẠT**; mồi 784
-(182 agent đề xuất), 258 không có mồi; tập H1 tạm 708 mẩu / 519 nhóm. valid_from 162/2024 = cận trên (D50).
-Ollama đã tự nâng 0.34.4 → 0.35.1 (D47): chạy chính mọi mô hình trên một phiên bản.
+**Xong (đã commit):** T5.0 (D47), T3.3 (D48), T3.4, T3.8 bỏ qua (DR12). Kiểm kép AI 100% mẩu xung đột (thay HG3.5; giao
+thức §3.1 A/B/R; lượt B đầu sai giao thức → chạy lại, D49): `review/adjudication/conflicts_final.csv` 683 pass / 359 fail.
+Áp kết quả (D51): phủ quyết 448 cặp, gỡ 48 mẩu → **752 xung đột (699 đủ điều kiện), 524 nhóm, DR2 sau kiểm AI ĐẠT**;
+mọi mẩu xung đột context_checked = pass. QC trích xuất 200 mẩu (D52): 188/200, CP 0,8975–0,9686 → **DR1 xảy ra** (lần
+sửa 1 theo DR1 đang làm, mẫu QC 2 seed 20261004 sau bổ sung ngữ cảnh). QC ghép 100 cặp: 90/100 (CP 0,824–0,951).
+valid_from 162/2024 = cận trên (D50). Ollama 0.35.1 (D47).
 
-**Kiểm kép AI mẩu xung đột (thay HG3.5; bản đăng ký §3.1 'AI audit protocol'):**
-- Đợt `confnum` (num/bp, 19 lô, 757 mẩu) và `confdrug` (thuốc/phân loại/lịch, 8 lô, 285 mẩu) — lô ở `logs/wf/adjudicate/`.
-- A xong cả hai đợt (`review/adjudication/A/`). Lượt B đầu KHÔNG đúng giao thức (D49) → `B_nonprotocol_20261014/`
-  (không dùng); B chạy lại đúng giao thức (`adjudication.py blind/full`) — đang chạy 21:35 (27 lô, 9 agent).
-- Trọng tài referee_confnum__01–07 (278 mẩu, chọn từ A–B cũ) xong → giữ (quyết định độc lập).
-- **Khi B xong:** `$PY scripts/workflows/adjudication.py agreement --prefix confnum` rồi `--prefix confdrug` →
-  lô trọng tài mới (`referee_<đợt>__NN`, không ghi lại lô cũ) → giao trọng tài (Opus, vai R) → `final` →
-  `review/adjudication/conflicts_final.csv`.
+**Đang chạy (23:00):** bổ sung ngữ cảnh A/B (`scripts/workflows/prompts/context_enrichment.md`, lô `logs/wf/context/ctx__02–19`;
+ctx__01 xong) → `review/context/A|B/`.
 
-**Sau `final` (T3.10, chưa làm):**
-1. Hành động sửa có cấu trúc cho mẩu fail (agent đọc lý do A/B/R + trang): `veto_pair` / `equivalent_threshold` →
-   `review/adjudication/pair_vetoes.jsonl` (attach bỏ qua, D51); sửa mẩu (đơn vị in sai, quần thể/điều kiện mục cha,
-   mã hóa thiếu thuốc nền, ví dụ A-3377_2023-110/-327, A-5642_2015-p001-030/-037) có kiểm bằng mã; hoặc gỡ mẩu.
-2. attach + summary → tập xung đột mới; mẩu xung đột còn lại đã pass → context_checked = pass.
-3. decoy_plausible từ `final`; mồi không hợp lý → `atom_flags.regenerate_decoy` (num/bp) rồi chấm lại (A/B).
-4. Bổ sung ngữ cảnh theo bản đăng ký §3.1 mục 3 (CHƯA có): `moh_neighbour` (0/1.042), `required_terms` (thiếu 69),
-   `moh_scope` (thiếu 27), `acuity` (0/1.042; mã gợi ý `atom_flags.acuity_suggestion`, AI xác nhận).
-5. QC theo giao thức A/B: trích xuất 200 mẩu (`review/qc/extraction_sample.csv`, DR1 nếu cận dưới < 0,90) và độ chính
-   xác ghép 100 cặp (`review/qc/pairs_sample.csv`); kiểm bằng mã `vnsoc.analysis.independent_check`.
-6. Cổng người dùng HG3.5/3.6/3.7 (AI thay người, theo bản đăng ký) và HG3.9 (không có bác sĩ) cần một dòng xác nhận
-   của người dùng — không tự tạo.
-7. `atom_flags freeze_problems` = 0 → T3.12 đóng băng mẩu → R1.2a (mẫu kiểm bộ chấm sau đóng băng) → T4.1 …
-8. Addendum đóng băng: liệt kê tệp trong bảng băm đã sửa (schemas, review, sensitivity — D48, D51), D49, D50.
-T2.7 đóng băng kho hướng dẫn: từ 15/10.
+**Làm tiếp, theo thứ tự:**
+1. `$PY scripts/workflows/context_batches.py merge` → `data/interim/context_parts/merged.jsonl` + lô trọng tài
+   `referee_ctx__NN` (moh_scope/acuity bất đồng) → trọng tài → merge lại đến khi 752/752.
+2. `$PY -m vnsoc.match.review attach` (áp ngữ cảnh trước luật mồi) → `$PY -m vnsoc.match.summary`.
+3. `$PY -m vnsoc.match.decoy_regen run` (mồi không hợp lý → sinh lại, D53) → attach → summary.
+4. Chấm lại mồi chưa có điểm (mồi tạo lại + mồi đổi sau phủ quyết/giá trị lân cận) theo A/B/R → `review/adjudication/
+   decoy_ratings.jsonl` {atom_id, decoy, plausible, reason} → summary; lần 2 không hợp lý → decoy_regen run (→ không có mồi).
+5. Sửa bằng mã trường text lệch dấu so sánh (D52 b); mẫu QC 2 (seed 20261004) → `qc_audit.py` A/B/R → DR1 lần 2 nếu cần
+   (tác giả quyết).
+6. `atom_flags.freeze_problems` = 0 → cổng HG3.5/3.6/3.7/3.9 (một dòng xác nhận của người dùng) → T3.10–T3.12.
+7. T2.7 đóng băng kho hướng dẫn (từ 15/10). Addendum đóng băng: D47–D53, tệp băm đã sửa (schemas, review, sensitivity).
