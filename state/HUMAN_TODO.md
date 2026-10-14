@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-10-14T21:23:36+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-10-14T21:26:42+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG3.5 — Kiểm tra 100% mẩu xung đột theo bảng tiêu chí (lượt 1) (HẠN 2026-11-01)
 
@@ -24,6 +24,13 @@ Mở review/qc/pairs_sample.csv (100 dòng): mở link nguồn nước ngoài, k
 Gõ: XONG HG3.7.
 
 Xong khi: 100/100 cặp đã kiểm
+
+## HG3.9 — Bác sĩ duyệt mẩu xung đột — hoặc xác nhận không có bác sĩ (HẠN 2026-11-05)
+
+Có bác sĩ: gửi review/clinician_packet/ cho bác sĩ, nhận lại file đã điền và lưu thành review/clinician/returned.csv. Gõ: XONG HG3.9 bác sĩ <tên, chuyên khoa> đã duyệt <n> mẩu.
+Không có bác sĩ: gõ XONG HG3.9 không có bác sĩ (bài nhắm JMIR Med Inform/IJMI và nêu giới hạn).
+
+Xong khi: Có file bác sĩ trả về, hoặc xác nhận không có bác sĩ
 
 ## HG5.9 — Đăng ký tham dự FMC (nếu abstract được nhận) (HẠN 2026-11-30)
 

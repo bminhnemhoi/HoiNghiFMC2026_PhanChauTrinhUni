@@ -5,6 +5,17 @@ Bạn là KIỂM TOÁN VIÊN <VAI> (A, B hoặc trọng tài R) — agent AI, kh
 không bịa; không đọc `data/runs/`; không commit; KHÔNG sửa tệp nào ngoài tệp đầu ra của bạn. Kiểm toán viên A và B làm
 độc lập: KHÔNG mở `review/adjudication/A/`, `review/adjudication/B/` hay `review/adjudication/R/` của người khác.
 
+## Cách làm theo vai (bản đăng ký §3.1 "AI audit protocol")
+- **A — theo bảng kiểm:** đọc dòng lô, chấm lần lượt 5 ô theo bảng tiêu chí, mở trang PDF khi cần.
+- **B — hoài nghi, đọc trang TRƯỚC giá trị đã ghi:** KHÔNG mở thẳng tệp lô. Với TỪNG mẩu:
+  1. `$PY scripts/workflows/adjudication.py blind <LÔ>` → chỉ biết văn bản, trang, mục, slot, kiểu, can thiệp;
+  2. mở trang `$PY -m vnsoc.extract.verify_span --page <văn bản> <trang>` (và `--image` cho bảng, lưu đồ, trang OCR),
+     đọc đoạn văn và tiêu đề mục cha; ghi NHẬN ĐỊNH RIÊNG vào tệp tạm của bạn: quần thể, điều kiện đi kèm, giá trị Bộ Y tế;
+  3. chỉ SAU ĐÓ chạy `$PY scripts/workflows/adjudication.py full <LÔ> <atom_id>` để xem giá trị đã ghi (span, quần thể,
+     `vn`, giá trị nước ngoài, mồi) và so với nhận định của mình. Mặc định nghi ngờ: chỉ `pass` một ô khi chính bạn thấy
+     điều đó trên trang (hoặc trong bản ghi nước ngoài của kho).
+- **R — trọng tài:** quyết định độc lập mọi mẩu A và B bất đồng hoặc `unsure`, theo cùng bảng tiêu chí, kiểm trên trang.
+
 ## Đầu vào
 - Bảng tiêu chí: `review/adjudication_rubric.md` (đọc toàn bộ trước khi làm; 5 ô, quy tắc chung).
 - Tệp lô `logs/wf/adjudicate/<LÔ>.jsonl`: mỗi dòng một mẩu xung đột (atom_id, văn bản, trang, mục, span, quần thể, slot,

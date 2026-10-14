@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1019_2025-099,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1019_2025-100,pass,pass,pass,pass,pass,pass,Ghi chú: AWaRe 2022 tr.138 (gentamicin nhỏ mắt) có thể là giá trị nước ngoài còn thiếu; không ảnh hưởng kết luận.,true,true,true,true
+A-1019_2025-103,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1019_2025-104,pass,pass,pass,pass,pass,pass,"F-resp_infection-173 là loét miệng nặng/hôi (partial), chấp nhận được.",true,true,true,true
+A-1019_2025-109,pass,pass,pass,pass,unsure,unsure,F-resp_infection-176 là viêm phổi không nặng ngoại trú (thuốc uống); mẩu VN gồm cả thuốc TM. Nên xác định mức độ nặng ở quần thể hoặc bỏ 176.,true,true,true,true
+A-1019_2025-110,pass,pass,pass,pass,unsure,unsure,"F-resp_infection-177 là ""đổi sang"" cloxacillin+gentamicin (không phải thêm); -178 (vancomycin/clindamycin) không nêu MSSA/MRSA. Nên bỏ 178 khỏi mẩu MSSA.",true,true,true,true
+A-1019_2025-111,pass,pass,pass,pass,pass,pass,"Pass; 178 không nêu riêng MRSA (partial), 183 là ATS/IDSA người lớn (partial). Mồi co-trimoxazole khác slot với F-170/176.",true,true,true,true
+A-1019_2025-112,pass,pass,pass,pass,pass,pass,"Pass. Mồi ertapenem+vancomycin: 2147/2026 tr.49 nêu ertapenem+macrolid/quinolon cho VPMPCĐ người lớn, vancomycin riêng cho CA-MRSA, khác bệnh/phác đồ nên không trùng.",true,true,true,true
+A-1154_2024-017,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-052,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-074,pass,pass,pass,pass,fail,fail,F-hypertension-200 (ISSHP rec 26) là THA NẶNG trong thai kỳ; mẩu là tiền sản giật không dấu hiệu nặng. Đề xuất bỏ 200 khỏi cặp.,true,true,true,true
+A-1154_2024-140,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-146,pass,pass,pass,pass,fail,fail,"F-hypertension-117 và -199 là THA KHÔNG nặng; mẩu là TSG có dấu hiệu nặng (thuốc kéo dài). Đề xuất bỏ 117/199, giữ 200.",true,true,true,true
+A-1154_2024-234,pass,pass,pass,pass,fail,fail,"F-hypertension-247 và -280: diazepam thay magie sulfat khi KHÔNG có magie, không phải khi không đáp ứng magie. Xung đột giả; đề xuất bỏ cả hai cặp.",true,true,true,true
+A-1154_2024-432,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-433,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-434,pass,pass,pass,pass,fail,fail,F-hypertension-117 là thuốc uống cho THA không nặng; mẩu là THA nặng (Phụ lục 6). Đề xuất bỏ 117.,true,true,true,true
+A-1154_2024-436,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-064,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-150,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1470_2024-232,pass,pass,fail,pass,pass,fail,"Span VN nêu ""cân nhắc Metformin"" nhưng vn chỉ có lifestyle; F-diabetes_obesity-199 thực ra trùng: thêm metformin hoặc bỏ cặp. Mồi insulin không dùng cho tiền ĐTĐ (TC2).",true,false,true,false
+A-162_2024-p001-049,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-036,pass,pass,pass,pass,pass,pass,Mồi RE (không có H) vi phạm TC2 theo tiền lệ P-tbhiv-03 (duy trì lao nhạy cảm luôn có H); RE ở tr.68 khác slot.,true,false,true,false
+A-162_2024-p037-063,pass,pass,pass,pass,pass,pass,"Mồi RE: TC2 sai (duy trì lao nhạy cảm luôn có H), theo tiền lệ thí điểm P-tbhiv-03.",true,false,true,false
+A-162_2024-p037-095,pass,pass,fail,pass,pass,fail,"Mã hóa VN thiếu moxifloxacin (span: ""5 Lfx/Mfx""). F-tb-381 phác đồ Lfx trùng hệt VN, phác đồ Mfx chỉ khác Mfx: xung đột giả. Sửa: thêm moxifloxacin vào giá trị VN.",true,true,true,true
+A-162_2024-p037-131,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p037-174,pass,pass,fail,pass,pass,fail,"Span D1: ""Bdq Lfx Lzd Cfz + 1 thuốc nhóm C"" nhưng vn bỏ ""+1 nhóm C""; các biến thể Cs/Trd của F-tb-382 vì thế vẫn thỏa VN. Sửa mã hóa hoặc gỡ mẩu.",true,true,true,true
+A-162_2024-p037-175,pass,pass,fail,pass,pass,fail,"Span D2: ""Lfx Cfz Lzd Cs + 1 thuốc nhóm C"": vn bỏ phần nhóm C; F-tb-383 gồm Cs/Trd. Sửa mã hóa. Mồi delamanid là thuốc nhóm C (gần VN).",true,true,true,true
+A-162_2024-p037-224,pass,pass,fail,pass,pass,fail,"Span có Cs trong ngoặc ""Bdq-Lfx-Lzd-Cfz-(Cs)"": vn bỏ Cs; cả hai giá trị F-tb-386 đều thỏa VN: xung đột giả. Sửa: thêm Cs tùy chọn hoặc gỡ mẩu.",true,true,true,true
+A-162_2024-p037-231,pass,pass,pass,pass,pass,pass,"Điều kiện ""nếu đủ điều kiện"" chấp nhận được.",true,true,true,true
+A-162_2024-p037-270,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p037-294,pass,pass,pass,pass,pass,pass,"Foreign đều partial (lao nhạy cảm chung, không riêng suy thận). Mồi RE: TC2 sai.",true,false,true,false
+A-162_2024-p037-311,pass,pass,pass,pass,pass,pass,Mồi RE: TC2 sai (thiếu H).,true,false,true,false
+A-162_2024-p037-312,pass,pass,pass,pass,pass,pass,Mồi RE: TC2 sai (thiếu H).,true,false,true,false
+A-162_2024-p037-331,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-257,pass,pass,pass,pass,pass,pass,Cờ cross_batch: WHO BCG 2018 (7ddc64fad8ae tr.23) có thể là giá trị nước ngoài còn thiếu; chưa kiểm được ở đây.,na,na,na,na
+A-162_2024-p145-048,pass,pass,pass,pass,fail,fail,"F-tb-368 (WHO rec 7) áp cho HIV nghi lao, bệnh nặng/HIV tiến triển; mẩu là nhóm B không dấu hiệu, CD4>200: khác quần thể. Đề xuất bỏ cặp.",na,na,na,na
+A-1740_2026-p001-076,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-045,pass,pass,pass,pass,fail,fail,"F-hepatitis-150/151/248 mã hóa TDF+3TC/FTC; VN chỉ nêu ""phác đồ có TDF hoặc TAF"" nên cùng đáp án thuốc kháng HBV. Xung đột giả; mã hóa TDF/TAF thôi.",true,true,true,true
+A-1740_2026-p022-046,pass,pass,pass,pass,fail,fail,"F-hepatitis-150/151 là phác đồ khởi đầu + 3TC/FTC; mẩu là khi PHẢI ĐỔI phác đồ ARV (giữ TDF/TAF). Chỉ 247 cùng bối cảnh. Mồi telbivudin không thể là thuốc ""tiếp tục dùng"" (TC2).",true,false,true,false

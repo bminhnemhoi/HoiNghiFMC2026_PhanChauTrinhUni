@@ -4,12 +4,18 @@
   $PY scripts/workflows/adjudication.py batches --kinds num,bp --prefix confnum   # one wave by value kind
   $PY scripts/workflows/adjudication.py agreement --prefix confnum   # A vs B -> agreement.md + referee_confnum__NN.jsonl
   $PY scripts/workflows/adjudication.py final                 # A, B, referee -> review/adjudication/conflicts_final.csv
+  $PY scripts/workflows/adjudication.py blind confnum__01     # pass B: where to read, WITHOUT the recorded values
+  $PY scripts/workflows/adjudication.py full confnum__01 A-…  # pass B: the recorded values, after reading the page
 
 Two independent auditors (A, B) write review/adjudication/<A|B>/conf__NN.csv with the columns of CSV_COLS; neither
 sees the other's files. `agreement` computes Cohen's kappa on the atom verdict and on each check, and writes the atoms
 where A and B disagree (or either is unsure) to logs/wf/adjudicate/referee__NN.jsonl for a referee, whose output is
 review/adjudication/R/referee__NN.csv (same columns). `final` takes the A/B verdict where they agree and the referee's
 otherwise.
+
+Pass B (prereg §3.1 'AI audit protocol': sceptical, reads the PDF page or page image BEFORE the recorded values)
+uses `blind` first — guideline, page, section, slot, kind and intervention only — then `full` for one atom once it
+has written its own reading of the page.
 """
 from __future__ import annotations
 
@@ -48,6 +54,14 @@ def write_batches(atoms: list[dict], out: Path, size: int, prefix: str = "conf",
         f.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows[i:i + size]), encoding="utf-8")
         files.append(f)
     return files
+
+
+BLIND_KEYS = ("atom_id", "guideline", "page", "section", "slot_type", "value_kind", "intervention")
+
+
+def blind_rows(rows: list[dict]) -> list[dict]:
+    """What pass B sees first: where to read and what the atom is about, not the recorded population, span or values."""
+    return [{k: r.get(k) for k in BLIND_KEYS} for r in rows]
 
 
 def read_csvs(d: Path) -> dict[str, dict]:
@@ -120,13 +134,27 @@ def final(A: dict, B: dict, R: dict) -> tuple[list[dict], list[str]]:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["batches", "agreement", "final"])
+    ap.add_argument("cmd", choices=["batches", "agreement", "final", "blind", "full"])
+    ap.add_argument("label", nargs="?", help="blind/full: batch label (e.g. confnum__01)")
+    ap.add_argument("atom", nargs="?", help="full: atom_id")
     ap.add_argument("--atoms", default="data/interim/atoms_matched.jsonl")
     ap.add_argument("--size", type=int, default=40)
     ap.add_argument("--kinds", default="", help="batches: comma-separated value kinds (default: all)")
     ap.add_argument("--prefix", default="conf", help="label prefix of a wave (batches; agreement: its referee batches)")
     a = ap.parse_args(argv)
     adj, logs = ROOT / "review" / "adjudication", ROOT / "logs" / "wf" / "adjudicate"
+    if a.cmd in ("blind", "full"):
+        rows = _atoms(logs / f"{a.label}.jsonl")
+        if a.cmd == "blind":
+            for r in blind_rows(rows):
+                print(json.dumps(r, ensure_ascii=False))
+            return 0
+        hit = [r for r in rows if r["atom_id"] == a.atom]
+        if not hit:
+            print(f"không có {a.atom} trong {a.label}")
+            return 2
+        print(json.dumps(hit[0], ensure_ascii=False, indent=1))
+        return 0
     if a.cmd == "batches":
         src = ROOT / a.atoms
         if not src.exists():

@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-14T21:23:36+07:00",
+ "updated": "2026-10-14T21:26:42+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -102,7 +102,8 @@
   "C2.5",
   "C4.8",
   "T2.6b",
-  "HG2.6c"
+  "HG2.6c",
+  "R1.2a"
  ],
  "tasks": {
   "T0.1": {
@@ -1487,8 +1488,14 @@
    "skippable": true,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "skipped",
+   "history": [
+    {
+     "t": "2026-10-14T21:24:47+07:00",
+     "event": "skip",
+     "note": "Không có bác sĩ (HG1.11: đồng tác giả là sinh viên y/nha, không phải bác sĩ — người dùng xác nhận 27/9); bản đăng ký OSF jcwkd: 'There is no clinician review (DR12)'. Kiểm kép AI (A/B/trọng tài) thay thế, nêu rõ trong bài."
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -3328,11 +3335,18 @@
      "t": "2026-09-27T01:13:58+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-10-14T21:26:42+07:00",
+     "event": "wait_for",
+     "note": "R1.2a"
     }
    ],
    "note": "",
    "source": "dynamic",
-   "extra_depends": []
+   "extra_depends": [
+    "R1.2a"
+   ]
   },
   "C2.5": {
    "id": "C2.5",
@@ -3499,6 +3513,39 @@
      "t": "2026-10-08T20:37:58+07:00",
      "event": "human_done",
      "note": "Tác giả chọn A (8/10/2026): giữ con số ESC/ESH + trích dẫn + vị trí; rủi ro nêu trong bài và bản đăng ký §6.8 (D46)"
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R1.2a": {
+   "id": "R1.2a",
+   "title": "Mẫu kiểm bộ chấm giữ riêng: rút 60 mẩu ngoài thí điểm (3 tầng × 20, Random(20261003)) sau đóng băng mẩu + chạy qwen3_8b A1/A3 VI/EN (~240 câu trả lời) + nhãn tham chiếu bằng kiểm toán AI không thấy nhãn bộ chấm",
+   "phase": "dynamic",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T3.12",
+    "T4.1"
+   ],
+   "outputs": [],
+   "acceptance": "Bản đăng ký §2.6/§3.1 mục 7 (dòng 374, 498–503): mẫu rút từ mẩu đã đóng băng, không mẩu thí điểm; câu trả lời greedy của qwen3_8b; nhãn tham chiếu AI độc lập với nhãn bộ chấm; các mẩu này loại khỏi H1–H4, DR3, RQ3",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-14T21:26:42+07:00",
+     "event": "add",
+     "note": ""
     }
    ],
    "note": "",
