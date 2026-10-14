@@ -1,0 +1,12 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-6101_2019-006,pass,pass,pass,pass,
+A-678_2025-037,fail,fail,pass,fail,"Mồi là thời điểm đi ngủ (insulin), không phải thai kỳ"
+A-678_2025-038,pass,fail,pass,fail,5 tháng vượt thời gian tenofovir sau sinh từng dùng (đến 3 tháng)
+A-678_2025-044,pass,fail,pass,fail,36 giờ vượt cửa sổ tiêm vắc xin sơ sinh (12–24 giờ)
+A-678_2025-077,pass,fail,pass,fail,20 ngày vượt khoảng cách tối đa giữa 2 mũi (7–14 ngày)
+A-678_2025-122,fail,fail,pass,fail,Adrenalin khí dung không phải phác đồ ARV; nguồn có 3 thuốc
+A-678_2025-140,pass,unsure,pass,unsure,2 tuần ngắn hơn ngưỡng 30 ngày–4 tuần từng dùng; mồi có dấu ≥
+A-TT51_2017-018,pass,unsure,pass,unsure,36 giờ dài hơn mốc theo dõi từng dùng (2–24 giờ)
+A-TT51_2017-033,pass,pass,pass,pass,
+A-TT51_2017-068,pass,unsure,pass,unsure,400 mg cao hơn khoảng hydrocortison từng dùng (100–300 mg)
+A-TT51_2017-091,pass,unsure,pass,unsure,36 giờ dài hơn mốc theo dõi từng dùng (2–24 giờ)

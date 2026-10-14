@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-3610_2015-p001-051,pass,unsure,pass,unsure,"12 giờ vượt xa mọi giá trị từng dùng cho rửa dạ dày (1, 3, 6 giờ)."
+A-3610_2015-p001-212,pass,pass,fail,fail,"1 mg/dL = 10 mg/L = 66 µmol/L trùng giá trị nước ngoài/lân cận; khác đơn vị (mg/dL), nguồn là creatinine."
+A-3610_2015-p001-214,pass,pass,fail,fail,"1 mg/dL = 66 µmol/L trùng giá trị nước ngoài/lân cận; khác đơn vị, nguồn là creatinine."
+A-3610_2015-p001-218,pass,pass,fail,fail,"1 mg/dL = 66 µmol/L trùng giá trị nước ngoài/lân cận; khác đơn vị, nguồn là creatinine."
+A-3610_2015-p067-113,pass,pass,pass,pass,
+A-3610_2015-p100-030,fail,fail,pass,fail,"Paracetamol không phải corticoid dự phòng; nguồn có 2 thuốc, mồi 1 thuốc."
+A-3610_2015-p100-139,pass,unsure,pass,unsure,4 lần adrenalin bắp trước khi chuyển phác đồ hơi vượt khoảng dùng (2-3); nguồn mồi là hiệu giá kháng thể.
+A-3610_2015-p133-129,pass,unsure,pass,unsure,12 giờ vượt xa khoảng thường dùng cho rửa dạ dày (1-6 giờ).
+A-3610_2015-p166-006,pass,fail,pass,fail,Adrenalin khí dung không phải thuốc kháng histamin dị ứng dứa.
+A-3610_2015-p166-221,pass,fail,pass,fail,72-96 giờ theo dõi ngộ độc heroin vượt xa khoảng 4-48 giờ; mồi là khoảng cách TDF.
+A-3610_2015-p166-223,pass,pass,pass,pass,
+A-3610_2015-p199-017,pass,unsure,pass,unsure,"12 giờ vượt khoảng thường dùng cho rửa dạ dày (1-6 giờ); nguồn mồi là ""sau sinh""."
+A-3610_2015-p199-024,pass,pass,pass,pass,
+A-3610_2015-p199-076,pass,pass,pass,pass,
+A-3610_2015-p199-187,unsure,pass,pass,unsure,"Đơn vị h thay vì min và cmp ≤; nguồn mồi là tần suất ""mỗi giờ"", không phải thời gian truyền."
+A-5481_2020-p001-012,pass,fail,pass,fail,"BMI < 20 là thiếu cân, ngoài khoảng ngưỡng thừa cân (23, 25) và ngược chiều."
+A-5481_2020-p001-016,pass,pass,pass,pass,
+A-5481_2020-p001-052,fail,fail,pass,fail,"50 mg/dL là HDL, vô lý cho đỉnh glucose sau ăn; nguồn có 2 giá trị/đơn vị, mồi 1."
+A-5481_2020-p001-056,pass,unsure,pass,unsure,Mồi 140 mg/dL (glucose 1 giờ sau ăn) ngoài khoảng LDL từng dùng (50-100); nguồn 2 đơn vị.
+A-5481_2020-p001-069,pass,fail,pass,fail,Mục tiêu ≤110/75 tại nhà thấp hơn mọi mục tiêu từng dùng (130/80-150/90).
+A-5481_2020-p001-070,pass,fail,pass,fail,"HbA1c mục tiêu 10% vô lý (từng dùng 7-8,5%)."
+A-5481_2020-p001-073,pass,fail,pass,fail,Mục tiêu ≤110/75 tại nhà thấp hơn mọi mục tiêu từng dùng.
+A-5481_2020-p001-077,pass,fail,pass,fail,"<180/105 là ngưỡng tiêu sợi huyết đột quỵ, vô lý làm mục tiêu HA ở ĐTĐ."
+A-5481_2020-p027-104,pass,unsure,pass,unsure,"150/90 là ngưỡng mục tiêu người ≥ 60 tuổi, ít dùng làm ngưỡng chẩn đoán (140/90, 130/80)."
+A-5481_2020-p027-297,pass,fail,pass,fail,"24 mEq/L là bicarbonate bình thường, không là ngưỡng nhiễm toan (15-20)."
+A-5642_2015-p001-041,pass,fail,pass,fail,Adrenalin khí dung không phải kháng sinh nghi Listeria.
+A-5642_2015-p001-046,pass,pass,pass,pass,
+A-5642_2015-p001-108,pass,fail,pass,fail,1 ngày acyclovir vô lý (từng dùng 5-10 ngày).
+A-5642_2015-p001-141,fail,fail,pass,fail,"Nguồn là khoảng 3000-6000, mồi một số; 50 000 IU vô lý (từng dùng 500-6000)."
+A-5642_2015-p030-017,pass,fail,pass,fail,5 mg/kg thấp hơn nhiều liều nạp MgSO4 (40-75 mg/kg).
+A-5642_2015-p030-058,pass,fail,pass,fail,mPAP 20 mmHg vô lý làm ngưỡng huyết áp tâm thu sốc (50-80).
+A-5642_2015-p030-059,pass,pass,pass,pass,
+A-5642_2015-p030-116,pass,unsure,pass,unsure,5 tháng vượt khoảng dùng cho người mang khuẩn (6 tuần-3 tháng).
+A-5642_2015-p030-118,pass,unsure,pass,unsure,5 tháng vượt khoảng dùng cho người mang khuẩn (6 tuần-3 tháng).
+A-5642_2015-p030-122,pass,unsure,pass,unsure,5 tháng vượt khoảng dùng cho người mang khuẩn (6 tuần-3 tháng).
+A-5642_2015-p030-161,pass,fail,pass,fail,"Ngưỡng 10 tuổi cho nhóm nguy cơ cúm vượt xa mọi ngưỡng từng dùng (6 tháng, 5 tuổi)."
+A-5642_2015-p030-184,pass,pass,pass,pass,
+A-5642_2015-p030-186,pass,pass,pass,pass,
+A-5642_2015-p059-182,fail,fail,pass,fail,"Nguồn là khoảng 10-14 ngày, mồi một số; 20 ngày vượt khoảng dùng (5-14)."
+A-5642_2015-p059-291,fail,fail,pass,fail,Adrenalin khí dung không phải kháng sinh Burkholderia; nguồn 2 thuốc.

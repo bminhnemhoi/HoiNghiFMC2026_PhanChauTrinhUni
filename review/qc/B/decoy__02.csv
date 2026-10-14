@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-162_2024-p109-079,pass,pass,pass,pass,
+A-162_2024-p109-084,pass,fail,pass,fail,"8 viên rifapentine 150 mg = 1200 mg, vượt liều tối đa 900 mg (6 viên)."
+A-162_2024-p109-089,pass,pass,pass,pass,
+A-162_2024-p109-097,pass,pass,unsure,unsure,"48 giờ gần mốc ""quên trên 02 ngày"" ở bối cảnh lân cận; không chắc có tính là trùng."
+A-162_2024-p109-177,pass,pass,pass,pass,
+A-162_2024-p181-089,fail,fail,pass,fail,"Nguồn là khoảng 1500–1600 mg, mồi một số 2500 mg vượt liều tối đa Z."
+A-162_2024-p181-259,pass,pass,unsure,unsure,"48 giờ gần mốc ""quên trên 02 ngày"" ở bối cảnh lân cận; không chắc có tính là trùng."
+A-1740_2026-p001-054,pass,pass,pass,pass,
+A-1740_2026-p022-026,fail,pass,pass,fail,"Nguồn là khoảng 3–4 năm, mồi là một số 5 năm."
+A-1740_2026-p022-046,fail,fail,pass,fail,"Nguồn là TDF/TAF, mồi là adrenaline khí dung, không phải thuốc ARV."
+A-1740_2026-p022-085,pass,pass,pass,pass,
+A-1740_2026-p022-264,pass,pass,pass,pass,
+A-1740_2026-p022-280,pass,unsure,pass,unsure,"36 giờ ngoài các mốc đã dùng (12–24 giờ), không chắc."
+A-1740_2026-p022-281,pass,unsure,pass,unsure,"36 giờ ngoài các mốc đã dùng (12–24 giờ), không chắc."
+A-1840_2025-005,pass,unsure,pass,unsure,"Ngưỡng 10 tuổi không thấy trong nguồn nào (<5 tuổi, <2 tuổi, <6 tháng), không chắc."
+A-1840_2025-020,fail,fail,pass,fail,"Nguồn một số 3,5 mg/kg, mồi khoảng 4–6 mg/kg vượt mức 3–3,5 mg/kg đã dùng."
+A-1840_2025-028,fail,pass,pass,fail,"Nguồn là ngưỡng đơn (≥7 tuổi), mồi là khoảng 9–26 tuổi."
+A-1857_2022-007,fail,fail,pass,fail,"Nguồn là mức NYHA, mồi là nhãn que thử protein niệu 2+, không cùng kiểu."
+A-1857_2022-077,pass,pass,pass,pass,
+A-2131_2026-p001-115,fail,pass,pass,fail,"Nguồn là khoảng 2–3 tuần, mồi là một số (1 tuần)."
+A-2131_2026-p001-135,pass,fail,pass,fail,SaO2 100% làm ngưỡng chỉ định oxy là vô lý.
+A-2131_2026-p001-143,pass,pass,pass,pass,"60 mmHg có ở ngưỡng PaCO2 thở máy xâm nhập, khác slot."
+A-2131_2026-p001-182,pass,pass,pass,pass,
+A-2131_2026-p034-031,fail,pass,pass,fail,"Nguồn là 5 ngày (một số), mồi là khoảng 48–72 giờ."
+A-2131_2026-p034-146,fail,pass,pass,fail,"Nguồn là khoảng 7–10 ngày, mồi là một số (≤14 ngày)."
+A-2131_2026-p034-153,pass,fail,pass,fail,"PaCO2 40 mmHg là bình thường, không thể là ngưỡng chỉ định thông khí."
+A-2131_2026-p034-168,pass,pass,pass,pass,
+A-2131_2026-p034-271,pass,pass,pass,pass,
+A-2131_2026-p067-046,pass,fail,pass,fail,"PaCO2 40 mmHg là bình thường, không thể là ngưỡng chỉ định BiPAP."
+A-2131_2026-p067-048,pass,pass,pass,pass,
+A-2131_2026-p067-072,fail,fail,pass,fail,"Nguồn là một số (92%), mồi khoảng 60–80% là thiếu oxy nặng, không là đích."
+A-2131_2026-p067-175,fail,pass,pass,fail,"Nguồn là 5 ngày (một số), mồi là khoảng 48–72 giờ."
+A-2147_2026-p032-160,fail,fail,pass,fail,"Nguồn là khoảng 7–10 ngày, mồi 24 giờ (1 ngày) là một số và quá ngắn."
+A-2147_2026-p032-176,pass,pass,pass,pass,
+A-2147_2026-p032-391,fail,pass,pass,fail,"Nguồn là một số (4 tuần), mồi là khoảng 9–10 tuần."
+A-2147_2026-p032-398,pass,unsure,pass,unsure,"Khoảng cách liều ceftazidim ≥4 giờ ngắn hơn các mức đã dùng (6–8 giờ), không chắc."
+A-2147_2026-p063-018,pass,pass,pass,pass,
+A-2388_2024-p001-002,pass,fail,pass,fail,"BMI <20 là mức gầy, không thể là ngưỡng xác định béo phì."
+A-2388_2024-p001-110,pass,fail,pass,fail,"Bicarbonate ≤3,9 mmol/L không tương thích với sống, xa ngưỡng 18–22."
+A-2388_2024-p033-273,pass,fail,pass,fail,"Mồi 1,0 mmol/L khác đơn vị (nguồn mg/dL); 1,0 là mức acid uric vô lý."
