@@ -1,0 +1,14 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-162_2024-p037-247,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p037-251,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-313,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-334,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-335,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p037-342,pass,pass,pass,pass,fail,fail,foreign_population: F-tb-420 (9 tháng) chỉ cho người nhiễm HIV KHÔNG dùng ARV (tình huống hiếm); khác quần thể. Đề xuất bỏ cặp. Mồi 3 tháng không là thời gian phác đồ chuẩn (TC2).,true,false,true,false
+A-162_2024-p073-032,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-392 (tháng 2) là thời điểm làm nuôi cấy/kháng sinh đồ, không phải xét nghiệm lại AFB cuối tháng 3. Đề xuất bỏ cặp.",true,true,true,true
+A-162_2024-p073-037,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-392 (tháng 2) là thời điểm làm nuôi cấy/kháng sinh đồ, không phải xét nghiệm lại AFB cuối tháng 3. Đề xuất bỏ cặp.",true,true,true,true
+A-162_2024-p073-047,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-400 (6 tháng) là mốc đánh giá nguy cơ thất bại, không rõ cùng câu hỏi 'xét nghiệm chẩn đoán tiền/siêu kháng'. Mồi 2 tháng quá sớm (TC2).",true,false,true,false
+A-162_2024-p073-073,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-282 (>100 mg/ngày) là giới hạn an toàn thần kinh ngoại biên, không rõ cùng bối cảnh xử trí động kinh. Mồi 300 mg/ngày vượt mức tối đa 200 (TC2).",true,false,true,false
+A-162_2024-p073-075,pass,pass,pass,pass,pass,pass,Mồi 300 mg/ngày vượt mức tối đa 200 mg/ngày của chính trang (TC2 sai).,true,false,true,false
+A-162_2024-p073-091,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-tb-038 — trang 97 in '80g/dL' (không thể, chắc là 80 g/L như WHO <80 g/L): xung đột giả do đơn vị. Đề xuất sửa/đánh dấu. Mồi 160 g/dL vô lý.",true,false,true,false
+A-162_2024-p073-093,pass,pass,pass,pass,pass,pass,,na,na,na,na
