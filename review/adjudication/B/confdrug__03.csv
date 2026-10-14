@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2388_2024-p065-187,pass,pass,pass,pass,fail,fail,"foreign: F-hepatitis-088/089/090/091/238 là VGC mạn người lớn chưa xơ gan, không phải BTM; chỉ KDIGO F-ckd cùng quần thể. Bỏ 5 cặp. Mồi SOF+RBV: SmPC quần thể chung (cross_batch_flags), chưa tự kiểm.",true,true,true,true
+A-2388_2024-p065-188,pass,pass,pass,pass,fail,fail,"foreign: F-hepatitis-088/089/090/091/238 là VGC mạn người lớn chưa xơ gan, không phải BTM; chỉ KDIGO F-ckd cùng quần thể. Bỏ 5 cặp.",na,na,na,na
+A-2388_2024-p065-189,pass,pass,pass,pass,fail,fail,"foreign: F-hepatitis-088/089/090/091/238 là VGC mạn người lớn chưa xơ gan, không phải BTM; chỉ KDIGO F-ckd cùng quần thể. Bỏ 5 cặp. Mồi SOF+RBV: SmPC quần thể chung (cross_batch_flags), chưa tự kiểm.",true,true,true,true
+A-2388_2024-p065-190,pass,pass,pass,pass,fail,fail,"foreign: F-hepatitis-088/089/090/091/238 là VGC mạn người lớn chưa xơ gan, không phải BTM; chỉ KDIGO F-ckd cùng quần thể. Bỏ 5 cặp.",na,na,na,na
+A-2388_2024-p065-191,pass,pass,pass,pass,fail,fail,"foreign: F-hepatitis-088/089/090/091/238 là VGC mạn người lớn chưa xơ gan, không phải BTM; chỉ KDIGO F-ckd cùng quần thể. Bỏ 5 cặp.",na,na,na,na
+A-2388_2024-p065-270,pass,pass,fail,pass,pass,fail,"intervention: cùng câu VN nêu thêm patiromer (polymer gắn calci thế hệ mới) và muối zirconium silicate (tr.87); mẩu chỉ ghi SPS, CPS nên F-ckd-554 (patiromer, SZC) là xung đột giả.",na,na,na,na
+A-2388_2024-p097-032,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p097-123,pass,pass,pass,fail,pass,fail,"conditions: cùng mục tr.110 ghi ""Dịch natri bicarbonate có vẻ hiệu quả tương đương NaCl 0,9%"" → hai đáp án; mẩu chỉ ghi NaCl, F-ckd-557 (NaCl; bicarbonate) khớp VN.",true,true,true,true
+A-2388_2024-p097-382,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p129-039,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p129-043,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p161-174,pass,pass,pass,fail,pass,fail,"conditions: VN tr.178 chỉ định tolvaptan cả nhóm 1C kèm bằng chứng tiến triển nhanh; mẩu ghi chỉ 1D, 1E nên F-ckd-408 (1C, 1D, 1E) có thể là xung đột giả.",true,true,true,true
+A-2760_2023-p001-019,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-089,pass,pass,pass,pass,pass,pass,"TC3 sai theo tiền lệ bước liền kề: albumin là dịch VN ở bước sốc không đáp ứng (Phụ lục 18 tr.59 ""bù albumin"", tr.21).",true,true,false,false
+A-2760_2023-p001-115,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-117,pass,pass,pass,pass,unsure,unsure,"foreign: F-dengue_hfmd-138/139/140 liệt kê dextran, HES, gelatin ngang nhau, không có khái niệm ""thay thế"" của VN; cần trọng tài xem có cùng slot.",na,na,na,na
+A-2760_2023-p001-253,pass,pass,pass,pass,fail,fail,"foreign: F-dengue_hfmd-154 (WHO) dopamin khi còn sốc kèm quá tải với Hct thấp/bình thường, HA thấp; VN -253 là Hct cao, co bóp tim bình thường → khác quần thể.",true,true,true,true
+A-2760_2023-p001-258,pass,pass,pass,pass,unsure,unsure,"foreign: F-dengue_hfmd-154 (dopamin, Hct thấp/bình thường) không tách như VN tr.21 (CVP >15, co bóp giảm, dopamin trước rồi dobutamin khi quá tải); khác bước. Cần trọng tài.",true,true,true,true
+A-2760_2023-p001-330,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-392,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-404,pass,pass,pass,pass,fail,fail,"foreign: F-dengue_hfmd-126/127/128/129/130 là hạ sốt tại nhà/SXHD không nặng (126 có metamizol), không phải SXHD thể não hay đặt hậu môn; xung đột giả với 126.",na,na,na,na
+A-2760_2023-p036-078,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p036-273,pass,pass,pass,pass,unsure,unsure,"foreign: F-dengue_hfmd-154 (dopamin khi sốc kèm quá tải, Hct thấp/bình thường) khác tình huống VN ""suy tim do quá tải hoặc thất bại dopamin"" (Phụ lục 15 tr.54). Cần trọng tài.",true,true,true,true
+A-2760_2023-p036-341,pass,unsure,pass,pass,fail,fail,"population: tuổi ≥16 không thấy trên lưu đồ Phụ lục 18 (tr.59); foreign: F-dengue_hfmd-154 là quá tải dịch (dopamin), khác ""kém đáp ứng dịch"" của VN. Bỏ cặp 154.",true,true,true,true
+A-2760_2023-p071-005,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p071-029,pass,pass,pass,pass,unsure,unsure,"foreign: F-dengue_hfmd-127/128 (nhóm A, chưa có dấu hiệu cảnh báo) khác SXHD có dấu hiệu cảnh báo nằm viện của VN tr.76; F-126 có metamizol. Cần trọng tài.",na,na,na,na
+A-2760_2023-p071-158,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2855_2024-069,pass,pass,pass,fail,pass,fail,"conditions: Bảng 2 tr.12 cho mỗi thuốc ""24 tuần hoặc 12 tuần (+RBV)""; mẩu chỉ ghi phác đồ không RBV nên F-hepatitis-233/234/235 (+RBV 12 tuần) trùng lựa chọn của VN → xung đột giả.",na,na,na,na
+A-2855_2024-070,pass,pass,pass,fail,pass,fail,"conditions: Bảng 2 tr.12 cho mỗi thuốc ""24 tuần hoặc 12 tuần (+RBV)""; mẩu chỉ ghi phác đồ không RBV nên F-hepatitis-233/234/235 (+RBV 12 tuần) trùng lựa chọn của VN → xung đột giả.",na,na,na,na
+A-2855_2024-071,pass,pass,pass,fail,fail,fail,"conditions: Bảng 2 tr.12 mỗi thuốc có ""12 tuần (+RBV)"" nhưng mẩu bỏ RBV; foreign: F-hepatitis-233/234 là người lớn, VN dòng 12–17 tuổi → khác quần thể.",na,na,na,na
+A-2855_2024-072,pass,pass,pass,fail,fail,fail,"conditions: Bảng 2 tr.12 mỗi thuốc có ""12 tuần (+RBV)"" nhưng mẩu bỏ RBV; foreign: F-hepatitis-233/234 là người lớn, VN dòng 12–17 tuổi → khác quần thể.",na,na,na,na
+A-2855_2024-236,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2855_2024-237,pass,pass,pass,pass,unsure,unsure,"foreign: F-hepatitis-137 LDV/SOF+RBV chỉ cho GT 1,4,5,6, VN Bảng 7 tr.20 không tách kiểu gen. TC3 sai: SOF/DAC (+RBV) là phác đồ VN cho xơ gan mất bù lần đầu (Bảng 2 tr.12), theo cross_batch_flags.",true,true,false,false
+A-2855_2024-238,pass,pass,pass,pass,unsure,unsure,"foreign: F-hepatitis-137 LDV/SOF+RBV chỉ cho GT 1,4,5,6, VN Bảng 7 tr.20 không tách kiểu gen. TC3 sai: SOF/DAC (+RBV) là phác đồ VN cho xơ gan mất bù lần đầu (Bảng 2 tr.12), theo cross_batch_flags.",true,true,false,false
+A-2855_2024-239,pass,pass,pass,pass,unsure,unsure,"foreign: F-hepatitis-137 LDV/SOF+RBV chỉ cho GT 1,4,5,6, VN Bảng 7 tr.20 không tách kiểu gen. TC3 sai: SOF/DAC (+RBV) là phác đồ VN cho xơ gan mất bù lần đầu (Bảng 2 tr.12), theo cross_batch_flags.",true,true,false,false
+A-2892_2022-076,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-292_2024-080,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-292_2024-146,pass,pass,pass,pass,unsure,unsure,"foreign: F-dengue_hfmd-118 (WPRO) ghi dobutamine + milrinone cho giai đoạn rối loạn thần kinh thực vật, không tách theo huyết áp như VN tr.15 (milrinone khi tăng HA). Cần trọng tài.",true,true,true,true
+A-292_2024-211,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-292_2024-233,pass,pass,pass,pass,pass,pass,,na,na,na,na
