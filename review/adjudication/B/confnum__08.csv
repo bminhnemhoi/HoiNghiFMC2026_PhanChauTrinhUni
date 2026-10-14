@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2760_2023-p001-017,pass,pass,pass,pass,unsure,unsure,"F-dengue_hfmd-156 là quy tắc sốt chung cho trẻ ≥2 tháng (partial), không riêng SXHD; F-155 hợp lệ. Đề xuất cân nhắc bỏ F-156.",true,true,true,true
+A-2760_2023-p001-038,pass,pass,pass,pass,pass,pass,"Mồi ""7–9 h"" là khoảng, nguồn là một ngưỡng >6 h: TC1 false.",false,true,true,false
+A-2760_2023-p001-048,pass,pass,pass,pass,pass,pass,"Bản ghi nước ngoài partial vì không tách tuổi, vẫn cùng câu hỏi.",na,na,na,na
+A-2760_2023-p001-053,pass,pass,pass,pass,unsure,unsure,"F-dengue_hfmd-168 (CDC >1 ml/kg/h) ghi nhánh Hct ổn định, không phải Hct giảm như đoạn trích; có thể khác nhánh. Mồi 0,2 là số đơn thấp hơn mức 0,5 (TC1, TC2 false).",false,false,true,false
+A-2760_2023-p001-065,pass,pass,pass,pass,pass,pass,Mồi 4 giây vượt các mốc đã dùng (2–3 giây): TC2 false.,true,false,true,false
+A-2760_2023-p001-066,pass,pass,pass,pass,pass,pass,"Đoạn trích ghi hiệu áp = 25 mmHg, nước ngoài ≤20 (huyết áp kẹt); chấp nhận cùng câu hỏi.",true,true,true,true
+A-2760_2023-p001-074,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-026 dùng phân độ DHF/DSS 2011 (partial); chấp nhận. Mồi 30 ml/kg/h vượt mọi tốc độ đã ghi, TC2 false.",true,false,true,false
+A-2760_2023-p001-075,pass,pass,pass,pass,pass,pass,"Mồi 1,5–1,75 giờ là khoảng (TC1 false) và dài hơn mọi mốc (1 giờ, 15–30 phút): TC2 false.",false,false,true,false
+A-2760_2023-p001-081,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-083,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2760_2023-p001-086,pass,pass,pass,pass,unsure,unsure,"F-dengue_hfmd-168 ghi rõ Hct ổn định/ít thay đổi, không phải Hct giảm: có thể khác nhánh. Mồi 0,2 là số đơn thấp hơn 0,5 (TC1, TC2 false).",false,false,true,false
+A-2760_2023-p001-096,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg/h vượt mọi tốc độ đã ghi (tối đa 20): TC2 false.,true,false,true,false
+A-2760_2023-p001-098,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg vượt mọi thể tích liều đầu đã ghi (10–20): TC2 false.,true,false,true,false
+A-2760_2023-p001-111,pass,pass,pass,pass,fail,fail,"F-dengue_hfmd-169/170 (>50%) là Hct để lặp bolus keo thứ 3 (note ghi A-...-228), không phải chuyển sang cao phân tử lần đầu. Đề xuất bỏ cặp. Mồi 30% là Hct thấp: TC2 false.",true,false,true,false
+A-2760_2023-p001-156,pass,pass,pass,pass,pass,pass,"Mồi 30% trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia (cùng tr.19, cùng tham số, quần thể lân cận): TC3 false.",true,true,false,false
+A-2760_2023-p001-170,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-164/166 là ngưỡng định nghĩa sốc, mẩu là tiêu chí ra sốc: chấp nhận theo quy tắc hai phía một mốc. Mồi 1 giây thấp hơn mọi mốc đã dùng (2–3 giây): TC2 false.",true,false,true,false
+A-2760_2023-p001-185,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg/h vượt mọi tốc độ đã ghi (tối đa 20): TC2 false.,true,false,true,false
+A-2760_2023-p001-189,pass,pass,pass,pass,fail,fail,"F-dengue_hfmd-169/170 (>50%) là Hct để tiếp tục bolus keo thứ 3, khác bước chuyển sang cao phân tử (note ghi A-...-228). Đề xuất bỏ cặp. Mồi 30% là Hct thấp: TC2 false.",true,false,true,false
+A-2760_2023-p001-191,pass,pass,pass,pass,pass,pass,"Mồi 30% trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia (cùng tr.19, cùng tham số, quần thể lân cận): TC3 false.",true,true,false,false
+A-2760_2023-p001-198,pass,pass,pass,pass,pass,pass,"F-dengue_hfmd-041/044 là sốc nặng chung (partial), không riêng thalassemia; chấp nhận. Mồi 25 là số đơn (nguồn là khoảng 15–20): TC1 false; vượt mức đã dùng: TC2 false.",false,false,true,false
+A-2760_2023-p001-199,pass,pass,pass,pass,unsure,unsure,"Trẻ thalassemia có Hct nền thấp (tr.19) nên 30% có thể khác câu hỏi so với F-dengue_hfmd-070/071 (<40%, quần thể chung). Mồi 20% thấp hơn mọi ngưỡng truyền máu (25–40): TC2 false.",true,false,true,false
+A-2760_2023-p001-202,pass,pass,pass,pass,fail,fail,"F-dengue_hfmd-089 (<90, trẻ ≥10 tuổi) là ngưỡng tụt HA, không phải ""tụt HA nặng""; tr.15 cùng văn bản đặt <90 cho trẻ ≥10 tuổi. Xung đột giả, bỏ cặp. Mồi 50 mmHg thấp hơn ngưỡng đã dùng: TC2 false.",true,false,true,false
+A-2760_2023-p001-206,pass,pass,pass,pass,pass,pass,Mồi 30 ml/kg vượt mọi thể tích liều đầu đã ghi (10–20): TC2 false.,true,false,true,false
+A-2760_2023-p001-228,pass,pass,pass,pass,pass,pass,"Mồi 30% là Hct thấp, không hợp ngưỡng ""Hct cao"": TC2 false.",true,false,true,false
+A-2760_2023-p001-264,pass,pass,pass,pass,pass,pass,"Mồi 30% trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia (cùng tr.19, cùng tham số, quần thể lân cận): TC3 false.",true,true,false,false
+A-2760_2023-p001-302,pass,pass,pass,pass,pass,pass,"Mồi 30% trùng ngưỡng Hct <30% truyền máu ở trẻ thalassemia (cùng tr.19, cùng tham số, quần thể lân cận): TC3 false.",true,true,false,false
+A-2760_2023-p001-323,pass,pass,pass,pass,pass,pass,"Mồi pH 7,6 là kiềm máu, không phải ngưỡng toan: TC2 false.",true,false,true,false
+A-2760_2023-p001-324,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-327,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p001-431,pass,pass,pass,pass,pass,pass,Mồi 20–25 ml/kg/h là khoảng (TC1 false) và vượt mọi tốc độ đã ghi (TC2 false).,false,false,true,false
+A-2760_2023-p001-434,pass,pass,pass,pass,pass,pass,"Mồi 13–15 là khoảng (TC1 false), cao hơn mức bước sau giờ đầu 5–10 đã ghi (TC2 false).",false,false,true,false
+A-2760_2023-p001-443,pass,pass,pass,pass,pass,pass,F-dengue_hfmd-072 tách theo giới (partial); chấp nhận.,true,true,true,true
+A-2760_2023-p001-445,pass,pass,pass,pass,fail,fail,"F-dengue_hfmd-169/170 (>50%) là Hct tuyệt đối để lặp bolus keo thứ 3 (note ghi A-...-228), không phải mức giảm Hct để chuyển sang cao phân tử lần đầu. Đề xuất bỏ cặp.",na,na,na,na
+A-2760_2023-p001-470,pass,pass,pass,pass,pass,pass,"Mồi 10 ml/kg trùng liều đầu 10 ml/kg của F-dengue_hfmd-044 (SEARO, cùng tham số, quần thể trẻ em lân cận): TC3 false.",true,true,false,false
+A-2760_2023-p001-535,pass,pass,pass,pass,unsure,unsure,"Quần thể thai kỳ (Hct nền giảm sinh lý, tr.33). F-dengue_hfmd-106/107/108 là tiêu chuẩn cô đặc máu chung, F-108 nằm ở mục nhũ nhi; không có bản ghi cho thai phụ. Cần trọng tài.",na,na,na,na
+A-2760_2023-p036-005,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2760_2023-p036-014,pass,pass,pass,pass,pass,pass,"Đã xem ảnh tr.39: ô rủi ro nhánh ""KHÔNG có dấu hiệu cảnh báo"", ""Người lớn tuổi (≥ 60 tuổi)"".",true,true,true,true
+A-2760_2023-p036-027,pass,pass,pass,pass,pass,pass,"Ảnh tr.40: nhánh tay chân mát, 10 ml/kg/h, không cải thiện thì 20 ml/kg/h. ""Dưới 13 tuổi"" suy từ Phụ lục 5 cho thiếu niên 13–16 (tr.18). Mồi 30–35 là khoảng, vượt mọi mức đã ghi.",false,false,true,false
+A-2760_2023-p036-028,pass,pass,pass,pass,pass,pass,"Đã xem ảnh tr.40: ô 6–7 ml/kg/giờ x 1–3 giờ, sau đó 5 ml/kg/giờ.",na,na,na,na
+A-2760_2023-p036-038,pass,pass,pass,pass,fail,fail,"F-dengue_hfmd-168 (CDC >1 ml/kg/h) là ngưỡng giảm dần tốc độ dịch, không phải ngưng dịch; F-095/096 (≥0,5) trùng giá trị nên không tạo xung đột. Đề xuất bỏ F-168 khỏi mẩu này. Đã xem ảnh tr.40.",na,na,na,na

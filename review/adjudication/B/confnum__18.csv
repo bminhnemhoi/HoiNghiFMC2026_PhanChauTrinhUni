@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p088-122,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-125,pass,pass,pass,pass,unsure,unsure,foreign_population: F-hiv_pmtct-182 (WHO 25–49; 50–65) dành cho phụ nữ chưa từng sàng lọc; mẩu p088-125 không có điều kiện tiền sử sàng lọc. F-181 (25–49) cùng câu hỏi.,true,false,true,false
+A-5968_2021-p088-126,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p088-130,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p088-158,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-diabetes_obesity-121 (≥25, người châu Á) dùng trong bối cảnh chọn bệnh nhân phẫu thuật chuyển hóa; tr.101 cũng ghi 'BMI ≥30' (không nhất quán với '>30').",true,false,true,false
+A-5968_2021-p088-162,pass,pass,pass,pass,fail,fail,"foreign_population: F-diabetes_obesity-269/-213 là phút/tuần cho người ĐTĐ típ 2 (≥150), mẩu là phút/ngày ở người nhiễm HIV thừa cân/béo phì → khác quần thể và đơn vị; bỏ cặp.",na,na,na,na
+A-5968_2021-p088-164,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-165,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-177,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p088-178,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p088-185,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p088-209,pass,pass,pass,pass,unsure,unsure,foreign_population: F-hiv_pmtct-253 (ACIP 2 năm; 5 năm) lẫn vắc xin Vi tiêm với Ty21a uống (không dùng cho người nhiễm HIV); chưa rõ giá trị nào áp cho cùng loại vắc xin.,true,true,true,true
+A-5968_2021-p088-234,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-254 (18–25 tuổi) là mô tả thực hành thường gặp, không phải tuổi khuyến cáo và không gắn điều kiện bộc lộ; tr.113 còn ngoại lệ 'chưa sẵn sàng' đến 19 tuổi.",false,false,true,false
+A-5968_2021-p117-049,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p117-082,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-088,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-089,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-095,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-137,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-175,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-178,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-192,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-193,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5968_2021-p117-211,pass,pass,pass,pass,unsure,unsure,"foreign_population: khung cân nặng WHO 10–<15 kg (F-451: 5 ml) và 15–<20 kg (F-452) khác khung 14–19,9 kg của tr.132; xung đột phụ thuộc cách chia khung.",true,false,true,false
+A-5968_2021-p117-214,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-460 (10–<15 kg, 0,5 viên) khác khung cân nặng 14–19,9 kg; chỉ F-461 (15–<20 kg) gần cùng khung.",true,true,true,true
+A-5968_2021-p117-225,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-226,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-493 (CDC 2 g, khi không có ceftriaxone) và F-491 (WHO 2 g kèm cefixime/gentamicin) là phác đồ phối hợp khác; chỉ F-492/F-494 cùng ceftriaxone.",na,na,na,na
+A-5968_2021-p117-241,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-624 (EACS 5 ngày) là thành phần phác đồ kinh nghiệm viêm niệu đạo, không riêng T. vaginalis (ghi chú bản ghi). Các F-621/622/623/625 (7 ngày) cùng câu hỏi.",true,false,true,false
+A-5968_2021-p117-255,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-643 (CDC 5 ngày) là gel metronidazole, mẩu là viên đặt âm đạo 2 lần/ngày. tr.134 còn ghi tránh metronidazole trong 3 tháng đầu thai kỳ.",true,false,true,false
+A-5968_2021-p117-271,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-272,pass,pass,pass,pass,fail,fail,foreign_population: F-hiv_pmtct-538/-539 (500 mg liều duy nhất) là phác đồ khác phác đồ 100 mg x 7 tối của tr.134 → xung đột giả; bỏ cặp F-538/-539. F-535/-537 cùng phác đồ.,na,na,na,na
+A-5968_2021-p117-279,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-280,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-493 (CDC 2 g, phác đồ thay khi không có ceftriaxone) và F-491 (WHO 2 g kèm cefixime/gentamicin) khác phối hợp; mẩu ghi chung azithromycin 1 g cho cả hai cột.",na,na,na,na
+A-5968_2021-p117-294,pass,pass,pass,pass,unsure,unsure,"foreign_population: bản ghi F-487..490 là lậu không biến chứng (niệu đạo, cổ tử cung, trực tràng), mẩu là hội chứng đau bụng dưới (bệnh viêm tiểu khung); chưa rõ cùng bối cảnh.",na,na,na,na
+A-5968_2021-p117-295,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-491/-493/-494 là lậu không biến chứng hoặc phác đồ thay thế, mẩu là hội chứng đau bụng dưới ở phụ nữ (tr.136); chưa rõ cùng bối cảnh.",na,na,na,na
+A-5968_2021-p117-299,pass,pass,pass,pass,pass,pass,,true,true,false,false
+A-5968_2021-p117-319,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-581/-573/-577 đều là người nhiễm HIV (CDC 1 g); tr.137 chỉ nêu 'người nhiễm HIV' cho famciclovir/dự phòng, không cho valaciclovir 500 mg tái phát.",na,na,na,na
+A-5968_2021-p117-369,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-370,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-493 (CDC 2 g, không có ceftriaxone) và F-491 (WHO 2 g kèm cefixime/gentamicin) là phối hợp khác; mẩu ghi chung azithromycin 1 g.",na,na,na,na
+A-5968_2021-p117-378,pass,pass,pass,unsure,pass,unsure,conditions: tr.139 ghi erythromycin chỉ khi 'điều trị lậu không kết hợp azithromycin' (phác đồ thay thế); mẩu không ghi điều kiện này. Quần thể hậu môn trực tràng đúng.,true,true,true,true

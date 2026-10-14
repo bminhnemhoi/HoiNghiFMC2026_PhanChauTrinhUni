@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1740_2026-p022-244,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1740_2026-p022-248,pass,pass,pass,fail,pass,fail,"conditions: lưu đồ tr.40 ""Phác đồ ưu tiên: TDF hoặc TAF hoặc ETV"" áp dụng cho người ≥12 tuổi (gồm vị thành niên), mẩu chỉ ghi ETV/TAF nên F-195/196 (TDF) có thể không xung đột.",true,true,true,true
+A-1740_2026-p022-249,pass,unsure,pass,pass,pass,unsure,"population: lưu đồ Phụ lục 5 (tr.40) dành cho người ≥12 tuổi; mẩu ghi trẻ 2 đến <12 tuổi chỉ dựa vào cụm ""ETV ≥ 2 tuổi"" trong ngoặc. Cần trọng tài.",true,true,true,true
+A-1740_2026-p022-282,pass,pass,pass,pass,unsure,unsure,"foreign: F-hepatitis-080 (ACIP) ghi month 0,2,4,6 gồm liều sơ sinh, vắc xin phối hợp, trẻ ≥2000 g; VN 2,3,4 là sau liều sơ sinh — khác cách đếm, chưa so cùng câu hỏi.",true,true,true,true
+A-1840_2025-010,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1840_2025-089,pass,pass,pass,pass,unsure,unsure,"foreign: F-resp_infection-108 (ERS Q2) là VPMPCĐ nặng giảm oxy máu chưa đặt NKQ, không riêng cúm; VN cúm mùa nặng (tr.10). Cần trọng tài.",na,na,na,na
+A-1857_2022-007,pass,pass,pass,pass,pass,pass,"TC3 sai: nyha_iii_iv là giá trị VN của hydralazine+ISDN (A-1857_2022-015, tr.15) cùng văn bản, cùng tham số ""mức NYHA"" ở bối cảnh lân cận.",true,true,false,false
+A-1857_2022-142,pass,pass,pass,unsure,unsure,unsure,"conditions: cùng câu nêu ACE-I/ARB khi không dùng được ARNI (tr.12); foreign: F-cardio_stroke-108 là formulary 2008 trước ARNI, suy tim nói chung, không riêng EF ≤40%.",true,true,true,true
+A-2131_2026-p001-078,pass,pass,pass,pass,pass,pass,TC3 sai: LABA đơn trị là giá trị VN cho nhóm B (tr.23) — cùng tham số khởi trị ở nhóm lân cận.,true,true,false,false
+A-2131_2026-p034-029,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-032,pass,pass,pass,pass,fail,fail,"foreign: F-copd-143 liệt kê corticosteroid toàn thân là thuốc chính (kèm budesonide), khác slot ""thuốc thay thế corticosteroid toàn thân""; F-154 trùng VN. Xung đột giả với 143.",true,true,true,true
+A-2131_2026-p034-079,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-082,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2131_2026-p034-095,pass,pass,pass,pass,fail,fail,"foreign: F-copd-143 là corticosteroid toàn thân thuốc chính (kèm budesonide), khác slot ""thuốc thay thế corticosteroid toàn thân""; F-154 trùng VN. Xung đột giả với 143.",true,true,true,true
+A-2131_2026-p034-102,pass,pass,pass,pass,unsure,unsure,"foreign: F-copd-094 (VA/DoD) là kháng sinh uống khởi đầu, không tách ngoại trú/nội trú; VN tr.38 là TM nội trú đợt cấp nặng. Mồi ceftaroline chưa từng dùng cho đợt cấp BPTNMT.",true,false,true,false
+A-2131_2026-p067-171,pass,pass,pass,unsure,pass,unsure,"conditions: cùng văn bản tr.35 liệt kê prednisone/prednisolone/methylprednisolone 30–40 mg/ngày, khác lưu đồ tr.98 (1 mg/kg, có budesonide, không prednisone) — tập thuốc không thống nhất.",true,true,true,true
+A-2147_2026-p032-020,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2147_2026-p032-171,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2147_2026-p032-175,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2147_2026-p032-188,pass,pass,pass,pass,fail,fail,"foreign: F-resp_infection-190 (BTS) là tác nhân đã xác định và gồm cả amoxicillin-clavulanate theo β-lactamase, không phải nghi ngờ theo kinh nghiệm; không bất đồng thật. Bỏ cặp 190.",true,true,true,true
+A-2147_2026-p032-207,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2147_2026-p032-208,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2147_2026-p032-219,pass,pass,pass,pass,fail,fail,"foreign: F-resp_infection-190 (BTS) là H. influenzae đã xác định, giá trị chứa amoxicillin-clavulanate của VN; khác bối cảnh nghi ngờ theo kinh nghiệm, không xung đột thật. Bỏ cặp 190.",true,true,true,true
+A-2147_2026-p032-223,pass,pass,pass,pass,fail,fail,"foreign: F-resp_infection-088 gộp phác đồ phối hợp (khác slot đơn trị); F-191 trùng VN (gemifloxacin không mã hóa) → xung đột do mã hóa, không phải bất đồng thật.",true,true,true,true
+A-2147_2026-p032-225,pass,pass,pass,pass,unsure,unsure,foreign: F-resp_infection-089 gộp ceftriaxone + azithromycin vào cùng bản ghi với levofloxacin/moxifloxacin; slot VN chỉ là quinolon hô hấp. Cần trọng tài.,true,true,true,true
+A-2147_2026-p032-261,pass,pass,pass,pass,fail,fail,foreign: F-resp_infection-190 gộp cả β-lactamase âm và dương (amoxicillin; amoxicillin-clavulanate) trong một bản ghi; VN tách theo β-lactamase âm tính → không cùng quần thể.,true,true,true,true
+A-2147_2026-p032-282,pass,pass,pass,pass,fail,fail,"foreign: F-resp_infection-190 gộp cả β-lactamase âm và dương; VN tr.50 chỉ β-lactamase dương tính (ceftriaxon, amoxicillin-clavulanate) → không cùng quần thể.",true,true,true,true
+A-2147_2026-p032-328,pass,pass,pass,pass,fail,fail,foreign: F-resp_infection-184 (ATS/IDSA) là phác đồ kinh nghiệm cho VPMPCĐ có nguy cơ P. aeruginosa; VN tr.52 là đơn trị theo kháng sinh đồ → khác bước điều trị.,true,true,true,true
+A-2147_2026-p032-402,pass,pass,pass,fail,pass,fail,"conditions: VN tr.53 TMP-SMX/doxycyclin áp dụng cho không mang thai, phụ nữ có thai dùng amoxicillin-clavulanate (mẩu -407); mẩu không loại trừ thai → hai đáp án cho thai phụ.",true,true,true,true
+A-2147_2026-p032-407,pass,pass,pass,pass,fail,fail,"foreign: F-malaria_whitmore-159 (WHO SEARO) là người lớn nói chung ưu tiên co-trimoxazol (chống chỉ định ở thai), khác thai kỳ; F-138 trùng VN. Xung đột giả với 159.",na,na,na,na
+A-2147_2026-p032-467,pass,pass,pass,pass,fail,fail,"foreign: F-resp_infection-107 (ERS) khuyến cáo corticoid chỉ khi có sốc ở VPMPCĐ nặng — khác quần thể ""không có chỉ định khác"" của VN tr.54; F-116/096 là VPMPCĐ chung.",true,true,true,true
+A-2147_2026-p032-508,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p001-081,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2388_2024-p001-109,pass,pass,fail,pass,unsure,fail,"intervention: span có calcitriol (tr.32) nhưng giá trị chỉ ""vitamin-d"" chung → F-ckd-546/547 (calcitriol) xung đột do độ chi tiết; F-547 là G4–G5 chưa lọc máu, VN G5.",na,na,na,na
+A-2388_2024-p033-269,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-2388_2024-p065-016,pass,pass,pass,pass,fail,fail,"foreign: F-ckd-552 (SRLF) chỉ ghi insulin vì nguồn không nói về bù dịch (note); VN insulin + NaCl — khác độ chi tiết, không bất đồng. Bỏ cặp hoặc mã hóa đủ.",na,na,na,na
+A-2388_2024-p065-106,pass,pass,pass,pass,pass,pass,"TC3 sai theo cross_batch_flags: APASL 2015 (PMC4722087) khuyến cáo 3.13.6.1 ""entecavir or telbivudine"" là đầu tay ở suy thận; đã tự kiểm trên PMC (NCBI efetch).",true,true,false,false
+A-2388_2024-p065-110,pass,pass,fail,pass,pass,fail,"intervention: câu liền sau span ghi Peg-IFN-α2a 180 µg/tuần hoặc α2b (tr.75); giá trị ""interferon-alfa"" chung nên xung đột với F-hepatitis-153/154 (peginterferon) là do độ chi tiết.",true,true,true,true
+A-2388_2024-p065-139,pass,unsure,pass,pass,unsure,unsure,"population: mục cha tr.75 là ""Điều trị VGB cho người BTM"", mẩu không ghi BTM; foreign: F-hepatitis-160 (TAF cho thai phụ suy thận/loãng xương) liên quan nếu BTM. Cần trọng tài.",na,na,na,na
+A-2388_2024-p065-186,pass,pass,pass,pass,fail,fail,"foreign: F-hepatitis-088/089/090/091/238 là VGC mạn người lớn chưa xơ gan nói chung, không phải BTM G4–G5; chỉ F-ckd-258 cùng quần thể. Bỏ 5 cặp này.",na,na,na,na

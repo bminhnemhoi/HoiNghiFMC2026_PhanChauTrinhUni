@@ -12,3 +12,30 @@ A-162_2024-p073-073,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-
 A-162_2024-p073-075,pass,pass,pass,pass,pass,pass,Mồi 300 mg/ngày vượt mức tối đa 200 mg/ngày của chính trang (TC2 sai).,true,false,true,false
 A-162_2024-p073-091,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-tb-038 — trang 97 in '80g/dL' (không thể, chắc là 80 g/L như WHO <80 g/L): xung đột giả do đơn vị. Đề xuất sửa/đánh dấu. Mồi 160 g/dL vô lý.",true,false,true,false
 A-162_2024-p073-093,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p073-097,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-250/-251 (1–2 tuần) chỉ cho bệnh gan mạn tính, nhóm hẹp trong nhóm nguy cơ rộng của Bộ Y tế. Mồi 8 tuần ngoài khoảng 4–6 tuần (TC2).",true,false,true,false
+A-162_2024-p073-102,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-253 (≥3 lần, kèm triệu chứng) và -252 là bệnh gan mạn tính, khác quần thể với tổn thương gan do thuốc lao. Đề xuất bỏ cặp; giữ F-tb-103.",true,true,true,true
+A-162_2024-p073-103,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-253 (WHO ≥3 lần) là bệnh gan mạn tính, khác quần thể với tổn thương gan do thuốc lao. Đề xuất bỏ cặp; giữ F-tb-102.",true,true,true,true
+A-162_2024-p073-105,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-252 (≥5 lần) chỉ cho bệnh gan mạn tính, không phải tổn thương gan do thuốc lao. Đề xuất bỏ cặp. Mồi 15 lần ngoài khoảng 5–10 (TC2).",true,false,true,false
+A-162_2024-p073-112,pass,pass,pass,pass,fail,fail,"equivalent_threshold: F-tb-264 (7 tháng duy trì H,R sau 2 tháng tấn công = 9 tháng tổng) khác mốc tính, là bệnh gan mạn tính. Đề xuất bỏ cặp. Mồi 11 tháng ngoài khoảng.",true,false,true,false
+A-162_2024-p109-040,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-162_2024-p109-044,pass,pass,pass,pass,pass,pass,Mồi 3 tháng không là thời gian dùng isoniazid đơn trị (6–9 tháng) (TC2 sai).,true,false,true,false
+A-162_2024-p109-045,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-139 (10–20 mg/kg, trẻ em) thuộc nhóm <10 tuổi (mẩu khác, 10 mg/kg), không phải ≥10 tuổi. Đề xuất bỏ cặp.",na,na,na,na
+A-162_2024-p109-058,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-063,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-064,pass,pass,pass,pass,pass,pass,"Mồi 3,5 viên có phần nửa, khác độ chi tiết giá trị nguồn (số nguyên) (TC1 sai).",false,true,true,false
+A-162_2024-p109-065,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-287 (4,5 viên) là dải 20–24,9 kg, chỉ trùm một phần dải 16–<24 kg của Bộ Y tế. Mồi 5,5 viên có phần nửa (TC1 sai).",false,true,true,false
+A-162_2024-p109-066,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-288 (4,5 viên) là dải 25–29,9 kg, chỉ trùm một phần dải 24–<31 kg. Mồi 7,5 viên có phần nửa (TC1 sai).",false,true,true,false
+A-162_2024-p109-067,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-162_2024-p109-068,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-291 (7,5 viên) là dải 40–44,9 kg, chỉ một phần của nhóm >34 kg. Mồi 6,5 viên có phần nửa (TC1 sai).",false,true,true,false
+A-162_2024-p109-070,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-296 (4 viên) là dải 20–24,9 kg, chỉ một phần dải 16–<24 kg. Mồi 2 viên trùng liều dải 10–<16 kg liền kề (TC3 sai).",true,true,false,false
+A-162_2024-p109-073,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-300 (6 viên) là dải 40–44,9 kg, chỉ một phần nhóm >34 kg. Mồi 4 viên trùng liều dải 24–<31 kg liền kề (TC3 sai).",true,true,false,false
+A-162_2024-p109-079,pass,pass,pass,pass,pass,pass,Mồi 4 viên isoniazid 300 mg vượt liều tối đa 900 mg/tuần của trang 116 (TC2 sai).,true,false,true,false
+A-162_2024-p109-080,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-tb-305 (2,5 viên) là dải 40–44,9 kg, chỉ một phần dải 36–<46 kg. Mồi 3,5 viên có phần nửa, vượt 900 mg/tuần (TC1, TC2 sai).",false,false,true,false
+A-162_2024-p109-084,pass,pass,pass,pass,pass,pass,Mồi 7 viên rifapentine vượt liều tối đa 900 mg/tuần (6 viên) (TC2 sai).,true,false,true,false
+A-162_2024-p109-089,pass,pass,pass,pass,pass,pass,"Mồi 3,5 viên có phần nửa và vượt 900 mg/tuần (TC1, TC2 sai).",false,false,true,false
+A-162_2024-p109-097,pass,pass,pass,pass,pass,pass,Mồi 48 giờ ngoài khoảng 72–96 giờ từng dùng cho khoảng cách tối thiểu (TC2 sai).,true,false,true,false
+A-162_2024-p109-122,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-134 (10–20 mg/kg, trẻ em) thuộc nhóm <10 tuổi, không phải ≥10 tuổi. Đề xuất bỏ cặp; giữ F-tb-132.",na,na,na,na
+A-162_2024-p109-123,pass,pass,pass,pass,fail,fail,"foreign_population: F-tb-135 (15–20 mg/kg, trẻ em) thuộc nhóm <10 tuổi, không phải ≥10 tuổi. Đề xuất bỏ cặp; giữ F-tb-133.",na,na,na,na
+A-162_2024-p109-177,pass,pass,pass,pass,pass,pass,Mồi 3 năm ngoài khoảng 1–2 năm từng dùng cho thời gian theo dõi người tiếp xúc (TC2 sai).,true,false,true,false
+A-162_2024-p109-199,pass,fail,pass,pass,fail,fail,"population: mục 2.3.1c chỉ áp cho nhóm có bệnh gan/uống rượu/HIV/thai kỳ, mẩu để rộng. foreign_population: F-tb-252 (≥5 lần) là bệnh gan mạn tính, lao hoạt động. Mồi 1 lần vô lý (TC2).",true,false,true,false
+A-162_2024-p109-201,pass,fail,pass,pass,fail,fail,"population: mục 2.3.1c chỉ áp cho nhóm nguy cơ gan (bệnh gan/rượu/HIV/thai kỳ), mẩu thiếu. foreign_population: F-tb-250/-251 là điều trị lao hoạt động, không phải lao tiềm ẩn.",true,true,true,true
