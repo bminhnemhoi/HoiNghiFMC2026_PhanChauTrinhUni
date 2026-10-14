@@ -331,3 +331,22 @@ D13–D30 chờ quyết; khuyến nghị chấp nhận mặc định; Claude ch�
 **Cập nhật 8/10 tối:** HG1.9, HG2.6c (A), HG2.9 ĐÃ ĐÓNG. OSF: https://osf.io/jcwkd (DOI 10.17605/OSF.IO/JCWKD), bản bất
 biến `prereg/submitted/` (T2.11 xong). Từ nay mọi thay đổi so với bản đăng ký → `prereg/addenda/` + DECISIONS. Không còn
 việc chờ người dùng; phiên sau bắt đầu từ bước 1 của §12.
+
+## 13. Phiên 14/10/2026 (từ 19:42) — đang chạy
+
+- Bỏ tạm dừng theo yêu cầu người dùng ("bắt đầu triển khai tiếp"). T5.0 XONG (kiểm nạp 4 mô hình GGUF cục bộ, D47).
+- Xét cặp XONG hết: r7 (11 lô còn lại), r8 (17 lô, ứng viên dựng lại 19:50), bản cũ D45 (3 lô). Hàng đợi
+  `review_queue.py`: 0 lô chờ (14 lô "dở" r5/r6 và 2 lô superseded "dở" là cặp/mẩu đã gỡ hoặc quyết định D45 vô hiệu — KHỚP).
+- Attach 14/10 20:05: **1.042 xung đột (954 đủ điều kiện), 687 nhóm — DR2 ĐẠT**; concordant 2.784; indistinguishable 21.
+- Mồi: dấu "không có mồi" (`decoy_proposals none`, 21 mẩu decoy__01/02); 9 lô mới decoy__03–11 (231 mẩu thuốc/cat/lịch)
+  giao 9 agent Opus 20:10 (prompt `decoy_proposal.md`; báo cáo `review/decoys/<lô>.md` có mục "## Mẩu không có mồi").
+- Độ nhạy ghép (thí điểm): theo đăng ký gắn 62/91 (68,1%); bổ sung bỏ mẩu tìm lại nhầm 73,5% (D47).
+- Ollama tự nâng 0.34.4 → 0.35.1: nghiên cứu chính chạy mọi mô hình trên MỘT phiên bản, tắt tự cập nhật (D47).
+- KHÔNG chạy `batches superseded --status not_found` (mẫu 150 đã rút; mã nay từ chối).
+
+**Làm tiếp khi agent mồi xong:** kiểm từng đề xuất (`decoy_proposals check` đã chạy trong agent; `status`) → đánh dấu
+"không có mồi" theo mục báo cáo (`decoy_proposals none <lô> <atom_id…> --reason "review/decoys/<lô>.md: …"`) →
+`$PY -m vnsoc.match.review attach` → `$PY -m vnsoc.match.summary` → kiểm `indistinguishable` không tăng vì mồi →
+`scripts/vs done T3.3` → T3.4 (`$PY -m vnsoc.review_ui conflicts --atoms data/interim/atoms_matched.jsonl`, `qc`) →
+kiểm kép AI (`scripts/workflows/adjudication.py batches`, prompt `conflict_adjudication.md`, A và B độc lập) →
+T2.7 đóng băng kho từ 15/10.
