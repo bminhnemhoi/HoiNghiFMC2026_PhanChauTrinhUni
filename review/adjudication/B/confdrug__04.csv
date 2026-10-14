@@ -1,0 +1,21 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3312_2024-p031-037,pass,pass,pass,pass,pass,pass,F-181 (ACC/AHA rung nhĩ) rộng hơn nhưng bao gồm; F-179 full tạo xung đột andexanet. Mồi TXA không trùng nguồn nào.,true,true,true,true
+A-3312_2024-p031-078,pass,pass,pass,pass,pass,pass,"F-183 (WHO 2008) bao gồm chảy máu nặng do warfarin nói chung, rộng hơn; chấp nhận.",na,na,na,na
+A-3312_2024-p091-085,pass,pass,pass,pass,unsure,unsure,"F-185 chỉ nhồi máu não thức giấc (tập con của >4,5 giờ) và là nguồn của tenecteplase; F-184 cùng giá trị. Xung đột có thể do quần thể hẹp hơn.",na,na,na,na
+A-3312_2024-p091-112,pass,pass,pass,pass,pass,pass,"F-002 (UK, <4,5 giờ nói chung) rộng hơn, bao gồm tắc mạch lớn; F-067 full. Chấp nhận.",na,na,na,na
+A-3312_2024-p121-033,pass,pass,pass,pass,pass,pass,"F-173 là phác đồ tuyến cơ sở, F-172 mọi nhồi máu não xơ vữa; rộng hơn không theo ngưỡng LDL nhưng cùng câu hỏi chọn statin. Mồi pitavastatin không trùng.",true,true,true,true
+A-3312_2024-p121-040,pass,pass,pass,pass,pass,pass,F-186 (clopidogrel) rộng hơn (mọi nhồi máu não/TIA không rung nhĩ) cùng câu hỏi chọn kháng tiểu cầu; F-191 khớp.,na,na,na,na
+A-3312_2024-p121-050,pass,pass,pass,pass,pass,pass,"F-189/F-188 áp cho TIA/đột quỵ nhẹ trong 24 giờ, rộng hơn (không cần hẹp nội sọ); clopidogrel+aspirin tạo xung đột; chấp nhận.",na,na,na,na
+A-3377_2023-036,pass,pass,pass,pass,pass,pass,"Mẩu P.f+P.v/ovale; bản ghi nước ngoài là P.f chưa biến chứng (partial), bối cảnh CDC/UK là sốt rét nhập cảnh; ACT khác nhau (AL vs Pyramax). vn không ghi primaquin/tafenoquin (thuốc phối hợp).",na,na,na,na
+A-3377_2023-040,pass,pass,pass,pass,pass,pass,"F-060 CDC: chloroquin/HCQ, bối cảnh nhập cảnh; chấp nhận. Mồi quinin là thuốc thay thế Bộ Y tế (tr.9 mục b) và đầu tay thai 3 tháng đầu (tr.10): trùng bước liền kề.",true,true,false,false
+A-3377_2023-045,pass,pass,pass,pass,pass,pass,"F-249/F-250 (CDC/UK) partial, bối cảnh nhập cảnh; chấp nhận. Mồi quinin trùng thuốc thay thế Bộ Y tế tr.9 mục b (bước liền kề) và tr.10.",true,true,false,false
+A-3377_2023-068,pass,pass,pass,pass,fail,fail,"F-malaria_whitmore-258 (WHO 2010 Box 1) là thai 3 tháng giữa/cuối, khác quần thể 3 tháng đầu; đề xuất bỏ cặp 258 (còn xung đột thật qua F-009 AL). Không có mồi.",na,na,na,na
+A-3377_2023-071,pass,pass,pass,pass,pass,pass,F-251 (WHO 2015 §5.1.1) cùng bối cảnh 3 tháng đầu khi không có quinin+clindamycin.,na,na,na,na
+A-3377_2023-072,pass,pass,pass,pass,pass,pass,"F-252 full; F-253/254/255 partial (mọi tam cá nguyệt, bối cảnh nhập cảnh) nhưng bao gồm 3 tháng đầu. Chấp nhận.",na,na,na,na
+A-3377_2023-076,pass,pass,pass,pass,pass,pass,"F-256/257/258 cho thai 3 tháng giữa/cuối hoặc mọi tam cá nguyệt, quinin+clindamycin là thuốc thay thế; cùng câu hỏi. Mồi quinin+azithromycin không có trong tr.10 hay bản ghi nước ngoài.",true,true,true,true
+A-3377_2023-079,pass,pass,pass,pass,fail,fail,"F-252 (WHO 2015) ghi cho thai 3 tháng đầu (quinin) khác quần thể thai >3 tháng; đề xuất bỏ 252, còn F-254/255 (HCQ). Mồi AS+SP chỉ thấy trong F-001 (P.f, không có thai) nên TC3 true.",true,true,true,true
+A-3377_2023-110,pass,pass,fail,pass,pass,fail,Span: quinin sulfat + clindamycin/doxycyclin hoặc Pyramax; vn ghi 'doxycycline' thiếu quinin (phác đồ quinin+doxycyclin). Sửa mã hóa thành quinine+doxycycline (cf. cross_batch_flags). F-264 có quinin+doxy.,true,true,true,true
+A-3377_2023-114,pass,pass,pass,pass,fail,fail,"F-262 (WHO) là thuốc uống tiếp theo khi không có ACT, bước khác với thuốc tiêm đặc hiệu ban đầu của mẩu; đề xuất bỏ cặp 262. F-044/045/046 cùng câu hỏi.",na,na,na,na
+A-3377_2023-117,pass,pass,pass,pass,unsure,unsure,F-263/264/261 là người lớn nói chung (không riêng thai); atovaquon-proguanil và quinin+doxycyclin không dùng cho thai (xem F-266) nên khó coi cùng quần thể.,true,true,true,true
+A-3377_2023-119,pass,pass,pass,pass,pass,pass,"F-262/266 thai kỳ, thuốc uống tiếp theo khi không có ACT; cùng câu hỏi. Mồi quinin+azithromycin không trùng.",true,true,true,true
+A-3377_2023-134,pass,pass,pass,pass,fail,fail,"F-259 (WHO: artemether ưu tiên khi không có artesunat) áp cho sốt rét ác tính chung, không phải thai <3 tháng; tr.12 Bộ Y tế cấm artemether ở 3 tháng đầu. Đề xuất bỏ cặp 259; F-044/045/046 giữ.",na,na,na,na

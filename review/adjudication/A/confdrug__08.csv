@@ -1,0 +1,6 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-TT51_2017-021,pass,pass,pass,pass,fail,fail,"F-acute_infect_tox-278: kháng histamin bổ trợ trong sốc phản vệ (WHO IMAI), không phải phản vệ nhẹ độ I. Đề xuất bỏ cặp 278.",na,na,na,na
+A-TT51_2017-049,pass,pass,pass,pass,pass,pass,F-acute_infect_tox-276 partial (dịch tinh thể cho mọi sốc) nhưng cùng người lớn và cùng loại giá trị.,na,na,na,na
+A-TT51_2017-050,pass,pass,pass,pass,fail,fail,"F-acute_infect_tox-276: WHO IMAI dành cho thanh thiếu niên và người lớn, mẩu là trẻ em. Đề xuất bỏ cặp.",na,na,na,na
+A-TT51_2017-075,pass,pass,unsure,pass,pass,unsure,"Văn bản nêu diphenhydramin chỉ là ví dụ nhóm H1 (""như""); chlorphenamin, promethazin (278) cùng nhóm, xung đột có thể giả. Đề xuất mã mức nhóm.",na,na,na,na
+A-TT51_2017-076,pass,pass,unsure,pass,fail,fail,"F-acute_infect_tox-278 là sổ tay thanh thiếu niên và người lớn, mẩu là trẻ em; diphenhydramin chỉ là ví dụ nhóm H1. Đề xuất bỏ cặp 278.",na,na,na,na

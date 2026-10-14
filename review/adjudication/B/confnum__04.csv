@@ -1,0 +1,11 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-162_2024-p109-203,pass,pass,pass,pass,fail,fail,"F-tb-252 là ngừng điều trị ở bệnh gan mạn (Module 4, bước khác với chưa bắt đầu LTBI); ≥5 ≡ >5 nên không tạo xung đột; gỡ F-tb-252. F-tb-091 (>3) đúng câu hỏi.",true,true,true,true
+A-162_2024-p109-226,pass,pass,pass,pass,fail,fail,"Xung đột chỉ do F-tb-252 (≥5, bệnh gan mạn, có/không triệu chứng; dừng điều trị lao hoạt động) khác quần thể/bước; F-tb-089/147 (≥3,>3) cùng giá trị. Gỡ F-tb-252.",true,false,true,false
+A-162_2024-p109-238,pass,pass,pass,pass,pass,pass,p.125 ghi 28 liều hoặc ≥23 liều trong 1 tháng/không quá 40 ngày; F-tb-086 là mốc tối đa hoàn thành 1HP (6 tuần).,true,true,true,true
+A-162_2024-p109-265,pass,pass,pass,unsure,unsure,unsure,"p.128: liều 0,05mg=1/10ml, sẩn 4-5mm; mẩu không ghi liều/thể tích. F-tb-176 gộp 3mm (0,05 mL) và 7mm (0,1 mL): hai thể tích, khó biết tương đương liều VN.",true,true,true,true
+A-162_2024-p109-299,pass,pass,pass,pass,fail,fail,"F-tb-413/414 là tiêu chuẩn chẩn đoán (≥2 mẫu đờm), không phải yếu tố quyết định điều trị kèm Xpert(-); trang VN cũng có nhánh ≥2 cấy. Gỡ cặp F-tb-413/414.",na,na,na,na
+A-162_2024-p109-310,pass,pass,pass,pass,pass,pass,p.136 mức nặng: rifampicin 600mg hàng ngày. F-tb-171 (450mg theo cân) và F-tb-154 (600mg) cùng câu hỏi liều hằng ngày MAC nặng.,true,true,true,true
+A-162_2024-p145-033,pass,pass,pass,pass,pass,pass,p.150 Marais: ho kéo dài trên 02 tuần (2 điểm). F-tb-142 (≥3 tuần) khác thật (rubric 4b); F-tb-244 ≥2 tuần ≡ >2.,true,false,true,false
+A-162_2024-p181-089,pass,pass,pass,pass,pass,pass,"Bảng 9 p.184 (ảnh): 40–<50kg, Z tấn công 1500–1600mg. F-tb-122 (1000mg, 40–<55kg) bao trùm dải VN, cùng câu hỏi.",true,false,true,false
+A-162_2024-p181-090,pass,pass,pass,pass,unsure,unsure,"Bảng 9 p.184: 50–<65kg 1500–1600mg. F-tb-123 chia 40–<55 (1000) và 55–75 (1500): dải VN vắt qua 2 dải Mỹ, xung đột chỉ ở 50–<55kg.",true,false,true,false
+A-162_2024-p181-091,pass,pass,pass,pass,unsure,unsure,"Bảng 9 p.184: ≥65kg 2000mg. F-tb-124 (55–75kg 1500; >75kg 2000): dải ≥65 vắt qua 2 dải Mỹ, xung đột chỉ ở 65–75kg.",true,false,true,false

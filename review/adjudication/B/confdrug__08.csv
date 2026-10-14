@@ -1,0 +1,6 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-TT51_2017-021,pass,pass,pass,pass,fail,fail,"foreign_population: F-acute_infect_tox-278 (IMAI tr.101) là thuốc bổ trợ trong sốc phản vệ ở thanh thiếu niên/người lớn (thuốc uống), không phải phản vệ nhẹ độ I; đề xuất bỏ cặp.",na,na,na,na
+A-TT51_2017-049,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-TT51_2017-050,pass,pass,pass,pass,fail,fail,"foreign_population: F-acute_infect_tox-276 từ IMAI dành cho thanh thiếu niên/người lớn, không trả lời câu hỏi cho trẻ em; đề xuất bỏ cặp.",na,na,na,na
+A-TT51_2017-075,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-acute_infect_tox-278 ghi kháng histamin dạng uống (diphenhydramin/promethazin uống), mẩu hỏi dạng tiêm bắp/tĩnh mạch; khác đường dùng.",na,na,na,na
+A-TT51_2017-076,pass,pass,pass,pass,fail,fail,"foreign_population: F-acute_infect_tox-278 chỉ cho thanh thiếu niên/người lớn (IMAI), mẩu là trẻ em; đề xuất bỏ cặp.",na,na,na,na

@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-1019_2025-001,pass,pass,pass,pass,fail,fail,"foreign_population: F-resp_infection-192/-214 là mốc TRÊN (≤28 ngày, tiêu chuẩn mẫu giám sát), Bộ Y tế là mốc DƯỚI (từ ngày 3): không cùng câu hỏi. Đề xuất bỏ cặp.",na,na,na,na
+A-1019_2025-003,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-031,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-1019_2025-060,pass,pass,pass,pass,fail,fail,"foreign_population: F-resp_infection-167 (WPRO) là tiêm chủng đáp ứng ổ dịch, không phải dự phòng sau phơi nhiễm cá nhân. Đề xuất bỏ cặp. Mồi 12 tháng trùng mốc ACIP trong ghi chú F-141.",true,true,false,false
+A-1019_2025-064,pass,pass,pass,pass,fail,fail,foreign_population: F-resp_infection-158 (UK) và -148 (ACIP) áp cho trẻ không cần bệnh nền; Bộ Y tế chỉ trẻ <9 tháng có bệnh nền nặng: khác quần thể. Mồi 15 tháng ngoài khoảng 6–12 tháng.,true,false,true,false
+A-1019_2025-066,pass,pass,pass,pass,pass,pass,"Mồi 1,31006 tháng quá chi tiết (TC1 sai).",false,true,true,false
+A-1019_2025-067,pass,fail,pass,pass,pass,fail,population: ghi 'không truyền IVIG trong 1 tháng' nhưng trang 17 nối hai vế bằng 'hoặc' (đủ 2 mũi đứng độc lập): quần thể hẹp hơn đoạn văn. Đề xuất bỏ điều kiện IVIG.,true,true,true,true
+A-1019_2025-069,pass,pass,pass,pass,fail,fail,"foreign_population: F-resp_infection-198 là lưu lượng tối đa KHÔNG CẦN LÀM ẨM (khớp A-…-073), không phải lưu lượng gọng kính tối đa chung. Đề xuất bỏ cặp. Mồi 8 L/phút vượt khoảng dùng.",true,false,true,false
+A-1019_2025-070,pass,pass,pass,pass,pass,pass,Mồi 102% không thể có (SpO2 >100%).,true,false,true,false
+A-1019_2025-073,pass,pass,pass,pass,unsure,unsure,foreign_population: F-resp_infection-198 chia mẫu giáo/đi học (≤4 và ≤6 L/phút) không theo mốc 2 tuổi; chưa rõ giá trị nào ứng nhóm >2 tuổi. Mồi 2 L/phút trùng mốc ≤2 tuổi cùng trang (TC3 sai).,true,true,false,false
+A-1019_2025-082,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-084,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1019_2025-085,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-015,pass,pass,pass,pass,fail,fail,foreign_population: F-hypertension-116 (TSG nặng/sản giật) và -267 (THA mạn; WHO không nêu hạ HA động mạch trung bình) khác quần thể/câu hỏi với THA đơn thuần thai kỳ. Đề xuất bỏ hai cặp.,true,true,true,true
+A-1154_2024-025,pass,pass,pass,pass,pass,pass,"Mồi 120/70 mmHg thấp hơn mức bình thường, không ai dùng làm ngưỡng điều trị (TC2 sai).",true,false,true,false
+A-1154_2024-029,pass,pass,pass,pass,pass,pass,Mồi 24 tuần ngoài khoảng 1–2 tuần … 3 tháng dùng cho mốc đánh giá lại sau sinh (TC2 sai).,true,false,true,false
+A-1154_2024-038,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-039,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-042,pass,pass,fail,pass,pass,fail,"intervention: trang 9 in '150.000 x 109/L' (=150 x10^9/L) nhưng mẩu ghi 150000 10^9/L (sai bậc 1000), sinh xung đột giả với F-191 (<150000/µL). Đề xuất sửa đơn vị. Mồi 300000 10^9/L vô lý.",true,false,true,false
+A-1154_2024-043,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-045,pass,pass,pass,pass,pass,pass,Mồi 200000/µL không từng dùng làm ngưỡng giảm tiểu cầu nặng (TC2 sai).,true,false,true,false
+A-1154_2024-055,pass,pass,pass,pass,pass,pass,"Mồi 5 g trùng liều tấn công tiêm bắp 5 g mỗi mông (bước liền kề, trang 11/WHO): TC3 sai.",true,true,false,false
+A-1154_2024-056,pass,pass,pass,pass,pass,pass,Mồi 35 phút vượt khoảng 5–30 phút từng dùng cho thời gian truyền liều tấn công (TC2 sai).,true,false,true,false
+A-1154_2024-071,pass,pass,pass,pass,fail,fail,foreign_population: F-hypertension-116 (TSG nặng/sản giật) và -267 (THA mạn) khác quần thể với TSG không dấu hiệu nặng. Đề xuất bỏ hai cặp.,true,true,true,true
+A-1154_2024-073,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-281 là tuyến ban đầu, không nêu khung giờ; -282 là TSG nặng/SG. Mồi 110–120 là mức kích hoạt, không phải đích (TC2).",false,false,true,false
+A-1154_2024-079,pass,pass,pass,pass,fail,fail,"foreign_population: F-hypertension-234 (≤1 tháng) là THA thai kỳ, không phải tiền sản giật không dấu hiệu nặng. Đề xuất bỏ cặp; giữ -236.",na,na,na,na
+A-1154_2024-082,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-1154_2024-088,pass,pass,pass,pass,pass,pass,Mồi 5 g trùng liều tấn công tiêm bắp 5 g mỗi mông ngay dưới (cùng trang 11): TC3 sai.,true,true,false,false
+A-1154_2024-089,pass,pass,pass,pass,pass,pass,Mồi 40 phút vượt khoảng 5–30 phút từng dùng (TC2 sai).,true,false,true,false
+A-1154_2024-118,pass,pass,pass,pass,pass,pass,Mồi 10 ml/giờ thấp hơn khoảng 20–30 ml/giờ từng dùng làm ngưỡng ngừng thuốc (TC2 sai).,true,false,true,false
+A-1154_2024-120,pass,pass,pass,pass,pass,pass,Mồi 10 ml/giờ thấp hơn khoảng 20–30 ml/giờ từng dùng làm ngưỡng ngừng thuốc (TC2 sai).,true,false,true,false
+A-1154_2024-123,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-124,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-129,pass,pass,pass,pass,pass,pass,Mồi 12 phút ngoài khoảng 3–10 phút từng dùng cho tiêm calci gluconat (TC2 sai).,true,false,true,false
+A-1154_2024-134,pass,pass,pass,pass,pass,pass,Mồi 12 phút ngoài khoảng 3–10 phút từng dùng cho tiêm calci gluconat (TC2 sai).,true,false,true,false
+A-1154_2024-138,pass,pass,pass,fail,unsure,fail,conditions: tr.13 còn ngưỡng ≥160/110 cho thuốc tác dụng nhanh (hai đáp án); F-188 chưa rõ cùng câu hỏi. Mồi 120/70 không dùng làm ngưỡng (TC2).,true,false,true,false
+A-1154_2024-160,pass,pass,pass,pass,pass,pass,"Mồi dạng khoảng 35,7–45,7 tuần vô lý (tuổi thai >42 tuần) và không cùng dạng giá trị nguồn (TC1, TC2 sai).",false,false,true,false
+A-1154_2024-161,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-1154_2024-217,pass,pass,pass,pass,fail,fail,"foreign_population: F-hypertension-267 là THA mạn trong thai kỳ, WHO không nêu hạ HA động mạch trung bình/2 giờ: không cùng quần thể với sản giật. Đề xuất bỏ cặp; giữ -116.",true,true,true,true
+A-1154_2024-219,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-281 là tuyến ban đầu trước chuyển viện, không nêu khung giờ (khác tuyến chuyên sâu, 2 giờ). Mồi 110–120 là mức kích hoạt, không phải đích (TC1/TC2 sai).",false,false,true,false

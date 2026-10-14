@@ -1,0 +1,31 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-2855_2024-258,pass,pass,pass,pass,unsure,unsure,"foreign_population: WHO F-pilot-hbv-05-1 là ngưỡng >7 kPa cho ≥F2, không xác định khoảng F2; 7,1≈>7 nên chưa chắc xung đột. Mồi: TC1 sai (nguồn là khoảng, mồi một số)",false,true,true,false
+A-2892_2022-003,pass,pass,pass,pass,pass,pass,"Mồi 18–22.9 trùng hàng 'Bình thường' 18,5–22,9 cùng bảng (TC3) và không phải khoảng thừa cân (TC2)",true,false,false,false
+A-2892_2022-004,pass,pass,pass,pass,pass,pass,"Mồi 20–24.9 là khoảng bình thường/thừa cân của cùng bảng: TC2, TC3 sai",true,false,false,false
+A-2892_2022-005,pass,pass,pass,pass,pass,pass,"Mồi 20–25 khác độ chi tiết (nguồn ≥30 mở), không phải khoảng béo phì, trùm lên hàng bình thường/thừa cân",false,false,false,false
+A-2892_2022-006,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2892_2022-012,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-diabetes_obesity-129/-133 (>=27) và -163 (>=25 kèm WHtR, biến chứng) gắn bệnh đồng mắc, mẩu là BMI chung ≥25. Mồi 23 thấp hơn mọi ngưỡng dùng thuốc (TC2)",true,false,true,false
+A-2892_2022-051,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-2892_2022-055,pass,pass,pass,pass,pass,pass,"Mồi 44 vượt mọi ngưỡng BMI phẫu thuật đã biết (27,5–40): TC2 sai",true,false,true,false
+A-2892_2022-056,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-292_2024-036,pass,pass,pass,pass,pass,pass,Mồi 190/phút vượt mọi ngưỡng mạch đã ghi (130–180): TC2 sai,true,false,true,false
+A-292_2024-067,pass,pass,pass,pass,pass,pass,"Mồi 17 ngày: nguồn là khoảng 7–10 (TC1 sai), vượt thời gian nghỉ học đã dùng (TC2 sai)",false,false,true,false
+A-292_2024-129,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-117 (>150/phút) là tiêu chí chuyển ICU, không phải chỉ định đặt NKQ/thở máy. Đề xuất bỏ cặp F-dengue_hfmd-117. Mồi 210 vượt 180 (TC2)",true,false,true,false
+A-292_2024-256,pass,pass,pass,pass,fail,fail,"foreign_population: F-dengue_hfmd-116 (WPRO) là thời gian theo dõi tái khám ngoại trú độ 1 (7 ngày), không phải điều kiện xuất viện nội trú độ 1/2a. Đề xuất bỏ cặp F-dengue_hfmd-116",true,true,true,true
+A-292_2024-259,pass,pass,pass,pass,pass,pass,"Mồi 17 ngày: nguồn là khoảng 7–10 (TC1 sai), vượt thời gian cách ly đã dùng (TC2 sai)",false,false,true,false
+A-3192_2010-001,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-008,pass,pass,pass,pass,pass,pass,"Mồi 134 là một số, nguồn là khoảng (TC1 sai); nằm giữa khoảng Tiền THA 130–139 liền kề",false,true,true,false
+A-3192_2010-009,pass,pass,pass,pass,pass,pass,"Mồi 86 là một số, nguồn là khoảng (TC1 sai); thuộc khoảng Tiền THA 85–89 liền kề",false,true,true,false
+A-3192_2010-010,pass,pass,pass,pass,unsure,unsure,foreign_population: F-hypertension-174 (AHA 'elevated' 120–129) là hạng mục khác 'tiền THA' (AHA 130–139 là THA độ 1); chưa rõ cùng câu hỏi. Mồi 140–160 gần trùng THA độ 1 140–159 (TC3),true,true,false,false
+A-3192_2010-011,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hypertension-175 (AHA elevated, tâm trương <80) khác hạng mục 'tiền THA'; chỉ F-hypertension-176 (JNC7 80–89) cùng câu hỏi. Mồi 94 là số, nguồn là khoảng (TC1 sai)",false,true,true,false
+A-3192_2010-012,pass,pass,fail,pass,pass,fail,"intervention: Bảng 2 tr.2 in 140–150 (lỗi in), Bảng 3 tr.2 và PL3 tr.11 ghi 140-159; 150 tạo xung đột giả. Đề xuất 140–159/internal_conflict. Mồi 160–180 ≈ độ 2 (TC3)",true,true,false,false
+A-3192_2010-013,pass,pass,pass,pass,pass,pass,Mồi 100–200 vượt mọi khoảng tâm trương (TC2 sai) và trùm lên độ 2 (100–109) (TC3 sai),true,false,false,false
+A-3192_2010-019,pass,pass,pass,pass,pass,pass,Mồi 160–180 ≈ độ 2 liền kề (160–179): TC3 sai,true,true,false,false
+A-3192_2010-020,pass,pass,pass,pass,pass,pass,"Mồi 120 là số, nguồn là khoảng (TC1 sai)",false,true,true,false
+A-3192_2010-022,pass,pass,pass,pass,pass,pass,Mồi 120/70 thấp hơn mọi đích đã dùng (TC2 sai),true,false,true,false
+A-3192_2010-025,pass,pass,pass,pass,pass,pass,Mồi 7 g/ngày cao hơn mọi mức muối khuyến cáo 5–6 g (TC2 sai),true,false,true,false
+A-3192_2010-027,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-3192_2010-033,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-035,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-3192_2010-047,pass,pass,pass,pass,pass,pass,Mồi 20 tuổi thấp hơn khoảng ngưỡng tuổi đã dùng (30–40): TC2 sai,true,false,true,false
+A-3192_2010-058,pass,pass,pass,pass,pass,pass,"Mồi 3,5 giờ vượt mọi khoảng đã dùng (30 phút–2 giờ): TC2 sai",true,false,true,false

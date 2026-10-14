@@ -1,0 +1,21 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-3610_2015-p001-234,pass,pass,pass,pass,pass,pass,"Trang 31: liều đầu 150 mg/kg truyền trong 30 phút (quy trình 20 giờ chung); WHO 15 phút, MHRA 60 phút cùng câu hỏi.",true,true,true,true
+A-3610_2015-p001-286,pass,pass,pass,pass,unsure,unsure,"Tr.33: <120 µmol/l (<20 mg/l) hoặc AST/ALT<50 là ""tiên lượng tốt""; F-214 (>132) là ngưỡng bắt đầu NAC, khác câu hỏi; nội dung 120 vs 20 mg/l (=132) mâu thuẫn.",true,true,true,true
+A-3610_2015-p001-289,pass,pass,pass,pass,pass,pass,"Tr.33: >66 µmol/l hoặc AST/ALT>50 nguy cơ cao, dùng NAC ngay; F-214 partial nhưng cùng quyết định bắt đầu NAC. Lưu ý 66 chồng lấn với <120 ở mẩu -286.",na,na,na,na
+A-3610_2015-p034-030,pass,pass,pass,pass,unsure,unsure,"Tr.41 hàng nhẹ (chỉ M) 0,5 g/10 phút khớp; F-149 WHO 1-2 g là liều chung, không phân tầng nặng nên chưa chắc cùng quần thể (partial).",na,na,na,na
+A-3610_2015-p034-031,pass,pass,pass,pass,unsure,unsure,"Tr.41 hàng nhẹ 0,25 g/h khớp; F-150 WHO 500 mg/h không phân mức độ nặng (partial), chưa chắc cùng quần thể.",na,na,na,na
+A-3610_2015-p034-033,pass,pass,pass,pass,unsure,unsure,"Tr.41: atropin 2-5 mg/h và/hoặc pChE 10-20% -> 0,25 g/h khớp; F-150 là liều duy trì chung không phân tầng đáp ứng atropin (partial).",na,na,na,na
+A-3610_2015-p034-034,pass,pass,pass,pass,unsure,unsure,"Tr.41: atropin 0,5-2 mg/h/pChE 20-50% -> 0,125 g/h khớp; F-150 500 mg/h liều duy trì chung không theo tầng atropin (partial).",na,na,na,na
+A-3610_2015-p034-057,pass,pass,pass,pass,pass,pass,"Tr.45 mục 4.2: than hoạt 20 g nếu tỉnh, cấp cứu tuyến cơ sở, nereistoxin; F-158 WHO 50-100 g người lớn đơn liều, cùng câu hỏi.",na,na,na,na
+A-3610_2015-p034-085,pass,pass,pass,pass,pass,pass,Tr.50 mục 4.1: rửa dạ dày trong vòng 2 giờ đầu (paraquat); F-161 WHO <=1 giờ cùng câu hỏi.,true,true,true,true
+A-3610_2015-p034-121,pass,pass,pass,pass,pass,pass,"Tr.57 mục 4.1: than hoạt 20 g nếu tỉnh, cấp cứu ban đầu (phosphua); bệnh viện dùng 50-100 g (bước khác); F-158 50-100 g cùng câu hỏi.",na,na,na,na
+A-3610_2015-p034-136,pass,pass,pass,pass,pass,pass,Tr.62 mục 4.1 tuyến cơ sở: than hoạt 20 g nếu tỉnh (fluoroacetat); F-158 WHO 50-100 g người lớn cùng câu hỏi.,na,na,na,na
+A-3610_2015-p067-005,pass,pass,pass,pass,pass,pass,"Tr.68 mục 4.2: than hoạt 20 g nếu tỉnh, cấp cứu tuyến cơ sở (carbamat); F-158 cùng câu hỏi.",na,na,na,na
+A-3610_2015-p067-040,pass,pass,pass,pass,pass,pass,"Tr.74 tuyến cơ sở, ngộ độc đường uống: than hoạt 20 g cùng sorbitol 40 g; F-158 cùng câu hỏi.",na,na,na,na
+A-3610_2015-p067-060,pass,pass,pass,pass,pass,pass,"Tr.79: rửa dạ dày nếu đến sớm trước 2 giờ, uống nhiều/nguy cơ cao (đã có trong quần thể); F-161 <=1 giờ cùng câu hỏi.",true,true,true,true
+A-3610_2015-p067-113,pass,pass,pass,pass,pass,pass,"Tr.91 hổ mang: nhắc lại trong 3 giờ nếu nặng lên/không cải thiện; F-187 1 giờ, F-188 1-2 giờ cùng câu hỏi. Mồi ""4-5 h"" là khoảng (khác dạng giá trị đơn), ngoài 1-3 h.",false,false,true,false
+A-3610_2015-p100-137,pass,pass,pass,pass,fail,fail,"Tr.131: trẻ >50 kg tối đa 0,5 mg/lần. F-027 (WHO 0,3 mg, trẻ >6 tuổi, liều mỗi lần) và F-pilot-anaphylaxis_ocr-06-3 (0,3 mg, trẻ >30 kg) khác quần thể/khe: xung đột giả; F-039,-235 trùng 0,5. Mồi 0,7 mg vượt mọi mức đã biết.",true,false,true,false
+A-3610_2015-p100-139,pass,pass,pass,pass,pass,pass,Tr.131: tiêm bắp 3 lần mà HA vẫn thấp thì truyền TM; F-208 (2 lần) cùng câu hỏi. Mồi 4 lần vượt khoảng 2-3 đã biết (TC2 sai).,true,false,true,false
+A-3610_2015-p100-142,pass,pass,pass,pass,unsure,unsure,"Tr.132: NaCl 0,9% nhanh 20 ml/kg, không nêu tuổi; xung đột thật chỉ từ F-010 (EU 2021, trẻ em có tụt HA, 10 ml/kg), quần thể trẻ em nằm trong phạm vi nhưng hẹp hơn. Mồi 30 ml/kg chưa thấy trong nguồn nào.",true,false,true,false
+A-3610_2015-p133-008,pass,pass,pass,pass,pass,pass,Tr.138 mục 4.2: than hoạt 20 g nếu tỉnh (mật cá trắm); F-158 cùng câu hỏi.,na,na,na,na
+A-3610_2015-p133-042,pass,fail,pass,pass,unsure,fail,"Tr.143: than hoạt đa liều 0,5 g/kg ""người lớn và trẻ em"", quần thể ghi chỉ ""trẻ em"" (hẹp hơn, sửa thành mọi tuổi). F-160 chỉ trẻ <=1 tuổi 1 g/kg (partial).",na,na,na,na

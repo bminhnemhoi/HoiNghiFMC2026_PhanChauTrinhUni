@@ -1,0 +1,17 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5904_2019-p001-238,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-182/F-265 (<55 mg/dL) dành cho ĐTĐ đã có bệnh tim mạch xơ vữa; tr.28 chỉ ghi 'nguy cơ tim mạch cao' → chưa rõ cùng nhóm. F-181/F-264 (1,8) trùng giá trị.",true,true,true,true
+A-5904_2019-p001-250,pass,fail,pass,pass,pass,fail,population: tr.28 (ảnh) in '<65 tuổi' cho cả hai vế (lỗi in); vế 120–<130 cũng '<65'. Mẩu gán '<65' cho 130–<140 là mâu thuẫn nội tại; đề xuất gỡ hoặc sửa thành ≥65.,false,false,true,false
+A-5904_2019-p001-254,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-164 (<7%, đa số người lớn ĐTĐ) khác nhóm VN (người dùng gliclazide đã đạt 7,0% an toàn); F-165 (<6,5%, ít nguy cơ hạ glucose) cùng nhóm.",true,false,true,false
+A-5904_2019-p001-255,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-022 (WHO nới lỏng <8%) cùng nhóm; F-diabetes_obesity-032 (ADA complex/intermediate) có thể khác nhóm 'sức khỏe kém, sống thêm ngắn' của tr.28.",true,false,true,false
+A-5904_2019-p001-287,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p001-297,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-307,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-313,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p001-315,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p035-001,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5904_2019-p035-002,pass,fail,pass,pass,pass,fail,"population: tr.36 chỉ cho số <5 g/ngày chung ('mọi người'); nhóm tim mạch/ĐTĐ chỉ 'nghiêm ngặt hơn', không có số riêng. Gỡ mẩu hoặc gộp với p035-001.",true,true,true,true
+A-5904_2019-p035-059,pass,pass,pass,pass,pass,pass,,false,true,false,false
+A-5904_2019-p035-070,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5904_2019-p035-072,pass,pass,pass,pass,pass,pass,,true,false,true,false
+A-5904_2019-p035-144,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5904_2019-p035-168,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-279 (GINA, 2–3 ngày) hỏi thời điểm liên hệ thầy thuốc khi tăng thuốc không đáp ứng; VN 24 giờ là tiêu chí vào vùng đỏ cấp cứu (vùng vàng đã 'gọi thầy thuốc').",na,na,na,na

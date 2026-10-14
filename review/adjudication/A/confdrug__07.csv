@@ -1,0 +1,41 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p117-245,pass,pass,pass,pass,pass,pass,"Ornidazol chỉ có ở bản ghi trùng roi (F-hiv_pmtct-499), khác bệnh; không trùng giá trị VKÂĐ nào.",true,true,true,true
+A-5968_2021-p117-248,pass,pass,pass,pass,pass,pass,Ornidazol không có ở F-hiv_pmtct-520..523 (VKÂĐ).,true,true,true,true
+A-5968_2021-p117-252,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-262,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-270,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-289,pass,pass,pass,pass,pass,pass,Clarithromycin không phải thuốc trong bản ghi 512-515 cho M. genitalium; cùng độ chi tiết.,true,true,true,true
+A-5968_2021-p117-292,pass,pass,pass,pass,pass,pass,Ceftriaxon + clarithromycin khác ceftriaxon + azithromycin của 467; không trùng.,true,true,true,true
+A-5968_2021-p117-293,pass,pass,pass,pass,pass,pass,Cefixim + clarithromycin khác cefixim + azithromycin (473).,true,true,true,true
+A-5968_2021-p117-306,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-309,pass,pass,pass,pass,pass,pass,"F-hiv_pmtct-549 (bảng 8, hậu môn trực tràng) cùng giá trị valaciclovir, không tạo xung đột.",na,na,na,na
+A-5968_2021-p117-314,pass,pass,pass,pass,pass,pass,"Cột Bộ Y tế có điều kiện ""khi lợi ích cao hơn nguy cơ"", WHO 553 cũng vậy; đối xứng.",na,na,na,na
+A-5968_2021-p117-315,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-318,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-324,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-327,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-332,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-336,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-345,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-589 (EACS) chỉ dành cho người nhiễm HIV, quần thể hẹp hơn người lớn nói chung (tr.138). Đề xuất bỏ cặp 589. Mồi cefixim khác slot lậu.",true,true,true,true
+A-5968_2021-p117-350,pass,pass,pass,pass,pass,pass,Cefixim không có trong 590-593 (giang mai thai kỳ).,true,true,true,true
+A-5968_2021-p117-358,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-597 (EACS) chỉ người nhiễm HIV, quần thể hẹp hơn (tr.138). Đề xuất bỏ cặp 597; 596 giữ.",true,true,true,true
+A-5968_2021-p117-363,pass,pass,pass,unsure,pass,unsure,"Ô thai kỳ tr.138 chỉ ghi erythromycin, không ghi benzathin (khác giang mai sớm); có thể hai đáp án (benzathin ở cột ưu tiên). WHO 598/599 nêu benzathin. Cần xem xét.",true,true,true,true
+A-5968_2021-p117-367,pass,pass,pass,pass,pass,pass,Ceftriaxon + clarithromycin không trùng 465/467/468/469/470.,true,true,true,true
+A-5968_2021-p117-368,pass,pass,pass,pass,pass,pass,Cefixim + clarithromycin không trùng 471-476.,true,true,true,true
+A-5968_2021-p117-376,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-381,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-589 (EACS) chỉ người nhiễm HIV; quần thể hẹp (tr.139). Đề xuất bỏ cặp 589.,true,true,true,true
+A-5968_2021-p117-386,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-389,pass,pass,pass,pass,pass,pass,Ô thay thế ghi valaciclovir 3 ngày; WHO 549 là 10 ngày (khác biệt thật).,na,na,na,na
+A-6101_2019-009,pass,pass,pass,fail,fail,fail,"Tr.4: bệnh nhân ICU nên chọn carbapenem, mẩu bỏ ngoại lệ này. F-malaria_whitmore-103 (ICU) và -127 (ICU/thần kinh) thuộc quần thể ICU. Sửa: thêm ""không ICU"" hoặc bỏ 103, 127.",true,true,true,true
+A-678_2025-037,pass,pass,pass,pass,pass,pass,Trimester_1 không trùng 099/100/101/314/318 (tam cá nguyệt 2 hoặc 3).,true,true,true,true
+A-678_2025-058,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-590 gộp cả lựa chọn thay thế (procain, ceftriaxon, erythromycin) thành một slot; 591, 593 chỉ benzathin = Bộ Y tế. Xung đột giả. Đề xuất bỏ 590 hoặc tách mã.",true,true,true,true
+A-678_2025-061,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-592 gộp bước 2 (procain) và bước 3 (ceftriaxon/erythromycin); 590 gộp cả 3 bước. Đề xuất mã theo bước hoặc bỏ cặp 590, 592.",true,true,true,true
+A-678_2025-065,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-592/590 gộp thêm procain (bước 2) vào giá trị bước 3; xung đột giả (ceftriaxon, erythromycin trùng Bộ Y tế). Đề xuất mã theo bước.",true,true,true,true
+A-678_2025-073,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-598 gộp benzathin, procain, erythromycin; 599 và 601 chỉ benzathin = Bộ Y tế. Xung đột giả. Đề xuất bỏ 598 hoặc tách mã.",true,true,true,true
+A-678_2025-078,pass,pass,pass,pass,fail,fail,"F-hiv_pmtct-600/598 gộp erythromycin (bước 3) và benzathin (bước 1) vào bước procain. Đề xuất mã theo bước hoặc bỏ cặp 598, 600.",true,true,true,true
+A-678_2025-081,pass,pass,pass,pass,fail,fail,F-hiv_pmtct-600/598 gộp procain (bước 2) và benzathin; erythromycin trùng Bộ Y tế. Xung đột giả. Đề xuất mã theo bước.,true,true,true,true
+A-678_2025-112,pass,pass,pass,pass,unsure,unsure,"F-hiv_pmtct-058 (BHIVA, AZT đơn trị) không nêu rõ bú mẹ; mẩu là trẻ bú mẹ, không có ghi chú quần thể. 054 khớp. Cần xem lại 058.",na,na,na,na
+A-678_2025-114,pass,pass,pass,pass,pass,pass,"Bản ghi 059/052 phối hợp 3 thuốc, khác thật; quần thể nguy cơ cao khớp.",na,na,na,na
+A-678_2025-116,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-678_2025-122,pass,pass,pass,pass,pass,pass,Etravirin là thuốc thứ ba hợp lý; không trùng 002/004/289.,true,true,true,true
+A-678_2025-136,pass,pass,pass,unsure,unsure,unsure,"VN ""2,3,4"" không tính liều sơ sinh (điều kiện nêu sau liều sơ sinh), CDC 080 ""0,2,4,6"" có liều 0 và vắc xin phối hợp. Cần chuẩn hóa mã. Mồi 1,2,3 gần Green Book 2026 tr.22 (4,8,12,16 tuần), không trùn",true,true,true,true

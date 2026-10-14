@@ -1,0 +1,21 @@
+atom_id,disease,population,intervention,conditions,foreign_population,verdict,reason,decoy_tc1,decoy_tc2,decoy_tc3,decoy_plausible
+A-5968_2021-p117-245,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-248,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-252,pass,pass,pass,pass,pass,pass,"Ghi chú tr.134: tránh metronidazol 3 tháng đầu, giá trị vẫn nằm trong cột thai.",na,na,na,na
+A-5968_2021-p117-262,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-270,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-289,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-292,pass,pass,pass,pass,pass,pass,F-hiv_pmtct-542 (CDC PID) partial nhưng cùng câu hỏi thành phần phủ lậu.,true,true,true,true
+A-5968_2021-p117-293,pass,pass,pass,pass,pass,pass,,true,true,true,true
+A-5968_2021-p117-306,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-309,pass,pass,pass,pass,unsure,unsure,"foreign_population: F-hiv_pmtct-549 là bảng tiết dịch hậu môn trực tràng (câu hỏi gốc 389), không phải loét sinh dục; F-551/550 xếp mọi thuốc là khuyến cáo ngang nhau, không tách bậc thay thế.",na,na,na,na
+A-5968_2021-p117-314,pass,pass,pass,pass,pass,pass,Cột thai/cho con bú/<16t: 'khi lợi ích cao hơn nguy cơ' có trong F-553; không đổi đáp án.,na,na,na,na
+A-5968_2021-p117-315,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-318,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-324,pass,pass,pass,pass,pass,pass,,na,na,na,na
+A-5968_2021-p117-327,pass,unsure,pass,pass,pass,unsure,"population: tiêu chí 'tái phát 4-6 đợt/năm hoặc hơn' (tr.137, ảnh) không có trong quần thể của mẩu; nếu câu hỏi bỏ tiêu chí này thì quần thể rộng hơn đoạn văn.",na,na,na,na
+A-5968_2021-p117-332,pass,unsure,pass,pass,pass,unsure,"population: tiêu chí 'tái phát 4-6 đợt/năm hoặc hơn' (tr.137, ảnh) không có trong quần thể của mẩu; nếu câu hỏi bỏ tiêu chí này thì quần thể rộng hơn đoạn văn.",na,na,na,na
+A-5968_2021-p117-336,pass,unsure,pass,pass,pass,unsure,"population: tiêu chí 'tái phát 4-6 đợt/năm hoặc hơn' (tr.137, ảnh) không có trong quần thể của mẩu; nếu câu hỏi bỏ tiêu chí này thì quần thể rộng hơn đoạn văn.",na,na,na,na
+A-5968_2021-p117-345,pass,pass,pass,pass,pass,pass,Mồi cefixim: không phải thuốc khuyến cáo cho giang mai trong nguồn nào của kho (TC2 false); cefixim chỉ dùng cho lậu ở tr.135.,true,false,true,false
+A-5968_2021-p117-350,pass,pass,pass,pass,pass,pass,"Mồi cefixim không phải thuốc khuyến cáo cho giang mai thai kỳ (F-590/592 chỉ benzathin, procain, ceftriaxon, erythromycin): TC2 false.",true,false,true,false
+A-5968_2021-p117-358,pass,pass,pass,pass,pass,pass,Mồi cefixim không phải thuốc khuyến cáo cho giang mai muộn (F-596/597): TC2 false.,true,false,true,false
