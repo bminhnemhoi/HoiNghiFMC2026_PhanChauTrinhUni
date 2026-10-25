@@ -60,10 +60,19 @@ def main(argv=None) -> int:
     ap.add_argument("--models", nargs="+", required=True)
     ap.add_argument("--out", required=True, help="thư mục ghi requests.jsonl + index.jsonl")
     ap.add_argument("--plan", required=True)
+    ap.add_argument("--short-conds", nargs="*", default=list(PILOT_SHORT), help="điều kiện cho câu ngắn (mặc định thí điểm)")
+    ap.add_argument("--mcq-conds", nargs="*", default=list(PILOT_MCQ), help="điều kiện cho trắc nghiệm ([] = không chạy)")
+    ap.add_argument("--atom-ids", help="JSON {nhóm: [atom_id]} hoặc danh sách: chỉ các mẩu này (R1.2a)")
     a = ap.parse_args(argv)
     atoms = {x["atom_id"]: x for x in _jsonl(a.atoms)}
     passages = {x["passage_id"]: x["text"] for x in _jsonl(a.passages)}
-    reqs, index, plan = build(_jsonl(a.questions), atoms, passages, a.models)
+    qs = _jsonl(a.questions)
+    if a.atom_ids:
+        sel = json.loads(Path(a.atom_ids).read_text(encoding="utf-8"))
+        sel = sel.get("strata", sel)
+        keep = {i for v in (sel.values() if isinstance(sel, dict) else [sel]) for i in v}
+        qs = [q for q in qs if q["atom_id"] in keep]
+    reqs, index, plan = build(qs, atoms, passages, a.models, tuple(a.short_conds), tuple(a.mcq_conds))
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     for name, rows in (("requests.jsonl", reqs), ("index.jsonl", index)):
