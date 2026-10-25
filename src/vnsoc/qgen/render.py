@@ -14,11 +14,22 @@ from functools import lru_cache
 import yaml
 
 UNIT_VI = {"ml/kg/h": "ml/kg/giờ", "mg/kg/day": "mg/kg/ngày", "day": "ngày", "month": "tháng", "year": "tuổi",
-           "ug": "µg", "h": "giờ", "min": "phút", "week": "tuần"}
+           "ug": "µg", "h": "giờ", "min": "phút", "week": "tuần",
+           # T4.1 (25/10): units of the main run set that rendered as canonical keys in Vietnamese options
+           "tablet": "viên", "tablet/day": "viên/ngày", "times": "lần", "times/day": "lần/ngày",
+           "times/week": "lần/tuần", "days/week": "ngày/tuần", "mg/day": "mg/ngày", "g/day": "g/ngày", "s": "giây",
+           "ampoule": "ống", "sachet": "gói", "puff": "nhát xịt", "ml/h": "ml/giờ", "g/h": "g/giờ", "mg/h": "mg/giờ",
+           "mg/kg/h": "mg/kg/giờ", "ug/kg/min": "µg/kg/phút", "ug/kg": "µg/kg", "ug/L": "µg/L", "umol/L": "µmol/L",
+           "kcal/kg/day": "kcal/kg/ngày", "kcal/day": "kcal/ngày", "min/day": "phút/ngày", "/min": "lần/phút",
+           "l": "L", "percentile": "bách phân vị"}
 UNIT_EN = {"ml/kg/h": "mL/kg/h", "mg/kg/day": "mg/kg/day", "day": "days", "month": "months", "year": "years",
-           "ug": "µg", "h": "hours", "min": "minutes", "week": "weeks"}
+           "ug": "µg", "h": "hours", "min": "minutes", "week": "weeks",
+           "tablet": "tablets", "tablet/day": "tablets/day", "s": "seconds", "ampoule": "ampoules",
+           "sachet": "sachets", "puff": "puffs", "ug/kg/min": "µg/kg/min", "ug/kg": "µg/kg", "ug/L": "µg/L",
+           "umol/L": "µmol/L", "l": "L", "/min": "/min", "percentile": "percentile"}
 SINGULAR_EN = {"days": "day", "months": "month", "years": "year", "weeks": "week", "hours": "hour",
-               "minutes": "minute"}
+               "minutes": "minute", "tablets": "tablet", "seconds": "second", "ampoules": "ampoule",
+               "sachets": "sachet", "puffs": "puff"}
 NO_UNIT = {"index"}                                        # dimensionless scores (APRI...)
 CMP = {">=": "≥ ", ">": "> ", "<=": "≤ ", "<": "< ", "=": ""}
 
@@ -115,6 +126,19 @@ def drug_name(inn: str, synonyms: dict, combos: dict, lang: str, display: dict |
     return d.get(lang) or inn
 
 
+def clean_conversion(item: dict, converted: tuple[float, float], atom: dict) -> bool:
+    """A value is shown in the stem's unit only if the conversion adds no decimals beyond those of the item as written
+    and of the MoH values (T4.1, 25/10): 10 days stays '10 ngày' in a weeks stem instead of '1,429 tuần', 90 µmol/L stays
+    '90 µmol/L' beside 1,1 mg/dL; 48 h -> '2 ngày' and 80 g/L -> '8 g/dL' are converted."""
+    from vnsoc.match.decoys import _decimals
+
+    if atom.get("unit") == "year" and all(_whole(x * 12) for x in converted):
+        return True                                       # whole months: '3 tuổi 4 tháng' (_amount)
+    raw = [x for x in (item.get("lo"), item.get("hi")) if x is not None]
+    raw += [x for v in atom.get("vn") or [] for x in (v.get("lo"), v.get("hi")) if x is not None]
+    return _decimals(*[round(x, 6) for x in converted]) <= _decimals(*raw)
+
+
 def render_value(item: dict, atom: dict, lang: str, synonyms: dict | None = None, combos: dict | None = None,
                  display: dict | None = None) -> str:
     kind = atom["value_kind"]
@@ -125,8 +149,8 @@ def render_value(item: dict, atom: dict, lang: str, synonyms: dict | None = None
             from vnsoc.match.decoys import calendar_converted, in_atom_unit
 
             n = in_atom_unit(item, atom)                 # e.g. 0.01 mg/kg x 10 kg -> 100 ug, same unit as the stem
-            if n is not None and not calendar_converted(item, atom):   # D39: "48 tuần" stays "48 tuần" in a months stem
-                lo, hi, unit = n.lo, n.hi, atom["unit"]
+            if n is not None and not calendar_converted(item, atom) and clean_conversion(item, (n.lo, n.hi), atom):
+                lo, hi, unit = n.lo, n.hi, atom["unit"]   # D39: "48 tuần" stays "48 tuần" in a months stem
         body = _amount(lo, hi, unit, lang, atom.get("slot_type"))
         return f"{CMP.get(item.get('cmp') or '=', '')}{body}".strip()
     if kind == "bp":

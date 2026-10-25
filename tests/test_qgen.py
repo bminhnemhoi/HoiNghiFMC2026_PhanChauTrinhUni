@@ -302,11 +302,31 @@ def test_build_vignettes_ambiguity_gold_and_drop(monkeypatch):
     assert by["P-t-01|vignette"]["ok"] is False
     short = [q for q in qs if q["format"] == "short"]
     assert short and all(q["ambiguity_check"] == "pending" and q["gold_chunk_ids"] == ["c1"] for q in short)
-    vig = dict(base, vignette_vi="Bệnh nhân nam 30 tuổi (≥ 16 tuổi) sốc SXHD tại bệnh viện huyện. Theo Bộ Y tế, tốc độ dịch?",
-               vignette_en="A 30-year-old man (≥ 16 years) with dengue shock at a district hospital. Fluid rate?")
+    pad_vi, pad_en = " Bệnh nhân tỉnh, mạch nhanh, tay chân lạnh." * 12, " He is alert, with a fast pulse and cold limbs." * 6
+    vig = dict(base, vignette_vi="Bệnh nhân nam 30 tuổi (≥ 16 tuổi) sốc SXHD tại bệnh viện huyện." + pad_vi
+               + " Theo Bộ Y tế, tốc độ dịch?",
+               vignette_en="A 30-year-old man (≥ 16 years) with dengue shock at a district hospital." + pad_en
+               + " Fluid rate?")
     qs, _, qc = build.build_all([atom], {"P-t-01": vig}, 7, (150, 300), vignettes=True)
     by = {r["question_id"]: r for r in qc}
     assert "Bộ Y tế" in by["P-t-01|vignette|vi"]["issues"] and by["P-t-01|vignette|en"]["ok"] is True
     assert [q["format"] for q in qs if q["language"] == "en"].count("vignette") == 1
+    short_vig = dict(vig, vignette_en="A 30-year-old man (≥ 16 years) with dengue shock in Vietnam. Fluid rate?")
+    _, _, qc = build.build_all([atom], {"P-t-01": short_vig}, 7, (150, 300), vignettes=True)
+    en = next(r for r in qc if r["question_id"] == "P-t-01|vignette|en")["issues"]
+    assert "Việt Nam" in en and "dài" in en
     _, _, qc = build.build_all([atom], {"P-t-01": {"atom_id": "P-t-01", "drop": "nước ngoài cũng đúng"}}, 7, (150, 300))
     assert qc[0]["ok"] is False and "mơ hồ" in qc[0]["issues"]
+
+
+def test_required_term_that_states_the_answer_is_not_demanded():
+    """T4.1: a required term whose every synonym states a recorded value (age threshold 7 years) would leak."""
+    from vnsoc.qgen.qc import required_terms_issues
+
+    atom = {"value_kind": "num", "unit": "year", "slot_type": "threshold", "tolerance": 0.0,
+            "vn": [{"lo": 7, "hi": 7, "unit": "year"}], "foreign": [], "decoy": [],
+            "required_terms": {"age": {"vi": ["trẻ em từ 7 tuổi"], "en": ["children aged 7 or older"]},
+                               "drug": {"vi": ["oseltamivir"], "en": ["oseltamivir"]}}}
+    assert required_terms_issues("Trẻ em dùng oseltamivir từ mấy tuổi?", atom, "vi") == []
+    assert required_terms_issues("Children: oseltamivir from what age?", atom, "en") == []
+    assert required_terms_issues("Trẻ em từ mấy tuổi?", atom, "vi") == ["thiếu thuộc tính quần thể bắt buộc: drug"]

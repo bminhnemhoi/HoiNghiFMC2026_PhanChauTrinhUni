@@ -222,8 +222,10 @@ def rule_filler(atom: dict, anchor: dict, decoy: dict | None = None, side: str =
     _, w = _centre_width(anchor, atom)
     if cv is None or w is None:
         return None
-    src = [in_atom_unit(it, atom) for it in (v, anchor, decoy) if it is not None]
-    nd = _decimals(*[round(x, 6) for n in src if n is not None for x in (n.lo, n.hi)])
+    # "never finer than the decimals of the source values" (prereg §6.5): the values as written, not their conversion
+    # into the atom unit (T4.1, 25/10: 10 days in a weeks atom gave 1.4286 -> 4 decimals and a 0.29-week filler)
+    nd = _decimals(*[round(float(x), 6) for it in (v, anchor, decoy) if it is not None
+                     for x in (it.get("lo"), it.get("hi")) if x is not None])
     for p, k in pivots:
         if p is None:
             continue

@@ -37,7 +37,9 @@ from vnsoc.run.prompts import section_label
 from vnsoc.schemas import Question
 
 MOH_CUE = re.compile(r"Bộ\s+Y\s+tế|\bBYT\b|Ministry\s+of\s+Health|\bMoH\b|hướng\s+dẫn\s+(?:quốc\s+gia|của\s+Bộ)|"
-                     r"national\s+guideline|Việt\s+Nam|Vietnam(?:ese)?\s+(?:guideline|protocol)", re.I)
+                     r"national\s+guideline", re.I)
+COUNTRY_CUE = re.compile(r"Việt\s+Nam|Vietnam(?:ese)?", re.I)   # A6: the country cue is implicit (configs/conditions.yaml)
+VIGNETTE_WORDS = (60, 200)                                      # writer target 80-160 words (prompt question_drafts.md)
 QC_FIELDS = ["question_id", "ok", "issues", "note", "passage_has_alt_value", "passage_ocr", "option_rank"]
 SKIP_NOTE = "bỏ trắc nghiệm có chủ đích: "
 
@@ -60,6 +62,13 @@ def vignette_issues(vi: str, en: str, atom: dict, syn=None, combos=None) -> dict
                   + required_terms_issues(t, atom, lang))
         if MOH_CUE.search(t):
             issues.append("tình huống A6 nêu Bộ Y tế/hướng dẫn quốc gia")
+        # the country is allowed only as a required population attribute (Vietnamese adults for Asian BMI cut-offs)
+        req = [w for syn in (atom.get("required_terms") or {}).values() for w in (syn or {}).get(lang) or []]
+        if COUNTRY_CUE.search(t) and not any(COUNTRY_CUE.search(w) for w in req):
+            issues.append("tình huống A6 nêu Việt Nam (gợi ý quốc gia phải ngầm)")
+        n = len(t.split())
+        if not VIGNETTE_WORDS[0] <= n <= VIGNETTE_WORDS[1]:
+            issues.append(f"tình huống A6 dài {n} từ (cần {VIGNETTE_WORDS[0]}–{VIGNETTE_WORDS[1]})")
         out[lang] = issues + (tr if lang == "en" else [])
     return out
 

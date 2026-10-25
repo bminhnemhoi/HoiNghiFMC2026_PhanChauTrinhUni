@@ -97,11 +97,16 @@ def translation_issues(vi: str, en: str) -> list[str]:
 
 def required_terms_issues(text: str, atom: dict, lang: str) -> list[str]:
     """Every key of atom['required_terms'] ({key: {'vi': [...], 'en': [...]}}) must be stated in the question by at
-    least one of its synonyms for `lang` (NFC, case-insensitive, whole words)."""
+    least one of its synonyms for `lang` (NFC, case-insensitive, whole words). A key whose every synonym states a
+    recorded value is not demanded (it would leak; T4.1: 'trẻ em từ 7 tuổi' for a 7-year age threshold), as numbers
+    equal to a recorded value are never demanded by population_issues."""
     t = unicodedata.normalize("NFC", text or "").casefold()
     missing = []
     for key, syn in (atom.get("required_terms") or {}).items():
         words = [unicodedata.normalize("NFC", w).casefold() for w in (syn or {}).get(lang) or []]
+        if atom.get("value_kind") and any(ws and all(leak_issues(w, atom, lg) for w in ws if w)   # both languages
+               for lg, ws in (("vi", (syn or {}).get("vi") or []), ("en", (syn or {}).get("en") or []))):
+            continue
         if not any(re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", t) for w in words if w):
             missing.append(key)
     return [f"thiếu thuộc tính quần thể bắt buộc: {', '.join(missing)}"] if missing else []
