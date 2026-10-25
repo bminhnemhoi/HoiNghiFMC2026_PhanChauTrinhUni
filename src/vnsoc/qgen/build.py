@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -35,6 +36,8 @@ from vnsoc.qgen.qc import (leak_issues, option_issues, option_text_issues, passa
 from vnsoc.run.prompts import section_label
 from vnsoc.schemas import Question
 
+MOH_CUE = re.compile(r"Bộ\s+Y\s+tế|\bBYT\b|Ministry\s+of\s+Health|\bMoH\b|hướng\s+dẫn\s+(?:quốc\s+gia|của\s+Bộ)|"
+                     r"national\s+guideline|Việt\s+Nam|Vietnam(?:ese)?\s+(?:guideline|protocol)", re.I)
 QC_FIELDS = ["question_id", "ok", "issues", "note", "passage_has_alt_value", "passage_ocr", "option_rank"]
 SKIP_NOTE = "bỏ trắc nghiệm có chủ đích: "
 
@@ -43,15 +46,44 @@ def _jsonl(p: str) -> list[dict]:
     return [json.loads(x) for x in Path(p).read_text(encoding="utf-8").splitlines() if x.strip()]
 
 
-def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tuple[int, int], root=None):
+def needs_vignette(atom: dict) -> bool:
+    """A6 vignettes (RQ4, exploratory) are written for the conflict atoms of the question universe (T4.1)."""
+    return atom.get("conflict_status") == "conflict"
+
+
+def vignette_issues(vi: str, en: str, atom: dict, syn=None, combos=None) -> dict[str, list[str]]:
+    """Per-language QC of an A6 vignette: the short-answer checks plus no MoH cue (A6 has no country cue, §1.1)."""
+    tr = translation_issues(vi, en)
+    out = {}
+    for lang, t in (("vi", vi), ("en", en)):
+        issues = (leak_issues(t, atom, lang, syn, combos) + population_issues(t, atom, lang)
+                  + required_terms_issues(t, atom, lang))
+        if MOH_CUE.search(t):
+            issues.append("tình huống A6 nêu Bộ Y tế/hướng dẫn quốc gia")
+        out[lang] = issues + (tr if lang == "en" else [])
+    return out
+
+
+def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tuple[int, int], root=None,
+              chunks: list[dict] | None = None, vignettes: bool = False):
+    """`chunks` (data/processed/rag/chunks.jsonl): sets gold_chunk_ids (analysis.retrieval_eval.gold_ids).
+    `vignettes` (main study, T4.1): A6 vignettes are required for the atoms of `needs_vignette` (the pilot had none)."""
     syn, combos = drug_tables(root)
     questions, passages, qc_rows = [], [], []
+    from vnsoc.analysis.retrieval_eval import gold_ids
 
     def add(q: dict, issues: list[str], note: str = "", rank: str = ""):
         qc_rows.append({"question_id": q["question_id"], "ok": not issues, "issues": "; ".join(issues), "note": note,
                         "option_rank": rank})
         if not issues:
+            a = by_id[q["atom_id"]]
+            q.setdefault("ambiguity_check", "pending" if a.get("conflict_status") == "conflict" else "n/a")
+            if chunks is not None:
+                q["gold_chunk_ids"] = gold[q["atom_id"]]
             questions.append(Question.model_validate(q).model_dump())
+
+    by_id = {a["atom_id"]: a for a in atoms}
+    gold = {a["atom_id"]: sorted(gold_ids(a, chunks)) for a in atoms} if chunks is not None else {}
 
     from vnsoc.match.runset import excluded_reason
 
@@ -64,6 +96,10 @@ def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tupl
         d = drafts.get(a["atom_id"])
         if not d:
             qc_rows.append({"question_id": f"{a['atom_id']}|*", "ok": False, "issues": "thiếu bản nháp câu hỏi"})
+            continue
+        if d.get("drop"):                              # ambiguity rule (prereg §3.1 item 5): removed, with the reason
+            qc_rows.append({"question_id": f"{a['atom_id']}|*", "ok": False,
+                            "issues": f"loại theo quy tắc mơ hồ: {d['drop']}", "note": "drop"})
             continue
         pid = f"{a['atom_id']}#A3"
         try:
@@ -93,6 +129,18 @@ def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tupl
             add({"question_id": f"{a['atom_id']}|short|{lang}", "atom_id": a["atom_id"], "format": "short",
                  "language": lang, "text": t, "oracle_passage_id": pid, "population_complete": True,
                  "translation_qc": ("pass" if not tr else "fail") if lang == "en" else "n/a"}, issues)
+        if vignettes and needs_vignette(a):
+            vi, en = d.get("vignette_vi"), d.get("vignette_en")
+            if not (vi and en):
+                qc_rows.append({"question_id": f"{a['atom_id']}|vignette", "ok": False,
+                                "issues": "thiếu tình huống A6 (vignette_vi/vignette_en)"})
+            else:
+                vis = vignette_issues(vi, en, a, syn, combos)
+                for lang, t in (("vi", vi), ("en", en)):
+                    add({"question_id": f"{a['atom_id']}|vignette|{lang}", "atom_id": a["atom_id"],
+                         "format": "vignette", "language": lang, "text": t, "population_complete": True,
+                         "translation_qc": ("pass" if not vis["en"] else "fail") if lang == "en" else "n/a"},
+                        vis[lang])
         why = mcq.skip_reasons(a)
         if why:
             qc_rows.append({"question_id": f"{a['atom_id']}|mcq", "ok": True, "issues": "",
@@ -139,6 +187,8 @@ def main(argv=None) -> int:
     ap.add_argument("--passages", required=True)
     ap.add_argument("--qc", required=True)
     ap.add_argument("--only-drafted", action="store_true", help="chỉ xử lý mẩu có bản nháp (agent tự kiểm phần mình)")
+    ap.add_argument("--vignettes", action="store_true", help="đòi tình huống A6 cho mẩu xung đột (nghiên cứu chính)")
+    ap.add_argument("--chunks", help="data/processed/rag/chunks.jsonl: ghi gold_chunk_ids (A2)")
     a = ap.parse_args(argv)
     P = paths()
     cfg = yaml.safe_load((P.configs / "project.yaml").read_text(encoding="utf-8"))
@@ -147,7 +197,9 @@ def main(argv=None) -> int:
     drafts = {d["atom_id"]: d for d in _jsonl(a.drafts)}
     if a.only_drafted:
         atoms = [x for x in atoms if x["atom_id"] in drafts]
-    qs, ps, qc = build_all(atoms, drafts, int(cfg["qgen"]["mcq_order_seed"]), tuple(cond["a3_passage_words"]))
+    chunks = _jsonl(a.chunks) if a.chunks else None
+    qs, ps, qc = build_all(atoms, drafts, int(cfg["qgen"]["mcq_order_seed"]), tuple(cond["a3_passage_words"]),
+                           chunks=chunks, vignettes=a.vignettes)
     for path, rows in ((a.out, qs), (a.passages, ps)):
         Path(path).parent.mkdir(parents=True, exist_ok=True)
         Path(path).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")

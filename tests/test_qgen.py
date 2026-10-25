@@ -285,3 +285,28 @@ def test_build_records_option_rank_and_flags_a3_label_values(monkeypatch, capsys
     rank = by["P-t-01|mcq|vi|o0"]["option_rank"]
     assert sorted(rank.split("<")) == ["decoy", "filler", "foreign", "vn"]
     assert build.edge_summary(qc).startswith("trắc nghiệm num/bp có nước ngoài: 1 mẩu")
+
+
+def test_build_vignettes_ambiguity_gold_and_drop(monkeypatch):
+    """T4.1: conflict atoms need an A6 vignette when vignettes=True (QC: leak, MoH cue); their questions start with
+    ambiguity_check 'pending'; gold_chunk_ids come from the chunk holding the span; a 'drop' draft is removed."""
+    monkeypatch.setattr(build, "atom_passage", lambda a, root=None, *w: "Đoạn trích giả. Truyền dịch theo phác đồ.")
+    monkeypatch.setattr(build, "passage_ocr", lambda a, root=None: False)
+    atom = dict(DENGUE, guideline="9999/2099", section="C.2", page=3, span="truyền dịch Ringer lactat cho người lớn sốc")
+    base = {"atom_id": "P-t-01", "short_vi": "Người lớn ≥ 16 tuổi bị sốc SXHD: tốc độ dịch (ml/kg/giờ)?",
+            "short_en": "Adult ≥ 16 years with dengue shock: fluid rate (mL/kg/h)?"}
+    chunks = [{"chunk_id": "c1", "doc": "9999/2099", "page_first": 2, "page_last": 3, "text": atom["span"]},
+              {"chunk_id": "c2", "doc": "9999/2099", "page_first": 5, "page_last": 6, "text": atom["span"]}]
+    qs, _, qc = build.build_all([atom], {"P-t-01": base}, 7, (150, 300), chunks=chunks, vignettes=True)
+    by = {r["question_id"]: r for r in qc}
+    assert by["P-t-01|vignette"]["ok"] is False
+    short = [q for q in qs if q["format"] == "short"]
+    assert short and all(q["ambiguity_check"] == "pending" and q["gold_chunk_ids"] == ["c1"] for q in short)
+    vig = dict(base, vignette_vi="Bệnh nhân nam 30 tuổi (≥ 16 tuổi) sốc SXHD tại bệnh viện huyện. Theo Bộ Y tế, tốc độ dịch?",
+               vignette_en="A 30-year-old man (≥ 16 years) with dengue shock at a district hospital. Fluid rate?")
+    qs, _, qc = build.build_all([atom], {"P-t-01": vig}, 7, (150, 300), vignettes=True)
+    by = {r["question_id"]: r for r in qc}
+    assert "Bộ Y tế" in by["P-t-01|vignette|vi"]["issues"] and by["P-t-01|vignette|en"]["ok"] is True
+    assert [q["format"] for q in qs if q["language"] == "en"].count("vignette") == 1
+    _, _, qc = build.build_all([atom], {"P-t-01": {"atom_id": "P-t-01", "drop": "nước ngoài cũng đúng"}}, 7, (150, 300))
+    assert qc[0]["ok"] is False and "mơ hồ" in qc[0]["issues"]
