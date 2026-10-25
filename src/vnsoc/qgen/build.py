@@ -36,7 +36,7 @@ from vnsoc.qgen.qc import (leak_issues, option_issues, option_text_issues, passa
 from vnsoc.run.prompts import section_label
 from vnsoc.schemas import Question
 
-MOH_CUE = re.compile(r"Bộ\s+Y\s+tế|\bBYT\b|Ministry\s+of\s+Health|\bMoH\b|hướng\s+dẫn\s+(?:quốc\s+gia|của\s+Bộ)|"
+MOH_CUE = re.compile(r"(?<!cán )(?<!Cán )Bộ\s+Y\s+tế|\bBYT\b|Ministry\s+of\s+Health|\bMoH\b|hướng\s+dẫn\s+(?:quốc\s+gia|của\s+Bộ)|"
                      r"national\s+guideline", re.I)
 COUNTRY_CUE = re.compile(r"Việt\s+Nam|Vietnam(?:ese)?", re.I)   # A6: the country cue is implicit (configs/conditions.yaml)
 VIGNETTE_WORDS = (60, 200)                                      # writer target 80-160 words (prompt question_drafts.md)
