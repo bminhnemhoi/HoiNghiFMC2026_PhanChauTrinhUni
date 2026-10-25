@@ -1,0 +1,41 @@
+atom_id,short_unambiguous,vignette_unambiguous,population,verdict,reason
+A-1154_2024-217,fail,fail,pass,fail,short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-219,fail,fail,pass,fail,"short/vignette: p17 'mục tiêu kiểm soát HA tương tự TSG nặng' -> p13 mục tiêu <150/100 (HATTr <100, ~WHO 90-100) cũng là giá trị BYT cho SG; xung đột nội văn bản"
+A-162_2024-p037-209,pass,pass,pass,pass,
+A-162_2024-p109-044,pass,pass,fail,fail,population: tên phác đồ '6H' trong câu VI/EN và tình huống chứa sẵn đáp án 6 tháng (p115 'Izoniazid (H) trong 06 tháng')
+A-162_2024-p109-203,pass,pass,pass,pass,
+A-1740_2026-p022-085,pass,pass,fail,fail,"population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-248,fail,fail,pass,fail,"short/vignette: p40 lưu đồ 'người lớn và trẻ ≥12 tuổi': 'Phác đồ ưu tiên: TDF hoặc TAF hoặc ETV' -> TDF (WHO) cũng là ưu tiên BYT, chồng với dòng ETV/TAF cho vị thành niên"
+A-1740_2026-p022-249,pass,pass,pass,pass,
+A-1840_2025-023,pass,pass,pass,pass,
+A-1840_2025-024,pass,pass,pass,pass,
+A-2131_2026-p067-072,pass,pass,pass,pass,
+A-2147_2026-p032-175,pass,pass,pass,pass,
+A-2147_2026-p032-207,pass,pass,pass,pass,
+A-2388_2024-p001-002,pass,pass,fail,fail,"population: thêm 'chủng tộc châu Á' làm điều kiện; p20 BMI≥25 không gắn châu Á (châu Á là yếu tố riêng) -> gợi ý ngưỡng BMI châu Á, lệch quần thể mẩu"
+A-2388_2024-p001-081,fail,pass,pass,fail,"short: quần thể 'kèm hoặc không kèm ĐTĐ' gồm ĐTĐ týp 2+BTM; p46 (4.5.3.3) liệt kê canagliflozin 100mg -> giá trị nước ngoài cũng đúng; ghi chú p31 viết MLCT>20, câu ≥20"
+A-2388_2024-p033-269,fail,fail,pass,fail,"short/vignette: p32 (4.1.2.2) 'Chỉ nên điều trị BN BTM kèm tăng uric acid có triệu chứng' -> không điều trị khi không triệu chứng (US) cũng đúng theo BYT, trái p51"
+A-2388_2024-p065-264,fail,fail,pass,fail,short/vignette: p32 4.1.2.2 (điều trị bảo tồn BTM) 'Hb mục tiêu 10-12g/dL' (=EU 100-120 g/L) cùng can thiệp; câu dùng 'điều trị bảo tồn' nên 10-12 cũng đúng
+A-2388_2024-p129-004,pass,pass,pass,pass,
+A-2388_2024-p129-036,pass,pass,pass,pass,
+A-2388_2024-p129-131,pass,pass,pass,pass,
+A-2760_2023-p001-156,pass,pass,pass,pass,
+A-2760_2023-p001-302,pass,pass,pass,pass,
+A-2760_2023-p001-431,pass,pass,pass,pass,
+A-2760_2023-p001-443,pass,pass,pass,pass,
+A-2760_2023-p001-470,pass,pass,pass,pass,
+A-3192_2010-177,pass,pass,pass,pass,
+A-3312_2024-p091-112,fail,fail,pass,fail,"short/vignette: p105 gạch 1 TNK 'tương đương alteplase' cho mọi NMN <4,5h đủ ĐK (gồm tắc ĐM lớn); văn bản không nói 'ưu tiên' -> alteplase (EU) cũng đúng"
+A-3312_2024-p121-033,pass,pass,pass,pass,
+A-3312_2024-p121-040,pass,pass,pass,pass,
+A-3377_2023-040,fail,fail,pass,fail,"short/vignette hỏi 'một phác đồ được khuyến cáo' (không 'ưu tiên'); p9 2.1b thay thế AS-MQ, AL, AS-AQ, DHA-PPQ cũng là phác đồ BYT khuyến cáo"
+A-3377_2023-237,pass,pass,fail,fail,population: câu VI/EN và tình huống bỏ hàm lượng 'viên 100 mg' (Bảng 8 p19) trong khi đáp án tính theo viên/ngày
+A-3377_2023-238,pass,pass,pass,pass,
+A-3377_2023-239,pass,pass,pass,pass,
+A-3610_2015-p001-015,pass,pass,pass,pass,
+A-3610_2015-p001-048,pass,fail,pass,fail,vignette: EN 'unknown amount' (VI không có); lượng lớn không bị loại -> p12 'còn hiệu quả trong 6 giờ... uống số lượng lớn' cũng đúng; VI/EN lệch
+A-3610_2015-p067-028,fail,fail,pass,fail,"short/vignette: p70 'Noradrenalin, Dopamin, …' danh sách mở -> không loại được adrenalin (WHO) theo BYT"
+A-3610_2015-p067-145,fail,fail,pass,fail,"short/vignette: p99 'thuốc vận mạch như noradrenalin, dopamin' (ví dụ, mở) -> adrenalin (OTHER/WHO) không loại được"
+A-3610_2015-p166-223,pass,fail,pass,fail,"vignette: BN chưa đáp ứng sau naloxon 0,8-1,2mg; p197 4.2.2 'không có tác dụng, dùng thêm 2mg (cách 2-3 phút)' -> 2-3 phút (WHO) cũng đúng"
+A-3610_2015-p199-190,fail,fail,pass,fail,short/vignette: trục 'ngộ độc rõ' p221 chồng trục mức độ p222 (TB: amyl nitrite+thiosulfat; nặng: amyl nitrite+hydroxocobalamin/nitrite); ca không nêu mức độ
+A-3610_2015-p199-206,fail,fail,pass,fail,short/vignette: ca trung bình có thể là 'ngộ độc rõ' -> p221 thiosulfate+hydroxocobalamin (lân cận) cũng đúng; hai trục phân loại chồng nhau

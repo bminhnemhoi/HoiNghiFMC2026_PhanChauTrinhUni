@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-26T00:09:59+07:00",
+ "updated": "2026-10-26T00:28:52+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -3639,9 +3639,19 @@
      "t": "2026-10-14T21:26:42+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-10-26T00:13:12+07:00",
+     "event": "block",
+     "note": "Chờ T4.1b (kiểm AI mơ hồ đang chạy): câu của mẫu kiểm bộ chấm phải là bản cuối sau apply-audit; vài mẩu trong mẫu (vd A-3377_2023-237) đang bị đánh fail. Không cần người dùng làm gì; Claude unblock khi T4.1b xong."
+    },
+    {
+     "t": "2026-10-26T00:28:52+07:00",
+     "event": "unblock",
+     "note": ""
     }
    ],
-   "note": "",
+   "note": "Chờ T4.1b (kiểm AI mơ hồ đang chạy): câu của mẫu kiểm bộ chấm phải là bản cuối sau apply-audit; vài mẩu trong mẫu (vd A-3377_2023-237) đang bị đánh fail. Không cần người dùng làm gì; Claude unblock khi T4.1b xong.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -3670,11 +3680,21 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T00:09:59+07:00",
      "event": "add",
+     "note": ""
+    },
+    {
+     "t": "2026-10-26T00:13:28+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-10-26T00:28:52+07:00",
+     "event": "done",
      "note": ""
     }
    ],

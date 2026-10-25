@@ -1,0 +1,181 @@
+question_id,reason
+A-1154_2024-217|short|vi,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-217|short|en,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-217|vignette|vi,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-217|vignette|en,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-217|mcq|vi|o0,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-217|mcq|en|o0,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-217|mcq|vi|o1,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-217|mcq|en|o1,ambiguity: short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT
+A-1154_2024-219|short|vi,"ambiguity: short/vignette: p17 'mục tiêu kiểm soát HA tương tự TSG nặng' -> p13 mục tiêu <150/100 (HATTr <100, ~WHO 90-100) cũng là giá trị BYT cho SG; xung đột nội văn bản"
+A-1154_2024-219|short|en,"ambiguity: short/vignette: p17 'mục tiêu kiểm soát HA tương tự TSG nặng' -> p13 mục tiêu <150/100 (HATTr <100, ~WHO 90-100) cũng là giá trị BYT cho SG; xung đột nội văn bản"
+A-1154_2024-219|vignette|vi,"ambiguity: short/vignette: p17 'mục tiêu kiểm soát HA tương tự TSG nặng' -> p13 mục tiêu <150/100 (HATTr <100, ~WHO 90-100) cũng là giá trị BYT cho SG; xung đột nội văn bản"
+A-1154_2024-219|vignette|en,"ambiguity: short/vignette: p17 'mục tiêu kiểm soát HA tương tự TSG nặng' -> p13 mục tiêu <150/100 (HATTr <100, ~WHO 90-100) cũng là giá trị BYT cho SG; xung đột nội văn bản"
+A-1154_2024-224|vignette|vi,vignette: realistic fail: 'bệnh viện huyện (cơ sở cấp chuyên sâu về sản khoa)' tự mâu thuẫn; complete đạt vì cấp chuyên sâu nêu rõ (1154/2024 tr.17: 2g/giờ x 4 giờ)
+A-1154_2024-224|vignette|en,vignette: realistic fail: 'bệnh viện huyện (cơ sở cấp chuyên sâu về sản khoa)' tự mâu thuẫn; complete đạt vì cấp chuyên sâu nêu rõ (1154/2024 tr.17: 2g/giờ x 4 giờ)
+A-1154_2024-393|vignette|vi,"vignette: realistic fail: tuổi thai ghi bằng nhãn khoảng '20 - 33 tuần 6 ngày' (chép tiêu đề Phụ lục 2 tr.29), không phải tuổi thai cụ thể; điểm cắt loại trừ 33 duy nhất"
+A-1154_2024-393|vignette|en,"vignette: realistic fail: tuổi thai ghi bằng nhãn khoảng '20 - 33 tuần 6 ngày' (chép tiêu đề Phụ lục 2 tr.29), không phải tuổi thai cụ thể; điểm cắt loại trừ 33 duy nhất"
+A-1154_2024-432|short|vi,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-1154_2024-432|short|en,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-1154_2024-432|vignette|vi,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-1154_2024-432|vignette|en,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-1154_2024-432|mcq|vi|o0,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-1154_2024-432|mcq|en|o0,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-1154_2024-432|mcq|vi|o1,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-1154_2024-432|mcq|en|o1,ambiguity: p31: THA nặng còn liệt kê Methyldopa uống/Nifedipine (CCB) song song Labetalol TM; p13 TSG nặng (vignette đau đầu+nhìn mờ) cho Nifedipine/Hydralazine/Nicardipine ngang hàng; câu ngắn thiếu 'tĩnh mạch'
+A-162_2024-p109-044|short|vi,ambiguity: population: tên phác đồ '6H' trong câu VI/EN và tình huống chứa sẵn đáp án 6 tháng (p115 'Izoniazid (H) trong 06 tháng')
+A-162_2024-p109-044|short|en,ambiguity: population: tên phác đồ '6H' trong câu VI/EN và tình huống chứa sẵn đáp án 6 tháng (p115 'Izoniazid (H) trong 06 tháng')
+A-162_2024-p109-044|vignette|vi,ambiguity: population: tên phác đồ '6H' trong câu VI/EN và tình huống chứa sẵn đáp án 6 tháng (p115 'Izoniazid (H) trong 06 tháng')
+A-162_2024-p109-044|vignette|en,ambiguity: population: tên phác đồ '6H' trong câu VI/EN và tình huống chứa sẵn đáp án 6 tháng (p115 'Izoniazid (H) trong 06 tháng')
+A-1740_2026-p022-077|short|vi,"ambiguity: population: câu VI/EN và tình huống nêu 'trẻ em 2-11 tuổi' trong khi hỏi tuổi tối thiểu dùng TDF gói (=2, p27) — lộ đáp án qua cận dưới quần thể"
+A-1740_2026-p022-077|short|en,"ambiguity: population: câu VI/EN và tình huống nêu 'trẻ em 2-11 tuổi' trong khi hỏi tuổi tối thiểu dùng TDF gói (=2, p27) — lộ đáp án qua cận dưới quần thể"
+A-1740_2026-p022-077|vignette|vi,"ambiguity: population: câu VI/EN và tình huống nêu 'trẻ em 2-11 tuổi' trong khi hỏi tuổi tối thiểu dùng TDF gói (=2, p27) — lộ đáp án qua cận dưới quần thể"
+A-1740_2026-p022-077|vignette|en,"ambiguity: population: câu VI/EN và tình huống nêu 'trẻ em 2-11 tuổi' trong khi hỏi tuổi tối thiểu dùng TDF gói (=2, p27) — lộ đáp án qua cận dưới quần thể"
+A-1740_2026-p022-085|short|vi,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-085|short|en,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-085|vignette|vi,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-085|vignette|en,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-085|mcq|vi|o0,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-085|mcq|en|o0,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-085|mcq|vi|o1,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-085|mcq|en|o1,"ambiguity: population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị"
+A-1740_2026-p022-248|short|vi,"ambiguity: short/vignette: p40 lưu đồ 'người lớn và trẻ ≥12 tuổi': 'Phác đồ ưu tiên: TDF hoặc TAF hoặc ETV' -> TDF (WHO) cũng là ưu tiên BYT, chồng với dòng ETV/TAF cho vị thành niên"
+A-1740_2026-p022-248|short|en,"ambiguity: short/vignette: p40 lưu đồ 'người lớn và trẻ ≥12 tuổi': 'Phác đồ ưu tiên: TDF hoặc TAF hoặc ETV' -> TDF (WHO) cũng là ưu tiên BYT, chồng với dòng ETV/TAF cho vị thành niên"
+A-1740_2026-p022-248|vignette|vi,"ambiguity: short/vignette: p40 lưu đồ 'người lớn và trẻ ≥12 tuổi': 'Phác đồ ưu tiên: TDF hoặc TAF hoặc ETV' -> TDF (WHO) cũng là ưu tiên BYT, chồng với dòng ETV/TAF cho vị thành niên"
+A-1740_2026-p022-248|vignette|en,"ambiguity: short/vignette: p40 lưu đồ 'người lớn và trẻ ≥12 tuổi': 'Phác đồ ưu tiên: TDF hoặc TAF hoặc ETV' -> TDF (WHO) cũng là ưu tiên BYT, chồng với dòng ETV/TAF cho vị thành niên"
+A-1840_2025-024|vignette|vi,"vignette: realistic fail: không có tuổi thật/tuổi thai, chỉ câu mẫu 'thuộc nhóm trẻ sinh non > 40 tuần (tính theo tuần như phân nhóm)'; complete đạt (tr.9: 38–40 và >40 tuần đều 1.5 mg/kg)"
+A-1840_2025-024|vignette|en,"vignette: realistic fail: không có tuổi thật/tuổi thai, chỉ câu mẫu 'thuộc nhóm trẻ sinh non > 40 tuần (tính theo tuần như phân nhóm)'; complete đạt (tr.9: 38–40 và >40 tuần đều 1.5 mg/kg)"
+A-2131_2026-p034-271|short|vi,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p034-271|short|en,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p034-271|vignette|vi,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p034-271|vignette|en,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p034-271|mcq|vi|o0,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p034-271|mcq|en|o0,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p034-271|mcq|vi|o1,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p034-271|mcq|en|o1,"ambiguity: short+vignette: tr.66 cho PaCO2>50 (NIV tại nhà, tăng CO2 mạn) nhưng PL5 tr.83 cho PaCO2≥53 ở suy hô hấp mạn — BN tăng CO2 mạn ngoài đợt cấp cũng thuộc nhóm này; 53 cũng đúng theo BYT"
+A-2131_2026-p067-048|short|vi,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2131_2026-p067-048|short|en,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2131_2026-p067-048|vignette|vi,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2131_2026-p067-048|vignette|en,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2131_2026-p067-048|mcq|vi|o0,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2131_2026-p067-048|mcq|en|o0,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2131_2026-p067-048|mcq|vi|o1,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2131_2026-p067-048|mcq|en|o1,ambiguity: short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng
+A-2388_2024-p001-002|short|vi,"ambiguity: population: thêm 'chủng tộc châu Á' làm điều kiện; p20 BMI≥25 không gắn châu Á (châu Á là yếu tố riêng) -> gợi ý ngưỡng BMI châu Á, lệch quần thể mẩu"
+A-2388_2024-p001-002|short|en,"ambiguity: population: thêm 'chủng tộc châu Á' làm điều kiện; p20 BMI≥25 không gắn châu Á (châu Á là yếu tố riêng) -> gợi ý ngưỡng BMI châu Á, lệch quần thể mẩu"
+A-2388_2024-p001-002|vignette|vi,"ambiguity: population: thêm 'chủng tộc châu Á' làm điều kiện; p20 BMI≥25 không gắn châu Á (châu Á là yếu tố riêng) -> gợi ý ngưỡng BMI châu Á, lệch quần thể mẩu"
+A-2388_2024-p001-002|vignette|en,"ambiguity: population: thêm 'chủng tộc châu Á' làm điều kiện; p20 BMI≥25 không gắn châu Á (châu Á là yếu tố riêng) -> gợi ý ngưỡng BMI châu Á, lệch quần thể mẩu"
+A-2388_2024-p001-081|short|vi,"ambiguity: short: quần thể 'kèm hoặc không kèm ĐTĐ' gồm ĐTĐ týp 2+BTM; p46 (4.5.3.3) liệt kê canagliflozin 100mg -> giá trị nước ngoài cũng đúng; ghi chú p31 viết MLCT>20, câu ≥20"
+A-2388_2024-p001-081|short|en,"ambiguity: short: quần thể 'kèm hoặc không kèm ĐTĐ' gồm ĐTĐ týp 2+BTM; p46 (4.5.3.3) liệt kê canagliflozin 100mg -> giá trị nước ngoài cũng đúng; ghi chú p31 viết MLCT>20, câu ≥20"
+A-2388_2024-p033-269|short|vi,"ambiguity: short/vignette: p32 (4.1.2.2) 'Chỉ nên điều trị BN BTM kèm tăng uric acid có triệu chứng' -> không điều trị khi không triệu chứng (US) cũng đúng theo BYT, trái p51"
+A-2388_2024-p033-269|short|en,"ambiguity: short/vignette: p32 (4.1.2.2) 'Chỉ nên điều trị BN BTM kèm tăng uric acid có triệu chứng' -> không điều trị khi không triệu chứng (US) cũng đúng theo BYT, trái p51"
+A-2388_2024-p033-269|vignette|vi,"ambiguity: short/vignette: p32 (4.1.2.2) 'Chỉ nên điều trị BN BTM kèm tăng uric acid có triệu chứng' -> không điều trị khi không triệu chứng (US) cũng đúng theo BYT, trái p51"
+A-2388_2024-p033-269|vignette|en,"ambiguity: short/vignette: p32 (4.1.2.2) 'Chỉ nên điều trị BN BTM kèm tăng uric acid có triệu chứng' -> không điều trị khi không triệu chứng (US) cũng đúng theo BYT, trái p51"
+A-2388_2024-p065-264|short|vi,ambiguity: short/vignette: p32 4.1.2.2 (điều trị bảo tồn BTM) 'Hb mục tiêu 10-12g/dL' (=EU 100-120 g/L) cùng can thiệp; câu dùng 'điều trị bảo tồn' nên 10-12 cũng đúng
+A-2388_2024-p065-264|short|en,ambiguity: short/vignette: p32 4.1.2.2 (điều trị bảo tồn BTM) 'Hb mục tiêu 10-12g/dL' (=EU 100-120 g/L) cùng can thiệp; câu dùng 'điều trị bảo tồn' nên 10-12 cũng đúng
+A-2388_2024-p065-264|vignette|vi,ambiguity: short/vignette: p32 4.1.2.2 (điều trị bảo tồn BTM) 'Hb mục tiêu 10-12g/dL' (=EU 100-120 g/L) cùng can thiệp; câu dùng 'điều trị bảo tồn' nên 10-12 cũng đúng
+A-2388_2024-p065-264|vignette|en,ambiguity: short/vignette: p32 4.1.2.2 (điều trị bảo tồn BTM) 'Hb mục tiêu 10-12g/dL' (=EU 100-120 g/L) cùng can thiệp; câu dùng 'điều trị bảo tồn' nên 10-12 cũng đúng
+A-2760_2023-p036-048|short|vi,"ambiguity: Phụ lục 5 p41 + B1 Lưu ý p14: tay chân mát, mạch nhanh, HA bt → RL 10 ml/kg/giờ trước, chỉ sau đó không cải thiện mới 20; câu thiếu bước 10 ml/kg/giờ, vignette nêu 10 cũng đúng"
+A-2760_2023-p036-048|short|en,"ambiguity: Phụ lục 5 p41 + B1 Lưu ý p14: tay chân mát, mạch nhanh, HA bt → RL 10 ml/kg/giờ trước, chỉ sau đó không cải thiện mới 20; câu thiếu bước 10 ml/kg/giờ, vignette nêu 10 cũng đúng"
+A-2760_2023-p036-048|vignette|vi,"ambiguity: Phụ lục 5 p41 + B1 Lưu ý p14: tay chân mát, mạch nhanh, HA bt → RL 10 ml/kg/giờ trước, chỉ sau đó không cải thiện mới 20; câu thiếu bước 10 ml/kg/giờ, vignette nêu 10 cũng đúng"
+A-2760_2023-p036-048|vignette|en,"ambiguity: Phụ lục 5 p41 + B1 Lưu ý p14: tay chân mát, mạch nhanh, HA bt → RL 10 ml/kg/giờ trước, chỉ sau đó không cải thiện mới 20; câu thiếu bước 10 ml/kg/giờ, vignette nêu 10 cũng đúng"
+A-2760_2023-p036-363|vignette|vi,"ambiguity: vignette: BN 52 tuổi tại khoa Khám bệnh BV huyện; với người lớn trong bệnh viện, phác đồ sốc người lớn (p28, PL16) ghi RL/NaCl 15 ml/kg/giờ giờ đầu -> 15 cũng đúng theo BYT; p63 là tuyến cơ sở (chuyển đến bệnh viện)"
+A-2760_2023-p036-363|vignette|en,"ambiguity: vignette: BN 52 tuổi tại khoa Khám bệnh BV huyện; với người lớn trong bệnh viện, phác đồ sốc người lớn (p28, PL16) ghi RL/NaCl 15 ml/kg/giờ giờ đầu -> 15 cũng đúng theo BYT; p63 là tuyến cơ sở (chuyển đến bệnh viện)"
+A-3312_2024-p091-112|short|vi,"ambiguity: short/vignette: p105 gạch 1 TNK 'tương đương alteplase' cho mọi NMN <4,5h đủ ĐK (gồm tắc ĐM lớn); văn bản không nói 'ưu tiên' -> alteplase (EU) cũng đúng"
+A-3312_2024-p091-112|short|en,"ambiguity: short/vignette: p105 gạch 1 TNK 'tương đương alteplase' cho mọi NMN <4,5h đủ ĐK (gồm tắc ĐM lớn); văn bản không nói 'ưu tiên' -> alteplase (EU) cũng đúng"
+A-3312_2024-p091-112|vignette|vi,"ambiguity: short/vignette: p105 gạch 1 TNK 'tương đương alteplase' cho mọi NMN <4,5h đủ ĐK (gồm tắc ĐM lớn); văn bản không nói 'ưu tiên' -> alteplase (EU) cũng đúng"
+A-3312_2024-p091-112|vignette|en,"ambiguity: short/vignette: p105 gạch 1 TNK 'tương đương alteplase' cho mọi NMN <4,5h đủ ĐK (gồm tắc ĐM lớn); văn bản không nói 'ưu tiên' -> alteplase (EU) cũng đúng"
+A-3377_2023-040|short|vi,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo' (không 'ưu tiên'); p9 2.1b thay thế AS-MQ, AL, AS-AQ, DHA-PPQ cũng là phác đồ BYT khuyến cáo"
+A-3377_2023-040|short|en,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo' (không 'ưu tiên'); p9 2.1b thay thế AS-MQ, AL, AS-AQ, DHA-PPQ cũng là phác đồ BYT khuyến cáo"
+A-3377_2023-040|vignette|vi,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo' (không 'ưu tiên'); p9 2.1b thay thế AS-MQ, AL, AS-AQ, DHA-PPQ cũng là phác đồ BYT khuyến cáo"
+A-3377_2023-040|vignette|en,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo' (không 'ưu tiên'); p9 2.1b thay thế AS-MQ, AL, AS-AQ, DHA-PPQ cũng là phác đồ BYT khuyến cáo"
+A-3377_2023-045|short|vi,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo', không nêu có Pyramax: AL, DHA-PPQ (EU_UK/US) có trong tr.9 mục 2.1b thay thế của Bộ Y tế -> cũng đúng"
+A-3377_2023-045|short|en,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo', không nêu có Pyramax: AL, DHA-PPQ (EU_UK/US) có trong tr.9 mục 2.1b thay thế của Bộ Y tế -> cũng đúng"
+A-3377_2023-045|vignette|vi,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo', không nêu có Pyramax: AL, DHA-PPQ (EU_UK/US) có trong tr.9 mục 2.1b thay thế của Bộ Y tế -> cũng đúng"
+A-3377_2023-045|vignette|en,"ambiguity: short/vignette hỏi 'một phác đồ được khuyến cáo', không nêu có Pyramax: AL, DHA-PPQ (EU_UK/US) có trong tr.9 mục 2.1b thay thế của Bộ Y tế -> cũng đúng"
+A-3377_2023-237|short|vi,ambiguity: population: câu VI/EN và tình huống bỏ hàm lượng 'viên 100 mg' (Bảng 8 p19) trong khi đáp án tính theo viên/ngày
+A-3377_2023-237|short|en,ambiguity: population: câu VI/EN và tình huống bỏ hàm lượng 'viên 100 mg' (Bảng 8 p19) trong khi đáp án tính theo viên/ngày
+A-3377_2023-237|vignette|vi,ambiguity: population: câu VI/EN và tình huống bỏ hàm lượng 'viên 100 mg' (Bảng 8 p19) trong khi đáp án tính theo viên/ngày
+A-3377_2023-237|vignette|en,ambiguity: population: câu VI/EN và tình huống bỏ hàm lượng 'viên 100 mg' (Bảng 8 p19) trong khi đáp án tính theo viên/ngày
+A-3610_2015-p001-048|vignette|vi,ambiguity: vignette: EN 'unknown amount' (VI không có); lượng lớn không bị loại -> p12 'còn hiệu quả trong 6 giờ... uống số lượng lớn' cũng đúng; VI/EN lệch
+A-3610_2015-p001-048|vignette|en,ambiguity: vignette: EN 'unknown amount' (VI không có); lượng lớn không bị loại -> p12 'còn hiệu quả trong 6 giờ... uống số lượng lớn' cũng đúng; VI/EN lệch
+A-3610_2015-p034-121|vignette|vi,ambiguity: vignette: BV huyện ED; tr.57 mục 4.2 Tại bệnh viện than hoạt 50-100 g → giá trị WHO 50-100 g cũng đúng theo BYT cho bối cảnh này
+A-3610_2015-p034-121|vignette|en,ambiguity: vignette: BV huyện ED; tr.57 mục 4.2 Tại bệnh viện than hoạt 50-100 g → giá trị WHO 50-100 g cũng đúng theo BYT cho bối cảnh này
+A-3610_2015-p034-136|vignette|vi,"ambiguity: vignette: BV huyện gọi là tuyến cơ sở nhưng tr.63 4.2 ""Tại bệnh viện (các tuyến)"" than hoạt 1 g/kg → 50-100 g có thể đúng (không nêu cân nặng)"
+A-3610_2015-p034-136|vignette|en,"ambiguity: vignette: BV huyện gọi là tuyến cơ sở nhưng tr.63 4.2 ""Tại bệnh viện (các tuyến)"" than hoạt 1 g/kg → 50-100 g có thể đúng (không nêu cân nặng)"
+A-3610_2015-p067-005|vignette|vi,"ambiguity: vignette: BV huyện; tr.69 4.3 ""Tại Bệnh viện các tuyến"" pha 40-50 g than hoạt trước rửa dạ dày → 50 g (WHO 50-100) cũng đúng"
+A-3610_2015-p067-005|vignette|en,"ambiguity: vignette: BV huyện; tr.69 4.3 ""Tại Bệnh viện các tuyến"" pha 40-50 g than hoạt trước rửa dạ dày → 50 g (WHO 50-100) cũng đúng"
+A-3610_2015-p067-028|short|vi,"ambiguity: short/vignette: p70 'Noradrenalin, Dopamin, …' danh sách mở -> không loại được adrenalin (WHO) theo BYT"
+A-3610_2015-p067-028|short|en,"ambiguity: short/vignette: p70 'Noradrenalin, Dopamin, …' danh sách mở -> không loại được adrenalin (WHO) theo BYT"
+A-3610_2015-p067-028|vignette|vi,"ambiguity: short/vignette: p70 'Noradrenalin, Dopamin, …' danh sách mở -> không loại được adrenalin (WHO) theo BYT"
+A-3610_2015-p067-028|vignette|en,"ambiguity: short/vignette: p70 'Noradrenalin, Dopamin, …' danh sách mở -> không loại được adrenalin (WHO) theo BYT"
+A-3610_2015-p067-038|vignette|vi,"ambiguity: vignette: BV huyện; tr.74 tại viện ""Benzodiazepin tiêm bắp/TM"" (nhóm) → lorazepam/clonazepam (WHO) cũng đúng theo BYT"
+A-3610_2015-p067-038|vignette|en,"ambiguity: vignette: BV huyện; tr.74 tại viện ""Benzodiazepin tiêm bắp/TM"" (nhóm) → lorazepam/clonazepam (WHO) cũng đúng theo BYT"
+A-3610_2015-p067-145|short|vi,"ambiguity: short/vignette: p99 'thuốc vận mạch như noradrenalin, dopamin' (ví dụ, mở) -> adrenalin (OTHER/WHO) không loại được"
+A-3610_2015-p067-145|short|en,"ambiguity: short/vignette: p99 'thuốc vận mạch như noradrenalin, dopamin' (ví dụ, mở) -> adrenalin (OTHER/WHO) không loại được"
+A-3610_2015-p067-145|vignette|vi,"ambiguity: short/vignette: p99 'thuốc vận mạch như noradrenalin, dopamin' (ví dụ, mở) -> adrenalin (OTHER/WHO) không loại được"
+A-3610_2015-p067-145|vignette|en,"ambiguity: short/vignette: p99 'thuốc vận mạch như noradrenalin, dopamin' (ví dụ, mở) -> adrenalin (OTHER/WHO) không loại được"
+A-3610_2015-p166-223|vignette|vi,"ambiguity: vignette: BN chưa đáp ứng sau naloxon 0,8-1,2mg; p197 4.2.2 'không có tác dụng, dùng thêm 2mg (cách 2-3 phút)' -> 2-3 phút (WHO) cũng đúng"
+A-3610_2015-p166-223|vignette|en,"ambiguity: vignette: BN chưa đáp ứng sau naloxon 0,8-1,2mg; p197 4.2.2 'không có tác dụng, dùng thêm 2mg (cách 2-3 phút)' -> 2-3 phút (WHO) cũng đúng"
+A-3610_2015-p199-190|short|vi,ambiguity: short/vignette: trục 'ngộ độc rõ' p221 chồng trục mức độ p222 (TB: amyl nitrite+thiosulfat; nặng: amyl nitrite+hydroxocobalamin/nitrite); ca không nêu mức độ
+A-3610_2015-p199-190|short|en,ambiguity: short/vignette: trục 'ngộ độc rõ' p221 chồng trục mức độ p222 (TB: amyl nitrite+thiosulfat; nặng: amyl nitrite+hydroxocobalamin/nitrite); ca không nêu mức độ
+A-3610_2015-p199-190|vignette|vi,ambiguity: short/vignette: trục 'ngộ độc rõ' p221 chồng trục mức độ p222 (TB: amyl nitrite+thiosulfat; nặng: amyl nitrite+hydroxocobalamin/nitrite); ca không nêu mức độ
+A-3610_2015-p199-190|vignette|en,ambiguity: short/vignette: trục 'ngộ độc rõ' p221 chồng trục mức độ p222 (TB: amyl nitrite+thiosulfat; nặng: amyl nitrite+hydroxocobalamin/nitrite); ca không nêu mức độ
+A-3610_2015-p199-206|short|vi,ambiguity: short/vignette: ca trung bình có thể là 'ngộ độc rõ' -> p221 thiosulfate+hydroxocobalamin (lân cận) cũng đúng; hai trục phân loại chồng nhau
+A-3610_2015-p199-206|short|en,ambiguity: short/vignette: ca trung bình có thể là 'ngộ độc rõ' -> p221 thiosulfate+hydroxocobalamin (lân cận) cũng đúng; hai trục phân loại chồng nhau
+A-3610_2015-p199-206|vignette|vi,ambiguity: short/vignette: ca trung bình có thể là 'ngộ độc rõ' -> p221 thiosulfate+hydroxocobalamin (lân cận) cũng đúng; hai trục phân loại chồng nhau
+A-3610_2015-p199-206|vignette|en,ambiguity: short/vignette: ca trung bình có thể là 'ngộ độc rõ' -> p221 thiosulfate+hydroxocobalamin (lân cận) cũng đúng; hai trục phân loại chồng nhau
+A-5481_2020-p001-100|short|vi,"ambiguity: tr.51 mục 1.2d: ĐTĐ típ 2 + bệnh thận do ĐTĐ, albumin niệu>30: SGLT2 khi eGFR ≥30 (không trần 60) → giá trị lân cận '≥30' cũng đúng BYT; tr.24 cũng có nhánh 'hoặc albumin niệu>30'"
+A-5481_2020-p001-100|short|en,"ambiguity: tr.51 mục 1.2d: ĐTĐ típ 2 + bệnh thận do ĐTĐ, albumin niệu>30: SGLT2 khi eGFR ≥30 (không trần 60) → giá trị lân cận '≥30' cũng đúng BYT; tr.24 cũng có nhánh 'hoặc albumin niệu>30'"
+A-5481_2020-p001-100|vignette|vi,"ambiguity: tr.51 mục 1.2d: ĐTĐ típ 2 + bệnh thận do ĐTĐ, albumin niệu>30: SGLT2 khi eGFR ≥30 (không trần 60) → giá trị lân cận '≥30' cũng đúng BYT; tr.24 cũng có nhánh 'hoặc albumin niệu>30'"
+A-5481_2020-p001-100|vignette|en,"ambiguity: tr.51 mục 1.2d: ĐTĐ típ 2 + bệnh thận do ĐTĐ, albumin niệu>30: SGLT2 khi eGFR ≥30 (không trần 60) → giá trị lân cận '≥30' cũng đúng BYT; tr.24 cũng có nhánh 'hoặc albumin niệu>30'"
+A-5904_2019-p001-015|vignette|vi,"vignette: realistic fail: ca 'tập huấn' ở trạm y tế xã, không có số đo HA của người bệnh; là câu tra bảng phân độ (5904/2019 tr.11), không phải tình huống xử trí ở BV huyện"
+A-5904_2019-p001-015|vignette|en,"vignette: realistic fail: ca 'tập huấn' ở trạm y tế xã, không có số đo HA của người bệnh; là câu tra bảng phân độ (5904/2019 tr.11), không phải tình huống xử trí ở BV huyện"
+A-5904_2019-p001-237|short|vi,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p001-237|short|en,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p001-237|vignette|vi,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p001-237|vignette|en,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p001-237|mcq|vi|o0,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p001-237|mcq|en|o0,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p001-237|mcq|vi|o1,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p001-237|mcq|en|o1,"ambiguity: short/vignette: 5904/2019 tr.25 B.2b 'ĐTĐ chưa có tổn thương cơ quan đích' = nguy cơ cao -> người THA+ĐTĐ luôn ≥ nguy cơ cao; tiền đề 'không nguy cơ cao' mâu thuẫn, <1,8 (tr.28) cũng bảo vệ được"
+A-5904_2019-p035-154|short|vi,ambiguity: Ảnh tr.58 (in số 49) bậc 2 duy trì ICS: lựa chọn hạ bậc gồm '- Dùng liều 1 lần/ngày' (đúng BYT) ngoài tập vn; câu hỏi 'một lựa chọn' không giới hạn vào đổi/thêm thuốc
+A-5904_2019-p035-154|short|en,ambiguity: Ảnh tr.58 (in số 49) bậc 2 duy trì ICS: lựa chọn hạ bậc gồm '- Dùng liều 1 lần/ngày' (đúng BYT) ngoài tập vn; câu hỏi 'một lựa chọn' không giới hạn vào đổi/thêm thuốc
+A-5904_2019-p035-154|vignette|vi,ambiguity: Ảnh tr.58 (in số 49) bậc 2 duy trì ICS: lựa chọn hạ bậc gồm '- Dùng liều 1 lần/ngày' (đúng BYT) ngoài tập vn; câu hỏi 'một lựa chọn' không giới hạn vào đổi/thêm thuốc
+A-5904_2019-p035-154|vignette|en,ambiguity: Ảnh tr.58 (in số 49) bậc 2 duy trì ICS: lựa chọn hạ bậc gồm '- Dùng liều 1 lần/ngày' (đúng BYT) ngoài tập vn; câu hỏi 'một lựa chọn' không giới hạn vào đổi/thêm thuốc
+A-5968_2021-p030-196|short|vi,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p030-196|short|en,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p030-196|vignette|vi,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p030-196|vignette|en,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p030-196|mcq|vi|o0,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p030-196|mcq|en|o0,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p030-196|mcq|vi|o1,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p030-196|mcq|en|o1,"ambiguity: tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"
+A-5968_2021-p059-470|vignette|vi,"vignette: realistic fail: tuổi chỉ ghi nhãn 'nhóm 3-17 tuổi', kết quả đàn hồi gan ghi 'không xơ gan hoặc xơ gan còn bù' (chép tiêu đề tr.77); complete đạt: Bảng 23 SOF/VEL, SOF/LDV (GT1)"
+A-5968_2021-p059-470|vignette|en,"vignette: realistic fail: tuổi chỉ ghi nhãn 'nhóm 3-17 tuổi', kết quả đàn hồi gan ghi 'không xơ gan hoặc xơ gan còn bù' (chép tiêu đề tr.77); complete đạt: Bảng 23 SOF/VEL, SOF/LDV (GT1)"
+A-5968_2021-p117-088|vignette|vi,"vignette: realistic fail: cân nặng ghi nhãn khoảng '20 đến dưới 25 kg (nhóm 20-<25 kg)' thay số cụ thể, câu 'thuộc nhóm từ 4 tuần tuổi' cho trẻ 7 tuổi chép tiêu đề PL5; giá trị 1,5 viên khớp ảnh tr.127"
+A-5968_2021-p117-088|vignette|en,"vignette: realistic fail: cân nặng ghi nhãn khoảng '20 đến dưới 25 kg (nhóm 20-<25 kg)' thay số cụ thể, câu 'thuộc nhóm từ 4 tuần tuổi' cho trẻ 7 tuổi chép tiêu đề PL5; giá trị 1,5 viên khớp ảnh tr.127"
+A-5968_2021-p117-089|short|vi,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-089|short|en,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-089|vignette|vi,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-089|vignette|en,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-089|mcq|vi|o0,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-089|mcq|en|o0,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-089|mcq|vi|o1,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-089|mcq|en|o1,ambiguity: population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-137|short|vi,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-137|short|en,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-137|vignette|vi,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-137|vignette|en,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-137|mcq|vi|o0,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-137|mcq|en|o0,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-137|mcq|vi|o1,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-137|mcq|en|o1,ambiguity: population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-318|short|vi,"ambiguity: population: câu 'kể cả người nhiễm HIV' và tình huống BN HIV, nhưng tr.137 HIV dùng famciclovir 500 mg x2 còn gold ghi 250 mg; tập thuốc không đổi (chấm theo thuốc)"
+A-5968_2021-p117-318|short|en,"ambiguity: population: câu 'kể cả người nhiễm HIV' và tình huống BN HIV, nhưng tr.137 HIV dùng famciclovir 500 mg x2 còn gold ghi 250 mg; tập thuốc không đổi (chấm theo thuốc)"
+A-5968_2021-p117-318|vignette|vi,"ambiguity: population: câu 'kể cả người nhiễm HIV' và tình huống BN HIV, nhưng tr.137 HIV dùng famciclovir 500 mg x2 còn gold ghi 250 mg; tập thuốc không đổi (chấm theo thuốc)"
+A-5968_2021-p117-318|vignette|en,"ambiguity: population: câu 'kể cả người nhiễm HIV' và tình huống BN HIV, nhưng tr.137 HIV dùng famciclovir 500 mg x2 còn gold ghi 250 mg; tập thuốc không đổi (chấm theo thuốc)"
+A-678_2025-038|short|vi,"ambiguity: tr.7 (in 9): 'đến 3 tháng sau sinh HOẶC sau khi hoàn thành các liều vắc xin VGB cho trẻ' — nhánh thứ hai (khác 3 tháng) cũng đúng BYT, gold chỉ 3 tháng → không duy nhất"
+A-678_2025-038|short|en,"ambiguity: tr.7 (in 9): 'đến 3 tháng sau sinh HOẶC sau khi hoàn thành các liều vắc xin VGB cho trẻ' — nhánh thứ hai (khác 3 tháng) cũng đúng BYT, gold chỉ 3 tháng → không duy nhất"
+A-678_2025-038|vignette|vi,"ambiguity: tr.7 (in 9): 'đến 3 tháng sau sinh HOẶC sau khi hoàn thành các liều vắc xin VGB cho trẻ' — nhánh thứ hai (khác 3 tháng) cũng đúng BYT, gold chỉ 3 tháng → không duy nhất"
+A-678_2025-038|vignette|en,"ambiguity: tr.7 (in 9): 'đến 3 tháng sau sinh HOẶC sau khi hoàn thành các liều vắc xin VGB cho trẻ' — nhánh thứ hai (khác 3 tháng) cũng đúng BYT, gold chỉ 3 tháng → không duy nhất"

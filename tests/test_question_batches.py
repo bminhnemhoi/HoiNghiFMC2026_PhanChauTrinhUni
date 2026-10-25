@@ -24,3 +24,10 @@ def test_apply_audit_marks_pass_removes_fail_and_drops_failed_passage():
     assert [q["question_id"] for q in kept] == ["A-1|short|vi", "A-2|short|vi"]
     assert kept[0]["ambiguity_check"] == "pass" and kept[1]["oracle_passage_id"] is None
     assert gone == [{"question_id": "A-1|vignette|vi", "reason": "ambiguity: x"}]
+
+
+def test_apply_audit_removes_both_languages_of_a_failed_vignette():
+    qs = [{"question_id": f"A-1|vignette|{lg}", "atom_id": "A-1", "format": "vignette", "ambiguity_check": "n/a",
+           "oracle_passage_id": None} for lg in ("vi", "en")]
+    kept, gone = qb.apply_audit(qs, {}, {}, {"A-1|vignette|vi": {"verdict": "fail", "reason": "r"}})
+    assert kept == [] and len(gone) == 2

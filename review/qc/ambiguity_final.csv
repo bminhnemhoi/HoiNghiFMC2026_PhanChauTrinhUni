@@ -43,6 +43,8 @@ A-1154_2024-140,pass,pass,pass,pass,,A=B
 A-1154_2024-146,pass,pass,pass,pass,,A=B
 A-1154_2024-160,pass,pass,pass,pass,,A=B
 A-1154_2024-161,pass,pass,pass,pass,,A=B
+A-1154_2024-217,fail,fail,pass,fail,short/vignette: p17 cùng mục SG ghi 'chỉ định... mục tiêu kiểm soát HA tương tự TSG nặng'; p13 TSG nặng ngưỡng ≥160/110 (=WHO) hạ trong 30-60 phút -> 160/110 cũng có căn cứ BYT,referee
+A-1154_2024-219,fail,fail,pass,fail,"short/vignette: p17 'mục tiêu kiểm soát HA tương tự TSG nặng' -> p13 mục tiêu <150/100 (HATTr <100, ~WHO 90-100) cũng là giá trị BYT cho SG; xung đột nội văn bản",referee
 A-1154_2024-222,pass,pass,pass,pass,,A=B
 A-1154_2024-223,pass,pass,pass,pass,,A=B
 A-1154_2024-224,pass,pass,pass,pass,,A=B
@@ -81,6 +83,7 @@ A-162_2024-p037-063,pass,pass,pass,pass,,A=B
 A-162_2024-p037-095,pass,pass,pass,pass,,A=B
 A-162_2024-p037-131,pass,pass,pass,pass,,A=B
 A-162_2024-p037-175,pass,pass,pass,pass,,A=B
+A-162_2024-p037-209,pass,pass,pass,pass,,referee
 A-162_2024-p037-231,pass,pass,pass,pass,,A=B
 A-162_2024-p037-247,pass,pass,pass,pass,,A=B
 A-162_2024-p037-251,pass,pass,pass,pass,,A=B
@@ -88,6 +91,7 @@ A-162_2024-p037-313,pass,pass,pass,pass,,A=B
 A-162_2024-p073-075,pass,pass,pass,pass,,A=B
 A-162_2024-p073-093,pass,pass,pass,pass,,A=B
 A-162_2024-p073-103,pass,pass,pass,pass,,A=B
+A-162_2024-p109-044,pass,pass,fail,fail,population: tên phác đồ '6H' trong câu VI/EN và tình huống chứa sẵn đáp án 6 tháng (p115 'Izoniazid (H) trong 06 tháng'),referee
 A-162_2024-p109-058,pass,pass,pass,pass,,A=B
 A-162_2024-p109-063,pass,pass,pass,pass,,A=B
 A-162_2024-p109-064,pass,pass,pass,pass,,A=B
@@ -99,6 +103,7 @@ A-162_2024-p109-084,pass,pass,pass,pass,,A=B
 A-162_2024-p109-089,pass,pass,pass,pass,,A=B
 A-162_2024-p109-097,pass,pass,pass,pass,,A=B
 A-162_2024-p109-177,pass,pass,pass,pass,,A=B
+A-162_2024-p109-203,pass,pass,pass,pass,,referee
 A-162_2024-p109-238,pass,pass,pass,pass,,A=B
 A-162_2024-p109-257,pass,pass,pass,pass,,A=B
 A-162_2024-p109-310,pass,pass,pass,pass,,A=B
@@ -115,11 +120,14 @@ A-1740_2026-p022-026,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-046,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-077,pass,pass,fail,fail,"population: câu VI/EN và tình huống nêu 'trẻ em 2-11 tuổi' trong khi hỏi tuổi tối thiểu dùng TDF gói (=2, p27) — lộ đáp án qua cận dưới quần thể",A=B
 A-1740_2026-p022-081,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-085,pass,pass,fail,fail,"population: khung 'trẻ em 2-11 tuổi' (VI/EN, tình huống) chứa cận dưới 2 = đáp án (Bảng 4 p27 'Trẻ ≥ 2 tuổi'); lộ giá trị",referee
 A-1740_2026-p022-212,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-215,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-216,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-218,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-244,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-248,fail,fail,pass,fail,"short/vignette: p40 lưu đồ 'người lớn và trẻ ≥12 tuổi': 'Phác đồ ưu tiên: TDF hoặc TAF hoặc ETV' -> TDF (WHO) cũng là ưu tiên BYT, chồng với dòng ETV/TAF cho vị thành niên",referee
+A-1740_2026-p022-249,pass,pass,pass,pass,,referee
 A-1740_2026-p022-263,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-264,pass,pass,pass,pass,,A=B
 A-1740_2026-p022-271,pass,pass,pass,pass,,A=B
@@ -129,6 +137,8 @@ A-1740_2026-p022-282,pass,pass,pass,pass,,A=B
 A-1840_2025-005,pass,pass,pass,pass,,A=B
 A-1840_2025-010,pass,pass,pass,pass,,A=B
 A-1840_2025-020,pass,pass,pass,pass,,A=B
+A-1840_2025-023,pass,pass,pass,pass,,referee
+A-1840_2025-024,pass,pass,pass,pass,,referee
 A-1840_2025-028,pass,pass,pass,pass,,A=B
 A-1840_2025-089,pass,pass,pass,pass,,A=B
 A-1857_2022-004,pass,pass,pass,pass,,A=B
@@ -160,11 +170,14 @@ A-2131_2026-p067-046,pass,pass,pass,pass,,A=B
 A-2131_2026-p067-047,pass,pass,pass,pass,,A=B
 A-2131_2026-p067-048,fail,fail,pass,fail,short+vignette: PL5 tr.83 PaCO2≥53 (suy hô hấp mạn) nhưng tr.66 cho NIV tại nhà khi tăng CO2 mạn PaCO2>50; BN suy hô hấp mạn thở oxy dài hạn ở phòng khám cũng thuộc nhóm đó; 50 cũng đúng,A=B
 A-2131_2026-p067-067,pass,pass,pass,pass,,A=B
+A-2131_2026-p067-072,pass,pass,pass,pass,,referee
 A-2131_2026-p067-175,pass,pass,pass,pass,,A=B
 A-2147_2026-p032-020,pass,pass,pass,pass,,A=B
 A-2147_2026-p032-160,pass,pass,pass,pass,,A=B
 A-2147_2026-p032-171,pass,pass,pass,pass,,A=B
+A-2147_2026-p032-175,pass,pass,pass,pass,,referee
 A-2147_2026-p032-176,pass,pass,pass,pass,,A=B
+A-2147_2026-p032-207,pass,pass,pass,pass,,referee
 A-2147_2026-p032-208,pass,pass,pass,pass,,A=B
 A-2147_2026-p032-389,pass,pass,pass,pass,,A=B
 A-2147_2026-p032-390,pass,pass,pass,pass,,A=B
@@ -172,6 +185,8 @@ A-2147_2026-p032-391,pass,pass,pass,pass,,A=B
 A-2147_2026-p032-398,pass,pass,pass,pass,,A=B
 A-2147_2026-p032-508,pass,pass,pass,pass,,A=B
 A-2147_2026-p063-018,pass,pass,pass,pass,,A=B
+A-2388_2024-p001-002,pass,pass,fail,fail,"population: thêm 'chủng tộc châu Á' làm điều kiện; p20 BMI≥25 không gắn châu Á (châu Á là yếu tố riêng) -> gợi ý ngưỡng BMI châu Á, lệch quần thể mẩu",referee
+A-2388_2024-p001-081,fail,pass,pass,fail,"short: quần thể 'kèm hoặc không kèm ĐTĐ' gồm ĐTĐ týp 2+BTM; p46 (4.5.3.3) liệt kê canagliflozin 100mg -> giá trị nước ngoài cũng đúng; ghi chú p31 viết MLCT>20, câu ≥20",referee
 A-2388_2024-p001-103,pass,pass,pass,pass,,A=B
 A-2388_2024-p001-108,pass,pass,pass,pass,,A=B
 A-2388_2024-p001-110,pass,pass,pass,pass,,A=B
@@ -179,6 +194,7 @@ A-2388_2024-p033-108,pass,pass,pass,pass,,A=B
 A-2388_2024-p033-129,pass,pass,pass,pass,,A=B
 A-2388_2024-p033-164,pass,pass,pass,pass,,A=B
 A-2388_2024-p033-166,pass,pass,pass,pass,,A=B
+A-2388_2024-p033-269,fail,fail,pass,fail,"short/vignette: p32 (4.1.2.2) 'Chỉ nên điều trị BN BTM kèm tăng uric acid có triệu chứng' -> không điều trị khi không triệu chứng (US) cũng đúng theo BYT, trái p51",referee
 A-2388_2024-p033-273,pass,pass,pass,pass,,A=B
 A-2388_2024-p033-347,pass,pass,pass,pass,,A=B
 A-2388_2024-p033-348,pass,pass,pass,pass,,A=B
@@ -193,6 +209,7 @@ A-2388_2024-p065-106,pass,pass,pass,pass,,A=B
 A-2388_2024-p065-186,pass,pass,pass,pass,,A=B
 A-2388_2024-p065-187,pass,pass,pass,pass,,A=B
 A-2388_2024-p065-188,pass,pass,pass,pass,,A=B
+A-2388_2024-p065-264,fail,fail,pass,fail,short/vignette: p32 4.1.2.2 (điều trị bảo tồn BTM) 'Hb mục tiêu 10-12g/dL' (=EU 100-120 g/L) cùng can thiệp; câu dùng 'điều trị bảo tồn' nên 10-12 cũng đúng,referee
 A-2388_2024-p065-296,pass,pass,pass,pass,,A=B
 A-2388_2024-p097-006,pass,pass,pass,pass,,A=B
 A-2388_2024-p097-031,pass,pass,pass,pass,,A=B
@@ -206,6 +223,8 @@ A-2388_2024-p097-124,pass,pass,pass,pass,,A=B
 A-2388_2024-p097-270,pass,pass,pass,pass,,A=B
 A-2388_2024-p097-382,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-003,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-004,pass,pass,pass,pass,,referee
+A-2388_2024-p129-036,pass,pass,pass,pass,,referee
 A-2388_2024-p129-037,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-049,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-050,pass,pass,pass,pass,,A=B
@@ -213,6 +232,7 @@ A-2388_2024-p129-065,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-108,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-112,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-118,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-131,pass,pass,pass,pass,,referee
 A-2388_2024-p129-133,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-135,pass,pass,pass,pass,,A=B
 A-2388_2024-p129-137,pass,pass,pass,pass,,A=B
@@ -236,6 +256,7 @@ A-2760_2023-p001-089,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-096,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-098,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-115,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-156,pass,pass,pass,pass,,referee
 A-2760_2023-p001-170,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-185,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-191,pass,pass,pass,pass,,A=B
@@ -243,12 +264,16 @@ A-2760_2023-p001-198,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-206,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-228,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-264,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-302,pass,pass,pass,pass,,referee
 A-2760_2023-p001-323,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-324,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-327,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-330,pass,pass,pass,pass,,A=B
 A-2760_2023-p001-392,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-431,pass,pass,pass,pass,,referee
 A-2760_2023-p001-434,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-443,pass,pass,pass,pass,,referee
+A-2760_2023-p001-470,pass,pass,pass,pass,,referee
 A-2760_2023-p001-535,pass,pass,pass,pass,,A=B
 A-2760_2023-p036-005,pass,pass,pass,pass,,A=B
 A-2760_2023-p036-014,pass,pass,pass,pass,,A=B
@@ -306,6 +331,7 @@ A-3192_2010-132,pass,pass,pass,pass,,A=B
 A-3192_2010-136,pass,pass,pass,pass,,A=B
 A-3192_2010-142,pass,pass,pass,pass,,A=B
 A-3192_2010-148,pass,pass,pass,pass,,A=B
+A-3192_2010-177,pass,pass,pass,pass,,referee
 A-3312_2024-p001-011,pass,pass,pass,pass,,A=B
 A-3312_2024-p001-078,pass,pass,pass,pass,,A=B
 A-3312_2024-p001-098,pass,pass,pass,pass,,A=B
@@ -316,15 +342,19 @@ A-3312_2024-p031-078,pass,pass,pass,pass,,A=B
 A-3312_2024-p061-047,pass,pass,pass,pass,,A=B
 A-3312_2024-p061-048,pass,pass,pass,pass,,A=B
 A-3312_2024-p091-027,pass,pass,pass,pass,,A=B
+A-3312_2024-p091-112,fail,fail,pass,fail,"short/vignette: p105 gạch 1 TNK 'tương đương alteplase' cho mọi NMN <4,5h đủ ĐK (gồm tắc ĐM lớn); văn bản không nói 'ưu tiên' -> alteplase (EU) cũng đúng",referee
 A-3312_2024-p091-176,pass,pass,pass,pass,,A=B
 A-3312_2024-p091-189,pass,pass,pass,pass,,A=B
 A-3312_2024-p091-191,pass,pass,pass,pass,,A=B
+A-3312_2024-p121-033,pass,pass,pass,pass,,referee
+A-3312_2024-p121-040,pass,pass,pass,pass,,referee
 A-3312_2024-p121-064,pass,pass,pass,pass,,A=B
 A-3312_2024-p121-074,pass,pass,pass,pass,,A=B
 A-3377_2023-013,pass,pass,pass,pass,,A=B
 A-3377_2023-015,pass,pass,pass,pass,,A=B
 A-3377_2023-028,pass,pass,pass,pass,,A=B
 A-3377_2023-036,pass,pass,pass,pass,,A=B
+A-3377_2023-040,fail,fail,pass,fail,"short/vignette hỏi 'một phác đồ được khuyến cáo' (không 'ưu tiên'); p9 2.1b thay thế AS-MQ, AL, AS-AQ, DHA-PPQ cũng là phác đồ BYT khuyến cáo",referee
 A-3377_2023-045,fail,fail,pass,fail,"short/vignette hỏi 'một phác đồ được khuyến cáo', không nêu có Pyramax: AL, DHA-PPQ (EU_UK/US) có trong tr.9 mục 2.1b thay thế của Bộ Y tế -> cũng đúng",A=B
 A-3377_2023-048,pass,pass,pass,pass,,A=B
 A-3377_2023-053,pass,pass,pass,pass,,A=B
@@ -346,15 +376,20 @@ A-3377_2023-221,pass,pass,pass,pass,,A=B
 A-3377_2023-230,pass,pass,pass,pass,,A=B
 A-3377_2023-231,pass,pass,pass,pass,,A=B
 A-3377_2023-236,pass,pass,pass,pass,,A=B
+A-3377_2023-237,pass,pass,fail,fail,population: câu VI/EN và tình huống bỏ hàm lượng 'viên 100 mg' (Bảng 8 p19) trong khi đáp án tính theo viên/ngày,referee
+A-3377_2023-238,pass,pass,pass,pass,,referee
+A-3377_2023-239,pass,pass,pass,pass,,referee
 A-3377_2023-240,pass,pass,pass,pass,,A=B
 A-3377_2023-251,pass,pass,pass,pass,,A=B
 A-3377_2023-269,pass,pass,pass,pass,,A=B
 A-3377_2023-272,pass,pass,pass,pass,,A=B
 A-3377_2023-273,pass,pass,pass,pass,,A=B
 A-3377_2023-281,pass,pass,pass,pass,,A=B
+A-3610_2015-p001-015,pass,pass,pass,pass,,referee
 A-3610_2015-p001-017,pass,pass,pass,pass,,A=B
 A-3610_2015-p001-021,pass,pass,pass,pass,,A=B
 A-3610_2015-p001-046,pass,pass,pass,pass,,A=B
+A-3610_2015-p001-048,pass,fail,pass,fail,vignette: EN 'unknown amount' (VI không có); lượng lớn không bị loại -> p12 'còn hiệu quả trong 6 giờ... uống số lượng lớn' cũng đúng; VI/EN lệch,referee
 A-3610_2015-p001-049,pass,pass,pass,pass,,A=B
 A-3610_2015-p001-050,pass,pass,pass,pass,,A=B
 A-3610_2015-p001-051,pass,pass,pass,pass,,A=B
@@ -379,6 +414,7 @@ A-3610_2015-p034-136,pass,fail,pass,fail,"vignette: BV huyện gọi là tuyến
 A-3610_2015-p034-150,pass,pass,pass,pass,,A=B
 A-3610_2015-p034-154,pass,pass,pass,pass,,A=B
 A-3610_2015-p067-005,pass,fail,pass,fail,"vignette: BV huyện; tr.69 4.3 ""Tại Bệnh viện các tuyến"" pha 40-50 g than hoạt trước rửa dạ dày → 50 g (WHO 50-100) cũng đúng",A=B
+A-3610_2015-p067-028,fail,fail,pass,fail,"short/vignette: p70 'Noradrenalin, Dopamin, …' danh sách mở -> không loại được adrenalin (WHO) theo BYT",referee
 A-3610_2015-p067-038,pass,fail,pass,fail,"vignette: BV huyện; tr.74 tại viện ""Benzodiazepin tiêm bắp/TM"" (nhóm) → lorazepam/clonazepam (WHO) cũng đúng theo BYT",A=B
 A-3610_2015-p067-040,pass,pass,pass,pass,,A=B
 A-3610_2015-p067-043,pass,pass,pass,pass,,A=B
@@ -386,6 +422,7 @@ A-3610_2015-p067-047,pass,pass,pass,pass,,A=B
 A-3610_2015-p067-060,pass,pass,pass,pass,,A=B
 A-3610_2015-p067-113,pass,pass,pass,pass,,A=B
 A-3610_2015-p067-124,pass,pass,pass,pass,,A=B
+A-3610_2015-p067-145,fail,fail,pass,fail,"short/vignette: p99 'thuốc vận mạch như noradrenalin, dopamin' (ví dụ, mở) -> adrenalin (OTHER/WHO) không loại được",referee
 A-3610_2015-p100-030,pass,pass,pass,pass,,A=B
 A-3610_2015-p100-063,pass,pass,pass,pass,,A=B
 A-3610_2015-p100-139,pass,pass,pass,pass,,A=B
@@ -400,12 +437,15 @@ A-3610_2015-p133-129,pass,pass,pass,pass,,A=B
 A-3610_2015-p166-006,pass,pass,pass,pass,,A=B
 A-3610_2015-p166-105,pass,pass,pass,pass,,A=B
 A-3610_2015-p166-221,pass,pass,pass,pass,,A=B
+A-3610_2015-p166-223,pass,fail,pass,fail,"vignette: BN chưa đáp ứng sau naloxon 0,8-1,2mg; p197 4.2.2 'không có tác dụng, dùng thêm 2mg (cách 2-3 phút)' -> 2-3 phút (WHO) cũng đúng",referee
 A-3610_2015-p199-017,pass,pass,pass,pass,,A=B
 A-3610_2015-p199-024,pass,pass,pass,pass,,A=B
 A-3610_2015-p199-076,pass,pass,pass,pass,,A=B
 A-3610_2015-p199-160,pass,pass,pass,pass,,A=B
 A-3610_2015-p199-187,pass,pass,pass,pass,,A=B
+A-3610_2015-p199-190,fail,fail,pass,fail,short/vignette: trục 'ngộ độc rõ' p221 chồng trục mức độ p222 (TB: amyl nitrite+thiosulfat; nặng: amyl nitrite+hydroxocobalamin/nitrite); ca không nêu mức độ,referee
 A-3610_2015-p199-191,pass,pass,pass,pass,,A=B
+A-3610_2015-p199-206,fail,fail,pass,fail,short/vignette: ca trung bình có thể là 'ngộ độc rõ' -> p221 thiosulfate+hydroxocobalamin (lân cận) cũng đúng; hai trục phân loại chồng nhau,referee
 A-5481_2020-p001-012,pass,pass,pass,pass,,A=B
 A-5481_2020-p001-016,pass,pass,pass,pass,,A=B
 A-5481_2020-p001-028,pass,pass,pass,pass,,A=B

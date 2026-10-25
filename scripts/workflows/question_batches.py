@@ -179,7 +179,7 @@ def apply_audit(qs: list[dict], amb: dict[str, dict], pas: dict[str, dict], vig:
                 gone.append({"question_id": q["question_id"], "reason": f"ambiguity: {a.get('reason') or col}"})
                 continue
             q = dict(q, ambiguity_check="pass")
-        v = vig.get(q["question_id"])
+        v = vig.get(q["question_id"].replace("|en", "|vi"))      # the vignette was checked in VI; EN follows it
         if v is not None and v.get("verdict") != "pass":
             gone.append({"question_id": q["question_id"], "reason": f"vignette: {v.get('reason')}"})
             continue

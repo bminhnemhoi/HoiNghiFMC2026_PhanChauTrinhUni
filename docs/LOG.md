@@ -123,3 +123,7 @@
 - 2026-10-25T23:15:12+07:00 · T4.1 bắt đầu · Sinh bộ câu hỏi chính (VI/EN; ngắn, trắc nghiệm, A6) + đoạn oracle + chunk RAG + split theo mẩu
 - 2026-10-26T00:09:59+07:00 · T4.1 XONG · Sinh bộ câu hỏi chính (VI/EN; ngắn, trắc nghiệm, A6) + đoạn oracle + chunk RAG + split theo mẩu
 - 2026-10-26T00:09:59+07:00 · thêm task T4.1b · Kiểm AI bộ câu hỏi (mơ hồ 100% mẩu xung đột, 100 tình huống A6, đoạn A3 gắn cờ) và áp kết quả
+- 2026-10-26T00:13:12+07:00 · R1.2a BỊ CHẶN · Chờ T4.1b (kiểm AI mơ hồ đang chạy): câu của mẫu kiểm bộ chấm phải là bản cuối sau apply-audit; vài mẩu trong mẫu (vd A-3377_2023-237) đang bị đánh fail. Không cần người dùng làm gì; Claude unblock khi T4.1b xong.
+- 2026-10-26T00:13:28+07:00 · T4.1b bắt đầu · Kiểm AI bộ câu hỏi (mơ hồ 100% mẩu xung đột, 100 tình huống A6, đoạn A3 gắn cờ) và áp kết quả
+- 2026-10-26T00:28:52+07:00 · T4.1b XONG · Kiểm AI bộ câu hỏi (mơ hồ 100% mẩu xung đột, 100 tình huống A6, đoạn A3 gắn cờ) và áp kết quả
+- 2026-10-26T00:28:52+07:00 · R1.2a gỡ chặn
