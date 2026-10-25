@@ -57,6 +57,10 @@ POP_NUMERIC_KEYS = re.compile(r"^(?:age|tuoi|tuổi|weight|weight_kg|can_nang|c�
                               r"clcr|crcl|egfr|gfr|mlct|renal|renal_function|ckd_stage)$", re.I)
 
 
+DOC_REF = re.compile(r"\b(?:bảng|table|phụ\s+lục|appendix|annex|mục|section|hình|figure|trang|page|tr\.)\s*"
+                     r"[\dIVX]+(?:[.\-]\d+)*", re.I)
+
+
 def _value_numbers(atom: dict) -> set[float]:
     """Numbers of every recorded value (MoH, foreign, superseded, decoy): never demanded in a question (would leak)."""
     items = list(atom.get("vn") or []) + list(atom.get("decoy") or [])
@@ -79,7 +83,7 @@ def population_issues(text: str, atom: dict, lang: str, pop_lang: str = "vi") ->
     want = set()
     for k, v in (atom.get("population") or {}).items():
         if POP_NUMERIC_KEYS.match(str(k)):
-            want |= set(numbers(str(v), pop_lang))
+            want |= set(numbers(DOC_REF.sub(" ", str(v)), pop_lang))   # '(Bảng 6)' is a pointer, not the population
     want -= _value_numbers(atom)
     have = set(numbers(text, lang))
     missing = sorted(want - have)

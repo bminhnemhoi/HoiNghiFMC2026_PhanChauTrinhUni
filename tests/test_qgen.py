@@ -354,3 +354,12 @@ def test_required_term_with_compared_recorded_number_is_not_demanded():
                                "age": {"vi": ["trẻ 2-11 tuổi"], "en": ["children 2-11 years"]}}}
     assert required_terms_issues("Trẻ 2-11 tuổi: ngưỡng MLCT?", atom, "vi") == []
     assert required_terms_issues("Ngưỡng MLCT?", atom, "vi") == ["thiếu thuộc tính quần thể bắt buộc: age"]
+
+
+def test_population_numbers_ignore_document_pointers():
+    """T4.1 (q__41): 'người từ 10 tuổi trở lên (Bảng 6)' demands 10, not the table number 6."""
+    from vnsoc.qgen.qc import population_issues
+
+    atom = {"population": {"age": "người từ 10 tuổi trở lên (Bảng 6)"}, "vn": [], "foreign": [], "decoy": []}
+    assert population_issues("Người từ 10 tuổi trở lên: liều?", atom, "vi") == []
+    assert population_issues("Người lớn: liều?", atom, "vi") == ["thiếu số của quần thể [10.0]"]
