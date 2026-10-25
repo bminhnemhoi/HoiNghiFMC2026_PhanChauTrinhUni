@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-1019_2025-060#A3,pass,pass,pass,
+A-1019_2025-064#A3,pass,pass,pass,
+A-1019_2025-082#A3,unsure,pass,unsure,"text_ok unsure: lưu đồ PL3 tr.21 bị dàn phẳng, mất liên kết nhóm (VTQ/tai/kết mạc vs viêm phổi/não) với tần suất theo dõi; chữ và số khớp ảnh trang"
+A-1019_2025-084#A3,unsure,pass,unsure,"text_ok unsure: lưu đồ PL3 tr.21 bị dàn phẳng, mất liên kết nhóm (VTQ/tai/kết mạc vs viêm phổi/não) với tần suất theo dõi; chữ và số khớp ảnh trang"
+A-1019_2025-085#A3,unsure,pass,unsure,"text_ok unsure: lưu đồ PL3 tr.21 bị dàn phẳng, mất liên kết nhóm (VTQ/tai/kết mạc vs viêm phổi/não) với tần suất theo dõi; chữ và số khớp ảnh trang"
+A-1019_2025-104#A3,pass,pass,pass,
+A-1019_2025-109#A3,pass,pass,pass,
+A-1019_2025-110#A3,pass,pass,pass,
+A-1019_2025-111#A3,pass,pass,pass,
+A-1019_2025-112#A3,pass,pass,pass,
+A-1154_2024-088#A3,pass,pass,pass,
+A-1154_2024-140#A3,pass,pass,pass,"ghi chú: số '8' đầu đoạn là số trang in (tr.13), không đổi nghĩa"
+A-1154_2024-146#A3,pass,pass,pass,"ghi chú: số '8' đầu đoạn là số trang in (tr.13), không đổi nghĩa"
+A-1154_2024-224#A3,pass,pass,pass,
+A-1154_2024-267#A3,pass,pass,pass,
+A-1154_2024-323#A3,pass,pass,pass,
+A-1154_2024-370#A3,pass,pass,pass,
+A-1154_2024-432#A3,pass,pass,pass,
+A-1154_2024-433#A3,pass,pass,pass,
+A-1470_2024-005#A3,pass,pass,pass,
+A-1470_2024-013#A3,pass,pass,pass,
+A-1470_2024-025#A3,fail,pass,fail,text_ok fail: OCR đổi dấu '≥126 mg/dL' và '≥ 200 mg/dL' (ảnh tr.13) thành '>' — đổi nghĩa ngưỡng chẩn đoán ĐTĐ mang thai
+A-1470_2024-041#A3,pass,pass,pass,
+A-1470_2024-059#A3,pass,pass,pass,
+A-1470_2024-062#A3,pass,pass,pass,
+A-1470_2024-064#A3,pass,pass,pass,
+A-1470_2024-090#A3,pass,pass,pass,
+A-1470_2024-093#A3,pass,pass,pass,
+A-1470_2024-106#A3,pass,pass,pass,
+A-1470_2024-107#A3,pass,pass,pass,
+A-1470_2024-117#A3,pass,pass,pass,
+A-1470_2024-128#A3,fail,pass,fail,text_ok fail: OCR đổi '≤ 5% glucid' (ảnh tr.23) thành '< 5%'
+A-1470_2024-130#A3,fail,pass,fail,text_ok fail: OCR đổi '≤ 5% glucid' (ảnh tr.23) thành '< 5%'
+A-1470_2024-134#A3,pass,pass,pass,
+A-1470_2024-150#A3,pass,pass,pass,
+A-1470_2024-152#A3,pass,pass,pass,
+A-1470_2024-153#A3,pass,pass,pass,
+A-1470_2024-155#A3,pass,pass,pass,
+A-1470_2024-192#A3,pass,pass,pass,
+A-1470_2024-207#A3,fail,pass,fail,"text_ok fail: OCR đổi '≥ 11,1 mmol/L' (ảnh tr.29, 3 chỗ) thành '=' (1 chỗ) và '>' (2 chỗ)"

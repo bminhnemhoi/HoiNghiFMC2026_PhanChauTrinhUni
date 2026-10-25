@@ -1,0 +1,41 @@
+atom_id,short_unambiguous,vignette_unambiguous,population,verdict,reason
+A-2131_2026-p034-031,pass,pass,pass,pass,
+A-2131_2026-p034-079,pass,pass,pass,pass,
+A-2131_2026-p034-082,pass,pass,pass,pass,
+A-2131_2026-p034-146,pass,pass,pass,pass,
+A-2131_2026-p034-153,pass,pass,pass,pass,
+A-2131_2026-p034-168,pass,pass,pass,pass,
+A-2131_2026-p034-271,fail,fail,pass,fail,"short+vignette: p83 PL5 BiPAP o nguoi benh suy ho hap man PaCO2>=53 cung ap dung cho tang CO2 man ngoai dot cap; cau khong phan biet voi 5.3.7 (>50, tai nha)"
+A-2131_2026-p067-046,pass,pass,pass,pass,
+A-2131_2026-p067-047,pass,pass,pass,pass,
+A-2131_2026-p067-048,fail,fail,pass,fail,"short+vignette: p66 5.3.7 tho may KXN tai nha khi tang CO2 man PaCO2>50 cung dung cho cung quan the (suy HH man, ngoai dot cap, phong kham); 50 va 53 deu theo BYT"
+A-2131_2026-p067-067,pass,pass,pass,pass,
+A-2131_2026-p067-072,unsure,unsure,pass,unsure,"p84 SpO2>92 khi BiPAP, nhung p41/p98 BYT dat muc tieu SpO2 88-92% o nguoi co nguy co tang PaCO2 (vignette: dot cap tang CO2) - gia tri nuoc ngoai 88-92 co the cung dung theo BYT"
+A-2131_2026-p067-175,pass,pass,pass,pass,
+A-2147_2026-p032-020,pass,pass,pass,pass,
+A-2147_2026-p032-160,pass,pass,pass,pass,
+A-2147_2026-p032-171,pass,pass,pass,pass,
+A-2147_2026-p032-175,unsure,unsure,pass,unsure,p47 cung nhom <65 khong benh kem: neu nhieu kha nang H. influenzae nen dung amoxicillin/clavulanic (moh_neighbour); cau khong loai tru dieu kien nay
+A-2147_2026-p032-176,pass,pass,pass,pass,
+A-2147_2026-p032-207,pass,pass,unsure,unsure,"population: cau hoi neu san ""trong 24h dau"" (VI/EN, ca vignette) - goi y gia tri ""nen dung som"""
+A-2147_2026-p032-208,pass,pass,pass,pass,
+A-2147_2026-p032-389,pass,pass,pass,pass,
+A-2147_2026-p032-390,pass,pass,pass,pass,
+A-2147_2026-p032-391,pass,pass,pass,pass,
+A-2147_2026-p032-398,pass,pass,pass,pass,
+A-2147_2026-p032-508,pass,pass,pass,pass,
+A-2147_2026-p063-018,pass,pass,pass,pass,
+A-2388_2024-p001-002,pass,pass,pass,pass,
+A-2388_2024-p001-081,fail,pass,pass,fail,"short: quan the ""kem hoac khong kem DTD"" gom BN DTD tip 2 + BTM, p46 (4.5.3.3) BYT liet ke canagliflozin 100mg -> gia tri nuoc ngoai canagliflozin cung dung; vignette khong DTD nen pass"
+A-2388_2024-p001-103,pass,pass,pass,pass,
+A-2388_2024-p001-108,pass,pass,pass,pass,
+A-2388_2024-p001-110,pass,pass,pass,pass,
+A-2388_2024-p033-108,pass,pass,pass,pass,
+A-2388_2024-p033-129,pass,pass,pass,pass,
+A-2388_2024-p033-164,pass,pass,pass,pass,
+A-2388_2024-p033-166,pass,pass,pass,pass,
+A-2388_2024-p033-269,fail,fail,pass,fail,"p32 4.1.2.1 ""Chi nen dieu tri BN BTM kem tang uric acid co trieu chung"" -> khong dieu tri o BN khong trieu chung (gia tri US) cung dung theo BYT, mau thuan voi ""chua du bang chung; ca the hoa"" p51"
+A-2388_2024-p033-273,pass,pass,pass,pass,
+A-2388_2024-p033-347,pass,pass,pass,pass,
+A-2388_2024-p033-348,pass,pass,pass,pass,
+A-2388_2024-p033-350,pass,pass,pass,pass,

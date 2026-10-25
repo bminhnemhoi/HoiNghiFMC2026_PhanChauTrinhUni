@@ -1,0 +1,41 @@
+atom_id,short_unambiguous,vignette_unambiguous,population,verdict,reason
+A-3610_2015-p001-234,pass,pass,pass,pass,
+A-3610_2015-p034-030,pass,pass,pass,pass,
+A-3610_2015-p034-031,pass,pass,pass,pass,
+A-3610_2015-p034-033,pass,pass,pass,pass,
+A-3610_2015-p034-034,pass,pass,pass,pass,
+A-3610_2015-p034-057,pass,pass,pass,pass,
+A-3610_2015-p034-058,pass,pass,pass,pass,
+A-3610_2015-p034-069,pass,pass,pass,pass,
+A-3610_2015-p034-085,pass,pass,pass,pass,
+A-3610_2015-p034-121,pass,fail,pass,fail,vignette: BV huyện ED; tr.57 mục 4.2 Tại bệnh viện than hoạt 50-100 g → giá trị WHO 50-100 g cũng đúng theo BYT cho bối cảnh này
+A-3610_2015-p034-126,pass,pass,pass,pass,
+A-3610_2015-p034-136,pass,fail,pass,fail,"vignette: BV huyện gọi là tuyến cơ sở nhưng tr.63 4.2 ""Tại bệnh viện (các tuyến)"" than hoạt 1 g/kg → 50-100 g có thể đúng (không nêu cân nặng)"
+A-3610_2015-p034-150,pass,pass,pass,pass,
+A-3610_2015-p034-154,pass,pass,pass,pass,
+A-3610_2015-p067-005,pass,fail,pass,fail,"vignette: BV huyện; tr.69 4.3 ""Tại Bệnh viện các tuyến"" pha 40-50 g than hoạt trước rửa dạ dày → 50 g (WHO 50-100) cũng đúng"
+A-3610_2015-p067-028,unsure,unsure,pass,unsure,"tr.70 liệt kê ""Noradrenalin, Dopamin, …"" (danh sách mở) → không loại trừ được adrenalin (WHO)"
+A-3610_2015-p067-038,pass,fail,pass,fail,"vignette: BV huyện; tr.74 tại viện ""Benzodiazepin tiêm bắp/TM"" (nhóm) → lorazepam/clonazepam (WHO) cũng đúng theo BYT"
+A-3610_2015-p067-040,pass,pass,pass,pass,
+A-3610_2015-p067-043,pass,pass,pass,pass,
+A-3610_2015-p067-047,pass,pass,pass,pass,
+A-3610_2015-p067-060,pass,pass,pass,pass,
+A-3610_2015-p067-113,pass,pass,pass,pass,
+A-3610_2015-p067-124,pass,pass,pass,pass,
+A-3610_2015-p067-145,unsure,unsure,pass,unsure,"tr.99 ""các thuốc vận mạch như noradrenalin, dopamin"" (ví dụ, không đóng) → adrenalin (OTHER/WHO) không chắc sai theo BYT"
+A-3610_2015-p100-030,pass,pass,pass,pass,
+A-3610_2015-p100-063,pass,pass,pass,pass,
+A-3610_2015-p100-139,pass,pass,pass,pass,
+A-3610_2015-p100-143,pass,pass,pass,pass,
+A-3610_2015-p133-008,pass,pass,pass,pass,
+A-3610_2015-p133-009,pass,pass,pass,pass,
+A-3610_2015-p133-091,pass,pass,pass,pass,
+A-3610_2015-p133-095,pass,pass,pass,pass,
+A-3610_2015-p133-115,pass,pass,pass,pass,
+A-3610_2015-p133-116,pass,pass,pass,pass,
+A-3610_2015-p133-129,pass,pass,pass,pass,
+A-3610_2015-p166-006,pass,pass,pass,pass,
+A-3610_2015-p166-105,pass,pass,pass,pass,
+A-3610_2015-p166-221,pass,pass,pass,pass,
+A-3610_2015-p166-223,pass,unsure,pass,unsure,"vignette không nói liều nhắc lại 0,8-1,2 mg; tr.197 ""không có tác dụng → thêm 2 mg cách 2-3 phút"" có thể áp dụng → 2-3 phút (WHO) cũng đúng"
+A-3610_2015-p199-017,pass,pass,pass,pass,

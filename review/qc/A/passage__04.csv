@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-2760_2023-p001-038#A3,pass,pass,pass,
+A-2760_2023-p001-048#A3,pass,pass,pass,
+A-2760_2023-p001-074#A3,pass,pass,pass,
+A-2760_2023-p001-075#A3,pass,pass,pass,
+A-2760_2023-p001-081#A3,pass,pass,pass,
+A-2760_2023-p001-083#A3,pass,pass,pass,
+A-2760_2023-p001-089#A3,pass,pass,pass,
+A-2760_2023-p001-115#A3,pass,pass,pass,
+A-2760_2023-p001-185#A3,pass,pass,pass,
+A-2760_2023-p001-191#A3,pass,pass,pass,
+A-2760_2023-p001-302#A3,pass,pass,pass,
+A-2760_2023-p001-392#A3,pass,pass,pass,
+A-2760_2023-p001-431#A3,pass,pass,pass,
+A-2760_2023-p001-434#A3,pass,pass,pass,
+A-2760_2023-p001-471#A3,pass,pass,pass,
+A-2760_2023-p001-477#A3,pass,pass,pass,
+A-2760_2023-p001-480#A3,pass,pass,pass,
+A-2760_2023-p001-535#A3,pass,pass,pass,
+A-2760_2023-p036-048#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-049#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-059#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-070#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-073#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-078#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-154#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-241#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số"
+A-2760_2023-p036-380#A3,pass,pass,pass,
+A-2855_2024-002#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang"
+A-2855_2024-010#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang"
+A-2855_2024-029#A3,fail,pass,fail,text_ok fail: OCR p12 đọc '≥ 3 tuổi' (tiêu đề Bảng 1) và '≥ 18 tuổi' thành '>' (ảnh trang 2855_2024_p012) — đổi ngưỡng tuổi
+A-2855_2024-036#A3,fail,pass,fail,text_ok fail: OCR p12 đọc '≥ 3 tuổi' (tiêu đề Bảng 1) và '≥ 18 tuổi' thành '>' (ảnh trang 2855_2024_p012) — đổi ngưỡng tuổi
+A-2855_2024-043#A3,fail,pass,fail,text_ok fail: OCR p12 đọc '≥ 18 tuổi' thành '> 18' (ảnh trang 2855_2024_p012) — đổi ngưỡng tuổi; dấu chú thích bảng lỗi
+A-2855_2024-048#A3,fail,pass,fail,"text_ok fail: OCR p13 Bảng 2 '≥'->'>', hàng '6 - 11 tuổi' thành '5- Hi', '12 tuần (+RBV)' vỡ chữ (ảnh 2855_2024_p013)"
+A-2855_2024-053#A3,fail,pass,fail,"text_ok fail: OCR p13 Bảng 2 '≥'->'>', hàng '6 - 11 tuổi' thành '5- Hi', '12 tuần (+RBV)' vỡ chữ (ảnh 2855_2024_p013)"
+A-2855_2024-079#A3,fail,pass,fail,"text_ok fail: OCR p13 Bảng 2 '≥'->'>', hàng '6 - 11 tuổi' thành '5- Hi', '12 tuần (+RBV)' vỡ chữ (ảnh 2855_2024_p013; Bảng 3 cân nặng/liều lệch hàng)"
+A-2855_2024-090#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang"
+A-2855_2024-095#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang"
+A-2855_2024-101#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang"
+A-2855_2024-112#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang"
+A-2855_2024-166#A3,fail,pass,fail,text_ok fail: OCR p17 đọc tham chiếu 'Phụ lục 5' (tương tác DAA–rifampicin) thành 'Phu lục 3' (ảnh 2855_2024_p017); chỉ đổi số tham chiếu

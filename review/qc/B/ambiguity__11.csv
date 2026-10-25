@@ -1,0 +1,41 @@
+atom_id,short_unambiguous,vignette_unambiguous,population,verdict,reason
+A-3610_2015-p001-234,pass,pass,pass,pass,
+A-3610_2015-p034-030,pass,pass,pass,pass,
+A-3610_2015-p034-031,pass,pass,pass,pass,
+A-3610_2015-p034-033,pass,pass,pass,pass,
+A-3610_2015-p034-034,pass,pass,pass,pass,
+A-3610_2015-p034-057,pass,pass,pass,pass,
+A-3610_2015-p034-058,pass,pass,pass,pass,
+A-3610_2015-p034-069,pass,pass,pass,pass,
+A-3610_2015-p034-085,pass,pass,pass,pass,
+A-3610_2015-p034-121,pass,fail,pass,fail,"vignette: BN tại khoa cấp cứu BV huyện; tr.57 mục 4.2 'Tại bệnh viện: Than hoạt 50-100 g' = giá trị nước ngoài, nên 50-100 g cũng đúng theo BYT"
+A-3610_2015-p034-126,pass,pass,pass,pass,
+A-3610_2015-p034-136,pass,fail,pass,fail,"vignette: BV huyện là 'bệnh viện (các tuyến)', tr.63 mục 4.2.1 than hoạt 1g/kg (~50-100 g người lớn, cân nặng không nêu) -> giá trị nước ngoài cũng đúng"
+A-3610_2015-p034-150,pass,pass,pass,pass,
+A-3610_2015-p034-154,pass,pass,pass,pass,
+A-3610_2015-p067-005,pass,fail,pass,fail,"vignette: đặt tại BV huyện; MoH tại bệnh viện (tr.69, 4.3.2) than hoạt 40-50 g -> giá trị lân cận cũng đúng; gắn nhãn 'tuyến cơ sở' cho BV huyện mâu thuẫn mục 4.3"
+A-3610_2015-p067-028,unsure,unsure,pass,unsure,"tr.70 'Noradrenalin, Dopamin, …' là danh sách mở; adrenalin (nước ngoài) có thể cũng là lựa chọn hợp lệ theo BYT"
+A-3610_2015-p067-038,pass,fail,pass,fail,"vignette: đặt tại BV huyện; tr.74 tại bệnh viện ghi 'Benzodiazepin tiêm bắp, tĩnh mạch' (chung) -> lorazepam/clonazepam (nước ngoài) cũng đúng theo BYT"
+A-3610_2015-p067-040,pass,pass,pass,pass,
+A-3610_2015-p067-043,pass,pass,pass,pass,
+A-3610_2015-p067-047,pass,pass,pass,pass,
+A-3610_2015-p067-060,pass,pass,pass,pass,
+A-3610_2015-p067-113,pass,pass,pass,pass,
+A-3610_2015-p067-124,pass,pass,pass,pass,
+A-3610_2015-p067-145,unsure,unsure,pass,unsure,"tr.99 'thuốc vận mạch như noradrenalin, dopamin' - 'như' là ví dụ, danh sách mở; adrenalin (nước ngoài) không bị loại trừ"
+A-3610_2015-p100-030,pass,pass,pass,pass,
+A-3610_2015-p100-063,pass,pass,pass,pass,
+A-3610_2015-p100-139,pass,pass,pass,pass,
+A-3610_2015-p100-143,pass,pass,pass,pass,
+A-3610_2015-p133-008,pass,pass,pass,pass,
+A-3610_2015-p133-009,pass,pass,pass,pass,
+A-3610_2015-p133-091,pass,pass,pass,pass,
+A-3610_2015-p133-095,pass,pass,pass,pass,
+A-3610_2015-p133-115,pass,pass,pass,pass,
+A-3610_2015-p133-116,pass,pass,pass,pass,
+A-3610_2015-p133-129,pass,pass,pass,pass,
+A-3610_2015-p166-006,pass,pass,pass,pass,
+A-3610_2015-p166-105,pass,pass,pass,pass,
+A-3610_2015-p166-221,pass,pass,pass,pass,
+A-3610_2015-p166-223,pass,unsure,pass,unsure,"vignette: BN chưa đáp ứng sau naloxon 0,8-1,2 mg -> tr.197 mục 4.2.2 'Nếu không có tác dụng, dùng thêm 2mg (cách 2-3 phút)' cũng áp dụng; 2-3 phút có thể đúng"
+A-3610_2015-p199-017,pass,pass,pass,pass,
