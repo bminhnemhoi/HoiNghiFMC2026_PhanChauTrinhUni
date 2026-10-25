@@ -35,3 +35,17 @@ def test_second_implausible_rating_gives_no_decoy(monkeypatch):
     assert [r["atom_id"] for r in rows] == ["A-1"] and rows[0]["decoy"] == d2 and rows[0]["round"] == 1
     again = R.run([_atom(d2, decoy_plausible=False)], {"A-1": rows[0]})
     assert again[0]["decoy"] == [] and again[0]["round"] == 2
+
+
+
+def test_rounds_are_applied_in_order(monkeypatch):
+    """Round 2 starts from the decoy round 1 produced: a second implausible rating removes the decoy (D53)."""
+    import vnsoc.match.decoys as D
+
+    monkeypatch.setattr(D, "check_decoy", lambda a: [])
+    d0, d1 = [{"lo": 0.3, "hi": 0.3, "unit": "mg"}], [{"lo": 30, "hi": 30, "unit": "mg"}]
+    rows = [{"atom_id": "A-1", "from_decoy": d0, "decoy": d1, "rule": "rounded", "round": 1},
+            {"atom_id": "A-1", "from_decoy": d1, "decoy": [], "rule": "không tạo lại lần nữa", "round": 2}]
+    assert R.apply(_atom(d0), {"A-1": rows[:1]})["decoy"] == d1
+    out = R.apply(_atom(d0), {"A-1": rows})
+    assert out["decoy"] == [] and out["extraction"]["decoy_rule"].startswith("none")

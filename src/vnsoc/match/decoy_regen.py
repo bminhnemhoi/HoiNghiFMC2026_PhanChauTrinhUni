@@ -25,21 +25,34 @@ def regen_file(root=None) -> Path:
     return paths(root).root / "data" / "interim" / "decoy_regenerated.jsonl"
 
 
-def load(root=None) -> dict[str, dict]:
+def load(root=None) -> dict[str, list[dict]]:
+    """{atom_id: [rows in file order]} — the rounds of an atom are applied in order (round 2 starts from the decoy
+    round 1 produced)."""
     f = regen_file(root)
-    out: dict[str, dict] = {}
+    out: dict[str, list[dict]] = {}
     for x in f.read_text(encoding="utf-8").splitlines() if f.exists() else []:
         if x.strip():
             r = json.loads(x)
-            out[r["atom_id"]] = r                        # the last round for the atom
+            out.setdefault(r["atom_id"], []).append(r)
     return out
 
 
-def apply(atom: dict, regen: dict[str, dict]) -> dict:
+def _rows(regen: dict, aid) -> list[dict]:
+    v = regen.get(aid)
+    return [] if not v else [v] if isinstance(v, dict) else list(v)
+
+
+def apply(atom: dict, regen: dict[str, list[dict]]) -> dict:
+    """Apply the atom's regeneration rounds in order; each round is used only if it starts from the current decoy."""
+    for r in _rows(regen, atom.get("atom_id")):
+        atom = _apply_one(atom, r)
+    return atom
+
+
+def _apply_one(atom: dict, r: dict) -> dict:
     from vnsoc.match.decoys import check_decoy
 
-    r = regen.get(atom.get("atom_id"))
-    if not r or (atom.get("decoy") or []) != r.get("from_decoy"):
+    if (atom.get("decoy") or []) != r.get("from_decoy"):
         return atom
     ex = dict(atom.get("extraction") or {})
     if not r.get("decoy"):
@@ -63,7 +76,7 @@ def run(atoms: list[dict], regen: dict[str, dict]) -> list[dict]:
     for a in sorted(atoms, key=lambda x: x["atom_id"]):
         if a.get("conflict_status") != "conflict" or not a.get("decoy") or a.get("decoy_plausible") is not False:
             continue
-        prev = regen.get(a["atom_id"])
+        prev = (_rows(regen, a["atom_id"]) or [None])[-1]
         rnd = (prev or {}).get("round", 0) + 1
         if prev and prev.get("decoy") == a["decoy"]:
             rows.append({"atom_id": a["atom_id"], "from_decoy": a["decoy"], "decoy": [], "round": rnd,

@@ -39,6 +39,9 @@ TASKS = {
     "decoy": {"sample": "decoy_rerate_sample.csv", "key": ("atom_id",),          # re-rating of new decoys (D53)
               "checks": ("tc1", "tc2", "tc3"),
               "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind", "unit", "intervention")},
+    "decoy2": {"sample": "decoy_rerate_sample_2.csv", "key": ("atom_id",),        # second round (D53)
+               "checks": ("tc1", "tc2", "tc3"),
+               "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind", "unit", "intervention")},
     "pairs": {"sample": "pairs_sample.csv", "key": ("atom_id", "record_id"),
               "checks": ("same_question", "foreign_value"),
               "blind": ("atom_id", "record_id", "guideline", "page", "section", "slot_type", "system", "source",
@@ -193,7 +196,7 @@ def main(argv=None) -> int:
     task = a.arg
     if a.cmd == "decoy-sample":
         rows = decoy_sample(ROOT / "data" / "interim" / "atoms_matched.jsonl")
-        f = qc / TASKS["decoy"]["sample"]
+        f = qc / TASKS[task]["sample"]
         if f.exists():
             raise SystemExit(f"đã có {f.name} (một vòng chấm lại; vòng sau dùng tên khác)")
         with f.open("w", encoding="utf-8", newline="") as h:
@@ -203,9 +206,9 @@ def main(argv=None) -> int:
         print(f"{len(rows)} mồi chưa có điểm -> {f.relative_to(ROOT)}")
         return 0
     if a.cmd == "decoy-ratings":
-        with (qc / TASKS["decoy"]["sample"]).open(encoding="utf-8", newline="") as h:
+        with (qc / TASKS[task]["sample"]).open(encoding="utf-8", newline="") as h:
             dec = {r["atom_id"]: json.loads(r["decoy"]) for r in csv.DictReader(h)}
-        with (qc / "decoy_final.csv").open(encoding="utf-8", newline="") as h:
+        with (qc / f"{task}_final.csv").open(encoding="utf-8", newline="") as h:
             fin = list(csv.DictReader(h))
         out = ROOT / "review" / "adjudication" / "decoy_ratings.jsonl"
         rows = [{"atom_id": r["atom_id"], "decoy": dec[r["atom_id"]],

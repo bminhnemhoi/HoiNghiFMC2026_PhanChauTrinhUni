@@ -66,7 +66,7 @@ def finalize_all(atoms: list[dict], bounds: dict[str, dict] | None = None, verif
     """Finalize every atom (tolerance and status by vnsoc.grade) and add the derived fields. `bounds`: valid_from upper
     bounds (D50). `verify` (verify_span.verify_atom-like) sets span_verified by code for atoms whose parts did not
     record it (the merge verified them; 3,488 atoms of 9 documents lacked the flag on 25/10)."""
-    from vnsoc.match.atom_flags import family_id, k_foreign, us_unique
+    from vnsoc.match.atom_flags import family_id, k_foreign, roundness_ok, us_unique
     from vnsoc.match.decoys import finalize
 
     out = []
@@ -82,6 +82,7 @@ def finalize_all(atoms: list[dict], bounds: dict[str, dict] | None = None, verif
         conflict = b["conflict_status"] == "conflict"
         b["conflict_family"] = family_id(b) if conflict else None
         b["k_foreign"] = k_foreign(b) if conflict else 0
+        b["roundness_ok"] = roundness_ok(b)           # code-derived; regenerated decoys bypass the rule
         b["us_unique"] = bool(us_unique(b)) if conflict else False
         b["confirmatory_eligible"] = eligible(b)
         out.append(b)
