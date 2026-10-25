@@ -1,0 +1,41 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason
+A-5968_2021-p117-247,pass,pass,pass,pass,pass,
+A-3610_2015-p166-123,pass,pass,pass,pass,pass,
+A-1857_2022-151,pass,pass,unsure,pass,unsure,"population: chỉ nêu 'mất bù'; trang 14 liệt kê 3 chống chỉ định (mất bù, nhịp chậm, hen phế quản), điều kiện bị chọn một phần."
+A-3377_2023-078,pass,pass,pass,pass,pass,
+A-5642_2015-p030-124,pass,pass,pass,pass,pass,
+A-2855_2024-278,pass,pass,pass,pass,pass,
+A-5642_2015-p059-006,pass,pass,pass,pass,pass,
+A-3192_2010-167,pass,pass,pass,pass,pass,
+A-162_2024-p037-181,pass,pass,pass,pass,pass,
+A-1857_2022-061,pass,pass,pass,pass,pass,
+A-5481_2020-p053-136,pass,pass,pass,pass,pass,
+A-1019_2025-040,pass,pass,pass,pass,pass,
+A-5904_2019-p035-032,pass,pass,pass,pass,pass,
+A-5904_2019-p001-089,pass,pass,pass,pass,pass,
+A-678_2025-017,pass,pass,pass,pass,pass,
+A-TT51_2017-086,pass,pass,pass,pass,pass,
+A-3312_2024-p091-142,pass,pass,pass,pass,pass,
+A-2147_2026-p063-320,pass,pass,unsure,fail,fail,"slot: khoảng cách liều mỗi 8h là lịch/tần suất, không phải duration; population: 'VPMPCĐ' không có trong Phụ lục 1 (trang 73) tổng quát suy thận."
+A-2388_2024-p033-017,pass,pass,pass,pass,pass,
+A-3312_2024-p121-047,pass,pass,pass,pass,pass,
+A-2147_2026-p032-171,pass,pass,pass,pass,pass,
+A-1154_2024-369,pass,pass,pass,pass,pass,
+A-2760_2023-p071-158,pass,pass,pass,pass,pass,
+A-3377_2023-193,pass,pass,pass,pass,pass,
+A-2760_2023-p001-443,pass,unsure,pass,pass,unsure,values: câu gốc có nhánh 'hoặc' Hct giảm >20% so với lúc vào sốc; chỉ ghi <35% (trang 29).
+A-5642_2015-p030-122,pass,pass,pass,pass,pass,
+A-2388_2024-p033-129,pass,pass,pass,pass,pass,
+A-5968_2021-p117-389,pass,pass,pass,pass,pass,
+A-5968_2021-p117-231,pass,pass,pass,pass,pass,
+A-1740_2026-p022-244,pass,pass,pass,pass,pass,
+A-5481_2020-p001-052,pass,pass,pass,pass,pass,
+A-1857_2022-011,pass,pass,pass,pass,pass,
+A-TT51_2017-040,pass,pass,pass,pass,pass,
+A-5968_2021-p030-052,pass,pass,pass,pass,pass,
+A-3312_2024-p061-048,pass,pass,unsure,pass,unsure,population: span 'không rõ nguyên nhân hoặc tăng đông nhẹ' nhưng chỉ ghi tăng đông nhẹ (trang 69).
+A-2388_2024-p065-188,pass,unsure,unsure,pass,unsure,"values: bỏ grazoprevir/elbasvir (chỉ 1a,1b,4) có trong span; population: ngoặc 'kiểu gen không phải 1a,1b,4' tự mâu thuẫn (trang 80)."
+A-2388_2024-p097-072,pass,pass,pass,pass,pass,
+A-162_2024-p109-063,pass,pass,pass,pass,pass,
+A-2760_2023-p001-065,pass,pass,pass,pass,pass,
+A-2147_2026-p032-389,pass,unsure,pass,pass,unsure,values: '<=3 tuần' trộn mốc 2 tuần mặc định với 3 tuần khi viêm nhiều thùy; population ghi nhiều thùy (trang 53).

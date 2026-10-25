@@ -1,0 +1,12 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-6101_2019-006,pass,pass,pass,pass,
+A-678_2025-037,pass,fail,pass,fail,Mồi 'lúc đi ngủ' (NPH insulin) không phải thời điểm thai kỳ; vô lý về tham số.
+A-678_2025-038,pass,pass,pass,pass,
+A-678_2025-044,pass,unsure,pass,unsure,"Mồi 36 giờ (mất dấu '≤'); cửa sổ tiêm liều sơ sinh đã biết chỉ 12 hoặc 24 giờ, 36 giờ không vô lý hẳn."
+A-678_2025-077,pass,unsure,pass,unsure,"Khoảng cách tối đa 20 ngày vượt mốc đã biết (9, 14 ngày); số có thể chấp nhận về sinh lý nhưng chưa từng dùng."
+A-678_2025-122,pass,fail,pass,fail,Mồi adrenalin khí dung không phải phác đồ ARV.
+A-678_2025-140,pass,unsure,pass,unsure,Mồi '≥2 tuần' chiều ngược với '≤4 tuần' (điều trị muộn); mốc đã biết 30 ngày/4 tuần.
+A-TT51_2017-018,pass,pass,pass,pass,
+A-TT51_2017-033,pass,pass,pass,pass,
+A-TT51_2017-068,pass,pass,pass,pass,
+A-TT51_2017-091,pass,pass,pass,pass,

@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-2855_2024-223,pass,fail,pass,fail,G/P điều trị lại dùng 8–16 tuần; 4 tuần ngoài khoảng từng dùng.
+A-2855_2024-227,pass,fail,pass,fail,G/P điều trị lại dùng 8–16 tuần; 4 tuần ngoài khoảng từng dùng.
+A-2855_2024-231,pass,fail,pass,fail,G/P điều trị lại dùng 8–16 tuần; 4 tuần ngoài khoảng từng dùng.
+A-2855_2024-233,pass,fail,pass,fail,G/P điều trị lại dùng 8–16 tuần; 4 tuần ngoài khoảng từng dùng.
+A-2892_2022-004,pass,fail,pass,fail,"BMI 15–20 là thiếu cân/bình thường, không phải mức béo phì độ I (25–29,9)."
+A-2892_2022-005,fail,fail,pass,fail,"Nguồn là ngưỡng ≥30; mồi là khoảng 10–20, khác độ chi tiết; BMI 10–20 vô lý cho béo phì độ II."
+A-2892_2022-012,pass,fail,pass,fail,Ngưỡng BMI dùng thuốc thường 25–30; 20 kg/m2 dưới mọi ngưỡng từng dùng.
+A-2892_2022-055,pass,fail,pass,fail,"Ngưỡng phẫu thuật giảm cân 30–40; BMI <20 là thiếu cân, vô lý."
+A-292_2024-036,pass,fail,pass,fail,"Ngưỡng mạch xếp độ 3 là 130–170; 95/phút là mạch bình thường, không phải mạch nhanh."
+A-292_2024-067,fail,fail,pass,fail,"Nguồn là khoảng 7–10 ngày; mồi là một số 20 ngày, khác độ chi tiết và ngoài khoảng nghỉ học."
+A-292_2024-259,fail,fail,pass,fail,"Nguồn là khoảng 7–10 ngày; mồi một số 20 ngày, khác độ chi tiết và ngoài khoảng thường dùng."
+A-3192_2010-020,fail,fail,pass,fail,"Nguồn là khoảng HA tâm trương; mồi là một số HATT <120, khác độ chi tiết và khác tham số."
+A-3192_2010-022,pass,fail,pass,fail,HA mục tiêu <140/90 hoặc <130/80; ≤110/75 thấp hơn mọi mục tiêu từng dùng.
+A-3192_2010-058,pass,unsure,pass,unsure,Thời gian kiêng chất kích thích thường 30 phút–2 giờ; 4 giờ hơi vượt khoảng thường dùng.
+A-3192_2010-217,pass,pass,fail,fail,110–120 mmHg trùng ngưỡng THA độ 3 (≥110) cùng bảng ở bối cảnh lân cận.
+A-3312_2024-p001-015,pass,pass,pass,pass,"ABCD2 ngưỡng 3–6 từng dùng; 3 không trùng 4, 5 hay 6."
+A-3312_2024-p031-019,pass,fail,pass,fail,"Mức giảm HATT tối đa so với ban đầu (70–90); mồi 120 là HA tuyệt đối, vô lý."
+A-3312_2024-p061-047,pass,fail,pass,fail,Kháng đông HKTMN 3–12 tháng hoặc suốt đời; 15–17 tháng (từ lao) ngoài khoảng.
+A-3312_2024-p061-048,pass,fail,pass,fail,Kháng đông HKTMN 3–12 tháng hoặc suốt đời; 15–17 tháng (từ lao) ngoài khoảng.
+A-3312_2024-p091-189,pass,unsure,pass,unsure,"Ngưỡng NIHSS tối thiểu thường 6–10; giá trị 2 (mượn từ INR) rất thấp, không chắc từng dùng."
+A-3312_2024-p091-195,pass,fail,pass,fail,HATT mục tiêu sau tái tưới máu 130–180; 60 mmHg vô lý về sinh lý.
+A-3312_2024-p121-064,pass,pass,pass,pass,HATT <150 từng dùng (người ≥60 tuổi); không trùng 140 hay 130.
+A-3312_2024-p121-065,pass,pass,pass,pass,"LDL <1,0 mmol/L (~39 mg/dL) từng dùng trong ESC; khác đơn vị nhưng không trùng 55/70/1,8."
+A-3312_2024-p121-074,fail,fail,pass,fail,"Nguồn là một ngưỡng >14 ngày; mồi là khoảng 16–26 ngày, khác độ chi tiết, ngoài khoảng 1–14 ngày."
+A-3377_2023-040,pass,fail,pass,fail,Adrenalin khí dung không phải thuốc cắt cơn sốt rét; vô lý.
+A-3377_2023-045,fail,fail,pass,fail,"Nguồn là phác đồ nhiều thuốc, mồi một thuốc; adrenalin khí dung không phải thuốc sốt rét."
+A-3377_2023-051,pass,pass,pass,pass,Ngưỡng tuổi 12 tháng hợp lý cho ngưỡng trẻ bú mẹ; không trùng 6 hay 1.
+A-3377_2023-079,fail,fail,pass,fail,"Nguồn là phác đồ nhiều thuốc, mồi một thuốc; adrenalin khí dung không phải thuốc sốt rét."
+A-3377_2023-100,fail,unsure,pass,fail,"Nguồn một số 3 mg/kg, mồi khoảng 4–6 mg/kg; liều tiêm artesunat 2,4–3 mg/kg, 4–6 chưa rõ."
+A-3377_2023-149,pass,unsure,pass,unsure,Tối đa 7 ngày; 9 ngày hơi vượt khoảng từng dùng (5–7 ngày).
+A-3377_2023-231,pass,pass,pass,pass,"Ngưỡng tuổi 4 nằm trong dải ngưỡng nhóm tuổi (3–15); không trùng 8, 3."
+A-3377_2023-240,pass,fail,pass,fail,Doxycyclin dùng cho trẻ >8 (foreign >12); ngưỡng 4 tuổi dưới mọi giá trị từng dùng.
+A-3377_2023-251,pass,fail,pass,fail,Thời gian uống AL là 3 ngày; mồi 24 giờ (1 ngày) khác đơn vị và ngoài khoảng.
+A-3377_2023-269,pass,pass,pass,pass,"1,5 viên có trong Bảng 12 cho nhóm cân khác (khác slot) nên không tính trùng."
+A-3377_2023-272,pass,fail,pass,fail,DHA-PPQ tối đa 5 viên/ngày; 6 viên vượt khoảng bảng 12.
+A-3377_2023-273,pass,fail,pass,fail,DHA-PPQ tối đa 5 viên/ngày; 6 viên vượt khoảng bảng 12.
+A-3377_2023-281,pass,fail,pass,fail,"Quinin tiêm cách nhau 8 giờ; 4 giờ quá dày, không từng dùng."
+A-3610_2015-p001-048,pass,fail,pass,fail,Rửa dạ dày hiệu quả trong 1–6 giờ; 9 giờ vượt khoảng từng dùng.
+A-3610_2015-p001-049,pass,fail,pass,fail,Rửa dạ dày hiệu quả tối đa 6 giờ; 12 giờ vượt khoảng từng dùng.
+A-3610_2015-p001-050,pass,fail,pass,fail,Rửa dạ dày hiệu quả tối đa 6 giờ; 12 giờ vượt khoảng từng dùng.

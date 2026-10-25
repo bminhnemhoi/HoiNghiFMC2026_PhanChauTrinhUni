@@ -1,0 +1,41 @@
+atom_id,span_verbatim,values,population,slot,verdict,reason
+A-2147_2026-p032-373,pass,pass,pass,pass,pass,
+A-3312_2024-p031-018,pass,pass,pass,pass,pass,
+A-2147_2026-p063-186,pass,pass,pass,pass,pass,
+A-2388_2024-p161-010,pass,pass,pass,pass,pass,
+A-1740_2026-p022-055,pass,pass,pass,pass,pass,
+A-162_2024-p109-075,pass,pass,pass,pass,pass,
+A-3312_2024-p031-148,pass,pass,pass,pass,pass,
+A-292_2024-250,pass,pass,pass,pass,pass,
+A-1154_2024-217,pass,fail,pass,pass,fail,Ô values: nguồn ghi HATT ≥170 và/hoặc HATTr ≥110 (tr.17); giá trị '>=170/110' mất nhánh 'và/hoặc'.
+A-162_2024-p109-018,pass,pass,pass,pass,pass,
+A-162_2024-p109-363,pass,pass,pass,pass,pass,
+A-5481_2020-p027-318,pass,pass,unsure,pass,unsure,"Ô population: span nêu cả Na<135 (NaCl 0,9%) lẫn ≥135 (NaCl 0,45%), cùng 250–500 mL/h; population chỉ ghi Na ≥135."
+A-2147_2026-p063-036,pass,pass,pass,pass,pass,
+A-3192_2010-205,pass,pass,pass,pass,pass,
+A-2147_2026-p032-500,pass,pass,pass,pass,pass,
+A-5481_2020-p053-233,pass,pass,pass,pass,pass,
+A-5968_2021-p088-115,pass,pass,pass,pass,pass,
+A-2760_2023-p001-526,pass,pass,pass,pass,pass,
+A-3610_2015-p067-157,pass,pass,pass,pass,pass,
+A-2760_2023-p001-047,pass,pass,unsure,pass,unsure,"Ô population: chỉ định khi có ≥1 trong 6 dấu hiệu; population chỉ ghi 'Hct tăng cao', thu hẹp phạm vi."
+A-3377_2023-047,pass,pass,fail,pass,fail,"Ô population: 'không có thai, không cho con bú' là chú ý của primaquin/tafenoquine, không áp dụng cho Pyramax trong span (tr.9)."
+A-5481_2020-p027-144,pass,pass,pass,pass,pass,
+A-5968_2021-p059-193,pass,pass,pass,pass,pass,
+A-2388_2024-p097-290,pass,pass,pass,pass,pass,
+A-2131_2026-p067-141,pass,pass,pass,pass,pass,
+A-5968_2021-p088-134,pass,pass,pass,pass,pass,
+A-1154_2024-012,pass,pass,unsure,pass,unsure,Ô population: 'trước sinh' không có trong mục 2.1–2.2 (chẩn đoán đến <6 tuần sau sinh) trang 7.
+A-5968_2021-p088-230,pass,pass,pass,pass,pass,
+A-1740_2026-p001-062,pass,pass,pass,pass,pass,
+A-2388_2024-p097-076,pass,pass,unsure,pass,unsure,"Ô population: MRI chỉ định khi nghi phình ĐM chủ HOẶC theo dõi tiến triển, xem xét can thiệp; chỉ ghi nhánh 'xem xét can thiệp'."
+A-2388_2024-p161-110,pass,pass,unsure,pass,unsure,"Ô population: câu prednisolon (giảm 1mg/2 tháng) đứng sau cột AZA, không rõ chỉ thuộc phác đồ AZA như ghi (tr.171 Bảng 53)."
+A-2388_2024-p097-089,pass,pass,pass,pass,pass,
+A-2147_2026-p063-139,pass,pass,pass,pass,pass,
+A-2388_2024-p097-215,pass,pass,pass,pass,pass,
+A-2147_2026-p032-325,pass,pass,unsure,pass,unsure,"Ô population: condition ghi 'có kháng sinh đồ' nhưng population ghi 'không có kháng sinh đồ'; span có 3 điều kiện, chỉ ghi 1."
+A-2147_2026-p063-183,pass,pass,pass,pass,pass,
+A-1740_2026-p001-079,pass,pass,pass,pass,pass,
+A-162_2024-p001-055,pass,pass,pass,pass,pass,
+A-5642_2015-p059-136,pass,pass,pass,pass,pass,
+A-2131_2026-p034-276,pass,pass,pass,pass,pass,

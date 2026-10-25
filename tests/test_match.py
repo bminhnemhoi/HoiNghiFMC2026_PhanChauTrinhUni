@@ -109,3 +109,17 @@ def test_audit_removes_atoms_and_rates_only_the_rated_decoy():
     assert kept[1]["context_checked"] == "pass" and kept[1]["decoy_plausible"] is None
     rerated, _ = apply_audit(atoms, {"A-3"}, cpass, [{"atom_id": "A-2", "decoy": d2, "plausible": "true", "reason": "ok"}])
     assert rerated[1]["decoy_plausible"] is True and rerated[1]["decoy_plausible_reason"] == "ok"
+
+
+def test_span_verified_set_by_code_only_when_missing():
+    """summary sets span_verified from the code check for atoms whose parts did not record it; a recorded True stays."""
+    calls = []
+
+    def verify(a):
+        calls.append(a["atom_id"])
+        return {"ok": a["atom_id"] == "A-1"}
+
+    out = finalize_all([_atom("A-1", 10, [20]), _atom("A-2", 10, [20]), _atom("A-3", 10, [20], span_verified=True)],
+                       verify=verify)
+    assert [a["span_verified"] for a in out] == [True, False, True] and calls == ["A-1", "A-2"]
+    assert out[0]["extraction"]["span_verified_by"] == "summary"

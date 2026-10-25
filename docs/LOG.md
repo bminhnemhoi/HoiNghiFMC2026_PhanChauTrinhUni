@@ -106,3 +106,4 @@
 - 2026-10-15T00:17:54+07:00 · ĐÓNG BĂNG corpus: manifest_v1.jsonl
 - 2026-10-15T00:18:16+07:00 · T2.7 XONG · Đóng băng kho hướng dẫn (15/10/2026) · data/frozen/manifest_v1.jsonl + SHA256SUMS (25 văn bản trong kho, mọi PDF đã băm; không văn bản ban hành sau 15/10, DR7)
 - 2026-10-15T00:32:39+07:00 · TẠM DỪNG (state/PAUSE)
+- 2026-10-25T22:31:25+07:00 · CHẠY TIẾP (bỏ state/PAUSE)

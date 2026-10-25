@@ -1,7 +1,7 @@
 """Freeze a dataset version into data/frozen/ (never overwrites; appends SHA256SUMS).
 
   $PY -m vnsoc.freeze corpus      # data/interim/manifest.jsonl (+ hashes of data/raw PDFs in the corpus)
-  $PY -m vnsoc.freeze atoms       # data/interim/atoms.jsonl  (schema-validated)
+  $PY -m vnsoc.freeze atoms       # data/interim/atoms_matched.jsonl (schema + atom_flags.freeze_problems = 0)
   $PY -m vnsoc.freeze questions   # data/interim/questions.jsonl + configs/grading.yaml + configs/conditions.yaml
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ from vnsoc.paths import paths
 
 SOURCES = {
     "corpus": [("data/interim/manifest.jsonl", "manifest", "manifest")],
-    "atoms": [("data/interim/atoms.jsonl", "atoms", "atom")],
+    "atoms": [("data/interim/atoms_matched.jsonl", "atoms", "atom")],   # the final set (vnsoc.match.summary)
     "questions": [("data/interim/questions.jsonl", "questions", "question"),
                   ("configs/grading.yaml", "grading", None), ("configs/conditions.yaml", "conditions", None)],
 }
@@ -50,6 +50,13 @@ def freeze(kind: str, root=None) -> list[Path]:
             n, errs = validate_jsonl(schema, str(src))
             if errs:
                 raise SystemExit(f"{src_rel}: {len(errs)} dòng lỗi schema — không đóng băng.\n" + "\n".join(errs[:10]))
+        if kind == "atoms":                    # prereg §3.1 'Freeze checks': refused while any problem remains
+            from vnsoc.match.atom_flags import freeze_problems
+
+            rows = [json.loads(x) for x in src.read_text(encoding="utf-8").splitlines() if x.strip()]
+            probs, _ = freeze_problems(rows)
+            if probs:
+                raise SystemExit(f"{src_rel}: {len(probs)} vấn đề đóng băng — không đóng băng.\n" + "\n".join(probs[:10]))
         v = next_version(frozen, stem)
         dst = frozen / f"{stem}_v{v}{src.suffix}"
         if dst.exists():

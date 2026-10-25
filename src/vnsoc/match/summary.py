@@ -62,12 +62,18 @@ def apply_audit(atoms: list[dict], removals: set[str], cpass: dict[str, dict],
     return kept, gone
 
 
-def finalize_all(atoms: list[dict], bounds: dict[str, dict] | None = None) -> list[dict]:
+def finalize_all(atoms: list[dict], bounds: dict[str, dict] | None = None, verify=None) -> list[dict]:
+    """Finalize every atom (tolerance and status by vnsoc.grade) and add the derived fields. `bounds`: valid_from upper
+    bounds (D50). `verify` (verify_span.verify_atom-like) sets span_verified by code for atoms whose parts did not
+    record it (the merge verified them; 3,488 atoms of 9 documents lacked the flag on 25/10)."""
     from vnsoc.match.atom_flags import family_id, k_foreign, us_unique
     from vnsoc.match.decoys import finalize
 
     out = []
     for a in atoms:
+        if verify is not None and a.get("span_verified") is not True:
+            ok = bool(verify(a).get("ok"))
+            a = dict(a, span_verified=ok, extraction=dict(a.get("extraction") or {}, span_verified_by="summary"))
         bd = (bounds or {}).get(a.get("guideline"))
         if bd and not a.get("valid_from"):              # never overrides a date read from the document
             a = dict(a, valid_from=bd["valid_from"],
@@ -107,8 +113,11 @@ def main(argv=None) -> int:
 
     P = paths()
     src = P.root / "data" / "interim" / "atoms_matched_parts.jsonl"
+    from vnsoc.extract.verify_span import drug_tables, verify_atom
+
+    syn, combos = drug_tables(P.root)
     atoms = finalize_all([json.loads(x) for x in src.read_text(encoding="utf-8").splitlines() if x.strip()],
-                         valid_from_bounds(P.root))
+                         valid_from_bounds(P.root), verify=lambda a: verify_atom(a, P.root, syn, combos))
     adj = P.root / "review" / "adjudication"
     def _rows(f):
         return [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()] if f.exists() else []

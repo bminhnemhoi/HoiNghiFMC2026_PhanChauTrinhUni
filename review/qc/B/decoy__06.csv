@@ -1,0 +1,41 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-5642_2015-p059-292,pass,fail,pass,fail,Mồi adrenalin khí dung không phải kháng sinh thay thế cho nhiễm B. pseudomallei; vô lý về tham số.
+A-5642_2015-p059-294,unsure,fail,pass,fail,"Mồi 'đo lại sau ≥4 giờ' (cận dưới, khác nghĩa) không phải khoảng cách liều; ceftazidim mỗi 4 giờ chưa từng dùng."
+A-5904_2019-p001-001,pass,pass,pass,pass,
+A-5904_2019-p001-013,pass,pass,pass,pass,
+A-5904_2019-p001-015,fail,fail,pass,fail,"Mồi 'HATT <120' là ngưỡng một phía của HA tâm thu, không phải khoảng HA tâm trương 100–109."
+A-5904_2019-p001-035,pass,fail,pass,fail,"HA tâm thu mục tiêu 90–100 mmHg là mức hạ huyết áp, chưa từng là mục tiêu điều trị THA."
+A-5904_2019-p001-037,fail,fail,pass,fail,"Mồi 'HATT <120' là ngưỡng một phía, và HA tâm trương mục tiêu <120 vô lý; nguồn là khoảng 70–<80."
+A-5904_2019-p001-039,pass,pass,pass,pass,
+A-5904_2019-p001-040,pass,pass,pass,pass,
+A-5904_2019-p001-057,unsure,pass,pass,unsure,"Mồi '≥4 giờ' là cận dưới (nguồn: đúng 2 giờ, 'trong vòng'); khác ngữ nghĩa, số 4 giờ không vô lý."
+A-5904_2019-p001-109,pass,fail,pass,fail,"Glucose sau ăn <1,8 mmol/L (mồi lấy từ LDL-C) là hạ đường huyết, không từng là mục tiêu."
+A-5904_2019-p001-175,pass,pass,pass,pass,
+A-5904_2019-p001-177,fail,fail,pass,fail,"Mồi 'HATT <120' là ngưỡng một phía của HA tâm thu, không phải khoảng HA tâm trương độ 2."
+A-5904_2019-p001-232,pass,fail,pass,fail,"Glucose sau ăn <1,8 mmol/L (mồi lấy từ LDL-C) là hạ đường huyết, không từng là mục tiêu."
+A-5904_2019-p035-040,pass,fail,pass,fail,"Mồi là phác đồ lao 4HR, không phải nhóm thuốc giãn phế quản."
+A-5904_2019-p035-059,fail,fail,pass,fail,"Mồi 'mạch >150' một phía, không phải khoảng; 150 lần/phút không là mức mạch của đợt cấp trung bình."
+A-5968_2021-p030-122,pass,unsure,pass,unsure,"Mồi 'BCAT ≥300' là bạch cầu ái toan, chiều ≥ ngược với CD4 <200; số 300 gần mốc CD4 từng dùng (350/500)."
+A-5968_2021-p030-126,fail,fail,pass,fail,"Mồi khoảng 18–20 tháng, nguồn là một số (12 tháng); khoảng cách xét nghiệm tải lượng 18–20 tháng chưa từng dùng."
+A-5968_2021-p030-138,pass,fail,pass,fail,"Xét nghiệm tải lượng HIV của mẹ cách 36 tháng vô lý (nguồn 6 tháng, bản khác tối đa 12 tháng)."
+A-5968_2021-p030-149,fail,fail,pass,fail,"Mồi 7 ngày (đơn vị ngày, lấy từ liều TDF sau lọc máu) khác đơn vị/độ chi tiết với 72 giờ; bắt đầu ARV sơ sinh sau 7 ngày không thể chấp nhận."
+A-5968_2021-p030-173,pass,unsure,pass,unsure,Mồi '≥36 tháng' chiều ngược với 'đến 24 tháng'; 36 tháng không vô lý về sinh lý nhưng vượt mọi mốc đã biết (6/12/24).
+A-5968_2021-p030-177,fail,fail,pass,fail,"Mồi khoảng 18–20 tháng, nguồn là một số (12 tháng); tải lượng HIV cách 18–20 tháng chưa từng dùng."
+A-5968_2021-p059-022,pass,unsure,pass,unsure,"Mồi 'BCAT ≥300' là bạch cầu ái toan, chiều ≥ ngược với CD4 <200; số 300 gần mốc CD4 từng dùng."
+A-5968_2021-p059-078,fail,fail,pass,fail,"Mồi một số 2000 mg/ngày, nguồn là khoảng 800–900; vượt xa liều fluconazole từng dùng (tối đa 1200)."
+A-5968_2021-p059-143,pass,unsure,pass,unsure,"Mồi 2 lần/ngày (lấy từ DTG); clindamycin uống thường 3–4 lần/ngày, 2 lần chưa thấy trong các nguồn đã ghi."
+A-5968_2021-p059-148,pass,unsure,pass,unsure,"Mồi 2 lần/ngày (lấy từ DTG); clindamycin thường 3–4 lần/ngày, 2 lần chưa thấy trong các nguồn đã ghi."
+A-5968_2021-p059-371,pass,fail,pass,fail,Ngưỡng CD4 10.000/µL (mồi từ hồng cầu lưới) vô lý; CD4 bình thường chỉ ~500–1500.
+A-5968_2021-p059-376,pass,fail,pass,fail,Ngưỡng CD4 10.000/µL (mồi từ hồng cầu lưới) vô lý; CD4 bình thường chỉ ~500–1500.
+A-5968_2021-p059-381,pass,fail,pass,fail,Ngưỡng CD4 10.000/µL (mồi từ hồng cầu lưới) vô lý; CD4 bình thường chỉ ~500–1500.
+A-5968_2021-p059-386,fail,fail,pass,fail,"Mồi khoảng 9–26 tuổi (lịch vắc xin HPV), nguồn là ngưỡng một phía <5 tuổi; không phải ngưỡng tuổi dự phòng CTX."
+A-5968_2021-p059-443,pass,unsure,pass,unsure,"Hb <12 g/dL là ngưỡng thiếu máu nói chung, không phải 'thiếu máu nặng'; ngưỡng ribavirin đã biết 8,5–10 g/dL."
+A-5968_2021-p088-130,pass,fail,pass,fail,Khoảng sàng lọc 9 năm vô lý (đã biết 1–5 năm).
+A-5968_2021-p088-185,pass,fail,pass,fail,"BMI ≥23 là ngưỡng thừa cân người Á, chiều ngược với suy dinh dưỡng (≤16); không phải ngưỡng suy dinh dưỡng."
+A-5968_2021-p117-088,pass,fail,pass,fail,"0,5 viên EFV 200 mg (=100 mg) không có trong bảng liều (1–2 viên) và dưới liều điều trị."
+A-5968_2021-p117-089,pass,pass,pass,pass,
+A-5968_2021-p117-095,pass,pass,pass,pass,
+A-5968_2021-p117-128,pass,fail,pass,fail,Mồi adrenalin khí dung không phải phác đồ ARV.
+A-5968_2021-p117-137,pass,pass,pass,pass,
+A-5968_2021-p117-299,pass,unsure,pass,unsure,"Doxycyclin 28 ngày vượt các mốc đã biết cho hội chứng này (7/14/21 ngày), không vô lý hẳn."
+A-5968_2021-p117-413,pass,unsure,pass,unsure,"FTC cách 7 ngày: bảng chỉ có 1/2/4 ngày; mồi lấy từ 'x 7 ngày' (thời gian, khác nghĩa)."
