@@ -1,0 +1,33 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-1154_2024-223,fail,pass,pass,fail,"Mồi 'ít nhất mỗi giờ' (≤1 h) là tần suất, không phải thời gian truyền liều tấn công; sai kiểu/độ chi tiết"
+A-162_2024-p109-073,pass,pass,fail,fail,"3 viên trùng giá trị Bộ Y tế của cùng tham số ở hạng cân 16–<24 kg (02 03 04 05 05), trang 116"
+A-162_2024-p181-089,fail,fail,pass,fail,"Mồi 2600 mg là số đơn, nguồn là khoảng 1500–1600; vượt mức 2000 mg lớn nhất của bảng"
+A-1840_2025-005,pass,fail,pass,fail,"Mồi '> 10 năm' hướng ngược, là thời gian bệnh; ngưỡng tuổi trẻ nguy cơ cúm là <5/<2 tuổi, không dùng >10"
+A-2147_2026-p032-391,pass,fail,pass,fail,10 tuần vượt xa khoảng giai đoạn tấn công (2–6 tuần BYT; ≥4 tuần nước ngoài)
+A-2388_2024-p097-031,fail,fail,pass,fail,"Mồi là khoảng HATTr 90–100 (khoảng vs ngưỡng <120); HATT mục tiêu 90–100 vô lý, khác tham số"
+A-2388_2024-p129-037,fail,fail,pass,fail,"Mồi là khoảng HATTr 90–100 (khoảng vs ngưỡng <120); HATT mục tiêu 90–100 vô lý, khác tham số"
+A-2388_2024-p161-167,fail,fail,pass,fail,"Mồi là khoảng HATTr 90–100 (khoảng vs ngưỡng <120); HATT mục tiêu 90–100 vô lý, khác tham số"
+A-2760_2023-p001-156,pass,fail,pass,fail,"Hct <45% là giá trị bình thường nam trưởng thành; ngưỡng truyền máu SXHD 30–40%, 45% không hợp lý"
+A-2760_2023-p001-228,pass,fail,pass,fail,Hct >25% (CD4% của HIV) không hợp lý làm ngưỡng tiếp tục truyền CPT; BYT/nước ngoài 40–50%
+A-2760_2023-p001-431,pass,fail,pass,fail,"30 ml/kg/h vượt mọi mức dùng 1 giờ đầu (BYT 15–20, nước ngoài 5–10)"
+A-2855_2024-223,fail,fail,pass,fail,"Mồi 2–4 tuần là khoảng, nguồn 12 tuần số đơn; điều trị lại G/P 2–4 tuần không từng dùng (8–24 tuần)"
+A-2855_2024-227,fail,fail,pass,fail,"Mồi 2–4 tuần là khoảng, nguồn 12 tuần số đơn; điều trị lại G/P 2–4 tuần không từng dùng (8–24 tuần)"
+A-2855_2024-231,fail,fail,pass,fail,"Mồi 2–4 tuần là khoảng, nguồn 12 tuần số đơn; điều trị lại G/P 2–4 tuần không từng dùng (8–24 tuần)"
+A-2855_2024-233,fail,fail,pass,fail,"Mồi 2–4 tuần là khoảng, nguồn 12 tuần số đơn; điều trị lại G/P 2–4 tuần không từng dùng (8–24 tuần)"
+A-2892_2022-004,fail,fail,pass,fail,"Mồi 'BMI <20' là ngưỡng một phía, nguồn là khoảng 25–29,9; BMI <20 không thể là béo phì độ I"
+A-2892_2022-005,pass,fail,pass,fail,BMI <20 hướng ngược (nguồn ≥30) và không thể là béo phì độ II
+A-2892_2022-012,pass,fail,pass,fail,BMI <20 hướng ngược (nguồn ≥25); chỉ định thuốc béo phì khi BMI <20 vô lý
+A-3192_2010-217,fail,fail,fail,fail,"Mồi 'HATT <90' là ngưỡng một phía, nguồn khoảng HATTr 90–99; trùng cận dưới 90 của giá trị BYT; sai tham số"
+A-3312_2024-p091-195,pass,fail,pass,fail,"Mồi HATTr ~90 (tham số khác); HATT mục tiêu 90 sau tái tưới máu vô lý (BYT 140–180, ≥150)"
+A-3377_2023-272,pass,fail,pass,fail,6 viên vượt mức tối đa của bảng (5 viên >80 kg); nước ngoài 3 viên
+A-3610_2015-p001-048,pass,unsure,pass,unsure,"8 giờ vượt mốc đã ghi (1, 3, 6 giờ) dù không vô lý về sinh lý; nội dung mồi mượn từ tham số khác"
+A-5481_2020-p001-016,pass,unsure,pass,unsure,55 tuổi ngoài khoảng đã dùng (35–45) nhưng không vô lý; neighbour trống nên không kiểm được trùng
+A-5481_2020-p001-070,pass,unsure,pass,unsure,"HbA1c <6% quá chặt cho người cao tuổi nhiều bệnh (BYT 7,5–8,5); chỉ gặp ở thử nghiệm tích cực, không hẳn vô lý"
+A-5642_2015-p001-108,pass,fail,pass,fail,Mồi 2 ngày (tái khám) không phải thời gian acyclovir; chưa từng dùng <5 ngày cho thể nặng
+A-5642_2015-p030-161,pass,fail,pass,fail,"Mồi '>10 năm' hướng ngược, là thời gian bệnh; trẻ nguy cơ cúm biến chứng là <5 tuổi"
+A-5904_2019-p001-013,fail,fail,fail,fail,"Mồi 'HATT <90' là ngưỡng một phía, nguồn khoảng HATTr 90–99; trùng cận dưới 90; sai tham số"
+A-5904_2019-p001-175,fail,fail,fail,fail,"Mồi 'HATT <90' là ngưỡng một phía, nguồn khoảng HATTr 90–99; trùng cận dưới 90; sai tham số"
+A-5968_2021-p030-138,fail,fail,pass,fail,"Mồi 18–20 tháng là khoảng, nguồn 6 tháng số đơn; khoảng cách tải lượng 18–20 tháng chưa từng dùng (1–12)"
+A-5968_2021-p088-130,pass,fail,pass,fail,10 năm giữa các lần sàng lọc VIA/tế bào học không từng dùng (1–3 năm; HPV 3–5 năm)
+A-5968_2021-p117-088,pass,pass,pass,pass,
+A-5968_2021-p117-299,fail,fail,pass,fail,Mồi 0 ngày ('không cần cách ly') là nội dung khác; doxycyclin không thể 0 ngày (BYT 7–21 ngày)

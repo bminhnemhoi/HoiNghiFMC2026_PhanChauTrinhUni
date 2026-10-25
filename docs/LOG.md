@@ -115,3 +115,4 @@
 - 2026-10-25T22:54:57+07:00 · T3.10 XONG · Nhập kết quả kiểm; độ chính xác trích xuất và ghép (Clopper–Pearson); áp DR1/DR2 · qc.* trong registry (vnsoc.analysis.qc_summary): trích xuất mẫu 1 188/200 (CP 0,898–0,969), mẫu 2 183/200 (0,867–0,950) → DR1 lần 2 tác giả quyết (D54); ghép 90/100 (0,824–0,951); kiểm ngữ cảnh 683/1.042 pass, 448 cặp phủ quyết, 48 mẩu gỡ; 752 xung đột (699 đủ điều kiện), 524 nhóm — DR2 ĐẠT; results/tables/extraction_qc.csv
 - 2026-10-25T22:55:42+07:00 · T3.11 bắt đầu · Nhập nhãn bác sĩ, tính đồng thuận, cờ 'Bộ Y tế chậm hơn bằng chứng'
 - 2026-10-25T22:55:43+07:00 · T3.11 XONG · Nhập nhãn bác sĩ, tính đồng thuận, cờ 'Bộ Y tế chậm hơn bằng chứng' · Không có bác sĩ (HG3.9, DR12): results/tables/clinician_review.csv rỗng có ghi chú; clin.available = 0
+- 2026-10-25T23:04:44+07:00 · nén ngữ cảnh (auto); đang làm: không

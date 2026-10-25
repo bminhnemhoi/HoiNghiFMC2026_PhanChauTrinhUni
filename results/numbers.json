@@ -2742,336 +2742,336 @@
  },
  "qc.context_hi": {
   "display": "0,684",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.6843
  },
  "qc.context_k": {
   "display": "683",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 683
  },
  "qc.context_lo": {
   "display": "0,626",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.6257
  },
  "qc.context_n": {
   "display": "1042",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 1042
  },
  "qc.context_p": {
   "display": "0,655",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.6555
  },
  "qc.extraction1_conflict_hi": {
   "display": "0,984",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.9836
  },
  "qc.extraction1_conflict_k": {
   "display": "95",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 95
  },
  "qc.extraction1_conflict_lo": {
   "display": "0,887",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8872
  },
  "qc.extraction1_conflict_n": {
   "display": "100",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 100
  },
  "qc.extraction1_conflict_p": {
   "display": "0,950",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.95
  },
  "qc.extraction1_hi": {
   "display": "0,969",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.9686
  },
  "qc.extraction1_k": {
   "display": "188",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 188
  },
  "qc.extraction1_lo": {
   "display": "0,898",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8975
  },
  "qc.extraction1_n": {
   "display": "200",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 200
  },
  "qc.extraction1_p": {
   "display": "0,940",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.94
  },
  "qc.extraction1_random_hi": {
   "display": "0,971",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.9714
  },
  "qc.extraction1_random_k": {
   "display": "93",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 93
  },
  "qc.extraction1_random_lo": {
   "display": "0,861",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8611
  },
  "qc.extraction1_random_n": {
   "display": "100",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 100
  },
  "qc.extraction1_random_p": {
   "display": "0,930",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.93
  },
  "qc.extraction2_conflict_hi": {
   "display": "0,984",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.9836
  },
  "qc.extraction2_conflict_k": {
   "display": "95",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 95
  },
  "qc.extraction2_conflict_lo": {
   "display": "0,887",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8872
  },
  "qc.extraction2_conflict_n": {
   "display": "100",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 100
  },
  "qc.extraction2_conflict_p": {
   "display": "0,950",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.95
  },
  "qc.extraction2_hi": {
   "display": "0,950",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.9497
  },
  "qc.extraction2_k": {
   "display": "183",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 183
  },
  "qc.extraction2_lo": {
   "display": "0,867",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8674
  },
  "qc.extraction2_n": {
   "display": "200",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 200
  },
  "qc.extraction2_p": {
   "display": "0,915",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.915
  },
  "qc.extraction2_random_hi": {
   "display": "0,936",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.9364
  },
  "qc.extraction2_random_k": {
   "display": "88",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 88
  },
  "qc.extraction2_random_lo": {
   "display": "0,800",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.7998
  },
  "qc.extraction2_random_n": {
   "display": "100",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 100
  },
  "qc.extraction2_random_p": {
   "display": "0,880",
-  "generated": "2026-10-25T22:54:34+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.88
  },
  "qc.extraction_cp_lower": {
   "display": "0,867",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "lần đo sau cùng (mẫu 2, sau lần sửa 1 của DR1); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8674
  },
  "qc.n_atoms": {
   "display": "15.625",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "mẩu sau kiểm ngữ cảnh",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 15625
  },
  "qc.n_conflict": {
   "display": "752",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "mẩu xung đột sau kiểm ngữ cảnh",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 752
  },
  "qc.n_conflict_eligible": {
   "display": "699",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "đủ điều kiện xác nhận",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 699
  },
  "qc.n_families": {
   "display": "524",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "nhóm xung đột của mẩu đủ điều kiện",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 524
  },
  "qc.n_h1_atoms": {
-  "display": "277",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "display": "278",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "đủ điều kiện + mồi hợp lý (tập H1 trước đóng băng)",
   "source": "src/vnsoc/analysis/qc_summary.py",
-  "value": 277
+  "value": 278
  },
  "qc.n_removed": {
   "display": "48",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "mẩu bị gỡ ở kiểm ngữ cảnh (D51)",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 48
  },
  "qc.pairs_cp_lower": {
   "display": "0,824",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8238
  },
  "qc.pairs_hi": {
   "display": "0,951",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.951
  },
  "qc.pairs_k": {
   "display": "90",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 90
  },
  "qc.pairs_lo": {
   "display": "0,824",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.8238
  },
  "qc.pairs_n": {
   "display": "100",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 100
  },
  "qc.pairs_p": {
   "display": "0,900",
-  "generated": "2026-10-25T22:54:35+07:00",
+  "generated": "2026-10-25T23:04:42+07:00",
   "note": "kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người kiểm",
   "source": "src/vnsoc/analysis/qc_summary.py",
   "value": 0.9

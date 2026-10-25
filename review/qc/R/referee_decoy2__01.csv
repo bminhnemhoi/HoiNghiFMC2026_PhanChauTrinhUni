@@ -1,0 +1,9 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-162_2024-p109-073,pass,pass,fail,fail,"3 viên trùng giá trị Bộ Y tế cùng bảng, cùng thuốc rifapentine 150 mg ở hạng cân lân cận 16–<24 kg (trang 116)."
+A-1840_2025-005,fail,fail,pass,fail,"Mồi '> 10 năm' đảo chiều so sánh (nguồn '<'); ngưỡng tuổi trẻ nguy cơ cúm nặng từng dùng là <2, <5 tuổi, <6 tháng; >10 năm vô lý cho nhóm trẻ."
+A-3377_2023-272,pass,fail,pass,fail,"6 viên DHA-PPQ vượt khoảng từng dùng (½–5 viên, tối đa 5 viên cho >80 kg ở trang 20; nước ngoài 3 viên)."
+A-3610_2015-p001-048,pass,fail,pass,fail,"8 giờ ngoài khoảng thời gian rửa dạ dày từng dùng (60 phút, 1, 3, 6 giờ ở trang 12 và nước ngoài); văn bản mồi mượn từ tham số khác."
+A-5481_2020-p001-016,pass,fail,pass,fail,"≥ 55 tuổi ngoài khoảng tuổi tầm soát ĐTĐ đại trà từng dùng (35–45 tuổi: Bộ Y tế 45, Mỹ 35)."
+A-5481_2020-p001-070,fail,fail,pass,fail,"<6% khác độ chi tiết nguồn (<8,0%, bảng dùng 7,5/8,0/8,5); ngoài khoảng mục tiêu HbA1c từng dùng 7–8,5% và vô lý cho người cao tuổi nhiều bệnh."
+A-5642_2015-p030-161,fail,fail,pass,fail,"Mồi '> 10 năm' đảo chiều so sánh (nguồn 'dưới 5 tuổi'); ngưỡng tuổi trẻ nguy cơ cúm biến chứng từng dùng là <2, <5 tuổi, <6 tháng."
+A-5968_2021-p088-130,pass,fail,pass,fail,"10 năm ngoài khoảng tần suất sàng lọc VIA/tế bào học ở phụ nữ HIV từng dùng (1–3 năm; DNA HPV 3–5 năm, trang 99)."
