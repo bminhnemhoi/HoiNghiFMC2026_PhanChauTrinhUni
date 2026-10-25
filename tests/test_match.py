@@ -123,3 +123,14 @@ def test_span_verified_set_by_code_only_when_missing():
                        verify=verify)
     assert [a["span_verified"] for a in out] == [True, False, True] and calls == ["A-1", "A-2"]
     assert out[0]["extraction"]["span_verified_by"] == "summary"
+
+
+def test_mark_pilot_flags_refound_main_atoms():
+    from vnsoc.match.summary import mark_pilot
+
+    atoms = [{"atom_id": "A-1"}, {"atom_id": "A-2", "extraction": {"x": 1}}]
+    pilots = [{"atom_id": "P-a", "seed_row": 6}, {"atom_id": "P-b", "seed_row": 1}, {"atom_id": "P-c"}]
+    out = mark_pilot(atoms, {"P-a": "A-2", "P-b": "A-2", "P-c": "A-9"}, pilots)
+    assert out[0] == {"atom_id": "A-1"}
+    assert out[1]["pilot"] is True and out[1]["seed_row"] == 1
+    assert out[1]["extraction"] == {"x": 1, "pilot_ids": ["P-a", "P-b"], "seed_rows": [1, 6]}

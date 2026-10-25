@@ -116,3 +116,7 @@
 - 2026-10-25T22:55:42+07:00 · T3.11 bắt đầu · Nhập nhãn bác sĩ, tính đồng thuận, cờ 'Bộ Y tế chậm hơn bằng chứng'
 - 2026-10-25T22:55:43+07:00 · T3.11 XONG · Nhập nhãn bác sĩ, tính đồng thuận, cờ 'Bộ Y tế chậm hơn bằng chứng' · Không có bác sĩ (HG3.9, DR12): results/tables/clinician_review.csv rỗng có ghi chú; clin.available = 0
 - 2026-10-25T23:04:44+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-10-25T23:05:48+07:00 · T3.12 bắt đầu · Đóng băng mẩu v1
+- 2026-10-25T23:05:57+07:00 · ĐÓNG BĂNG atoms: atoms_v1.jsonl
+- 2026-10-25T23:10:12+07:00 · ĐÓNG BĂNG atoms: atoms_v1.jsonl
+- 2026-10-25T23:14:08+07:00 · T3.12 XONG · Đóng băng mẩu v1

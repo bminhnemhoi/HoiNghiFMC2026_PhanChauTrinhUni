@@ -80,6 +80,18 @@ def main(argv=None) -> int:
     put("qc.n_families", n_fam, str(n_fam), "nhóm xung đột của mẩu đủ điều kiện")
     put("qc.n_h1_atoms", len(with_decoy), str(len(with_decoy)), "đủ điều kiện + mồi hợp lý (tập H1 trước đóng băng)")
     put("qc.n_atoms", len(atoms), f"{len(atoms):,}".replace(",", "."), "mẩu sau kiểm ngữ cảnh")
+    fam_gl: dict[str, Counter] = {}
+    for a in el:
+        fam_gl.setdefault(a["conflict_family"], Counter())[a["guideline"]] += 1
+    n_multi = sum(len(v) > 1 for v in fam_gl.values())
+    put("qc.n_families_multi_guideline", n_multi, str(n_multi), "nhóm xung đột trải > 1 văn bản (prereg §1.1)")
+    pil = [a for a in el if a.get("pilot") or a.get("seed_row")]
+    put("qc.n_pilot_eligible", len(pil), str(len(pil)), "mẩu xung đột đủ điều kiện có pilot hoặc seed_row (B.1)")
+    put("qc.n_pilot_h1", sum(a in with_decoy for a in pil), str(sum(a in with_decoy for a in pil)), "mẩu H1 có pilot/seed_row")
+    with (P.root / "results" / "tables" / "family_guideline.csv").open("w", encoding="utf-8", newline="") as h:
+        w = csv.writer(h)
+        w.writerow(("conflict_family", "guideline", "atoms"))
+        w.writerows((f, g, n) for f, c in sorted(fam_gl.items()) for g, n in sorted(c.items()))
     removed = P.root / "data" / "interim" / "atoms_removed.jsonl"
     n_rm = sum(1 for x in removed.read_text(encoding="utf-8").splitlines() if x.strip()) if removed.exists() else 0
     put("qc.n_removed", n_rm, str(n_rm), "mẩu bị gỡ ở kiểm ngữ cảnh (D51)")

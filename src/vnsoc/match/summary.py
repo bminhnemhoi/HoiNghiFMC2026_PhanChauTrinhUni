@@ -62,6 +62,24 @@ def apply_audit(atoms: list[dict], removals: set[str], cpass: dict[str, dict],
     return kept, gone
 
 
+def mark_pilot(atoms: list[dict], matches: dict[str, str], pilots: list[dict]) -> list[dict]:
+    """Prereg §1.3 measure 3 and B.1: the main atom that re-finds a pilot atom (review/extraction_audit/pilot_refind.json,
+    `matches`) gets pilot = True, the pilot ids (extraction.pilot_ids) and the smallest seed_row of those pilot atoms."""
+    seed = {p["atom_id"]: p.get("seed_row") for p in pilots}
+    by: dict[str, list[str]] = {}
+    for pid, mid in matches.items():
+        by.setdefault(mid, []).append(pid)
+    out = []
+    for a in atoms:
+        pids = sorted(by.get(a["atom_id"], []))
+        if pids:
+            rows = sorted(s for s in (seed.get(p) for p in pids) if s)
+            a = dict(a, pilot=True, seed_row=rows[0] if rows else a.get("seed_row"),
+                     extraction=dict(a.get("extraction") or {}, pilot_ids=pids, seed_rows=rows))
+        out.append(a)
+    return out
+
+
 def finalize_all(atoms: list[dict], bounds: dict[str, dict] | None = None, verify=None) -> list[dict]:
     """Finalize every atom (tolerance and status by vnsoc.grade) and add the derived fields. `bounds`: valid_from upper
     bounds (D50). `verify` (verify_span.verify_atom-like) sets span_verified by code for atoms whose parts did not
@@ -126,6 +144,10 @@ def main(argv=None) -> int:
     atoms, gone = apply_audit(atoms, {r["atom_id"] for r in _rows(adj / "atom_removals.jsonl")},
                               {r["atom_id"]: r for r in _rows(adj / "context_pass.jsonl")},
                               _rows(adj / "decoy_ratings.jsonl"))
+    refind = P.root / "review" / "extraction_audit" / "pilot_refind.json"
+    if refind.exists():
+        atoms = mark_pilot(atoms, json.loads(refind.read_text(encoding="utf-8"))["matches"],
+                           _rows(P.root / "data" / "interim" / "pilot_atoms.jsonl"))
     (P.root / "data" / "interim" / "atoms_removed.jsonl").write_text(
         "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in gone), encoding="utf-8")
     out = P.root / "data" / "interim" / "atoms_matched.jsonl"
