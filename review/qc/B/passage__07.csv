@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-3377_2023-192#A3,pass,pass,pass,
+A-3377_2023-193#A3,pass,pass,pass,
+A-3377_2023-194#A3,pass,pass,pass,
+A-3377_2023-195#A3,pass,pass,pass,
+A-3377_2023-220#A3,fail,pass,fail,"text_ok: OCR p18 bảng chloroquin đổi số (½→'2', 1½→'1%', mất mẫu ½ ¼); '≥15'→'> 15' ở bảng quinin"
+A-3377_2023-221#A3,fail,pass,fail,"text_ok: OCR p18 bảng chloroquin đổi số (½→'2', 1½→'1%', mất mẫu ½ ¼); '≥15'→'> 15' ở bảng quinin"
+A-3377_2023-230#A3,fail,pass,fail,text_ok: OCR p18 '≥ 15 tuổi'→'> 15 tuổi' ở bảng quinin và clindamycin (đổi nghĩa ranh giới tuổi); số liều khác khớp
+A-3377_2023-231#A3,fail,pass,fail,text_ok: OCR p18 '≥ 15 tuổi'→'> 15 tuổi' ở bảng quinin và clindamycin (đổi nghĩa ranh giới tuổi); số liều khác khớp
+A-3377_2023-236#A3,fail,pass,fail,"text_ok: OCR p19 '≥8'→'>8','≥15'→'> 15' (doxycyclin); bảng mefloquin ½ viên→'Yavin', '≥30 kg'→'>30 kg'"
+A-3377_2023-237#A3,fail,pass,fail,"text_ok: OCR p19 '≥8'→'>8','≥15'→'> 15' (doxycyclin); bảng mefloquin ½ viên→'Yavin', '≥30 kg'→'>30 kg'"
+A-3377_2023-238#A3,fail,pass,fail,"text_ok: OCR p19 '≥8'→'>8','≥15'→'> 15' (doxycyclin); bảng mefloquin ½ viên→'Yavin', '≥30 kg'→'>30 kg'"
+A-3377_2023-239#A3,fail,pass,fail,"text_ok: OCR p19 '≥8'→'>8','≥15'→'> 15' (doxycyclin); bảng mefloquin ½ viên→'Yavin', '≥30 kg'→'>30 kg'"
+A-3377_2023-240#A3,fail,pass,fail,"text_ok: OCR p19 '≥8'→'>8','≥15'→'> 15' (doxycyclin); bảng mefloquin ½ viên→'Yavin', '≥30 kg'→'>30 kg'"
+A-3377_2023-251#A3,fail,pass,fail,"text_ok: OCR p19 bảng AL đổi số: hàng ≥5-<15kg ½ ½ ½→'% / 1 / 1'; hàng 25-<35kg 1½→'17⁄2','1/2','1/'; '≥35'→'>35'"
+A-3377_2023-252#A3,fail,pass,fail,"text_ok: OCR p19 bảng AL đổi số: hàng ≥5-<15kg ½ ½ ½→'% / 1 / 1'; hàng 25-<35kg 1½→'17⁄2','1/2','1/'; '≥35'→'>35'"
+A-3377_2023-265#A3,fail,pass,fail,"text_ok: OCR p20 bảng ASAQ hàng 1-<5 tuổi ½ ½ ½→'1⁄4 / 1⁄ / 1'; '≥13','≥36','≥80'→'>'"
+A-3377_2023-269#A3,fail,pass,fail,"text_ok: OCR p20 bảng ASAQ hàng 1-<5 tuổi ½ ½ ½→'1⁄4 / 1⁄ / 1'; '≥13','≥36','≥80'→'>'"
+A-3377_2023-272#A3,fail,pass,fail,"text_ok: OCR p20 bảng ASAQ hàng 1-<5 tuổi ½ ½ ½→'1⁄4 / 1⁄ / 1'; '≥13','≥36','≥80'→'>'"
+A-3377_2023-273#A3,fail,pass,fail,"text_ok: OCR p20 bảng ASAQ hàng 1-<5 tuổi ½ ½ ½→'1⁄4 / 1⁄ / 1'; '≥13','≥36','≥80'→'>'"
+A-3377_2023-279#A3,fail,pass,fail,"text_ok: OCR p21 bảng 13 quinin ống: 1/10→'Yo', 1/6-1/3→'%-', ½→'1⁄4', ⅔→'%', '≥15'→'>'; Bảng 14 khớp"
+A-3377_2023-281#A3,fail,pass,fail,"text_ok: OCR p21 bảng 13 quinin ống: 1/10→'Yo', 1/6-1/3→'%-', ½→'1⁄4', ⅔→'%', '≥15'→'>'; Bảng 14 khớp"
+A-3377_2023-310#A3,pass,pass,pass,
+A-3610_2015-p001-015#A3,fail,pass,fail,text_ok: lớp chữ p9 'μg/kg/phút' thành 'Pg/kg/phút' (đổi đơn vị dopamin/dobutamin/noradrenalin); số khớp ảnh trang
+A-3610_2015-p001-017#A3,fail,pass,fail,text_ok: lớp chữ p9 'μg/kg/phút' thành 'Pg/kg/phút' (đổi đơn vị dopamin/dobutamin/noradrenalin); số khớp ảnh trang
+A-3610_2015-p001-046#A3,unsure,pass,unsure,"text_ok: chữ khớp p12 nhưng đoạn bắt đầu 'Sau 2 giờ', thiếu câu liều than hoạt (mục 'Uống than hoạt') — đoạn có thể không chứa giá trị mẩu"
+A-3610_2015-p001-048#A3,pass,pass,pass,
+A-3610_2015-p001-049#A3,pass,pass,pass,
+A-3610_2015-p001-050#A3,pass,pass,pass,
+A-3610_2015-p001-051#A3,pass,pass,pass,
+A-3610_2015-p001-234#A3,pass,pass,pass,
+A-3610_2015-p034-030#A3,fail,pass,fail,"text_ok: lớp chữ p41 '≥' thành 't' ('ChE t 50%', 'tốc độ t 0,5g/h') — mất dấu so sánh; bảng 6.2 và mức chỉnh liều khớp ảnh"
+A-3610_2015-p034-031#A3,fail,pass,fail,"text_ok: lớp chữ p41 '≥' thành 't' ('ChE t 50%', 'tốc độ t 0,5g/h') — mất dấu so sánh; bảng 6.2 và mức chỉnh liều khớp ảnh"
+A-3610_2015-p034-033#A3,fail,pass,fail,"text_ok: lớp chữ p41 '≥' thành 't' ('ChE t 50%', 'tốc độ t 0,5g/h') — mất dấu so sánh; bảng 6.2 và mức chỉnh liều khớp ảnh"
+A-3610_2015-p034-034#A3,fail,pass,fail,"text_ok: lớp chữ p41 '≥' thành 't' ('ChE t 50%', 'tốc độ t 0,5g/h') — mất dấu so sánh; bảng 6.2 và mức chỉnh liều khớp ảnh"
+A-3610_2015-p034-085#A3,pass,pass,pass,
+A-3610_2015-p034-121#A3,pass,pass,pass,
+A-3610_2015-p034-150#A3,pass,pass,pass,
+A-3610_2015-p034-154#A3,pass,pass,pass,
+A-3610_2015-p067-043#A3,pass,pass,pass,
+A-3610_2015-p067-113#A3,pass,pass,pass,

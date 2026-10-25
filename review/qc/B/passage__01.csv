@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-1019_2025-060#A3,pass,pass,pass,
+A-1019_2025-064#A3,pass,pass,pass,
+A-1019_2025-082#A3,unsure,pass,unsure,"flowchart PL3 p21 linearized: text verbatim but box-to-value mapping lost (two THEO DOI blocks, VTQ/VP/VN labels separated); reader cannot tell which interval applies"
+A-1019_2025-084#A3,unsure,pass,unsure,"flowchart PL3 p21 linearized: text verbatim but box-to-value mapping lost (two THEO DOI blocks, VTQ/VP/VN labels separated); reader cannot tell which interval applies"
+A-1019_2025-085#A3,unsure,pass,unsure,"flowchart PL3 p21 linearized: text verbatim but box-to-value mapping lost (two THEO DOI blocks, VTQ/VP/VN labels separated); reader cannot tell which interval applies"
+A-1019_2025-104#A3,pass,pass,pass,
+A-1019_2025-109#A3,pass,pass,pass,
+A-1019_2025-110#A3,pass,pass,pass,
+A-1019_2025-111#A3,pass,pass,pass,
+A-1019_2025-112#A3,pass,pass,pass,
+A-1154_2024-088#A3,pass,pass,pass,
+A-1154_2024-140#A3,pass,pass,pass,
+A-1154_2024-146#A3,pass,pass,pass,
+A-1154_2024-224#A3,pass,pass,pass,
+A-1154_2024-267#A3,pass,pass,pass,
+A-1154_2024-323#A3,pass,pass,pass,
+A-1154_2024-370#A3,pass,pass,pass,
+A-1154_2024-432#A3,pass,pass,pass,
+A-1154_2024-433#A3,pass,pass,pass,
+A-1470_2024-005#A3,pass,pass,pass,
+A-1470_2024-013#A3,pass,pass,pass,
+A-1470_2024-025#A3,fail,pass,fail,OCR p13: image shows >=126 mg/dL and >=200 mg/dL (DTD mang thai); passage has '>' - comparison sign changed
+A-1470_2024-041#A3,pass,pass,pass,
+A-1470_2024-059#A3,pass,pass,pass,
+A-1470_2024-062#A3,pass,pass,pass,
+A-1470_2024-064#A3,pass,pass,pass,
+A-1470_2024-090#A3,pass,pass,pass,
+A-1470_2024-093#A3,pass,pass,pass,
+A-1470_2024-106#A3,pass,pass,pass,
+A-1470_2024-107#A3,pass,pass,pass,
+A-1470_2024-117#A3,pass,pass,pass,
+A-1470_2024-128#A3,fail,pass,fail,OCR p23: image shows '<=5% glucid'; passage has '< 5%' - sign changed (other numbers ok)
+A-1470_2024-130#A3,fail,pass,fail,OCR p23: image shows '<=5% glucid'; passage has '< 5%' - sign changed (other numbers ok)
+A-1470_2024-134#A3,pass,pass,pass,
+A-1470_2024-150#A3,pass,pass,pass,
+A-1470_2024-152#A3,pass,pass,pass,
+A-1470_2024-153#A3,pass,pass,pass,
+A-1470_2024-155#A3,pass,pass,pass,
+A-1470_2024-192#A3,pass,pass,pass,
+A-1470_2024-207#A3,fail,pass,fail,"OCR p29: image shows '>= 11,1 mmol/L' (3 places); passage has '= 11,1' and '> 11,1' - threshold sign changed"

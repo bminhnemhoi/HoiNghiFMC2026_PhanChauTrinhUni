@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-2760_2023-p001-038#A3,pass,pass,pass,
+A-2760_2023-p001-048#A3,pass,pass,pass,
+A-2760_2023-p001-074#A3,pass,pass,pass,
+A-2760_2023-p001-075#A3,pass,pass,pass,
+A-2760_2023-p001-081#A3,pass,pass,pass,
+A-2760_2023-p001-083#A3,pass,pass,pass,
+A-2760_2023-p001-089#A3,pass,pass,pass,
+A-2760_2023-p001-115#A3,pass,pass,pass,
+A-2760_2023-p001-185#A3,pass,pass,pass,
+A-2760_2023-p001-191#A3,pass,pass,pass,
+A-2760_2023-p001-302#A3,pass,pass,pass,
+A-2760_2023-p001-392#A3,pass,pass,pass,
+A-2760_2023-p001-431#A3,pass,pass,pass,
+A-2760_2023-p001-434#A3,pass,pass,pass,
+A-2760_2023-p001-471#A3,pass,pass,pass,
+A-2760_2023-p001-477#A3,pass,pass,pass,
+A-2760_2023-p001-480#A3,pass,pass,pass,
+A-2760_2023-p001-535#A3,pass,pass,pass,
+A-2760_2023-p036-048#A3,pass,pass,pass,
+A-2760_2023-p036-049#A3,pass,pass,pass,
+A-2760_2023-p036-059#A3,pass,pass,pass,
+A-2760_2023-p036-070#A3,pass,pass,pass,
+A-2760_2023-p036-073#A3,pass,pass,pass,
+A-2760_2023-p036-078#A3,pass,pass,pass,
+A-2760_2023-p036-154#A3,pass,pass,pass,
+A-2760_2023-p036-241#A3,pass,pass,pass,
+A-2760_2023-p036-380#A3,pass,pass,pass,
+A-2855_2024-002#A3,pass,pass,pass,
+A-2855_2024-010#A3,pass,pass,pass,
+A-2855_2024-029#A3,fail,pass,fail,"text_ok: OCR doi nghia - Bang 1 tieu de "">= 3 tuoi"" thanh ""> 3"", hang "">= 18 tuoi"" thanh ""> 18"" (anh trang 12); them rac OCR ""up . fu . m"""
+A-2855_2024-036#A3,fail,pass,fail,"text_ok: OCR doi nghia - Bang 1 tieu de "">= 3 tuoi"" thanh ""> 3"", hang "">= 18 tuoi"" thanh ""> 18"" (anh trang 12); them rac OCR ""up . fu . m"""
+A-2855_2024-043#A3,fail,pass,fail,"text_ok: OCR doi nghia - hang Bang 1 "">= 18 tuoi"" thanh ""> 18"" (anh trang 12); chu thich 1 va so 24 tuan, >10% dung"
+A-2855_2024-048#A3,fail,pass,fail,"text_ok: Bang 2 "">= 3""/"">= 18 tuoi"" thanh "">""; hang 6-11 tuoi vo nat (""5- Hi | 2 uan... RBY""), mat nhan nhom tuoi (anh trang 13)"
+A-2855_2024-053#A3,fail,pass,fail,"text_ok: Bang 2 "">= 3""/"">= 18 tuoi"" thanh "">""; hang 6-11 tuoi vo nat (""5- Hi | 2 uan... RBY""), mat nhan nhom tuoi (anh trang 13)"
+A-2855_2024-079#A3,fail,pass,fail,"text_ok: Bang 3 OCR tron cot - khoang can nang lech lieu (vd 30-45 kg dung truoc 14-25 kg 200/30mg); Bang 2 "">= 18"" thanh "">"", hang 6-11 tuoi vo nat (anh trang 13)"
+A-2855_2024-090#A3,pass,pass,pass,
+A-2855_2024-095#A3,pass,pass,pass,
+A-2855_2024-101#A3,pass,pass,pass,
+A-2855_2024-112#A3,pass,pass,pass,
+A-2855_2024-166#A3,fail,pass,fail,"text_ok: OCR doi so tham chieu - anh trang 17 ghi tuong tac DAA-rifampicin ""Phu luc 5"", doan ghi ""Phu luc 3""; con lai chi loi dau"

@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-2855_2024-187#A3,fail,pass,fail,"text_ok fail: anh p19 OCR doi so: ""28 ngay""->""Z8"", ""<= 7 ngay""->""= 7""; mui ten so do lan; gia tri alt (8-20 ngay) co that tren trang"
+A-2855_2024-197#A3,fail,pass,fail,"text_ok fail: anh p19 ""<= 7""->""s 7"", "">= 21 ngay""->""Z1"", ""Bo thuoc""->""7 m thuoc""; gia tri alt 8 ngay tro len co that tren trang"
+A-2855_2024-207#A3,fail,pass,fail,"text_ok fail: anh p20 ghi ""sau 6 thang""; OCR thanh ""L6 thang"" (doc nhu 16), PIVKA-II->PIVKA-IL"
+A-2855_2024-223#A3,unsure,pass,unsure,"text_ok unsure: Bang 7 (anh p21) trai phang, tieu de cot 'Khong xo gan va xo gan con bu' bi OCR vo, SOF/DAC->'SOFEDAC'; so tuan dung, khop cot/hang kho phuc hoi"
+A-2855_2024-227#A3,unsure,pass,unsure,"text_ok unsure: Bang 7 (anh p21) trai phang, tieu de cot 'Khong xo gan va xo gan con bu' bi OCR vo, SOF/DAC->'SOFEDAC'; so tuan dung, khop cot/hang kho phuc hoi"
+A-2855_2024-230#A3,unsure,pass,unsure,"text_ok unsure: Bang 7 (anh p21) trai phang, tieu de cot 'Khong xo gan va xo gan con bu' bi OCR vo, SOF/DAC->'SOFEDAC'; so tuan dung, khop cot/hang kho phuc hoi"
+A-2855_2024-231#A3,unsure,pass,unsure,"text_ok unsure: Bang 7 (anh p21) trai phang, tieu de cot 'Khong xo gan va xo gan con bu' bi OCR vo, SOF/DAC->'SOFEDAC'; so tuan dung, khop cot/hang kho phuc hoi"
+A-2855_2024-233#A3,unsure,pass,unsure,"text_ok unsure: Bang 7 (anh p21) trai phang, tieu de cot 'Khong xo gan va xo gan con bu' bi OCR vo, SOF/DAC->'SOFEDAC'; so tuan dung, khop cot/hang kho phuc hoi"
+A-2855_2024-236#A3,unsure,pass,unsure,"text_ok unsure: Bang 7 (anh p21) trai phang, tieu de cot 'Khong xo gan va xo gan con bu' bi OCR vo, SOF/DAC->'SOFEDAC'; so tuan dung, khop cot/hang kho phuc hoi; gia tri alt SOF/VEL/VOX co that"
+A-2855_2024-278#A3,fail,pass,fail,"text_ok fail: anh p25 FIB-4 ""1,45-3,25""->""145-325"", albumin ""2,8-3,5""->""28-33"", ""<2,8""->""£28"", Child C "">=10""->""> 10"""
+A-2855_2024-309#A3,pass,pass,pass,
+A-2855_2024-323#A3,unsure,pass,unsure,"text_ok unsure: anh p32 bang tuong tac bi tron cot (anh huong/khuyen cao xen nhau), LPV->""[ PV""; khong doi so nhung anh xa thuoc-khuyen cao kho doc"
+A-2892_2022-006#A3,pass,pass,pass,
+A-2892_2022-055#A3,pass,pass,pass,
+A-2892_2022-056#A3,pass,pass,pass,
+A-292_2024-008#A3,pass,pass,pass,
+A-292_2024-011#A3,pass,pass,pass,
+A-292_2024-021#A3,fail,pass,fail,"text_ok fail: anh p10 ""Co >= 1 dau hieu""->""> 1""; ""39 do C""->""390C"""
+A-292_2024-036#A3,fail,pass,fail,"text_ok fail: anh p11 "">= 1""->""> 1"", ""38 do C""->""380C"", ""HA >= 100/110/115""->"">"", ""Tre >= 24 thang""->"">"""
+A-292_2024-067#A3,pass,pass,pass,
+A-292_2024-073#A3,fail,pass,fail,"text_ok fail: anh p13 ""co >= 1 dau hieu""->""> 1"", ""39 do C""->""390C"""
+A-292_2024-075#A3,fail,pass,fail,"text_ok fail: anh p13 ""co >= 1 dau hieu""->""> 1"", ""39 do C""->""390C"""
+A-292_2024-080#A3,pass,pass,pass,
+A-292_2024-084#A3,pass,pass,pass,
+A-292_2024-195#A3,fail,pass,fail,"text_ok fail: anh p17 ""duoi 50mmHg""->""SOmmHg"""
+A-292_2024-196#A3,fail,pass,fail,"text_ok fail: anh p17 ""duoi 50mmHg""->""SOmmHg"""
+A-292_2024-198#A3,fail,pass,fail,"text_ok fail: anh p18 ""Tre > 8 tuoi""->""Tre > 3 > 8 tuoi""; ""Ap luc dinh <= 30""->""< 30"""
+A-292_2024-211#A3,fail,pass,fail,"text_ok fail: anh p18 ""Tre > 3 > 8 tuoi"" (goc > 8), ""<= 30""->""< 30"", Dobutamine ""5-20 ug/kg/phut""->""ng/kg/phut"""
+A-292_2024-214#A3,fail,pass,fail,"text_ok fail: anh p18 Dobutamine ""5-20 ug/kg/phut""->""ng/kg/phut"""
+A-292_2024-248#A3,pass,pass,pass,
+A-292_2024-259#A3,pass,pass,pass,
+A-292_2024-271#A3,pass,pass,pass,
+A-292_2024-276#A3,fail,pass,fail,"text_ok fail: anh p22 "">= 1 dau hieu""->""> 1"", ""giat minh >= 2 lan/30 phut""->""> 2"", ""sot >= 39 do C""->""> 39"""
+A-3192_2010-022#A3,pass,pass,pass,
+A-3192_2010-027#A3,pass,pass,pass,
+A-3192_2010-102#A3,pass,pass,pass,
+A-3192_2010-136#A3,pass,pass,pass,
+A-3192_2010-142#A3,pass,pass,pass,
+A-3192_2010-148#A3,pass,pass,pass,
+A-3192_2010-177#A3,pass,pass,pass,

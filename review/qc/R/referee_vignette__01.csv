@@ -1,0 +1,11 @@
+question_id,realistic,complete,no_cue,same_question,verdict,reason
+A-1019_2025-112|vignette|vi,pass,pass,pass,pass,pass,
+A-1154_2024-224|vignette|vi,fail,pass,pass,pass,fail,realistic fail: 'bệnh viện huyện (cơ sở cấp chuyên sâu về sản khoa)' tự mâu thuẫn; complete đạt vì cấp chuyên sâu nêu rõ (1154/2024 tr.17: 2g/giờ x 4 giờ)
+A-1154_2024-393|vignette|vi,fail,pass,pass,pass,fail,"realistic fail: tuổi thai ghi bằng nhãn khoảng '20 - 33 tuần 6 ngày' (chép tiêu đề Phụ lục 2 tr.29), không phải tuổi thai cụ thể; điểm cắt loại trừ 33 duy nhất"
+A-1740_2026-p022-248|vignette|vi,pass,pass,pass,pass,pass,
+A-1840_2025-024|vignette|vi,fail,pass,pass,pass,fail,"realistic fail: không có tuổi thật/tuổi thai, chỉ câu mẫu 'thuộc nhóm trẻ sinh non > 40 tuần (tính theo tuần như phân nhóm)'; complete đạt (tr.9: 38–40 và >40 tuần đều 1.5 mg/kg)"
+A-2760_2023-p001-431|vignette|vi,pass,pass,pass,pass,pass,
+A-2760_2023-p001-470|vignette|vi,pass,pass,pass,pass,pass,
+A-2760_2023-p036-363|vignette|vi,unsure,pass,pass,pass,unsure,"realistic unsure: 'HA tụt hoặc kẹp' chép nguyên lưu đồ PL21 tr.63, không phải số đo cụ thể; complete đạt vì nêu rõ tuyến cơ sở khi có dịch (20 ml/kg/giờ)"
+A-3610_2015-p001-048|vignette|vi,pass,fail,pass,pass,fail,"complete fail: 'một lượng thuốc không rõ loại' không loại trừ nhánh tr.12 'còn hiệu quả 6 giờ' (thuốc gây liệt ruột/uống số lượng lớn); cần nêu lượng nhỏ, thuốc đã biết"
+A-5904_2019-p001-015|vignette|vi,fail,pass,pass,pass,fail,"realistic fail: ca 'tập huấn' ở trạm y tế xã, không có số đo HA của người bệnh; là câu tra bảng phân độ (5904/2019 tr.11), không phải tình huống xử trí ở BV huyện"

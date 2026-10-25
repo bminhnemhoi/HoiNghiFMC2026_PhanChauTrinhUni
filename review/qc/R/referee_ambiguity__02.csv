@@ -1,0 +1,7 @@
+atom_id,short_unambiguous,vignette_unambiguous,population,verdict,reason
+A-5481_2020-p001-070,pass,pass,pass,pass,"Câu nêu đúng dòng Bảng 5 tr.21 (nhiều bệnh, SK trung bình) → <8,0%; chú thích Bảng 4 '7,5–8%' là điều chỉnh chung, không làm <7,5%/7% đúng; US/WHO <8% trùng tập BYT"
+A-5481_2020-p001-074,pass,pass,pass,pass,"Câu nêu đúng dòng Bảng 5 tr.21 (SK kém, không còn sống lâu) → <8,5%; chú thích Bảng 4 '7,5–8%' chung cho BN lớn tuổi, Bảng 5 cụ thể hơn cho nhóm này nên <8% không đúng"
+A-5481_2020-p001-100,fail,fail,pass,fail,"tr.51 mục 1.2d: ĐTĐ típ 2 + bệnh thận do ĐTĐ, albumin niệu>30: SGLT2 khi eGFR ≥30 (không trần 60) → giá trị lân cận '≥30' cũng đúng BYT; tr.24 cũng có nhánh 'hoặc albumin niệu>30'"
+A-5904_2019-p035-154,fail,fail,pass,fail,Ảnh tr.58 (in số 49) bậc 2 duy trì ICS: lựa chọn hạ bậc gồm '- Dùng liều 1 lần/ngày' (đúng BYT) ngoài tập vn; câu hỏi 'một lựa chọn' không giới hạn vào đổi/thêm thuốc
+A-5968_2021-p030-195,pass,pass,pass,pass,"Bảng 15 tr.46: thay thế = AZT+3TC+DRV/r; giá trị WHO (TDF/TAF+ATV/r, LPV/r) không có trong BYT; 'không dung nạp' chỉ LPV/r của phác đồ ưu tiên, không loại DRV/r"
+A-5968_2021-p030-196,fail,fail,pass,fail,"tr.35 Bảng 6 (≥10 tuổi, TDF/3TC/EFV(NVP) thất bại, TL>1000): chuyển AZT/3TC/DTG nhưng khuyến cáo 'cân nhắc chuyển TDF+3TC+DTG (TLD)' = giá trị WHO, cũng đúng BYT"

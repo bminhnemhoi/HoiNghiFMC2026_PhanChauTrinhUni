@@ -1,0 +1,8 @@
+atom_id,short_unambiguous,vignette_unambiguous,population,verdict,reason
+A-5968_2021-p059-400,pass,pass,pass,pass,tr.72: 6H = isoniazid hằng ngày 6 tháng; 3HR/1HP là phối hợp (bằng isoniazid VÀ rifampicin/rifapentine) nên câu 'bằng isoniazid hằng ngày' chỉ 6H; 9H không có trong BYT
+A-5968_2021-p059-401,pass,pass,pass,pass,"tr.72: 6H áp dụng cả vị thành niên; 3HR/1HP là phối hợp thuốc, không phải 'điều trị bằng isoniazid hằng ngày'; 9 tháng không đúng theo BYT"
+A-5968_2021-p117-089,pass,pass,fail,fail,population: thiếu 'uống 1 lần/ngày' (tiêu đề PL5 tr.127); số viên mỗi lần phụ thuộc tần suất (WHO 1 viên x2/ngày = cùng liều ngày) → xung đột giả
+A-5968_2021-p117-137,pass,pass,fail,fail,population: VI/EN và tình huống thiếu hàm lượng ABC phân tán 60 mg (PL6 tr.129); đáp án là số viên nên phụ thuộc hàm lượng
+A-5968_2021-p117-318,pass,pass,fail,fail,"population: câu 'kể cả người nhiễm HIV' và tình huống BN HIV, nhưng tr.137 HIV dùng famciclovir 500 mg x2 còn gold ghi 250 mg; tập thuốc không đổi (chấm theo thuốc)"
+A-5968_2021-p117-381,pass,pass,pass,pass,"tr.139: ghi chú 30 ngày nếu huyết thanh dương tính chỉ đổi thời gian; chấm theo thuốc (doxy/erythro), tập thuốc không đổi; tetracyclin/ceftriaxon (US) không thuộc BYT"
+A-678_2025-038,fail,fail,pass,fail,"tr.7 (in 9): 'đến 3 tháng sau sinh HOẶC sau khi hoàn thành các liều vắc xin VGB cho trẻ' — nhánh thứ hai (khác 3 tháng) cũng đúng BYT, gold chỉ 3 tháng → không duy nhất"

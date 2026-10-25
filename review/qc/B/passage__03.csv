@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-2131_2026-p034-014#A3,pass,pass,pass,
+A-2131_2026-p034-023#A3,pass,pass,pass,
+A-2131_2026-p034-082#A3,unsure,pass,unsure,"text_ok: trang 37 la luu do; so (FEV1<30%, 3 thang, 3-5, 5-7 ngay) khop anh nhung thu tu chu bi xao tron, mat nhanh Co/Khong -> co the doc sai nhanh"
+A-2131_2026-p034-168#A3,pass,pass,pass,
+A-2131_2026-p067-046#A3,pass,pass,pass,
+A-2131_2026-p067-048#A3,pass,pass,pass,
+A-2147_2026-p032-071#A3,pass,pass,pass,
+A-2147_2026-p032-160#A3,pass,pass,pass,
+A-2147_2026-p032-175#A3,pass,pass,pass,
+A-2147_2026-p032-176#A3,pass,pass,pass,
+A-2147_2026-p032-289#A3,pass,pass,pass,
+A-2147_2026-p032-389#A3,pass,pass,pass,
+A-2147_2026-p032-390#A3,pass,pass,pass,
+A-2147_2026-p032-391#A3,pass,pass,pass,
+A-2147_2026-p032-398#A3,pass,pass,pass,
+A-2147_2026-p032-425#A3,pass,pass,pass,
+A-2147_2026-p063-018#A3,pass,pass,pass,
+A-2147_2026-p063-318#A3,pass,pass,pass,
+A-2388_2024-p001-110#A3,pass,pass,pass,
+A-2388_2024-p033-129#A3,pass,pass,pass,
+A-2388_2024-p033-164#A3,pass,pass,pass,
+A-2388_2024-p033-166#A3,pass,pass,pass,
+A-2388_2024-p033-269#A3,pass,pass,pass,
+A-2388_2024-p033-273#A3,pass,pass,pass,
+A-2388_2024-p065-099#A3,fail,pass,fail,"text_ok: anh trang 74 (2388/2024) ghi ALT ≥2 lan, HBV-DNA ≤2.000 va ≤20.000 (dau gach chan); lop chu cua doan thanh >, <, < -> doi nghia nguong"
+A-2388_2024-p065-100#A3,fail,pass,fail,"text_ok: anh trang 74 (2388/2024) ghi ALT ≥2 lan, HBV-DNA ≤2.000 va ≤20.000 (dau gach chan); lop chu cua doan thanh >, <, < -> doi nghia nguong"
+A-2388_2024-p065-106#A3,pass,pass,pass,
+A-2388_2024-p065-186#A3,pass,pass,pass,
+A-2388_2024-p065-188#A3,pass,pass,pass,
+A-2388_2024-p097-081#A3,pass,pass,pass,
+A-2388_2024-p097-100#A3,pass,pass,pass,
+A-2388_2024-p097-124#A3,pass,pass,pass,
+A-2388_2024-p097-270#A3,pass,pass,pass,
+A-2388_2024-p129-049#A3,fail,pass,fail,text_ok: anh trang 134 (2388/2024) ghi MLCT ≤ 45 (dau < gach chan); doan ghi '< 45' -> doi nghia nguong theo doi metformin
+A-2388_2024-p129-050#A3,fail,pass,fail,text_ok: anh trang 134 (2388/2024) ghi MLCT ≤ 45 (dau < gach chan); doan ghi '< 45' -> doi nghia nguong theo doi metformin
+A-2388_2024-p129-065#A3,pass,pass,pass,
+A-2388_2024-p129-131#A3,fail,pass,fail,"text_ok: anh trang 150 (2388/2024) ghi MLCT ≥ 20 (dau > gach chan) cho SGLT2; doan ghi '> 20' -> mat dau bang, doi nghia nguong"
+A-2388_2024-p129-137#A3,pass,pass,pass,
+A-2388_2024-p129-138#A3,pass,pass,pass,
+A-2760_2023-p001-019#A3,pass,pass,pass,

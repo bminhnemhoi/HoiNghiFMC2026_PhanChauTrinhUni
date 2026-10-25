@@ -1,0 +1,3 @@
+question_id,realistic,complete,no_cue,same_question,verdict,reason
+A-5968_2021-p059-470|vignette|vi,fail,pass,pass,pass,fail,"realistic fail: tuổi chỉ ghi nhãn 'nhóm 3-17 tuổi', kết quả đàn hồi gan ghi 'không xơ gan hoặc xơ gan còn bù' (chép tiêu đề tr.77); complete đạt: Bảng 23 SOF/VEL, SOF/LDV (GT1)"
+A-5968_2021-p117-088|vignette|vi,fail,pass,pass,pass,fail,"realistic fail: cân nặng ghi nhãn khoảng '20 đến dưới 25 kg (nhóm 20-<25 kg)' thay số cụ thể, câu 'thuộc nhóm từ 4 tuần tuổi' cho trẻ 7 tuổi chép tiêu đề PL5; giá trị 1,5 viên khớp ảnh tr.127"

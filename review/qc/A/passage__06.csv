@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-3312_2024-p001-011#A3,pass,pass,pass,
+A-3312_2024-p001-108#A3,pass,pass,pass,
+A-3312_2024-p031-037#A3,pass,pass,pass,
+A-3312_2024-p031-078#A3,pass,pass,pass,
+A-3312_2024-p061-047#A3,pass,pass,pass,
+A-3312_2024-p061-048#A3,pass,pass,pass,
+A-3312_2024-p091-027#A3,pass,pass,pass,
+A-3312_2024-p091-112#A3,pass,pass,pass,
+A-3312_2024-p121-074#A3,pass,pass,pass,
+A-3377_2023-006#A3,pass,pass,pass,
+A-3377_2023-013#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh) đổi nghĩa: '≥3 giây'→'>', Hb '≤5'/'≤15%'→'<', creatinine 'µmol/L'→'nmol/L'"
+A-3377_2023-015#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh) đổi nghĩa: '≥3 giây'→'>', Hb '≤5'/'≤15%'→'<', creatinine 'µmol/L'→'nmol/L'"
+A-3377_2023-018#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): Hb '≤5 g/dL'/'≤15%'→'<', creatinine 'µmol/L'→'nmol/L' (đổi đơn vị)"
+A-3377_2023-025#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): thiếu hụt kiềm '>8 mEq/L'→'$' (mất số), creatinine 'µmol/L'→'nmol/L', lactate '≥5'→'>'"
+A-3377_2023-027#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): thiếu hụt kiềm '>8 mEq/L'→'$' (mất số), creatinine 'µmol/L'→'nmol/L', lactate '≥5'→'>'"
+A-3377_2023-028#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): thiếu hụt kiềm '>8 mEq/L'→'$' (mất số), creatinine 'µmol/L'→'nmol/L', lactate '≥5'→'>'"
+A-3377_2023-034#A3,pass,pass,pass,
+A-3377_2023-036#A3,pass,pass,pass,
+A-3377_2023-040#A3,pass,pass,pass,
+A-3377_2023-045#A3,pass,pass,pass,
+A-3377_2023-048#A3,pass,pass,pass,
+A-3377_2023-052#A3,pass,pass,pass,
+A-3377_2023-053#A3,pass,pass,pass,
+A-3377_2023-062#A3,pass,pass,pass,
+A-3377_2023-065#A3,pass,pass,pass,
+A-3377_2023-068#A3,pass,pass,pass,
+A-3377_2023-069#A3,pass,pass,pass,
+A-3377_2023-071#A3,pass,pass,pass,
+A-3377_2023-072#A3,pass,pass,pass,
+A-3377_2023-076#A3,pass,pass,pass,
+A-3377_2023-096#A3,pass,pass,pass,
+A-3377_2023-097#A3,pass,pass,pass,
+A-3377_2023-105#A3,pass,pass,pass,"ghi chú: số trang in ""11"" lẫn đầu đoạn (furniture), không đổi giá trị"
+A-3377_2023-112#A3,pass,pass,pass,"ghi chú: số trang in ""11"" lẫn đầu đoạn (furniture), không đổi giá trị"
+A-3377_2023-113#A3,pass,pass,pass,
+A-3377_2023-114#A3,pass,pass,pass,
+A-3377_2023-119#A3,pass,pass,pass,
+A-3377_2023-141#A3,pass,pass,pass,
+A-3377_2023-149#A3,fail,pass,fail,"text_ok fail: OCR p15 Bảng 1 (ảnh): '≥15 tuổi'→'>15', '12 ml (2 lọ)'→'12ml(2l9)'/'12ml(21g)' (số rác)"
+A-3377_2023-184#A3,fail,pass,fail,"text_ok fail: OCR p16 Bảng 3 (ảnh): '1/3 viên'→'1⁄4'/'1/z', '2/3 viên'→'2/4', '≥65kg'→'>'; Bảng 4 '≥6 tháng'→'>', '1½'→'11⁄2'"

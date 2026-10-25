@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-3610_2015-p067-124#A3,pass,pass,pass,
+A-3610_2015-p067-145#A3,pass,pass,pass,
+A-3610_2015-p133-009#A3,pass,pass,pass,
+A-3610_2015-p133-095#A3,pass,pass,pass,"ghi chú: '141' đầu đoạn là số trang in, không đổi nghĩa"
+A-3610_2015-p199-190#A3,pass,pass,pass,
+A-3610_2015-p199-191#A3,pass,pass,pass,
+A-3610_2015-p199-206#A3,pass,pass,pass,
+A-5481_2020-p001-052#A3,pass,pass,pass,
+A-5481_2020-p001-055#A3,pass,pass,pass,
+A-5481_2020-p001-066#A3,pass,pass,pass,
+A-5481_2020-p001-069#A3,pass,pass,pass,
+A-5481_2020-p001-070#A3,pass,pass,pass,
+A-5481_2020-p001-073#A3,pass,pass,pass,
+A-5481_2020-p001-074#A3,pass,pass,pass,
+A-5481_2020-p001-077#A3,pass,pass,pass,
+A-5481_2020-p027-104#A3,pass,pass,pass,
+A-5481_2020-p027-112#A3,pass,pass,pass,
+A-5481_2020-p027-145#A3,pass,pass,pass,
+A-5481_2020-p027-146#A3,pass,pass,pass,
+A-5481_2020-p053-244#A3,pass,pass,pass,"ghi chú: lớp chữ mất 'ù' trong 'Đường dùng' (ảnh tr.75), không đổi số/nghĩa"
+A-5642_2015-p001-029#A3,pass,pass,pass,"ghi chú: đầu đoạn có tiêu đề trang in (furniture), không đổi nghĩa"
+A-5642_2015-p001-030#A3,pass,pass,pass,"ghi chú: đầu đoạn có tiêu đề trang in (furniture), không đổi nghĩa"
+A-5642_2015-p001-038#A3,unsure,pass,unsure,"text_ok unsure: chữ/số khớp ảnh tr.19, nhưng đoạn thiếu dòng tiêu đề bảng (Kháng sinh ưu tiên | thay thế) nên không phân biệt được cột ưu tiên/thay thế mà mẩu hỏi"
+A-5642_2015-p001-040#A3,unsure,pass,unsure,"text_ok unsure: chữ/số khớp ảnh tr.19, nhưng đoạn thiếu dòng tiêu đề bảng (Kháng sinh ưu tiên | thay thế) nên không phân biệt được cột ưu tiên/thay thế mà mẩu hỏi"
+A-5642_2015-p001-041#A3,pass,pass,pass,
+A-5642_2015-p001-075#A3,pass,pass,pass,
+A-5642_2015-p030-017#A3,pass,pass,pass,
+A-5642_2015-p030-058#A3,pass,pass,pass,
+A-5642_2015-p030-072#A3,pass,pass,pass,
+A-5642_2015-p030-161#A3,pass,pass,pass,
+A-5642_2015-p030-184#A3,pass,pass,pass,ghi chú: đầu đoạn có tiêu đề trang in (furniture); liều khớp ảnh tr.52
+A-5642_2015-p030-186#A3,pass,pass,pass,ghi chú: đầu đoạn có tiêu đề trang in (furniture); liều khớp ảnh tr.52
+A-5642_2015-p030-188#A3,pass,pass,pass,ghi chú: đầu đoạn có tiêu đề trang in (furniture); liều khớp ảnh tr.52
+A-5642_2015-p059-291#A3,unsure,pass,unsure,"text_ok unsure: chữ/số khớp ảnh tr.84 (kể cả 'Imipenem+cisplatin' đúng bản in), nhưng đoạn mất tiêu đề cột (đề nghị | thay thế) và mở đầu bằng khối Pseudomonas không nhãn"
+A-5642_2015-p059-292#A3,unsure,pass,unsure,"text_ok unsure: chữ/số khớp ảnh tr.84 (kể cả 'Imipenem+cisplatin' đúng bản in), nhưng đoạn mất tiêu đề cột (đề nghị | thay thế) và mở đầu bằng khối Pseudomonas không nhãn"
+A-5642_2015-p059-294#A3,pass,pass,pass,
+A-5642_2015-p059-297#A3,pass,pass,pass,
+A-5904_2019-p001-005#A3,pass,pass,pass,
+A-5904_2019-p001-035#A3,pass,pass,pass,
+A-5904_2019-p001-036#A3,pass,pass,pass,

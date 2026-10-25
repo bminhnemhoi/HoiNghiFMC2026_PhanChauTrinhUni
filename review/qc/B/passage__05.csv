@@ -1,0 +1,41 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-2855_2024-187#A3,fail,pass,fail,"trang 19 (ảnh): OCR '28 ngày'->'Z8', 'Bỏ thuốc ≤ 7 ngày'->'= 7' -> đổi số/dấu"
+A-2855_2024-197#A3,fail,pass,fail,"trang 19 (ảnh): OCR '≤ 7'->'s 7', '≥ 21 ngày'->'= Z1' -> đổi số"
+A-2855_2024-207#A3,fail,pass,fail,trang 20 (ảnh): 'sau 6 tháng' OCR thành 'L6 tháng' -> đổi số
+A-2855_2024-223#A3,fail,pass,fail,"trang 21 (ảnh): Bảng 7 OCR xáo cột, tiêu đề 'Không xơ gan và xơ gan còn bù' thành '...57am cần bù' (số giả 57, mất 'còn bù') -> nghĩa cột quần thể hỏng"
+A-2855_2024-227#A3,fail,pass,fail,"trang 21 (ảnh): Bảng 7 OCR xáo cột, tiêu đề 'Không xơ gan và xơ gan còn bù' thành '...57am cần bù' (số giả 57, mất 'còn bù') -> nghĩa cột quần thể hỏng"
+A-2855_2024-230#A3,fail,pass,fail,"trang 21 (ảnh): Bảng 7 OCR xáo cột, tiêu đề 'Không xơ gan và xơ gan còn bù' thành '...57am cần bù' (số giả 57, mất 'còn bù') -> nghĩa cột quần thể hỏng"
+A-2855_2024-231#A3,fail,pass,fail,"trang 21 (ảnh): Bảng 7 OCR xáo cột, tiêu đề 'Không xơ gan và xơ gan còn bù' thành '...57am cần bù' (số giả 57, mất 'còn bù') -> nghĩa cột quần thể hỏng"
+A-2855_2024-233#A3,fail,pass,fail,"trang 21 (ảnh): Bảng 7 OCR xáo cột, tiêu đề 'Không xơ gan và xơ gan còn bù' thành '...57am cần bù' (số giả 57, mất 'còn bù') -> nghĩa cột quần thể hỏng"
+A-2855_2024-236#A3,fail,pass,fail,"trang 21 (ảnh): Bảng 7 OCR xáo cột, tiêu đề 'Không xơ gan và xơ gan còn bù' thành '...57am cần bù' (số giả 57, mất 'còn bù') -> nghĩa cột quần thể hỏng; giá trị alt có trên trang"
+A-2855_2024-278#A3,fail,pass,fail,"trang 25 (ảnh): albumin '2,8-3,5'->'28-33', '<2,8'->'£28', FIB-4 '1,45-3,25'->'145-325', Child C '≥10'->'> 10'"
+A-2855_2024-309#A3,unsure,pass,unsure,"trang 31 (ảnh): dòng digoxin OCR rối ('Tog mong độ', '120X1n' số giả); 50% và các dòng khác giữ đúng"
+A-2855_2024-323#A3,pass,pass,pass,
+A-2892_2022-006#A3,pass,pass,pass,
+A-2892_2022-055#A3,pass,pass,pass,
+A-2892_2022-056#A3,pass,pass,pass,
+A-292_2024-008#A3,pass,pass,pass,
+A-292_2024-011#A3,pass,pass,pass,
+A-292_2024-021#A3,fail,pass,fail,trang 10 (ảnh): OCR đổi ≥ thành > (vd 'Có ≥ 1 dấu hiệu' -> '> 1'); '39°C'->'390C'
+A-292_2024-036#A3,fail,pass,fail,trang 11 (ảnh): OCR đổi ≥ thành > (vd 'Có ≥ 1 dấu hiệu' -> '> 1'); 'HA ≥ 100/110/115'->'>' ; 'Trẻ ≥ 24 tháng'->'>' ; '38°C'->'380C'
+A-292_2024-067#A3,pass,pass,pass,
+A-292_2024-073#A3,fail,pass,fail,trang 13 (ảnh): OCR đổi ≥ thành > (vd 'Có ≥ 1 dấu hiệu' -> '> 1'); '39°C'->'390C'
+A-292_2024-075#A3,fail,pass,fail,trang 13 (ảnh): OCR đổi ≥ thành > (vd 'Có ≥ 1 dấu hiệu' -> '> 1'); '39°C'->'390C'
+A-292_2024-080#A3,pass,pass,pass,
+A-292_2024-084#A3,pass,pass,pass,
+A-292_2024-195#A3,fail,pass,fail,trang 17 (ảnh): 'dưới 50mmHg' OCR thành 'SOmmHg' -> mất số 50
+A-292_2024-196#A3,fail,pass,fail,trang 17 (ảnh): 'dưới 50mmHg' OCR thành 'SOmmHg' -> mất số 50
+A-292_2024-198#A3,fail,pass,fail,"trang 18 (ảnh): 'Trẻ > 8 tuổi'->'> 3 > 8' (số giả), 'Áp lực đỉnh ≤ 30'->'< 30'"
+A-292_2024-211#A3,fail,pass,fail,trang 18 (ảnh): Dobutamine '5-20 µg/kg/phút'->'ng/kg/phút' (đổi đơn vị); '> 3 > 8'; '≤ 30'->'< 30'
+A-292_2024-214#A3,fail,pass,fail,trang 18 (ảnh): Dobutamine '5-20 µg/kg/phút' OCR thành 'ng/kg/phút' (đổi đơn vị)
+A-292_2024-248#A3,pass,pass,pass,
+A-292_2024-259#A3,pass,pass,pass,
+A-292_2024-271#A3,pass,pass,pass,
+A-292_2024-276#A3,fail,pass,fail,trang 22 (ảnh): OCR đổi ≥ thành > (vd 'Có ≥ 1 dấu hiệu' -> '> 1'); 'giật mình ≥ 2 lần'->'> 2'; 'sốt ≥ 39°C'->'> 39°C'
+A-3192_2010-022#A3,pass,pass,pass,
+A-3192_2010-027#A3,pass,pass,pass,
+A-3192_2010-102#A3,pass,pass,pass,
+A-3192_2010-136#A3,pass,pass,pass,
+A-3192_2010-142#A3,pass,pass,pass,
+A-3192_2010-148#A3,pass,pass,pass,
+A-3192_2010-177#A3,pass,pass,pass,
