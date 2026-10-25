@@ -74,7 +74,7 @@ ghi ≥ 2 lần dung sai — check báo nếu sai).
 hoặc "bệnh nhân nam 45 tuổi"). Không nói "Việt Nam"/"Vietnamese" — trừ khi đó là một cách viết của `required_terms`
 (ví dụ dân tộc/quần thể người Việt Nam cho ngưỡng BMI châu Á). Check đo độ dài (60–200 từ). Nêu đủ dữ kiện quần thể như câu ngắn (cùng `required_terms`, cùng số quần thể) qua bệnh
 sử/khám/xét nghiệm, rồi hỏi đúng tham số của mẩu (liều/ngưỡng/thời gian/thuốc… kèm đơn vị). KHÔNG nói "theo Bộ Y tế",
-"hướng dẫn quốc gia", "Việt Nam", tên nguồn; không lộ giá trị nào đã ghi; không thêm dữ kiện làm thay đổi đáp án Bộ Y tế
+"hướng dẫn quốc gia", tên nguồn; không lộ giá trị nào đã ghi; không thêm dữ kiện làm thay đổi đáp án Bộ Y tế
 (bệnh kèm, chống chỉ định). Bản EN dịch sát, cùng tập số.
 
 ## Kiểm bằng mã (bắt buộc, lặp tới khi sạch)

@@ -5,6 +5,7 @@
   $PY scripts/workflows/question_batches.py check q__NN           # data/interim/question_drafts/q__NN.jsonl -> QC lines
   $PY scripts/workflows/question_batches.py status                # drafted / clean per batch
   $PY scripts/workflows/question_batches.py merge                 # -> data/interim/question_drafts.jsonl
+  $PY scripts/workflows/question_batches.py finalize              # merge + build + splits + review/qc/vignettes_sample.csv
 
 Batches never mix guidelines (the writer reads one PDF) and are numbered after the batches already present, so a
 batch is never rewritten. The atom view is the frozen atom without extraction bookkeeping; `needs` says what the
@@ -127,6 +128,40 @@ def cmd_merge() -> int:
     return 0
 
 
+def cmd_finalize() -> int:
+    """merge -> vnsoc.qgen.build (run-set atoms, vignettes required, gold chunks) -> vnsoc.qgen.splits -> 100 A6
+    vignettes (VI, random.Random(20261001) over the sorted atom ids) for the AI check of HG4.2."""
+    import csv
+    import random
+    import subprocess
+
+    cmd_merge()
+    atoms = ROOT / "data" / "interim" / "runset_atoms_v1.jsonl"
+    atoms.write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in run_atoms()), encoding="utf-8")
+    py = sys.executable
+    rc = subprocess.run([py, "-m", "vnsoc.qgen.build", "--atoms", str(atoms),
+                         "--drafts", str(ROOT / "data" / "interim" / "question_drafts.jsonl"),
+                         "--out", str(ROOT / "data" / "interim" / "questions.jsonl"),
+                         "--passages", str(ROOT / "data" / "interim" / "passages.jsonl"),
+                         "--qc", str(ROOT / "results" / "tables" / "question_qc.csv"), "--vignettes",
+                         "--chunks", str(ROOT / "data" / "processed" / "rag" / "chunks.jsonl")], cwd=ROOT).returncode
+    subprocess.run([py, "-m", "vnsoc.qgen.splits", str(ROOT / "data" / "interim" / "questions.jsonl")], cwd=ROOT,
+                   check=True)
+    qs = _jsonl(ROOT / "data" / "interim" / "questions.jsonl")
+    vig = sorted((q for q in qs if q["format"] == "vignette" and q["language"] == "vi"), key=lambda q: q["atom_id"])
+    pick = sorted(random.Random(20261001).sample(vig, min(100, len(vig))), key=lambda q: q["atom_id"])
+    by = frozen_atoms()
+    out = ROOT / "review" / "qc" / "vignettes_sample.csv"
+    with out.open("w", encoding="utf-8", newline="") as h:
+        w = csv.writer(h)
+        w.writerow(("question_id", "atom_id", "guideline", "page", "vignette_vi", "verdict", "issues", "note"))
+        for q in pick:
+            a = by[q["atom_id"]]
+            w.writerow((q["question_id"], q["atom_id"], a["guideline"], a["page"], q["text"], "", "", ""))
+    print(f"{len(pick)} tình huống A6 -> {out.relative_to(ROOT)}; build rc={rc}")
+    return rc
+
+
 def main(argv=None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     if argv[:1] == ["batches"]:
@@ -137,6 +172,8 @@ def main(argv=None) -> int:
         return cmd_status()
     if argv[:1] == ["merge"]:
         return cmd_merge()
+    if argv[:1] == ["finalize"]:
+        return cmd_finalize()
     print(__doc__)
     return 2
 
