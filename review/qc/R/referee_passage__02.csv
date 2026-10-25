@@ -1,0 +1,38 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-2131_2026-p034-082#A3,pass,pass,pass,"anh p37 luu do: chu cac o dung nguyen van; FEV1<30%, 3 thang, 3-5, 5-7 ngay dung; mat cau truc nhanh la van de bo cuc, khong phai loi lop chu doi so/nghia"
+A-2388_2024-p065-099#A3,fail,pass,fail,anh p74: ALT ≥2 lan (> gach chan) -> '>'; HBV-DNA ≤2.000 va ≤20.000 -> '<' trong doan: doi dau so sanh
+A-2388_2024-p065-100#A3,fail,pass,fail,anh p74: ALT ≥2 lan (> gach chan) -> '>'; HBV-DNA ≤2.000 va ≤20.000 -> '<' trong doan: doi dau so sanh
+A-2388_2024-p129-049#A3,fail,pass,fail,anh p134: 'MLCT ≤ 45' (< gach chan) -> doan ghi '< 45': doi dau so sanh nguong theo doi metformin
+A-2388_2024-p129-050#A3,fail,pass,fail,anh p134: 'MLCT ≤ 45' (< gach chan) -> doan ghi '< 45': doi dau so sanh nguong theo doi metformin
+A-2388_2024-p129-131#A3,fail,pass,fail,anh p150: 'MLCT ≥ 20' (SGLT2) -> doan ghi '> 20': doi dau so sanh
+A-2855_2024-223#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong"
+A-2855_2024-227#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong"
+A-2855_2024-230#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong"
+A-2855_2024-231#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong"
+A-2855_2024-233#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong"
+A-2855_2024-236#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong; gia tri alt co tren trang"
+A-2855_2024-309#A3,fail,pass,fail,"anh p31: dong digoxin 'Tang nong do digoxin'->'Tog mong do' (mat chieu tac dong), chen so gia '120X1n' truoc 'nhip tim'"
+A-2855_2024-323#A3,fail,pass,fail,"anh p32: cot bang tron xen, khong khoi phuc anh xa thuoc-khuyen cao; LPV->'[ PV' trong khuyen cao EBV/GZV, 'Tang'->'Ting' -> doi nghia"
+A-3377_2023-221#A3,fail,pass,fail,"anh p18 bang chloroquin: ½ ½ ¼ ->'1⁄ 1⁄ 1⁄4', ½ hang 1-<5 ->'2', 1½->'1%'; '≥15'->'> 15' (quinin): doi so va dau"
+A-3377_2023-230#A3,fail,pass,fail,anh p18: '≥ 15 tuoi' -> '> 15 tuoi' o bang quinin va clindamycin: doi dau so sanh ranh gioi tuoi
+A-3377_2023-231#A3,fail,pass,fail,anh p18: '≥ 15 tuoi' -> '> 15 tuoi' o bang quinin va clindamycin: doi dau so sanh ranh gioi tuoi; gia tri alt co tren trang
+A-3377_2023-236#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau"
+A-3377_2023-238#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau"
+A-3377_2023-239#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau"
+A-3377_2023-240#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau"
+A-3377_2023-251#A3,fail,pass,fail,"anh p19 bang AL: ½ ½ ½->'% 1 1', 1½->'17⁄2','1/2','1/'; '≥35'->'>35'; mefloquin ½->'Yavin': doi so va dau"
+A-3377_2023-252#A3,fail,pass,fail,"anh p19 bang AL: ½ ½ ½->'% 1 1', 1½->'17⁄2','1/2','1/'; '≥35'->'>35'; mefloquin ½->'Yavin': doi so va dau"
+A-3377_2023-265#A3,fail,pass,fail,"anh p20 bang ASAQ: hang ≥1-<5 tuoi ½ ½ ½ -> '1⁄4 1⁄ 1'; '≥13','≥36' -> '>': doi so va dau"
+A-3377_2023-269#A3,fail,pass,fail,"anh p20 bang ASAQ: hang ≥1-<5 tuoi ½ ½ ½ -> '1⁄4 1⁄ 1'; '≥13','≥36' -> '>': doi so va dau; DHA-PPQ '≥80kg'->'> 80kg'"
+A-3377_2023-272#A3,fail,pass,fail,"anh p20 bang ASAQ: hang ≥1-<5 tuoi ½ ½ ½ -> '1⁄4 1⁄ 1'; '≥13','≥36' -> '>': doi so va dau; DHA-PPQ '≥80kg'->'> 80kg'"
+A-3377_2023-279#A3,fail,pass,fail,"anh p21 Bang 13: ⅒->'Yo', ⅙-⅓->'%-', ½->'1⁄4', ⅔->'%', '≥15'->'>': doi so va dau"
+A-3377_2023-281#A3,fail,pass,fail,"anh p21 Bang 13: ⅒->'Yo', ⅙-⅓->'%-', ½->'1⁄4', ⅔->'%', '≥15'->'>': doi so va dau"
+A-3610_2015-p001-015#A3,fail,pass,fail,"lop chu p9: 'µg/kg/phut'->'Pg/kg/phut' (dopamin, dobutamin, noradrenalin): doi don vi; so khop anh"
+A-3610_2015-p001-017#A3,fail,pass,fail,"lop chu p9: 'µg/kg/phut'->'Pg/kg/phut' (dopamin, dobutamin, noradrenalin): doi don vi; so khop anh"
+A-3610_2015-p001-046#A3,pass,pass,pass,"anh p12: chu va so khop (2 gio, gap 2 lan, 60 phut, 3 gio, 6 gio); '9' la ky hieu dau dong ✓; gia tri mau co trong doan"
+A-3610_2015-p034-030#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh"
+A-3610_2015-p034-031#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh"
+A-3610_2015-p034-033#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh"
+A-3610_2015-p034-034#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh"
+A-5904_2019-p001-255#A3,fail,pass,fail,"anh p28: lop chu mat ky tu ('BN tre'->'BN tr', 'man', 'benh di kem' vo) -> mat quan the 'tre' cua muc HbA1c 6,5%: doi nghia"
+A-5968_2021-p030-126#A3,fail,pass,fail,anh p39: cong thuc Cockcroft-Gault mat gach phan so -> doc thanh nhan voi '72 x creatinin' thay vi chia: doi nghia cong thuc

@@ -1,0 +1,5 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-5642_2015-p001-038#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.19, không lỗi lớp chữ đổi số/nghĩa; 'meropenem' không dấu + đúng bản in. Thiếu tiêu đề cột và nhãn hàng 0–4 tuần là do cắt đoạn, không phải OCR"
+A-5642_2015-p001-040#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.19, không lỗi lớp chữ đổi số/nghĩa; 'meropenem' không dấu + đúng bản in. Thiếu tiêu đề cột và nhãn hàng 0–4 tuần là do cắt đoạn, không phải OCR"
+A-5642_2015-p059-291#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.84, thứ tự đề nghị→thay thế giữ đúng; 'Imipenem+cisplatin' là lỗi in của PDF, không phải OCR. Thiếu tiêu đề cột/nhãn Pseudomonas do cắt đoạn"
+A-5642_2015-p059-292#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.84, thứ tự đề nghị→thay thế giữ đúng; 'Imipenem+cisplatin' là lỗi in của PDF, không phải OCR. Thiếu tiêu đề cột/nhãn Pseudomonas do cắt đoạn"

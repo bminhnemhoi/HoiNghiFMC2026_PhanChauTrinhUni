@@ -1,0 +1,434 @@
+passage_id,text_ok,privacy_ok,verdict,reason,source
+A-1019_2025-060#A3,pass,pass,pass,,A=B
+A-1019_2025-064#A3,pass,pass,pass,,A=B
+A-1019_2025-082#A3,pass,pass,pass,"Trọng tài: chữ/số khớp ảnh tr.21 (2-4h/6h, 8-12h; 15-30ph, 2-6h/24h), không lỗi OCR; mất bố cục lưu đồ là giới hạn dàn phẳng, không phải sai chữ; dấu ký số cuối trang không nằm trong đoạn",referee
+A-1019_2025-084#A3,pass,pass,pass,"Trọng tài: chữ/số khớp ảnh tr.21 (2-4h/6h, 8-12h; 15-30ph, 2-6h/24h), không lỗi OCR; mất bố cục lưu đồ là giới hạn dàn phẳng, không phải sai chữ; dấu ký số cuối trang không nằm trong đoạn",referee
+A-1019_2025-085#A3,pass,pass,pass,"Trọng tài: chữ/số khớp ảnh tr.21 (2-4h/6h, 8-12h; 15-30ph, 2-6h/24h), không lỗi OCR; mất bố cục lưu đồ là giới hạn dàn phẳng, không phải sai chữ; dấu ký số cuối trang không nằm trong đoạn",referee
+A-1019_2025-104#A3,pass,pass,pass,,A=B
+A-1019_2025-109#A3,pass,pass,pass,,A=B
+A-1019_2025-110#A3,pass,pass,pass,,A=B
+A-1019_2025-111#A3,pass,pass,pass,,A=B
+A-1019_2025-112#A3,pass,pass,pass,,A=B
+A-1154_2024-088#A3,pass,pass,pass,,A=B
+A-1154_2024-140#A3,pass,pass,pass,"ghi chú: số '8' đầu đoạn là số trang in (tr.13), không đổi nghĩa",A=B
+A-1154_2024-146#A3,pass,pass,pass,"ghi chú: số '8' đầu đoạn là số trang in (tr.13), không đổi nghĩa",A=B
+A-1154_2024-224#A3,pass,pass,pass,,A=B
+A-1154_2024-267#A3,pass,pass,pass,,A=B
+A-1154_2024-323#A3,pass,pass,pass,,A=B
+A-1154_2024-370#A3,pass,pass,pass,,A=B
+A-1154_2024-432#A3,pass,pass,pass,,A=B
+A-1154_2024-433#A3,pass,pass,pass,,A=B
+A-1470_2024-005#A3,pass,pass,pass,,A=B
+A-1470_2024-013#A3,pass,pass,pass,,A=B
+A-1470_2024-025#A3,fail,pass,fail,text_ok fail: OCR đổi dấu '≥126 mg/dL' và '≥ 200 mg/dL' (ảnh tr.13) thành '>' — đổi nghĩa ngưỡng chẩn đoán ĐTĐ mang thai,A=B
+A-1470_2024-041#A3,pass,pass,pass,,A=B
+A-1470_2024-059#A3,pass,pass,pass,,A=B
+A-1470_2024-062#A3,pass,pass,pass,,A=B
+A-1470_2024-064#A3,pass,pass,pass,,A=B
+A-1470_2024-090#A3,pass,pass,pass,,A=B
+A-1470_2024-093#A3,pass,pass,pass,,A=B
+A-1470_2024-106#A3,pass,pass,pass,,A=B
+A-1470_2024-107#A3,pass,pass,pass,,A=B
+A-1470_2024-117#A3,pass,pass,pass,,A=B
+A-1470_2024-128#A3,fail,pass,fail,text_ok fail: OCR đổi '≤ 5% glucid' (ảnh tr.23) thành '< 5%',A=B
+A-1470_2024-130#A3,fail,pass,fail,text_ok fail: OCR đổi '≤ 5% glucid' (ảnh tr.23) thành '< 5%',A=B
+A-1470_2024-134#A3,pass,pass,pass,,A=B
+A-1470_2024-150#A3,pass,pass,pass,,A=B
+A-1470_2024-152#A3,pass,pass,pass,,A=B
+A-1470_2024-153#A3,pass,pass,pass,,A=B
+A-1470_2024-155#A3,pass,pass,pass,,A=B
+A-1470_2024-192#A3,pass,pass,pass,,A=B
+A-1470_2024-207#A3,fail,pass,fail,"text_ok fail: OCR đổi '≥ 11,1 mmol/L' (ảnh tr.29, 3 chỗ) thành '=' (1 chỗ) và '>' (2 chỗ)",A=B
+A-1470_2024-211#A3,fail,pass,fail,"text_ok: trang OCR 1470/2024 tr29, ảnh trang ghi '≥ 11,1 mmol/L' (3 chỗ) nhưng đoạn có '=' và '>' — lỗi OCR đổi dấu so sánh; thêm 'PTD' thay 'ĐTĐ', mất dấu nhiều chữ",A=B
+A-162_2024-p001-043#A3,pass,pass,pass,,A=B
+A-162_2024-p001-049#A3,pass,pass,pass,,A=B
+A-162_2024-p001-133#A3,pass,pass,pass,,A=B
+A-162_2024-p037-031#A3,pass,pass,pass,,A=B
+A-162_2024-p037-131#A3,pass,pass,pass,,A=B
+A-162_2024-p037-231#A3,pass,pass,pass,,A=B
+A-162_2024-p037-247#A3,pass,pass,pass,,A=B
+A-162_2024-p037-313#A3,pass,pass,pass,,A=B
+A-162_2024-p073-103#A3,pass,pass,pass,,A=B
+A-162_2024-p109-066#A3,pass,pass,pass,,A=B
+A-162_2024-p109-067#A3,pass,pass,pass,,A=B
+A-162_2024-p109-097#A3,pass,pass,pass,,A=B
+A-162_2024-p109-203#A3,pass,pass,pass,,A=B
+A-162_2024-p109-238#A3,pass,pass,pass,,A=B
+A-162_2024-p109-257#A3,pass,pass,pass,,A=B
+A-162_2024-p181-089#A3,pass,pass,pass,,A=B
+A-1740_2026-p001-053#A3,pass,pass,pass,,A=B
+A-1740_2026-p001-054#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-026#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-046#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-212#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-215#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-216#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-218#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-244#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-248#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-249#A3,pass,pass,pass,,A=B
+A-1740_2026-p022-271#A3,pass,pass,pass,,A=B
+A-1840_2025-005#A3,pass,pass,pass,,A=B
+A-1840_2025-020#A3,pass,pass,pass,,A=B
+A-1840_2025-023#A3,pass,pass,pass,,A=B
+A-1840_2025-024#A3,pass,pass,pass,,A=B
+A-1840_2025-089#A3,pass,pass,pass,,A=B
+A-1857_2022-007#A3,pass,pass,pass,,A=B
+A-1857_2022-039#A3,pass,pass,pass,,A=B
+A-1857_2022-042#A3,pass,pass,pass,,A=B
+A-2131_2026-p001-064#A3,pass,pass,pass,,A=B
+A-2131_2026-p001-073#A3,pass,pass,pass,,A=B
+A-2131_2026-p001-078#A3,pass,pass,pass,,A=B
+A-2131_2026-p034-014#A3,pass,pass,pass,,A=B
+A-2131_2026-p034-023#A3,pass,pass,pass,,A=B
+A-2131_2026-p034-082#A3,pass,pass,pass,"anh p37 luu do: chu cac o dung nguyen van; FEV1<30%, 3 thang, 3-5, 5-7 ngay dung; mat cau truc nhanh la van de bo cuc, khong phai loi lop chu doi so/nghia",referee
+A-2131_2026-p034-168#A3,pass,pass,pass,,A=B
+A-2131_2026-p067-046#A3,pass,pass,pass,,A=B
+A-2131_2026-p067-048#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-071#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-160#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-175#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-176#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-289#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-389#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-390#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-391#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-398#A3,pass,pass,pass,,A=B
+A-2147_2026-p032-425#A3,pass,pass,pass,,A=B
+A-2147_2026-p063-018#A3,pass,pass,pass,,A=B
+A-2147_2026-p063-318#A3,pass,pass,pass,,A=B
+A-2388_2024-p001-110#A3,pass,pass,pass,,A=B
+A-2388_2024-p033-129#A3,pass,pass,pass,,A=B
+A-2388_2024-p033-164#A3,pass,pass,pass,,A=B
+A-2388_2024-p033-166#A3,pass,pass,pass,,A=B
+A-2388_2024-p033-269#A3,pass,pass,pass,,A=B
+A-2388_2024-p033-273#A3,pass,pass,pass,,A=B
+A-2388_2024-p065-099#A3,fail,pass,fail,anh p74: ALT ≥2 lan (> gach chan) -> '>'; HBV-DNA ≤2.000 va ≤20.000 -> '<' trong doan: doi dau so sanh,referee
+A-2388_2024-p065-100#A3,fail,pass,fail,anh p74: ALT ≥2 lan (> gach chan) -> '>'; HBV-DNA ≤2.000 va ≤20.000 -> '<' trong doan: doi dau so sanh,referee
+A-2388_2024-p065-106#A3,pass,pass,pass,,A=B
+A-2388_2024-p065-186#A3,pass,pass,pass,,A=B
+A-2388_2024-p065-188#A3,pass,pass,pass,,A=B
+A-2388_2024-p097-081#A3,pass,pass,pass,,A=B
+A-2388_2024-p097-100#A3,pass,pass,pass,,A=B
+A-2388_2024-p097-124#A3,pass,pass,pass,,A=B
+A-2388_2024-p097-270#A3,pass,pass,pass,,A=B
+A-2388_2024-p129-049#A3,fail,pass,fail,anh p134: 'MLCT ≤ 45' (< gach chan) -> doan ghi '< 45': doi dau so sanh nguong theo doi metformin,referee
+A-2388_2024-p129-050#A3,fail,pass,fail,anh p134: 'MLCT ≤ 45' (< gach chan) -> doan ghi '< 45': doi dau so sanh nguong theo doi metformin,referee
+A-2388_2024-p129-065#A3,pass,pass,pass,,A=B
+A-2388_2024-p129-131#A3,fail,pass,fail,anh p150: 'MLCT ≥ 20' (SGLT2) -> doan ghi '> 20': doi dau so sanh,referee
+A-2388_2024-p129-137#A3,pass,pass,pass,,A=B
+A-2388_2024-p129-138#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-019#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-038#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-048#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-074#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-075#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-081#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-083#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-089#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-115#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-185#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-191#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-302#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-392#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-431#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-434#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-471#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-477#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-480#A3,pass,pass,pass,,A=B
+A-2760_2023-p001-535#A3,pass,pass,pass,,A=B
+A-2760_2023-p036-048#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-049#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-059#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-070#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-073#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-078#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-154#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-241#A3,pass,pass,pass,"pass: sơ đồ, thứ tự chữ theo lớp văn bản; mọi số khớp ảnh trang; đã bỏ dòng ký số",A=B
+A-2760_2023-p036-380#A3,pass,pass,pass,,A=B
+A-2855_2024-002#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang",A=B
+A-2855_2024-010#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang",A=B
+A-2855_2024-029#A3,fail,pass,fail,text_ok fail: OCR p12 đọc '≥ 3 tuổi' (tiêu đề Bảng 1) và '≥ 18 tuổi' thành '>' (ảnh trang 2855_2024_p012) — đổi ngưỡng tuổi,A=B
+A-2855_2024-036#A3,fail,pass,fail,text_ok fail: OCR p12 đọc '≥ 3 tuổi' (tiêu đề Bảng 1) và '≥ 18 tuổi' thành '>' (ảnh trang 2855_2024_p012) — đổi ngưỡng tuổi,A=B
+A-2855_2024-043#A3,fail,pass,fail,text_ok fail: OCR p12 đọc '≥ 18 tuổi' thành '> 18' (ảnh trang 2855_2024_p012) — đổi ngưỡng tuổi; dấu chú thích bảng lỗi,A=B
+A-2855_2024-048#A3,fail,pass,fail,"text_ok fail: OCR p13 Bảng 2 '≥'->'>', hàng '6 - 11 tuổi' thành '5- Hi', '12 tuần (+RBV)' vỡ chữ (ảnh 2855_2024_p013)",A=B
+A-2855_2024-053#A3,fail,pass,fail,"text_ok fail: OCR p13 Bảng 2 '≥'->'>', hàng '6 - 11 tuổi' thành '5- Hi', '12 tuần (+RBV)' vỡ chữ (ảnh 2855_2024_p013)",A=B
+A-2855_2024-079#A3,fail,pass,fail,"text_ok fail: OCR p13 Bảng 2 '≥'->'>', hàng '6 - 11 tuổi' thành '5- Hi', '12 tuần (+RBV)' vỡ chữ (ảnh 2855_2024_p013; Bảng 3 cân nặng/liều lệch hàng)",A=B
+A-2855_2024-090#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang",A=B
+A-2855_2024-095#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang",A=B
+A-2855_2024-101#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang",A=B
+A-2855_2024-112#A3,pass,pass,pass,"pass: OCR chỉ lỗi dấu chữ, số khớp ảnh trang",A=B
+A-2855_2024-166#A3,fail,pass,fail,text_ok fail: OCR p17 đọc tham chiếu 'Phụ lục 5' (tương tác DAA–rifampicin) thành 'Phu lục 3' (ảnh 2855_2024_p017); chỉ đổi số tham chiếu,A=B
+A-2855_2024-187#A3,fail,pass,fail,"text_ok fail: anh p19 OCR doi so: ""28 ngay""->""Z8"", ""<= 7 ngay""->""= 7""; mui ten so do lan; gia tri alt (8-20 ngay) co that tren trang",A=B
+A-2855_2024-197#A3,fail,pass,fail,"text_ok fail: anh p19 ""<= 7""->""s 7"", "">= 21 ngay""->""Z1"", ""Bo thuoc""->""7 m thuoc""; gia tri alt 8 ngay tro len co that tren trang",A=B
+A-2855_2024-207#A3,fail,pass,fail,"text_ok fail: anh p20 ghi ""sau 6 thang""; OCR thanh ""L6 thang"" (doc nhu 16), PIVKA-II->PIVKA-IL",A=B
+A-2855_2024-223#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong",referee
+A-2855_2024-227#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong",referee
+A-2855_2024-230#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong",referee
+A-2855_2024-231#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong",referee
+A-2855_2024-233#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong",referee
+A-2855_2024-236#A3,fail,pass,fail,"anh p21 Bang 7: tieu de cot 'Khong xo gan va xo gan con bu' vo thanh chuoi co so gia '57', mat 'con bu'; SOF/DAC->'SOFEDAC' -> nghia cot quan the hong; gia tri alt co tren trang",referee
+A-2855_2024-278#A3,fail,pass,fail,"text_ok fail: anh p25 FIB-4 ""1,45-3,25""->""145-325"", albumin ""2,8-3,5""->""28-33"", ""<2,8""->""£28"", Child C "">=10""->""> 10""",A=B
+A-2855_2024-309#A3,fail,pass,fail,"anh p31: dong digoxin 'Tang nong do digoxin'->'Tog mong do' (mat chieu tac dong), chen so gia '120X1n' truoc 'nhip tim'",referee
+A-2855_2024-323#A3,fail,pass,fail,"anh p32: cot bang tron xen, khong khoi phuc anh xa thuoc-khuyen cao; LPV->'[ PV' trong khuyen cao EBV/GZV, 'Tang'->'Ting' -> doi nghia",referee
+A-2892_2022-006#A3,pass,pass,pass,,A=B
+A-2892_2022-055#A3,pass,pass,pass,,A=B
+A-2892_2022-056#A3,pass,pass,pass,,A=B
+A-292_2024-008#A3,pass,pass,pass,,A=B
+A-292_2024-011#A3,pass,pass,pass,,A=B
+A-292_2024-021#A3,fail,pass,fail,"text_ok fail: anh p10 ""Co >= 1 dau hieu""->""> 1""; ""39 do C""->""390C""",A=B
+A-292_2024-036#A3,fail,pass,fail,"text_ok fail: anh p11 "">= 1""->""> 1"", ""38 do C""->""380C"", ""HA >= 100/110/115""->"">"", ""Tre >= 24 thang""->"">""",A=B
+A-292_2024-067#A3,pass,pass,pass,,A=B
+A-292_2024-073#A3,fail,pass,fail,"text_ok fail: anh p13 ""co >= 1 dau hieu""->""> 1"", ""39 do C""->""390C""",A=B
+A-292_2024-075#A3,fail,pass,fail,"text_ok fail: anh p13 ""co >= 1 dau hieu""->""> 1"", ""39 do C""->""390C""",A=B
+A-292_2024-080#A3,pass,pass,pass,,A=B
+A-292_2024-084#A3,pass,pass,pass,,A=B
+A-292_2024-195#A3,fail,pass,fail,"text_ok fail: anh p17 ""duoi 50mmHg""->""SOmmHg""",A=B
+A-292_2024-196#A3,fail,pass,fail,"text_ok fail: anh p17 ""duoi 50mmHg""->""SOmmHg""",A=B
+A-292_2024-198#A3,fail,pass,fail,"text_ok fail: anh p18 ""Tre > 8 tuoi""->""Tre > 3 > 8 tuoi""; ""Ap luc dinh <= 30""->""< 30""",A=B
+A-292_2024-211#A3,fail,pass,fail,"text_ok fail: anh p18 ""Tre > 3 > 8 tuoi"" (goc > 8), ""<= 30""->""< 30"", Dobutamine ""5-20 ug/kg/phut""->""ng/kg/phut""",A=B
+A-292_2024-214#A3,fail,pass,fail,"text_ok fail: anh p18 Dobutamine ""5-20 ug/kg/phut""->""ng/kg/phut""",A=B
+A-292_2024-248#A3,pass,pass,pass,,A=B
+A-292_2024-259#A3,pass,pass,pass,,A=B
+A-292_2024-271#A3,pass,pass,pass,,A=B
+A-292_2024-276#A3,fail,pass,fail,"text_ok fail: anh p22 "">= 1 dau hieu""->""> 1"", ""giat minh >= 2 lan/30 phut""->""> 2"", ""sot >= 39 do C""->""> 39""",A=B
+A-3192_2010-022#A3,pass,pass,pass,,A=B
+A-3192_2010-027#A3,pass,pass,pass,,A=B
+A-3192_2010-102#A3,pass,pass,pass,,A=B
+A-3192_2010-136#A3,pass,pass,pass,,A=B
+A-3192_2010-142#A3,pass,pass,pass,,A=B
+A-3192_2010-148#A3,pass,pass,pass,,A=B
+A-3192_2010-177#A3,pass,pass,pass,,A=B
+A-3312_2024-p001-011#A3,pass,pass,pass,,A=B
+A-3312_2024-p001-108#A3,pass,pass,pass,,A=B
+A-3312_2024-p031-037#A3,pass,pass,pass,,A=B
+A-3312_2024-p031-078#A3,pass,pass,pass,,A=B
+A-3312_2024-p061-047#A3,pass,pass,pass,,A=B
+A-3312_2024-p061-048#A3,pass,pass,pass,,A=B
+A-3312_2024-p091-027#A3,pass,pass,pass,,A=B
+A-3312_2024-p091-112#A3,pass,pass,pass,,A=B
+A-3312_2024-p121-074#A3,pass,pass,pass,,A=B
+A-3377_2023-006#A3,pass,pass,pass,,A=B
+A-3377_2023-013#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh) đổi nghĩa: '≥3 giây'→'>', Hb '≤5'/'≤15%'→'<', creatinine 'µmol/L'→'nmol/L'",A=B
+A-3377_2023-015#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh) đổi nghĩa: '≥3 giây'→'>', Hb '≤5'/'≤15%'→'<', creatinine 'µmol/L'→'nmol/L'",A=B
+A-3377_2023-018#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): Hb '≤5 g/dL'/'≤15%'→'<', creatinine 'µmol/L'→'nmol/L' (đổi đơn vị)",A=B
+A-3377_2023-025#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): thiếu hụt kiềm '>8 mEq/L'→'$' (mất số), creatinine 'µmol/L'→'nmol/L', lactate '≥5'→'>'",A=B
+A-3377_2023-027#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): thiếu hụt kiềm '>8 mEq/L'→'$' (mất số), creatinine 'µmol/L'→'nmol/L', lactate '≥5'→'>'",A=B
+A-3377_2023-028#A3,fail,pass,fail,"text_ok fail: OCR p7 (ảnh): thiếu hụt kiềm '>8 mEq/L'→'$' (mất số), creatinine 'µmol/L'→'nmol/L', lactate '≥5'→'>'",A=B
+A-3377_2023-034#A3,pass,pass,pass,,A=B
+A-3377_2023-036#A3,pass,pass,pass,,A=B
+A-3377_2023-040#A3,pass,pass,pass,,A=B
+A-3377_2023-045#A3,pass,pass,pass,,A=B
+A-3377_2023-048#A3,pass,pass,pass,,A=B
+A-3377_2023-052#A3,pass,pass,pass,,A=B
+A-3377_2023-053#A3,pass,pass,pass,,A=B
+A-3377_2023-062#A3,pass,pass,pass,,A=B
+A-3377_2023-065#A3,pass,pass,pass,,A=B
+A-3377_2023-068#A3,pass,pass,pass,,A=B
+A-3377_2023-069#A3,pass,pass,pass,,A=B
+A-3377_2023-071#A3,pass,pass,pass,,A=B
+A-3377_2023-072#A3,pass,pass,pass,,A=B
+A-3377_2023-076#A3,pass,pass,pass,,A=B
+A-3377_2023-096#A3,pass,pass,pass,,A=B
+A-3377_2023-097#A3,pass,pass,pass,,A=B
+A-3377_2023-105#A3,pass,pass,pass,"ghi chú: số trang in ""11"" lẫn đầu đoạn (furniture), không đổi giá trị",A=B
+A-3377_2023-112#A3,pass,pass,pass,"ghi chú: số trang in ""11"" lẫn đầu đoạn (furniture), không đổi giá trị",A=B
+A-3377_2023-113#A3,pass,pass,pass,,A=B
+A-3377_2023-114#A3,pass,pass,pass,,A=B
+A-3377_2023-119#A3,pass,pass,pass,,A=B
+A-3377_2023-141#A3,pass,pass,pass,,A=B
+A-3377_2023-149#A3,fail,pass,fail,"text_ok fail: OCR p15 Bảng 1 (ảnh): '≥15 tuổi'→'>15', '12 ml (2 lọ)'→'12ml(2l9)'/'12ml(21g)' (số rác)",A=B
+A-3377_2023-184#A3,fail,pass,fail,"text_ok fail: OCR p16 Bảng 3 (ảnh): '1/3 viên'→'1⁄4'/'1/z', '2/3 viên'→'2/4', '≥65kg'→'>'; Bảng 4 '≥6 tháng'→'>', '1½'→'11⁄2'",A=B
+A-3377_2023-192#A3,pass,pass,pass,"OCR doi chieu anh trang: gia tri/quan the cua mau dung; loi OCR o hang/bang khong lien quan (mat ≥, phan so ½ ¼). Cờ alt: gia tri co tren trang",A=B
+A-3377_2023-193#A3,pass,pass,pass,"OCR doi chieu anh trang: gia tri/quan the cua mau dung; loi OCR o hang/bang khong lien quan (mat ≥, phan so ½ ¼). Cờ alt: gia tri co tren trang",A=B
+A-3377_2023-194#A3,pass,pass,pass,"OCR doi chieu anh trang: gia tri/quan the cua mau dung; loi OCR o hang/bang khong lien quan (mat ≥, phan so ½ ¼). Cờ alt: gia tri co tren trang",A=B
+A-3377_2023-195#A3,pass,pass,pass,"OCR doi chieu anh trang: gia tri/quan the cua mau dung; loi OCR o hang/bang khong lien quan (mat ≥, phan so ½ ¼). Cờ alt: gia tri co tren trang",A=B
+A-3377_2023-220#A3,fail,pass,fail,"text_ok fail: OCR p18 doc bang quinin ""≥ 15 tuoi"" thanh ""> 15 tuoi"" (anh trang ghi ≥) - doi ranh gioi quan the cua mau (≥15 tuoi, 6 vien); so lieu khac khop",A=B
+A-3377_2023-221#A3,fail,pass,fail,"anh p18 bang chloroquin: ½ ½ ¼ ->'1⁄ 1⁄ 1⁄4', ½ hang 1-<5 ->'2', 1½->'1%'; '≥15'->'> 15' (quinin): doi so va dau",referee
+A-3377_2023-230#A3,fail,pass,fail,anh p18: '≥ 15 tuoi' -> '> 15 tuoi' o bang quinin va clindamycin: doi dau so sanh ranh gioi tuoi,referee
+A-3377_2023-231#A3,fail,pass,fail,anh p18: '≥ 15 tuoi' -> '> 15 tuoi' o bang quinin va clindamycin: doi dau so sanh ranh gioi tuoi; gia tri alt co tren trang,referee
+A-3377_2023-236#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau",referee
+A-3377_2023-237#A3,fail,pass,fail,"text_ok fail: OCR p19 bang doxycyclin ""≥ 15 tuoi"" thanh ""> 15 tuoi"" (anh trang ghi ≥) - doi ranh gioi quan the cua mau (≥15 tuoi, 1 vien)",A=B
+A-3377_2023-238#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau",referee
+A-3377_2023-239#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau",referee
+A-3377_2023-240#A3,fail,pass,fail,"anh p19: doxycyclin '≥8','≥15'->'>'; mefloquin ½ vien->'Yavin', '≥30 kg'->'>30 kg', '≥10'->'>': doi so va dau",referee
+A-3377_2023-251#A3,fail,pass,fail,"anh p19 bang AL: ½ ½ ½->'% 1 1', 1½->'17⁄2','1/2','1/'; '≥35'->'>35'; mefloquin ½->'Yavin': doi so va dau",referee
+A-3377_2023-252#A3,fail,pass,fail,"anh p19 bang AL: ½ ½ ½->'% 1 1', 1½->'17⁄2','1/2','1/'; '≥35'->'>35'; mefloquin ½->'Yavin': doi so va dau",referee
+A-3377_2023-265#A3,fail,pass,fail,"anh p20 bang ASAQ: hang ≥1-<5 tuoi ½ ½ ½ -> '1⁄4 1⁄ 1'; '≥13','≥36' -> '>': doi so va dau",referee
+A-3377_2023-269#A3,fail,pass,fail,"anh p20 bang ASAQ: hang ≥1-<5 tuoi ½ ½ ½ -> '1⁄4 1⁄ 1'; '≥13','≥36' -> '>': doi so va dau; DHA-PPQ '≥80kg'->'> 80kg'",referee
+A-3377_2023-272#A3,fail,pass,fail,"anh p20 bang ASAQ: hang ≥1-<5 tuoi ½ ½ ½ -> '1⁄4 1⁄ 1'; '≥13','≥36' -> '>': doi so va dau; DHA-PPQ '≥80kg'->'> 80kg'",referee
+A-3377_2023-273#A3,fail,pass,fail,"text_ok fail: OCR p20 bang DHA-PPQ ""≥ 80 kg"" thanh ""> 80kg"" (anh trang ghi ≥) - doi ranh gioi quan the cua mau (≥80 kg, 5 vien)",A=B
+A-3377_2023-279#A3,fail,pass,fail,"anh p21 Bang 13: ⅒->'Yo', ⅙-⅓->'%-', ½->'1⁄4', ⅔->'%', '≥15'->'>': doi so va dau",referee
+A-3377_2023-281#A3,fail,pass,fail,"anh p21 Bang 13: ⅒->'Yo', ⅙-⅓->'%-', ½->'1⁄4', ⅔->'%', '≥15'->'>': doi so va dau",referee
+A-3377_2023-310#A3,pass,pass,pass,"OCR doi chieu anh trang: gia tri/quan the cua mau dung; loi OCR o hang/bang khong lien quan (mat ≥, phan so ½ ¼). Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p001-015#A3,fail,pass,fail,"lop chu p9: 'µg/kg/phut'->'Pg/kg/phut' (dopamin, dobutamin, noradrenalin): doi don vi; so khop anh",referee
+A-3610_2015-p001-017#A3,fail,pass,fail,"lop chu p9: 'µg/kg/phut'->'Pg/kg/phut' (dopamin, dobutamin, noradrenalin): doi don vi; so khop anh",referee
+A-3610_2015-p001-046#A3,pass,pass,pass,"anh p12: chu va so khop (2 gio, gap 2 lan, 60 phut, 3 gio, 6 gio); '9' la ky hieu dau dong ✓; gia tri mau co trong doan",referee
+A-3610_2015-p001-048#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p001-049#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p001-050#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p001-051#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p001-234#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p034-030#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh",referee
+A-3610_2015-p034-031#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh",referee
+A-3610_2015-p034-033#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh",referee
+A-3610_2015-p034-034#A3,fail,pass,fail,"lop chu p41: '≥' -> 't' ('ChE ≥ 50%', 'toc do ≥ 0,5g/h'): mat dau so sanh",referee
+A-3610_2015-p034-085#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p034-121#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p034-150#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p034-154#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p067-043#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p067-113#A3,pass,pass,pass,"Lop chu so: dung nguyen van trang; loi glyph (µg->""Pg"", ≥->""t"", gach dau dong ""9"") khong cham gia tri cua mau. Cờ alt: gia tri co tren trang",A=B
+A-3610_2015-p067-124#A3,pass,pass,pass,,A=B
+A-3610_2015-p067-145#A3,pass,pass,pass,,A=B
+A-3610_2015-p133-009#A3,pass,pass,pass,,A=B
+A-3610_2015-p133-095#A3,pass,pass,pass,"ghi chú: '141' đầu đoạn là số trang in, không đổi nghĩa",A=B
+A-3610_2015-p199-190#A3,pass,pass,pass,,A=B
+A-3610_2015-p199-191#A3,pass,pass,pass,,A=B
+A-3610_2015-p199-206#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-052#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-055#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-066#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-069#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-070#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-073#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-074#A3,pass,pass,pass,,A=B
+A-5481_2020-p001-077#A3,pass,pass,pass,,A=B
+A-5481_2020-p027-104#A3,pass,pass,pass,,A=B
+A-5481_2020-p027-112#A3,pass,pass,pass,,A=B
+A-5481_2020-p027-145#A3,pass,pass,pass,,A=B
+A-5481_2020-p027-146#A3,pass,pass,pass,,A=B
+A-5481_2020-p053-244#A3,pass,pass,pass,"ghi chú: lớp chữ mất 'ù' trong 'Đường dùng' (ảnh tr.75), không đổi số/nghĩa",A=B
+A-5642_2015-p001-029#A3,pass,pass,pass,"ghi chú: đầu đoạn có tiêu đề trang in (furniture), không đổi nghĩa",A=B
+A-5642_2015-p001-030#A3,pass,pass,pass,"ghi chú: đầu đoạn có tiêu đề trang in (furniture), không đổi nghĩa",A=B
+A-5642_2015-p001-038#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.19, không lỗi lớp chữ đổi số/nghĩa; 'meropenem' không dấu + đúng bản in. Thiếu tiêu đề cột và nhãn hàng 0–4 tuần là do cắt đoạn, không phải OCR",referee
+A-5642_2015-p001-040#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.19, không lỗi lớp chữ đổi số/nghĩa; 'meropenem' không dấu + đúng bản in. Thiếu tiêu đề cột và nhãn hàng 0–4 tuần là do cắt đoạn, không phải OCR",referee
+A-5642_2015-p001-041#A3,pass,pass,pass,,A=B
+A-5642_2015-p001-075#A3,pass,pass,pass,,A=B
+A-5642_2015-p030-017#A3,pass,pass,pass,,A=B
+A-5642_2015-p030-058#A3,pass,pass,pass,,A=B
+A-5642_2015-p030-072#A3,pass,pass,pass,,A=B
+A-5642_2015-p030-161#A3,pass,pass,pass,,A=B
+A-5642_2015-p030-184#A3,pass,pass,pass,ghi chú: đầu đoạn có tiêu đề trang in (furniture); liều khớp ảnh tr.52,A=B
+A-5642_2015-p030-186#A3,pass,pass,pass,ghi chú: đầu đoạn có tiêu đề trang in (furniture); liều khớp ảnh tr.52,A=B
+A-5642_2015-p030-188#A3,pass,pass,pass,ghi chú: đầu đoạn có tiêu đề trang in (furniture); liều khớp ảnh tr.52,A=B
+A-5642_2015-p059-291#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.84, thứ tự đề nghị→thay thế giữ đúng; 'Imipenem+cisplatin' là lỗi in của PDF, không phải OCR. Thiếu tiêu đề cột/nhãn Pseudomonas do cắt đoạn",referee
+A-5642_2015-p059-292#A3,pass,pass,pass,"Chữ/số khớp ảnh tr.84, thứ tự đề nghị→thay thế giữ đúng; 'Imipenem+cisplatin' là lỗi in của PDF, không phải OCR. Thiếu tiêu đề cột/nhãn Pseudomonas do cắt đoạn",referee
+A-5642_2015-p059-294#A3,pass,pass,pass,,A=B
+A-5642_2015-p059-297#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-005#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-035#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-036#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-039#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-040#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-050#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-109#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-166#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-200#A3,pass,pass,pass,,A=B
+A-5904_2019-p001-255#A3,fail,pass,fail,"anh p28: lop chu mat ky tu ('BN tre'->'BN tr', 'man', 'benh di kem' vo) -> mat quan the 'tre' cua muc HbA1c 6,5%: doi nghia",referee
+A-5904_2019-p001-297#A3,pass,pass,pass,"đầu đoạn lẫn số trang ""24"" (furniture); bảng tr.33 khớp ảnh",A=B
+A-5904_2019-p035-040#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-042#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-043#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-044#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-045#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-117#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-123#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-133#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-144#A3,pass,pass,pass,,A=B
+A-5904_2019-p035-154#A3,pass,pass,pass,,A=B
+A-5968_2021-p001-144#A3,pass,pass,pass,,A=B
+A-5968_2021-p001-160#A3,pass,pass,pass,,A=B
+A-5968_2021-p001-175#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-028#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-032#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-034#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-043#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-126#A3,fail,pass,fail,anh p39: cong thuc Cockcroft-Gault mat gach phan so -> doc thanh nhan voi '72 x creatinin' thay vi chia: doi nghia cong thuc,referee
+A-5968_2021-p030-142#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-144#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-155#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-157#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-158#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-173#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-177#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-194#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-195#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-196#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-198#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-202#A3,pass,pass,pass,,A=B
+A-5968_2021-p030-205#A3,pass,pass,pass,,A=B
+A-5968_2021-p059-011#A3,pass,pass,pass,"lưu đồ tr.60: chữ ""BƯỚC"" mất B, thứ tự ô bị xáo; giá trị CD4 khớp ảnh",A=B
+A-5968_2021-p059-052#A3,pass,pass,pass,Khop nguyen van lop chu tr.62 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-078#A3,pass,pass,pass,Khop nguyen van lop chu tr.62 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-087#A3,pass,pass,pass,Khop nguyen van lop chu tr.62 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-090#A3,pass,pass,pass,Khop nguyen van lop chu tr.62 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-143#A3,pass,pass,pass,Khop nguyen van lop chu tr.64 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-148#A3,pass,pass,pass,Khop nguyen van lop chu tr.64 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-205#A3,pass,pass,pass,Khop nguyen van lop chu tr.65 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-386#A3,pass,pass,pass,Khop nguyen van lop chu tr.70 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p059-429#A3,pass,pass,pass,"Khop nguyen van lop chu tr.74 (non-OCR); mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p059-432#A3,pass,pass,pass,"Khop nguyen van lop chu tr.74 (non-OCR); mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p059-466#A3,pass,pass,pass,Khop nguyen van lop chu tr.77 (non-OCR). Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p088-122#A3,pass,pass,pass,"Khop nguyen van lop chu tr.99 (non-OCR); mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-088#A3,pass,pass,pass,Khop nguyen van lop chu tr.127; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-089#A3,pass,pass,pass,Khop nguyen van lop chu tr.127; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-128#A3,pass,pass,pass,"Khop nguyen van lop chu tr.128; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-175#A3,pass,pass,pass,Khop nguyen van lop chu tr.130; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-178#A3,pass,pass,pass,Khop nguyen van lop chu tr.130; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-223#A3,pass,pass,pass,Khop nguyen van lop chu tr.133; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-224#A3,pass,pass,pass,Khop nguyen van lop chu tr.133; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-225#A3,pass,pass,pass,Khop nguyen van lop chu tr.133; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-226#A3,pass,pass,pass,Khop nguyen van lop chu tr.133; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-242#A3,pass,pass,pass,Khop nguyen van lop chu tr.133; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-245#A3,pass,pass,pass,"Khop nguyen van lop chu tr.134; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-248#A3,pass,pass,pass,"Khop nguyen van lop chu tr.134; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-255#A3,pass,pass,pass,"Khop nguyen van lop chu tr.134; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-262#A3,pass,pass,pass,"Khop nguyen van lop chu tr.134; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-270#A3,pass,pass,pass,"Khop nguyen van lop chu tr.134; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-271#A3,pass,pass,pass,"Khop nguyen van lop chu tr.134; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-272#A3,pass,pass,pass,"Khop nguyen van lop chu tr.134; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-279#A3,pass,pass,pass,Khop nguyen van lop chu tr.135; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-289#A3,pass,pass,pass,Khop nguyen van lop chu tr.135; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-292#A3,pass,pass,pass,Khop nguyen van lop chu tr.136; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-306#A3,pass,pass,pass,Khop nguyen van lop chu tr.137; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-314#A3,pass,pass,pass,Khop nguyen van lop chu tr.137; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-315#A3,pass,pass,pass,Khop nguyen van lop chu tr.137; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-318#A3,pass,pass,pass,Khop nguyen van lop chu tr.137; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-324#A3,pass,pass,pass,Khop nguyen van lop chu tr.137; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-336#A3,pass,pass,pass,Khop nguyen van lop chu tr.137; doi chieu anh trang (bang): gia tri/hang/cot dung. Co alt: gia tri co tren trang; khong ten/email/dau ky so,A=B
+A-5968_2021-p117-345#A3,pass,pass,pass,"Khop nguyen van lop chu tr.138; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-358#A3,pass,pass,pass,"Khop nguyen van lop chu tr.138; doi chieu anh trang (bang): gia tri/hang/cot dung; mat glyph lop chu (t nh, tu n...) khong doi so/nghia. Co alt: gia tri co tren trang; khong ten/email/dau ky so",A=B
+A-5968_2021-p117-367#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-368#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-369#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-376#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-378#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-381#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-386#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-389#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-411#A3,pass,pass,pass,,A=B
+A-5968_2021-p117-413#A3,pass,pass,pass,,A=B
+A-6101_2019-006#A3,pass,pass,pass,,A=B
+A-6101_2019-016#A3,pass,pass,pass,,A=B
+A-6101_2019-039#A3,fail,pass,fail,text_ok fail: OCR p5 chen so la ('o' thanh '6' sat '3 - 6 thang'; rac '3 i paid 5' truoc bang) - doi so trong doan; so trong bang khop anh p5,referee
+A-6101_2019-041#A3,fail,pass,fail,text_ok fail: OCR p5 chen so la ('o' thanh '6' sat '3 - 6 thang'; rac '3 i paid 5' truoc bang) - doi so trong doan; so trong bang khop anh p5,referee
+A-6101_2019-065#A3,fail,pass,fail,"text_ok fail: OCR p6 muc 2.2 'co o ap xe tuy xuong' thanh 'co 0 ap xe' - chen so 0, doi nghia; doan dung truoc chu ky (privacy pass)",referee
+A-678_2025-044#A3,pass,pass,pass,,A=B
+A-678_2025-047#A3,pass,pass,pass,,A=B
+A-678_2025-112#A3,pass,pass,pass,,A=B
+A-678_2025-114#A3,pass,pass,pass,,A=B
+A-678_2025-116#A3,pass,pass,pass,,A=B
+A-678_2025-122#A3,pass,pass,pass,,A=B
+A-TT51_2017-015#A3,pass,pass,pass,,A=B
+A-TT51_2017-018#A3,pass,pass,pass,,A=B
+A-TT51_2017-029#A3,fail,pass,fail,"text_ok fail: OCR p9 doi nguong >=90/>=70 mmHg thanh >, 1mg thanh Img, 50-100 microgam thanh pg, 1 ong thanh ] (anh trang TT51 p9)",A=B
+A-TT51_2017-040#A3,fail,pass,fail,text_ok fail: OCR p9 lieu IV nguoi lon 50-100 microgam thanh pg (doi don vi); anh trang TT51 p9,A=B
+A-TT51_2017-044#A3,pass,pass,pass,,A=B
+A-TT51_2017-049#A3,pass,pass,pass,,A=B
+A-TT51_2017-062#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10",A=B
+A-TT51_2017-066#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10",A=B
+A-TT51_2017-068#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10",A=B
+A-TT51_2017-069#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10",A=B
+A-TT51_2017-091#A3,pass,pass,pass,,A=B
+A-TT51_2017-146#A3,fail,pass,fail,"text_ok fail: OCR p18 nguong duong tinh >=3mm thanh >3mm; 0,9% thanh 0 9% o muc b (anh trang TT51 p18)",A=B

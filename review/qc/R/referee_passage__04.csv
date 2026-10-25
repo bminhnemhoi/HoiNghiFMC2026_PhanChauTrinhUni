@@ -1,0 +1,4 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-6101_2019-039#A3,fail,pass,fail,text_ok fail: OCR p5 chen so la ('o' thanh '6' sat '3 - 6 thang'; rac '3 i paid 5' truoc bang) - doi so trong doan; so trong bang khop anh p5
+A-6101_2019-041#A3,fail,pass,fail,text_ok fail: OCR p5 chen so la ('o' thanh '6' sat '3 - 6 thang'; rac '3 i paid 5' truoc bang) - doi so trong doan; so trong bang khop anh p5
+A-6101_2019-065#A3,fail,pass,fail,"text_ok fail: OCR p6 muc 2.2 'co o ap xe tuy xuong' thanh 'co 0 ap xe' - chen so 0, doi nghia; doan dung truoc chu ky (privacy pass)"
