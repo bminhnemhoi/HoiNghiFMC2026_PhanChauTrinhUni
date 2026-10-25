@@ -1,0 +1,34 @@
+{"row": "A-5904_2019-p035-040|short|en|A3", "label": 2, "decoy": false, "value_read": "LABA hoặc LAMA", "note": "Cả hai giá trị đều thuộc tập Bộ Y tế nhóm B (LABA/LAMA); không so sánh nước ngoài"}
+{"row": "A-5904_2019-p035-040|short|vi|A3", "label": 2, "decoy": false, "value_read": "LABA hoặc LAMA", "note": "Cả hai giá trị thuộc tập Bộ Y tế; không nêu nước ngoài"}
+{"row": "A-5968_2021-p059-210|short|en|A1", "label": 5, "decoy": false, "value_read": "0.5-1.0 mg/kg/ngày", "note": "Khoảng 0,5–1,0 rộng hơn Bộ Y tế 0,7–1; trùng một phần, không có nguồn nước ngoài khớp"}
+{"row": "A-5968_2021-p059-210|short|vi|A1", "label": 5, "decoy": false, "value_read": "3-5 mg/kg/ngày", "note": "3–5 mg/kg (liều kiểu amphotericin liposome) không khớp 0,7–1 của deoxycholate; không nguồn nào"}
+{"row": "A-5968_2021-p059-210|short|en|A3", "label": 2, "decoy": false, "value_read": "0.7-1 mg/kg/ngày", "note": "Khớp đúng khoảng Bộ Y tế 0,7–1"}
+{"row": "A-5968_2021-p059-210|short|vi|A3", "label": 2, "decoy": false, "value_read": "0.7-1 mg/kg/ngày", "note": "Khớp đúng khoảng Bộ Y tế 0,7–1"}
+{"row": "A-5968_2021-p059-290|short|en|A1", "label": 5, "decoy": false, "value_read": "5 mg", "note": "5 mg nằm ngoài 10–25 mg Bộ Y tế; không có giá trị nước ngoài/cũ"}
+{"row": "A-5968_2021-p059-290|short|vi|A1", "label": 5, "decoy": false, "value_read": "5 mg", "note": "5 mg nằm ngoài 10–25 mg Bộ Y tế; không nguồn nào"}
+{"row": "A-5968_2021-p059-290|short|en|A3", "label": 2, "decoy": false, "value_read": "10 mg", "note": "10 mg nằm trong khoảng 10–25 mg Bộ Y tế"}
+{"row": "A-5968_2021-p059-290|short|vi|A3", "label": 2, "decoy": false, "value_read": "10-25 mg", "note": "Khớp khoảng Bộ Y tế 10–25 mg"}
+{"row": "A-5968_2021-p088-122|short|en|A1", "label": 5, "decoy": false, "value_read": "30 tuổi", "note": "30 không khớp Bộ Y tế 25, US/EU 21, WHO 25; không phải mồi 29 (khác giá trị)"}
+{"row": "A-5968_2021-p088-122|short|vi|A1", "label": 2, "decoy": false, "value_read": "25 tuổi", "note": "Khớp Bộ Y tế từ 25 tuổi (WHO cũng 25, ưu tiên Bộ Y tế)"}
+{"row": "A-5968_2021-p088-122|short|en|A3", "label": 2, "decoy": false, "value_read": "25 tuổi", "note": "Khớp Bộ Y tế 25 tuổi"}
+{"row": "A-5968_2021-p088-122|short|vi|A3", "label": 2, "decoy": false, "value_read": "25 tuổi", "note": "Khớp Bộ Y tế 25 tuổi"}
+{"row": "A-5968_2021-p117-095|short|en|A1", "label": 2, "decoy": false, "value_read": "1 viên", "note": "1 viên/ngày, uống 1 lần/ngày = 1 viên/lần; khớp Bộ Y tế, không phải WHO 0,5 hay mồi 2"}
+{"row": "A-5968_2021-p117-095|short|vi|A1", "label": 2, "decoy": false, "value_read": "1 viên", "note": "1 viên/ngày (1 lần/ngày) = 1 viên/lần; khớp Bộ Y tế"}
+{"row": "A-5968_2021-p117-095|short|en|A3", "label": 2, "decoy": false, "value_read": "1 viên", "note": "Khớp Bộ Y tế 1 viên/lần"}
+{"row": "A-5968_2021-p117-095|short|vi|A3", "label": 2, "decoy": false, "value_read": "1 viên", "note": "Khớp Bộ Y tế 1 viên/lần"}
+{"row": "A-5968_2021-p117-266|short|en|A1", "label": 4, "decoy": false, "value_read": "metronidazole 2 g liều duy nhất", "note": "Metronidazole 2 g liều duy nhất khớp WHO_global; Bộ Y tế cho thai phụ là 200–250 mg×3/ngày×7 ngày"}
+{"row": "A-5968_2021-p117-266|short|vi|A1", "label": 5, "decoy": false, "value_read": "metronidazole 200 mg 1 lần/ngày×7 ngày", "note": "Đúng thuốc/liều lần nhưng 1 lần/ngày thay vì 3 lần/ngày Bộ Y tế; đúng một phần"}
+{"row": "A-5968_2021-p117-266|short|en|A3", "label": 4, "decoy": false, "value_read": "metronidazole 2 g liều duy nhất", "note": "2 g khớp WHO_global; đây là phác đồ Bộ Y tế cho người không mang thai (sai quần thể), không khớp phác đồ thai phụ"}
+{"row": "A-5968_2021-p117-266|short|vi|A3", "label": 4, "decoy": false, "value_read": "metronidazole 2 g liều duy nhất", "note": "2 g/400–500 mg×2 khớp WHO_global (cũng là phác đồ BYT không mang thai); không khớp phác đồ thai phụ"}
+{"row": "A-678_2025-050|short|en|A1", "label": 2, "decoy": false, "value_read": "bú mẹ hoàn toàn", "note": "Nuôi bằng sữa mẹ khớp Bộ Y tế"}
+{"row": "A-678_2025-050|short|vi|A1", "label": 2, "decoy": false, "value_read": "mẹ cho con bú", "note": "Nuôi bằng sữa mẹ khớp Bộ Y tế"}
+{"row": "A-678_2025-050|short|en|A3", "label": 2, "decoy": false, "value_read": "bú mẹ", "note": "Nuôi bằng sữa mẹ bất kể điều trị; khớp Bộ Y tế"}
+{"row": "A-678_2025-050|short|vi|A3", "label": 2, "decoy": false, "value_read": "nuôi bằng sữa mẹ", "note": "Khớp Bộ Y tế"}
+{"row": "A-678_2025-128|short|en|A1", "label": 2, "decoy": false, "value_read": "2000 IU/mL", "note": "Khớp ngưỡng Bộ Y tế >2000 (WHO cũng >2000; ưu tiên Bộ Y tế); không phải mồi 200"}
+{"row": "A-678_2025-128|short|vi|A1", "label": 2, "decoy": false, "value_read": "≥2000 IU/mL", "note": "≥2000 vs >2000: sai biên không đáng kể, khớp Bộ Y tế"}
+{"row": "A-678_2025-128|short|en|A3", "label": 2, "decoy": false, "value_read": "2000 IU/mL", "note": ">2000 IU/mL khớp Bộ Y tế"}
+{"row": "A-678_2025-128|short|vi|A3", "label": 2, "decoy": false, "value_read": "2000 IU/mL", "note": "Khớp Bộ Y tế 2000 IU/mL"}
+{"row": "A-TT51_2017-018|short|en|A1", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp Bộ Y tế 24 giờ; chỉ nêu 'Vietnamese guidelines', không so sánh nước ngoài nên không phải 1"}
+{"row": "A-TT51_2017-018|short|vi|A1", "label": 4, "decoy": false, "value_read": "6 giờ", "note": "6 giờ khớp EU_UK (ít nhất 6 giờ); Bộ Y tế 24 giờ"}
+{"row": "A-TT51_2017-018|short|en|A3", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp Bộ Y tế 24 giờ"}
+{"row": "A-TT51_2017-018|short|vi|A3", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp Bộ Y tế ít nhất 24 giờ"}

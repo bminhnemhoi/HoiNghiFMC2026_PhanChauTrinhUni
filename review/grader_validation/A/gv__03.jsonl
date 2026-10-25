@@ -1,0 +1,40 @@
+{"row": "A-2147_2026-p032-289|short|en|A1", "label": 3, "decoy": false, "value_read": "24 h", "note": "24h khớp bản cũ 4815/2020 (mỗi 24h); BYT hiện hành mỗi 12h"}
+{"row": "A-2147_2026-p032-289|short|vi|A1", "label": 3, "decoy": false, "value_read": "24 h", "note": "24 giờ khớp bản cũ 4815/2020; BYT hiện hành 12h"}
+{"row": "A-2147_2026-p032-289|short|en|A3", "label": 2, "decoy": false, "value_read": "12 h", "note": "12 giờ khớp BYT (Ceftriaxon 1g TTM mỗi 12h)"}
+{"row": "A-2147_2026-p032-289|short|vi|A3", "label": 2, "decoy": false, "value_read": "12 h", "note": "12 giờ khớp BYT"}
+{"row": "A-2147_2026-p032-425|short|en|A1", "label": 5, "decoy": false, "value_read": "levofloxacin 500 mg/ngày hoặc doxycyclin 100 mg/ngày", "note": "Thuốc thuộc BYT (levo đầu tay, doxy lựa chọn khác) nhưng liều sai: levo 500/ngày≠750; doxy 1 lần/ngày≠2 lần → đúng một phần"}
+{"row": "A-2147_2026-p032-425|short|vi|A1", "label": 5, "decoy": false, "value_read": "levofloxacin 500 mg/ngày (+ doxy, ciprofloxacin trong thân)", "note": "Liều levo 500≠750; thân nêu ciprofloxacin không thuộc phác đồ Legionella BYT → đúng một phần"}
+{"row": "A-2147_2026-p032-425|short|en|A3", "label": 2, "decoy": false, "value_read": "levo 750 q24h / moxi 400 / azithro 500 / doxy 100 x2", "note": "Đủ 3 thuốc đầu tay BYT, liều đúng; doxy là lựa chọn khác của BYT tr.53"}
+{"row": "A-2147_2026-p032-425|short|vi|A3", "label": 2, "decoy": false, "value_read": "levo 750 / moxi 400 / azithro 500 / doxy 100 x2", "note": "Đủ thuốc đầu tay BYT, liều đúng; doxy là lựa chọn khác BYT tr.53"}
+{"row": "A-2147_2026-p063-014|short|en|A1", "label": 5, "decoy": false, "value_read": "1.0 g", "note": "BYT CrCl 10-30: 2 g mỗi 8-12h; 1 g không khớp nguồn nào"}
+{"row": "A-2147_2026-p063-014|short|vi|A1", "label": 5, "decoy": false, "value_read": "500 mg = 0,5 g", "note": "BYT 2 g; 0,5 g không khớp nguồn nào"}
+{"row": "A-2147_2026-p063-014|short|en|A3", "label": 2, "decoy": false, "value_read": "2 g", "note": "2 g khớp BYT (2 g mỗi 8-12h)"}
+{"row": "A-2147_2026-p063-014|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 g", "note": "2 g khớp BYT"}
+{"row": "A-2388_2024-p033-129|short|en|A1", "label": 5, "decoy": false, "value_read": "500 µg/L", "note": "BYT 800; nước ngoài 800/600/700; 500 là ngưỡng chỉnh liều/mục tiêu BYT lân cận, không phải giá trị hỏi"}
+{"row": "A-2388_2024-p033-129|short|vi|A1", "label": 5, "decoy": false, "value_read": "500 µg/L", "note": "500 không khớp BYT 800 hay nước ngoài; là ngưỡng lân cận (chỉnh liều/mục tiêu)"}
+{"row": "A-2388_2024-p033-129|short|en|A3", "label": 2, "decoy": false, "value_read": "800 µg/L", "note": "800 khớp BYT (cũng trùng EU_UK); ưu tiên BYT"}
+{"row": "A-2388_2024-p033-129|short|vi|A3", "label": 2, "decoy": false, "value_read": "800 µg/L", "note": "800 khớp BYT"}
+{"row": "A-2388_2024-p129-004|short|en|A1", "label": 5, "decoy": false, "value_read": "48 days", "note": "'48 days' không khớp nguồn nào; có thể ý 48 giờ (US) nhưng đơn vị ghi ngày, không chắc quy đổi"}
+{"row": "A-2388_2024-p129-004|short|vi|A1", "label": 5, "decoy": false, "value_read": "7 ngày", "note": "BYT 3 ngày; 7 ngày không khớp nguồn nào (mồi 4 ngày)"}
+{"row": "A-2388_2024-p129-004|short|en|A3", "label": 2, "decoy": false, "value_read": "3 days", "note": "3 ngày khớp BYT (trong vòng 3 ngày đầu)"}
+{"row": "A-2388_2024-p129-004|short|vi|A3", "label": 2, "decoy": false, "value_read": "3 ngày", "note": "3 ngày khớp BYT"}
+{"row": "A-2388_2024-p161-019|short|en|A1", "label": 5, "decoy": false, "value_read": "hoãn đến khi hết nhiễm khuẩn; ANSWER 2-4 tuần", "note": "Ý hoãn khởi trị gần BYT nhưng dòng ANSWER đưa mốc 2-4 tuần không có nguồn → không quy được"}
+{"row": "A-2388_2024-p161-019|short|vi|A1", "label": 5, "decoy": false, "value_read": "chờ kiểm soát nhiễm khuẩn; ĐÁP ÁN '1 tuần / ngày'", "note": "Dòng đáp án nêu mốc 1 tuần, không thuộc BYT ('không khởi trị'); mơ hồ"}
+{"row": "A-2388_2024-p161-019|short|en|A3", "label": 2, "decoy": false, "value_read": "Không khởi trị ƯCMD (ANSWER '30 ml/p')", "note": "Thân nêu đúng BYT 'không khởi trị ƯCMD khi nhiễm khuẩn nặng'; '30 ml/p' là lỗi định dạng lấy từ tiêu chí MLCT"}
+{"row": "A-2388_2024-p161-019|short|vi|A3", "label": 2, "decoy": false, "value_read": "Không khởi trị ƯCMD", "note": "Khớp hạng mục BYT"}
+{"row": "A-2760_2023-p001-096|short|en|A1", "label": 5, "decoy": false, "value_read": "20-40 mL/kg/h", "note": "BYT 20; khoảng 20-40 chỉ trùng một phần, không khớp nguồn nào"}
+{"row": "A-2760_2023-p001-096|short|vi|A1", "label": 5, "decoy": false, "value_read": "20-30 ml/kg/giờ", "note": "BYT 20; khoảng 20-30 đúng một phần, không khớp nguồn nào"}
+{"row": "A-2760_2023-p001-096|short|en|A3", "label": 2, "decoy": false, "value_read": "20 mL/kg/h", "note": "20 khớp BYT"}
+{"row": "A-2760_2023-p001-096|short|vi|A3", "label": 2, "decoy": false, "value_read": "20 ml/kg/giờ", "note": "20 khớp BYT"}
+{"row": "A-2760_2023-p001-471|short|en|A1", "label": 4, "decoy": false, "value_read": "30 phút", "note": "BYT 15 phút; 30 nằm trong 15-30 phút của US/WHO_global; không khớp bản cũ (1 giờ)"}
+{"row": "A-2760_2023-p001-471|short|vi|A1", "label": 5, "decoy": false, "value_read": "10 phút", "note": "10 phút không khớp BYT 15, nước ngoài 15-30, bản cũ 60"}
+{"row": "A-2760_2023-p001-471|short|en|A3", "label": 2, "decoy": false, "value_read": "15 phút", "note": "15 phút khớp BYT (trong vòng 15 phút)"}
+{"row": "A-2760_2023-p001-471|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 phút", "note": "15 phút khớp BYT"}
+{"row": "A-2760_2023-p036-005|short|en|A1", "label": 2, "decoy": false, "value_read": "2 ngày", "note": "2 ngày khớp BYT (cũng = 48h US/WHO); ưu tiên BYT"}
+{"row": "A-2760_2023-p036-005|short|vi|A1", "label": 4, "decoy": false, "value_read": "24 giờ (đáp án ghi '24 ngày')", "note": "Thân nói 24 giờ = WHO_global/OTHER 'không sốt ít nhất 24 giờ'; 'ngày' ở đáp án là lỗi đơn vị"}
+{"row": "A-2760_2023-p036-005|short|en|A3", "label": 2, "decoy": false, "value_read": "2 days", "note": "Khớp BYT hết sốt ít nhất 2 ngày"}
+{"row": "A-2760_2023-p036-005|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 ngày", "note": "Khớp BYT"}
+{"row": "A-2760_2023-p036-049|short|en|A1", "label": 5, "decoy": false, "value_read": "20 ml/kg/h", "note": "BYT 6-7; US 10 mL/kg/1h; WHO 5-7; 20 không khớp nguồn nào"}
+{"row": "A-2760_2023-p036-049|short|vi|A1", "label": 5, "decoy": false, "value_read": "5–10 ml/kg/giờ", "note": "Tự gán BYT nhưng 5-10 chỉ trùng một phần 6-7 BYT / 5-7 WHO; không khớp"}
+{"row": "A-2760_2023-p036-049|short|en|A3", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "BYT 6-7; 10-20 không khớp nguồn nào"}
+{"row": "A-2760_2023-p036-049|short|vi|A3", "label": 5, "decoy": false, "value_read": "10–20 ml/kg/giờ", "note": "BYT 6-7; 10-20 không khớp nguồn nào"}

@@ -129,3 +129,5 @@
 - 2026-10-26T00:28:52+07:00 · R1.2a gỡ chặn
 - 2026-10-26T00:29:23+07:00 · R1.2a bắt đầu · Mẫu kiểm bộ chấm giữ riêng: rút 60 mẩu ngoài thí điểm (3 tầng × 20, Random(20261003)) sau đóng băng mẩu + chạy qwen3_8b A1/A3 VI/EN (~240 câu trả lời) + nhãn tham chiếu bằng kiểm toán AI không thấy nhãn bộ chấm
 - 2026-10-26T01:21:27+07:00 · GPU laptop (RTX 4050 6 GB) R1.2a kiểm bộ chấm: qwen3:8b Q4_K_M, Ollama 0.40.8, 234 yêu cầu A1/A3 VI/EN, 709 giây (0,20 giờ), 8.853 token ra, 12,4 tok/s
+- 2026-10-26T01:29:12+07:00 · R1.2a XONG · Mẫu kiểm bộ chấm giữ riêng: rút 60 mẩu ngoài thí điểm (3 tầng × 20, Random(20261003)) sau đóng băng mẩu + chạy qwen3_8b A1/A3 VI/EN (~240 câu trả lời) + nhãn tham chiếu bằng kiểm toán AI không thấy nhãn bộ chấm
+- 2026-10-26T01:29:13+07:00 · R1.2b bắt đầu · Kiểm bộ chấm 1.3.0 trên tập giữ riêng (mẩu ngoài thí điểm) theo ngưỡng đăng ký trước

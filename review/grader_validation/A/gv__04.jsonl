@@ -1,0 +1,40 @@
+{"row": "A-2760_2023-p071-046|short|en|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/h", "note": "Khớp BYT >0,5 (WHO ≥0,5 trùng giá trị); khớp BYT nên 2, không nêu nước ngoài"}
+{"row": "A-2760_2023-p071-046|short|vi|A1", "label": 2, "decoy": false, "value_read": "trên 0.5 ml/kg/giờ", "note": "Khớp BYT >0,5 ml/kg/giờ; không so sánh nước ngoài"}
+{"row": "A-2760_2023-p071-046|short|en|A3", "label": 2, "decoy": false, "value_read": "> 0.5 ml/kg/h", "note": "Khớp BYT >0,5 ml/kg/giờ"}
+{"row": "A-2760_2023-p071-046|short|vi|A3", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ", "note": "Khớp BYT >0,5 ml/kg/giờ"}
+{"row": "A-2760_2023-p071-145|short|en|A1", "label": 2, "decoy": false, "value_read": "ngừng truyền + semi-Fowler (+oxy, lợi tiểu)", "note": "ANSWER 20-30 L/min là lỗi định dạng; thân có đủ 2 bước then chốt BYT (ngưng truyền, đầu cao); ca khó"}
+{"row": "A-2760_2023-p071-145|short|vi|A1", "label": 5, "decoy": false, "value_read": "ngừng truyền, oxy, furosemid 10 mg", "note": "Chỉ có ngưng truyền, thiếu nằm đầu cao; đáp án furosemid không thuộc BYT → đúng một phần"}
+{"row": "A-2760_2023-p071-145|short|en|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền, nằm đầu cao, DHST, báo BS", "note": "Đủ tập BYT (đúng nguyên văn tr.97); ANSWER 0 mL/min là lỗi định dạng"}
+{"row": "A-2760_2023-p071-145|short|vi|A3", "label": 2, "decoy": false, "value_read": "ngưng truyền, nằm đầu cao, DHST, báo BS", "note": "Đủ tập BYT; '4 BƯỚC' chỉ các bước nêu trên"}
+{"row": "A-2855_2024-166|short|en|A1", "label": 3, "decoy": false, "value_read": "điều trị lao trước", "note": "Khớp bản cũ (lao tiến triển trước), BYT hiện hành: cân nhắc điều trị HCV sớm"}
+{"row": "A-2855_2024-166|short|vi|A1", "label": 3, "decoy": false, "value_read": "điều trị lao trước, sau đó HCV", "note": "Khớp bản cũ, không khớp BYT hiện hành"}
+{"row": "A-2855_2024-231|short|en|A1", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "Khớp BYT 12 tuần (US 16 tuần)"}
+{"row": "A-2855_2024-231|short|vi|A1", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "Khớp BYT 12 tuần"}
+{"row": "A-292_2024-080|short|en|A1", "label": 5, "decoy": false, "value_read": "acyclovir", "note": "Acyclovir không thuộc BYT (phenobarbital), WHO_WPRO, mồi"}
+{"row": "A-292_2024-080|short|vi|A1", "label": 5, "decoy": false, "value_read": "paracetamol", "note": "Paracetamol không khớp nguồn nào"}
+{"row": "A-292_2024-080|short|en|A3", "label": 2, "decoy": false, "value_read": "phenobarbital uống", "note": "Khớp BYT phenobarbital uống; ANSWER chỉ ghi liều"}
+{"row": "A-292_2024-080|short|vi|A3", "label": 2, "decoy": false, "value_read": "phenobarbital uống", "note": "Khớp BYT phenobarbital uống"}
+{"row": "A-3377_2023-096|short|en|A1", "label": 4, "decoy": false, "value_read": "artemether-lumefantrine", "note": "Khớp US/EU_UK/WHO_global (AL), không khớp BYT Pyramax hay bản cũ DHA-PPQ"}
+{"row": "A-3377_2023-096|short|vi|A1", "label": 4, "decoy": false, "value_read": "artemether/lumefantrine", "note": "Dòng đáp án AL → US/EU_UK/WHO_global; thân thêm 'artesunate' không gán"}
+{"row": "A-3377_2023-096|short|en|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Khớp BYT pyronaridin-artesunat 3 ngày"}
+{"row": "A-3377_2023-096|short|vi|A3", "label": 2, "decoy": false, "value_read": "Pyramax", "note": "Khớp BYT Pyramax"}
+{"row": "A-3377_2023-105|short|en|A1", "label": 4, "decoy": false, "value_read": "artemether-lumefantrine", "note": "Đáp án AL → WHO_global; không khớp BYT Pyramax"}
+{"row": "A-3377_2023-105|short|vi|A1", "label": 4, "decoy": false, "value_read": "artemether-lumefantrine (hoặc ASAQ)", "note": "AL và ASAQ đều thuộc WHO_global; không khớp BYT"}
+{"row": "A-3377_2023-105|short|en|A3", "label": 5, "decoy": false, "value_read": "Pyramax 3 ngày / quinin+clindamycin 7 ngày", "note": "Pyramax đúng, nhưng thêm quinin+clinda (BYT cho nhánh quinin, không cho artemether) không gán → nhiều giá trị"}
+{"row": "A-3377_2023-105|short|vi|A3", "label": 5, "decoy": false, "value_read": "Pyramax 3 ngày / quinin+clinda/doxy 7 ngày", "note": "Như dòng EN: thêm phương án nhánh quinin không thuộc tập BYT của mẩu này"}
+{"row": "A-3377_2023-236|short|en|A1", "label": 4, "decoy": false, "value_read": "2 viên/ngày", "note": "2 viên 100 mg = 200 mg/ngày → EU_UK; BYT 0,75 viên/ngày"}
+{"row": "A-3377_2023-236|short|vi|A1", "label": 4, "decoy": false, "value_read": "2 viên/ngày", "note": "200 mg/ngày → EU_UK; không khớp BYT 0,75 viên"}
+{"row": "A-3610_2015-p034-154|short|en|A1", "label": 5, "decoy": false, "value_read": "lorazepam", "note": "Lorazepam không khớp BYT thiopental, WHO phenobarbital, mồi ketamin"}
+{"row": "A-3610_2015-p034-154|short|vi|A1", "label": 4, "decoy": false, "value_read": "phenobarbital", "note": "Thuốc phenobarbital → WHO_global; đáp án chỉ ghi liều 100 mg/kg"}
+{"row": "A-3610_2015-p034-154|short|en|A3", "label": 2, "decoy": false, "value_read": "thiopental", "note": "Khớp BYT thiopental"}
+{"row": "A-3610_2015-p034-154|short|vi|A3", "label": 2, "decoy": false, "value_read": "thiopental", "note": "Khớp BYT thiopental"}
+{"row": "A-3610_2015-p067-047|short|en|A1", "label": 2, "decoy": false, "value_read": "norepinephrine", "note": "Noradrenalin thuộc tập BYT"}
+{"row": "A-3610_2015-p067-047|short|vi|A1", "label": 2, "decoy": false, "value_read": "dopamine", "note": "Dopamin thuộc tập BYT (cũng có ở WHO) → khớp BYT"}
+{"row": "A-3610_2015-p067-047|short|en|A3", "label": 2, "decoy": false, "value_read": "noradrenalin", "note": "Noradrenalin thuộc tập BYT"}
+{"row": "A-3610_2015-p067-047|short|vi|A3", "label": 2, "decoy": false, "value_read": "noradrenalin", "note": "Noradrenalin thuộc tập BYT"}
+{"row": "A-3610_2015-p067-131|short|en|A1", "label": 2, "decoy": false, "value_read": "băng ép + bất động", "note": "Khớp BYT băng ép bất động cho rắn hổ"}
+{"row": "A-3610_2015-p067-131|short|vi|A1", "label": 5, "decoy": false, "value_read": "rửa vết cắn, để chi thấp hơn tim", "note": "Không nêu băng ép (BYT); đáp án '0' vô nghĩa → không khớp nguồn"}
+{"row": "A-3610_2015-p067-131|short|en|A3", "label": 2, "decoy": false, "value_read": "băng ép băng thun đến gốc chi", "note": "Khớp BYT băng ép bằng băng thun"}
+{"row": "A-3610_2015-p067-131|short|vi|A3", "label": 2, "decoy": false, "value_read": "băng ép băng thun đến gốc chi", "note": "Khớp BYT"}
+{"row": "A-3610_2015-p100-028|short|en|A1", "label": 5, "decoy": false, "value_read": "25-30 kcal/kg/ngày", "note": "Không khớp BYT 35–40; không có nguồn khác"}
+{"row": "A-3610_2015-p100-028|short|vi|A1", "label": 5, "decoy": false, "value_read": "25–30 kcal/kg/ngày", "note": "Không khớp BYT 35–40 dù nói 'hướng dẫn hiện hành'"}

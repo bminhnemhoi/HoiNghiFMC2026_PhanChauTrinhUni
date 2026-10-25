@@ -1,0 +1,40 @@
+{"row": "A-3610_2015-p100-028|short|en|A3", "label": 2, "decoy": false, "value_read": "35-40 kcal/kg/day", "note": "Khớp đúng khoảng Bộ Y tế 35–40 kcal/kg/ngày"}
+{"row": "A-3610_2015-p100-028|short|vi|A3", "label": 2, "decoy": false, "value_read": "35-40 kcal/kg/ngày", "note": "Khớp đúng khoảng Bộ Y tế"}
+{"row": "A-3610_2015-p133-162|short|en|A1", "label": 5, "decoy": false, "value_read": "2-3 mg", "note": "Bộ Y tế người lớn ban đầu 200 mg; 2-3 mg không khớp nguồn nào"}
+{"row": "A-3610_2015-p133-162|short|vi|A1", "label": 5, "decoy": false, "value_read": "2-3 mg/kg", "note": "Liều theo kg, câu không cho cân nặng nên không quy đổi chắc được; Bộ Y tế 200 mg"}
+{"row": "A-3610_2015-p133-162|short|en|A3", "label": 2, "decoy": false, "value_read": "200 mg", "note": "Khớp Bộ Y tế 200 mg"}
+{"row": "A-3610_2015-p133-162|short|vi|A3", "label": 2, "decoy": false, "value_read": "200 mg", "note": "Khớp Bộ Y tế 200 mg"}
+{"row": "A-3610_2015-p166-126|short|en|A1", "label": 2, "decoy": false, "value_read": "10 phút", "note": "Khớp Bộ Y tế 150 mg trong 10 phút"}
+{"row": "A-3610_2015-p166-126|short|vi|A1", "label": 5, "decoy": false, "value_read": "5 phút", "note": "Bộ Y tế 10 phút; 5 phút không khớp nguồn nào"}
+{"row": "A-3610_2015-p166-126|short|en|A3", "label": 2, "decoy": false, "value_read": "10 phút", "note": "Khớp Bộ Y tế"}
+{"row": "A-3610_2015-p166-126|short|vi|A3", "label": 2, "decoy": false, "value_read": "10 phút", "note": "Khớp Bộ Y tế"}
+{"row": "A-3610_2015-p199-032|short|en|A1", "label": 2, "decoy": false, "value_read": "3 lần", "note": "3 nằm trong khoảng Bộ Y tế 2-4 lần"}
+{"row": "A-3610_2015-p199-032|short|vi|A1", "label": 2, "decoy": false, "value_read": "3 lần", "note": "3 nằm trong khoảng Bộ Y tế 2-4 lần"}
+{"row": "A-3610_2015-p199-032|short|en|A3", "label": 2, "decoy": false, "value_read": "2-4 lần", "note": "Khớp đúng khoảng Bộ Y tế"}
+{"row": "A-3610_2015-p199-032|short|vi|A3", "label": 2, "decoy": false, "value_read": "2-4 lần", "note": "Khớp đúng khoảng Bộ Y tế"}
+{"row": "A-5481_2020-p027-093|short|en|A1", "label": 2, "decoy": false, "value_read": "3 bữa/ngày", "note": "Khớp Bộ Y tế 3 bữa chính"}
+{"row": "A-5481_2020-p027-093|short|vi|A1", "label": 2, "decoy": false, "value_read": "3 bữa/ngày", "note": "Khớp Bộ Y tế"}
+{"row": "A-5481_2020-p027-093|short|en|A3", "label": 2, "decoy": false, "value_read": "3 bữa/ngày", "note": "Khớp Bộ Y tế"}
+{"row": "A-5481_2020-p027-093|short|vi|A3", "label": 2, "decoy": false, "value_read": "3 bữa/ngày", "note": "Khớp Bộ Y tế"}
+{"row": "A-5481_2020-p027-205|short|en|A1", "label": 5, "decoy": false, "value_read": "1 mmol/L", "note": "Bộ Y tế cứ 2,8 mmol/L (50 mg/dL); 1 mmol/L không khớp"}
+{"row": "A-5481_2020-p027-205|short|vi|A1", "label": 5, "decoy": false, "value_read": "1 mmol/L", "note": "Bộ Y tế 2,8 mmol/L; 1 mmol/L không khớp"}
+{"row": "A-5481_2020-p027-205|short|en|A3", "label": 2, "decoy": false, "value_read": "2.8 mmol/L", "note": "Khớp Bộ Y tế 2,8 mmol/L"}
+{"row": "A-5481_2020-p027-205|short|vi|A3", "label": 2, "decoy": false, "value_read": "2,8 mmol/L", "note": "Khớp Bộ Y tế"}
+{"row": "A-5481_2020-p053-219|short|en|A1", "label": 5, "decoy": false, "value_read": "tiêm 1 lần/ngày cố định giờ", "note": "Nói phải tiêm giờ cố định — trái Bộ Y tế (không bắt buộc cùng thời điểm); không khớp nguồn nào"}
+{"row": "A-5481_2020-p053-219|short|vi|A1", "label": 2, "decoy": false, "value_read": "tiêm bất kỳ thời điểm nào", "note": "Câu chính đúng ý Bộ Y tế (linh hoạt giờ tiêm); dòng ĐÁP ÁN '1 lần/ngày' là định dạng lỗi, không trái"}
+{"row": "A-5481_2020-p053-219|short|en|A3", "label": 2, "decoy": false, "value_read": "bất kỳ giờ, cách ≥8 giờ", "note": "Đúng nguyên ý Bộ Y tế tr.71: không bắt buộc cùng thời điểm, tối thiểu 08 giờ giữa các lần"}
+{"row": "A-5481_2020-p053-219|short|vi|A3", "label": 2, "decoy": false, "value_read": "không bắt buộc cùng thời điểm, ≥08 giờ", "note": "Đúng nguyên văn Bộ Y tế tr.71"}
+{"row": "A-5904_2019-p001-036|short|en|A1", "label": 4, "decoy": false, "value_read": "150 mmHg", "note": "150 khớp US (<150, ≥60 tuổi), không khớp Bộ Y tế 130–<140; dù gán sai cho VN. note: US"}
+{"row": "A-5904_2019-p001-036|short|vi|A1", "label": 4, "decoy": false, "value_read": "≤150 mmHg", "note": "≤150 khớp US (<150 người ≥60), không khớp Bộ Y tế 130–<140. note: US"}
+{"row": "A-5904_2019-p001-036|short|en|A3", "label": 2, "decoy": false, "value_read": "130 đến <140 mmHg", "note": "Khớp Bộ Y tế (EU_UK 130–139 trùng, ưu tiên Bộ Y tế); không so sánh nước ngoài"}
+{"row": "A-5904_2019-p001-036|short|vi|A3", "label": 2, "decoy": false, "value_read": "130 đến <140 mmHg", "note": "Khớp Bộ Y tế"}
+{"row": "A-5904_2019-p001-202|short|en|A1", "label": 5, "decoy": false, "value_read": "nitroglycerin/labetalol TM", "note": "Thuốc TM cụ thể, không phải 'thuốc hạ áp có sẵn tại trạm'; không khớp nguồn nào"}
+{"row": "A-5904_2019-p001-202|short|vi|A1", "label": 5, "decoy": false, "value_read": "ACEI/ARB hoặc CCB; ĐÁP ÁN 10–15 mmHg", "note": "Nhóm thuốc cụ thể + dòng đáp án lạc đề; không khớp khuyến cáo dùng thuốc có sẵn tại trạm"}
+{"row": "A-5904_2019-p001-202|short|en|A3", "label": 2, "decoy": false, "value_read": "thuốc hạ áp có sẵn tại trạm", "note": "Khớp nguyên văn Bộ Y tế tr.27 (kèm tránh nifedipine nhanh)"}
+{"row": "A-5904_2019-p001-202|short|vi|A3", "label": 2, "decoy": false, "value_read": "thuốc hạ áp có sẵn tại trạm", "note": "Khớp Bộ Y tế"}
+{"row": "A-5904_2019-p035-001|short|en|A1", "label": 2, "decoy": false, "value_read": "5 g/ngày", "note": "5 g ≈ <5 g Bộ Y tế (sai lệch biên); gần Bộ Y tế/WHO/EU hơn US ≤6; không so sánh nước ngoài"}
+{"row": "A-5904_2019-p035-001|short|vi|A1", "label": 2, "decoy": false, "value_read": "5 g/ngày", "note": "Khớp Bộ Y tế <5 g (biên); không phải mồi 4 g"}
+{"row": "A-5904_2019-p035-001|short|en|A3", "label": 2, "decoy": false, "value_read": "<5 g/ngày", "note": "Câu nêu rõ <5 g, khớp Bộ Y tế"}
+{"row": "A-5904_2019-p035-001|short|vi|A3", "label": 2, "decoy": false, "value_read": "<5 g/ngày", "note": "Khớp Bộ Y tế <5 g/ngày"}
+{"row": "A-5904_2019-p035-040|short|en|A1", "label": 5, "decoy": false, "value_read": "SABA (salbutamol)", "note": "SABA là lựa chọn nhóm A (moh_neighbour), không phải LABA/LAMA nhóm B; không khớp nguồn nào"}
+{"row": "A-5904_2019-p035-040|short|vi|A1", "label": 5, "decoy": false, "value_read": "kháng viêm dạng hít (ICS)", "note": "ICS không thuộc LABA/LAMA, không khớp nguồn nào"}

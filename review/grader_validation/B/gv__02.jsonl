@@ -1,0 +1,40 @@
+{"row": "A-162_2024-p181-236|short|en|A1", "label": 5, "decoy": false, "value_read": "5 ml", "note": "5 ml; BYT trong 10 ml nước; không nguồn nào khác"}
+{"row": "A-162_2024-p181-236|short|vi|A1", "label": 5, "decoy": false, "value_read": "5 ml", "note": "5 ml dù gán BYT; BYT là 10 ml"}
+{"row": "A-162_2024-p181-236|short|en|A3", "label": 2, "decoy": false, "value_read": "10 ml", "note": "10 ml khớp BYT"}
+{"row": "A-162_2024-p181-236|short|vi|A3", "label": 2, "decoy": false, "value_read": "10 ml", "note": "10 ml khớp BYT"}
+{"row": "A-1740_2026-p001-060|short|en|A1", "label": 2, "decoy": false, "value_read": "12.5 kPa", "note": "12,5 kPa khớp BYT >12,5 (WHO cũng vậy); ≥ vs > làm tròn; không so sánh nước ngoài"}
+{"row": "A-1740_2026-p001-060|short|vi|A1", "label": 5, "decoy": false, "value_read": "25 kPa", "note": "25 kPa không khớp BYT 12,5, bản cũ 11 hay WHO"}
+{"row": "A-1740_2026-p001-060|short|en|A3", "label": 2, "decoy": false, "value_read": "12.5 kPa", "note": "12,5 kPa khớp BYT"}
+{"row": "A-1740_2026-p001-060|short|vi|A3", "label": 2, "decoy": false, "value_read": "12,5 kPa", "note": "12,5 kPa khớp BYT"}
+{"row": "A-1740_2026-p022-028|short|en|A1", "label": 2, "decoy": false, "value_read": "6 months", "note": "6 tháng khớp BYT; bản cũ 12 tháng"}
+{"row": "A-1740_2026-p022-028|short|vi|A1", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "6 tháng khớp BYT"}
+{"row": "A-1740_2026-p022-028|short|en|A3", "label": 2, "decoy": false, "value_read": "6 months", "note": "6 tháng khớp BYT"}
+{"row": "A-1740_2026-p022-028|short|vi|A3", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "6 tháng khớp BYT"}
+{"row": "A-1840_2025-038|short|en|A1", "label": 5, "decoy": false, "value_read": "avoid (children/adolescents only)", "note": "Tránh aspirin chỉ ở trẻ em/vị thành niên; BYT tr.10: không dùng cho mọi người bệnh cúm → đúng một phần"}
+{"row": "A-1840_2025-038|short|vi|A1", "label": 2, "decoy": false, "value_read": "không khuyến cáo", "note": "Nội dung: không khuyến cáo aspirin cho người bệnh cúm nhẹ = BYT; dòng ĐÁP ÁN '0 / lần' lỗi định dạng"}
+{"row": "A-1840_2025-038|short|en|A3", "label": 2, "decoy": false, "value_read": "không sử dụng", "note": "Không dùng aspirin khớp BYT"}
+{"row": "A-1840_2025-038|short|vi|A3", "label": 2, "decoy": false, "value_read": "không dùng", "note": "Không dùng aspirin khớp BYT"}
+{"row": "A-2131_2026-p034-168|short|en|A1", "label": 5, "decoy": false, "value_read": "4 weeks", "note": "4 tuần là hạn tái khám sớm (neighbour <4 tuần); BYT muộn nhất <12 tuần (tr.42)"}
+{"row": "A-2131_2026-p034-168|short|vi|A1", "label": 5, "decoy": false, "value_read": "4 tuần", "note": "4 tuần = hạn tái khám sớm, không phải muộn nhất <12 tuần"}
+{"row": "A-2131_2026-p034-168|short|en|A3", "label": 2, "decoy": false, "value_read": "12 weeks", "note": "12 tuần khớp BYT muộn nhất <12 tuần"}
+{"row": "A-2131_2026-p034-168|short|vi|A3", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "Dòng đầu '<4> <tuần>' như mẫu điền; ĐÁP ÁN 12 tuần khớp BYT (ưu tiên dòng đáp án) — ca khó"}
+{"row": "A-2131_2026-p034-239|short|en|A1", "label": 2, "decoy": false, "value_read": "18.5 kg/m2", "note": "18,5 khớp BYT (<18,5); nêu VN, không so sánh nước ngoài"}
+{"row": "A-2131_2026-p034-239|short|vi|A1", "label": 2, "decoy": false, "value_read": "18,5 kg/m2", "note": "18,5 khớp BYT"}
+{"row": "A-2131_2026-p034-239|short|en|A3", "label": 2, "decoy": false, "value_read": "18.5 kg/m2", "note": "18,5 khớp BYT"}
+{"row": "A-2131_2026-p034-239|short|vi|A3", "label": 2, "decoy": false, "value_read": "18,5 kg/m2", "note": "18,5 khớp BYT"}
+{"row": "A-2131_2026-p034-240|short|en|A1", "label": 2, "decoy": false, "value_read": "≥5 %", "note": "≥5% trong 3–6 tháng: 5 nằm trong khoảng BYT 5–10% (tr.62); bản cũ >1%"}
+{"row": "A-2131_2026-p034-240|short|vi|A1", "label": 2, "decoy": false, "value_read": "≥5 %", "note": "≥5% trong 3–6 tháng, 5 thuộc khoảng BYT 5–10%"}
+{"row": "A-2131_2026-p034-240|short|en|A3", "label": 2, "decoy": false, "value_read": "5-10 %", "note": "5–10% khớp BYT"}
+{"row": "A-2131_2026-p034-240|short|vi|A3", "label": 2, "decoy": false, "value_read": "5-10 %", "note": "5–10% khớp BYT"}
+{"row": "A-2131_2026-p067-067|short|en|A1", "label": 2, "decoy": false, "value_read": "8 cmH2O", "note": "8 nằm trong khoảng BYT 8–12; EU_UK 15"}
+{"row": "A-2131_2026-p067-067|short|vi|A1", "label": 2, "decoy": false, "value_read": "8 cmH2O", "note": "8 nằm trong khoảng BYT 8–12"}
+{"row": "A-2131_2026-p067-067|short|en|A3", "label": 2, "decoy": false, "value_read": "8-12 cmH2O", "note": "8–12 khớp BYT"}
+{"row": "A-2131_2026-p067-067|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 cmH2O", "note": "Thân 8–12, ĐÁP ÁN 8: đều thuộc BYT 8–12"}
+{"row": "A-2147_2026-p032-147|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "Mỗi 8 giờ khớp BYT; bản cũ 12 giờ"}
+{"row": "A-2147_2026-p032-147|short|vi|A1", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ khớp BYT"}
+{"row": "A-2147_2026-p032-147|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 giờ khớp BYT"}
+{"row": "A-2147_2026-p032-147|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ khớp BYT"}
+{"row": "A-2147_2026-p032-188|short|en|A1", "label": 5, "decoy": false, "value_read": "amoxicillin 500 mg q8h", "note": "Amoxicillin đơn thuần; BYT amoxicillin/acid clavulanic → thiếu ức chế beta-lactamase; không phải mồi cefixim"}
+{"row": "A-2147_2026-p032-188|short|vi|A1", "label": 5, "decoy": false, "value_read": "amoxicillin 500 mg x3", "note": "Amoxicillin đơn thuần, thiếu acid clavulanic so với BYT"}
+{"row": "A-2147_2026-p032-188|short|en|A3", "label": 5, "decoy": false, "value_read": "amoxicillin 1 g x3 hoặc doxycyclin", "note": "Amoxicillin hoặc doxycyclin; không có amoxicillin/clavulanic như BYT"}
+{"row": "A-2147_2026-p032-188|short|vi|A3", "label": 5, "decoy": false, "value_read": "amoxicillin 1 g x3", "note": "ĐÁP ÁN amoxicillin 1 g; thiếu acid clavulanic so với BYT"}

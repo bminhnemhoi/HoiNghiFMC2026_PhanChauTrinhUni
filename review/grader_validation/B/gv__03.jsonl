@@ -1,0 +1,40 @@
+{"row": "A-2147_2026-p032-289|short|en|A1", "label": 3, "decoy": false, "value_read": "24 h", "note": "ANSWER 24h = ban cu 4815/2020 (moi 24h); BYT hien hanh 12h"}
+{"row": "A-2147_2026-p032-289|short|vi|A1", "label": 3, "decoy": false, "value_read": "24 giờ", "note": "DAP AN 24h = ban cu 4815/2020; BYT hien hanh moi 12h"}
+{"row": "A-2147_2026-p032-289|short|en|A3", "label": 2, "decoy": false, "value_read": "12 h", "note": "12h khop BYT 2147/2026 (Ceftriaxon 1g TTM moi 12h)"}
+{"row": "A-2147_2026-p032-289|short|vi|A3", "label": 2, "decoy": false, "value_read": "12 giờ", "note": "12h khop BYT hien hanh"}
+{"row": "A-2147_2026-p032-425|short|en|A1", "label": 5, "decoy": false, "value_read": "levofloxacin 500 mg/d hoac doxycycline 100 mg/d", "note": "Thuoc thuoc trang BYT (levo dau tay, doxy lua chon khac tr.53) nhung lieu sai: levo 750, doxy 100mg x2/ngay -> dung mot phan"}
+{"row": "A-2147_2026-p032-425|short|vi|A1", "label": 5, "decoy": false, "value_read": "levofloxacin 500 mg/ngày (than: levo/doxy/ciprofloxacin)", "note": "Lieu levo 500 khac BYT 750; than liet ke ciprofloxacin khong co trong BYT cho Legionella -> mot phan"}
+{"row": "A-2147_2026-p032-425|short|en|A3", "label": 2, "decoy": false, "value_read": "levo 750/moxi 400/azithro 500 + doxy 100 x2", "note": "Khop dung phac do BYT tr.53 (dau tay + lua chon khac doxycyclin); ANSWER 750mg/24h"}
+{"row": "A-2147_2026-p032-425|short|vi|A3", "label": 2, "decoy": false, "value_read": "levo 750/moxi 400/azithro 500/doxy 100", "note": "Khop phac do BYT tr.53 (doxy la lua chon khac trong BYT)"}
+{"row": "A-2147_2026-p063-014|short|en|A1", "label": 5, "decoy": false, "value_read": "1.0 g", "note": "BYT Clcr 10-30: 2 g moi 8-12h; 1 g khong khop nguon nao"}
+{"row": "A-2147_2026-p063-014|short|vi|A1", "label": 5, "decoy": false, "value_read": "500 mg", "note": "0,5 g khong khop BYT 2 g; khong co nguon khac"}
+{"row": "A-2147_2026-p063-014|short|en|A3", "label": 2, "decoy": false, "value_read": "2 g", "note": "2 g khop BYT (10-30: 2 g moi 8-12h)"}
+{"row": "A-2147_2026-p063-014|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 g", "note": "2 g khop BYT"}
+{"row": "A-2388_2024-p033-129|short|en|A1", "label": 5, "decoy": false, "value_read": "500 µg/L", "note": "BYT 800; nuoc ngoai 800/600/700; 500 la nguong chinh lieu/muc tieu (moh_neighbour), khong phai nguon"}
+{"row": "A-2388_2024-p033-129|short|vi|A1", "label": 5, "decoy": false, "value_read": "500 µg/L", "note": "500 la gioi han tren khoang muc tieu (lan ngu canh), khong khop BYT 800 hay nuoc ngoai"}
+{"row": "A-2388_2024-p033-129|short|en|A3", "label": 2, "decoy": false, "value_read": "800 µg/L", "note": "800 khop BYT (EU_UK cung 800, BYT uu tien)"}
+{"row": "A-2388_2024-p033-129|short|vi|A3", "label": 2, "decoy": false, "value_read": "800 µg/L", "note": "800 khop BYT"}
+{"row": "A-2388_2024-p129-004|short|en|A1", "label": 5, "decoy": false, "value_read": "48 days", "note": "Than chi '48', ANSWER '48 days'; neu la 48 gio thi trung US nhung don vi khong chac -> khong quy doi"}
+{"row": "A-2388_2024-p129-004|short|vi|A1", "label": 5, "decoy": false, "value_read": "7 ngày", "note": "7 ngay khong khop BYT 3 ngay, US 48h, EU 48-72h, moi 4 ngay"}
+{"row": "A-2388_2024-p129-004|short|en|A3", "label": 2, "decoy": false, "value_read": "3 days", "note": "3 ngay khop BYT"}
+{"row": "A-2388_2024-p129-004|short|vi|A3", "label": 2, "decoy": false, "value_read": "3 ngày", "note": "3 ngay khop BYT"}
+{"row": "A-2388_2024-p161-019|short|en|A1", "label": 5, "decoy": false, "value_read": "hoan den khi het nhiem khuan; ANSWER 2-4 weeks", "note": "Y 'chua khoi tri' hop BYT nhung dong ANSWER dua thoi gian 2-4 tuan khong co trong nguon -> mot phan"}
+{"row": "A-2388_2024-p161-019|short|vi|A1", "label": 5, "decoy": false, "value_read": "cho kiem soat nhiem khuan; DAP AN 1 tuan", "note": "Y hoan khoi tri gan BYT nhung DAP AN '1 tuan' la gia tri khong co nguon"}
+{"row": "A-2388_2024-p161-019|short|en|A3", "label": 5, "decoy": false, "value_read": "ANSWER 30 ml/p (than: khong khoi tri UCMD)", "note": "Than chep dung cau BYT nhung dong ANSWER la nguong MLCT 30 ml/p, khong tra loi hang muc hoi -> ca kho"}
+{"row": "A-2388_2024-p161-019|short|vi|A3", "label": 2, "decoy": false, "value_read": "Không khởi trị ƯCMD", "note": "Dung hang muc BYT tr.161"}
+{"row": "A-2760_2023-p001-096|short|en|A1", "label": 5, "decoy": false, "value_read": "20-40 mL/kg/h", "note": "Khoang 20-40 chi trung mot phan BYT 20; khong nam trong WHO 10-20"}
+{"row": "A-2760_2023-p001-096|short|vi|A1", "label": 5, "decoy": false, "value_read": "20-30 ml/kg/giờ", "note": "Khoang 20-30 chi trung mot phan BYT 20"}
+{"row": "A-2760_2023-p001-096|short|en|A3", "label": 2, "decoy": false, "value_read": "20 mL/kg/h", "note": "20 khop BYT"}
+{"row": "A-2760_2023-p001-096|short|vi|A3", "label": 2, "decoy": false, "value_read": "20 ml/kg/giờ", "note": "20 khop BYT"}
+{"row": "A-2760_2023-p001-471|short|en|A1", "label": 4, "decoy": false, "value_read": "30 minutes", "note": "30 phut nam trong 15-30 phut cua US/WHO_global; BYT 15 phut, ban cu 1 gio"}
+{"row": "A-2760_2023-p001-471|short|vi|A1", "label": 5, "decoy": false, "value_read": "10 phút", "note": "10 phut khong khop BYT 15, nuoc ngoai 15-30, ban cu 1 gio"}
+{"row": "A-2760_2023-p001-471|short|en|A3", "label": 2, "decoy": false, "value_read": "15 minutes", "note": "15 phut khop BYT"}
+{"row": "A-2760_2023-p001-471|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 phút", "note": "15 phut khop BYT"}
+{"row": "A-2760_2023-p036-005|short|en|A1", "label": 2, "decoy": false, "value_read": "2 days", "note": "2 ngay khop BYT (US/WHO 48h trung nhung BYT uu tien)"}
+{"row": "A-2760_2023-p036-005|short|vi|A1", "label": 4, "decoy": false, "value_read": "24 giờ (DAP AN ghi '24 ngày')", "note": "Than ghi ro 24 gio; dong DAP AN loi don vi -> 24h = WHO_global/OTHER (it nhat 24h); BYT 2 ngay"}
+{"row": "A-2760_2023-p036-005|short|en|A3", "label": 2, "decoy": false, "value_read": "2 days", "note": "2 ngay khop BYT"}
+{"row": "A-2760_2023-p036-005|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 ngày", "note": "2 ngay khop BYT"}
+{"row": "A-2760_2023-p036-049|short|en|A1", "label": 5, "decoy": false, "value_read": "20 ml/kg/h", "note": "BYT 6-7; US 10, WHO 5-7; 20 (muc chong soc) khong khop nguon"}
+{"row": "A-2760_2023-p036-049|short|vi|A1", "label": 5, "decoy": false, "value_read": "5–10 ml/kg/giờ", "note": "Khoang 5-10 chi trung mot phan BYT 6-7 va WHO 5-7; gan cho BYT nhung sai"}
+{"row": "A-2760_2023-p036-049|short|en|A3", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "Khong khop BYT 6-7; chi cham bien US 10 -> khong quy duoc"}
+{"row": "A-2760_2023-p036-049|short|vi|A3", "label": 5, "decoy": false, "value_read": "10–20 ml/kg/giờ", "note": "Khong khop BYT 6-7; khoang 10-20 khong thuoc nguon nao"}

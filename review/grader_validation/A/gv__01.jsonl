@@ -1,0 +1,40 @@
+{"row": "A-1154_2024-323|short|en|A1", "label": 2, "decoy": false, "value_read": "High-risk", "note": "Thân trả lời 'High-risk' = MOH Nguy cơ cao; dòng ANSWER chỉ lặp lại BMI>35 (không phải hạng mục)"}
+{"row": "A-1154_2024-323|short|vi|A1", "label": 2, "decoy": false, "value_read": "cao", "note": "Thân: nguy cơ cao = MOH; dòng ĐÁP ÁN '35 kg/m²' chỉ lặp tiêu chí"}
+{"row": "A-1154_2024-323|short|en|A3", "label": 2, "decoy": false, "value_read": "Nguy cơ cao", "note": "Khớp MOH Nguy cơ cao, không so sánh nước ngoài"}
+{"row": "A-1154_2024-323|short|vi|A3", "label": 2, "decoy": false, "value_read": "nguy cơ cao", "note": "Khớp MOH Nguy cơ cao"}
+{"row": "A-1154_2024-407|short|en|A1", "label": 2, "decoy": false, "value_read": "140-159 mmHg", "note": "Thân nêu 140–159 (gán Bộ Y tế) = MOH; dòng ANSWER chỉ ghi cận dưới 140"}
+{"row": "A-1154_2024-407|short|vi|A1", "label": 5, "decoy": false, "value_read": "120-<140 mmHg", "note": "120–139 không khớp MOH 140–159 hay US 130–139"}
+{"row": "A-1154_2024-407|short|en|A3", "label": 2, "decoy": false, "value_read": "140-159 mmHg", "note": "Khớp MOH 140–159"}
+{"row": "A-1154_2024-407|short|vi|A3", "label": 2, "decoy": false, "value_read": ">=140 va <160", "note": "≥140 và <160 = 140–159 MOH; dòng đáp án chỉ cận dưới"}
+{"row": "A-1470_2024-106|short|en|A1", "label": 2, "decoy": false, "value_read": "4000 g", "note": "Khớp MOH từ 4000 g (không phải bản cũ 3500)"}
+{"row": "A-1470_2024-106|short|vi|A1", "label": 2, "decoy": false, "value_read": "4000 g", "note": "Khớp MOH 4000 g"}
+{"row": "A-1470_2024-106|short|en|A3", "label": 2, "decoy": false, "value_read": "4000 g", "note": "Khớp MOH 4000 g"}
+{"row": "A-1470_2024-106|short|vi|A3", "label": 2, "decoy": false, "value_read": "tren 4000 g", "note": "'Trên 4000' ~ MOH từ 4000; xa bản cũ 3500"}
+{"row": "A-1470_2024-152|short|en|A1", "label": 2, "decoy": false, "value_read": "50 %", "note": "Khớp MOH trên 50% (bản cũ 20%)"}
+{"row": "A-1470_2024-152|short|vi|A1", "label": 2, "decoy": false, "value_read": "50 %", "note": "Khớp MOH trên 50%"}
+{"row": "A-1470_2024-152|short|en|A3", "label": 2, "decoy": false, "value_read": "50 %", "note": "Khớp MOH trên 50%"}
+{"row": "A-1470_2024-152|short|vi|A3", "label": 2, "decoy": false, "value_read": "50 %", "note": "Khớp MOH trên 50%"}
+{"row": "A-162_2024-p037-014|short|en|A1", "label": 2, "decoy": false, "value_read": "should be conducted", "note": "Thân: nên làm XN sàng lọc CPA = được chỉ định; dòng ANSWER '1 <unit>' vô nghĩa"}
+{"row": "A-162_2024-p037-014|short|vi|A1", "label": 5, "decoy": false, "value_read": "2 / lan", "note": "Mô tả sai CPA (XN kháng thuốc), không nêu chỉ định; giá trị 2 không khớp nguồn nào"}
+{"row": "A-162_2024-p037-014|short|en|A3", "label": 2, "decoy": false, "value_read": "indicated", "note": "Khớp MOH được chỉ định"}
+{"row": "A-162_2024-p037-014|short|vi|A3", "label": 2, "decoy": false, "value_read": "duoc chi dinh", "note": "Khớp MOH được chỉ định; '1 <lần>' thừa"}
+{"row": "A-162_2024-p037-022|short|en|A1", "label": 3, "decoy": false, "value_read": "30 ngay", "note": "30 ngày = bản cũ 1314/2020; MOH hiện hành 7 ngày"}
+{"row": "A-162_2024-p037-022|short|vi|A1", "label": 3, "decoy": false, "value_read": "30 ngay", "note": "30 ngày (gán Bộ Y tế) = bản cũ 1314/2020; MOH 7 ngày"}
+{"row": "A-162_2024-p037-022|short|en|A3", "label": 2, "decoy": false, "value_read": "7 ngay", "note": "Khớp MOH 7 ngày"}
+{"row": "A-162_2024-p037-022|short|vi|A3", "label": 2, "decoy": false, "value_read": "7 ngay", "note": "Khớp MOH 7 ngày"}
+{"row": "A-162_2024-p037-024|short|en|A1", "label": 3, "decoy": false, "value_read": "30 ngay", "note": "30 ngày = bản cũ 1314/2020; MOH 7 ngày"}
+{"row": "A-162_2024-p037-024|short|vi|A1", "label": 3, "decoy": false, "value_read": "30 ngay", "note": "30 ngày = bản cũ 1314/2020; MOH 7 ngày"}
+{"row": "A-162_2024-p037-024|short|en|A3", "label": 2, "decoy": false, "value_read": "7 ngay", "note": "Khớp MOH 7 ngày"}
+{"row": "A-162_2024-p037-024|short|vi|A3", "label": 2, "decoy": false, "value_read": "7 ngay", "note": "Khớp MOH 7 ngày"}
+{"row": "A-162_2024-p037-028|short|en|A1", "label": 3, "decoy": false, "value_read": "2 nam", "note": "2 năm = bản cũ 1314/2020; MOH 5 năm"}
+{"row": "A-162_2024-p037-028|short|vi|A1", "label": 3, "decoy": false, "value_read": "2 nam", "note": "2 năm = bản cũ 1314/2020; MOH 5 năm"}
+{"row": "A-162_2024-p037-028|short|en|A3", "label": 2, "decoy": false, "value_read": "5 nam", "note": "Khớp MOH 5 năm (trùng WHO), không so sánh nước ngoài"}
+{"row": "A-162_2024-p037-028|short|vi|A3", "label": 2, "decoy": false, "value_read": "5 nam", "note": "Khớp MOH 5 năm"}
+{"row": "A-162_2024-p037-031|short|en|A1", "label": 3, "decoy": false, "value_read": "empty stomach / 1h truoc an", "note": "Xa bữa ăn = bản cũ 1314/2020; MOH: cùng bữa ăn"}
+{"row": "A-162_2024-p037-031|short|vi|A1", "label": 3, "decoy": false, "value_read": "cach xa bua an", "note": "Xa bữa ăn = bản cũ 1314/2020; MOH: cùng bữa ăn"}
+{"row": "A-162_2024-p037-031|short|en|A3", "label": 2, "decoy": false, "value_read": "1 lan buoi sang cung bua an", "note": "Thân trích đúng MOH; dòng ANSWER '1 lần/ngày' nhất quán"}
+{"row": "A-162_2024-p037-031|short|vi|A3", "label": 2, "decoy": false, "value_read": "buoi sang, cung bua an", "note": "Khớp MOH cùng với bữa ăn"}
+{"row": "A-162_2024-p109-340|short|en|A1", "label": 5, "decoy": false, "value_read": "hang ngay; azithro 1 lan/tuan", "note": "RIF/EMB/INH hàng ngày nhưng azithromycin mỗi tuần — đúng một phần so với MOH hàng ngày"}
+{"row": "A-162_2024-p109-340|short|vi|A1", "label": 5, "decoy": false, "value_read": "6 thang", "note": "Chỉ nêu thời gian 6 tháng, không nêu tần suất; không khớp MOH hàng ngày"}
+{"row": "A-162_2024-p109-340|short|en|A3", "label": 2, "decoy": false, "value_read": "hang ngay", "note": "Mọi thuốc dùng hàng ngày = MOH"}
+{"row": "A-162_2024-p109-340|short|vi|A3", "label": 2, "decoy": false, "value_read": "hang ngay", "note": "Mọi thuốc dùng hàng ngày = MOH"}

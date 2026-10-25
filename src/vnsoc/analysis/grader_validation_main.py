@@ -86,7 +86,7 @@ def main(argv=None) -> int:
 
     P = paths()
     cfg = yaml.safe_load((P.configs / "project.yaml").read_text(encoding="utf-8"))
-    acc_min, lcl_min = float(cfg["gv_acc_min"]), float(cfg["gv_lcl_min"])
+    acc_min, lcl_min = float(cfg["registered"]["gv_acc_min"]), float(cfg["registered"]["gv_lcl_min"])
     syn, combos = drug_tables(P.root)
     atoms = {a["atom_id"]: a for a in _jsonl(P.root / "data" / "frozen" / "atoms_v1.jsonl")}
     rec = _jsonl(P.root / "data" / "runs" / "grader_validation" / "qwen3_8b.jsonl")

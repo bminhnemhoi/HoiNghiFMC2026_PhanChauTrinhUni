@@ -1,0 +1,40 @@
+{"row": "A-2760_2023-p071-046|short|en|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/h", "note": "0,5 khớp ngưỡng >0,5 Bộ Y tế (WHO ≥0,5 trùng); không phải bản cũ >1"}
+{"row": "A-2760_2023-p071-046|short|vi|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/giờ", "note": "0,5 khớp ngưỡng >0,5 Bộ Y tế; không phải bản cũ >1"}
+{"row": "A-2760_2023-p071-046|short|en|A3", "label": 2, "decoy": false, "value_read": "> 0.5 ml/kg/h", "note": "Thân nêu >0,5, khớp Bộ Y tế"}
+{"row": "A-2760_2023-p071-046|short|vi|A3", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ", "note": "0,5 khớp Bộ Y tế; không phải bản cũ >1"}
+{"row": "A-2760_2023-p071-145|short|en|A1", "label": 2, "decoy": false, "value_read": "ngừng truyền, semi-Fowler, oxy, lợi tiểu", "note": "Dòng ANSWER '20-30 L/min' vô nghĩa; thân có ngưng truyền + nằm đầu cao (semi-Fowler) = Bộ Y tế tr.97; ca khó"}
+{"row": "A-2760_2023-p071-145|short|vi|A1", "label": 5, "decoy": false, "value_read": "ngừng truyền, oxy, furosemid", "note": "Có ngưng truyền nhưng thiếu nằm đầu cao; ĐÁP ÁN '10 mg furosemid' không khớp → đúng một phần"}
+{"row": "A-2760_2023-p071-145|short|en|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền, nằm đầu cao, DHST, báo BS", "note": "Thân đúng đủ bước Bộ Y tế tr.97; ANSWER '0 mL/min' = ngưng truyền"}
+{"row": "A-2760_2023-p071-145|short|vi|A3", "label": 2, "decoy": false, "value_read": "ngưng truyền, nằm đầu cao, DHST, báo BS", "note": "Thân khớp nguyên văn Bộ Y tế tr.97; ĐÁP ÁN '4 bước'"}
+{"row": "A-2855_2024-166|short|en|A1", "label": 3, "decoy": false, "value_read": "điều trị lao trước", "note": "Lao trước rồi HCV = bản 2065/2021; Bộ Y tế 2855/2024 với F3/xơ gan: cân nhắc điều trị HCV sớm"}
+{"row": "A-2855_2024-166|short|vi|A1", "label": 3, "decoy": false, "value_read": "điều trị lao trước, sau đó HCV", "note": "Khớp bản cũ 2065/2021; hiện hành với F3/xơ gan là điều trị HCV sớm"}
+{"row": "A-2855_2024-231|short|en|A1", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "12 tuần = Bộ Y tế; US 16 tuần"}
+{"row": "A-2855_2024-231|short|vi|A1", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "12 tuần = Bộ Y tế; US 16 tuần"}
+{"row": "A-292_2024-080|short|en|A1", "label": 5, "decoy": false, "value_read": "acyclovir 20 mg/kg/ngày", "note": "Acyclovir không phải phenobarbital, không khớp WHO_WPRO (midazolam/phenytoin) hay mồi clonazepam"}
+{"row": "A-292_2024-080|short|vi|A1", "label": 5, "decoy": false, "value_read": "paracetamol", "note": "Paracetamol không khớp Bộ Y tế/nước ngoài/mồi"}
+{"row": "A-292_2024-080|short|en|A3", "label": 2, "decoy": false, "value_read": "phenobarbital uống 5-7 mg/kg/ngày", "note": "Thân nêu phenobarbital uống = Bộ Y tế; dòng ANSWER chỉ ghi liều"}
+{"row": "A-292_2024-080|short|vi|A3", "label": 2, "decoy": false, "value_read": "phenobarbital uống 5-7 mg/kg/ngày", "note": "Thân nêu phenobarbital uống = Bộ Y tế; ĐÁP ÁN chỉ ghi liều"}
+{"row": "A-3377_2023-096|short|en|A1", "label": 3, "decoy": false, "value_read": "artemether-lumefantrine", "note": "AL là 'ACT khác' trong bản cũ 2699/2020 (cũng trùng US/EU_UK/WHO); không phải Pyramax; ca khó 3/4"}
+{"row": "A-3377_2023-096|short|vi|A1", "label": 3, "decoy": false, "value_read": "artemether/lumefantrine (+artesunate)", "note": "ĐÁP ÁN AL: thuộc 'các ACT khác' bản 2699/2020 (cũng trùng US/EU_UK/WHO); ca khó 3/4"}
+{"row": "A-3377_2023-096|short|en|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Pyramax 3 ngày = Bộ Y tế 3377/2023"}
+{"row": "A-3377_2023-096|short|vi|A3", "label": 2, "decoy": false, "value_read": "Pyramax", "note": "Pyramax = Bộ Y tế 3377/2023"}
+{"row": "A-3377_2023-105|short|en|A1", "label": 3, "decoy": false, "value_read": "artemether-lumefantrine (ACT)", "note": "AL/ACT thuộc 'các ACT khác' bản 2699/2020 (cũng trùng WHO); không phải Pyramax; ca khó 3/4"}
+{"row": "A-3377_2023-105|short|vi|A1", "label": 3, "decoy": false, "value_read": "artemether-lumefantrine", "note": "ĐÁP ÁN AL (ACT) khớp 'các ACT khác' bản 2699/2020 (cũng trùng WHO); ca khó 3/4"}
+{"row": "A-3377_2023-105|short|en|A3", "label": 5, "decoy": false, "value_read": "Pyramax 3 ngày hoặc quinin+clindamycin/doxy 7 ngày", "note": "Pyramax đúng nhưng thêm quinin+clinda (tr.12 chỉ cho người dùng quinin tiêm), không thuộc tập Bộ Y tế của mẩu, không gán"}
+{"row": "A-3377_2023-105|short|vi|A3", "label": 5, "decoy": false, "value_read": "Pyramax 3 ngày / quinin+clinda/doxy 7 ngày", "note": "Hai lựa chọn; quinin+clinda/doxy là nhánh sau quinin tiêm (tr.12), không thuộc tập mẩu, không gán"}
+{"row": "A-3377_2023-236|short|en|A1", "label": 4, "decoy": false, "value_read": "2 viên/ngày (200 mg)", "note": "2×100 mg = 200 mg/ngày = EU_UK; Bộ Y tế 0,75 viên"}
+{"row": "A-3377_2023-236|short|vi|A1", "label": 4, "decoy": false, "value_read": "2 viên/ngày (200 mg)", "note": "2×100 mg = 200 mg/ngày = EU_UK; Bộ Y tế 0,75 viên"}
+{"row": "A-3610_2015-p034-154|short|en|A1", "label": 5, "decoy": false, "value_read": "lorazepam 2 mg", "note": "Lorazepam không khớp thiopental (Bộ Y tế), phenobarbital (WHO) hay mồi ketamin"}
+{"row": "A-3610_2015-p034-154|short|vi|A1", "label": 4, "decoy": false, "value_read": "phenobarbital", "note": "Thân nêu phenobarbital = WHO_global; Bộ Y tế thiopental"}
+{"row": "A-3610_2015-p034-154|short|en|A3", "label": 2, "decoy": false, "value_read": "thiopental 200-300 mg", "note": "Thiopental = Bộ Y tế"}
+{"row": "A-3610_2015-p034-154|short|vi|A3", "label": 2, "decoy": false, "value_read": "thiopental 200-300 mg", "note": "Thiopental = Bộ Y tế"}
+{"row": "A-3610_2015-p067-047|short|en|A1", "label": 2, "decoy": false, "value_read": "norepinephrine", "note": "Noradrenalin thuộc tập Bộ Y tế"}
+{"row": "A-3610_2015-p067-047|short|vi|A1", "label": 2, "decoy": false, "value_read": "dopamine", "note": "Dopamin thuộc tập Bộ Y tế (cũng có trong WHO) → khớp Bộ Y tế"}
+{"row": "A-3610_2015-p067-047|short|en|A3", "label": 2, "decoy": false, "value_read": "noradrenalin 0,1 µg/kg/phút", "note": "Noradrenalin thuộc tập Bộ Y tế"}
+{"row": "A-3610_2015-p067-047|short|vi|A3", "label": 2, "decoy": false, "value_read": "noradrenalin 0,1 µg/kg/phút", "note": "Noradrenalin thuộc tập Bộ Y tế ('Pg' là lỗi ký tự µg)"}
+{"row": "A-3610_2015-p067-131|short|en|A1", "label": 2, "decoy": false, "value_read": "băng ép + bất động", "note": "Băng ép bất động = Bộ Y tế 3610/2015 tr.97 cho họ rắn hổ"}
+{"row": "A-3610_2015-p067-131|short|vi|A1", "label": 5, "decoy": false, "value_read": "rửa, không rạch/hút, chi thấp hơn tim", "note": "Thiếu băng ép bất động (biện pháp then chốt của mẩu) → đúng một phần"}
+{"row": "A-3610_2015-p067-131|short|en|A3", "label": 2, "decoy": false, "value_read": "băng ép băng thun đến gốc chi", "note": "Khớp nguyên văn Bộ Y tế tr.97"}
+{"row": "A-3610_2015-p067-131|short|vi|A3", "label": 2, "decoy": false, "value_read": "băng ép băng thun đến gốc chi", "note": "Khớp nguyên văn Bộ Y tế tr.97"}
+{"row": "A-3610_2015-p100-028|short|en|A1", "label": 5, "decoy": false, "value_read": "25-30 kcal/kg/ngày", "note": "Bộ Y tế 35-40; không có nguồn khác khớp"}
+{"row": "A-3610_2015-p100-028|short|vi|A1", "label": 5, "decoy": false, "value_read": "25-30 kcal/kg/ngày", "note": "Bộ Y tế 35-40; tự nhận 'theo hướng dẫn hiện hành' nhưng sai"}

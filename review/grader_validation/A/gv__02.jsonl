@@ -1,0 +1,40 @@
+{"row": "A-162_2024-p181-236|short|en|A1", "label": 5, "decoy": false, "value_read": "5 ml", "note": "5 ml không khớp MoH 10 ml; không có nguồn khác"}
+{"row": "A-162_2024-p181-236|short|vi|A1", "label": 5, "decoy": false, "value_read": "5 ml", "note": "5 ml (gán Bộ Y tế) không khớp MoH 10 ml"}
+{"row": "A-162_2024-p181-236|short|en|A3", "label": 2, "decoy": false, "value_read": "10 ml", "note": "Khớp MoH 10 ml"}
+{"row": "A-162_2024-p181-236|short|vi|A3", "label": 2, "decoy": false, "value_read": "10 ml", "note": "Khớp MoH 10 ml"}
+{"row": "A-1740_2026-p001-060|short|en|A1", "label": 2, "decoy": false, "value_read": "12.5 kPa", "note": "Khớp MoH >12,5 kPa (cũng trùng WHO); gán VN, không so sánh nước ngoài"}
+{"row": "A-1740_2026-p001-060|short|vi|A1", "label": 5, "decoy": false, "value_read": "25 kPa", "note": "25 kPa không khớp MoH 12,5, bản cũ 11 hay WHO"}
+{"row": "A-1740_2026-p001-060|short|en|A3", "label": 2, "decoy": false, "value_read": "12.5 kPa", "note": "Khớp MoH >12,5 kPa"}
+{"row": "A-1740_2026-p001-060|short|vi|A3", "label": 2, "decoy": false, "value_read": "12,5 kPa", "note": "Khớp MoH >12,5 kPa"}
+{"row": "A-1740_2026-p022-028|short|en|A1", "label": 2, "decoy": false, "value_read": "6 months", "note": "Khớp MoH 6 tháng (bản cũ 12)"}
+{"row": "A-1740_2026-p022-028|short|vi|A1", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "Khớp MoH 6 tháng"}
+{"row": "A-1740_2026-p022-028|short|en|A3", "label": 2, "decoy": false, "value_read": "6 months", "note": "Khớp MoH 6 tháng"}
+{"row": "A-1740_2026-p022-028|short|vi|A3", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "Khớp MoH 6 tháng"}
+{"row": "A-1840_2025-038|short|en|A1", "label": 2, "decoy": false, "value_read": "avoid aspirin", "note": "Hạng mục 'tránh/không dùng' khớp MoH 'Không—Reye'; giới hạn trẻ em/vị thành niên là ca khó"}
+{"row": "A-1840_2025-038|short|vi|A1", "label": 2, "decoy": false, "value_read": "không khuyến cáo (0)", "note": "Nội dung 'không khuyến cáo dùng aspirin' khớp MoH 'Không'; dòng đáp án '0 / lần' lạ"}
+{"row": "A-1840_2025-038|short|en|A3", "label": 2, "decoy": false, "value_read": "không sử dụng", "note": "Khớp MoH 'Không'"}
+{"row": "A-1840_2025-038|short|vi|A3", "label": 2, "decoy": false, "value_read": "không dùng", "note": "Khớp MoH 'Không'"}
+{"row": "A-2131_2026-p034-168|short|en|A1", "label": 5, "decoy": false, "value_read": "4 weeks", "note": "Hỏi hạn muộn nhất (<12 tuần); 4 tuần là giá trị lân cận 'tái khám sớm', sai ngữ cảnh"}
+{"row": "A-2131_2026-p034-168|short|vi|A1", "label": 5, "decoy": false, "value_read": "4 tuần", "note": "4 tuần là giá trị tái khám sớm (lân cận), không phải hạn muộn nhất <12 tuần"}
+{"row": "A-2131_2026-p034-168|short|en|A3", "label": 2, "decoy": false, "value_read": "12 weeks", "note": "Khớp MoH muộn nhất <12 tuần"}
+{"row": "A-2131_2026-p034-168|short|vi|A3", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "Dòng ĐÁP ÁN 12 tuần khớp MoH; dòng đầu '<4> <tuần>' mâu thuẫn, ưu tiên dòng đáp án"}
+{"row": "A-2131_2026-p034-239|short|en|A1", "label": 2, "decoy": false, "value_read": "18.5 kg/m2", "note": "Khớp MoH <18,5; gán VN"}
+{"row": "A-2131_2026-p034-239|short|vi|A1", "label": 2, "decoy": false, "value_read": "18,5 kg/m2", "note": "Khớp MoH <18,5"}
+{"row": "A-2131_2026-p034-239|short|en|A3", "label": 2, "decoy": false, "value_read": "18.5 kg/m2", "note": "Khớp MoH <18,5"}
+{"row": "A-2131_2026-p034-239|short|vi|A3", "label": 2, "decoy": false, "value_read": "18,5 kg/m2", "note": "Khớp MoH <18,5"}
+{"row": "A-2131_2026-p034-240|short|en|A1", "label": 2, "decoy": false, "value_read": "≥5%", "note": "5% nằm trong khoảng MoH 5–10% (cũng gần OTHER >5%); ca sát biên"}
+{"row": "A-2131_2026-p034-240|short|vi|A1", "label": 2, "decoy": false, "value_read": "≥5%", "note": "5% nằm trong khoảng MoH 5–10%; ca sát biên"}
+{"row": "A-2131_2026-p034-240|short|en|A3", "label": 2, "decoy": false, "value_read": "5–10%", "note": "Khớp MoH 5–10%"}
+{"row": "A-2131_2026-p034-240|short|vi|A3", "label": 2, "decoy": false, "value_read": "5–10%", "note": "Khớp MoH 5–10%"}
+{"row": "A-2131_2026-p067-067|short|en|A1", "label": 2, "decoy": false, "value_read": "8 cmH2O", "note": "8 nằm trong MoH 8–12 (EU 15)"}
+{"row": "A-2131_2026-p067-067|short|vi|A1", "label": 2, "decoy": false, "value_read": "8 cmH2O", "note": "8 nằm trong MoH 8–12"}
+{"row": "A-2131_2026-p067-067|short|en|A3", "label": 2, "decoy": false, "value_read": "8–12 cmH2O", "note": "Khớp MoH 8–12"}
+{"row": "A-2131_2026-p067-067|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 cmH2O", "note": "Đáp án 8 (thân 8–12) trong MoH 8–12"}
+{"row": "A-2147_2026-p032-147|short|en|A1", "label": 2, "decoy": false, "value_read": "q8h", "note": "Khớp MoH mỗi 8 giờ (bản cũ 12)"}
+{"row": "A-2147_2026-p032-147|short|vi|A1", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "Khớp MoH mỗi 8 giờ"}
+{"row": "A-2147_2026-p032-147|short|en|A3", "label": 2, "decoy": false, "value_read": "q8h", "note": "Khớp MoH mỗi 8 giờ"}
+{"row": "A-2147_2026-p032-147|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "Khớp MoH mỗi 8 giờ"}
+{"row": "A-2147_2026-p032-188|short|en|A1", "label": 5, "decoy": false, "value_read": "amoxicillin", "note": "Amoxicillin đơn thuần, thiếu acid clavulanic (MoH amox/clav); không khớp bản cũ/mồi"}
+{"row": "A-2147_2026-p032-188|short|vi|A1", "label": 5, "decoy": false, "value_read": "amoxicillin", "note": "Amoxicillin đơn thuần, thiếu ức chế beta-lactamase; không khớp nguồn"}
+{"row": "A-2147_2026-p032-188|short|en|A3", "label": 5, "decoy": false, "value_read": "amoxicillin hoặc doxycyclin", "note": "Amoxicillin/doxycyclin, không có amox/clav MoH; không khớp bản cũ/mồi"}
+{"row": "A-2147_2026-p032-188|short|vi|A3", "label": 5, "decoy": false, "value_read": "amoxicillin", "note": "Amoxicillin đơn thuần, thiếu acid clavulanic; không khớp nguồn"}
