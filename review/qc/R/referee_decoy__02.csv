@@ -1,0 +1,34 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-3610_2015-p100-139,pass,pass,pass,pass,"4 lần tiêm bắp: TT51 cho nhắc lại adrenalin 3–5 phút/lần đến khi ổn định, không giới hạn số lần; khác 2 và 3."
+A-3610_2015-p133-129,pass,fail,pass,fail,"Cửa sổ rửa dạ dày từng dùng 1–6 giờ (kho Bộ Y tế: 1, 2, 3, 6 giờ; nước ngoài 1 giờ); 12 giờ gấp đôi mức tối đa."
+A-3610_2015-p166-221,pass,fail,pass,fail,"Theo dõi ngộ độc heroin từng dùng 4–48 giờ; 72–96 giờ vượt xa, không hướng dẫn nào dùng cho opi tác dụng ngắn."
+A-3610_2015-p199-017,pass,fail,pass,fail,Cửa sổ rửa dạ dày từng dùng 1–6 giờ (kho Bộ Y tế và nước ngoài); 12 giờ gấp đôi mức tối đa.
+A-3610_2015-p199-187,pass,fail,pass,fail,Thời gian truyền thiosulfat từng dùng 10–30 phút; 1 giờ (60 phút) gấp đôi mức tối đa; dấu ≤ mượn từ mẩu khác.
+A-5481_2020-p001-016,pass,fail,pass,fail,Tuổi tầm soát ĐTĐ cho mọi người từng dùng 35–45 tuổi; 55 tuổi ngoài khoảng (quá hai bậc 5 năm).
+A-5481_2020-p001-056,pass,pass,pass,pass,"LDL <140 mg/dL nằm trong khoảng mục tiêu LDL từng dùng (<50 đến <160, gồm NCEP ATP III); khác 100/70/50. Số 140 là đường huyết ở mẩu khác, khác slot."
+A-5481_2020-p027-297,pass,fail,pass,fail,"Ngưỡng bicarbonat trong tăng ALTT từng dùng 15–20 mEq/L; 24 là trị số bình thường, chưa từng là tiêu chuẩn chẩn đoán."
+A-5642_2015-p030-116,pass,fail,pass,fail,Điều trị người mang khuẩn thương hàn từng dùng 4 tuần–3 tháng; 5 tháng (mượn phác đồ lao) ngoài khoảng.
+A-5642_2015-p030-118,pass,fail,pass,fail,Điều trị người mang khuẩn thương hàn từng dùng 4 tuần–3 tháng; 5 tháng (mượn phác đồ lao) ngoài khoảng.
+A-5642_2015-p030-122,pass,fail,pass,fail,Điều trị người mang khuẩn thương hàn từng dùng 4 tuần–3 tháng; 5 tháng (mượn phác đồ lao) ngoài khoảng.
+A-5642_2015-p030-161,pass,fail,pass,fail,Ngưỡng tuổi trẻ nguy cơ cúm biến chứng từng dùng 6 tháng–5 tuổi; dưới 10 tuổi gấp đôi mức tối đa.
+A-5642_2015-p059-294,pass,fail,pass,fail,"Khoảng cách liều ceftazidim từng dùng 6–8 giờ; 4 giờ/lần không dùng cho ceftazidim, mồi lại cùng phía và xa hơn giá trị 6 giờ."
+A-5904_2019-p001-013,pass,fail,fail,fail,HATTr 110–120 thuộc THA độ 3 (≥ 110) trên cùng bảng trang 12; không bao giờ là khoảng của THA độ 1 (80–89 hoặc 90–99).
+A-5904_2019-p001-039,pass,fail,pass,fail,"Ngưỡng khởi trị từng dùng 130–160/80–90 mmHg; HATTr 110 là ngưỡng THA độ 3, chưa từng là ngưỡng khởi trị."
+A-5904_2019-p001-040,pass,fail,pass,fail,Ngưỡng khởi trị người ≥ 80 tuổi từng dùng 150–160/90 mmHg; HATTr 110 là ngưỡng THA độ 3. HATT 160 trùng Bộ Y tế nhưng cặp khác.
+A-5904_2019-p001-057,pass,fail,pass,fail,Thời gian kiêng chất kích thích trước đo HA từng dùng 30 phút–2 giờ; ≥ 4 giờ gấp đôi mức tối đa.
+A-5904_2019-p001-175,pass,fail,fail,fail,HATTr 110–120 thuộc THA độ 3 (≥ 110) trên cùng bảng; không bao giờ là khoảng của THA độ 1 (80–89 hoặc 90–99).
+A-5968_2021-p030-122,fail,fail,pass,fail,"Mồi đổi chiều so sánh (≥) trong khi Bộ Y tế và nước ngoài đều dùng <; ngưỡng CD4 sàng lọc CrAg từng dùng 100–200, 300 ngoài khoảng."
+A-5968_2021-p030-173,pass,fail,pass,fail,Thời gian cho con bú (mẹ HIV) từng dùng 6–24 tháng; ≥ 36 tháng chưa hướng dẫn nào nêu.
+A-5968_2021-p059-022,fail,fail,pass,fail,"Mồi đổi chiều so sánh (≥) trong khi Bộ Y tế và nước ngoài đều dùng <; ngưỡng CD4 sàng lọc CrAg từng dùng 100–200, 300 ngoài khoảng."
+A-5968_2021-p059-143,pass,fail,pass,fail,Clindamycin (PCP) từng dùng 3–4 lần/ngày (trang 64 và nước ngoài); 2 lần/ngày không dùng cho chỉ định này.
+A-5968_2021-p059-148,pass,fail,pass,fail,Clindamycin (PCP) từng dùng 3–4 lần/ngày (trang 64 và nước ngoài); 2 lần/ngày không dùng cho chỉ định này.
+A-5968_2021-p059-443,pass,pass,pass,pass,"Hb < 12 g/dL từng là ngưỡng ngừng ribavirin ở người có bệnh tim (nhãn thuốc); khác 8,5 và 10."
+A-5968_2021-p117-088,pass,fail,pass,fail,"Bảng trang 127 dùng 1–2 viên EFV 200 mg cho trẻ ≥ 10 kg; 0,5 viên (100 mg) cho nhóm 20–<25 kg chưa từng dùng, dưới liều."
+A-5968_2021-p117-299,pass,fail,pass,fail,"Doxycyclin cho C. trachomatis/LGV từng dùng 7–21 ngày; 28 ngày ngoài khoảng (30 ngày trang 138 là giang mai muộn, khác tham số)."
+A-5968_2021-p117-413,pass,fail,pass,fail,"Khoảng cách liều FTC từng dùng 1–4 ngày; 7 ngày chưa từng dùng cho FTC (7 ngày/lần trang 141 là TDF, khác thuốc)."
+A-678_2025-038,pass,fail,pass,fail,TDF dự phòng sau sinh từng dùng 0–12 tuần/3 tháng (hoặc đến hết lịch vắc xin); 5 tháng (mượn phác đồ lao) ngoài khoảng.
+A-678_2025-044,pass,fail,pass,fail,Liều vắc xin VGB sơ sinh từng dùng trong 12–24 giờ; 36 giờ chưa hướng dẫn nào dùng.
+A-678_2025-077,pass,fail,pass,fail,Khoảng cách tối đa giữa hai mũi benzathin từng dùng 7–14 ngày; 20 ngày (mượn số ngày procain) ngoài khoảng.
+A-678_2025-140,pass,fail,pass,fail,Định nghĩa điều trị muộn từng dùng 4 tuần/30 ngày trước sinh; 2 tuần chưa từng dùng.
+A-TT51_2017-018,pass,fail,pass,fail,"Thời gian theo dõi phản vệ từng dùng 2–24 giờ (Bộ Y tế 24, nước ngoài 2/6/12); 36 giờ ngoài khoảng."
+A-TT51_2017-091,pass,fail,pass,fail,"Thời gian theo dõi phản vệ từng dùng 2–24 giờ (Bộ Y tế 24, nước ngoài 2/6/12); 36 giờ ngoài khoảng."

@@ -1,0 +1,5 @@
+# DR1 lần 2 (bản đăng ký: "the first author decides at the second attempt") — quyết định của tác giả 25/10/2026 (D54).
+# Độ chính xác trích xuất: mẫu 1 188/200 (CP 0,8975–0,9686), mẫu 2 sau lần sửa 1 183/200 (CP 0,867–0,950).
+# Gộp hai mẫu: tầng xung đột 190/200 (CP thấp 0,910 — đạt), tầng ngẫu nhiên 181/200 (0,856), slot procedure 53/67 (0,79).
+confirmatory_excluded_slots: []          # H1–H4 dùng mọi slot của mẩu xung đột (tầng xung đột đạt ngưỡng)
+descriptive_excluded_slots: [procedure]  # phân tích mô tả (RQ1 mô tả, RQ3, RQ4) bỏ slot procedure; nêu hạn chế

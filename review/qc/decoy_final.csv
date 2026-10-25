@@ -1,0 +1,252 @@
+atom_id,tc1,tc2,tc3,verdict,reason,source
+A-1019_2025-031,pass,fail,pass,fail,"SpO2 ngưỡng 100% vô lý, không dùng làm ngưỡng thở oxy",A=B
+A-1019_2025-060,pass,pass,pass,pass,,A=B
+A-1019_2025-064,pass,pass,pass,pass,,A=B
+A-1019_2025-066,pass,pass,pass,pass,,A=B
+A-1019_2025-070,pass,fail,pass,fail,"SpO2 mục tiêu 60–80% vô lý (thiếu oxy), ngoài mọi khoảng đã dùng",A=B
+A-1154_2024-025,pass,pass,pass,pass,,referee
+A-1154_2024-029,pass,fail,pass,fail,"6 tháng nằm ngoài khoảng từng dùng cho mốc đánh giá lại sau sinh (1–2 tuần, 6 tuần, 1–3 tháng trang 8, 3 tháng); text 'mỗi 6 tháng' là tần suất, khác nghĩa.",referee
+A-1154_2024-045,pass,fail,pass,fail,"Ngưỡng tiểu cầu 4.000/µL chưa từng dùng, quá thấp so với 100.000–150.000",A=B
+A-1154_2024-073,pass,fail,pass,fail,"Mồi là HA tâm thu 120 mmHg đặt vào mục tiêu HA tâm trương (90–105), vô lý",A=B
+A-1154_2024-089,fail,fail,pass,fail,"1 giờ (≤, 'ít nhất mỗi giờ' là tần suất theo dõi) ngoài khoảng 5–30 phút từng dùng cho truyền liều khởi đầu MgSO4; thêm dấu so sánh mà nguồn không có.",referee
+A-1154_2024-129,pass,fail,pass,fail,"15–30 phút ngoài khoảng 3–10 phút từng dùng cho tiêm TM chậm Calcium gluconate (trang 12, WHO, nguồn khác).",referee
+A-1154_2024-134,pass,fail,pass,fail,"15–30 phút ngoài khoảng 3–10 phút từng dùng cho tiêm TM chậm Calcium gluconate (trang 12, WHO, nguồn khác).",referee
+A-1154_2024-138,pass,pass,pass,pass,,referee
+A-1154_2024-160,fail,fail,pass,fail,"Khoảng 36–46 tuần vs ngưỡng đơn; 46 tuần vượt quá 42 tuần, vô lý sinh lý",A=B
+A-1154_2024-219,pass,fail,pass,fail,"Mồi là HA tâm thu 120 mmHg đặt vào mục tiêu HA tâm trương (90–105), vô lý",A=B
+A-1154_2024-222,pass,fail,pass,fail,"Liều tấn công MgSO4 12,5 g vượt xa 4–6 g đã dùng, nguy hiểm",A=B
+A-1154_2024-223,pass,fail,pass,fail,Truyền 80 phút ngoài khoảng 5–30 phút đã dùng,A=B
+A-1154_2024-267,pass,fail,pass,fail,"HATT 180 vượt khoảng 140–170 từng dùng cho ngưỡng hạ HA khẩn trong thai kỳ (BYT 170/110, nước ngoài 160/110); 180/110 là ngưỡng cơn THA người lớn chung.",referee
+A-1154_2024-287,pass,fail,pass,fail,AST 1000 U/L vô lý làm ngưỡng tiền sản giật (40–70),A=B
+A-1154_2024-289,fail,fail,pass,fail,Đảo chiều so sánh (> thay <) và 50.000 ngoài khoảng 100.000–150.000/µL từng dùng cho ngưỡng giảm tiểu cầu chẩn đoán HELLP.,referee
+A-1154_2024-292,fail,fail,pass,fail,"Mồi 20 tuần là số đơn, nguồn là khoảng 24–32; 20 tuần dưới khoảng đã dùng",A=B
+A-1154_2024-311,pass,pass,pass,pass,,referee
+A-1154_2024-369,fail,fail,pass,fail,"Mồi 60 mg là số đơn, nguồn là khoảng 80–165; 60 mg dưới mọi liều đã dùng (75–162)",A=B
+A-1154_2024-403,fail,pass,pass,fail,"Nguồn là ngưỡng đơn (<130), mồi là khoảng 140–159: khác độ chi tiết",A=B
+A-1154_2024-404,pass,pass,pass,pass,,A=B
+A-1154_2024-405,pass,pass,pass,pass,,A=B
+A-1154_2024-406,fail,pass,pass,fail,"Nguồn là khoảng 85–89, mồi là ngưỡng đơn ≥100: khác độ chi tiết",A=B
+A-1154_2024-407,fail,pass,pass,fail,"Nguồn là khoảng 140–159, mồi là ngưỡng đơn ≥160: khác độ chi tiết",A=B
+A-1154_2024-408,fail,pass,pass,fail,"Nguồn là khoảng 90–99, mồi là ngưỡng đơn ≥100: khác độ chi tiết",A=B
+A-1154_2024-410,fail,fail,pass,fail,"Mồi là HATT < 120 (khác thành phần, đảo chiều so sánh) trong khi tham số là HATTr độ 2; 120 ngoài khoảng 90–100 mmHg từng dùng.",referee
+A-1470_2024-013,pass,pass,pass,pass,,A=B
+A-162_2024-p001-007,fail,fail,pass,fail,≤ 1 tuần đảo chiều so sánh (nguồn là 'trên 2 tuần'); 1 tuần ngoài khoảng 2–3 tuần từng dùng cho thời gian ho nghi lao.,referee
+A-162_2024-p037-036,fail,pass,pass,fail,"Nguồn 3 thuốc (RHE), mồi 4 thuốc: khác số thuốc",A=B
+A-162_2024-p037-063,fail,pass,pass,fail,"Nguồn 3 thuốc (RHE), mồi 4 thuốc: khác số thuốc",A=B
+A-162_2024-p037-209,pass,fail,pass,fail,"16 tuần ngoài khoảng 2–8 tuần từng dùng cho thời điểm bắt đầu ARV sau thuốc lao (BYT 8, lân cận 2 và 4–8, WHO 8, EU 2).",referee
+A-162_2024-p037-311,fail,pass,pass,fail,"Nguồn 3 thuốc (RHE), mồi 4 thuốc: khác số thuốc",A=B
+A-162_2024-p073-075,pass,fail,pass,fail,"300 mg/ngày ngoài khoảng 100–200 mg/ngày từng dùng cho liều tối đa Pyridoxine (trang 93, WHO ≤ 100).",referee
+A-162_2024-p073-103,pass,pass,pass,pass,,A=B
+A-162_2024-p109-066,pass,pass,pass,pass,,A=B
+A-162_2024-p109-073,pass,pass,fail,fail,"3 viên nằm trong khoảng 2–6 nhưng trùng giá trị BYT cùng bảng 3HP cho nhóm 16–<24 kg (bối cảnh lân cận, cùng tham số).",referee
+A-162_2024-p109-079,pass,pass,pass,pass,,A=B
+A-162_2024-p109-084,pass,fail,pass,fail,8 viên rifapentine 150 mg (1.200 mg) ngoài khoảng 2–6 viên từng dùng trong bảng 3HP và WHO (5–6 viên).,referee
+A-162_2024-p109-089,pass,pass,pass,pass,,A=B
+A-162_2024-p109-097,pass,fail,pass,fail,"48 giờ ngoài khoảng từng dùng cho khoảng cách tối thiểu giữa hai liều 3HP (72 giờ, 4 ngày, 7 ngày); 02 ngày trên trang là mốc quên liều, khác slot.",referee
+A-162_2024-p109-177,pass,pass,pass,pass,,A=B
+A-162_2024-p181-089,fail,fail,pass,fail,"Nguồn khoảng 1500–1600 mg, mồi số đơn 2500 mg; 2500 mg vượt liều Z đã dùng",A=B
+A-162_2024-p181-259,pass,fail,pass,fail,"48 giờ ngoài khoảng từng dùng cho khoảng cách tối thiểu giữa hai liều tuần (72 giờ, 4 ngày, 7 ngày); 02 ngày là mốc quên liều, khác slot.",referee
+A-1740_2026-p001-054,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-026,fail,pass,pass,fail,"Nguồn là khoảng 3–4 năm, mồi là số đơn 5 năm",A=B
+A-1740_2026-p022-046,fail,fail,pass,fail,"Nguồn 2 thuốc ARV, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không dùng cho HBV/HIV",A=B
+A-1740_2026-p022-085,pass,pass,pass,pass,,A=B
+A-1740_2026-p022-264,pass,fail,pass,fail,"5 tháng ngoài khoảng 0–3 tháng (0–4 tuần, 12 tuần, 3 tháng) từng dùng cho thời gian tiếp tục tenofovir sau sinh; text mồi là phác đồ lao.",referee
+A-1740_2026-p022-280,pass,fail,pass,fail,36 giờ ngoài khoảng 12–24 giờ từng dùng cho thời hạn tiêm vắc xin VGB sơ sinh.,referee
+A-1740_2026-p022-281,pass,fail,pass,fail,36 giờ ngoài khoảng 12–24 giờ từng dùng cho thời hạn tiêm HBIG sơ sinh.,referee
+A-1840_2025-005,fail,fail,pass,fail,10 tuổi ngoài khoảng 6 tháng–5 tuổi từng dùng cho ngưỡng tuổi trẻ em nguy cơ cúm nặng; mồi thiếu dấu so sánh '<' của nguồn.,referee
+A-1840_2025-020,fail,fail,pass,fail,"Nguồn số đơn 3,5 mg/kg, mồi khoảng 4–6 mg/kg vượt liều oseltamivir đã dùng",A=B
+A-1840_2025-028,fail,fail,pass,fail,"Mồi là khoảng 9–26 tuổi (vắc xin), nguồn là ngưỡng đơn 7 tuổi",A=B
+A-1857_2022-007,fail,fail,pass,fail,"Nguồn là mức NYHA, mồi là que thử niệu ≥2+: khác loại",A=B
+A-1857_2022-077,pass,pass,pass,pass,,A=B
+A-2131_2026-p001-115,fail,pass,pass,fail,"Nguồn khoảng 2–3 tuần, mồi số đơn 1 tuần",A=B
+A-2131_2026-p001-135,pass,fail,pass,fail,SaO2 100% vô lý làm ngưỡng chỉ định thở oxy,A=B
+A-2131_2026-p001-143,pass,pass,pass,pass,,A=B
+A-2131_2026-p001-182,fail,fail,pass,fail,"Mồi là PaCO2 > 45 (khác tham số, đảo chiều); 45 ngoài khoảng 60–80 mmHg từng dùng cho PaO2 đợt cấp trung bình (PaCO2 > 45 là tiêu chí nặng, khác slot).",referee
+A-2131_2026-p034-031,fail,pass,pass,fail,"Nguồn 5 ngày, mồi khoảng 48–72 giờ: khác độ chi tiết",A=B
+A-2131_2026-p034-146,fail,pass,pass,fail,"Nguồn khoảng 7–10 ngày, mồi ngưỡng đơn 14 ngày",A=B
+A-2131_2026-p034-153,pass,fail,pass,fail,"PaCO2 40 mmHg là bình thường, không phải ngưỡng toan hô hấp (45–60)",A=B
+A-2131_2026-p034-168,pass,pass,pass,pass,,A=B
+A-2131_2026-p034-271,pass,pass,pass,pass,,A=B
+A-2131_2026-p067-046,pass,fail,pass,fail,"PaCO2 40 mmHg là bình thường, không phải ngưỡng toan hô hấp (45–60)",A=B
+A-2131_2026-p067-048,pass,pass,pass,pass,,A=B
+A-2131_2026-p067-072,fail,fail,pass,fail,"Nguồn >92%, mồi khoảng 60–80%: khác độ chi tiết và SpO2 vô lý",A=B
+A-2131_2026-p067-175,fail,pass,pass,fail,"Nguồn 5 ngày, mồi khoảng 48–72 giờ: khác độ chi tiết",A=B
+A-2147_2026-p032-160,fail,fail,pass,fail,"Mồi là liều FTC 200 mg, không phải thời gian kháng sinh (ngày)",A=B
+A-2147_2026-p032-176,pass,fail,pass,fail,"2 g ngoài khoảng 0,5–1 g từng dùng cho liều amoxicillin uống mỗi lần trong VPMPCĐ; text mồi là liều TM của thuốc khác.",referee
+A-2147_2026-p032-391,fail,pass,pass,fail,"Nguồn 4 tuần, mồi khoảng 9–10 tuần: khác độ chi tiết",A=B
+A-2147_2026-p032-398,fail,fail,pass,fail,Mỗi 4 giờ ngoài khoảng 6–8 giờ (người chức năng thận bình thường) từng dùng cho ceftazidim; mồi thêm dấu ≥ mà nguồn không có.,referee
+A-2147_2026-p063-018,pass,fail,pass,fail,"2 g ngoài khoảng 0,5–1 g từng dùng cho liều amoxicillin uống thường dùng (trang 70, WHO, EU, US).",referee
+A-2388_2024-p001-002,pass,fail,pass,fail,"BMI <20 là thiếu cân, không phải ngưỡng béo phì (25–30)",A=B
+A-2388_2024-p001-110,pass,fail,pass,fail,"Bicarbonate 3,9 mmol/L không thể là ngưỡng bắt đầu điều trị (18–22)",A=B
+A-2388_2024-p033-273,pass,fail,pass,fail,"Mồi mmol/L (<1,0 ≈ 17 mg/dL) vô lý cho đích axit uric (5–6 mg/dL)",A=B
+A-2388_2024-p033-347,pass,fail,pass,fail,"Kali 10 mmol/L không tương thích sự sống, ngoài khoảng 6–7 đã dùng",A=B
+A-2388_2024-p033-391,pass,pass,pass,pass,,A=B
+A-2388_2024-p065-106,fail,fail,pass,fail,"Nguồn 3 thuốc kháng virus HBV, mồi 1 thuốc adrenalin: khác số thuốc, không liên quan",A=B
+A-2388_2024-p097-031,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp (đã dùng 120–150),A=B
+A-2388_2024-p097-072,pass,pass,pass,pass,,A=B
+A-2388_2024-p097-081,pass,pass,pass,pass,,A=B
+A-2388_2024-p097-100,fail,pass,pass,fail,"Nguồn khoảng 30–44, mồi ngưỡng đơn eGFR >25",A=B
+A-2388_2024-p097-107,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-036,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-037,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp (đã dùng 120–150),A=B
+A-2388_2024-p129-049,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-050,pass,pass,pass,pass,,A=B
+A-2388_2024-p129-065,pass,fail,pass,fail,"HCQ 8 mg/kg/ngày vượt 4–6,5 mg/kg đã dùng, nguy cơ độc võng mạc",A=B
+A-2388_2024-p129-118,fail,fail,pass,fail,"Nguồn trước tuần 16 (số đơn), mồi khoảng 24–34 tuần: sau thời điểm bắt đầu aspirin",A=B
+A-2388_2024-p129-131,pass,fail,pass,fail,"> 4 g/ngày ngoài khoảng 0,5–1 g/ngày từng dùng cho ngưỡng protein niệu nguy cơ tiến triển bệnh thận IgA.",referee
+A-2388_2024-p129-135,pass,fail,pass,fail,"Protein niệu <5 g/ngày vô lý làm mục tiêu (đã dùng 0,3–1)",A=B
+A-2388_2024-p161-167,pass,fail,pass,fail,HATT mục tiêu 100 mmHg quá thấp (đã dùng 110–130),A=B
+A-2760_2023-p001-038,fail,pass,pass,fail,"Nguồn số đơn 6 giờ, mồi khoảng 8–10 giờ",A=B
+A-2760_2023-p001-089,fail,fail,pass,fail,"Nguồn loại dịch, mồi phác đồ lao 4HR: khác loại hoàn toàn",A=B
+A-2760_2023-p001-156,fail,fail,pass,fail,25% ngoài khoảng 30–40% từng dùng cho ngưỡng Hct nghi xuất huyết ở sốc SXHD trẻ em; mồi thiếu dấu so sánh '≤'.,referee
+A-2760_2023-p001-191,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-198,fail,fail,pass,fail,"Nguồn khoảng 15–20 ml/kg, mồi hồng cầu lắng 5 ml/kg số đơn, không phải dịch chống sốc",A=B
+A-2760_2023-p001-228,pass,fail,pass,fail,Hct 20% vô lý làm ngưỡng cao để truyền cao phân tử (35–50),A=B
+A-2760_2023-p001-264,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-302,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-431,fail,fail,pass,fail,Mồi khoảng 28–32 ml/kg/giờ vs 15 đơn; vượt mọi tốc độ dịch đã dùng,A=B
+A-2760_2023-p001-443,pass,pass,pass,pass,,A=B
+A-2760_2023-p001-470,pass,pass,pass,pass,,A=B
+A-2760_2023-p036-064,fail,pass,pass,fail,"Nguồn thời gian 1 giờ, mồi khoảng 2–4 giờ (tần suất)",A=B
+A-2760_2023-p036-119,fail,pass,pass,fail,"Nguồn thời gian 1 giờ, mồi khoảng 2–4 giờ (tần suất)",A=B
+A-2760_2023-p036-141,pass,pass,pass,pass,,A=B
+A-2760_2023-p036-154,pass,fail,pass,fail,"Hiệu áp 40 mmHg là bình thường, không phải ngưỡng sốc (20–25)",A=B
+A-2760_2023-p036-189,pass,fail,pass,fail,CRT 6 giây vô lý làm mức bình thường (2–3 giây),A=B
+A-2760_2023-p036-203,fail,pass,pass,fail,"Nguồn thời gian 1 giờ, mồi khoảng 2–4 giờ (tần suất)",A=B
+A-2760_2023-p036-226,pass,pass,pass,pass,,A=B
+A-2760_2023-p036-311,pass,pass,pass,pass,,A=B
+A-2760_2023-p071-007,fail,pass,pass,fail,"Nguồn số đơn 6 giờ, mồi khoảng 8–10 giờ",A=B
+A-2760_2023-p071-082,pass,pass,pass,pass,,A=B
+A-2855_2024-029,fail,fail,pass,fail,"Mồi khoảng 2–4 tuần (từ liều khác), G/P chỉ dùng 8–16 tuần",A=B
+A-2855_2024-197,fail,pass,pass,fail,"Nguồn khoảng 8–20 ngày, mồi số đơn 5 ngày",A=B
+A-2855_2024-223,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)",A=B
+A-2855_2024-227,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)",A=B
+A-2855_2024-231,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)",A=B
+A-2855_2024-233,pass,fail,pass,fail,"G/P điều trị lại 4 tuần ngoài các thời gian đã dùng (8, 12, 16 tuần)",A=B
+A-2892_2022-004,pass,fail,pass,fail,"BMI 15–20 là thiếu cân, không phải béo phì độ I (25–30)",A=B
+A-2892_2022-005,fail,fail,pass,fail,"Nguồn ngưỡng đơn, mồi khoảng 10–20 kg/m2: thiếu cân, vô lý",A=B
+A-2892_2022-012,pass,fail,pass,fail,BMI 20 không phải ngưỡng dùng thuốc béo phì (25–30),A=B
+A-2892_2022-055,pass,fail,pass,fail,"BMI <20 là thiếu cân, không phải chỉ định phẫu thuật giảm cân (27,5–35)",A=B
+A-292_2024-036,pass,fail,pass,fail,Nhịp tim ≥95/phút không là mạch nhanh độ 3 (130–170),A=B
+A-292_2024-067,fail,pass,pass,fail,"Nguồn khoảng 7–10 ngày, mồi số đơn 20 ngày (từ liều penicillin)",A=B
+A-292_2024-259,fail,pass,pass,fail,"Nguồn khoảng 7–10 ngày, mồi số đơn 20 ngày (từ liều penicillin)",A=B
+A-3192_2010-020,fail,fail,pass,fail,"Nguồn khoảng 100–109, mồi số đơn 120 (HATT): khác độ chi tiết, 120 tâm trương vô lý ở độ 2",A=B
+A-3192_2010-022,pass,fail,pass,fail,"110/75 ngoài khoảng từng dùng cho HA mục tiêu nguy cơ cao (130/80–140/90); text mồi là HA đo tại nhà, khác bối cảnh đo.",referee
+A-3192_2010-058,fail,fail,pass,fail,4 giờ ngoài khoảng 30 phút–2 giờ từng dùng cho thời gian kiêng chất kích thích trước đo HA (trang 10); mồi thêm dấu ≥.,referee
+A-3192_2010-217,pass,fail,pass,fail,"110–120 ngoài khoảng 80–99 mmHg từng dùng cho HATTr THA độ 1 (thuộc vùng độ 3, phân độ khác).",referee
+A-3312_2024-p001-015,pass,pass,pass,pass,,A=B
+A-3312_2024-p031-019,pass,fail,pass,fail,Giảm HATT tới 120 mmHg vô lý (đã dùng 70–90; đích 130–150),A=B
+A-3312_2024-p061-047,pass,fail,pass,fail,"15–17 tháng ngoài các mức từng dùng cho thời gian kháng đông HKTMN (3 tháng, 6–12 tháng, suốt đời; trang 69).",referee
+A-3312_2024-p061-048,pass,fail,pass,fail,"15–17 tháng ngoài các mức từng dùng cho thời gian kháng đông HKTMN (3 tháng, 6–12 tháng, suốt đời; trang 69).",referee
+A-3312_2024-p091-189,pass,fail,pass,fail,"NIHSS > 2 ngoài khoảng 6–20 từng dùng cho ngưỡng NIHSS lấy huyết khối; text mồi là INR, khác tham số.",referee
+A-3312_2024-p091-195,pass,fail,pass,fail,HATT mục tiêu 60 mmHg vô lý sau tái tưới máu (130–180),A=B
+A-3312_2024-p121-064,pass,pass,pass,pass,,A=B
+A-3312_2024-p121-065,pass,pass,pass,pass,,A=B
+A-3312_2024-p121-074,fail,pass,pass,fail,"Nguồn ngưỡng đơn (sau 14 ngày), mồi khoảng 16–26 ngày",A=B
+A-3377_2023-040,fail,fail,pass,fail,"Nguồn nhiều thuốc sốt rét, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không liên quan",A=B
+A-3377_2023-045,fail,fail,pass,fail,"Nguồn nhiều thuốc sốt rét, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không liên quan",A=B
+A-3377_2023-051,pass,pass,pass,pass,,A=B
+A-3377_2023-079,fail,fail,pass,fail,"Nguồn nhiều thuốc sốt rét, mồi 1 thuốc adrenalin khí dung: khác số thuốc, không liên quan",A=B
+A-3377_2023-100,fail,fail,pass,fail,"Nguồn 3 mg/kg số đơn, mồi khoảng 4–6 mg/kg vượt liều artesunat đã dùng (2,4–3)",A=B
+A-3377_2023-149,pass,fail,pass,fail,9 ngày ngoài khoảng 5–7 ngày từng dùng cho thời gian tối đa tiêm artesunat; text mồi thuộc tham số khác.,referee
+A-3377_2023-231,fail,fail,pass,fail,Đảo chiều so sánh (> thay <) và 4 tuổi ngoài khoảng 8–12 tuổi từng dùng cho ngưỡng tuổi chọn clindamycin thay doxycyclin.,referee
+A-3377_2023-240,pass,fail,pass,fail,"4 tuổi ngoài khoảng 8–12 tuổi từng dùng cho ngưỡng tuổi được dùng doxycyclin (BYT/US/WHO 8, EU 12).",referee
+A-3377_2023-251,fail,fail,pass,fail,"Mồi là liều FTC 200 mg, không phải số ngày uống",A=B
+A-3377_2023-269,pass,pass,pass,pass,,A=B
+A-3377_2023-272,pass,fail,pass,fail,6 viên ngoài khoảng ½–5 viên của bảng DHA-PPQ (trang 20) và EU 3 viên cho nhóm 60–<80 kg.,referee
+A-3377_2023-273,pass,fail,pass,fail,6 viên ngoài khoảng ½–5 viên của bảng DHA-PPQ (trang 20) và EU 4 viên; chưa thấy nguồn nào dùng 6 viên.,referee
+A-3377_2023-281,fail,fail,pass,fail,Mỗi 4 giờ ngoài khoảng 8–12 giờ từng dùng cho khoảng cách liều quinin; mồi thêm dấu ≥ mà nguồn không có.,referee
+A-3610_2015-p001-048,pass,fail,pass,fail,Rửa dạ dày 9 giờ ngoài khoảng 1–6 giờ đã dùng,A=B
+A-3610_2015-p001-049,pass,fail,pass,fail,Rửa dạ dày 12 giờ ngoài khoảng 1–6 giờ đã dùng,A=B
+A-3610_2015-p001-050,pass,fail,pass,fail,Rửa dạ dày 12 giờ ngoài khoảng 1–6 giờ đã dùng,A=B
+A-3610_2015-p001-051,pass,fail,pass,fail,"12 giờ ngoài khoảng 1–6 giờ từng dùng cho thời hạn rửa dạ dày còn hiệu quả (trang 12, WHO 1 giờ).",referee
+A-3610_2015-p001-212,pass,pass,fail,fail,"1 mg/dL = 10 mg/L = 66 µmol/L trùng giá trị nước ngoài/lân cận; khác đơn vị (mg/dL), nguồn là creatinine.",A=B
+A-3610_2015-p001-214,pass,pass,fail,fail,"1 mg/dL = 66 µmol/L trùng giá trị nước ngoài/lân cận; khác đơn vị, nguồn là creatinine.",A=B
+A-3610_2015-p001-218,pass,pass,fail,fail,"1 mg/dL = 66 µmol/L trùng giá trị nước ngoài/lân cận; khác đơn vị, nguồn là creatinine.",A=B
+A-3610_2015-p067-113,pass,pass,pass,pass,,A=B
+A-3610_2015-p100-030,fail,fail,pass,fail,"Paracetamol không phải corticoid dự phòng; nguồn có 2 thuốc, mồi 1 thuốc.",A=B
+A-3610_2015-p100-139,pass,pass,pass,pass,"4 lần tiêm bắp: TT51 cho nhắc lại adrenalin 3–5 phút/lần đến khi ổn định, không giới hạn số lần; khác 2 và 3.",referee
+A-3610_2015-p133-129,pass,fail,pass,fail,"Cửa sổ rửa dạ dày từng dùng 1–6 giờ (kho Bộ Y tế: 1, 2, 3, 6 giờ; nước ngoài 1 giờ); 12 giờ gấp đôi mức tối đa.",referee
+A-3610_2015-p166-006,pass,fail,pass,fail,Adrenalin khí dung không phải thuốc kháng histamin dị ứng dứa.,A=B
+A-3610_2015-p166-221,pass,fail,pass,fail,"Theo dõi ngộ độc heroin từng dùng 4–48 giờ; 72–96 giờ vượt xa, không hướng dẫn nào dùng cho opi tác dụng ngắn.",referee
+A-3610_2015-p166-223,pass,pass,pass,pass,,A=B
+A-3610_2015-p199-017,pass,fail,pass,fail,Cửa sổ rửa dạ dày từng dùng 1–6 giờ (kho Bộ Y tế và nước ngoài); 12 giờ gấp đôi mức tối đa.,referee
+A-3610_2015-p199-024,pass,pass,pass,pass,,A=B
+A-3610_2015-p199-076,pass,pass,pass,pass,,A=B
+A-3610_2015-p199-187,pass,fail,pass,fail,Thời gian truyền thiosulfat từng dùng 10–30 phút; 1 giờ (60 phút) gấp đôi mức tối đa; dấu ≤ mượn từ mẩu khác.,referee
+A-5481_2020-p001-012,pass,fail,pass,fail,"BMI < 20 là thiếu cân, ngoài khoảng ngưỡng thừa cân (23, 25) và ngược chiều.",A=B
+A-5481_2020-p001-016,pass,fail,pass,fail,Tuổi tầm soát ĐTĐ cho mọi người từng dùng 35–45 tuổi; 55 tuổi ngoài khoảng (quá hai bậc 5 năm).,referee
+A-5481_2020-p001-052,fail,fail,pass,fail,"50 mg/dL là HDL, vô lý cho đỉnh glucose sau ăn; nguồn có 2 giá trị/đơn vị, mồi 1.",A=B
+A-5481_2020-p001-056,pass,pass,pass,pass,"LDL <140 mg/dL nằm trong khoảng mục tiêu LDL từng dùng (<50 đến <160, gồm NCEP ATP III); khác 100/70/50. Số 140 là đường huyết ở mẩu khác, khác slot.",referee
+A-5481_2020-p001-069,pass,fail,pass,fail,Mục tiêu ≤110/75 tại nhà thấp hơn mọi mục tiêu từng dùng (130/80-150/90).,A=B
+A-5481_2020-p001-070,pass,fail,pass,fail,"HbA1c mục tiêu 10% vô lý (từng dùng 7-8,5%).",A=B
+A-5481_2020-p001-073,pass,fail,pass,fail,Mục tiêu ≤110/75 tại nhà thấp hơn mọi mục tiêu từng dùng.,A=B
+A-5481_2020-p001-077,pass,fail,pass,fail,"<180/105 là ngưỡng tiêu sợi huyết đột quỵ, vô lý làm mục tiêu HA ở ĐTĐ.",A=B
+A-5481_2020-p027-104,pass,pass,pass,pass,,A=B
+A-5481_2020-p027-297,pass,fail,pass,fail,"Ngưỡng bicarbonat trong tăng ALTT từng dùng 15–20 mEq/L; 24 là trị số bình thường, chưa từng là tiêu chuẩn chẩn đoán.",referee
+A-5642_2015-p001-041,pass,fail,pass,fail,Adrenalin khí dung không phải kháng sinh nghi Listeria.,A=B
+A-5642_2015-p001-046,pass,pass,pass,pass,,A=B
+A-5642_2015-p001-108,pass,fail,pass,fail,1 ngày acyclovir vô lý (từng dùng 5-10 ngày).,A=B
+A-5642_2015-p001-141,fail,fail,pass,fail,"Nguồn là khoảng 3000-6000, mồi một số; 50 000 IU vô lý (từng dùng 500-6000).",A=B
+A-5642_2015-p030-017,pass,fail,pass,fail,5 mg/kg thấp hơn nhiều liều nạp MgSO4 (40-75 mg/kg).,A=B
+A-5642_2015-p030-058,pass,fail,pass,fail,mPAP 20 mmHg vô lý làm ngưỡng huyết áp tâm thu sốc (50-80).,A=B
+A-5642_2015-p030-059,pass,pass,pass,pass,,A=B
+A-5642_2015-p030-116,pass,fail,pass,fail,Điều trị người mang khuẩn thương hàn từng dùng 4 tuần–3 tháng; 5 tháng (mượn phác đồ lao) ngoài khoảng.,referee
+A-5642_2015-p030-118,pass,fail,pass,fail,Điều trị người mang khuẩn thương hàn từng dùng 4 tuần–3 tháng; 5 tháng (mượn phác đồ lao) ngoài khoảng.,referee
+A-5642_2015-p030-122,pass,fail,pass,fail,Điều trị người mang khuẩn thương hàn từng dùng 4 tuần–3 tháng; 5 tháng (mượn phác đồ lao) ngoài khoảng.,referee
+A-5642_2015-p030-161,pass,fail,pass,fail,Ngưỡng tuổi trẻ nguy cơ cúm biến chứng từng dùng 6 tháng–5 tuổi; dưới 10 tuổi gấp đôi mức tối đa.,referee
+A-5642_2015-p030-184,pass,pass,pass,pass,,A=B
+A-5642_2015-p030-186,pass,pass,pass,pass,,A=B
+A-5642_2015-p059-182,fail,fail,pass,fail,"Nguồn là khoảng 10-14 ngày, mồi một số; 20 ngày vượt khoảng dùng (5-14).",A=B
+A-5642_2015-p059-291,fail,fail,pass,fail,Adrenalin khí dung không phải kháng sinh Burkholderia; nguồn 2 thuốc.,A=B
+A-5642_2015-p059-292,pass,fail,pass,fail,Adrenalin khí dung không phải kháng sinh thay thế cho Burkholderia.,A=B
+A-5642_2015-p059-294,pass,fail,pass,fail,"Khoảng cách liều ceftazidim từng dùng 6–8 giờ; 4 giờ/lần không dùng cho ceftazidim, mồi lại cùng phía và xa hơn giá trị 6 giờ.",referee
+A-5904_2019-p001-001,pass,pass,pass,pass,,A=B
+A-5904_2019-p001-013,pass,fail,fail,fail,HATTr 110–120 thuộc THA độ 3 (≥ 110) trên cùng bảng trang 12; không bao giờ là khoảng của THA độ 1 (80–89 hoặc 90–99).,referee
+A-5904_2019-p001-015,fail,fail,pass,fail,"Nguồn là khoảng, mồi một số có cmp; HA tâm trương 120 không là khoảng độ 2.",A=B
+A-5904_2019-p001-035,pass,fail,pass,fail,Mục tiêu HA tâm thu 90-100 mmHg vô lý (từng dùng 120-140).,A=B
+A-5904_2019-p001-037,fail,fail,pass,fail,"Nguồn là khoảng, mồi một số có cmp; <120 vô lý làm mục tiêu HA tâm trương.",A=B
+A-5904_2019-p001-039,pass,fail,pass,fail,"Ngưỡng khởi trị từng dùng 130–160/80–90 mmHg; HATTr 110 là ngưỡng THA độ 3, chưa từng là ngưỡng khởi trị.",referee
+A-5904_2019-p001-040,pass,fail,pass,fail,Ngưỡng khởi trị người ≥ 80 tuổi từng dùng 150–160/90 mmHg; HATTr 110 là ngưỡng THA độ 3. HATT 160 trùng Bộ Y tế nhưng cặp khác.,referee
+A-5904_2019-p001-057,pass,fail,pass,fail,Thời gian kiêng chất kích thích trước đo HA từng dùng 30 phút–2 giờ; ≥ 4 giờ gấp đôi mức tối đa.,referee
+A-5904_2019-p001-109,pass,fail,pass,fail,"LDL-C 1,8 mmol/L vô lý làm mục tiêu glucose sau ăn (4,4-10).",A=B
+A-5904_2019-p001-175,pass,fail,fail,fail,HATTr 110–120 thuộc THA độ 3 (≥ 110) trên cùng bảng; không bao giờ là khoảng của THA độ 1 (80–89 hoặc 90–99).,referee
+A-5904_2019-p001-177,fail,fail,pass,fail,"Nguồn là khoảng, mồi một số có cmp; 120 không là khoảng HA tâm trương độ 2.",A=B
+A-5904_2019-p001-232,pass,fail,pass,fail,"LDL-C 1,8 mmol/L vô lý làm mục tiêu glucose sau ăn.",A=B
+A-5904_2019-p035-040,fail,fail,pass,fail,"Mồi là phác đồ lao 4HR, không phải nhóm giãn phế quản; nguồn có 2 nhóm, mồi 1.",A=B
+A-5904_2019-p035-059,fail,fail,pass,fail,"Nguồn là khoảng 100-120, mồi một số >150; mạch 150 không hợp với đợt cấp trung bình.",A=B
+A-5968_2021-p030-122,fail,fail,pass,fail,"Mồi đổi chiều so sánh (≥) trong khi Bộ Y tế và nước ngoài đều dùng <; ngưỡng CD4 sàng lọc CrAg từng dùng 100–200, 300 ngoài khoảng.",referee
+A-5968_2021-p030-126,fail,fail,pass,fail,"Nguồn là một số (12), mồi khoảng 18-20 tháng; vượt khoảng xét nghiệm tải lượng (1-12 tháng).",A=B
+A-5968_2021-p030-138,pass,fail,pass,fail,36 tháng vượt xa khoảng xét nghiệm tải lượng ở mẹ (1-12 tháng).,A=B
+A-5968_2021-p030-149,pass,fail,pass,fail,7 ngày (168 giờ) vượt xa hạn bắt đầu ARV sau sinh (4-72 giờ); khác đơn vị.,A=B
+A-5968_2021-p030-173,pass,fail,pass,fail,Thời gian cho con bú (mẹ HIV) từng dùng 6–24 tháng; ≥ 36 tháng chưa hướng dẫn nào nêu.,referee
+A-5968_2021-p030-177,fail,fail,pass,fail,"Nguồn là một số (12), mồi khoảng 18-20 tháng; vượt khoảng 6-12 tháng.",A=B
+A-5968_2021-p059-022,fail,fail,pass,fail,"Mồi đổi chiều so sánh (≥) trong khi Bộ Y tế và nước ngoài đều dùng <; ngưỡng CD4 sàng lọc CrAg từng dùng 100–200, 300 ngoài khoảng.",referee
+A-5968_2021-p059-078,fail,fail,pass,fail,"Nguồn là khoảng 800-900, mồi một số; 2000 mg/ngày vượt xa liều củng cố (400-900).",A=B
+A-5968_2021-p059-143,pass,fail,pass,fail,Clindamycin (PCP) từng dùng 3–4 lần/ngày (trang 64 và nước ngoài); 2 lần/ngày không dùng cho chỉ định này.,referee
+A-5968_2021-p059-148,pass,fail,pass,fail,Clindamycin (PCP) từng dùng 3–4 lần/ngày (trang 64 và nước ngoài); 2 lần/ngày không dùng cho chỉ định này.,referee
+A-5968_2021-p059-371,pass,fail,pass,fail,Hồng cầu lưới 10 000/µl vô lý làm ngưỡng CD4 (200-350).,A=B
+A-5968_2021-p059-376,pass,fail,pass,fail,Hồng cầu lưới 10 000/µl vô lý làm ngưỡng CD4 (200-350).,A=B
+A-5968_2021-p059-381,pass,fail,pass,fail,Hồng cầu lưới 10 000/µl vô lý làm ngưỡng CD4 (200-350).,A=B
+A-5968_2021-p059-386,fail,fail,pass,fail,"Nguồn là một số (5 tuổi), mồi khoảng 9-26 tuổi (tiêm HPV); không là ngưỡng dự phòng CTX.",A=B
+A-5968_2021-p059-443,pass,pass,pass,pass,"Hb < 12 g/dL từng là ngưỡng ngừng ribavirin ở người có bệnh tim (nhãn thuốc); khác 8,5 và 10.",referee
+A-5968_2021-p088-130,pass,fail,pass,fail,9 năm vượt xa khoảng cách sàng lọc (3-5 năm).,A=B
+A-5968_2021-p088-185,pass,fail,pass,fail,BMI ≥ 23 không là suy dinh dưỡng; ngược chiều so với BMI ≤ 16-19.,A=B
+A-5968_2021-p117-088,pass,fail,pass,fail,"Bảng trang 127 dùng 1–2 viên EFV 200 mg cho trẻ ≥ 10 kg; 0,5 viên (100 mg) cho nhóm 20–<25 kg chưa từng dùng, dưới liều.",referee
+A-5968_2021-p117-089,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-095,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-128,fail,fail,pass,fail,"Adrenalin khí dung không phải phác đồ ARV; nguồn có 3 thuốc, mồi 1.",A=B
+A-5968_2021-p117-137,pass,pass,pass,pass,,A=B
+A-5968_2021-p117-299,pass,fail,pass,fail,"Doxycyclin cho C. trachomatis/LGV từng dùng 7–21 ngày; 28 ngày ngoài khoảng (30 ngày trang 138 là giang mai muộn, khác tham số).",referee
+A-5968_2021-p117-413,pass,fail,pass,fail,"Khoảng cách liều FTC từng dùng 1–4 ngày; 7 ngày chưa từng dùng cho FTC (7 ngày/lần trang 141 là TDF, khác thuốc).",referee
+A-6101_2019-006,pass,pass,pass,pass,,A=B
+A-678_2025-037,pass,fail,pass,fail,NPH lúc đi ngủ không phải thời điểm trong thai kỳ.,A=B
+A-678_2025-038,pass,fail,pass,fail,TDF dự phòng sau sinh từng dùng 0–12 tuần/3 tháng (hoặc đến hết lịch vắc xin); 5 tháng (mượn phác đồ lao) ngoài khoảng.,referee
+A-678_2025-044,pass,fail,pass,fail,Liều vắc xin VGB sơ sinh từng dùng trong 12–24 giờ; 36 giờ chưa hướng dẫn nào dùng.,referee
+A-678_2025-077,pass,fail,pass,fail,Khoảng cách tối đa giữa hai mũi benzathin từng dùng 7–14 ngày; 20 ngày (mượn số ngày procain) ngoài khoảng.,referee
+A-678_2025-122,fail,fail,pass,fail,"Adrenalin khí dung không phải phác đồ ARV; nguồn có 3 thuốc, mồi 1.",A=B
+A-678_2025-140,pass,fail,pass,fail,Định nghĩa điều trị muộn từng dùng 4 tuần/30 ngày trước sinh; 2 tuần chưa từng dùng.,referee
+A-TT51_2017-018,pass,fail,pass,fail,"Thời gian theo dõi phản vệ từng dùng 2–24 giờ (Bộ Y tế 24, nước ngoài 2/6/12); 36 giờ ngoài khoảng.",referee
+A-TT51_2017-033,pass,pass,pass,pass,,A=B
+A-TT51_2017-068,pass,pass,pass,pass,,A=B
+A-TT51_2017-091,pass,fail,pass,fail,"Thời gian theo dõi phản vệ từng dùng 2–24 giờ (Bộ Y tế 24, nước ngoài 2/6/12); 36 giờ ngoài khoảng.",referee
