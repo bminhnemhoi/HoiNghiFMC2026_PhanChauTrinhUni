@@ -1,0 +1,33 @@
+atom_id,tc1,tc2,tc3,verdict,reason
+A-1154_2024-223,fail,fail,pass,fail,"Mồi là cận trên ""≤ 1 giờ"" (đơn vị h, có so sánh), không cùng dạng với 20 phút; 1 giờ vô lý cho truyền tấn công"
+A-162_2024-p109-073,pass,pass,pass,pass,
+A-162_2024-p181-089,fail,fail,pass,fail,"Nguồn là khoảng 1500–1600 mg, mồi một số 2600 mg; vượt liều PZA từng dùng (≤2000 mg)"
+A-1840_2025-005,pass,unsure,pass,unsure,"Mồi "">10 năm"" ngược chiều so với ""<5 tuổi"", ngưỡng 10 tuổi chưa từng dùng cho nguy cơ cúm"
+A-2147_2026-p032-391,pass,fail,pass,fail,10 tuần vượt xa khoảng 2–6 tuần từng dùng cho giai đoạn tấn công melioidosis
+A-2388_2024-p097-031,fail,fail,pass,fail,"Mồi là khoảng 90–100 mmHg, nguồn là một ngưỡng; mục tiêu HATT 90–100 vô lý"
+A-2388_2024-p129-037,fail,fail,pass,fail,"Mồi là khoảng 90–100 mmHg, nguồn là một ngưỡng; mục tiêu HATT 90–100 vô lý"
+A-2388_2024-p161-167,fail,fail,pass,fail,"Mồi là khoảng 90–100 mmHg, nguồn là một ngưỡng; mục tiêu HATT 90–100 vô lý"
+A-2760_2023-p001-156,pass,fail,pass,fail,Hct <45% cho truyền máu vô lý (khoảng dùng 30–40%); mượn từ ngữ cảnh khác (nam trưởng thành)
+A-2760_2023-p001-228,pass,fail,pass,fail,Mồi mượn CD4% >25% khác slot; Hct 25% ngoài khoảng 35–50% từng dùng
+A-2760_2023-p001-431,pass,fail,pass,fail,"30 ml/kg/giờ gấp đôi, vượt khoảng 5–20 ml/kg/giờ từng dùng, nguy hiểm"
+A-2855_2024-223,fail,fail,pass,fail,Mồi khoảng 2–4 tuần (từ ngữ cảnh khám mắt) vs nguồn một số 12 tuần; ngoài khoảng 8–16 tuần
+A-2855_2024-227,fail,fail,pass,fail,Mồi khoảng 2–4 tuần vs nguồn một số 12 tuần; ngoài khoảng 8–16 tuần
+A-2855_2024-231,fail,fail,pass,fail,Mồi khoảng 2–4 tuần vs nguồn một số 12 tuần; ngoài khoảng 8–16 tuần
+A-2855_2024-233,fail,fail,pass,fail,Mồi khoảng 2–4 tuần vs nguồn một số 12 tuần; ngoài khoảng 8–16 tuần
+A-2892_2022-004,fail,fail,pass,fail,"Mồi ""<20"" là một cận, nguồn là khoảng 25–29,9; BMI <20 vô lý cho phân loại béo phì"
+A-2892_2022-005,pass,fail,pass,fail,BMI <20 vô lý cho béo phì độ II (nguồn 30)
+A-2892_2022-012,pass,fail,pass,fail,Điều trị thuốc béo phì khi BMI <20 vô lý (khoảng dùng 25–30)
+A-3192_2010-217,fail,pass,fail,fail,"Nguồn khoảng 90–99, mồi ""<90"" một cận; sát biên 90 trùng cận dưới nguồn/tiền THA 85–89"
+A-3312_2024-p091-195,pass,fail,pass,fail,HATT mục tiêu sau tái tưới máu 90 mmHg quá thấp (khoảng 130–180)
+A-3377_2023-272,pass,unsure,pass,unsure,"6 viên chưa từng dùng cho DHA-PPQ (3–5), khả năng hợp lý chưa rõ"
+A-3610_2015-p001-048,pass,unsure,pass,unsure,"8 giờ vượt khoảng 1–6 giờ từng dùng; câu ""gần 100% hiệu quả"" sai nghĩa, chưa chắc vô lý"
+A-5481_2020-p001-016,pass,pass,pass,pass,
+A-5481_2020-p001-070,pass,unsure,pass,unsure,"Mồi ""%HRC <6%"" khác slot (HbA1c vs HRC) và cận trên; 6% thấp hơn khoảng 7–8,5 dùng cho người cao tuổi"
+A-5642_2015-p001-108,pass,fail,pass,fail,2 ngày quá ngắn cho điều trị acyclovir (khoảng 5–10 ngày); mồi là thời điểm tái khám
+A-5642_2015-p030-161,pass,unsure,pass,unsure,"Mồi "">10 năm"" ngược chiều ""dưới 5 tuổi""; ngưỡng 10 tuổi chưa từng dùng cho nguy cơ cúm"
+A-5904_2019-p001-013,fail,pass,fail,fail,"Nguồn khoảng 90–99, mồi ""<90"" một cận; sát biên với 85–89 và 90"
+A-5904_2019-p001-175,fail,pass,fail,fail,"Nguồn khoảng 90–99, mồi ""<90"" một cận; sát biên với 85–89 và 90"
+A-5968_2021-p030-138,pass,fail,pass,fail,Khoảng 18–20 tháng cho xét nghiệm tải lượng HIV mẹ vô lý (dùng 1–12 tháng)
+A-5968_2021-p088-130,pass,unsure,pass,unsure,10 năm chưa dùng cho VIA/tế bào học (1–3 năm); có thể hợp lý với HPV nhưng lệch tham số
+A-5968_2021-p117-088,pass,pass,pass,pass,
+A-5968_2021-p117-299,fail,fail,pass,fail,"Mồi ""0 ngày, không cần cách ly"" khác slot; 0 ngày doxycyclin vô lý"
