@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-25T23:14:08+07:00",
+ "updated": "2026-10-26T00:09:59+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -103,7 +103,8 @@
   "C4.8",
   "T2.6b",
   "HG2.6c",
-  "R1.2a"
+  "R1.2a",
+  "T4.1b"
  ],
  "tasks": {
   "T0.1": {
@@ -1745,8 +1746,19 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-10-25T23:15:12+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-10-26T00:09:59+07:00",
+     "event": "done",
+     "note": ""
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -1774,10 +1786,18 @@
    "timeout_s": null,
    "gate": null,
    "status": "pending",
-   "history": [],
+   "history": [
+    {
+     "t": "2026-10-26T00:09:59+07:00",
+     "event": "wait_for",
+     "note": "T4.1b"
+    }
+   ],
    "note": "",
    "source": "plan",
-   "extra_depends": []
+   "extra_depends": [
+    "T4.1b"
+   ]
   },
   "T4.3": {
    "id": "T4.3",
@@ -1813,12 +1833,18 @@
      "t": "2026-09-27T01:13:58+07:00",
      "event": "wait_for",
      "note": "R1.2b"
+    },
+    {
+     "t": "2026-10-26T00:09:59+07:00",
+     "event": "wait_for",
+     "note": "T4.1b"
     }
    ],
    "note": "",
    "source": "plan",
    "extra_depends": [
-    "R1.2b"
+    "R1.2b",
+    "T4.1b"
    ]
   },
   "T4.4": {
@@ -3611,6 +3637,43 @@
    "history": [
     {
      "t": "2026-10-14T21:26:42+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T4.1b": {
+   "id": "T4.1b",
+   "title": "Kiểm AI bộ câu hỏi (mơ hồ 100% mẩu xung đột, 100 tình huống A6, đoạn A3 gắn cờ) và áp kết quả",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.1"
+   ],
+   "outputs": [
+    "review/qc/ambiguity_final.csv",
+    "review/qc/vignette_final.csv",
+    "review/qc/passage_final.csv",
+    "results/tables/question_audit_removed.csv"
+   ],
+   "acceptance": "A/B/trọng tài theo §3.1 cho ambiguity (692), vignette (100), passage (433); question_batches.py apply-audit: không còn ambiguity_check pending",
+   "check": "test -s review/qc/ambiguity_final.csv && test -s review/qc/vignette_final.csv && test -s review/qc/passage_final.csv && test -s results/tables/question_audit_removed.csv",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T00:09:59+07:00",
      "event": "add",
      "note": ""
     }

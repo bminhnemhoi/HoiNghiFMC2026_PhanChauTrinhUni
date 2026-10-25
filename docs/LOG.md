@@ -120,3 +120,6 @@
 - 2026-10-25T23:05:57+07:00 · ĐÓNG BĂNG atoms: atoms_v1.jsonl
 - 2026-10-25T23:10:12+07:00 · ĐÓNG BĂNG atoms: atoms_v1.jsonl
 - 2026-10-25T23:14:08+07:00 · T3.12 XONG · Đóng băng mẩu v1
+- 2026-10-25T23:15:12+07:00 · T4.1 bắt đầu · Sinh bộ câu hỏi chính (VI/EN; ngắn, trắc nghiệm, A6) + đoạn oracle + chunk RAG + split theo mẩu
+- 2026-10-26T00:09:59+07:00 · T4.1 XONG · Sinh bộ câu hỏi chính (VI/EN; ngắn, trắc nghiệm, A6) + đoạn oracle + chunk RAG + split theo mẩu
+- 2026-10-26T00:09:59+07:00 · thêm task T4.1b · Kiểm AI bộ câu hỏi (mơ hồ 100% mẩu xung đột, 100 tình huống A6, đoạn A3 gắn cờ) và áp kết quả
