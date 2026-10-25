@@ -330,3 +330,14 @@ def test_required_term_that_states_the_answer_is_not_demanded():
     assert required_terms_issues("Trẻ em dùng oseltamivir từ mấy tuổi?", atom, "vi") == []
     assert required_terms_issues("Children: oseltamivir from what age?", atom, "en") == []
     assert required_terms_issues("Trẻ em từ mấy tuổi?", atom, "vi") == ["thiếu thuộc tính quần thể bắt buộc: drug"]
+
+
+def test_required_term_without_usable_synonym_is_not_demanded_in_that_language():
+    """T4.1 (q__06): an empty EN list, or an EN synonym written with Vietnamese, cannot be demanded in English."""
+    from vnsoc.qgen.qc import required_terms_issues
+
+    atom = {"required_terms": {"site": {"vi": ["lao màng phổi"], "en": []},
+                               "cân nặng": {"vi": ["từ 10 đến < 16 kg"], "en": ["từ 10 to < 16 kg"]}}}
+    assert required_terms_issues("Pleural TB, 10 to < 16 kg: dose?", atom, "en") == []
+    assert required_terms_issues("Lao phổi: liều?", atom, "vi") == \
+        ["thiếu thuộc tính quần thể bắt buộc: site, cân nặng"]

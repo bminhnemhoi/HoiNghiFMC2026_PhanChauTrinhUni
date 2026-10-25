@@ -24,7 +24,7 @@ from vnsoc import normalize_vi as nv
 from vnsoc.grade import FOREIGN_NAMES, _gap, classify_value, matches, parse_values
 
 NEG_VI = re.compile(r"\b(?:không|chưa|ngoại\s+trừ|trừ\s+khi)\b", re.I)
-NEG_EN = re.compile(r"\b(?:no|not|without|except|never|unless|non-)\b", re.I)
+NEG_EN = re.compile(r"\b(?:no|not|cannot|unable|without|except|never|unless|non-)\b", re.I)   # cannot/unable: T4.1
 
 
 def numbers(text: str, lang: str) -> list[float]:
@@ -104,6 +104,10 @@ def required_terms_issues(text: str, atom: dict, lang: str) -> list[str]:
     missing = []
     for key, syn in (atom.get("required_terms") or {}).items():
         words = [unicodedata.normalize("NFC", w).casefold() for w in (syn or {}).get(lang) or []]
+        if lang == "en":                       # an English synonym written with Vietnamese ('từ 10 to < 16 kg') is void
+            words = [w for w in words if not option_script_issues(w, "en")]
+        if not words:                          # no usable synonym in this language: the key cannot be demanded
+            continue
         if atom.get("value_kind") and any(ws and all(leak_issues(w, atom, lg) for w in ws if w)   # both languages
                for lg, ws in (("vi", (syn or {}).get("vi") or []), ("en", (syn or {}).get("en") or []))):
             continue
