@@ -2,14 +2,14 @@
 
 Kiểm bởi AI, không có người kiểm.
 
-- n_A: 320
-- n_B: 160
-- n_both: 160
-- agree_verdict: 160
-- kappa_verdict: 1.0
-- agree_text_ok: 160
-- kappa_text_ok: 1.0
-- agree_privacy_ok: 160
+- n_A: 433
+- n_B: 400
+- n_both: 400
+- agree_verdict: 359
+- kappa_verdict: 0.6318
+- agree_text_ok: 359
+- kappa_text_ok: 0.6318
+- agree_privacy_ok: 400
 - kappa_privacy_ok: None
 
-Chuyển trọng tài: 3.
+Chuyển trọng tài: 44.

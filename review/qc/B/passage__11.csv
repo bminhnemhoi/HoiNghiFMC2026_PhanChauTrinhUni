@@ -1,0 +1,34 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-5968_2021-p117-367#A3,pass,pass,pass,
+A-5968_2021-p117-368#A3,pass,pass,pass,
+A-5968_2021-p117-369#A3,pass,pass,pass,
+A-5968_2021-p117-376#A3,pass,pass,pass,
+A-5968_2021-p117-378#A3,pass,pass,pass,
+A-5968_2021-p117-381#A3,pass,pass,pass,
+A-5968_2021-p117-386#A3,pass,pass,pass,
+A-5968_2021-p117-389#A3,pass,pass,pass,
+A-5968_2021-p117-411#A3,pass,pass,pass,
+A-5968_2021-p117-413#A3,pass,pass,pass,
+A-6101_2019-006#A3,pass,pass,pass,
+A-6101_2019-016#A3,pass,pass,pass,
+A-6101_2019-039#A3,unsure,pass,unsure,"text_ok: so trong bang khop anh p5, nhung OCR chen so la: 'o' thanh '6' (vi tri 6 nhiem trung) va rac '3 i paid 5' truoc tieu de bang"
+A-6101_2019-041#A3,unsure,pass,unsure,"text_ok: so trong bang khop anh p5, nhung OCR chen so la: 'o' thanh '6' (vi tri 6 nhiem trung) va rac '3 i paid 5' truoc tieu de bang"
+A-6101_2019-065#A3,unsure,pass,unsure,"text_ok: OCR 'co o ap xe' thanh 'co 0 ap xe' (muc 2.2, anh p6) doi nghia; phan V. Phong benh dung; ten nguoi ky tren anh p6 khong nam trong doan"
+A-678_2025-044#A3,pass,pass,pass,
+A-678_2025-047#A3,pass,pass,pass,
+A-678_2025-112#A3,pass,pass,pass,
+A-678_2025-114#A3,pass,pass,pass,
+A-678_2025-116#A3,pass,pass,pass,
+A-678_2025-122#A3,pass,pass,pass,
+A-TT51_2017-015#A3,pass,pass,pass,
+A-TT51_2017-018#A3,pass,pass,pass,
+A-TT51_2017-029#A3,fail,pass,fail,text_ok: anh p9 '≥90/≥70mmHg' OCR thanh '>'; nguoi lon '1/2 - 1 ong' thanh '1/2 - ]'; '1mg' thanh 'Img'
+A-TT51_2017-040#A3,fail,pass,fail,text_ok: anh p9 '50-100µg' OCR thanh '50-100pg' (doi don vi); '1mg' thanh 'Img'
+A-TT51_2017-044#A3,pass,pass,pass,
+A-TT51_2017-049#A3,pass,pass,pass,
+A-TT51_2017-062#A3,fail,pass,fail,"text_ok: anh p10 muc e) 'salbutamol 5mg' OCR thanh 'Smg', '100µg' thanh '100ng' (doi so/don vi, dung muc cua mau)"
+A-TT51_2017-066#A3,fail,pass,fail,text_ok: doan chua muc e) p10 voi 'Smg' (5mg) va '100ng' (100µg) sai; phan Thuoc khac khop anh
+A-TT51_2017-068#A3,fail,pass,fail,text_ok: doan chua muc e) p10 voi 'Smg' (5mg) va '100ng' (100µg) sai; phan Thuoc khac khop anh; gia tri alt co tren trang
+A-TT51_2017-069#A3,fail,pass,fail,text_ok: doan chua muc e) p10 voi 'Smg' (5mg) va '100ng' (100µg) sai; phan Thuoc khac khop anh
+A-TT51_2017-091#A3,pass,pass,pass,
+A-TT51_2017-146#A3,fail,pass,fail,"text_ok: anh p18 muc e) 'nguyen ≥ 3mm' OCR thanh '> 3mm' (doi dau so sanh); muc d) 0,02-0,05ml dung"

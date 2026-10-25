@@ -1,0 +1,34 @@
+passage_id,text_ok,privacy_ok,verdict,reason
+A-5968_2021-p117-367#A3,pass,pass,pass,
+A-5968_2021-p117-368#A3,pass,pass,pass,
+A-5968_2021-p117-369#A3,pass,pass,pass,
+A-5968_2021-p117-376#A3,pass,pass,pass,
+A-5968_2021-p117-378#A3,pass,pass,pass,
+A-5968_2021-p117-381#A3,pass,pass,pass,
+A-5968_2021-p117-386#A3,pass,pass,pass,
+A-5968_2021-p117-389#A3,pass,pass,pass,
+A-5968_2021-p117-411#A3,pass,pass,pass,
+A-5968_2021-p117-413#A3,pass,pass,pass,
+A-6101_2019-006#A3,pass,pass,pass,
+A-6101_2019-016#A3,pass,pass,pass,
+A-6101_2019-039#A3,unsure,pass,unsure,text_ok unsure: OCR p5 chen chu so la (o->6 trong vi tri o nhiem trung; rac 3 i paid 5); so trong bang dung voi anh 6101/2019 p5
+A-6101_2019-041#A3,unsure,pass,unsure,text_ok unsure: OCR p5 chen chu so la (o->6 trong vi tri o nhiem trung; rac 3 i paid 5); so trong bang dung voi anh 6101/2019 p5
+A-6101_2019-065#A3,unsure,pass,unsure,"text_ok unsure: OCR p6 o ap xe thanh 0 ap xe (chen so 0, co the doc sai nghia); con lai khop anh 6101/2019 p6; khong lay khoi chu ky"
+A-678_2025-044#A3,pass,pass,pass,
+A-678_2025-047#A3,pass,pass,pass,
+A-678_2025-112#A3,pass,pass,pass,
+A-678_2025-114#A3,pass,pass,pass,
+A-678_2025-116#A3,pass,pass,pass,
+A-678_2025-122#A3,pass,pass,pass,
+A-TT51_2017-015#A3,pass,pass,pass,
+A-TT51_2017-018#A3,pass,pass,pass,
+A-TT51_2017-029#A3,fail,pass,fail,"text_ok fail: OCR p9 doi nguong >=90/>=70 mmHg thanh >, 1mg thanh Img, 50-100 microgam thanh pg, 1 ong thanh ] (anh trang TT51 p9)"
+A-TT51_2017-040#A3,fail,pass,fail,text_ok fail: OCR p9 lieu IV nguoi lon 50-100 microgam thanh pg (doi don vi); anh trang TT51 p9
+A-TT51_2017-044#A3,pass,pass,pass,
+A-TT51_2017-049#A3,pass,pass,pass,
+A-TT51_2017-062#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10"
+A-TT51_2017-066#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10"
+A-TT51_2017-068#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10"
+A-TT51_2017-069#A3,fail,pass,fail,"text_ok fail: OCR p10 salbutamol 5mg thanh Smg (mat so), 100 microgam thanh 100ng (doi don vi); anh trang TT51 p10"
+A-TT51_2017-091#A3,pass,pass,pass,
+A-TT51_2017-146#A3,fail,pass,fail,"text_ok fail: OCR p18 nguong duong tinh >=3mm thanh >3mm; 0,9% thanh 0 9% o muc b (anh trang TT51 p18)"
