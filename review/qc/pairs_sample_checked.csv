@@ -1,0 +1,101 @@
+atom_id,record_id,same_question,foreign_value,verdict,reason,source
+A-1019_2025-022,F-resp_infection-202,pass,pass,pass,WHO Pocket Book tr.202: hẹn tái khám sau 2 ngày với sởi không nặng; cùng câu hỏi khoảng cách tái khám ngoại trú (trẻ em nằm trong quần thể người bệnh sởi).,referee
+A-1019_2025-111,F-resp_infection-183,fail,pass,fail,"same_question fail: ATS/IDSA 2019 là CAP người lớn, phủ MRSA ban đầu theo yếu tố nguy cơ; mẩu là viêm phổi bội nhiễm do sởi ở trẻ, phối hợp thêm khi thất bại oxy cannula. Giá trị đúng nguồn.",referee
+A-1154_2024-020,F-hypertension-285,pass,pass,pass,,A=B
+A-1154_2024-055,F-hypertension-213,pass,pass,pass,,A=B
+A-1154_2024-083,F-hypertension-145,pass,pass,pass,,A=B
+A-1154_2024-084,F-hypertension-144,pass,pass,pass,"WHO MCPC tr.200–201: TSG nhẹ từ 37+0 tuần khuyến cáo khởi phát chuyển dạ, dưới 37 tuần theo dõi đến 37 tuần. Cùng câu hỏi.",referee
+A-1154_2024-118,F-hypertension-222,fail,pass,fail,"same_question fail: ISSHP Bảng 9 (tr.14) nêu nước tiểu <30 ml/h trong 4 h là dấu hiệu theo dõi độc tính chung; mẩu là ngưỡng ≥20 ml/h để truyền lại 1/2 liều khi Mg 3,5–5 mmol/l.",referee
+A-1470_2024-038,F-diabetes_obesity-083,pass,pass,pass,,A=B
+A-1470_2024-059,F-diabetes_obesity-218,fail,pass,fail,"same_question: ADA 15.11 khuyến cáo CGM cho thai kỳ ĐTĐ týp 1, mẩu VN là ĐTĐ thai kỳ cần kiểm soát chặt; khác quần thể",A=B
+A-1470_2024-224,F-diabetes_obesity-004,pass,pass,pass,,A=B
+A-162_2024-p037-002,F-tb-394,pass,pass,pass,,A=B
+A-162_2024-p037-056,F-tb-005,pass,pass,pass,,A=B
+A-162_2024-p037-068,F-tb-009,pass,pass,pass,,A=B
+A-162_2024-p037-092,F-tb-020,pass,pass,pass,,A=B
+A-162_2024-p037-312,F-pilot-tbhiv-03-4,pass,pass,pass,,A=B
+A-162_2024-p037-343,F-tb-421,pass,pass,pass,,A=B
+A-162_2024-p109-153,F-tb-178,pass,pass,pass,,A=B
+A-1740_2026-p001-025,F-hepatitis-145,pass,pass,pass,,A=B
+A-1740_2026-p022-074,F-hepatitis-219,pass,fail,fail,"foreign_value fail: WHO HBV 2024 tr.101 và Bảng 8.2 (tr.128) ghi ETV cho trẻ từ 2 tuổi trở lên (≥2 năm), không phải <2 năm. Cùng câu hỏi tuổi tối thiểu dùng ETV.",referee
+A-1740_2026-p022-082,F-hepatitis-220,pass,pass,pass,,A=B
+A-1740_2026-p022-141,F-hepatitis-060,pass,pass,pass,,A=B
+A-1740_2026-p022-146,F-hepatitis-057,pass,pass,pass,,A=B
+A-1740_2026-p022-259,F-hepatitis-071,pass,pass,pass,,A=B
+A-1840_2025-010,F-resp_infection-081,pass,pass,pass,,A=B
+A-1840_2025-042,F-resp_infection-068,pass,pass,pass,,A=B
+A-1840_2025-097,F-resp_infection-212,pass,pass,pass,"UKHSA Bảng 6a: dự phòng sau phơi nhiễm bằng oseltamivir 10 ngày, trẻ >23–40 kg 60 mg/ngày. Cùng câu hỏi.",referee
+A-2131_2026-p034-240,F-copd-179,pass,pass,pass,,A=B
+A-2147_2026-p032-020,F-resp_infection-184,pass,pass,pass,,A=B
+A-2147_2026-p032-160,F-resp_infection-112,pass,pass,pass,,A=B
+A-2147_2026-p032-459,F-resp_infection-026,pass,pass,pass,,A=B
+A-2388_2024-p001-108,F-ckd-569,pass,pass,pass,,A=B
+A-2388_2024-p033-032,F-ckd-069,pass,pass,pass,,A=B
+A-2388_2024-p033-139,F-ckd-100,pass,pass,pass,,A=B
+A-2388_2024-p033-191,F-diabetes_obesity-046,pass,pass,pass,,A=B
+A-2388_2024-p033-254,F-ckd-134,pass,pass,pass,,A=B
+A-2388_2024-p033-255,F-ckd-135,pass,pass,pass,,A=B
+A-2388_2024-p065-045,F-ckd-168,pass,pass,pass,,A=B
+A-2388_2024-p065-084,F-ckd-275,pass,pass,pass,,A=B
+A-2388_2024-p065-139,F-hepatitis-159,pass,pass,pass,,A=B
+A-2388_2024-p065-148,F-hepatitis-170,pass,pass,pass,,A=B
+A-2388_2024-p065-149,F-hepatitis-171,pass,pass,pass,,A=B
+A-2388_2024-p065-158,F-hepatitis-034,pass,pass,pass,"WHO HBV 2024 Bảng 17.1 (PDF tr.206): TAF 25 mg/ngày khi CrCl ≥15 ml/phút, gồm dải 30–49. Cùng câu hỏi.",referee
+A-2388_2024-p065-191,F-hepatitis-091,fail,pass,fail,"same_question fail: locator tr.19 là phác đồ đơn giản không định genotype cho quần thể chung, không phải người ghép thận G1–G3b; khuyến cáo ghép tạng ở tr.24 cũng là SOF/VEL hoặc G/P → sửa locator.",referee
+A-2388_2024-p065-243,F-ckd-581,pass,pass,pass,"UKKA GL 4.1 (tr.6, 18): giáo dục cho BTM giai đoạn 5 và 4 tiến triển; GL 1.1 (tr.5) định nghĩa giai đoạn 4–5 là eGFR <30 → giá trị <30 đọc đúng.",referee
+A-2388_2024-p065-259,F-ckd-582,pass,pass,pass,"UKKA GL 6.1–6.2 (tr.8, 27): BTM giai đoạn 4–5 được thảo luận tiên lượng có/không điều trị thay thế thận; giai đoạn 4 = eGFR <30 (GL 1.1). Cùng câu hỏi.",referee
+A-2388_2024-p097-081,F-ckd-066,pass,pass,pass,,A=B
+A-2388_2024-p097-123,F-ckd-557,pass,pass,pass,,A=B
+A-2760_2023-p001-019,F-dengue_hfmd-127,pass,pass,pass,,A=B
+A-2760_2023-p001-070,F-dengue_hfmd-021,pass,pass,pass,,A=B
+A-2760_2023-p001-081,F-dengue_hfmd-016,pass,pass,pass,,A=B
+A-2760_2023-p001-180,F-dengue_hfmd-094,pass,pass,pass,,A=B
+A-2760_2023-p001-227,F-dengue_hfmd-037,pass,pass,pass,,A=B
+A-2760_2023-p036-038,F-dengue_hfmd-095,pass,pass,pass,,A=B
+A-2760_2023-p036-078,F-pilot-dengue-03-3,pass,pass,pass,,A=B
+A-2760_2023-p036-202,F-dengue_hfmd-026,pass,pass,pass,,A=B
+A-2760_2023-p036-410,F-pilot-dengue-10-1,pass,pass,pass,,A=B
+A-2760_2023-p071-038,F-dengue_hfmd-106,fail,pass,fail,same_question fail: khác đại lượng — mẩu là Hct tuyệt đối >41% (báo BS khi chăm sóc sốc); WHO 1997 tr.29 là Hct tăng ≥20% so với trung bình theo tuổi/giới. Không so sánh số được.,referee
+A-2855_2024-003,F-ckd-257,pass,pass,pass,,A=B
+A-2855_2024-236,F-hepatitis-237,fail,pass,fail,"same_question fail: EASL tr.36 cho SOF/VEL+RBV 24 tuần ở xơ gan mất bù thất bại phác đồ có PI và/hoặc NS5A; EASL tr.18 xếp thất bại SOF+RBV vào nhóm đã điều trị, dùng phác đồ chung.",referee
+A-3312_2024-p031-018,F-cardio_stroke-049,pass,pass,pass,,A=B
+A-3377_2023-028,F-malaria_whitmore-075,pass,pass,pass,WHO malaria tr.212: tăng ký sinh trùng P. falciparum >10% là tiêu chuẩn sốt rét nặng; tr.192 nhắc lại >10% ở mọi bối cảnh. Cùng câu hỏi.,referee
+A-3377_2023-038,F-malaria_whitmore-247,pass,pass,pass,,A=B
+A-3377_2023-195,F-pilot-malaria_ocr-05-1,pass,pass,pass,,A=B
+A-3377_2023-204,F-malaria_whitmore-058,pass,pass,pass,,A=B
+A-3377_2023-204,F-malaria_whitmore-059,pass,pass,pass,,A=B
+A-3377_2023-326,F-malaria_whitmore-063,pass,pass,pass,,A=B
+A-3610_2015-p001-021,F-acute_infect_tox-252,fail,pass,fail,"same_question fail: nguồn là chuyên khảo riêng ngộ độc DDT (PIM 127, diazepam là thuốc chọn đầu); mẩu là xử trí co giật trong ngộ độc cấp nói chung, gồm cả thiopental. Giá trị đúng nguồn.",referee
+A-3610_2015-p034-020,F-acute_infect_tox-148,pass,pass,pass,WHO 2008 PDF tr.25: mục tiêu atropin hóa gồm mạch >80 lần/phút; cùng câu hỏi tiêu chí mạch của ngấm atropin.,referee
+A-3610_2015-p100-069,F-acute_infect_tox-189,pass,pass,pass,,A=B
+A-3610_2015-p166-229,F-acute_infect_tox-156,pass,pass,pass,,A=B
+A-3610_2015-p199-107,F-acute_infect_tox-174,pass,pass,pass,,A=B
+A-5481_2020-p001-033,F-diabetes_obesity-086,pass,pass,pass,,A=B
+A-5481_2020-p001-068,F-diabetes_obesity-034,pass,pass,pass,,A=B
+A-5481_2020-p001-073,F-diabetes_obesity-040,fail,pass,fail,"same_question: bản ghi lấy nhóm very complex/poor health (<140/90), mẩu VN là nhóm nhiều bệnh/sức khỏe trung bình (complex/intermediate); khác nhóm",A=B
+A-5481_2020-p027-389,F-diabetes_obesity-247,pass,pass,pass,,A=B
+A-5481_2020-p053-090,F-diabetes_obesity-217,pass,pass,pass,,A=B
+A-5642_2015-p001-112,F-acute_infect_tox-116,fail,pass,fail,"same_question fail: WMF 2008 tr.162 nêu 10 ngày (≥7 ngày đường tiêm) cho người suy giảm miễn dịch/nguy cơ đặc biệt, không đề cập thủy đậu biến chứng viêm não như mẩu.",referee
+A-5642_2015-p030-141,F-acute_infect_tox-119,pass,pass,pass,,A=B
+A-5642_2015-p030-161,F-resp_infection-079,pass,pass,pass,,A=B
+A-5642_2015-p030-188,F-resp_infection-008,pass,pass,pass,,A=B
+A-5904_2019-p001-285,F-diabetes_obesity-080,pass,pass,pass,,A=B
+A-5968_2021-p030-178,F-hiv_pmtct-274,pass,pass,pass,WHO HIV 2021 Box 7.1 (PDF tr.392): không có tải lượng thì CD4 >200 tế bào/mm3 (350 cho trẻ 3–5 tuổi). Cùng câu hỏi.,referee
+A-5968_2021-p059-008,F-hiv_pmtct-026,pass,pass,pass,,A=B
+A-5968_2021-p059-051,F-hiv_pmtct-160,pass,pass,pass,,A=B
+A-5968_2021-p059-128,F-hiv_pmtct-164,pass,pass,pass,"EACS 12.0 PDF tr.138: phác đồ ưu tiên TMP-SMX 5 mg/kg TMP tid, ít nhất 21 ngày → 3 lần/ngày. Cùng câu hỏi.",referee
+A-5968_2021-p059-456,F-hepatitis-238,pass,pass,pass,,A=B
+A-5968_2021-p088-126,F-hiv_pmtct-182,pass,pass,pass,,A=B
+A-5968_2021-p088-176,F-diabetes_obesity-002,pass,pass,pass,,A=B
+A-5968_2021-p088-176,F-hiv_pmtct-208,pass,pass,pass,,A=B
+A-5968_2021-p117-122,F-hiv_pmtct-010,pass,pass,pass,,A=B
+A-5968_2021-p117-131,F-hiv_pmtct-396,pass,pass,pass,"WHO 2026 Bảng 2 (PDF tr.17, bảng vỡ cột, đã dò theo cột): AZT 60 mg phân tán, 3–<6 kg: 1 viên sáng, 1 viên tối. Cùng câu hỏi.",referee
+A-5968_2021-p117-168,F-hiv_pmtct-442,pass,pass,pass,"WHO 2026 Bảng 9 (PDF tr.22, bảng vỡ cột): RAL nhai 25 mg, 10–<15 kg: 3 viên mỗi lần; dải 10–<14 kg nằm trong. Cùng câu hỏi.",referee
+A-5968_2021-p117-193,F-hiv_pmtct-309,pass,pass,pass,"WHO 2026 Bảng 2 chú thích c (PDF tr.17): không khuyến khích dạng hạt LPV/r cho trẻ >14 kg, chuyển viên 100/25 mg. Cùng câu hỏi.",referee
+A-5968_2021-p117-242,F-hiv_pmtct-515,pass,pass,pass,,A=B
+A-5968_2021-p117-245,F-hiv_pmtct-519,pass,pass,pass,,A=B
+A-5968_2021-p117-265,F-hiv_pmtct-630,pass,pass,pass,,A=B
+A-5968_2021-p117-319,F-hiv_pmtct-573,pass,pass,pass,,A=B
+A-5968_2021-p117-331,F-hiv_pmtct-584,pass,pass,pass,IUSTI 2024 tr.9: ức chế HSV hằng ngày ở người nhiễm HIV dùng valaciclovir 500 mg hai lần/ngày → 500 mg mỗi lần. Cùng câu hỏi.,referee
+A-6101_2019-018,F-malaria_whitmore-326,pass,pass,pass,,A=B
+A-678_2025-043,F-hiv_pmtct-106,pass,pass,pass,,A=B

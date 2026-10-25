@@ -107,3 +107,7 @@
 - 2026-10-15T00:18:16+07:00 · T2.7 XONG · Đóng băng kho hướng dẫn (15/10/2026) · data/frozen/manifest_v1.jsonl + SHA256SUMS (25 văn bản trong kho, mọi PDF đã băm; không văn bản ban hành sau 15/10, DR7)
 - 2026-10-15T00:32:39+07:00 · TẠM DỪNG (state/PAUSE)
 - 2026-10-25T22:31:25+07:00 · CHẠY TIẾP (bỏ state/PAUSE)
+- 2026-10-25T22:53:29+07:00 · HG3.5 (người dùng) XONG · Người dùng chấp nhận kiểm kép AI thay người: 1.042 mẩu, 752 còn lại (D49, D51); bằng chứng = bản chép conflicts_final.csv
+- 2026-10-25T22:53:30+07:00 · HG3.6 (người dùng) XONG · Người dùng chấp nhận QC trích xuất AI: 188/200 và 183/200; DR1 đã quyết (D52, D54)
+- 2026-10-25T22:53:30+07:00 · HG3.7 (người dùng) XONG · Người dùng chấp nhận QC ghép AI: 90/100 (D51)
+- 2026-10-25T22:53:30+07:00 · HG3.9 (người dùng) XONG · Không có bác sĩ (DR12)
