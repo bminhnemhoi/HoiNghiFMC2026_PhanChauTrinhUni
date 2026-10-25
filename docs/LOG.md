@@ -111,3 +111,5 @@
 - 2026-10-25T22:53:30+07:00 · HG3.6 (người dùng) XONG · Người dùng chấp nhận QC trích xuất AI: 188/200 và 183/200; DR1 đã quyết (D52, D54)
 - 2026-10-25T22:53:30+07:00 · HG3.7 (người dùng) XONG · Người dùng chấp nhận QC ghép AI: 90/100 (D51)
 - 2026-10-25T22:53:30+07:00 · HG3.9 (người dùng) XONG · Không có bác sĩ (DR12)
+- 2026-10-25T22:54:51+07:00 · T3.10 bắt đầu · Nhập kết quả kiểm; độ chính xác trích xuất và ghép (Clopper–Pearson); áp DR1/DR2
+- 2026-10-25T22:54:57+07:00 · T3.10 XONG · Nhập kết quả kiểm; độ chính xác trích xuất và ghép (Clopper–Pearson); áp DR1/DR2 · qc.* trong registry (vnsoc.analysis.qc_summary): trích xuất mẫu 1 188/200 (CP 0,898–0,969), mẫu 2 183/200 (0,867–0,950) → DR1 lần 2 tác giả quyết (D54); ghép 90/100 (0,824–0,951); kiểm ngữ cảnh 683/1.042 pass, 448 cặp phủ quyết, 48 mẩu gỡ; 752 xung đột (699 đủ điều kiện), 524 nhóm — DR2 ĐẠT; results/tables/extraction_qc.csv

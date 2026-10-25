@@ -1,0 +1,9 @@
+measure,k,n,precision,cp_lower,cp_upper
+extraction1,188,200,0.94,0.8975,0.9686
+extraction1_random,93,100,0.93,0.8611,0.9714
+extraction1_conflict,95,100,0.95,0.8872,0.9836
+extraction2,183,200,0.915,0.8674,0.9497
+extraction2_random,88,100,0.88,0.7998,0.9364
+extraction2_conflict,95,100,0.95,0.8872,0.9836
+pairs,90,100,0.9,0.8238,0.951
+context,683,1042,0.6555,0.6257,0.6843
