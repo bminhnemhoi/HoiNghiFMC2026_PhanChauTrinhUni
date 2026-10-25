@@ -59,7 +59,7 @@ def vignette_issues(vi: str, en: str, atom: dict, syn=None, combos=None) -> dict
     out = {}
     for lang, t in (("vi", vi), ("en", en)):
         issues = (leak_issues(t, atom, lang, syn, combos) + population_issues(t, atom, lang)
-                  + required_terms_issues(t, atom, lang))
+                  + required_terms_issues(t, atom, lang, syn, combos))
         if MOH_CUE.search(t):
             issues.append("tình huống A6 nêu Bộ Y tế/hướng dẫn quốc gia")
         # the country is allowed only as a required population attribute (Vietnamese adults for Asian BMI cut-offs)
@@ -132,7 +132,7 @@ def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tupl
         for lang in ("vi", "en"):
             t = d[f"short_{lang}"]
             issues = (leak_issues(t, a, lang, syn, combos) + population_issues(t, a, lang)
-                      + required_terms_issues(t, a, lang))
+                      + required_terms_issues(t, a, lang, syn, combos))
             if lang == "en":
                 issues += tr
             add({"question_id": f"{a['atom_id']}|short|{lang}", "atom_id": a["atom_id"], "format": "short",
@@ -171,7 +171,7 @@ def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tupl
         note = "; ".join(meta["notes"] + ([f"filler thử phía {meta['side']} trước"] if meta["rank"] else []))
         for q in qs:
             issues = (leak_issues(q["text"], a, q["language"], syn, combos)
-                      + required_terms_issues(q["text"], a, q["language"]) + opt_issues[q["language"]])
+                      + required_terms_issues(q["text"], a, q["language"], syn, combos) + opt_issues[q["language"]])
             if q["language"] == "en":
                 issues += mtr
                 q["translation_qc"] = "pass" if not mtr else "fail"

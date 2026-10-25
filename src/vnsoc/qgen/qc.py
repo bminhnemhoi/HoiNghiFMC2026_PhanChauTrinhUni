@@ -95,7 +95,19 @@ def translation_issues(vi: str, en: str) -> list[str]:
         out.append("phủ định không khớp giữa VI và EN")
     return out
 
-def required_terms_issues(text: str, atom: dict, lang: str) -> list[str]:
+CMP_NUM = re.compile(r"(?:[<>≤≥]=?|\btừ|\bfrom|\bat least|\bover|\bunder|\btrên|\bdưới)\s*(\d+(?:[.,]\d+)?)", re.I)
+
+
+def _states_value(term: str, atom: dict, lang: str, synonyms=None, combos=None) -> bool:
+    """A required-term synonym that states a recorded value: an explicit-unit leak, or a compared number equal to a
+    recorded value without its unit ('eGFR <60' for a 60 mL/min threshold; T4.1, q__16)."""
+    if leak_issues(term, atom, lang, synonyms, combos):
+        return True
+    vals = _value_numbers(atom)
+    return any(round(nv.parse_number(m.group(1), lang), 6) in vals for m in CMP_NUM.finditer(term))
+
+
+def required_terms_issues(text: str, atom: dict, lang: str, synonyms=None, combos=None) -> list[str]:
     """Every key of atom['required_terms'] ({key: {'vi': [...], 'en': [...]}}) must be stated in the question by at
     least one of its synonyms for `lang` (NFC, case-insensitive, whole words). A key whose every synonym states a
     recorded value is not demanded (it would leak; T4.1: 'trẻ em từ 7 tuổi' for a 7-year age threshold), as numbers
@@ -108,7 +120,7 @@ def required_terms_issues(text: str, atom: dict, lang: str) -> list[str]:
             words = [w for w in words if not option_script_issues(w, "en")]
         if not words:                          # no usable synonym in this language: the key cannot be demanded
             continue
-        if atom.get("value_kind") and any(ws and all(leak_issues(w, atom, lg) for w in ws if w)   # both languages
+        if atom.get("value_kind") and any(ws and all(_states_value(w, atom, lg, synonyms, combos) for w in ws if w)   # both languages
                for lg, ws in (("vi", (syn or {}).get("vi") or []), ("en", (syn or {}).get("en") or []))):
             continue
         if not any(re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", t) for w in words if w):

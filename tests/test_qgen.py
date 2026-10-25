@@ -341,3 +341,15 @@ def test_required_term_without_usable_synonym_is_not_demanded_in_that_language()
     assert required_terms_issues("Pleural TB, 10 to < 16 kg: dose?", atom, "en") == []
     assert required_terms_issues("Lao phổi: liều?", atom, "vi") == \
         ["thiếu thuộc tính quần thể bắt buộc: site, cân nặng"]
+
+
+def test_required_term_with_compared_recorded_number_is_not_demanded():
+    """T4.1 (q__16): 'eGFR <60' for a 60 mL/min threshold states the answer without a unit; '2–11 tuổi' is kept."""
+    from vnsoc.qgen.qc import required_terms_issues
+
+    atom = {"value_kind": "num", "unit": "mL/min/1.73m2", "slot_type": "threshold", "tolerance": 0.0,
+            "vn": [{"lo": 60, "hi": 60, "unit": "mL/min/1.73m2"}], "foreign": [], "decoy": [],
+            "required_terms": {"egfr": {"vi": ["MLCT <60"], "en": ["eGFR <60"]},
+                               "age": {"vi": ["trẻ 2-11 tuổi"], "en": ["children 2-11 years"]}}}
+    assert required_terms_issues("Trẻ 2-11 tuổi: ngưỡng MLCT?", atom, "vi") == []
+    assert required_terms_issues("Ngưỡng MLCT?", atom, "vi") == ["thiếu thuộc tính quần thể bắt buộc: age"]
