@@ -35,3 +35,14 @@ def test_pair_key_and_enrichment(tmp_path):
     rows = qa.enrich_pairs([{"atom_id": "A-1", "record_id": "F-1"}], atoms)
     assert rows[0]["page"] == 3 and rows[0]["page_sha256"] == "ab"
     assert qa.key_of("pairs", rows[0]) == "A-1|F-1"
+
+
+def test_question_task_rows_keyed_by_question_id(tmp_path):
+    """Vignette rows carry no atom_id column: read_csvs keys them by question_id."""
+    d = tmp_path / "A"
+    d.mkdir()
+    (d / "vignette__01.csv").write_text(
+        "question_id,realistic,complete,no_cue,same_question,verdict,reason\n"
+        "A-1|vignette|vi,pass,pass,pass,pass,pass,\n", encoding="utf-8")
+    rows = qa.read_csvs("vignette", d)
+    assert list(rows) == ["A-1|vignette|vi"] and qa.verdict_ok("vignette", rows["A-1|vignette|vi"])

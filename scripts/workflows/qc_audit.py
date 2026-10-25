@@ -42,6 +42,18 @@ TASKS = {
     "decoy2": {"sample": "decoy_rerate_sample_2.csv", "key": ("atom_id",),        # second round (D53)
                "checks": ("tc1", "tc2", "tc3"),
                "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind", "unit", "intervention")},
+    # T4.1 question checks (prereg 'Questions'): 100% of conflict atoms for ambiguity, >= 100 A6 vignettes (HG4.2),
+    # A3 passages flagged by code (alternative value, OCR page, furniture)
+    "ambiguity": {"sample": "ambiguity_sample.csv", "key": ("atom_id",),
+                  "checks": ("short_unambiguous", "vignette_unambiguous", "population"),
+                  "blind": ("atom_id", "guideline", "page", "section", "slot_type", "value_kind", "unit", "intervention",
+                            "foreign_population")},
+    "vignette": {"sample": "vignettes_sample.csv", "key": ("question_id",),
+                 "checks": ("realistic", "complete", "no_cue", "same_question"),
+                 "blind": ("question_id", "atom_id", "guideline", "page")},
+    "passage": {"sample": "passages_sample.csv", "key": ("passage_id",),
+                "checks": ("text_ok", "privacy_ok"),
+                "blind": ("passage_id", "atom_id", "guideline", "page", "section", "ocr", "flags")},
     "pairs": {"sample": "pairs_sample.csv", "key": ("atom_id", "record_id"),
               "checks": ("same_question", "foreign_value"),
               "blind": ("atom_id", "record_id", "guideline", "page", "section", "slot_type", "system", "source",
@@ -114,12 +126,51 @@ def decoy_sample(atoms_file: Path) -> list[dict]:
     return sorted(out, key=lambda r: r["atom_id"])
 
 
+def question_samples(root: Path) -> dict[str, list[dict]]:
+    """ambiguity: every conflict atom with a question (its short and vignette texts, VI/EN; the foreign values and
+    their source populations); passage: A3 passages the code flagged (QC column passage_has_alt_value, passage_ocr, or
+    a furniture issue). vignettes_sample.csv is written by question_batches.py finalize."""
+    qs = _jsonl(root / "data" / "interim" / "questions.jsonl")
+    atoms = {a["atom_id"]: a for a in _jsonl(root / "data" / "frozen" / "atoms_v1.jsonl")}
+    by: dict[str, dict] = {}
+    for q in qs:
+        if q["format"] in ("short", "vignette"):
+            by.setdefault(q["atom_id"], {})[f"{q['format']}_{q['language']}"] = q["text"]
+    amb = []
+    for aid in sorted(by):
+        a = atoms[aid]
+        if a.get("conflict_status") != "conflict":
+            continue
+        fpop = [{"system": f.get("system"), "population": f.get("population")} for f in a.get("foreign") or []]
+        amb.append({"atom_id": aid, "guideline": a["guideline"], "page": a["page"], "section": a.get("section"),
+                    "slot_type": a.get("slot_type"), "value_kind": a.get("value_kind"), "unit": a.get("unit"),
+                    "intervention": a.get("intervention"), "foreign_population": json.dumps(fpop, ensure_ascii=False),
+                    "population": json.dumps(a.get("population") or {}, ensure_ascii=False),
+                    "vn": json.dumps(a.get("vn"), ensure_ascii=False),
+                    "foreign": json.dumps([{"system": f.get("system"), "values": f.get("values")}
+                                           for f in a.get("foreign") or []], ensure_ascii=False),
+                    "moh_neighbour": json.dumps(a.get("moh_neighbour") or [], ensure_ascii=False),
+                    **{k: by[aid].get(k, "") for k in ("short_vi", "short_en", "vignette_vi", "vignette_en")}})
+    with (root / "results" / "tables" / "question_qc.csv").open(encoding="utf-8", newline="") as h:
+        qc = {r["question_id"]: r for r in csv.DictReader(h)}
+    pas = []
+    for p in _jsonl(root / "data" / "interim" / "passages.jsonl"):
+        r = qc.get(p["passage_id"]) or {}
+        flags = [x for x in (r.get("passage_has_alt_value") and f"alt:{r['passage_has_alt_value']}",
+                             p.get("ocr") and "ocr", "furniture" if "chữ ký" in (r.get("issues") or "") else "") if x]
+        if flags:
+            pas.append({"passage_id": p["passage_id"], "atom_id": p["atom_id"], "guideline": p["guideline"],
+                        "page": p["page"], "section": p.get("section"), "ocr": p.get("ocr"), "flags": ";".join(flags),
+                        "text": p["text"]})
+    return {"ambiguity": amb, "passage": pas}
+
+
 def read_csvs(task: str, d: Path) -> dict[str, dict]:
     out: dict[str, dict] = {}
     for f in sorted(d.glob(f"{task}__*.csv")) + sorted(d.glob(f"referee_{task}__*.csv")) if d.exists() else []:
         with f.open(encoding="utf-8", newline="") as h:
             for r in csv.DictReader(h):
-                if r.get("atom_id"):
+                if r.get(TASKS[task]["key"][0]):
                     out[key_of(task, r)] = {k: (r.get(k) or "").strip() for k in cols(task)}
     return out
 
@@ -174,7 +225,8 @@ def precision(rows: list[dict], level: float = 0.95) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["batches", "blind", "full", "agreement", "final", "decoy-sample", "decoy-ratings"])
+    ap.add_argument("cmd", choices=["batches", "blind", "full", "agreement", "final", "decoy-sample", "decoy-ratings",
+                                    "question-samples"])
     ap.add_argument("arg", help="task (extraction|pairs) or, for blind/full, a batch label")
     ap.add_argument("key", nargs="?", help="full: atom_id (extraction) or atom_id|record_id (pairs)")
     a = ap.parse_args(argv)
@@ -194,6 +246,17 @@ def main(argv=None) -> int:
             print(json.dumps(r, ensure_ascii=False, indent=1))
         return 0
     task = a.arg
+    if a.cmd == "question-samples":                   # arg: 'questions' (writes ambiguity_sample.csv, passages_sample.csv)
+        for t, rows in question_samples(ROOT).items():
+            f = qc / TASKS[t]["sample"]
+            if f.exists():
+                raise SystemExit(f"đã có {f.name}")
+            with f.open("w", encoding="utf-8", newline="") as h:
+                w = csv.DictWriter(h, fieldnames=list(rows[0]))
+                w.writeheader()
+                w.writerows(rows)
+            print(f"{len(rows)} dòng -> {f.relative_to(ROOT)}")
+        return 0
     if a.cmd == "decoy-sample":
         rows = decoy_sample(ROOT / "data" / "interim" / "atoms_matched.jsonl")
         f = qc / TASKS[task]["sample"]
