@@ -36,11 +36,13 @@ def stratum(atom: dict) -> str | None:
 
 
 def validation_sample(atoms: list[dict], with_short: set[str], seed: int = VALIDATION_SEED,
-                      n: int = PER_STRATUM) -> dict[str, list[str]]:
+                      n: int = PER_STRATUM, exclude: set[str] = frozenset()) -> dict[str, list[str]]:
+    """`exclude`: atoms of an earlier sample (the repeat after a grader fix, seed + 1, never re-uses atoms seen while
+    the grader was corrected)."""
     out = {}
     for s in ("conflict", "drift", "other"):
-        ids = sorted(a["atom_id"] for a in atoms
-                     if a["atom_id"] in with_short and not a.get("pilot") and stratum(a) == s)
+        ids = sorted(a["atom_id"] for a in atoms if a["atom_id"] in with_short and not a.get("pilot")
+                     and a["atom_id"] not in exclude and stratum(a) == s)
         random.Random(seed).shuffle(ids)
         out[s] = sorted(ids[:n])
     return out
@@ -58,14 +60,28 @@ def assign(questions: list[dict], atoms: list[dict], validation: set[str]) -> li
 def main(argv=None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     P = paths()
-    qf = Path(argv[0]) if argv else P.root / "data" / "interim" / "questions.jsonl"
+    pos = [x for x in argv if not x.startswith("--")]
+    qf = Path(pos[0]) if pos else P.root / "data" / "interim" / "questions.jsonl"
     qs = [json.loads(x) for x in qf.read_text(encoding="utf-8").splitlines() if x.strip()]
     atoms = [json.loads(x) for x in (P.root / "data" / "frozen" / "atoms_v1.jsonl").read_text(encoding="utf-8")
              .splitlines() if x.strip()]
-    val = validation_sample(atoms, {q["atom_id"] for q in qs if q["format"] == "short"})
-    (P.root / "data" / "interim" / "grader_validation_atoms.json").write_text(
-        json.dumps({"seed": VALIDATION_SEED, "per_stratum": PER_STRATUM, "strata": val}, ensure_ascii=False, indent=1),
-        encoding="utf-8")
+    with_short = {q["atom_id"] for q in qs if q["format"] == "short"}
+    f1 = P.root / "data" / "interim" / "grader_validation_atoms.json"
+    f2 = P.root / "data" / "interim" / "grader_validation_atoms_2.json"
+    if "--repeat" in argv:            # §3.1 item 7: the grader failed sample 1 -> sample 2, seed + 1, sample 1 kept
+        s1 = json.loads(f1.read_text(encoding="utf-8"))["strata"]
+        seen = {i for v in s1.values() for i in v}
+        val2 = validation_sample(atoms, with_short, VALIDATION_SEED + 1, exclude=seen)
+        f2.write_text(json.dumps({"seed": VALIDATION_SEED + 1, "per_stratum": PER_STRATUM, "excludes": "sample 1",
+                                  "strata": val2}, ensure_ascii=False, indent=1), encoding="utf-8")
+        val = {k: s1[k] + val2[k] for k in s1}
+    elif f2.exists():
+        s1, s2 = (json.loads(f.read_text(encoding="utf-8"))["strata"] for f in (f1, f2))
+        val = {k: s1[k] + s2[k] for k in s1}
+    else:
+        val = validation_sample(atoms, with_short)
+        f1.write_text(json.dumps({"seed": VALIDATION_SEED, "per_stratum": PER_STRATUM, "strata": val},
+                                 ensure_ascii=False, indent=1), encoding="utf-8")
     out = assign(qs, atoms, {i for v in val.values() for i in v})
     qf.write_text("".join(json.dumps(q, ensure_ascii=False) + "\n" for q in out), encoding="utf-8")
     c = Counter((q["split"]) for q in out if q["format"] == "short" and q["language"] == "vi")

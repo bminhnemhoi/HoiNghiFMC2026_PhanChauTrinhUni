@@ -31,3 +31,11 @@ def test_assign_splits_by_atom_without_pilot_or_validation():
     assert all(len(s) == 1 for s in side.values())
     assert side["A-c00"] == {"unassigned"} and side["A-c01"] == {"unassigned"}
     assert {"ref", "cal", "test"} <= set().union(*side.values())
+
+
+def test_repeat_sample_excludes_first_sample_atoms():
+    atoms = _atoms()
+    short = {a["atom_id"] for a in atoms}
+    v1 = validation_sample(atoms, short)
+    v2 = validation_sample(atoms, short, 20261004, exclude={i for v in v1.values() for i in v})
+    assert not (set(v1["conflict"]) & set(v2["conflict"])) and len(v2["conflict"]) == 9   # 29 non-pilot - 20

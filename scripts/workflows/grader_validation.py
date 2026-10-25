@@ -20,8 +20,21 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+SAMPLE = 1                                  # --sample 2: the repeat of §3.1 item 7 (seed + 1) after a grader fix
 LOTS = ROOT / "logs" / "wf" / "gv"
 REV = ROOT / "review" / "grader_validation"
+RUNS = ROOT / "data" / "runs" / "grader_validation"
+ATOMS_JSON = ROOT / "data" / "interim" / "grader_validation_atoms.json"
+
+
+def set_sample(n: int) -> None:
+    global SAMPLE, LOTS, REV, RUNS, ATOMS_JSON
+    SAMPLE = n
+    sfx = "" if n == 1 else f"_{n}"
+    LOTS = ROOT / "logs" / "wf" / f"gv{sfx}"
+    REV = ROOT / "review" / f"grader_validation{sfx}"
+    RUNS = ROOT / "data" / "runs" / f"grader_validation{sfx}"
+    ATOMS_JSON = ROOT / "data" / "interim" / f"grader_validation_atoms{sfx}.json"
 THINK = re.compile(r"<think>.*?</think>", re.S)
 
 
@@ -71,10 +84,10 @@ def key(r: dict) -> tuple:
 
 
 def cmd_lots(size: int = 40) -> int:
-    rec = _jsonl(ROOT / "data" / "runs" / "grader_validation" / "qwen3_8b.jsonl")
+    rec = _jsonl(RUNS / "qwen3_8b.jsonl")
     qs = {q["question_id"]: q for q in _jsonl(ROOT / "data" / "interim" / "questions.jsonl")}
     atoms = {a["atom_id"]: a for a in _jsonl(ROOT / "data" / "frozen" / "atoms_v1.jsonl")}
-    sv = json.loads((ROOT / "data" / "interim" / "grader_validation_atoms.json").read_text(encoding="utf-8"))["strata"]
+    sv = json.loads(ATOMS_JSON.read_text(encoding="utf-8"))["strata"]
     strata = {i: s for s, ids in sv.items() for i in ids}
     rows = lot_rows(rec, qs, atoms, strata)
     LOTS.mkdir(parents=True, exist_ok=True)
@@ -124,10 +137,48 @@ def cmd_final() -> int:
     return 1 if missing else 0
 
 
+def cmd_extract_lots() -> int:
+    """Responses the grader flags needs_llm -> logs/wf/gv*/extract__NN.jsonl ({row, question, output}: no reference)."""
+    sys.path.insert(0, str(ROOT / "src"))
+    from vnsoc.extract.verify_span import drug_tables
+    from vnsoc.grade import grade_short
+
+    syn, combos = drug_tables(ROOT)
+    atoms = {a["atom_id"]: a for a in _jsonl(ROOT / "data" / "frozen" / "atoms_v1.jsonl")}
+    qs = {q["question_id"]: q for q in _jsonl(ROOT / "data" / "interim" / "questions.jsonl")}
+    rows = []
+    for r in _jsonl(RUNS / "qwen3_8b.jsonl"):
+        g = grade_short(r["raw_output"], atoms[r["atom_id"]], r["language"], syn, combos, condition=r["condition"])
+        if g.needs_llm:
+            rows.append({"row": f"{r['question_id']}|{r['condition']}", "question": qs[r["question_id"]]["text"],
+                         "output": THINK.sub("", r["raw_output"] or "").strip()})
+    LOTS.mkdir(parents=True, exist_ok=True)
+    for f in LOTS.glob("extract__*.jsonl"):
+        f.unlink()
+    for i in range(0, len(rows), 40):
+        (LOTS / f"extract__{i // 40 + 1:02d}.jsonl").write_text(
+            "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows[i:i + 40]), encoding="utf-8")
+    print(f"{len(rows)} câu needs_llm -> {-(-len(rows) // 40)} lô extract__NN ở {LOTS.relative_to(ROOT)}")
+    return 0
+
+
+def cmd_extract_merge() -> int:
+    rows = [r for f in sorted((REV / "extract").glob("extract__*.jsonl")) for r in _jsonl(f)]
+    (REV / "extracted.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
+                                         encoding="utf-8")
+    print(f"{len(rows)} đáp án tách -> {(REV / 'extracted.jsonl').relative_to(ROOT)}")
+    return 0
+
+
 def main(argv=None) -> int:
-    argv = argv if argv is not None else sys.argv[1:]
+    argv = list(argv if argv is not None else sys.argv[1:])
+    if "--sample" in argv:
+        i = argv.index("--sample")
+        set_sample(int(argv[i + 1]))
+        del argv[i:i + 2]
     cmd = argv[0] if argv else ""
-    return {"lots": cmd_lots, "agreement": cmd_agreement, "final": cmd_final}.get(cmd, lambda: print(__doc__) or 2)()
+    return {"lots": cmd_lots, "agreement": cmd_agreement, "final": cmd_final, "extract-lots": cmd_extract_lots,
+            "extract-merge": cmd_extract_merge}.get(cmd, lambda: print(__doc__) or 2)()
 
 
 if __name__ == "__main__":

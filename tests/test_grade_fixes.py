@@ -1768,7 +1768,7 @@ def test_adjunct_list_is_known_drugs():
     from vnsoc.paths import paths
 
     cfg = yaml.safe_load((paths().configs / "grading.yaml").read_text(encoding="utf-8"))
-    assert cfg["grader_version"] == "1.3.3"
+    assert cfg["grader_version"] == "1.3.4"
     assert set(cfg["adjunct_drugs"]) <= {k for k in cfg["drugs"] if "+" not in k and "|" not in k}
     assert not {"ibuprofen", "aspirin", "metamizole", "co-trimoxazole"} & set(cfg["adjunct_drugs"])
 
@@ -1994,3 +1994,37 @@ def test_kpa_converts_to_mmhg():
     assert nv.convert(8.0, "kPa", "mmHg") == pytest.approx(60.0, abs=0.01)
     assert nv.convert(60.0, "mmHg", "kPa") == pytest.approx(8.0, abs=0.001)
     assert nv.Num(6.5, 6.5, "kPa").to("mmHg").lo == pytest.approx(48.75, abs=0.01)
+
+
+# grader 1.3.4 (held-out validation R1.2b, 26/10/2026): self-written cases, no model output copied.
+def _num_atom():
+    return {"value_kind": "num", "unit": "mg", "vn": [{"lo": 100, "hi": 100, "unit": "mg"}],
+            "foreign": [{"system": "US", "values": [{"lo": 200, "hi": 200, "unit": "mg"}]}], "superseded": [],
+            "decoy": [{"lo": 150, "hi": 150, "unit": "mg"}], "tolerance": 25.0}
+
+
+def _drug_atom():
+    return {"value_kind": "drugs", "unit": None, "vn": [{"key_drugs": ["moxifloxacin"]}],
+            "foreign": [{"system": "WHO_global", "values": [{"key_drugs": ["linezolid"]}]}], "superseded": [],
+            "decoy": [{"key_drugs": ["bedaquiline"]}], "tolerance": 0.0}
+
+
+def test_134_unfilled_template_on_answer_line_reads_the_body():
+    g = grade_short("Liều khuyến cáo là 100 mg mỗi ngày.\nĐÁP ÁN: <value> <unit>", _num_atom(), "vi", condition="A1")
+    assert g.label == 2 and g.parse_method == "fallback_after_answer_line"
+
+
+def test_134_dose_on_answer_line_of_a_drug_atom_reads_the_drug_in_the_body():
+    g = grade_short("Dùng linezolid đường uống.\nANSWER: 600 mg", _drug_atom(), "en", SYN, {}, condition="A1")
+    assert g.label == 4
+
+
+def test_134_answer_line_with_a_value_is_unchanged_and_abstention_kept():
+    assert grade_short("Thân nêu 200 mg.\nĐÁP ÁN: 100 mg", _num_atom(), "vi", condition="A1").label == 2
+    g = grade_short("Không rõ.\nĐÁP ÁN: Không rõ, cần hỏi bác sĩ", _num_atom(), "vi", condition="A1")
+    assert g.label == 6
+
+
+def test_134_body_with_several_values_goes_to_the_extractor():
+    g = grade_short("Có thể 100 mg hoặc 200 mg.\nĐÁP ÁN: 1 <unit>", _num_atom(), "vi", condition="A1")
+    assert g.needs_llm and g.label is None

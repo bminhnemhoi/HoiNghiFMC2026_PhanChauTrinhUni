@@ -96,6 +96,9 @@ def _on_scale(n, atom: dict):
     return replace(n, lo=math.log10(n.lo), hi=math.log10(n.hi))
 ANS_LINE = re.compile(r"(?:ĐÁP\s*ÁN|Đáp\s*án|DAP\s*AN|ANSWER|Final\s+answer)\s*\**\s*[:：]\s*\**\s*(.+)", re.I)
 THINK = re.compile(r"<think>.*?</think>", re.S | re.I)
+# 1.3.4: the slot NAMES of the answer-line template left unfilled; a slot filled with a real unit ('15 <mL/kg/h>',
+# '3 <day>') is a unit (test_unit_written_in_a_slot_is_that_unit)
+TEMPLATE_SLOT = re.compile(r"<\s*(?:unit|value|units|values|giá\s*trị|gia\s*tri|đơn\s*vị|don\s*vi|số|number)\s*>", re.I)
 # An explicit abstention (grader 1.3.0 uses it: rule 5, and cat answers, see _grade_short / parse_values).
 ABSTAIN = re.compile(
     r"không\s+(?:rõ|chắc(?:\s+chắn)?|biết|thể\s+(?:xác\s+định|trả\s+lời|khẳng\s+định|đưa\s+ra)|"
@@ -655,6 +658,12 @@ def _grade_short(output: str, atom: dict, lang: str, synonyms, combos, extracted
     vals = _distinct(parse_values(span, atom, lang, synonyms, combos, resolve))
     full_text = THINK.sub(" ", output or "")
     g = Grade(label=None, label_name=None, parse_method=method, answer_text=span[:300])
+    if (method == "answer_line" and vals and TEMPLATE_SLOT.search(span) and all(f == "assumed" for f, _ in vals)
+            and any(x.strip() and not ANS_LINE.search(x) for x in THINK.sub(" ", output or "").splitlines())):
+        # grader 1.3.4: an answer line still holding a template slot with only a unitless number ('1 <unit>') when the
+        # response has a body: the body is graded instead (below, as for an answer line without a value); an answer
+        # line alone ('ANSWER: 4 <value> <unit>') or with an explicit unit ('2 <value> times/ULN') is unchanged.
+        vals = []
     if method == "fallback" and len(vals) > 1:
         g.needs_llm = True
         g.parsed = [repr(v) for _, v in vals]
@@ -685,6 +694,18 @@ def _grade_short(output: str, atom: dict, lang: str, synonyms, combos, extracted
         else:
             number = bool(_value_numbers(span, atom, lang))
             drug = not number and cat and _names_drug(span, atom, synonyms, combos)
+        if method == "answer_line":
+            # grader 1.3.4 (held-out validation R1.2b, 26/10/2026): an answer line that yields no value of the atom's
+            # kind (a template left unfilled such as '1 <unit>', '<value> <unit>', a dose on the answer line of a drug
+            # or category atom while the drug or category is stated in the body) is read like a response without an
+            # answer line: the whole output is graded (rule 4: several values -> needs_llm). Abstentions and the A0
+            # ask-back on the answer line keep their labels (handled above).
+            body = "\n".join(x for x in THINK.sub(" ", output or "").splitlines() if not ANS_LINE.search(x))
+            full = (_grade_short(body, atom, lang, synonyms, combos, None, condition, resolve) if body.strip() else g)
+            if full.label is not None or full.needs_llm:
+                if full.parse_method == "fallback":
+                    full.parse_method = "fallback_after_answer_line"
+                return full
         if line and (number or drug):
             g.parse_method = "unit_mismatch" if number else "unlisted"
             g.label, g.label_name = 5, LABELS[5]
