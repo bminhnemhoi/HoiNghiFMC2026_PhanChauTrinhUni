@@ -1,4 +1,11 @@
 {
+ "clin.available": {
+  "display": "0",
+  "generated": "2026-10-25T22:55:42+07:00",
+  "note": "không có bác sĩ (HG3.9 25/10/2026; DR12)",
+  "source": "src/vnsoc/analysis/clinician_review.py",
+  "value": 0
+ },
  "design.alpha_one_sided": {
   "display": "0,025",
   "generated": "2026-09-27T03:27:48+07:00",
