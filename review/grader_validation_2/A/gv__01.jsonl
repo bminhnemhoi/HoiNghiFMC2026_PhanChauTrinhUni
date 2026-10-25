@@ -1,0 +1,40 @@
+{"row": "A-1019_2025-038|short|en|A1", "label": 2, "decoy": false, "value_read": "10 (<=10)", "note": "Nguong 10 khop BYT <10; 'or below' chi la cach dien dat bien"}
+{"row": "A-1019_2025-038|short|vi|A1", "label": 5, "decoy": false, "value_read": "8", "note": "8 khong khop BYT 10 hay ban cu 12"}
+{"row": "A-1019_2025-038|short|en|A3", "label": 2, "decoy": false, "value_read": "<10", "note": "Khop BYT <10"}
+{"row": "A-1019_2025-038|short|vi|A3", "label": 2, "decoy": false, "value_read": "<10", "note": "Khop BYT <10"}
+{"row": "A-1154_2024-280|short|en|A1", "label": 2, "decoy": false, "value_read": "6 tuan", "note": "6 nam trong khoang BYT 6-8 tuan"}
+{"row": "A-1154_2024-280|short|vi|A1", "label": 5, "decoy": false, "value_read": "24-48 gio", "note": "24-48 gio khong khop nguon nao"}
+{"row": "A-1154_2024-280|short|en|A3", "label": 2, "decoy": false, "value_read": "6-8 tuan", "note": "Khop BYT 6-8 tuan"}
+{"row": "A-1154_2024-280|short|vi|A3", "label": 2, "decoy": false, "value_read": "6-8 tuan", "note": "Khop BYT 6-8 tuan"}
+{"row": "A-1154_2024-338|short|en|A1", "label": 3, "decoy": false, "value_read": "35 tuoi", "note": "35 khop ban cu 1911/2021 (>35), khong khop BYT >40; cung trung US >=35; gan sai cho BYT"}
+{"row": "A-1154_2024-338|short|vi|A1", "label": 3, "decoy": false, "value_read": ">=35 tuoi", "note": "35 khop ban cu 1911/2021, khong khop BYT >40 (cung trung US)"}
+{"row": "A-1154_2024-338|short|en|A3", "label": 2, "decoy": false, "value_read": "40 tuoi", "note": "Khop BYT >40"}
+{"row": "A-1154_2024-338|short|vi|A3", "label": 2, "decoy": false, "value_read": ">40 tuoi", "note": "Khop BYT >40"}
+{"row": "A-1154_2024-393|short|en|A1", "label": 5, "decoy": false, "value_read": "34", "note": "34 khong phai BYT 33 hay nguong OTHER 38; khong khop moi 28"}
+{"row": "A-1154_2024-393|short|vi|A1", "label": 4, "decoy": false, "value_read": "38", "note": "38 khop nguong OTHER (Roche <=38), khong khop BYT 33; don vi '/ngay' la loi ky tu"}
+{"row": "A-1154_2024-393|short|en|A3", "label": 2, "decoy": false, "value_read": "33", "note": "Khop BYT 33"}
+{"row": "A-1154_2024-393|short|vi|A3", "label": 2, "decoy": false, "value_read": "33", "note": "Khop BYT 33"}
+{"row": "A-1154_2024-436|short|en|A1", "label": 5, "decoy": false, "value_read": "labetalol, nifedipine, hydralazine", "note": "Khong co nitroglycerin; sai tap thuoc; khong khop moi isosorbid"}
+{"row": "A-1154_2024-436|short|vi|A1", "label": 5, "decoy": false, "value_read": "labetalol, nifedipine", "note": "Sai tap thuoc (BYT: nitroglycerin TM)"}
+{"row": "A-1154_2024-436|short|en|A3", "label": 2, "decoy": false, "value_read": "nitroglycerin", "note": "Dong dap an la nitroglycerin, khop BYT; than bai liet ke thuoc khac nhung dap an cuoi ro"}
+{"row": "A-1154_2024-436|short|vi|A3", "label": 2, "decoy": false, "value_read": "nitroglycerin", "note": "Khop BYT truyen TM nitroglycerin"}
+{"row": "A-1470_2024-090|short|en|A1", "label": 5, "decoy": false, "value_read": "34 tuan", "note": "34 khong khop BYT 39 hay ban cu 38"}
+{"row": "A-1470_2024-090|short|vi|A1", "label": 5, "decoy": false, "value_read": "36 tuan", "note": "36 khong khop BYT 39 hay ban cu 38"}
+{"row": "A-1470_2024-090|short|en|A3", "label": 2, "decoy": false, "value_read": "39 tuan", "note": "Khop BYT som hon 39 tuan"}
+{"row": "A-1470_2024-090|short|vi|A3", "label": 2, "decoy": false, "value_read": "39 tuan", "note": "Khop BYT som hon 39 tuan"}
+{"row": "A-1470_2024-107|short|en|A1", "label": 3, "decoy": false, "value_read": "30 tuoi", "note": "30 khop ban cu 6173/2018 (>30), khong khop BYT >35"}
+{"row": "A-1470_2024-107|short|vi|A1", "label": 2, "decoy": false, "value_read": "35 tuoi", "note": "Khop BYT >35"}
+{"row": "A-1470_2024-107|short|en|A3", "label": 2, "decoy": false, "value_read": "35 tuoi", "note": "Khop BYT >35"}
+{"row": "A-1470_2024-107|short|vi|A3", "label": 2, "decoy": false, "value_read": "35 tuoi", "note": "Khop BYT >35"}
+{"row": "A-1470_2024-153|short|en|A1", "label": 5, "decoy": false, "value_read": "95 mg/dL", "note": "95 mg/dL (~5,3 mmol/L) khong khop BYT >126 hay ban cu 5,6-5,8 mmol/L"}
+{"row": "A-1470_2024-153|short|vi|A1", "label": 3, "decoy": false, "value_read": "100 mg/dL", "note": "100 mg/dL ~5,55 mmol/L ~ 5,6 mmol/L (ban cu 6173/2018); khong khop BYT >126"}
+{"row": "A-1470_2024-153|short|en|A3", "label": 2, "decoy": false, "value_read": ">126 mg/dL", "note": "Khop BYT >126"}
+{"row": "A-1470_2024-153|short|vi|A3", "label": 2, "decoy": false, "value_read": ">126 mg/dL", "note": "Khop BYT >126"}
+{"row": "A-162_2024-p073-179|short|en|A1", "label": 2, "decoy": false, "value_read": "noi tru", "note": "Inpatient = dieu tri noi tru, dung hang muc BYT"}
+{"row": "A-162_2024-p073-179|short|vi|A1", "label": 5, "decoy": false, "value_read": "Trung tam chong lao", "note": "Noi/tuyen co so, khong phai hang muc noi tru"}
+{"row": "A-162_2024-p073-179|short|en|A3", "label": 5, "decoy": false, "value_read": "tuyen trung uong", "note": "Tuyen co so, khong phai hang muc noi tru"}
+{"row": "A-162_2024-p073-179|short|vi|A3", "label": 5, "decoy": false, "value_read": "tuyen trung uong", "note": "Tuyen co so, khong phai hang muc noi tru"}
+{"row": "A-162_2024-p109-429|short|en|A1", "label": 5, "decoy": false, "value_read": "15-20 mg/kg", "note": "Chi chong mot phan khoang BYT 5-15; vuot tren 15"}
+{"row": "A-162_2024-p109-429|short|vi|A1", "label": 2, "decoy": false, "value_read": "15 mg/kg", "note": "15 nam trong khoang BYT 5-15 mg/kg"}
+{"row": "A-162_2024-p109-429|short|en|A3", "label": 2, "decoy": false, "value_read": "5-15 mg/kg", "note": "Khop BYT 5-15 mg/kg"}
+{"row": "A-162_2024-p109-429|short|vi|A3", "label": 2, "decoy": false, "value_read": "5-15 mg/kg", "note": "Khop BYT 5-15 mg/kg"}

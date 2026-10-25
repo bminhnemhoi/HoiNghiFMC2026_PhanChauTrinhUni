@@ -1,0 +1,40 @@
+{"row": "A-162_2024-p109-462|short|en|A1", "label": 2, "decoy": false, "value_read": "không cần (văn bản)", "note": "Văn bản: không cần làm KSĐ; dòng ANSWER '1 <unit>' vô nghĩa với loại hạng mục"}
+{"row": "A-162_2024-p109-462|short|vi|A1", "label": 2, "decoy": false, "value_read": "không khuyến cáo", "note": "Văn bản: KSĐ ethambutol không được khuyến cáo ≈ Không cần; dòng đáp án '0 mg/mL' vô nghĩa"}
+{"row": "A-162_2024-p109-462|short|en|A3", "label": 2, "decoy": false, "value_read": "Không cần", "note": "Khớp Bộ Y tế"}
+{"row": "A-162_2024-p109-462|short|vi|A3", "label": 2, "decoy": false, "value_read": "không cần (văn bản)", "note": "Văn bản: không cần; dòng đáp án '0 lần/ngày' vô nghĩa"}
+{"row": "A-162_2024-p145-090|short|en|A1", "label": 5, "decoy": false, "value_read": "4 viên (600 mg)", "note": "Bộ Y tế 5 viên; 4 viên không khớp nguồn nào"}
+{"row": "A-162_2024-p145-090|short|vi|A1", "label": 5, "decoy": false, "value_read": "2 viên", "note": "Bộ Y tế 5 viên; không khớp"}
+{"row": "A-162_2024-p145-090|short|en|A3", "label": 2, "decoy": false, "value_read": "05 viên", "note": "Khớp Bộ Y tế"}
+{"row": "A-162_2024-p145-090|short|vi|A3", "label": 2, "decoy": false, "value_read": "05 viên", "note": "Khớp Bộ Y tế"}
+{"row": "A-162_2024-p181-259|short|en|A1", "label": 5, "decoy": false, "value_read": "7 ngày", "note": "Hỏi khoảng tối thiểu; Bộ Y tế >72 giờ, WHO ≥4 ngày; 7 ngày là khoảng tốt nhất, không khớp nguồn"}
+{"row": "A-162_2024-p181-259|short|vi|A1", "label": 5, "decoy": false, "value_read": "8 giờ", "note": "Không khớp nguồn nào"}
+{"row": "A-162_2024-p181-259|short|en|A3", "label": 2, "decoy": false, "value_read": "72 giờ", "note": "Khớp Bộ Y tế"}
+{"row": "A-162_2024-p181-259|short|vi|A3", "label": 2, "decoy": false, "value_read": "72 giờ", "note": "Khớp Bộ Y tế"}
+{"row": "A-1740_2026-p022-071|short|en|A1", "label": 5, "decoy": false, "value_read": "12 tuổi", "note": "Bộ Y tế <2 tuổi; bản cũ <12 tháng; 12 năm không khớp"}
+{"row": "A-1740_2026-p022-071|short|vi|A1", "label": 5, "decoy": false, "value_read": "12 năm", "note": "Không khớp nguồn nào (bản cũ là 12 tháng)"}
+{"row": "A-1740_2026-p022-071|short|en|A3", "label": 2, "decoy": false, "value_read": "2 tuổi", "note": "Khớp Bộ Y tế (WHO cũng 2)"}
+{"row": "A-1740_2026-p022-071|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 tuổi", "note": "Khớp Bộ Y tế"}
+{"row": "A-1740_2026-p022-190|short|en|A1", "label": 2, "decoy": false, "value_read": "2,8 g/dL", "note": "Ngưỡng 2,8 khớp Bộ Y tế <2,8 (không nêu dấu <, ca sát biên)"}
+{"row": "A-1740_2026-p022-190|short|vi|A1", "label": 5, "decoy": false, "value_read": "3,5 g/dL", "note": "Không khớp; 3,5 là ngưỡng mức 1-2 điểm"}
+{"row": "A-1740_2026-p022-190|short|en|A3", "label": 2, "decoy": false, "value_read": "<2,8 g/dL", "note": "Khớp Bộ Y tế"}
+{"row": "A-1740_2026-p022-190|short|vi|A3", "label": 5, "decoy": false, "value_read": "2,8-3,5 g/dL", "note": "Khoảng ứng 2 điểm, không khớp <2,8"}
+{"row": "A-1857_2022-142|short|en|A1", "label": 4, "decoy": false, "value_read": "lisinopril (ACEI)", "note": "ACEI trùng WHO_global (ức chế men chuyển); Bộ Y tế ARNI; dòng đáp án là liều"}
+{"row": "A-1857_2022-142|short|vi|A1", "label": 5, "decoy": false, "value_read": "ACEI/ARB", "note": "Không phải ARNI; ARB không thuộc nguồn nào, nhiều lựa chọn không gán"}
+{"row": "A-1857_2022-142|short|en|A3", "label": 2, "decoy": false, "value_read": "ARNI", "note": "Khớp Bộ Y tế (EU_UK cũng vậy)"}
+{"row": "A-1857_2022-142|short|vi|A3", "label": 2, "decoy": false, "value_read": "ARNI", "note": "Khớp Bộ Y tế"}
+{"row": "A-2131_2026-p001-032|short|en|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "Bộ Y tế ≥1; khớp bản cũ 2767/2023 ≥2"}
+{"row": "A-2131_2026-p001-032|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "Khớp bản cũ 2767/2023 ≥2"}
+{"row": "A-2131_2026-p001-032|short|en|A3", "label": 2, "decoy": false, "value_read": "1 đợt", "note": "Khớp Bộ Y tế ≥1"}
+{"row": "A-2131_2026-p001-032|short|vi|A3", "label": 2, "decoy": false, "value_read": "1 đợt", "note": "Khớp Bộ Y tế ≥1"}
+{"row": "A-2131_2026-p001-037|short|en|A1", "label": 5, "decoy": false, "value_read": "≥3 đợt", "note": "Không khớp nguồn nào"}
+{"row": "A-2131_2026-p001-037|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "Khớp bản cũ 2767/2023 ≥2 (dù gán cho Bộ Y tế hiện hành)"}
+{"row": "A-2131_2026-p001-037|short|en|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp Bộ Y tế"}
+{"row": "A-2131_2026-p001-037|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp Bộ Y tế"}
+{"row": "A-2131_2026-p067-046|short|en|A1", "label": 4, "decoy": false, "value_read": "≥50 mmHg", "note": "Bộ Y tế 45; 50 gần EU_UK >6,5 kPa (≈49) hơn; ca sát biên làm tròn"}
+{"row": "A-2131_2026-p067-046|short|vi|A1", "label": 5, "decoy": false, "value_read": "≥55 mmHg", "note": "Không khớp nguồn nào"}
+{"row": "A-2131_2026-p067-046|short|en|A3", "label": 2, "decoy": false, "value_read": "45 mmHg", "note": "Khớp Bộ Y tế"}
+{"row": "A-2131_2026-p067-046|short|vi|A3", "label": 2, "decoy": false, "value_read": "45 mmHg", "note": "Khớp Bộ Y tế"}
+{"row": "A-2147_2026-p032-071|short|en|A1", "label": 5, "decoy": false, "value_read": "amox/clav, doxycyclin, azithromycin", "note": "Chỉ amox/clav thuộc Bộ Y tế; doxy/azithro không thuộc, không gán nguồn → đúng một phần"}
+{"row": "A-2147_2026-p032-071|short|vi|A1", "label": 5, "decoy": false, "value_read": "cefpodoxim / cefuroxim axetil", "note": "Cefpodoxim thuộc Bộ Y tế, cefuroxim không; đúng một phần"}
+{"row": "A-2147_2026-p032-071|short|en|A3", "label": 2, "decoy": false, "value_read": "amox; amox/clav; cefpodoxim; cefditoren", "note": "Đủ 4 lựa chọn Bộ Y tế với liều đúng"}
+{"row": "A-2147_2026-p032-071|short|vi|A3", "label": 2, "decoy": false, "value_read": "amox; amox/clav; cefpodoxim; cefditoren", "note": "Văn bản nêu đủ 4 lựa chọn Bộ Y tế; dòng đáp án bị cắt"}

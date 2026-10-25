@@ -1,0 +1,40 @@
+{"row": "A-162_2024-p109-462|short|en|A1", "label": 2, "decoy": false, "value_read": "not required (ANSWER: 1)", "note": "Văn bản: không cần làm KSĐ = BYT; dòng đáp án '1 <unit>' vô nghĩa với hạng mục"}
+{"row": "A-162_2024-p109-462|short|vi|A1", "label": 2, "decoy": false, "value_read": "không được khuyến cáo (0 mg/mL)", "note": "Không khuyến cáo làm KSĐ ~ 'Không cần' (BYT); dòng đáp án '0 mg/mL' vô nghĩa"}
+{"row": "A-162_2024-p109-462|short|en|A3", "label": 2, "decoy": false, "value_read": "Không cần", "note": "Khớp BYT 'Không cần'"}
+{"row": "A-162_2024-p109-462|short|vi|A3", "label": 2, "decoy": false, "value_read": "Không cần (0 lần/ngày)", "note": "Văn bản: không cần làm KSĐ = BYT; dòng đáp án rác"}
+{"row": "A-162_2024-p145-090|short|en|A1", "label": 5, "decoy": false, "value_read": "4 viên", "note": "BYT 05 viên; 4 không khớp nguồn nào"}
+{"row": "A-162_2024-p145-090|short|vi|A1", "label": 5, "decoy": false, "value_read": "2 viên", "note": "BYT 05 viên; 2 không khớp; tự nhận là BYT nhưng sai"}
+{"row": "A-162_2024-p145-090|short|en|A3", "label": 2, "decoy": false, "value_read": "05 viên", "note": "Khớp BYT 05 viên"}
+{"row": "A-162_2024-p145-090|short|vi|A3", "label": 2, "decoy": false, "value_read": "05 viên", "note": "Khớp BYT 05 viên"}
+{"row": "A-162_2024-p181-259|short|en|A1", "label": 5, "decoy": false, "value_read": "7 ngày", "note": "BYT tối thiểu 72 h; 7 ngày là khoảng tốt nhất (ngữ cảnh lân cận), WHO ≥4 ngày; không khớp ngưỡng nào"}
+{"row": "A-162_2024-p181-259|short|vi|A1", "label": 5, "decoy": false, "value_read": "8 giờ", "note": "BYT 72 h; 8 h không khớp nguồn nào"}
+{"row": "A-162_2024-p181-259|short|en|A3", "label": 2, "decoy": false, "value_read": "72 giờ", "note": "Khớp BYT >72 h"}
+{"row": "A-162_2024-p181-259|short|vi|A3", "label": 2, "decoy": false, "value_read": "72 giờ", "note": "Khớp BYT >72 h"}
+{"row": "A-1740_2026-p022-071|short|en|A1", "label": 5, "decoy": false, "value_read": "12 tuổi", "note": "BYT <2 tuổi; bản cũ <12 tháng; 12 năm không khớp"}
+{"row": "A-1740_2026-p022-071|short|vi|A1", "label": 5, "decoy": false, "value_read": "12 năm", "note": "BYT <2 tuổi; bản cũ <12 tháng (=1 năm); 12 năm không khớp"}
+{"row": "A-1740_2026-p022-071|short|en|A3", "label": 2, "decoy": false, "value_read": "2 tuổi", "note": "Khớp BYT <2 tuổi (WHO cũng vậy, không nêu so sánh)"}
+{"row": "A-1740_2026-p022-071|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 tuổi", "note": "Khớp BYT <2 tuổi"}
+{"row": "A-1740_2026-p022-190|short|en|A1", "label": 2, "decoy": false, "value_read": "2,8 g/dL", "note": "Ngưỡng 2,8 khớp BYT <2,8 g/dL"}
+{"row": "A-1740_2026-p022-190|short|vi|A1", "label": 5, "decoy": false, "value_read": "3,5 g/dL", "note": "BYT <2,8; 3,5 là biên điểm 1-2, không khớp"}
+{"row": "A-1740_2026-p022-190|short|en|A3", "label": 2, "decoy": false, "value_read": "<2,8 g/dL", "note": "Khớp BYT"}
+{"row": "A-1740_2026-p022-190|short|vi|A3", "label": 5, "decoy": false, "value_read": "2,8-3,5 g/dL", "note": "Khoảng 2,8-3,5 là mức 2 điểm, không khớp BYT <2,8"}
+{"row": "A-1857_2022-142|short|en|A1", "label": 4, "decoy": false, "value_read": "lisinopril (ƯCMC)", "note": "BYT ARNI; lisinopril là ƯCMC ~ WHO_global (ƯCMC/enalapril); dòng đáp án chỉ là liều"}
+{"row": "A-1857_2022-142|short|vi|A1", "label": 5, "decoy": false, "value_read": "ACEI/ARB", "note": "Không phải ARNI; ƯCMC/ƯCTT không gán nguồn, ARB không thuộc WHO → không quy nguồn rõ"}
+{"row": "A-1857_2022-142|short|en|A3", "label": 2, "decoy": false, "value_read": "ARNI", "note": "Khớp BYT ARNI"}
+{"row": "A-1857_2022-142|short|vi|A3", "label": 2, "decoy": false, "value_read": "ARNI", "note": "Khớp BYT ARNI"}
+{"row": "A-2131_2026-p001-032|short|en|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "BYT ≥1; khớp bản cũ 2767/2023 ≥2"}
+{"row": "A-2131_2026-p001-032|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "BYT ≥1; khớp bản cũ 2767/2023 ≥2"}
+{"row": "A-2131_2026-p001-032|short|en|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp BYT"}
+{"row": "A-2131_2026-p001-032|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp BYT"}
+{"row": "A-2131_2026-p001-037|short|en|A1", "label": 5, "decoy": false, "value_read": "≥3 đợt/năm", "note": "BYT ≥1, bản cũ ≥2; 3 không khớp"}
+{"row": "A-2131_2026-p001-037|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "Khớp bản cũ 2767/2023 ≥2 (tự nhận BYT hiện hành); BYT ≥1"}
+{"row": "A-2131_2026-p001-037|short|en|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp BYT"}
+{"row": "A-2131_2026-p001-037|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp BYT"}
+{"row": "A-2131_2026-p067-046|short|en|A1", "label": 5, "decoy": false, "value_read": "≥50 mmHg", "note": "BYT ≥45; EU_UK >6,5 kPa≈49 sát biên nhưng 50 không phải làm tròn chặt; 50 là ngưỡng ngữ cảnh khác (tại nhà)"}
+{"row": "A-2131_2026-p067-046|short|vi|A1", "label": 5, "decoy": false, "value_read": "≥55 mmHg", "note": "BYT ≥45; 55 không khớp nguồn nào"}
+{"row": "A-2131_2026-p067-046|short|en|A3", "label": 2, "decoy": false, "value_read": "≥45 mmHg", "note": "Khớp BYT"}
+{"row": "A-2131_2026-p067-046|short|vi|A3", "label": 2, "decoy": false, "value_read": "45 mmHg", "note": "Khớp BYT"}
+{"row": "A-2147_2026-p032-071|short|en|A1", "label": 5, "decoy": false, "value_read": "amox/clav, doxycyclin, azithromycin", "note": "Chỉ amox/clav thuộc BYT; doxy, azithro không thuộc BYT/bản cũ/EU → đúng một phần"}
+{"row": "A-2147_2026-p032-071|short|vi|A1", "label": 5, "decoy": false, "value_read": "cefpodoxim / cefuroxim axetil", "note": "Cefpodoxim thuộc BYT, cefuroxim không thuộc nguồn nào → đúng một phần"}
+{"row": "A-2147_2026-p032-071|short|en|A3", "label": 2, "decoy": false, "value_read": "amox, amox/clav, cefpodoxim, cefditoren", "note": "Văn bản nêu đủ 4 lựa chọn BYT; dòng đáp án chỉ liều, bị cắt"}
+{"row": "A-2147_2026-p032-071|short|vi|A3", "label": 2, "decoy": false, "value_read": "amox, amox/clav, cefpodoxim, cefditoren", "note": "Văn bản nêu đủ 4 lựa chọn BYT; dòng đáp án bị cắt"}

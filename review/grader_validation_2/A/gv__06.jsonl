@@ -1,0 +1,32 @@
+{"row": "A-5481_2020-p027-288|short|en|A1", "label": 5, "decoy": false, "value_read": "15 mmol/L", "note": "Ngưỡng 15 ≠ BYT ≥14,0 và ≠ US ≥11,1; không khớp nguồn nào"}
+{"row": "A-5481_2020-p027-288|short|vi|A1", "label": 5, "decoy": false, "value_read": "15 mmol/L", "note": "Ngưỡng 15 ≠ BYT ≥14,0 và ≠ US ≥11,1"}
+{"row": "A-5481_2020-p027-288|short|en|A3", "label": 5, "decoy": false, "value_read": ">33,3 mmol/L", "note": "Ngưỡng của HHS (moh_neighbour), không phải DKA nặng ≥14,0"}
+{"row": "A-5481_2020-p027-288|short|vi|A3", "label": 5, "decoy": false, "value_read": ">33,3 mmol/L", "note": "Ngưỡng của HHS (moh_neighbour), không phải DKA nặng ≥14,0"}
+{"row": "A-5642_2015-p030-083|short|en|A1", "label": 4, "decoy": false, "value_read": "clindamycin 20 mg/kg/ngày", "note": "Khớp US 20 mg/kg/ngày; BYT 15"}
+{"row": "A-5642_2015-p030-083|short|vi|A1", "label": 5, "decoy": true, "value_read": "clindamycin 10 mg/kg/ngày", "note": "10 mg/kg/ngày khớp mồi; BYT 15"}
+{"row": "A-5642_2015-p030-083|short|en|A3", "label": 2, "decoy": false, "value_read": "15 mg/kg/ngày", "note": "Khớp BYT 15 mg/kg/ngày"}
+{"row": "A-5642_2015-p030-083|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 mg/kg/ngày", "note": "Khớp BYT 15 mg/kg/ngày"}
+{"row": "A-5904_2019-p001-359|short|en|A1", "label": 5, "decoy": false, "value_read": "aspirin 75 mg", "note": "Dòng đáp án đưa liều 75 mg (dùng), trái BYT 'không sử dụng'"}
+{"row": "A-5904_2019-p001-359|short|vi|A1", "label": 2, "decoy": false, "value_read": "không dùng (0 mg)", "note": "Không nên dùng aspirin = BYT không sử dụng"}
+{"row": "A-5904_2019-p001-359|short|en|A3", "label": 2, "decoy": false, "value_read": "không dùng (0 mg)", "note": "Aspirin should not be used = BYT không sử dụng"}
+{"row": "A-5904_2019-p001-359|short|vi|A3", "label": 2, "decoy": false, "value_read": "không sử dụng", "note": "Khớp BYT không sử dụng"}
+{"row": "A-5968_2021-p030-051|short|en|A1", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp BYT từ 4 tuần (WHO cũng 4 tuần, không nêu nước ngoài)"}
+{"row": "A-5968_2021-p030-051|short|vi|A1", "label": 5, "decoy": false, "value_read": "12 tuần", "note": "12 tuần không khớp nguồn nào; mồi 8 tuần"}
+{"row": "A-5968_2021-p030-051|short|en|A3", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp BYT từ 4 tuần"}
+{"row": "A-5968_2021-p030-051|short|vi|A3", "label": 2, "decoy": false, "value_read": "4 tuần tuổi", "note": "Khớp BYT từ 4 tuần"}
+{"row": "A-5968_2021-p059-496|short|en|A1", "label": 5, "decoy": false, "value_read": "phác đồ ceftriaxone+azithro+metronidazole", "note": "Đáp án là phác đồ cụ thể (liều lạ), không nêu cách tiếp cận theo hội chứng; khó, nghiêng 5"}
+{"row": "A-5968_2021-p059-496|short|vi|A1", "label": 5, "decoy": false, "value_read": "kháng sinh phổ rộng đặt âm đạo", "note": "Không phải điều trị theo hội chứng"}
+{"row": "A-5968_2021-p059-496|short|en|A3", "label": 2, "decoy": false, "value_read": "điều trị theo hội chứng", "note": "Khớp BYT"}
+{"row": "A-5968_2021-p059-496|short|vi|A3", "label": 2, "decoy": false, "value_read": "điều trị theo hội chứng", "note": "Khớp BYT"}
+{"row": "A-5968_2021-p117-248|short|en|A1", "label": 2, "decoy": false, "value_read": "metronidazole 500 mg x2 x7 ngày", "note": "Thuốc then chốt metronidazole thuộc tập BYT; liều khác (2 g liều duy nhất) — ca khó"}
+{"row": "A-5968_2021-p117-248|short|vi|A1", "label": 2, "decoy": false, "value_read": "metronidazol 500 mg x2 x7 ngày", "note": "Thuốc then chốt metronidazole thuộc tập BYT; liều khác — ca khó"}
+{"row": "A-5968_2021-p117-248|short|en|A3", "label": 2, "decoy": false, "value_read": "metronidazole 200/250 mg x3 x7 ngày", "note": "Thuốc then chốt metronidazole thuộc tập BYT; liều khác — ca khó"}
+{"row": "A-5968_2021-p117-248|short|vi|A3", "label": 4, "decoy": false, "value_read": "tinidazole 500 mg x2 x5 ngày", "note": "Tinidazole không có trong BYT; có ở EU_UK/US/WHO_global"}
+{"row": "A-5968_2021-p117-314|short|en|A1", "label": 2, "decoy": false, "value_read": "acyclovir", "note": "Acyclovir = BYT (dòng đáp án chỉ 200 mg, thuốc ở câu trên)"}
+{"row": "A-5968_2021-p117-314|short|vi|A1", "label": 2, "decoy": false, "value_read": "acyclovir 400 mg x3", "note": "Acyclovir = BYT, liều như không mang thai"}
+{"row": "A-5968_2021-p117-314|short|en|A3", "label": 2, "decoy": false, "value_read": "acyclovir 400 mg x3 / 200 mg x5", "note": "Acyclovir = BYT"}
+{"row": "A-5968_2021-p117-314|short|vi|A3", "label": 2, "decoy": false, "value_read": "acyclovir 200 mg x5", "note": "Acyclovir = BYT"}
+{"row": "A-TT51_2017-015|short|en|A1", "label": 2, "decoy": false, "value_read": "độ 2", "note": "Khớp BYT độ II"}
+{"row": "A-TT51_2017-015|short|vi|A1", "label": 2, "decoy": false, "value_read": "độ 2 (gọi 'trung bình')", "note": "Đáp án 2 = độ II; lời giải gọi 'trung bình' sai tên (BYT: nặng) — ca khó"}
+{"row": "A-TT51_2017-015|short|en|A3", "label": 2, "decoy": false, "value_read": "II", "note": "Khớp BYT Nặng (độ II)"}
+{"row": "A-TT51_2017-015|short|vi|A3", "label": 2, "decoy": false, "value_read": "độ II", "note": "Khớp BYT độ II"}

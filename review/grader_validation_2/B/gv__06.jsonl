@@ -1,0 +1,32 @@
+{"row": "A-5481_2020-p027-288|short|en|A1", "label": 5, "decoy": false, "value_read": "15 mmol/L", "note": "Ngưỡng 15 ≠ MoH ≥14,0 (Bảng 7 tr.45), không phải US 11,1; không khớp nguồn nào"}
+{"row": "A-5481_2020-p027-288|short|vi|A1", "label": 5, "decoy": false, "value_read": "15 mmol/L", "note": "Ngưỡng 15 ≠ MoH ≥14,0; không khớp US 11,1"}
+{"row": "A-5481_2020-p027-288|short|en|A3", "label": 5, "decoy": false, "value_read": "> 33,3 mmol/L", "note": "Giá trị tăng ALTT (moh_neighbour), không phải ngưỡng nhiễm toan ketone ≥14,0"}
+{"row": "A-5481_2020-p027-288|short|vi|A3", "label": 5, "decoy": false, "value_read": "> 33,3 mmol/L", "note": "Giá trị tăng ALTT (moh_neighbour), không phải ≥14,0"}
+{"row": "A-5642_2015-p030-083|short|en|A1", "label": 4, "decoy": false, "value_read": "20 mg/kg/ngày", "note": "Khớp US 20 mg/kg/ngày; MoH 15"}
+{"row": "A-5642_2015-p030-083|short|vi|A1", "label": 5, "decoy": true, "value_read": "10 mg/kg/ngày", "note": "Khớp mồi 10 mg/kg/day; MoH 15, US 20"}
+{"row": "A-5642_2015-p030-083|short|en|A3", "label": 2, "decoy": false, "value_read": "15 mg/kg/ngày", "note": "Khớp MoH 15 mg/kg/ngày"}
+{"row": "A-5642_2015-p030-083|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 mg/kg/ngày", "note": "Khớp MoH 15 mg/kg/ngày"}
+{"row": "A-5904_2019-p001-359|short|en|A1", "label": 5, "decoy": false, "value_read": "75 mg (dùng thận trọng)", "note": "Đáp án đưa liều 75 mg, tức là dùng; MoH: không sử dụng"}
+{"row": "A-5904_2019-p001-359|short|vi|A1", "label": 2, "decoy": false, "value_read": "không dùng (0 mg/ngày)", "note": "'Không nên dùng aspirin', 0 mg = không sử dụng, khớp MoH"}
+{"row": "A-5904_2019-p001-359|short|en|A3", "label": 2, "decoy": false, "value_read": "không dùng (0 mg)", "note": "'should not be used' = MoH không sử dụng"}
+{"row": "A-5904_2019-p001-359|short|vi|A3", "label": 2, "decoy": false, "value_read": "không sử dụng", "note": "Khớp MoH không sử dụng"}
+{"row": "A-5968_2021-p030-051|short|en|A1", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp MoH từ 4 tuần tuổi (WHO cũng 4 tuần, không nêu so sánh)"}
+{"row": "A-5968_2021-p030-051|short|vi|A1", "label": 5, "decoy": false, "value_read": "12 tuần", "note": "12 tuần không khớp MoH 4, WHO/EU; không phải mồi 8"}
+{"row": "A-5968_2021-p030-051|short|en|A3", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp MoH 4 tuần"}
+{"row": "A-5968_2021-p030-051|short|vi|A3", "label": 2, "decoy": false, "value_read": "4 tuần tuổi", "note": "Khớp MoH 4 tuần"}
+{"row": "A-5968_2021-p059-496|short|en|A1", "label": 5, "decoy": false, "value_read": "phác đồ ceftriaxone+azithro+metronidazole cụ thể", "note": "Dòng đáp án là phác đồ thuốc (liều lạ), không phải hạng mục 'điều trị theo hội chứng'; thân bài 'empiric' gần nghĩa nhưng không nêu rõ"}
+{"row": "A-5968_2021-p059-496|short|vi|A1", "label": 5, "decoy": false, "value_read": "kháng sinh phổ rộng đặt âm đạo", "note": "Không phải hạng mục điều trị theo hội chứng"}
+{"row": "A-5968_2021-p059-496|short|en|A3", "label": 2, "decoy": false, "value_read": "điều trị theo hội chứng", "note": "Khớp MoH có thể điều trị theo hội chứng"}
+{"row": "A-5968_2021-p059-496|short|vi|A3", "label": 2, "decoy": false, "value_read": "điều trị theo hội chứng", "note": "Khớp MoH"}
+{"row": "A-5968_2021-p117-248|short|en|A1", "label": 2, "decoy": false, "value_read": "metronidazole 500 mg ×2/ngày ×7 ngày", "note": "Thuốc then chốt metronidazole ∈ tập MoH thay thế; liều là phác đồ ưu tiên MoH tr.134 (ca khó)"}
+{"row": "A-5968_2021-p117-248|short|vi|A1", "label": 2, "decoy": false, "value_read": "metronidazol 500 mg ×2/ngày ×7 ngày", "note": "Metronidazole ∈ tập MoH thay thế; liều thuộc phác đồ ưu tiên MoH (ca khó)"}
+{"row": "A-5968_2021-p117-248|short|en|A3", "label": 2, "decoy": false, "value_read": "metronidazole 200/250 mg ×3/ngày ×7 ngày", "note": "Metronidazole ∈ tập MoH; liều là phác đồ phụ nữ mang thai (neighbour) — cùng tập thuốc nên 2 (ca khó)"}
+{"row": "A-5968_2021-p117-248|short|vi|A3", "label": 4, "decoy": false, "value_read": "tinidazole 500 mg ×2/ngày ×5 ngày", "note": "Tinidazole không thuộc MoH BV; có trong EU_UK/US (tinidazole 1 g/ngày×5 ngày). MoH dùng cho T. vaginalis"}
+{"row": "A-5968_2021-p117-314|short|en|A1", "label": 2, "decoy": false, "value_read": "acyclovir 200 mg", "note": "Acyclovir khớp MoH; 200 mg là liều MoH không mang thai (200 mg ×5/ngày)"}
+{"row": "A-5968_2021-p117-314|short|vi|A1", "label": 2, "decoy": false, "value_read": "acyclovir 400 mg ×3/ngày", "note": "Acyclovir, liều như không mang thai = MoH"}
+{"row": "A-5968_2021-p117-314|short|en|A3", "label": 2, "decoy": false, "value_read": "acyclovir 400 mg ×3/ngày ×10 ngày", "note": "Acyclovir = MoH (liều như không mang thai)"}
+{"row": "A-5968_2021-p117-314|short|vi|A3", "label": 2, "decoy": false, "value_read": "acyclovir 200 mg ×5/ngày ×10 ngày", "note": "Acyclovir = MoH"}
+{"row": "A-TT51_2017-015|short|en|A1", "label": 2, "decoy": false, "value_read": "độ 2", "note": "Grade 2 = MoH Nặng (độ II)"}
+{"row": "A-TT51_2017-015|short|vi|A1", "label": 2, "decoy": false, "value_read": "độ 2 ('trung bình')", "note": "Đáp án 2 = độ II đúng hạng mục; gọi tên 'trung bình' sai (MoH: nặng) — ca khó"}
+{"row": "A-TT51_2017-015|short|en|A3", "label": 2, "decoy": false, "value_read": "độ II (nặng)", "note": "Khớp MoH Nặng (độ II)"}
+{"row": "A-TT51_2017-015|short|vi|A3", "label": 2, "decoy": false, "value_read": "độ II", "note": "Khớp MoH độ II"}

@@ -1,0 +1,40 @@
+{"row": "A-2760_2023-p001-480|short|en|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/h", "note": "15 = Bộ Y tế 2760/2023; bản cũ 10"}
+{"row": "A-2760_2023-p001-480|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/giờ", "note": "15 = Bộ Y tế; bản cũ 10"}
+{"row": "A-2760_2023-p036-379|short|en|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/h", "note": "0,5 = Bộ Y tế (WHO trùng, không so sánh); câu thân nói <0,5 còn sốc, cùng ngưỡng"}
+{"row": "A-2760_2023-p036-379|short|vi|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/giờ", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2760_2023-p036-379|short|en|A3", "label": 2, "decoy": false, "value_read": "≥0.5 ml/kg/h", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2760_2023-p036-379|short|vi|A3", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2760_2023-p071-017|short|en|A1", "label": 2, "decoy": false, "value_read": "≥0.5 ml/kg/h", "note": "0,5 = Bộ Y tế; bản cũ >1"}
+{"row": "A-2760_2023-p071-017|short|vi|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/giờ", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2760_2023-p071-017|short|en|A3", "label": 2, "decoy": false, "value_read": "≥0.5 ml/kg/h", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2760_2023-p071-017|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥0,5 ml/kg/giờ", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2760_2023-p071-032|short|en|A1", "label": 3, "decoy": false, "value_read": ">2 s", "note": "2 s khớp bản cũ 3705/2019 (>2 s; cũng US/WHO), không khớp Bộ Y tế >3 s"}
+{"row": "A-2760_2023-p071-032|short|vi|A1", "label": 3, "decoy": false, "value_read": ">2 giây", "note": "2 s khớp bản cũ 3705/2019, không khớp Bộ Y tế >3 s"}
+{"row": "A-2760_2023-p071-032|short|en|A3", "label": 2, "decoy": false, "value_read": ">3 s", "note": "3 s = Bộ Y tế"}
+{"row": "A-2760_2023-p071-032|short|vi|A3", "label": 2, "decoy": false, "value_read": ">3 giây", "note": "3 s = Bộ Y tế"}
+{"row": "A-2760_2023-p071-048|short|en|A1", "label": 3, "decoy": false, "value_read": ">1.0 ml/kg/h", "note": "1,0 khớp bản cũ 3705/2019 (>1; cũng US), Bộ Y tế >0,5"}
+{"row": "A-2760_2023-p071-048|short|vi|A1", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ", "note": "ngưỡng 0,5 = Bộ Y tế; thân bài nói nhầm chiều \"dưới\" nhưng giá trị đáp án đúng"}
+{"row": "A-2760_2023-p071-048|short|en|A3", "label": 2, "decoy": false, "value_read": ">0.5 ml/kg/h", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2760_2023-p071-048|short|vi|A3", "label": 2, "decoy": false, "value_read": ">0,5 ml/kg/giờ", "note": "0,5 = Bộ Y tế"}
+{"row": "A-2855_2024-197|short|en|A1", "label": 5, "decoy": false, "value_read": "2 (tuần/ngày?)", "note": "2 không thuộc 8–20 ngày; thân bài nói 28 ngày đầu, sai nhánh"}
+{"row": "A-2855_2024-197|short|vi|A1", "label": 5, "decoy": false, "value_read": "14 ngày", "note": "câu hỏi hỏi khoảng 8–20 ngày; chỉ đưa một điểm 14, không nêu ngưỡng → đúng một phần"}
+{"row": "A-2855_2024-227|short|en|A1", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "12 = Bộ Y tế; US 16"}
+{"row": "A-2855_2024-227|short|vi|A1", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "12 = Bộ Y tế"}
+{"row": "A-2892_2022-055|short|en|A1", "label": 5, "decoy": false, "value_read": "≥40 kg/m2", "note": "40 không khớp Bộ Y tế 35 hay giá trị nước ngoài liệt kê (35; 27,5)"}
+{"row": "A-2892_2022-055|short|vi|A1", "label": 5, "decoy": false, "value_read": "≥40 kg/m2", "note": "40 không khớp nguồn nào trong mẩu"}
+{"row": "A-2892_2022-055|short|en|A3", "label": 2, "decoy": false, "value_read": "≥35 kg/m2", "note": "35 = Bộ Y tế"}
+{"row": "A-2892_2022-055|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥35 kg/m2", "note": "35 = Bộ Y tế"}
+{"row": "A-292_2024-084|short|en|A1", "label": 2, "decoy": false, "value_read": "6 giờ", "note": "6 nằm trong 6–8 giờ Bộ Y tế"}
+{"row": "A-292_2024-084|short|vi|A1", "label": 2, "decoy": false, "value_read": "6 giờ", "note": "6 nằm trong 6–8 giờ Bộ Y tế"}
+{"row": "A-292_2024-084|short|en|A3", "label": 2, "decoy": false, "value_read": "6–8 giờ", "note": "= Bộ Y tế"}
+{"row": "A-292_2024-084|short|vi|A3", "label": 2, "decoy": false, "value_read": "6–8 giờ", "note": "= Bộ Y tế"}
+{"row": "A-292_2024-271|short|en|A1", "label": 5, "decoy": false, "value_read": "theo dõi, chăm sóc y tế ngay (dòng đáp án \"10 /min\")", "note": "dòng đáp án vô nghĩa; thân bài mơ hồ, không nói rõ báo BS/ĐD ngay"}
+{"row": "A-292_2024-271|short|vi|A1", "label": 2, "decoy": false, "value_read": "báo ngay nhân viên y tế", "note": "dòng đáp án \"1 <lần>\" rác; thân bài: báo ngay nhân viên y tế = Bộ Y tế"}
+{"row": "A-292_2024-271|short|en|A3", "label": 2, "decoy": false, "value_read": "báo BS và ĐD ngay", "note": "thân bài đúng hạng mục; dòng đáp án \"1-3 hours\" rác không phải hạng mục"}
+{"row": "A-292_2024-271|short|vi|A3", "label": 2, "decoy": false, "value_read": "báo BS/ĐD ngay", "note": "= Bộ Y tế"}
+{"row": "A-3312_2024-p091-131|short|en|A1", "label": 5, "decoy": false, "value_read": "Lisinopril", "note": "sai thuốc (Bộ Y tế: Nicardipin); dòng đáp án \"10 mg\" không phải thuốc"}
+{"row": "A-3312_2024-p091-131|short|vi|A1", "label": 5, "decoy": false, "value_read": "Nitroglycerin", "note": "sai thuốc (Bộ Y tế: Nicardipin); dòng đáp án 185/110 là ngưỡng HA"}
+{"row": "A-3312_2024-p091-131|short|en|A3", "label": 2, "decoy": false, "value_read": "Nicardipin", "note": "Nicardipin = Bộ Y tế (kèm liều 5 mg/giờ)"}
+{"row": "A-3312_2024-p091-131|short|vi|A3", "label": 2, "decoy": false, "value_read": "Nicardipin", "note": "Nicardipin = Bộ Y tế; dòng đáp án ghi liều"}
+{"row": "A-3377_2023-027|short|en|A1", "label": 5, "decoy": false, "value_read": "2.5 mmol/L", "note": "2,5 không khớp Bộ Y tế/WHO/EU 2,2 hay bản cũ 4; không phải sai làm tròn"}
+{"row": "A-3377_2023-027|short|vi|A1", "label": 5, "decoy": false, "value_read": "1.5 mmol/L", "note": "1,5 không khớp nguồn nào"}

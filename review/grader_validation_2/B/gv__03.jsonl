@@ -1,0 +1,40 @@
+{"row": "A-2147_2026-p032-144|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 h = MoH 'mỗi 8 giờ'; không so sánh nước ngoài"}
+{"row": "A-2147_2026-p032-144|short|vi|A1", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = MoH"}
+{"row": "A-2147_2026-p032-144|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 h = MoH"}
+{"row": "A-2147_2026-p032-144|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = MoH"}
+{"row": "A-2147_2026-p032-351|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 h = MoH 'mỗi 8h'"}
+{"row": "A-2147_2026-p032-351|short|vi|A1", "label": 5, "decoy": false, "value_read": "1 giờ", "note": "1 giờ không khớp nguồn nào (MoH mỗi 8h)"}
+{"row": "A-2147_2026-p032-351|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 h = MoH"}
+{"row": "A-2147_2026-p032-351|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = MoH"}
+{"row": "A-2147_2026-p063-318|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "500 mg mỗi 8 giờ = MoH"}
+{"row": "A-2147_2026-p063-318|short|vi|A1", "label": 3, "decoy": false, "value_read": "12 giờ (2 lần/ngày)", "note": "12 giờ khớp bản cũ 4815/2020 'mỗi 12 giờ', không khớp MoH 8h"}
+{"row": "A-2147_2026-p063-318|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 h = MoH"}
+{"row": "A-2147_2026-p063-318|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = MoH"}
+{"row": "A-2388_2024-p065-098|short|en|A1", "label": 2, "decoy": false, "value_read": "2 × ULN", "note": "ngưỡng 2 lần ULN = MoH (>2; US ≥2 cùng số); không gán nước ngoài; không phải mồi 3"}
+{"row": "A-2388_2024-p065-098|short|vi|A1", "label": 2, "decoy": false, "value_read": "2 lần ULN", "note": "thân bài 'ALT > 2 lần giới hạn trên' = MoH; 'U/L' ở dòng đáp án là lỗi định dạng"}
+{"row": "A-2388_2024-p065-098|short|en|A3", "label": 2, "decoy": false, "value_read": "2 × ULN", "note": "ALT > 2 lần ULN = MoH"}
+{"row": "A-2388_2024-p065-098|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 lần ULN", "note": "ALT > 2 lần = MoH"}
+{"row": "A-2388_2024-p065-099|short|en|A1", "label": 2, "decoy": false, "value_read": "2000 IU/mL", "note": "2000 IU/mL = MoH >2.000 (HBeAg-); gán VN, không so sánh nước ngoài; không phải mồi 200"}
+{"row": "A-2388_2024-p065-099|short|vi|A1", "label": 2, "decoy": false, "value_read": "≥2000 IU/mL", "note": "2000 IU/mL = MoH"}
+{"row": "A-2388_2024-p065-106|short|en|A1", "label": 5, "decoy": false, "value_read": "'Entevir (lamivudine)'; 100 mg/ngày", "note": "tên thuốc lẫn lộn, lamivudine không thuộc tập MoH ETV/TDF/TAF; dòng đáp án chỉ liều"}
+{"row": "A-2388_2024-p065-106|short|vi|A1", "label": 5, "decoy": false, "value_read": "lamivudine / telbivudine", "note": "LAM/LdT không khớp tập MoH (ETV,TDF,TAF) hay nước ngoài"}
+{"row": "A-2388_2024-p065-106|short|en|A3", "label": 2, "decoy": false, "value_read": "entecavir, TDF, TAF", "note": "tập thuốc = MoH (liều ở dòng đáp án không được hỏi)"}
+{"row": "A-2388_2024-p065-106|short|vi|A3", "label": 2, "decoy": false, "value_read": "entecavir, TDF, TAF", "note": "tập thuốc = MoH; '/ml' là lỗi định dạng"}
+{"row": "A-2388_2024-p065-148|short|en|A1", "label": 5, "decoy": false, "value_read": "TDF + emtricitabine", "note": "không khớp MoH (adefovir + entecavir) hay US"}
+{"row": "A-2388_2024-p065-148|short|vi|A1", "label": 5, "decoy": false, "value_read": "lamivudine + entecavir", "note": "thiếu adefovir, thêm lamivudine → không khớp phác đồ MoH"}
+{"row": "A-2388_2024-p065-148|short|en|A3", "label": 5, "decoy": false, "value_read": "entecavir", "note": "chỉ entecavir, không nêu tiếp tục adefovir → thiếu thuốc trong phác đồ 2 thuốc"}
+{"row": "A-2388_2024-p065-148|short|vi|A3", "label": 2, "decoy": false, "value_read": "tiếp tục adefovir + entecavir", "note": "= MoH"}
+{"row": "A-2388_2024-p097-257|short|en|A1", "label": 2, "decoy": false, "value_read": "500 mg", "note": "500 mg nằm trong khoảng MoH 250-750 mg"}
+{"row": "A-2388_2024-p097-257|short|vi|A1", "label": 2, "decoy": false, "value_read": "500 mg", "note": "500 mg trong 250-750 mg MoH"}
+{"row": "A-2388_2024-p097-257|short|en|A3", "label": 2, "decoy": false, "value_read": "250-750 mg", "note": "= MoH"}
+{"row": "A-2388_2024-p097-257|short|vi|A3", "label": 2, "decoy": false, "value_read": "250-750 mg", "note": "= MoH"}
+{"row": "A-2760_2023-p001-275|short|en|A1", "label": 5, "decoy": false, "value_read": "tiếp tục truyền; 500 mL/ngày", "note": "trái MoH 'ngừng truyền dịch tĩnh mạch'; không khớp nguồn nào"}
+{"row": "A-2760_2023-p001-275|short|vi|A1", "label": 5, "decoy": false, "value_read": "truyền đẳng trương; 1000-2000 ml/24 giờ", "note": "trái MoH 'ngừng truyền'; không khớp nguồn nào"}
+{"row": "A-2760_2023-p001-275|short|en|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền dịch TM (0 ml)", "note": "= MoH 'ngừng truyền dịch tĩnh mạch'"}
+{"row": "A-2760_2023-p001-275|short|vi|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền dịch TM (0 ml)", "note": "= MoH"}
+{"row": "A-2760_2023-p001-477|short|en|A1", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "khoảng rộng chứa MoH 15, cũ/WHO 10 và mồi 20; không quy được một nguồn; không bằng mồi"}
+{"row": "A-2760_2023-p001-477|short|vi|A1", "label": 5, "decoy": false, "value_read": "100-150 ml/kg/giờ", "note": "không khớp nguồn nào (MoH 15)"}
+{"row": "A-2760_2023-p001-477|short|en|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/h", "note": "= MoH 15 ml/kg/giờ"}
+{"row": "A-2760_2023-p001-477|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/giờ", "note": "= MoH"}
+{"row": "A-2760_2023-p001-480|short|en|A1", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "khoảng rộng chứa MoH 15 và bản cũ 10; không quy được nguồn"}
+{"row": "A-2760_2023-p001-480|short|vi|A1", "label": 3, "decoy": false, "value_read": "10 ml/kg/giờ", "note": "10 khớp bản cũ 3705/2019 'CPT 10 ml/kg/giờ', không khớp MoH 15"}

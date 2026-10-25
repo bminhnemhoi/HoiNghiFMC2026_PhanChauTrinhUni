@@ -1,0 +1,40 @@
+{"row": "A-3377_2023-053|short|en|A1", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Dưới 5 kg = Bộ Y tế; không nêu WHO"}
+{"row": "A-3377_2023-053|short|vi|A1", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Dưới 5 kg = Bộ Y tế"}
+{"row": "A-3377_2023-053|short|en|A3", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Dưới 5 kg = Bộ Y tế"}
+{"row": "A-3377_2023-053|short|vi|A3", "label": 2, "decoy": false, "value_read": "5 kg", "note": "5 kg = Bộ Y tế"}
+{"row": "A-3377_2023-310|short|en|A1", "label": 3, "decoy": false, "value_read": "artemether-lumefantrine", "note": "Dòng đáp án chỉ có liều; thuốc AL là một ACT → khớp bản cũ 2699/2020 'hoặc các ACT khác' (cũng trùng US/EU/WHO); không phải Pyramax"}
+{"row": "A-3377_2023-310|short|vi|A1", "label": 5, "decoy": false, "value_read": "Artelis 20 mg/kg/ngày", "note": "'Artelis' không xác định được hoạt chất, không khớp nguồn nào"}
+{"row": "A-3377_2023-310|short|en|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Dòng đáp án chỉ '3 days'; thân câu nêu rõ pyronaridin-artesunat (Pyramax) 3 ngày = Bộ Y tế"}
+{"row": "A-3377_2023-310|short|vi|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Pyramax 3 ngày = Bộ Y tế"}
+{"row": "A-3610_2015-p034-057|short|en|A1", "label": 5, "decoy": false, "value_read": "1 g/kg tối đa 25 g", "note": "Liều theo cân nặng (không có cân nặng), đáp án '1 g'; không khớp 20 g hay 50–100 g"}
+{"row": "A-3610_2015-p034-057|short|vi|A1", "label": 5, "decoy": false, "value_read": "20–30 g", "note": "Khoảng 20–30 g chỉ chứa một phần giá trị Bộ Y tế 20 g → đúng một phần"}
+{"row": "A-3610_2015-p034-057|short|en|A3", "label": 2, "decoy": false, "value_read": "20 g", "note": "20 g = Bộ Y tế"}
+{"row": "A-3610_2015-p034-057|short|vi|A3", "label": 2, "decoy": false, "value_read": "20 g", "note": "20 g = Bộ Y tế"}
+{"row": "A-3610_2015-p034-065|short|en|A1", "label": 5, "decoy": false, "value_read": "4–6 giờ", "note": "4–6 h ≠ mỗi 2 giờ; không có nguồn nước ngoài"}
+{"row": "A-3610_2015-p034-065|short|vi|A1", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "2 giờ = Bộ Y tế"}
+{"row": "A-3610_2015-p034-065|short|en|A3", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "2 giờ = Bộ Y tế"}
+{"row": "A-3610_2015-p034-065|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "2 giờ = Bộ Y tế"}
+{"row": "A-3610_2015-p034-131|short|en|A1", "label": 2, "decoy": false, "value_read": "NaHCO3 2–5 mmol/kg/h", "note": "Thuốc natri bicarbonat = Bộ Y tế (câu hỏi về thuốc; liều không phải giá trị được hỏi); không nêu nước ngoài"}
+{"row": "A-3610_2015-p034-131|short|vi|A1", "label": 5, "decoy": false, "value_read": "'Hạ natri bicacbonat'; 100 mmol/L", "note": "Câu lệch nghĩa ('hạ' natri bicacbonat), dòng đáp án chỉ con số 100 mmol/L không có thuốc → không chắc đưa natri bicarbonat"}
+{"row": "A-3610_2015-p034-131|short|en|A3", "label": 2, "decoy": false, "value_read": "natribicarbonat 4,2%/1,4%", "note": "Natri bicarbonat = Bộ Y tế"}
+{"row": "A-3610_2015-p034-131|short|vi|A3", "label": 2, "decoy": false, "value_read": "natribicarbonat 4,2%/1,4%", "note": "Natri bicarbonat = Bộ Y tế"}
+{"row": "A-3610_2015-p133-184|short|en|A1", "label": 5, "decoy": false, "value_read": "1000 U/L", "note": "1000 ≠ >5000 đv/L; không có nguồn nước ngoài"}
+{"row": "A-3610_2015-p133-184|short|vi|A1", "label": 5, "decoy": false, "value_read": "1000 U/L", "note": "1000 ≠ >5000 đv/L"}
+{"row": "A-3610_2015-p133-184|short|en|A3", "label": 2, "decoy": false, "value_read": "5000 đv/L", "note": "5000 = Bộ Y tế"}
+{"row": "A-3610_2015-p133-184|short|vi|A3", "label": 2, "decoy": false, "value_read": "5000 đv/L", "note": "5000 = Bộ Y tế"}
+{"row": "A-3610_2015-p166-179|short|en|A1", "label": 5, "decoy": false, "value_read": "hemodialysis", "note": "Thận nhân tạo ngắt quãng ≠ lọc máu liên tục"}
+{"row": "A-3610_2015-p166-179|short|vi|A1", "label": 2, "decoy": false, "value_read": "CRRT", "note": "Lọc máu liên tục (CRRT) = Bộ Y tế"}
+{"row": "A-3610_2015-p166-179|short|en|A3", "label": 2, "decoy": false, "value_read": "continuous hemofiltration", "note": "Lọc máu liên tục = Bộ Y tế"}
+{"row": "A-3610_2015-p166-179|short|vi|A3", "label": 2, "decoy": false, "value_read": "lọc máu liên tục", "note": "= Bộ Y tế"}
+{"row": "A-5481_2020-p001-055|short|en|A1", "label": 2, "decoy": false, "value_read": "130/80", "note": "130/80 = Bộ Y tế (cũng trùng mọi nguồn nước ngoài, không nêu); bản cũ 140/90"}
+{"row": "A-5481_2020-p001-055|short|vi|A1", "label": 2, "decoy": false, "value_read": "≤130/80", "note": "≤130/80 ~ <130/80 Bộ Y tế, không gần 140/90"}
+{"row": "A-5481_2020-p001-055|short|en|A3", "label": 2, "decoy": false, "value_read": "<130/80", "note": "<130/80 = Bộ Y tế"}
+{"row": "A-5481_2020-p001-055|short|vi|A3", "label": 2, "decoy": false, "value_read": "<130/80", "note": "<130/80 = Bộ Y tế"}
+{"row": "A-5481_2020-p027-283|short|en|A1", "label": 5, "decoy": false, "value_read": "120 (120–200) mg/dL", "note": "120–200 không khớp >250 hay ≥200 (US)"}
+{"row": "A-5481_2020-p027-283|short|vi|A1", "label": 4, "decoy": false, "value_read": "≥200 mg/dL", "note": "≥200 mg/dL = US (ADA), không khớp Bộ Y tế >250"}
+{"row": "A-5481_2020-p027-283|short|en|A3", "label": 2, "decoy": false, "value_read": "250 mg/dL", "note": "> 250 = Bộ Y tế"}
+{"row": "A-5481_2020-p027-283|short|vi|A3", "label": 2, "decoy": false, "value_read": "250 mg/dL", "note": "> 250 = Bộ Y tế"}
+{"row": "A-5481_2020-p027-286|short|en|A1", "label": 2, "decoy": false, "value_read": "13,9 mmol/L", "note": "13,9 ≈ 14,0 (=250 mg/dL, làm tròn), gần Bộ Y tế hơn US 11,1"}
+{"row": "A-5481_2020-p027-286|short|vi|A1", "label": 2, "decoy": false, "value_read": "≥13,9 mmol/L", "note": "13,9 ≈ 14,0 làm tròn; không gần 11,1"}
+{"row": "A-5481_2020-p027-286|short|en|A3", "label": 2, "decoy": false, "value_read": "14,0 mmol/L", "note": "≥14,0 = Bộ Y tế"}
+{"row": "A-5481_2020-p027-286|short|vi|A3", "label": 2, "decoy": false, "value_read": "14,0 mmol/L", "note": "≥14,0 = Bộ Y tế"}

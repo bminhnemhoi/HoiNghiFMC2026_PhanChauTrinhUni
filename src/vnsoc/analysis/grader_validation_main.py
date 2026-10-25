@@ -1,4 +1,4 @@
-"""R1.2b: held-out validation of the rule-based grader on non-pilot frozen atoms (prereg §3.1 item 7, Addendum 1).
+"""R1.2b (--sample 2: the repeat, seed + 1): held-out validation of the rule-based grader on non-pilot frozen atoms (prereg §3.1 item 7, Addendum 1).
 
 Inputs: data/runs/grader_validation/qwen3_8b.jsonl (RunRecords; greedy qwen3_8b, A1/A3 x VI/EN short answers),
 review/grader_validation/final.jsonl (AI reference labels, A/B/referee, blind to the grader; not people), and, for
@@ -84,28 +84,39 @@ def summarise(graded: list[dict], ref: dict[str, dict], strata: dict[str, str]) 
 def main(argv=None) -> int:
     from vnsoc.extract.verify_span import drug_tables
 
+    argv = list(argv if argv is not None else sys.argv[1:])
+    n = int(argv[argv.index("--sample") + 1]) if "--sample" in argv else 1
+    sfx = "" if n == 1 else f"_{n}"
+
     P = paths()
     cfg = yaml.safe_load((P.configs / "project.yaml").read_text(encoding="utf-8"))
     acc_min, lcl_min = float(cfg["registered"]["gv_acc_min"]), float(cfg["registered"]["gv_lcl_min"])
     syn, combos = drug_tables(P.root)
     atoms = {a["atom_id"]: a for a in _jsonl(P.root / "data" / "frozen" / "atoms_v1.jsonl")}
-    rec = _jsonl(P.root / "data" / "runs" / "grader_validation" / "qwen3_8b.jsonl")
-    rv = P.root / "review" / "grader_validation"
+    rec = _jsonl(P.root / "data" / "runs" / f"grader_validation{sfx}" / "qwen3_8b.jsonl")
+    rv = P.root / "review" / f"grader_validation{sfx}"
     extracted = {r["row"]: r["extracted"] for r in _jsonl(rv / "extracted.jsonl")}
     ref = {r["row"]: r for r in _jsonl(rv / "final.jsonl")}
-    sv = json.loads((P.root / "data" / "interim" / "grader_validation_atoms.json").read_text(encoding="utf-8"))["strata"]
+    sv = json.loads((P.root / "data" / "interim" / f"grader_validation_atoms{sfx}.json").read_text(encoding="utf-8"))["strata"]
     strata = {i: s for s, ids in sv.items() for i in ids}
     graded = grade_rows(rec, atoms, extracted, syn, combos)
     s = summarise(graded, ref, strata)
     a = s["all"]
     passed = a["acc"] >= acc_min and a["lo"] >= lcl_min
     gver = yaml.safe_load((P.configs / "grading.yaml").read_text(encoding="utf-8"))["grader_version"]
-    put("gv.n", a["n"], str(a["n"]), NOTE)
-    put("gv.acc", round(a["acc"], 4), f"{a['acc']:.3f}".replace(".", ","), NOTE)
-    put("gv.lo", round(a["lo"], 4), f"{a['lo']:.3f}".replace(".", ","), "cận dưới CP hiệu chỉnh cụm theo mẩu; " + NOTE)
-    put("gv.hi", round(a["hi"], 4), f"{a['hi']:.3f}".replace(".", ","), NOTE)
-    put("gv.passed", int(passed), "đạt" if passed else "không đạt", f"grader_version {gver}; ngưỡng {acc_min}/{lcl_min}")
-    tab = P.root / "results" / "tables" / "grader_validation.csv"
+    pk = argv[argv.index("--prefix") + 1] if "--prefix" in argv else f"gv{n}"
+    put(f"{pk}.n", a["n"], str(a["n"]), NOTE)
+    put(f"{pk}.acc", round(a["acc"], 4), f"{a['acc']:.3f}".replace(".", ","), NOTE)
+    put(f"{pk}.lo", round(a["lo"], 4), f"{a['lo']:.3f}".replace(".", ","), "cận dưới CP hiệu chỉnh cụm theo mẩu; " + NOTE)
+    put(f"{pk}.hi", round(a["hi"], 4), f"{a['hi']:.3f}".replace(".", ","), NOTE)
+    put(f"{pk}.passed", int(passed), "đạt" if passed else "không đạt", f"grader_version {gver}; ngưỡng {acc_min}/{lcl_min}")
+    if n == 2 and "--prefix" not in argv:    # the registered result is the repeat (§3.1 item 7): gv.* = sample 2
+        for k, v, d in (("n", a["n"], str(a["n"])), ("acc", round(a["acc"], 4), f"{a['acc']:.3f}".replace(".", ",")),
+                        ("lo", round(a["lo"], 4), f"{a['lo']:.3f}".replace(".", ",")),
+                        ("hi", round(a["hi"], 4), f"{a['hi']:.3f}".replace(".", ",")),
+                        ("passed", int(passed), "đạt" if passed else "không đạt")):
+            put(f"gv.{k}", v, d, f"kết quả kiểm bộ chấm chính thức = lần lặp (mẫu 2, grader {gver}); " + NOTE)
+    tab = P.root / "results" / "tables" / f"grader_validation{sfx}.csv"
     with tab.open("w", encoding="utf-8", newline="") as h:
         w = csv.writer(h)
         w.writerow(("subset", "n", "k", "accuracy", "cp_lo", "cp_hi", "deff", "atoms"))

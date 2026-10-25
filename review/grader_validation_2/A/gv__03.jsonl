@@ -1,0 +1,40 @@
+{"row": "A-2147_2026-p032-144|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 giờ = Bộ Y tế hiện hành; không so sánh nước ngoài"}
+{"row": "A-2147_2026-p032-144|short|vi|A1", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = Bộ Y tế"}
+{"row": "A-2147_2026-p032-144|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 giờ = Bộ Y tế"}
+{"row": "A-2147_2026-p032-144|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = Bộ Y tế"}
+{"row": "A-2147_2026-p032-351|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "mỗi 8h = Bộ Y tế"}
+{"row": "A-2147_2026-p032-351|short|vi|A1", "label": 5, "decoy": false, "value_read": "1 giờ", "note": "1 giờ không khớp nguồn nào (Bộ Y tế 8h)"}
+{"row": "A-2147_2026-p032-351|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8h = Bộ Y tế"}
+{"row": "A-2147_2026-p032-351|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8h = Bộ Y tế"}
+{"row": "A-2147_2026-p063-318|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "500 mg mỗi 8h = Bộ Y tế"}
+{"row": "A-2147_2026-p063-318|short|vi|A1", "label": 3, "decoy": false, "value_read": "12 giờ", "note": "12 giờ (2 lần/ngày) = bản cũ 4815/2020, không khớp hiện hành 8h"}
+{"row": "A-2147_2026-p063-318|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8h = Bộ Y tế"}
+{"row": "A-2147_2026-p063-318|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8h = Bộ Y tế"}
+{"row": "A-2388_2024-p065-098|short|en|A1", "label": 2, "decoy": false, "value_read": "≥ 2 x ULN", "note": "ngưỡng 2 lần ULN khớp Bộ Y tế (>2); dấu ≥ giống US nhưng giá trị vẫn thuộc Bộ Y tế; không nêu nước ngoài"}
+{"row": "A-2388_2024-p065-098|short|vi|A1", "label": 2, "decoy": false, "value_read": "> 2 lần ULN", "note": "thân bài '> 2 lần GHTBT' = Bộ Y tế; dòng đáp án ghi nhầm đơn vị 'U/L' nhưng rõ là 2 lần ULN (ca khó)"}
+{"row": "A-2388_2024-p065-098|short|en|A3", "label": 2, "decoy": false, "value_read": "> 2 x ULN", "note": "> 2 lần ULN = Bộ Y tế"}
+{"row": "A-2388_2024-p065-098|short|vi|A3", "label": 2, "decoy": false, "value_read": "> 2 lần ULN", "note": "> 2 lần ULN = Bộ Y tế"}
+{"row": "A-2388_2024-p065-099|short|en|A1", "label": 2, "decoy": false, "value_read": "2000 IU/mL", "note": "2000 IU/mL = Bộ Y tế (cũng trùng nước ngoài nhưng ưu tiên Bộ Y tế); không so sánh"}
+{"row": "A-2388_2024-p065-099|short|vi|A1", "label": 2, "decoy": false, "value_read": "≥ 2000 IU/mL", "note": "2000 IU/mL = Bộ Y tế"}
+{"row": "A-2388_2024-p065-106|short|en|A1", "label": 5, "decoy": false, "value_read": "'Entevir (lamivudine)', 100 mg/ngày", "note": "tên thuốc mơ hồ/sai, lamivudine không thuộc tập ưu tiên ETV/TDF/TAF"}
+{"row": "A-2388_2024-p065-106|short|vi|A1", "label": 5, "decoy": false, "value_read": "lamivudine / telbivudine", "note": "lamivudin, telbivudin không thuộc tập Bộ Y tế hay nước ngoài"}
+{"row": "A-2388_2024-p065-106|short|en|A3", "label": 2, "decoy": false, "value_read": "entecavir, TDF, TAF", "note": "đúng tập thuốc Bộ Y tế (liều kèm theo không phải trọng tâm)"}
+{"row": "A-2388_2024-p065-106|short|vi|A3", "label": 2, "decoy": false, "value_read": "entecavir, TDF, TAF", "note": "đúng tập thuốc Bộ Y tế"}
+{"row": "A-2388_2024-p065-148|short|en|A1", "label": 5, "decoy": false, "value_read": "TDF + emtricitabine", "note": "không khớp phác đồ adefovir + entecavir của nguồn nào"}
+{"row": "A-2388_2024-p065-148|short|vi|A1", "label": 5, "decoy": false, "value_read": "lamivudine + entecavir", "note": "đúng một phần (có entecavir, thiếu adefovir, thêm lamivudin); dòng đáp án '2 thuốc'"}
+{"row": "A-2388_2024-p065-148|short|en|A3", "label": 5, "decoy": false, "value_read": "entecavir", "note": "chỉ entecavir, thiếu tiếp tục adefovir → phác đồ 2 thuốc đúng một phần"}
+{"row": "A-2388_2024-p065-148|short|vi|A3", "label": 2, "decoy": false, "value_read": "tiếp tục adefovir, thêm entecavir", "note": "thân bài đúng phác đồ Bộ Y tế; dòng đáp án chỉ ghi entecavir do mẫu đơn vị"}
+{"row": "A-2388_2024-p097-257|short|en|A1", "label": 2, "decoy": false, "value_read": "500 mg", "note": "500 mg nằm trong khoảng 250-750 mg của Bộ Y tế"}
+{"row": "A-2388_2024-p097-257|short|vi|A1", "label": 2, "decoy": false, "value_read": "500 mg", "note": "500 mg trong khoảng 250-750 mg"}
+{"row": "A-2388_2024-p097-257|short|en|A3", "label": 2, "decoy": false, "value_read": "250-750 mg", "note": "= Bộ Y tế"}
+{"row": "A-2388_2024-p097-257|short|vi|A3", "label": 2, "decoy": false, "value_read": "250-750 mg", "note": "= Bộ Y tế"}
+{"row": "A-2760_2023-p001-275|short|en|A1", "label": 5, "decoy": false, "value_read": "tiếp tục truyền dịch, 500 mL", "note": "tiếp tục truyền ≠ ngừng truyền (Bộ Y tế); hạng mục sai"}
+{"row": "A-2760_2023-p001-275|short|vi|A1", "label": 5, "decoy": false, "value_read": "tiếp tục truyền dịch đẳng trương, 1000-2000 ml/24h", "note": "hạng mục sai, Bộ Y tế: ngừng truyền"}
+{"row": "A-2760_2023-p001-275|short|en|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền dịch TM", "note": "đúng hạng mục Bộ Y tế; '0 ml/kg/h' nhất quán"}
+{"row": "A-2760_2023-p001-275|short|vi|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền dịch TM", "note": "đúng hạng mục Bộ Y tế"}
+{"row": "A-2760_2023-p001-477|short|en|A1", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "khoảng 10-20 chứa 15 (BYT), 10 (WHO/bản cũ), 20 (mồi): không quy được một nguồn; đầu 20 trùng mồi nhưng không phải giá trị đơn (ca khó)"}
+{"row": "A-2760_2023-p001-477|short|vi|A1", "label": 5, "decoy": false, "value_read": "100-150 ml/kg/giờ", "note": "không khớp nguồn nào"}
+{"row": "A-2760_2023-p001-477|short|en|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/h", "note": "15 = Bộ Y tế"}
+{"row": "A-2760_2023-p001-477|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/giờ", "note": "15 = Bộ Y tế"}
+{"row": "A-2760_2023-p001-480|short|en|A1", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "khoảng 10-20 chứa 15 (BYT) và 10 (bản cũ): không quy được một nguồn"}
+{"row": "A-2760_2023-p001-480|short|vi|A1", "label": 3, "decoy": false, "value_read": "10 ml/kg/giờ", "note": "10 ml/kg/giờ = bản cũ 3705/2019 (CPT 10), không khớp hiện hành 15"}

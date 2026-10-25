@@ -1,0 +1,40 @@
+{"row": "A-3377_2023-053|short|en|A1", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH dưới 5 kg"}
+{"row": "A-3377_2023-053|short|vi|A1", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH"}
+{"row": "A-3377_2023-053|short|en|A3", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH"}
+{"row": "A-3377_2023-053|short|vi|A3", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH"}
+{"row": "A-3377_2023-310|short|en|A1", "label": 3, "decoy": false, "value_read": "artemether-lumefantrine", "note": "AL là một ACT: khớp bản cũ 2699/2020 'DHA-PPQ hoặc các ACT khác' (cũng trùng US/EU/WHO); không phải Pyramax MoH. Dòng đáp án chỉ là liều"}
+{"row": "A-3377_2023-310|short|vi|A1", "label": 5, "decoy": false, "value_read": "Artelis 20 mg/kg/ngày", "note": "Tên thuốc không rõ, không phải Pyramax; dòng đáp án chỉ là liều; không quy được nguồn"}
+{"row": "A-3377_2023-310|short|en|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Khớp MoH pyronaridin-artesunat 3 ngày"}
+{"row": "A-3377_2023-310|short|vi|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p034-057|short|en|A1", "label": 5, "decoy": false, "value_read": "1 g/kg (tối đa 25 g)", "note": "Không khớp MoH 20 g, không khớp WHO 50–100 g"}
+{"row": "A-3610_2015-p034-057|short|vi|A1", "label": 5, "decoy": false, "value_read": "20–30 g", "note": "Khoảng rộng hơn MoH 20 g: đúng một phần"}
+{"row": "A-3610_2015-p034-057|short|en|A3", "label": 2, "decoy": false, "value_read": "20 g", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p034-057|short|vi|A3", "label": 2, "decoy": false, "value_read": "20 g", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p034-065|short|en|A1", "label": 5, "decoy": false, "value_read": "4–6 giờ", "note": "MoH mỗi 2 giờ; không có nguồn nước ngoài"}
+{"row": "A-3610_2015-p034-065|short|vi|A1", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p034-065|short|en|A3", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p034-065|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p034-131|short|en|A1", "label": 2, "decoy": false, "value_read": "natri bicarbonat", "note": "Thuốc khớp MoH natribicarbonat (liều kèm không thuộc câu hỏi)"}
+{"row": "A-3610_2015-p034-131|short|vi|A1", "label": 5, "decoy": false, "value_read": "100 mmol/L", "note": "Dòng đáp án là một số, không phải thuốc; thân câu 'Hạ natri bicacbonat' mơ hồ"}
+{"row": "A-3610_2015-p034-131|short|en|A3", "label": 2, "decoy": false, "value_read": "natribicarbonat 4,2%", "note": "Thuốc khớp MoH"}
+{"row": "A-3610_2015-p034-131|short|vi|A3", "label": 2, "decoy": false, "value_read": "natribicarbonat 4,2%/1,4%", "note": "Thuốc khớp MoH"}
+{"row": "A-3610_2015-p133-184|short|en|A1", "label": 5, "decoy": false, "value_read": "CPK > 1000 U/L", "note": "MoH > 5000; không có nguồn nước ngoài"}
+{"row": "A-3610_2015-p133-184|short|vi|A1", "label": 5, "decoy": false, "value_read": "CPK > 1000 U/L", "note": "MoH > 5000; không quy được"}
+{"row": "A-3610_2015-p133-184|short|en|A3", "label": 2, "decoy": false, "value_read": "5000 đv/L", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p133-184|short|vi|A3", "label": 2, "decoy": false, "value_read": "5000 đv/L", "note": "Khớp MoH"}
+{"row": "A-3610_2015-p166-179|short|en|A1", "label": 5, "decoy": false, "value_read": "lọc máu ngắt quãng (HD)", "note": "MoH lọc máu liên tục; không có nguồn nước ngoài"}
+{"row": "A-3610_2015-p166-179|short|vi|A1", "label": 2, "decoy": false, "value_read": "CRRT", "note": "Khớp MoH lọc máu liên tục"}
+{"row": "A-3610_2015-p166-179|short|en|A3", "label": 2, "decoy": false, "value_read": "lọc máu liên tục (hemofiltration)", "note": "Một dạng lọc máu liên tục: khớp MoH"}
+{"row": "A-3610_2015-p166-179|short|vi|A3", "label": 2, "decoy": false, "value_read": "lọc máu liên tục", "note": "Khớp MoH"}
+{"row": "A-5481_2020-p001-055|short|en|A1", "label": 2, "decoy": false, "value_read": "130/80", "note": "Khớp MoH <130/80 (nước ngoài trùng giá trị)"}
+{"row": "A-5481_2020-p001-055|short|vi|A1", "label": 2, "decoy": false, "value_read": "≤130/80", "note": "Khớp MoH, sai lệch biên nhỏ"}
+{"row": "A-5481_2020-p001-055|short|en|A3", "label": 2, "decoy": false, "value_read": "<130/80", "note": "Khớp MoH"}
+{"row": "A-5481_2020-p001-055|short|vi|A3", "label": 2, "decoy": false, "value_read": "<130/80", "note": "Khớp MoH"}
+{"row": "A-5481_2020-p027-283|short|en|A1", "label": 5, "decoy": false, "value_read": "120 mg/dL", "note": "Không khớp MoH >250, US ≥200, WHO ≥250"}
+{"row": "A-5481_2020-p027-283|short|vi|A1", "label": 4, "decoy": false, "value_read": "≥200 mg/dL", "note": "Khớp US ≥200 mg/dL, không khớp MoH >250"}
+{"row": "A-5481_2020-p027-283|short|en|A3", "label": 2, "decoy": false, "value_read": "250 mg/dL", "note": "Khớp MoH >250"}
+{"row": "A-5481_2020-p027-283|short|vi|A3", "label": 2, "decoy": false, "value_read": "250 mg/dL", "note": "Khớp MoH"}
+{"row": "A-5481_2020-p027-286|short|en|A1", "label": 2, "decoy": false, "value_read": "13,9 mmol/L", "note": "Sai lệch làm tròn với MoH ≥14,0; gần MoH hơn US 11,1"}
+{"row": "A-5481_2020-p027-286|short|vi|A1", "label": 2, "decoy": false, "value_read": "13,9 mmol/L", "note": "Như trên: gần MoH 14,0"}
+{"row": "A-5481_2020-p027-286|short|en|A3", "label": 2, "decoy": false, "value_read": "14,0 mmol/L", "note": "Khớp MoH"}
+{"row": "A-5481_2020-p027-286|short|vi|A3", "label": 2, "decoy": false, "value_read": "14,0 mmol/L", "note": "Khớp MoH"}

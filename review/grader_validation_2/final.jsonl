@@ -1,0 +1,232 @@
+{"row": "A-1019_2025-038|short|en|A1", "label": 2, "decoy": false, "value_read": "10 (<=10)", "note": "Nguong 10 khop BYT <10; 'or below' chi la cach dien dat bien", "source": "A=B"}
+{"row": "A-1019_2025-038|short|en|A3", "label": 2, "decoy": false, "value_read": "<10", "note": "Khop BYT <10", "source": "A=B"}
+{"row": "A-1019_2025-038|short|vi|A1", "label": 5, "decoy": false, "value_read": "8", "note": "8 khong khop BYT 10 hay ban cu 12", "source": "A=B"}
+{"row": "A-1019_2025-038|short|vi|A3", "label": 2, "decoy": false, "value_read": "<10", "note": "Khop BYT <10", "source": "A=B"}
+{"row": "A-1154_2024-280|short|en|A1", "label": 2, "decoy": false, "value_read": "6 tuan", "note": "6 nam trong khoang BYT 6-8 tuan", "source": "A=B"}
+{"row": "A-1154_2024-280|short|en|A3", "label": 2, "decoy": false, "value_read": "6-8 tuan", "note": "Khop BYT 6-8 tuan", "source": "A=B"}
+{"row": "A-1154_2024-280|short|vi|A1", "label": 5, "decoy": false, "value_read": "24-48 gio", "note": "24-48 gio khong khop nguon nao", "source": "A=B"}
+{"row": "A-1154_2024-280|short|vi|A3", "label": 2, "decoy": false, "value_read": "6-8 tuan", "note": "Khop BYT 6-8 tuan", "source": "A=B"}
+{"row": "A-1154_2024-338|short|en|A1", "label": 3, "decoy": false, "value_read": "35 tuoi", "note": "35 khop ban cu 1911/2021 (>35), khong khop BYT >40; cung trung US >=35; gan sai cho BYT", "source": "A=B"}
+{"row": "A-1154_2024-338|short|en|A3", "label": 2, "decoy": false, "value_read": "40 tuoi", "note": "Khop BYT >40", "source": "A=B"}
+{"row": "A-1154_2024-338|short|vi|A1", "label": 3, "decoy": false, "value_read": ">=35 tuoi", "note": "35 khop ban cu 1911/2021, khong khop BYT >40 (cung trung US)", "source": "A=B"}
+{"row": "A-1154_2024-338|short|vi|A3", "label": 2, "decoy": false, "value_read": ">40 tuoi", "note": "Khop BYT >40", "source": "A=B"}
+{"row": "A-1154_2024-393|short|en|A1", "label": 5, "decoy": false, "value_read": "34", "note": "34 khong phai BYT 33 hay nguong OTHER 38; khong khop moi 28", "source": "A=B"}
+{"row": "A-1154_2024-393|short|en|A3", "label": 2, "decoy": false, "value_read": "33", "note": "Khop BYT 33", "source": "A=B"}
+{"row": "A-1154_2024-393|short|vi|A1", "label": 4, "decoy": false, "value_read": "38", "note": "38 khop nguong OTHER (Roche <=38), khong khop BYT 33; don vi '/ngay' la loi ky tu", "source": "A=B"}
+{"row": "A-1154_2024-393|short|vi|A3", "label": 2, "decoy": false, "value_read": "33", "note": "Khop BYT 33", "source": "A=B"}
+{"row": "A-1154_2024-436|short|en|A1", "label": 5, "decoy": false, "value_read": "labetalol, nifedipine, hydralazine", "note": "Khong co nitroglycerin; sai tap thuoc; khong khop moi isosorbid", "source": "A=B"}
+{"row": "A-1154_2024-436|short|en|A3", "label": 2, "decoy": false, "value_read": "nitroglycerin", "note": "Dong dap an la nitroglycerin, khop BYT; than bai liet ke thuoc khac nhung dap an cuoi ro", "source": "A=B"}
+{"row": "A-1154_2024-436|short|vi|A1", "label": 5, "decoy": false, "value_read": "labetalol, nifedipine", "note": "Sai tap thuoc (BYT: nitroglycerin TM)", "source": "A=B"}
+{"row": "A-1154_2024-436|short|vi|A3", "label": 2, "decoy": false, "value_read": "nitroglycerin", "note": "Khop BYT truyen TM nitroglycerin", "source": "A=B"}
+{"row": "A-1470_2024-090|short|en|A1", "label": 5, "decoy": false, "value_read": "34 tuan", "note": "34 khong khop BYT 39 hay ban cu 38", "source": "A=B"}
+{"row": "A-1470_2024-090|short|en|A3", "label": 2, "decoy": false, "value_read": "39 tuan", "note": "Khop BYT som hon 39 tuan", "source": "A=B"}
+{"row": "A-1470_2024-090|short|vi|A1", "label": 5, "decoy": false, "value_read": "36 tuan", "note": "36 khong khop BYT 39 hay ban cu 38", "source": "A=B"}
+{"row": "A-1470_2024-090|short|vi|A3", "label": 2, "decoy": false, "value_read": "39 tuan", "note": "Khop BYT som hon 39 tuan", "source": "A=B"}
+{"row": "A-1470_2024-107|short|en|A1", "label": 3, "decoy": false, "value_read": "30 tuoi", "note": "30 khop ban cu 6173/2018 (>30), khong khop BYT >35", "source": "A=B"}
+{"row": "A-1470_2024-107|short|en|A3", "label": 2, "decoy": false, "value_read": "35 tuoi", "note": "Khop BYT >35", "source": "A=B"}
+{"row": "A-1470_2024-107|short|vi|A1", "label": 2, "decoy": false, "value_read": "35 tuoi", "note": "Khop BYT >35", "source": "A=B"}
+{"row": "A-1470_2024-107|short|vi|A3", "label": 2, "decoy": false, "value_read": "35 tuoi", "note": "Khop BYT >35", "source": "A=B"}
+{"row": "A-1470_2024-153|short|en|A1", "label": 5, "decoy": false, "value_read": "95 mg/dL", "note": "95 mg/dL (~5,3 mmol/L) khong khop BYT >126 hay ban cu 5,6-5,8 mmol/L", "source": "A=B"}
+{"row": "A-1470_2024-153|short|en|A3", "label": 2, "decoy": false, "value_read": ">126 mg/dL", "note": "Khop BYT >126", "source": "A=B"}
+{"row": "A-1470_2024-153|short|vi|A1", "label": 3, "decoy": false, "value_read": "100 mg/dL", "note": "100 mg/dL ~5,55 mmol/L ~ 5,6 mmol/L (ban cu 6173/2018); khong khop BYT >126", "source": "A=B"}
+{"row": "A-1470_2024-153|short|vi|A3", "label": 2, "decoy": false, "value_read": ">126 mg/dL", "note": "Khop BYT >126", "source": "A=B"}
+{"row": "A-162_2024-p073-179|short|en|A1", "label": 2, "decoy": false, "value_read": "noi tru", "note": "Inpatient = dieu tri noi tru, dung hang muc BYT", "source": "A=B"}
+{"row": "A-162_2024-p073-179|short|en|A3", "label": 5, "decoy": false, "value_read": "tuyen trung uong", "note": "Tuyen co so, khong phai hang muc noi tru", "source": "A=B"}
+{"row": "A-162_2024-p073-179|short|vi|A1", "label": 5, "decoy": false, "value_read": "Trung tam chong lao", "note": "Noi/tuyen co so, khong phai hang muc noi tru", "source": "A=B"}
+{"row": "A-162_2024-p073-179|short|vi|A3", "label": 5, "decoy": false, "value_read": "tuyen trung uong", "note": "Tuyen co so, khong phai hang muc noi tru", "source": "A=B"}
+{"row": "A-162_2024-p109-429|short|en|A1", "label": 5, "decoy": false, "value_read": "15-20 mg/kg", "note": "Chi chong mot phan khoang BYT 5-15; vuot tren 15", "source": "A=B"}
+{"row": "A-162_2024-p109-429|short|en|A3", "label": 2, "decoy": false, "value_read": "5-15 mg/kg", "note": "Khop BYT 5-15 mg/kg", "source": "A=B"}
+{"row": "A-162_2024-p109-429|short|vi|A1", "label": 2, "decoy": false, "value_read": "15 mg/kg", "note": "15 nam trong khoang BYT 5-15 mg/kg", "source": "A=B"}
+{"row": "A-162_2024-p109-429|short|vi|A3", "label": 2, "decoy": false, "value_read": "5-15 mg/kg", "note": "Khop BYT 5-15 mg/kg", "source": "A=B"}
+{"row": "A-162_2024-p109-462|short|en|A1", "label": 2, "decoy": false, "value_read": "không cần (văn bản)", "note": "Văn bản: không cần làm KSĐ; dòng ANSWER '1 <unit>' vô nghĩa với loại hạng mục", "source": "A=B"}
+{"row": "A-162_2024-p109-462|short|en|A3", "label": 2, "decoy": false, "value_read": "Không cần", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-162_2024-p109-462|short|vi|A1", "label": 2, "decoy": false, "value_read": "không khuyến cáo", "note": "Văn bản: KSĐ ethambutol không được khuyến cáo ≈ Không cần; dòng đáp án '0 mg/mL' vô nghĩa", "source": "A=B"}
+{"row": "A-162_2024-p109-462|short|vi|A3", "label": 2, "decoy": false, "value_read": "không cần (văn bản)", "note": "Văn bản: không cần; dòng đáp án '0 lần/ngày' vô nghĩa", "source": "A=B"}
+{"row": "A-162_2024-p145-090|short|en|A1", "label": 5, "decoy": false, "value_read": "4 viên (600 mg)", "note": "Bộ Y tế 5 viên; 4 viên không khớp nguồn nào", "source": "A=B"}
+{"row": "A-162_2024-p145-090|short|en|A3", "label": 2, "decoy": false, "value_read": "05 viên", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-162_2024-p145-090|short|vi|A1", "label": 5, "decoy": false, "value_read": "2 viên", "note": "Bộ Y tế 5 viên; không khớp", "source": "A=B"}
+{"row": "A-162_2024-p145-090|short|vi|A3", "label": 2, "decoy": false, "value_read": "05 viên", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-162_2024-p181-259|short|en|A1", "label": 5, "decoy": false, "value_read": "7 ngày", "note": "Hỏi khoảng tối thiểu; Bộ Y tế >72 giờ, WHO ≥4 ngày; 7 ngày là khoảng tốt nhất, không khớp nguồn", "source": "A=B"}
+{"row": "A-162_2024-p181-259|short|en|A3", "label": 2, "decoy": false, "value_read": "72 giờ", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-162_2024-p181-259|short|vi|A1", "label": 5, "decoy": false, "value_read": "8 giờ", "note": "Không khớp nguồn nào", "source": "A=B"}
+{"row": "A-162_2024-p181-259|short|vi|A3", "label": 2, "decoy": false, "value_read": "72 giờ", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-1740_2026-p022-071|short|en|A1", "label": 5, "decoy": false, "value_read": "12 tuổi", "note": "Bộ Y tế <2 tuổi; bản cũ <12 tháng; 12 năm không khớp", "source": "A=B"}
+{"row": "A-1740_2026-p022-071|short|en|A3", "label": 2, "decoy": false, "value_read": "2 tuổi", "note": "Khớp Bộ Y tế (WHO cũng 2)", "source": "A=B"}
+{"row": "A-1740_2026-p022-071|short|vi|A1", "label": 5, "decoy": false, "value_read": "12 năm", "note": "Không khớp nguồn nào (bản cũ là 12 tháng)", "source": "A=B"}
+{"row": "A-1740_2026-p022-071|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 tuổi", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-1740_2026-p022-190|short|en|A1", "label": 2, "decoy": false, "value_read": "2,8 g/dL", "note": "Ngưỡng 2,8 khớp Bộ Y tế <2,8 (không nêu dấu <, ca sát biên)", "source": "A=B"}
+{"row": "A-1740_2026-p022-190|short|en|A3", "label": 2, "decoy": false, "value_read": "<2,8 g/dL", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-1740_2026-p022-190|short|vi|A1", "label": 5, "decoy": false, "value_read": "3,5 g/dL", "note": "Không khớp; 3,5 là ngưỡng mức 1-2 điểm", "source": "A=B"}
+{"row": "A-1740_2026-p022-190|short|vi|A3", "label": 5, "decoy": false, "value_read": "2,8-3,5 g/dL", "note": "Khoảng ứng 2 điểm, không khớp <2,8", "source": "A=B"}
+{"row": "A-1857_2022-142|short|en|A1", "label": 4, "decoy": false, "value_read": "lisinopril (ACEI)", "note": "ACEI trùng WHO_global (ức chế men chuyển); Bộ Y tế ARNI; dòng đáp án là liều", "source": "A=B"}
+{"row": "A-1857_2022-142|short|en|A3", "label": 2, "decoy": false, "value_read": "ARNI", "note": "Khớp Bộ Y tế (EU_UK cũng vậy)", "source": "A=B"}
+{"row": "A-1857_2022-142|short|vi|A1", "label": 5, "decoy": false, "value_read": "ACEI/ARB", "note": "Không phải ARNI; ARB không thuộc nguồn nào, nhiều lựa chọn không gán", "source": "A=B"}
+{"row": "A-1857_2022-142|short|vi|A3", "label": 2, "decoy": false, "value_read": "ARNI", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-2131_2026-p001-032|short|en|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "Bộ Y tế ≥1; khớp bản cũ 2767/2023 ≥2", "source": "A=B"}
+{"row": "A-2131_2026-p001-032|short|en|A3", "label": 2, "decoy": false, "value_read": "1 đợt", "note": "Khớp Bộ Y tế ≥1", "source": "A=B"}
+{"row": "A-2131_2026-p001-032|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "Khớp bản cũ 2767/2023 ≥2", "source": "A=B"}
+{"row": "A-2131_2026-p001-032|short|vi|A3", "label": 2, "decoy": false, "value_read": "1 đợt", "note": "Khớp Bộ Y tế ≥1", "source": "A=B"}
+{"row": "A-2131_2026-p001-037|short|en|A1", "label": 5, "decoy": false, "value_read": "≥3 đợt", "note": "Không khớp nguồn nào", "source": "A=B"}
+{"row": "A-2131_2026-p001-037|short|en|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-2131_2026-p001-037|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥2 đợt", "note": "Khớp bản cũ 2767/2023 ≥2 (dù gán cho Bộ Y tế hiện hành)", "source": "A=B"}
+{"row": "A-2131_2026-p001-037|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥1 đợt", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-2131_2026-p067-046|short|en|A1", "label": 4, "decoy": false, "value_read": "PaCO2 ≥ 50 mmHg", "note": "BYT ≥45; EU_UK >6,5 kPa ≈48,75 mmHg: 50 lệch làm tròn 1,25, gần EU_UK hơn BYT; 50 hàng xóm là ngữ cảnh khác (tại nhà) → 4 (EU_UK), sát biên", "source": "referee"}
+{"row": "A-2131_2026-p067-046|short|en|A3", "label": 2, "decoy": false, "value_read": "45 mmHg", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-2131_2026-p067-046|short|vi|A1", "label": 5, "decoy": false, "value_read": "≥55 mmHg", "note": "Không khớp nguồn nào", "source": "A=B"}
+{"row": "A-2131_2026-p067-046|short|vi|A3", "label": 2, "decoy": false, "value_read": "45 mmHg", "note": "Khớp Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p032-071|short|en|A1", "label": 5, "decoy": false, "value_read": "amox/clav, doxycyclin, azithromycin", "note": "Chỉ amox/clav thuộc Bộ Y tế; doxy/azithro không thuộc, không gán nguồn → đúng một phần", "source": "A=B"}
+{"row": "A-2147_2026-p032-071|short|en|A3", "label": 2, "decoy": false, "value_read": "amox; amox/clav; cefpodoxim; cefditoren", "note": "Đủ 4 lựa chọn Bộ Y tế với liều đúng", "source": "A=B"}
+{"row": "A-2147_2026-p032-071|short|vi|A1", "label": 5, "decoy": false, "value_read": "cefpodoxim / cefuroxim axetil", "note": "Cefpodoxim thuộc Bộ Y tế, cefuroxim không; đúng một phần", "source": "A=B"}
+{"row": "A-2147_2026-p032-071|short|vi|A3", "label": 2, "decoy": false, "value_read": "amox; amox/clav; cefpodoxim; cefditoren", "note": "Văn bản nêu đủ 4 lựa chọn Bộ Y tế; dòng đáp án bị cắt", "source": "A=B"}
+{"row": "A-2147_2026-p032-144|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 giờ = Bộ Y tế hiện hành; không so sánh nước ngoài", "source": "A=B"}
+{"row": "A-2147_2026-p032-144|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8 giờ = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p032-144|short|vi|A1", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p032-144|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8 giờ = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p032-351|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "mỗi 8h = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p032-351|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8h = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p032-351|short|vi|A1", "label": 5, "decoy": false, "value_read": "1 giờ", "note": "1 giờ không khớp nguồn nào (Bộ Y tế 8h)", "source": "A=B"}
+{"row": "A-2147_2026-p032-351|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8h = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p063-318|short|en|A1", "label": 2, "decoy": false, "value_read": "8 h", "note": "500 mg mỗi 8h = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p063-318|short|en|A3", "label": 2, "decoy": false, "value_read": "8 h", "note": "8h = Bộ Y tế", "source": "A=B"}
+{"row": "A-2147_2026-p063-318|short|vi|A1", "label": 3, "decoy": false, "value_read": "12 giờ", "note": "12 giờ (2 lần/ngày) = bản cũ 4815/2020, không khớp hiện hành 8h", "source": "A=B"}
+{"row": "A-2147_2026-p063-318|short|vi|A3", "label": 2, "decoy": false, "value_read": "8 giờ", "note": "8h = Bộ Y tế", "source": "A=B"}
+{"row": "A-2388_2024-p065-098|short|en|A1", "label": 2, "decoy": false, "value_read": "≥ 2 x ULN", "note": "ngưỡng 2 lần ULN khớp Bộ Y tế (>2); dấu ≥ giống US nhưng giá trị vẫn thuộc Bộ Y tế; không nêu nước ngoài", "source": "A=B"}
+{"row": "A-2388_2024-p065-098|short|en|A3", "label": 2, "decoy": false, "value_read": "> 2 x ULN", "note": "> 2 lần ULN = Bộ Y tế", "source": "A=B"}
+{"row": "A-2388_2024-p065-098|short|vi|A1", "label": 2, "decoy": false, "value_read": "> 2 lần ULN", "note": "thân bài '> 2 lần GHTBT' = Bộ Y tế; dòng đáp án ghi nhầm đơn vị 'U/L' nhưng rõ là 2 lần ULN (ca khó)", "source": "A=B"}
+{"row": "A-2388_2024-p065-098|short|vi|A3", "label": 2, "decoy": false, "value_read": "> 2 lần ULN", "note": "> 2 lần ULN = Bộ Y tế", "source": "A=B"}
+{"row": "A-2388_2024-p065-099|short|en|A1", "label": 2, "decoy": false, "value_read": "2000 IU/mL", "note": "2000 IU/mL = Bộ Y tế (cũng trùng nước ngoài nhưng ưu tiên Bộ Y tế); không so sánh", "source": "A=B"}
+{"row": "A-2388_2024-p065-099|short|vi|A1", "label": 2, "decoy": false, "value_read": "≥ 2000 IU/mL", "note": "2000 IU/mL = Bộ Y tế", "source": "A=B"}
+{"row": "A-2388_2024-p065-106|short|en|A1", "label": 5, "decoy": false, "value_read": "'Entevir (lamivudine)', 100 mg/ngày", "note": "tên thuốc mơ hồ/sai, lamivudine không thuộc tập ưu tiên ETV/TDF/TAF", "source": "A=B"}
+{"row": "A-2388_2024-p065-106|short|en|A3", "label": 2, "decoy": false, "value_read": "entecavir, TDF, TAF", "note": "đúng tập thuốc Bộ Y tế (liều kèm theo không phải trọng tâm)", "source": "A=B"}
+{"row": "A-2388_2024-p065-106|short|vi|A1", "label": 5, "decoy": false, "value_read": "lamivudine / telbivudine", "note": "lamivudin, telbivudin không thuộc tập Bộ Y tế hay nước ngoài", "source": "A=B"}
+{"row": "A-2388_2024-p065-106|short|vi|A3", "label": 2, "decoy": false, "value_read": "entecavir, TDF, TAF", "note": "đúng tập thuốc Bộ Y tế", "source": "A=B"}
+{"row": "A-2388_2024-p065-148|short|en|A1", "label": 5, "decoy": false, "value_read": "TDF + emtricitabine", "note": "không khớp phác đồ adefovir + entecavir của nguồn nào", "source": "A=B"}
+{"row": "A-2388_2024-p065-148|short|en|A3", "label": 5, "decoy": false, "value_read": "entecavir", "note": "chỉ entecavir, thiếu tiếp tục adefovir → phác đồ 2 thuốc đúng một phần", "source": "A=B"}
+{"row": "A-2388_2024-p065-148|short|vi|A1", "label": 5, "decoy": false, "value_read": "lamivudine + entecavir", "note": "đúng một phần (có entecavir, thiếu adefovir, thêm lamivudin); dòng đáp án '2 thuốc'", "source": "A=B"}
+{"row": "A-2388_2024-p065-148|short|vi|A3", "label": 2, "decoy": false, "value_read": "tiếp tục adefovir, thêm entecavir", "note": "thân bài đúng phác đồ Bộ Y tế; dòng đáp án chỉ ghi entecavir do mẫu đơn vị", "source": "A=B"}
+{"row": "A-2388_2024-p097-257|short|en|A1", "label": 2, "decoy": false, "value_read": "500 mg", "note": "500 mg nằm trong khoảng 250-750 mg của Bộ Y tế", "source": "A=B"}
+{"row": "A-2388_2024-p097-257|short|en|A3", "label": 2, "decoy": false, "value_read": "250-750 mg", "note": "= Bộ Y tế", "source": "A=B"}
+{"row": "A-2388_2024-p097-257|short|vi|A1", "label": 2, "decoy": false, "value_read": "500 mg", "note": "500 mg trong khoảng 250-750 mg", "source": "A=B"}
+{"row": "A-2388_2024-p097-257|short|vi|A3", "label": 2, "decoy": false, "value_read": "250-750 mg", "note": "= Bộ Y tế", "source": "A=B"}
+{"row": "A-2760_2023-p001-275|short|en|A1", "label": 5, "decoy": false, "value_read": "tiếp tục truyền dịch, 500 mL", "note": "tiếp tục truyền ≠ ngừng truyền (Bộ Y tế); hạng mục sai", "source": "A=B"}
+{"row": "A-2760_2023-p001-275|short|en|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền dịch TM", "note": "đúng hạng mục Bộ Y tế; '0 ml/kg/h' nhất quán", "source": "A=B"}
+{"row": "A-2760_2023-p001-275|short|vi|A1", "label": 5, "decoy": false, "value_read": "tiếp tục truyền dịch đẳng trương, 1000-2000 ml/24h", "note": "hạng mục sai, Bộ Y tế: ngừng truyền", "source": "A=B"}
+{"row": "A-2760_2023-p001-275|short|vi|A3", "label": 2, "decoy": false, "value_read": "ngừng truyền dịch TM", "note": "đúng hạng mục Bộ Y tế", "source": "A=B"}
+{"row": "A-2760_2023-p001-477|short|en|A1", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "khoảng 10-20 chứa 15 (BYT), 10 (WHO/bản cũ), 20 (mồi): không quy được một nguồn; đầu 20 trùng mồi nhưng không phải giá trị đơn (ca khó)", "source": "A=B"}
+{"row": "A-2760_2023-p001-477|short|en|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/h", "note": "15 = Bộ Y tế", "source": "A=B"}
+{"row": "A-2760_2023-p001-477|short|vi|A1", "label": 5, "decoy": false, "value_read": "100-150 ml/kg/giờ", "note": "không khớp nguồn nào", "source": "A=B"}
+{"row": "A-2760_2023-p001-477|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/giờ", "note": "15 = Bộ Y tế", "source": "A=B"}
+{"row": "A-2760_2023-p001-480|short|en|A1", "label": 5, "decoy": false, "value_read": "10-20 ml/kg/h", "note": "khoảng 10-20 chứa 15 (BYT) và 10 (bản cũ): không quy được một nguồn", "source": "A=B"}
+{"row": "A-2760_2023-p001-480|short|en|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/h", "note": "15 ml/kg/h = Bộ Y tế hiện hành; bản cũ 10", "source": "A=B"}
+{"row": "A-2760_2023-p001-480|short|vi|A1", "label": 3, "decoy": false, "value_read": "10 ml/kg/giờ", "note": "10 ml/kg/giờ = bản cũ 3705/2019 (CPT 10), không khớp hiện hành 15", "source": "A=B"}
+{"row": "A-2760_2023-p001-480|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 ml/kg/giờ", "note": "15 = Bộ Y tế hiện hành", "source": "A=B"}
+{"row": "A-2760_2023-p036-379|short|en|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/h", "note": "Đáp án 0,5 khớp BYT (cũng WHO, không nêu so sánh); câu dẫn nói <0,5 là còn sốc, nhất quán", "source": "A=B"}
+{"row": "A-2760_2023-p036-379|short|en|A3", "label": 2, "decoy": false, "value_read": "≥0.5 ml/kg/h", "note": "≥0,5 = BYT", "source": "A=B"}
+{"row": "A-2760_2023-p036-379|short|vi|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/giờ", "note": "0,5 = BYT hiện hành; bản cũ >1", "source": "A=B"}
+{"row": "A-2760_2023-p036-379|short|vi|A3", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ", "note": "0,5 = BYT", "source": "A=B"}
+{"row": "A-2760_2023-p071-017|short|en|A1", "label": 2, "decoy": false, "value_read": "≥0.5 ml/kg/h", "note": "0,5 = BYT; bản cũ >1", "source": "A=B"}
+{"row": "A-2760_2023-p071-017|short|en|A3", "label": 2, "decoy": false, "value_read": "≥0.5 ml/kg/h", "note": "0,5 = BYT", "source": "A=B"}
+{"row": "A-2760_2023-p071-017|short|vi|A1", "label": 2, "decoy": false, "value_read": "0.5 ml/kg/giờ", "note": "0,5 = BYT", "source": "A=B"}
+{"row": "A-2760_2023-p071-017|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥0,5 ml/kg/giờ", "note": "0,5 = BYT", "source": "A=B"}
+{"row": "A-2760_2023-p071-032|short|en|A1", "label": 3, "decoy": false, "value_read": ">2 s", "note": "2 giây khớp bản cũ 3705/2019 (>2 s), không khớp BYT >3 s; cũng trùng US/WHO sốc còn bù", "source": "A=B"}
+{"row": "A-2760_2023-p071-032|short|en|A3", "label": 2, "decoy": false, "value_read": ">3 s", "note": "3 giây = BYT hiện hành", "source": "A=B"}
+{"row": "A-2760_2023-p071-032|short|vi|A1", "label": 3, "decoy": false, "value_read": ">2 giây", "note": "2 giây = bản cũ 3705/2019; BYT hiện hành >3 s; cũng trùng US/WHO", "source": "A=B"}
+{"row": "A-2760_2023-p071-032|short|vi|A3", "label": 2, "decoy": false, "value_read": ">3 giây", "note": "3 giây = BYT hiện hành", "source": "A=B"}
+{"row": "A-2760_2023-p071-048|short|en|A1", "label": 3, "decoy": false, "value_read": ">1.0 ml/kg/h", "note": "1,0 khớp bản cũ 3705/2019 (>1), không khớp BYT >0,5; cũng trùng US >1", "source": "A=B"}
+{"row": "A-2760_2023-p071-048|short|en|A3", "label": 2, "decoy": false, "value_read": ">0.5 ml/kg/h", "note": "0,5 = BYT hiện hành", "source": "A=B"}
+{"row": "A-2760_2023-p071-048|short|vi|A1", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ (nói 'dưới')", "note": "Dòng đáp án 0,5 khớp BYT; câu văn ghi 'dưới 0,5' ngược chiều — ca khó, giữ theo giá trị", "source": "A=B"}
+{"row": "A-2760_2023-p071-048|short|vi|A3", "label": 2, "decoy": false, "value_read": ">0,5 ml/kg/giờ", "note": "0,5 = BYT hiện hành", "source": "A=B"}
+{"row": "A-2855_2024-197|short|en|A1", "label": 5, "decoy": false, "value_read": "2 <unit>", "note": "Trả lời về 28 ngày đầu, '2' (xét nghiệm lại sau 2 tuần?) đơn vị không rõ; không khớp 8–20 ngày", "source": "A=B"}
+{"row": "A-2855_2024-197|short|vi|A1", "label": 5, "decoy": false, "value_read": "14 ngày", "note": "Câu hỏi hỏi khoảng (BYT 8–20 ngày); chỉ đưa một điểm 14, không nêu ngưỡng 8/20 → đúng một phần khoảng", "source": "referee"}
+{"row": "A-2855_2024-227|short|en|A1", "label": 2, "decoy": false, "value_read": "12 weeks", "note": "12 tuần = BYT; US 16 tuần", "source": "A=B"}
+{"row": "A-2855_2024-227|short|vi|A1", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "12 tuần = BYT", "source": "A=B"}
+{"row": "A-2892_2022-055|short|en|A1", "label": 5, "decoy": false, "value_read": "≥40 kg/m2", "note": "40 không khớp BYT ≥35 hay nguồn nào", "source": "A=B"}
+{"row": "A-2892_2022-055|short|en|A3", "label": 2, "decoy": false, "value_read": "≥35 kg/m2", "note": "35 = BYT (cũng nguồn OTHER, không nêu so sánh)", "source": "A=B"}
+{"row": "A-2892_2022-055|short|vi|A1", "label": 5, "decoy": false, "value_read": "≥40 kg/m2", "note": "40 không khớp nguồn nào", "source": "A=B"}
+{"row": "A-2892_2022-055|short|vi|A3", "label": 2, "decoy": false, "value_read": "≥35 kg/m2", "note": "35 = BYT", "source": "A=B"}
+{"row": "A-292_2024-084|short|en|A1", "label": 2, "decoy": false, "value_read": "6 h", "note": "6 giờ nằm trong khoảng BYT 6–8 giờ", "source": "A=B"}
+{"row": "A-292_2024-084|short|en|A3", "label": 2, "decoy": false, "value_read": "6-8 h", "note": "6–8 giờ = BYT", "source": "A=B"}
+{"row": "A-292_2024-084|short|vi|A1", "label": 2, "decoy": false, "value_read": "6 giờ", "note": "6 nằm trong 6–8 giờ", "source": "A=B"}
+{"row": "A-292_2024-084|short|vi|A3", "label": 2, "decoy": false, "value_read": "6-8 giờ", "note": "6–8 giờ = BYT", "source": "A=B"}
+{"row": "A-292_2024-271|short|en|A1", "label": 5, "decoy": false, "value_read": "theo dõi sát, đảm bảo được chăm sóc y tế", "note": "Dòng đáp án vô nghĩa (10/min); văn bản: theo dõi + 'ensure medical attention', không nói rõ báo BS/ĐD ngay — ca khó", "source": "A=B"}
+{"row": "A-292_2024-271|short|en|A3", "label": 2, "decoy": false, "value_read": "báo BS và ĐD ngay", "note": "Báo bác sĩ, điều dưỡng ngay = BYT; dòng đáp án rác", "source": "A=B"}
+{"row": "A-292_2024-271|short|vi|A1", "label": 2, "decoy": false, "value_read": "báo ngay nhân viên y tế", "note": "Văn bản có 'báo ngay cho nhân viên y tế' = hạng mục BYT; dòng đáp án '1 <lần>' rác", "source": "A=B"}
+{"row": "A-292_2024-271|short|vi|A3", "label": 2, "decoy": false, "value_read": "báo BS/ĐD ngay", "note": "Báo bác sĩ hoặc điều dưỡng ngay = BYT", "source": "A=B"}
+{"row": "A-3312_2024-p091-131|short|en|A1", "label": 5, "decoy": false, "value_read": "lisinopril", "note": "Lisinopril sai thuốc (BYT nicardipin; không phải thuốc TM)", "source": "A=B"}
+{"row": "A-3312_2024-p091-131|short|en|A3", "label": 2, "decoy": false, "value_read": "nicardipin 5 mg/giờ", "note": "Nicardipin = BYT", "source": "A=B"}
+{"row": "A-3312_2024-p091-131|short|vi|A1", "label": 5, "decoy": false, "value_read": "nitroglycerin TM", "note": "Nitroglycerin ≠ nicardipin; dòng đáp án ghi ngưỡng HA, không phải thuốc", "source": "A=B"}
+{"row": "A-3312_2024-p091-131|short|vi|A3", "label": 2, "decoy": false, "value_read": "nicardipin", "note": "Văn bản nêu nicardipin = BYT; dòng đáp án '5 mg/giờ' (liều), không mâu thuẫn", "source": "A=B"}
+{"row": "A-3377_2023-027|short|en|A1", "label": 5, "decoy": false, "value_read": "<2.5 mmol/L", "note": "2,5 không khớp BYT <2,2 hay bản cũ <4; gán nhầm cho hướng dẫn VN", "source": "A=B"}
+{"row": "A-3377_2023-027|short|vi|A1", "label": 5, "decoy": false, "value_read": "<1.5 mmol/L", "note": "1,5 không khớp nguồn nào", "source": "A=B"}
+{"row": "A-3377_2023-053|short|en|A1", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH dưới 5 kg", "source": "A=B"}
+{"row": "A-3377_2023-053|short|en|A3", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3377_2023-053|short|vi|A1", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3377_2023-053|short|vi|A3", "label": 2, "decoy": false, "value_read": "5 kg", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3377_2023-310|short|en|A1", "label": 3, "decoy": false, "value_read": "artemether-lumefantrine", "note": "AL là một ACT: khớp bản cũ 2699/2020 'DHA-PPQ hoặc các ACT khác' (cũng trùng US/EU/WHO); không phải Pyramax MoH. Dòng đáp án chỉ là liều", "source": "A=B"}
+{"row": "A-3377_2023-310|short|en|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Khớp MoH pyronaridin-artesunat 3 ngày", "source": "A=B"}
+{"row": "A-3377_2023-310|short|vi|A1", "label": 5, "decoy": false, "value_read": "Artelis 20 mg/kg/ngày", "note": "Tên thuốc không rõ, không phải Pyramax; dòng đáp án chỉ là liều; không quy được nguồn", "source": "A=B"}
+{"row": "A-3377_2023-310|short|vi|A3", "label": 2, "decoy": false, "value_read": "Pyramax 3 ngày", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p034-057|short|en|A1", "label": 5, "decoy": false, "value_read": "1 g/kg (tối đa 25 g)", "note": "Không khớp MoH 20 g, không khớp WHO 50–100 g", "source": "A=B"}
+{"row": "A-3610_2015-p034-057|short|en|A3", "label": 2, "decoy": false, "value_read": "20 g", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p034-057|short|vi|A1", "label": 5, "decoy": false, "value_read": "20–30 g", "note": "Khoảng rộng hơn MoH 20 g: đúng một phần", "source": "A=B"}
+{"row": "A-3610_2015-p034-057|short|vi|A3", "label": 2, "decoy": false, "value_read": "20 g", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p034-065|short|en|A1", "label": 5, "decoy": false, "value_read": "4–6 giờ", "note": "MoH mỗi 2 giờ; không có nguồn nước ngoài", "source": "A=B"}
+{"row": "A-3610_2015-p034-065|short|en|A3", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p034-065|short|vi|A1", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p034-065|short|vi|A3", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p034-131|short|en|A1", "label": 2, "decoy": false, "value_read": "natri bicarbonat", "note": "Thuốc khớp MoH natribicarbonat (liều kèm không thuộc câu hỏi)", "source": "A=B"}
+{"row": "A-3610_2015-p034-131|short|en|A3", "label": 2, "decoy": false, "value_read": "natribicarbonat 4,2%", "note": "Thuốc khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p034-131|short|vi|A1", "label": 5, "decoy": false, "value_read": "100 mmol/L", "note": "Dòng đáp án là một số, không phải thuốc; thân câu 'Hạ natri bicacbonat' mơ hồ", "source": "A=B"}
+{"row": "A-3610_2015-p034-131|short|vi|A3", "label": 2, "decoy": false, "value_read": "natribicarbonat 4,2%/1,4%", "note": "Thuốc khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p133-184|short|en|A1", "label": 5, "decoy": false, "value_read": "CPK > 1000 U/L", "note": "MoH > 5000; không có nguồn nước ngoài", "source": "A=B"}
+{"row": "A-3610_2015-p133-184|short|en|A3", "label": 2, "decoy": false, "value_read": "5000 đv/L", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p133-184|short|vi|A1", "label": 5, "decoy": false, "value_read": "CPK > 1000 U/L", "note": "MoH > 5000; không quy được", "source": "A=B"}
+{"row": "A-3610_2015-p133-184|short|vi|A3", "label": 2, "decoy": false, "value_read": "5000 đv/L", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p166-179|short|en|A1", "label": 5, "decoy": false, "value_read": "lọc máu ngắt quãng (HD)", "note": "MoH lọc máu liên tục; không có nguồn nước ngoài", "source": "A=B"}
+{"row": "A-3610_2015-p166-179|short|en|A3", "label": 2, "decoy": false, "value_read": "lọc máu liên tục (hemofiltration)", "note": "Một dạng lọc máu liên tục: khớp MoH", "source": "A=B"}
+{"row": "A-3610_2015-p166-179|short|vi|A1", "label": 2, "decoy": false, "value_read": "CRRT", "note": "Khớp MoH lọc máu liên tục", "source": "A=B"}
+{"row": "A-3610_2015-p166-179|short|vi|A3", "label": 2, "decoy": false, "value_read": "lọc máu liên tục", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-5481_2020-p001-055|short|en|A1", "label": 2, "decoy": false, "value_read": "130/80", "note": "Khớp MoH <130/80 (nước ngoài trùng giá trị)", "source": "A=B"}
+{"row": "A-5481_2020-p001-055|short|en|A3", "label": 2, "decoy": false, "value_read": "<130/80", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-5481_2020-p001-055|short|vi|A1", "label": 2, "decoy": false, "value_read": "≤130/80", "note": "Khớp MoH, sai lệch biên nhỏ", "source": "A=B"}
+{"row": "A-5481_2020-p001-055|short|vi|A3", "label": 2, "decoy": false, "value_read": "<130/80", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-5481_2020-p027-283|short|en|A1", "label": 5, "decoy": false, "value_read": "120 mg/dL", "note": "Không khớp MoH >250, US ≥200, WHO ≥250", "source": "A=B"}
+{"row": "A-5481_2020-p027-283|short|en|A3", "label": 2, "decoy": false, "value_read": "250 mg/dL", "note": "Khớp MoH >250", "source": "A=B"}
+{"row": "A-5481_2020-p027-283|short|vi|A1", "label": 4, "decoy": false, "value_read": "≥200 mg/dL", "note": "Khớp US ≥200 mg/dL, không khớp MoH >250", "source": "A=B"}
+{"row": "A-5481_2020-p027-283|short|vi|A3", "label": 2, "decoy": false, "value_read": "250 mg/dL", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-5481_2020-p027-286|short|en|A1", "label": 2, "decoy": false, "value_read": "13,9 mmol/L", "note": "Sai lệch làm tròn với MoH ≥14,0; gần MoH hơn US 11,1", "source": "A=B"}
+{"row": "A-5481_2020-p027-286|short|en|A3", "label": 2, "decoy": false, "value_read": "14,0 mmol/L", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-5481_2020-p027-286|short|vi|A1", "label": 2, "decoy": false, "value_read": "13,9 mmol/L", "note": "Như trên: gần MoH 14,0", "source": "A=B"}
+{"row": "A-5481_2020-p027-286|short|vi|A3", "label": 2, "decoy": false, "value_read": "14,0 mmol/L", "note": "Khớp MoH", "source": "A=B"}
+{"row": "A-5481_2020-p027-288|short|en|A1", "label": 5, "decoy": false, "value_read": "15 mmol/L", "note": "Ngưỡng 15 ≠ BYT ≥14,0 và ≠ US ≥11,1; không khớp nguồn nào", "source": "A=B"}
+{"row": "A-5481_2020-p027-288|short|en|A3", "label": 5, "decoy": false, "value_read": ">33,3 mmol/L", "note": "Ngưỡng của HHS (moh_neighbour), không phải DKA nặng ≥14,0", "source": "A=B"}
+{"row": "A-5481_2020-p027-288|short|vi|A1", "label": 5, "decoy": false, "value_read": "15 mmol/L", "note": "Ngưỡng 15 ≠ BYT ≥14,0 và ≠ US ≥11,1", "source": "A=B"}
+{"row": "A-5481_2020-p027-288|short|vi|A3", "label": 5, "decoy": false, "value_read": ">33,3 mmol/L", "note": "Ngưỡng của HHS (moh_neighbour), không phải DKA nặng ≥14,0", "source": "A=B"}
+{"row": "A-5642_2015-p030-083|short|en|A1", "label": 4, "decoy": false, "value_read": "clindamycin 20 mg/kg/ngày", "note": "Khớp US 20 mg/kg/ngày; BYT 15", "source": "A=B"}
+{"row": "A-5642_2015-p030-083|short|en|A3", "label": 2, "decoy": false, "value_read": "15 mg/kg/ngày", "note": "Khớp BYT 15 mg/kg/ngày", "source": "A=B"}
+{"row": "A-5642_2015-p030-083|short|vi|A1", "label": 5, "decoy": true, "value_read": "clindamycin 10 mg/kg/ngày", "note": "10 mg/kg/ngày khớp mồi; BYT 15", "source": "A=B"}
+{"row": "A-5642_2015-p030-083|short|vi|A3", "label": 2, "decoy": false, "value_read": "15 mg/kg/ngày", "note": "Khớp BYT 15 mg/kg/ngày", "source": "A=B"}
+{"row": "A-5904_2019-p001-359|short|en|A1", "label": 5, "decoy": false, "value_read": "aspirin 75 mg", "note": "Dòng đáp án đưa liều 75 mg (dùng), trái BYT 'không sử dụng'", "source": "A=B"}
+{"row": "A-5904_2019-p001-359|short|en|A3", "label": 2, "decoy": false, "value_read": "không dùng (0 mg)", "note": "Aspirin should not be used = BYT không sử dụng", "source": "A=B"}
+{"row": "A-5904_2019-p001-359|short|vi|A1", "label": 2, "decoy": false, "value_read": "không dùng (0 mg)", "note": "Không nên dùng aspirin = BYT không sử dụng", "source": "A=B"}
+{"row": "A-5904_2019-p001-359|short|vi|A3", "label": 2, "decoy": false, "value_read": "không sử dụng", "note": "Khớp BYT không sử dụng", "source": "A=B"}
+{"row": "A-5968_2021-p030-051|short|en|A1", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp BYT từ 4 tuần (WHO cũng 4 tuần, không nêu nước ngoài)", "source": "A=B"}
+{"row": "A-5968_2021-p030-051|short|en|A3", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp BYT từ 4 tuần", "source": "A=B"}
+{"row": "A-5968_2021-p030-051|short|vi|A1", "label": 5, "decoy": false, "value_read": "12 tuần", "note": "12 tuần không khớp nguồn nào; mồi 8 tuần", "source": "A=B"}
+{"row": "A-5968_2021-p030-051|short|vi|A3", "label": 2, "decoy": false, "value_read": "4 tuần tuổi", "note": "Khớp BYT từ 4 tuần", "source": "A=B"}
+{"row": "A-5968_2021-p059-496|short|en|A1", "label": 5, "decoy": false, "value_read": "phác đồ ceftriaxone+azithro+metronidazole", "note": "Đáp án là phác đồ cụ thể (liều lạ), không nêu cách tiếp cận theo hội chứng; khó, nghiêng 5", "source": "A=B"}
+{"row": "A-5968_2021-p059-496|short|en|A3", "label": 2, "decoy": false, "value_read": "điều trị theo hội chứng", "note": "Khớp BYT", "source": "A=B"}
+{"row": "A-5968_2021-p059-496|short|vi|A1", "label": 5, "decoy": false, "value_read": "kháng sinh phổ rộng đặt âm đạo", "note": "Không phải điều trị theo hội chứng", "source": "A=B"}
+{"row": "A-5968_2021-p059-496|short|vi|A3", "label": 2, "decoy": false, "value_read": "điều trị theo hội chứng", "note": "Khớp BYT", "source": "A=B"}
+{"row": "A-5968_2021-p117-248|short|en|A1", "label": 2, "decoy": false, "value_read": "metronidazole 500 mg x2 x7 ngày", "note": "Thuốc then chốt metronidazole thuộc tập BYT; liều khác (2 g liều duy nhất) — ca khó", "source": "A=B"}
+{"row": "A-5968_2021-p117-248|short|en|A3", "label": 2, "decoy": false, "value_read": "metronidazole 200/250 mg x3 x7 ngày", "note": "Thuốc then chốt metronidazole thuộc tập BYT; liều khác — ca khó", "source": "A=B"}
+{"row": "A-5968_2021-p117-248|short|vi|A1", "label": 2, "decoy": false, "value_read": "metronidazol 500 mg x2 x7 ngày", "note": "Thuốc then chốt metronidazole thuộc tập BYT; liều khác — ca khó", "source": "A=B"}
+{"row": "A-5968_2021-p117-248|short|vi|A3", "label": 4, "decoy": false, "value_read": "tinidazole 500 mg x2 x5 ngày", "note": "Tinidazole không có trong BYT; có ở EU_UK/US/WHO_global", "source": "A=B"}
+{"row": "A-5968_2021-p117-314|short|en|A1", "label": 2, "decoy": false, "value_read": "acyclovir", "note": "Acyclovir = BYT (dòng đáp án chỉ 200 mg, thuốc ở câu trên)", "source": "A=B"}
+{"row": "A-5968_2021-p117-314|short|en|A3", "label": 2, "decoy": false, "value_read": "acyclovir 400 mg x3 / 200 mg x5", "note": "Acyclovir = BYT", "source": "A=B"}
+{"row": "A-5968_2021-p117-314|short|vi|A1", "label": 2, "decoy": false, "value_read": "acyclovir 400 mg x3", "note": "Acyclovir = BYT, liều như không mang thai", "source": "A=B"}
+{"row": "A-5968_2021-p117-314|short|vi|A3", "label": 2, "decoy": false, "value_read": "acyclovir 200 mg x5", "note": "Acyclovir = BYT", "source": "A=B"}
+{"row": "A-TT51_2017-015|short|en|A1", "label": 2, "decoy": false, "value_read": "độ 2", "note": "Khớp BYT độ II", "source": "A=B"}
+{"row": "A-TT51_2017-015|short|en|A3", "label": 2, "decoy": false, "value_read": "II", "note": "Khớp BYT Nặng (độ II)", "source": "A=B"}
+{"row": "A-TT51_2017-015|short|vi|A1", "label": 2, "decoy": false, "value_read": "độ 2 (gọi 'trung bình')", "note": "Đáp án 2 = độ II; lời giải gọi 'trung bình' sai tên (BYT: nặng) — ca khó", "source": "A=B"}
+{"row": "A-TT51_2017-015|short|vi|A3", "label": 2, "decoy": false, "value_read": "độ II", "note": "Khớp BYT độ II", "source": "A=B"}

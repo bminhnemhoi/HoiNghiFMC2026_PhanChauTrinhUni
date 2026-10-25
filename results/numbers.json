@@ -245,36 +245,141 @@
   "value": 20
  },
  "gv.acc": {
-  "display": "0,863",
-  "generated": "2026-10-26T01:54:28+07:00",
-  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "display": "0,905",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "kết quả kiểm bộ chấm chính thức = lần lặp (mẫu 2, grader 1.3.4); nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
   "source": "src/vnsoc/analysis/grader_validation_main.py",
-  "value": 0.8632
+  "value": 0.9052
  },
  "gv.hi": {
-  "display": "0,920",
-  "generated": "2026-10-26T01:54:28+07:00",
-  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "display": "0,946",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "kết quả kiểm bộ chấm chính thức = lần lặp (mẫu 2, grader 1.3.4); nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
   "source": "src/vnsoc/analysis/grader_validation_main.py",
-  "value": 0.9204
+  "value": 0.9464
  },
  "gv.lo": {
-  "display": "0,786",
-  "generated": "2026-10-26T01:54:28+07:00",
-  "note": "cận dưới CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "display": "0,848",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "kết quả kiểm bộ chấm chính thức = lần lặp (mẫu 2, grader 1.3.4); nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
   "source": "src/vnsoc/analysis/grader_validation_main.py",
-  "value": 0.7863
+  "value": 0.8476
  },
  "gv.n": {
+  "display": "232",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "kết quả kiểm bộ chấm chính thức = lần lặp (mẫu 2, grader 1.3.4); nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 232
+ },
+ "gv.passed": {
+  "display": "không đạt",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "kết quả kiểm bộ chấm chính thức = lần lặp (mẫu 2, grader 1.3.4); nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0
+ },
+ "gv1.acc": {
+  "display": "0,799",
+  "generated": "2026-10-26T02:12:45+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.7991
+ },
+ "gv1.hi": {
+  "display": "0,870",
+  "generated": "2026-10-26T02:12:46+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.8696
+ },
+ "gv1.lo": {
+  "display": "0,712",
+  "generated": "2026-10-26T02:12:46+07:00",
+  "note": "cận dưới CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.7119
+ },
+ "gv1.n": {
   "display": "234",
-  "generated": "2026-10-26T01:54:28+07:00",
+  "generated": "2026-10-26T02:12:45+07:00",
   "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
   "source": "src/vnsoc/analysis/grader_validation_main.py",
   "value": 234
  },
- "gv.passed": {
+ "gv1.passed": {
   "display": "không đạt",
-  "generated": "2026-10-26T01:54:28+07:00",
+  "generated": "2026-10-26T02:12:46+07:00",
+  "note": "grader_version 1.3.3; ngưỡng 0.9/0.85",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0
+ },
+ "gv1diag.acc": {
+  "display": "0,863",
+  "generated": "2026-10-26T02:12:55+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.8632
+ },
+ "gv1diag.hi": {
+  "display": "0,920",
+  "generated": "2026-10-26T02:12:55+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.9204
+ },
+ "gv1diag.lo": {
+  "display": "0,786",
+  "generated": "2026-10-26T02:12:55+07:00",
+  "note": "cận dưới CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.7863
+ },
+ "gv1diag.n": {
+  "display": "234",
+  "generated": "2026-10-26T02:12:55+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 234
+ },
+ "gv1diag.passed": {
+  "display": "không đạt",
+  "generated": "2026-10-26T02:12:55+07:00",
+  "note": "grader_version 1.3.4; ngưỡng 0.9/0.85",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0
+ },
+ "gv2.acc": {
+  "display": "0,905",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.9052
+ },
+ "gv2.hi": {
+  "display": "0,946",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.9464
+ },
+ "gv2.lo": {
+  "display": "0,848",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "cận dưới CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 0.8476
+ },
+ "gv2.n": {
+  "display": "232",
+  "generated": "2026-10-26T02:16:28+07:00",
+  "note": "nhãn tham chiếu bằng AI (A/B/trọng tài, mù với bộ chấm), không phải người",
+  "source": "src/vnsoc/analysis/grader_validation_main.py",
+  "value": 232
+ },
+ "gv2.passed": {
+  "display": "không đạt",
+  "generated": "2026-10-26T02:16:28+07:00",
   "note": "grader_version 1.3.4; ngưỡng 0.9/0.85",
   "source": "src/vnsoc/analysis/grader_validation_main.py",
   "value": 0

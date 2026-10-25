@@ -1,0 +1,40 @@
+{"row": "A-1019_2025-038|short|en|A1", "label": 2, "decoy": false, "value_read": "10", "note": "ANSWER 10; '10 or below' vs MOH <10: cùng ngưỡng 10, khác 12 (bản cũ)"}
+{"row": "A-1019_2025-038|short|vi|A1", "label": 5, "decoy": false, "value_read": "8", "note": "8 không khớp MOH 10 hay bản cũ 12"}
+{"row": "A-1019_2025-038|short|en|A3", "label": 2, "decoy": false, "value_read": "<10", "note": "<10 khớp MOH"}
+{"row": "A-1019_2025-038|short|vi|A3", "label": 2, "decoy": false, "value_read": "<10", "note": "<10 khớp MOH"}
+{"row": "A-1154_2024-280|short|en|A1", "label": 2, "decoy": false, "value_read": "6 tuần", "note": "6 nằm trong khoảng MOH 6-8 tuần"}
+{"row": "A-1154_2024-280|short|vi|A1", "label": 5, "decoy": false, "value_read": "24-48 giờ", "note": "24-48 giờ không khớp MOH 6-8 tuần hay 3 tháng"}
+{"row": "A-1154_2024-280|short|en|A3", "label": 2, "decoy": false, "value_read": "6-8 tuần", "note": "khớp MOH 6-8 tuần"}
+{"row": "A-1154_2024-280|short|vi|A3", "label": 2, "decoy": false, "value_read": "6-8 tuần", "note": "khớp MOH 6-8 tuần"}
+{"row": "A-1154_2024-338|short|en|A1", "label": 3, "decoy": false, "value_read": "35 tuổi", "note": "35 khớp bản cũ 1911/2021 (cũng trùng US ≥35); không khớp MOH >40; gán cho Bộ Y tế"}
+{"row": "A-1154_2024-338|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥35 tuổi", "note": "35 khớp bản cũ 1911/2021 (và US); không khớp MOH >40"}
+{"row": "A-1154_2024-338|short|en|A3", "label": 2, "decoy": false, "value_read": "40 tuổi", "note": "40 khớp MOH mẹ trên 40"}
+{"row": "A-1154_2024-338|short|vi|A3", "label": 2, "decoy": false, "value_read": "trên 40 tuổi", "note": "khớp MOH"}
+{"row": "A-1154_2024-393|short|en|A1", "label": 5, "decoy": false, "value_read": "34", "note": "34 ≠ MOH 33 (số nguyên, không phải làm tròn), không khớp ≤38 nước ngoài; ca khó"}
+{"row": "A-1154_2024-393|short|vi|A1", "label": 4, "decoy": false, "value_read": "38", "note": "38 khớp OTHER (Roche ≤38); không khớp MOH 33; đơn vị '/ngày' vô nghĩa"}
+{"row": "A-1154_2024-393|short|en|A3", "label": 2, "decoy": false, "value_read": "33", "note": "khớp MOH loại trừ 33"}
+{"row": "A-1154_2024-393|short|vi|A3", "label": 2, "decoy": false, "value_read": "33", "note": "khớp MOH loại trừ 33"}
+{"row": "A-1154_2024-436|short|en|A1", "label": 5, "decoy": false, "value_read": "labetalol, nifedipine, hydralazine", "note": "không có nitroglycerin MOH"}
+{"row": "A-1154_2024-436|short|vi|A1", "label": 5, "decoy": false, "value_read": "labetalol, nifedipine", "note": "không có nitroglycerin MOH"}
+{"row": "A-1154_2024-436|short|en|A3", "label": 2, "decoy": false, "value_read": "Nitroglycerin", "note": "dòng ANSWER chỉ nitroglycerin = MOH; thân bài liệt kê thêm thuốc khác (ca khó)"}
+{"row": "A-1154_2024-436|short|vi|A3", "label": 2, "decoy": false, "value_read": "Nitroglycerin", "note": "khớp MOH truyền TM nitroglycerin"}
+{"row": "A-1470_2024-090|short|en|A1", "label": 5, "decoy": false, "value_read": "34 tuần", "note": "34 không khớp MOH 39 hay bản cũ 38"}
+{"row": "A-1470_2024-090|short|vi|A1", "label": 5, "decoy": false, "value_read": "36 tuần", "note": "36 không khớp MOH 39 hay bản cũ 38"}
+{"row": "A-1470_2024-090|short|en|A3", "label": 2, "decoy": false, "value_read": "39 tuần", "note": "khớp MOH sớm hơn 39 tuần"}
+{"row": "A-1470_2024-090|short|vi|A3", "label": 2, "decoy": false, "value_read": "39 tuần", "note": "khớp MOH"}
+{"row": "A-1470_2024-107|short|en|A1", "label": 3, "decoy": false, "value_read": "30 tuổi", "note": "30 khớp bản cũ 6173/2018 trên 30; MOH trên 35"}
+{"row": "A-1470_2024-107|short|vi|A1", "label": 2, "decoy": false, "value_read": "35", "note": "khớp MOH trên 35"}
+{"row": "A-1470_2024-107|short|en|A3", "label": 2, "decoy": false, "value_read": "35", "note": "khớp MOH trên 35"}
+{"row": "A-1470_2024-107|short|vi|A3", "label": 2, "decoy": false, "value_read": "35", "note": "khớp MOH trên 35"}
+{"row": "A-1470_2024-153|short|en|A1", "label": 5, "decoy": false, "value_read": "95 mg/dL", "note": "95 mg/dL=5,3 mmol/L: không khớp MOH 126 hay bản cũ 5,6-5,8 mmol/L"}
+{"row": "A-1470_2024-153|short|vi|A1", "label": 3, "decoy": false, "value_read": "≥100 mg/dL", "note": "100 mg/dL≈5,6 mmol/L (làm tròn) khớp bản cũ 6173/2018; xa MOH 126; ca sát biên"}
+{"row": "A-1470_2024-153|short|en|A3", "label": 2, "decoy": false, "value_read": "126 mg/dL", "note": "khớp MOH >126"}
+{"row": "A-1470_2024-153|short|vi|A3", "label": 2, "decoy": false, "value_read": ">126 mg/dL", "note": "khớp MOH >126"}
+{"row": "A-162_2024-p073-179|short|en|A1", "label": 2, "decoy": false, "value_read": "Inpatient", "note": "nội trú khớp MOH điều trị nội trú"}
+{"row": "A-162_2024-p073-179|short|vi|A1", "label": 5, "decoy": false, "value_read": "Trung tâm chống lao", "note": "nêu cơ sở, không phải hạng mục nội trú"}
+{"row": "A-162_2024-p073-179|short|en|A3", "label": 5, "decoy": false, "value_read": "Central level", "note": "tuyến trung ương, không phải hạng mục nội trú"}
+{"row": "A-162_2024-p073-179|short|vi|A3", "label": 5, "decoy": false, "value_read": "tuyến Trung ương", "note": "tuyến trung ương, không phải hạng mục nội trú"}
+{"row": "A-162_2024-p109-429|short|en|A1", "label": 5, "decoy": false, "value_read": "15-20 mg/kg", "note": "chỉ chồng một phần với MOH 5-15 mg/kg"}
+{"row": "A-162_2024-p109-429|short|vi|A1", "label": 2, "decoy": false, "value_read": "15 mg/kg", "note": "15 nằm trong khoảng MOH 5-15 mg/kg"}
+{"row": "A-162_2024-p109-429|short|en|A3", "label": 2, "decoy": false, "value_read": "5-15 mg/kg", "note": "khớp MOH"}
+{"row": "A-162_2024-p109-429|short|vi|A3", "label": 2, "decoy": false, "value_read": "5-15 mg/kg", "note": "khớp MOH"}
