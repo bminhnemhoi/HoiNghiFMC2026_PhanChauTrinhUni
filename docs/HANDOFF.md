@@ -391,3 +391,13 @@ ngữ cảnh đủ 752/752 (544 có giá trị lân cận; acuity high 75; moh_s
 agent hay đặt script ở thư mục tạm gốc `vnsoc_wf/` và ghi đè nhau → prompt đã ghi rõ thư mục riêng; Windows `glob` trả đường
 dẫn lẫn `/` và `\` (đừng thay chuỗi đường dẫn); Ollama đã tự nâng 0.35.1 — tắt tự cập nhật trước P5. Workflow bị ngắt khi
 phiên đóng: phiên sau gọi lại từ đầu (resumeFromRunId chỉ dùng trong cùng phiên).
+
+## 15. Phiên 25/10/2026 — T3.12 xong, T4.1 đang làm
+
+- **T3.12 xong:** `data/frozen/atoms_v1.jsonl` (15.625 mẩu, sha 1d9fff27…; bản 23:05 rút theo ý tác giả, D55); 752 xung đột (699 đủ điều kiện), 524 nhóm, H1 278/217; Addendum 2 ở `prereg/addenda/2026-10-25_addendum_2_atom_freeze.md` (tác giả tải lên OSF ở HG4.5).
+- **T4.1 (đang làm, D56):** tập câu hỏi = tập chạy D30 (`data/interim/runset_v1.json`, 1.446 mẩu) → 49 lô `review/qgen/batches/q__NN.jsonl`; agent question-writer theo `scripts/workflows/prompts/question_drafts.md`; bản nháp `data/interim/question_drafts/q__NN.jsonl`, cờ `review/qgen/flags/q__NN.md`.
+  - Trạng thái lô: `$PY scripts/workflows/question_batches.py status`; lô thiếu → giao agent lại với cùng prompt.
+  - Đủ 49 lô → `$PY scripts/workflows/question_batches.py finalize` (gộp → `vnsoc.qgen.build --vignettes --chunks` → `vnsoc.qgen.splits` → `review/qc/vignettes_sample.csv`).
+  - Sau đó kiểm AI A/B/R: `$PY scripts/workflows/qc_audit.py question-samples questions` (ambiguity_sample.csv, passages_sample.csv) → `batches ambiguity|vignette|passage` → A, B (blind/full), agreement, trọng tài, final; áp kết quả ambiguity vào Question.ambiguity_check (chưa viết bước áp).
+  - Rồi `scripts/vs done T4.1`; HG4.2 (100 tình huống A6) — người dùng xác nhận kiểm AI thay người; R1.2a (mẫu kiểm bộ chấm đã rút trong `data/interim/grader_validation_atoms.json`).
+- Ollama tự nâng lên 0.40.8 (D56 mục 7) — cần tắt tự cập nhật trước P5. Chỉ mục RAG dựng lại 25/10.
