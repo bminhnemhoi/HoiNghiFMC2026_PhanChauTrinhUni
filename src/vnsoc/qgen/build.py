@@ -125,6 +125,8 @@ def build_all(atoms: list[dict], drafts: dict[str, dict], seed: int, words: tupl
             qc_rows.append({"question_id": pid, "ok": not bad, "issues": "; ".join(bad),
                             "passage_has_alt_value": ";".join(alt), "passage_ocr": ocr,
                             "note": "trang OCR: kiểm tay với ảnh trang" if ocr else ""})
+            if lab:                                    # the A3 item fails QC: no oracle passage for this atom
+                pid = None
         except Exception as e:  # noqa: BLE001
             qc_rows.append({"question_id": pid, "ok": False, "issues": f"không tạo được đoạn A3: {e}"})
             pid = None

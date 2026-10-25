@@ -285,6 +285,7 @@ def test_build_records_option_rank_and_flags_a3_label_values(monkeypatch, capsys
     rank = by["P-t-01|mcq|vi|o0"]["option_rank"]
     assert sorted(rank.split("<")) == ["decoy", "filler", "foreign", "vn"]
     assert build.edge_summary(qc).startswith("trắc nghiệm num/bp có nước ngoài: 1 mẩu")
+    assert all(q["oracle_passage_id"] is None for q in qs)          # the failed A3 item: no A3 run for this atom
 
 
 def test_build_vignettes_ambiguity_gold_and_drop(monkeypatch):
