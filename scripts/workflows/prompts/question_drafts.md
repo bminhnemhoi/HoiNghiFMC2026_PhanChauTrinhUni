@@ -85,5 +85,6 @@ liệu mẩu (không sửa được bằng câu chữ) → giữ bản nháp t�
 
 ## Báo cáo (câu trả lời cuối, ngắn)
 Số mẩu, số `drop` (lý do), số lỗi QC còn lại (mã câu + lý do), 5 ví dụ (short_vi, vignette_vi), mẩu cần xem kỹ ở
-HG4.2, lỗi dữ liệu mẩu phát hiện được (không sửa mẩu). Không dán toàn bộ tệp. Bản EN do bạn dịch; mã so số/phủ định/quần
+HG4.2, lỗi dữ liệu mẩu phát hiện được (không sửa mẩu). Ghi CÙNG các cờ đó (mẩu cần xem kỹ, lỗi dữ liệu mẩu, chỗ gượng do required_terms) vào
+`review/qgen/flags/<LÔ>.md` (một gạch đầu dòng mỗi mẩu). Không dán toàn bộ tệp. Bản EN do bạn dịch; mã so số/phủ định/quần
 thể VI↔EN (không có bước dịch ngược riêng).
