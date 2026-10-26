@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-26T10:48:48+07:00",
+ "updated": "2026-10-26T11:00:31+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -120,7 +120,9 @@
   "T1.12",
   "HG1.12",
   "T7.2P",
-  "HG7.2P"
+  "HG7.2P",
+  "T1.13",
+  "HG1.13"
  ],
  "tasks": {
   "T0.1": {
@@ -4388,6 +4390,72 @@
    "history": [
     {
      "t": "2026-10-26T10:48:47+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T1.13": {
+   "id": "T1.13",
+   "title": "FMC: bản thảo toàn văn tiếng Việt, bản đầu (chỉ thí điểm + thiết kế) theo mẫu toàn văn — HẠN nội bộ 7/11, gửi trước 17h00 10/11/2026",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T1.12"
+   ],
+   "outputs": [
+    "manuscript/build/fmc/fulltext"
+   ],
+   "acceptance": "manuscript/build/fmc/fulltext/ có DOCX từ mẫu a_mau_hoi_nghi/*Full-Text*: <=5 trang A4 kể cả tóm tắt, bảng, hình, tài liệu; lề trên/dưới 2 cm, trái 2,5, phải 2; Times New Roman, tiêu đề 13, thân 12, giãn 1,15, căn đều; bảng và tài liệu cỡ 11; <=4 bảng/hình (tên bảng trên, tên hình dưới); Tóm tắt VI + Abstract EN <=250 từ, thống nhất với bản T1.12; I–V theo mẫu, Bàn luận viết liền; 10–15 tài liệu Vancouver, tất cả qua scripts/verify_citations.py; số qua registry (make verify qua); ghi 'AI kiểm, chưa có bác sĩ duyệt'; cuối bài ghi 'chưa đăng trên tạp chí khoa học trong nước hoặc quốc tế'; script đếm trang (docx→pdf) <=5",
+   "check": "ls manuscript/build/fmc/fulltext/*.docx >/dev/null",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T11:00:31+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG1.13": {
+   "id": "HG1.13",
+   "title": "Duyệt và gửi toàn văn (.docx) trả lời email FMC — HẠN 17h00 10/11/2026",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [
+    "T1.13"
+   ],
+   "outputs": [],
+   "acceptance": "",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Đọc manuscript/build/fmc/fulltext/*.docx (và PDF), góp ý trước 8/11 nếu cần sửa; gửi bằng cách trả lời email FMC 17/10 (nội dung email trong manuscript/build/fmc/fulltext/email_reply.txt). Báo: XONG HG1.13 <ngày giờ gửi>",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T11:00:31+07:00",
      "event": "add",
      "note": ""
     }
