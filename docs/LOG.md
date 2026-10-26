@@ -154,3 +154,11 @@
 - 2026-10-26T08:54:00+07:00 · thêm task R2.10 · Kiểm tương đương Modal cho vistral_7b (A2 lấy mẫu, có tính giá) + so sánh laptop chạy lại với chính nó
 - 2026-10-26T08:54:01+07:00 · thêm task R2.11 · Gộp yêu cầu minor hội đồng M2
 - 2026-10-26T08:54:11+07:00 · T4.6 XONG · Hội đồng agent mốc M2 (trước khi chạy chính) — vòng 1
+- 2026-10-26T09:03:14+07:00 · TẠM DỪNG (state/PAUSE)
+- 2026-10-26T10:48:46+07:00 · thêm task T1.12 · FMC: abstract hoàn thiện theo hướng dẫn mới (<=250 từ mỗi ngôn ngữ, hình thức POSTER, mã P5) — DOCX VI+EN, HẠN gửi 17h 01/11/2026
+- 2026-10-26T10:48:47+07:00 · thêm task HG1.12 · Gửi abstract hoàn thiện (.docx) trả lời email FMC — HẠN 17h00 01/11/2026
+- 2026-10-26T10:48:47+07:00 · thêm task T7.2P · FMC: E-Poster A0 dọc (84,1×118,9 cm) theo mẫu PPTX của hội nghị — bản VI, HẠN nội bộ 25/11, gửi trước 17h 30/11/2026
+- 2026-10-26T10:48:47+07:00 · thêm task HG7.2P · Duyệt và gửi E-Poster trả lời email FMC — HẠN 17h00 30/11/2026
+- 2026-10-26T10:48:48+07:00 · T7.2 bỏ qua · Hội nghị duyệt hình thức POSTER (email FMC 17/10/2026, mã P5), không báo cáo miệng; thay bằng T7.2P (E-Poster) + HG7.2P
+- 2026-10-26T11:00:31+07:00 · thêm task T1.13 · FMC: bản thảo toàn văn tiếng Việt, bản đầu (chỉ thí điểm + thiết kế) theo mẫu toàn văn — HẠN nội bộ 7/11, gửi trước 17h00 10/11/2026
+- 2026-10-26T11:00:31+07:00 · thêm task HG1.13 · Duyệt và gửi toàn văn (.docx) trả lời email FMC — HẠN 17h00 10/11/2026
