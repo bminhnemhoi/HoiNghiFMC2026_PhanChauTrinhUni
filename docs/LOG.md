@@ -133,3 +133,7 @@
 - 2026-10-26T01:29:13+07:00 · R1.2b bắt đầu · Kiểm bộ chấm 1.3.0 trên tập giữ riêng (mẩu ngoài thí điểm) theo ngưỡng đăng ký trước
 - 2026-10-26T02:07:39+07:00 · GPU laptop R1.2b mẫu 2: qwen3:8b Q4_K_M, Ollama 0.40.8, 232 yêu cầu, 734 giây (0,20 giờ), 7.875 token ra
 - 2026-10-26T02:16:46+07:00 · R1.2b XONG · Kiểm bộ chấm 1.3.0 trên tập giữ riêng (mẩu ngoài thí điểm) theo ngưỡng đăng ký trước
+- 2026-10-26T08:00:36+07:00 · HG4.2 (người dùng) XONG · Người dùng xác nhận 26/10/2026: chấp nhận kiểm AI 100 tình huống A6 (92/100 đạt; A/B/trọng tài, không phải người) — review/qc/vignettes_checked.csv, state/gates/HG4.2_ai.md
+- 2026-10-26T08:00:50+07:00 · T4.3 bắt đầu · Đóng băng câu hỏi + quy tắc chấm + điều kiện; addendum đăng ký trước
+- 2026-10-26T08:17:41+07:00 · ĐÓNG BĂNG questions: questions_v1.jsonl, grading_v1.yaml, conditions_v1.yaml
+- 2026-10-26T08:19:01+07:00 · T4.3 XONG · Đóng băng câu hỏi + quy tắc chấm + điều kiện; addendum đăng ký trước

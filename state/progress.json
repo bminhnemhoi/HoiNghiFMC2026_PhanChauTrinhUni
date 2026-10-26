@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-26T02:16:46+07:00",
+ "updated": "2026-10-26T08:19:01+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -1785,12 +1785,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T00:09:59+07:00",
      "event": "wait_for",
      "note": "T4.1b"
+    },
+    {
+     "t": "2026-10-26T08:00:36+07:00",
+     "event": "human_done",
+     "note": "Người dùng xác nhận 26/10/2026: chấp nhận kiểm AI 100 tình huống A6 (92/100 đạt; A/B/trọng tài, không phải người) — review/qc/vignettes_checked.csv, state/gates/HG4.2_ai.md"
     }
    ],
    "note": "",
@@ -1827,7 +1832,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-09-27T01:13:58+07:00",
@@ -1838,6 +1843,16 @@
      "t": "2026-10-26T00:09:59+07:00",
      "event": "wait_for",
      "note": "T4.1b"
+    },
+    {
+     "t": "2026-10-26T08:00:50+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-10-26T08:19:01+07:00",
+     "event": "done",
+     "note": ""
     }
    ],
    "note": "",

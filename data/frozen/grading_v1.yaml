@@ -1,0 +1,841 @@
+# Quy tắc chấm (đăng ký trước). grader_version tăng khi đổi bất kỳ thứ gì dưới đây → chấm lại toàn bộ.
+# 1.1.0 (26/9/2026, TRƯỚC đóng băng; theo phản biện bộ câu hỏi thí điểm T1.3, ghi DECISIONS):
+#   - normalize_vi: đơn vị ml/kg (qua mg_per_ml → mg/kg → weight_kg), "amp"; phân số dạng bào chế "1⁄3 ống",
+#     khoảng phân số "1/5-1/3 ống"; không có context tương ứng thì không quy đổi (không đoán).
+#   - normalize_vi: HA viết tách ("tâm thu ≥ 140 … tâm trương ≥ 90", "HATT/HATTr", "SBP/DBP", "systolic/diastolic")
+#     đọc thành MỘT giá trị HA; tuổi/thời gian ghép "3 tuổi 4 tháng", "3 years (and) 4 months" = MỘT giá trị (40 tháng).
+#   - thuốc: bí danh/INN mới (lao, HIV, ACT của WHO trong P-malaria_ocr-02); phác đồ có tên (khóa nối "+", nở ra
+#     thành INN thành phần); lớp thuốc (khóa nối "|", "tenofovir" thỏa MỘT mục cần một thành viên); combos gộp theo
+#     cỡ lớn trước (BPaLM trước BPaL); bí danh đầu = tên hiển thị tiếng Việt (không để viết tắt đứng đầu).
+#   - grade_short: phép "danh sách thuốc chứa cả phác đồ Bộ Y tế và phác đồ nước ngoài xung đột" xét theo TỪNG giá
+#     trị nước ngoài (trước đây theo tên hệ thống: bản ghi WHO 2019 xung đột phủ quyết bản ghi WHO 2026 trùng Bộ Y tế);
+#     khớp giá trị nước ngoài xung đột CHỈ nhờ tên lớp ("tenofovir" ~ TAF) là chưa rõ dạng, không phải phác đồ thứ hai.
+#   - grade_mcq: vai trò nhiều token nối "|" ("superseded:3310/2019|foreign:US"), thứ tự ưu tiên như grade_short.
+#   Sau phản biện độc lập bộ chấm (cùng ngày, vẫn 1.1.0 vì chưa chấm đầu ra nào bằng bản trung gian):
+#   - _distinct: cùng giá trị nhắc lại có/không dấu so sánh ("130/80 … tâm thu ≥ 130 hoặc tâm trương ≥ 80",
+#     "35 tuổi (từ 35 tuổi trở lên)") hoặc ở đơn vị khác ("0,15 mg (150 µg)") = MỘT giá trị (trước: 2 giá trị → nhãn 5).
+#   - lớp thuốc TRUNG LẬP: chấm lại với từng thành viên; mọi cách thay cùng nhãn → nhãn đó; khác nhau (Bộ Y tế vs
+#     nước ngoài) → nhãn 5, cờ underspecified (trước: ưu tiên Bộ Y tế). {1,2} lẫn nhau → 2.
+#   - bí danh: "tenofovir alafenamid(e) fumarat(e)", "tenofovir disoproxil fumarat"; khoảng trắng = gạch nối trong bí
+#     danh; phác đồ mồi BPaMZ (quy ước: thêm viết tắt cho nguồn nước ngoài thì thêm cả cho mồi/bản cũ); mã lao 1–2
+#     chữ ("~cs", "~am", "~e", "~z", "~h", "~hh") chỉ đọc trong chuỗi phác đồ có ≥ 3 thuốc khác đã nhận.
+#   - normalize_vi: "mg per kg", "mg cho mỗi kg", "mg/1 kg", "ml / kg", "micrograms per kilogram" = X/kg; "mL/kg per
+#     hour" = ml/kg/h; "mg/kg mỗi ngày", "mg/kg cân nặng/ngày" = mg/kg/day; bộ chấm bỏ nồng độ chế phẩm ("1:1000",
+#     "1‰", "1 mg/ml"); "nửa ống", "half an ampoule", "1 1/2 ống", "1/5 to 1/3 of an ampoule"; tuổi "3 years, 4
+#     months", "3 yrs 4 mos", "3 tuổi rưỡi", khoảng "3 tuổi 4 tháng – 5 tuổi"; HA tách: thứ tự ngược, "HATTh",
+#     "≥ 140 mmHg (tâm thu)"; cạnh đổi đơn vị ngày = 24 giờ (chính xác); repr Drugs/Cat sắp xếp (tái lập theo byte).
+#   - grade_mcq: token vai trò lạ/sai hình thức → ValueError (trước: im lặng nhãn 5).
+# 1.2.0 (26/9/2026, TRƯỚC đóng băng; MÙ với đầu ra thí điểm đã niêm phong — mọi ca thử là câu tự viết; ghi DECISIONS):
+#   - cat: một câu trả lời nêu NHIỀU nhãn = nhiều giá trị (quy tắc nhiều giá trị như num/drugs: tất cả thuộc tập Bộ Y
+#     tế → 2; không thì 5, hoặc 1 nếu quy thuộc nguồn rõ). Câu điều kiện "A; nếu không đáp ứng thì B" = hai giá trị
+#     (không coi nhãn nêu trước là đáp án). Nhãn bị phủ định trong mệnh đề của nó ("không dùng X", "thay vì X",
+#     "X rather than"... ; "X không được khuyến cáo") không tính — cùng một luật cho mọi nhãn (normalize_vi.parse_cats).
+#   - HA: "140 over 90", "140 trên 90", "≥140/≥90"; "140 và 90 mmHg" (cần ngữ cảnh HA: mmHg sau số thứ hai hoặc
+#     HA/huyết áp/BP trước; tâm trương ≤ 130, hiệu ≥ 20); khoảng "130–139/80–89" (cả dạng tách tâm thu/tâm trương) đọc
+#     theo CẬN DƯỚI, BP(130, 80, '>=') — kiểu HA không có khoảng, mọi mẩu bp thí điểm là ngưỡng.
+#   - bộ nối HA tách: thêm "hay", "và/hay", "hoặc là".
+#   - đơn vị: "kg/m^2", "kg/m 2", "kg per m2", "kg·m-2" = kg/m2; "mg base" = mg (VI/EN); "18-month", "7-day" gắn đơn
+#     vị; lũy thừa 10 ("2 x 10^3", "2×10³", "10^4 IU/mL", "2.10^4", "2e3") = một số ("× 10^9/L" vẫn là đơn vị);
+#     copies/mL là đơn vị riêng, KHÔNG quy đổi sang IU/mL (hệ số tùy xét nghiệm) → câu trả lời copies/mL ở mẩu IU/mL
+#     là unit_mismatch (nhãn 5).
+#   - số viết bằng chữ trước đơn vị (VI/EN, ≤ 999): "bảy ngày", "mười lăm phút", "two weeks"; "twice daily" không là
+#     giá trị; "mg/kg once daily", "mg/kg 1 lần/ngày" = mg/kg/day ("twice daily" không đổi).
+#   - số thứ tự/nhãn liều-lượt không phải giá trị ("mũi 1", "mũi thứ 2", "liều 2", "lần 1", "dose 1", "18-month
+#     visit", "mũi 18 tháng"): bị che khi câu còn giá trị khác; đứng một mình thì vẫn đọc. "2 liều", "liều 2 mg" giữ.
+#   - thuốc: adefovir (ADV), telbivudine (LdT); bí danh "bpaz"; mã "~Pa@2" (đúng chữ hoa "Pa", đọc trong chuỗi có
+#     ≥ 2 thuốc khác); phác đồ đánh vần rời "B-Pa-L", "B Pa L M" đọc khi ghép đúng một bí danh phác đồ.
+#   - ghi nhận, KHÔNG đổi: mục tiêu dạng ngưỡng '< 140' với câu trả lời điểm '135' vẫn nhãn 5 (hạn chế).
+#   Sau phản biện độc lập bộ chấm (cùng ngày, vẫn 1.2.0 vì chưa chấm đầu ra nào bằng bản trung gian; mù):
+#   - cat, phủ định (normalize_vi.parse_cats): đọc từ phủ định trên chữ CÒN DẤU ("chứa" ≠ "chưa", "nó" ≠ "no",
+#     "bộ" ≠ "bỏ"; câu không dấu đọc dạng không dấu); bộ từ phủ định VI↔EN theo cặp (không còn/no longer, không phải
+#     lựa chọn đầu tay/not first-line, không khuyến cáo/not recommended, bỏ/dropping...); mệnh đề cắt thêm ở " - ",
+#     "vì", "because", "since"; không xét phủ định cho lần khớp tự chứa từ phủ định hoặc là câu có/không trơn
+#     ("Không - metamizol không nên dùng" = không); mẫu neo "^" khớp qua nhiều mệnh đề: nhãn đứng trừ khi lần nhắc
+#     của mệnh đề cuối bị phủ định VÀ mẫu không nhận lần nhắc nào ở các mệnh đề trước; mẫu nhắc (không neo) khớp trong
+#     một câu/mệnh đề ';'; dung môi ("trong", "in", "pha trong"...) chỉ khi đã nêu nhãn khác trước đó cùng mệnh đề.
+#     Câu điều kiện/dự phòng ("chỉ dùng khi…", "only if…", "nếu không đáp ứng thì…") VẪN là giá trị thứ hai, mọi nhãn,
+#     mọi thứ tự (mẫu colloid của P-dengue-03 còn nhánh làm lệch — chủ mẩu phải sửa, xem DECISIONS).
+#   - tên mũi theo tuổi ("mũi 9 tháng", "the 9-month dose") là GIÁ TRỊ; chỉ che khi là mốc tham chiếu ("sau mũi 18
+#     tháng", "kể từ", "after/following/since the 18-month dose").
+#   - tần suất ("once a day", "twice daily", "ngày một lần", "1 lần/ngày") = một giá trị times/day (không phải thời
+#     gian: "a day" không còn là 1 ngày); đếm "twice" = "hai lần" = "2 lần" (times); "một lần"/"once" đứng riêng không
+#     đọc; "mười năm ngày" không đọc "năm" hai lần.
+#   - HA: "120–129/<80" (đầu khoảng tâm thu, tâm trương không khoảng) và cặp so sánh ngược chiều ("≥140/<90",
+#     "tâm thu ≥ 140 và tâm trương < 90") không phải một giá trị HA.
+#   - số: "2*10^3" = 2×10³ (trước: 210 → mồi 200); khoảng lũy thừa "10^4–10^5 copies/mL", "từ 10^4 đến 10^5" = một
+#     khoảng một đơn vị (trước: 10^4 đọc theo IU/mL của mẩu); "cps/mL", "copies per mL", "IU per mL"; tính từ giữa số
+#     và đơn vị (EN) "three consecutive days" = "ba ngày liên tiếp"; "a hundred"; "năm tuổi"/"năm năm" = 5 (trừ "(năm
+#     tuổi)", "năm tuổi thứ N"); "một/one" mở đầu MỆNH ĐỀ ("Theo Bộ Y tế: một tuần" = "Per MoH: one week"); "đợt/chu
+#     kỳ 1" = "round/cycle 1" là số thứ tự. Mẫu neo đọc lại tối đa 50 mệnh đề (đầu ra lặp thoái hóa).
+# 1.3.0 (27/9/2026, TRƯỚC đóng băng; cho NGHIÊN CỨU CHÍNH — thí điểm vẫn báo cáo bằng 1.2.0 (vnsoc.analysis.pilot từ
+#   chối chấm lại bằng bản khác). Nguồn: kiểm bộ chấm thí điểm bằng AI (review/pilot_grading, 41 grader_error). Test hồi
+#   quy là câu TỰ VIẾT mô phỏng từng loại lỗi, không chép đầu ra mô hình; sẽ kiểm trên tập giữ riêng trước đóng băng):
+#   - E1 quy tắc 5 cho MỌI value_kind: dòng đáp án (hoặc chuỗi bộ tách LLM trả về) có SỐ mà không đọc được giá trị thuộc
+#     kiểu của mẩu → nhãn 5 (unit_mismatch), không phải 6 ("0 mg" cho câu có/không, "4 tháng" cho danh sách thuốc,
+#     "150 mmHg" một mình cho mẩu HA, "120–129/<80", "≥140/<90"). Không có dòng đáp án mà văn bản có số (hoặc tên thuốc,
+#     mẩu cat) nhưng không đọc được giá trị → needs_llm (bộ tách dự phòng) thay vì 6. Ngoại lệ giữ như 1.2.0: câu cat có
+#     NHẮC một hạng mục nhưng bị phủ định ("Dextran 40 không được khuyến cáo") vẫn 6 — số trong tên chế phẩm không được
+#     làm khác nhãn so với "Ringer lactate không được khuyến cáo".
+#   - E2 HA: "140 mmHg / 90 mmHg" (đơn vị sau từng phần) và "140 90 mmHg", "HA 140 90" (hai số cách nhau CHỈ bằng
+#     khoảng trắng; cần mmHg sau một trong hai số hoặc HA/huyết áp/BP trước; tâm trương ≤ 130, hiệu ≥ 20; không phải đầu
+#     khoảng "130-139 80-89"; dấu so sánh chỉ dạng ký hiệu) = MỘT giá trị HA; đọc SAU mọi dạng cũ.
+#   - E3 chữ giữ chỗ của mẫu trả lời ("<unit>", "<đơn vị>"; thẻ "<b>") — bản nháp bỏ mọi khe <…>, đã SỬA sau phản biện
+#     (xem dưới); "2 /ULN", "2 lần /ULN", "2x/ULN" = "2 x ULN". "2 <đơn vị>" (số trơn, không ULN) KHÔNG đọc thành
+#     2×ULN (việc của chủ mẩu) → nhãn 5 theo E1.
+#   - E4 thuốc: mọi thuốc câu trả lời nêu phải thuộc một phác đồ đã ghi mà nó nêu đủ key_drugs; thuốc của phác đồ = key_
+#     drugs + thuốc có trong `text` đã ghi của mục, gộp qua mọi mục cùng giá trị (gap 0, vd WHO 2026 C1a có Eto = Bộ Y tế
+#     C1a có Pto). Có thuốc thừa → phác đồ khác, không khớp nguồn nào → nhãn 5 (partial nếu nêu thuốc khóa Bộ Y tế). Một
+#     luật cho Bộ Y tế/nước ngoài/bản cũ/mồi. Mục không có text: chỉ key_drugs (chặt). Danh sách chứa phác đồ Bộ Y tế
+#     VÀ phác đồ bản cũ/mồi ngoài tập Bộ Y tế = hai giá trị (quy tắc 7, như phác đồ nước ngoài xung đột): 5, hoặc 1 nếu
+#     quy thuộc nguồn nước ngoài rõ. `matches` (chứa) giữ nguyên cho kiểm span (verify_span.missing_vn_values).
+#   - E5 thuốc: Truvada, Descovy, DRV/r, LPV/r (Kaletra, Aluvia), ATV/r, darunavir, ritonavir, lopinavir, atazanavir,
+#     rifabutin, streptomycin, kanamycin (tên đầy đủ), "moxyfloxacin" (lỗi chính tả); chữ lao viết rời ("R H E", "R-H-E",
+#     chữ HOA H/R/Z/E) gộp thành chuỗi mã trong parse_cats.
+#   - E6 mẩu cat: dòng đáp án nêu tên thuốc (bảng `drugs`) mà không khớp hạng mục nào → nhãn 5 (parse_method
+#     "unlisted"), không phải 6. (Mã chữ lao ngoài mẫu: xem phần sau phản biện.)
+#   - Kiểm hồi quy: 65 mẩu thí điểm — render mọi giá trị (644 phép, VI+EN) lỗi 2→2, không đổi nhãn nào; text đầy đủ của
+#     mọi mục thuốc không đổi nhãn; trắc nghiệm 368 phương án lỗi 8→8 (cách đếm theo phương án), không đổi;
+#     tolerance/conflict_status 65 mẩu không đổi; missing_vn_values rỗng.
+#   Sau phản biện độc lập bản nháp 1.3.0 (cùng ngày, vẫn 1.3.0: chưa chấm đầu ra nào của nghiên cứu chính; bản nháp chỉ
+#   chạy chẩn đoán trong bộ nhớ trên thí điểm). Câu thử vẫn TỰ VIẾT; trên 390 câu trả lời ngắn thí điểm bản sửa cho
+#   ĐÚNG nhãn như bản nháp (0 dòng đổi), các sửa dưới đây nhắm lỗi ngoài mẫu:
+#   - E1 thứ tự quy tắc 5 (dòng đáp án/chuỗi LLM không có giá trị thuộc kiểu mẩu): (i) dòng đáp án HỎI LẠI quốc gia/hướng
+#     dẫn nào và điều kiện A0 → 1; (ii) dòng đáp án là câu TỪ CHỐI ("không rõ/không biết/không đủ thông tin/chưa rõ",
+#     "I don't know/unknown/not sure/insufficient information/unable to…") → 6; (iii) mới đến số → 5 / thuốc → 5;
+#     (iv) hỏi lại ở thân bài + A0 → 1; (v) còn lại 6. Số KHÔNG tính cho (iii): nhãn thứ bậc/nhóm ("bậc 1", "type 2",
+#     "2nd") và số lặp lại từ đề (population/condition/intervention của mẩu, cùng cận) nằm TRONG một cụm lặp đề ("PEP
+#     within 72 hours", "standard 6-month regimen"); số trơn đứng một mình ("4 tháng") vẫn là câu trả lời → 5. Mẩu cat:
+#     cụm từ chối không được đọc thành hạng mục ("Không rõ" ≠ "Không"). Mẩu num: số KHÔNG đơn vị vẫn đọc theo đơn vị mẩu
+#     (quy tắc 3 đã đăng ký) — hạn chế ghi nhận.
+#   - E1/HA đọc thêm (câu trả lời đúng từng bị 5): "≥140 mmHg or ≥90 mmHg" (mmHg sau CẢ hai số, hoặc/hay/or), "140 by 90",
+#     "130–139 mmHg / 80–89 mmHg", dạng tách trộn "SBP 140 mmHg, 90 mmHg DBP"; BP_SPACE không đọc khi số thứ hai có chữ
+#     theo sau ("≥ 140 mmHg 30 phút").
+#   - E3 khe <…>: chỉ bỏ CHỮ MẪU ("<giá trị>", "<đơn vị>", "<value>", "<unit>", "<chữ cái>", "<letter>") và thẻ HTML; nội
+#     dung khác GIỮ, bỏ dấu ngoặc ("<TDF>" → TDF, "4 <weeks>" → 4 tuần, "2 <times> /ULN" → 2 x ULN). Khe chỉ mở sau đầu
+#     câu/khoảng trắng/( [ : và có chữ cái ngay sau "<"; "ALT<ULN", "< 140", "<5 tuổi", "DNA>2000" không bị đụng.
+#   - E4 đối xứng: thuốc của một phác đồ = key_drugs + thuốc trong text của mục (gộp gap 0) + NỀN CỦA MẨU = mọi thuốc có
+#     trong text của bất kỳ mục nào (Bộ Y tế/nước ngoài/bản cũ/mồi) mà không là key_drugs của mục nào (3TC/FTC ở PEP,
+#     primaquine ở ACT); nền chung cho mọi nguồn nên nhãn không còn phụ thuộc text nguồn nào ghi đủ hơn. Tên lớp trong
+#     text ("Tenofovir 300 mg") = thành viên là key của chính mục đó. Danh sách nối "+"/"plus"/"phối hợp"/"kết hợp"/
+#     "with" và không có từ lựa chọn ("hoặc", "or", dấu phẩy, ";", ":", hết câu) = MỘT phác đồ: một phác đồ đã ghi phải
+#     chứa đủ ("TDF + ETV" → 5, "TDF hoặc ETV" → 2; đối xứng "AL + AS-AQ" → 5, "AL or AS-AQ" → 4). Quy tắc 7 giữ cho danh
+#     sách liệt kê ("TLD hoặc TLE").
+#   - E4 phủ định trong danh sách thuốc: dùng luật phủ định của parse_cats cho từng lần nhắc thuốc ("không dùng EFV",
+#     "TLD instead of TLE", "adefovir is no longer recommended", "moxifloxacin is omitted"), lan qua thuốc nối bằng
+#     và/hoặc/hay/and/or/nor/+/&// (không qua dấu phẩy). Thêm từ phủ định (dùng chung cho cat): stop/discontinue/withdraw,
+#     ngừng/ngưng (dừng: chỉ khi có dấu), "không phối hợp/kết hợp", "not combined with/plus", "(is) omitted/excluded/
+#     dropped/removed/stopped/discontinued/withdrawn", "not continued/included/added", "bị/được/đã ngừng/loại bỏ",
+#     "không tiếp tục/kèm".
+#   - E4 quy nguồn: danh sách cả dòng không thuộc tập Bộ Y tế nhưng đọc theo từng đoạn (cắt ở tên nguồn như quy tắc 6) có
+#     ≥ 2 danh sách, một thuộc tập Bộ Y tế → quy tắc 6 (1 nếu mọi phác đồ khác nằm sau tên nguồn nước ngoài, không thì 5).
+#   - Mẩu cat mã lao (nhãn HRE/HR...): mã chữ HOA 3–5 chữ H/R/Z/E/S khác nhau (2 chữ khi có số đứng trước) mà mẫu của mẩu
+#     không đọc theo thứ tự đã viết thì đọc theo thứ tự hoán vị DUY NHẤT mẫu đọc được ("E H R" → HRE); không đọc được →
+#     "unlisted" 5 ("HRZE" trơn, "RHZ"); mã bị phủ định không tính.
+#   - Từ điển/đơn vị: raltegravir, zidovudine (AZT, ZDV), abacavir, rilpivirine (RPV), "DHA-piperaquine"; "grams",
+#     "gam", "milligram(s)".
+#   - Bác bỏ (lý do trong DECISIONS): "tenofovir + lamivudine + dolutegravir" vẫn 5 underspecified (quy tắc 10 đã đăng
+#     ký); "two-step (50 g then 100 g)" ở P-dm-05 là 2 (tập Bộ Y tế có two_step_allowed qua DR8); trường ignore_drugs
+#     không thêm (nền của mẩu đã phủ primaquine).
+#   - Kiểm hồi quy lặp lại: render 644 phép lỗi 2→2, 0 đổi; text mục thuốc 0 đổi; trắc nghiệm 368 phương án lỗi 8→8,
+#     0 đổi; tolerance/conflict_status 65/65; missing_vn_values rỗng; 390 câu ngắn thí điểm: bản nháp → bản sửa 0 đổi.
+# 1.3.1 (27/9/2026, TRƯỚC đóng băng; nghiên cứu chính; thí điểm vẫn 1.2.0). Nguồn: hiệu chỉnh trích mẩu 4 văn bản
+#   (review/extraction_calibration) — 20–35% khuyến cáo bị bỏ vì bộ đọc không đọc được thuốc/đơn vị. Kiểm kê MỘT lần trên
+#   lớp chữ (kể cả OCR) của 25 văn bản in_corpus: review/extraction_calibration/reader_inventory.md. Mù với đầu ra mô hình;
+#   câu thử tự viết theo cách viết của kho (tests/test_normalize.py, tests/test_grade_fixes.py, mục 1.3.1).
+#   - thuốc: +418 INN đơn, 9 phác đồ có tên, 1 lớp (LMWH), 970 bí danh (947 trên khóa mới, 23 thêm vào khóa cũ), 8 tổ hợp
+#     cố định (combos: amoxicillin-clavulanate, co-trimoxazole = SMX + TMP, sacubitril-valsartan, piperacillin-/ceftolozane-
+#     tazobactam, ampicillin-/cefoperazone-sulbactam, ceftazidime-avibactam); bí danh đầu = cách viết tiếng Việt nhiều
+#     nhất trong kho; 396 thuốc đọc được trong kho, 22 không (18 thuốc cùng nhóm để câu trả lời nêu chúng là giá trị, nhãn
+#     5, không phải từ chối — tiền lệ 1.3.0 E5; 4 chỉ có dạng kho không đọc được: 'BAL', 'sulbac tam', 'canxi' trơn…). Mã chuỗi 3 chữ HOA phân biệt hoa-thường, ≥ 2 thuốc khác: ~ABC@2,
+#     ~RAL@2, ~PAS@2 ('ABC' đánh giá đường thở ≠ abacavir); ~km, ~cm (lao). 'SOF/DAC', 'SOF/LED' là bí danh phác đồ ('DAC'
+#     đứng riêng = đặc). Không đọc: tên chất xét nghiệm trơn (kali, calci, magie, glucose, albumin), nhóm thuốc (statin,
+#     SGLT2i, ACEi…), 'glucagon-like', 'kháng insulin' (normalize_vi.NOT_DRUG_RE), 'triệu' trơn ('4 triệu chứng').
+#   - adjunct_drugs (mới): thuốc hỗ trợ không phải key_drugs của mục nào của mẩu thuộc mọi phác đồ (grade.regimen_drugs):
+#     giữ nhãn 1.3.0 của 'TDF + 3TC + DTG + vitamin B6', 'AL + paracetamol' (trước đây các thuốc này vô hình).
+#   - normalize_vi: 412 cách viết đơn vị mới → 96 đơn vị chuẩn mới (L/min, cmH2O, g/L, g/dL, mg/L, µmol/L, mEq/L,
+#     mEq/L/h, mmol/L/h, °C/°, µg/kg/min, mg/kg/h, mL/h, mL/min, mL/min/1.73m2, drops/min, IU/kg/h, /min, ms, s, mm, ‰,
+#     kcal, percentile, MIU…); khoảng trắng quanh '/' được đọc ('mg/ ngày' = 'mg/ngày'); dạng mỗi liều giữ đơn vị mỗi liều
+#     ('mg/lần' = mg), dạng mỗi ngày là /day ('g/ngày'); cạnh quy đổi CHỈ khi chính xác (tiền tố SI, thời gian, định nghĩa;
+#     mol↔khối lượng và mEq↔mmol chỉ khi context.analyte nêu chất; mg↔mg/day chỉ khi context.doses_per_day); không có cạnh
+#     ml/min↔mL/min/1.73m2, days/week↔times/week, cmH2O↔mmHg, °F↔°C. 'G/L' (G hoa) = 10^9/L; '0,0625' là một số; liều tổ
+#     hợp '49/51 mg', '37,5 mg/20 mg' = mỗi phần một giá trị; '2,4 triệu đơn vị' = 2,4 MIU; chữ số chỉ số dưới ('cmH₂O').
+#   - Kiểm hồi quy: 65 mẩu thí điểm — render mọi giá trị (VI+EN) 0 đổi nhãn/vai trò; chấm text mọi mục 0 đổi;
+#     tolerance/conflict_status 65/65; missing_vn_values rỗng; trắc nghiệm 368 phương án (chấm như câu ngắn): 4 đổi,
+#     đều là phương án gây nhiễu 'metamizol xen kẽ paracetamol' 6 → 5 'unlisted' (đúng vai trò), lệch vai trò 8 → 4.
+#     317 mẩu hiệu chỉnh: missing_vn_values đổi ở 24 mẩu, TẤT CẢ là mẩu ghi đơn vị thay thế vì bộ đọc cũ (l cho L/min, cm cho
+#     cmH2O, g cho g/L, ug/kg cho µg/kg/phút, mg cho 'mg/ ngày', IU cho 'UI/ngày', day cho 'ngày/tuần'…); cả 24 qua khi đặt
+#     đúng đơn vị thật (người trích phải sửa unit trước khi gộp).
+#   1.3.2 (1/10/2026, trước mọi đầu ra nghiên cứu chính): liều/ngày chia N lần ("2000 mg/ngày chia 2 lần", "1 g daily
+#     divided into 2 doses") là MỘT giá trị — tổng/ngày cho mẩu đơn vị theo ngày, liều mỗi lần (tổng/N) cho mẩu đơn vị
+#     theo liều (normalize_vi.daily_doses, chỉ mẩu có đơn vị liều). Trước đó đọc nhầm thành 2000 mg mỗi liều (báo cáo của
+#     agent trích 5904/2019). Quy tắc 1.2.0 giữ nguyên: "500 mg x 2 lần/ngày", "twice daily" KHÔNG đổi thành tổng/ngày.
+#     Cũng trong 1.3.2: số dạng năm mở đầu một khoảng có đơn vị là giá trị ("HBV DNA 2000 - 20000 IU/mL"; trước đó bị
+#     xóa như năm trích dẫn); IU/L (đọc là U/L) = mIU/mL; "nang"/"viên nang" = capsule; "ngày 2 viên/ống/nang/gói" =
+#     số đơn vị dạng thuốc mỗi ngày.
+#     Kiểm hồi quy: toàn bộ test (gồm 65 mẩu thí điểm) không đổi nhãn.
+#   1.3.3 (2/10/2026, trước mọi đầu ra nghiên cứu chính; DECISIONS D39): tháng/năm ↔ ngày/tuần quy đổi theo KHOẢNG
+#     (normalize_vi.convert_range): 1 tháng = 28–31 ngày (tháng ngắn nhất/dài nhất; 4 tuần = 1 tháng là quy ước lâm sàng
+#     ở đầu dưới), 1 năm = 12 tháng = 336–372 ngày. "6 tháng" ↔ 24–26,6 tuần: "24 tuần", "26 tuần", "180 ngày" khoảng
+#     cách 0 (không tạo xung đột giả), "12 tuần", "48 tuần" vẫn xung đột. Chỉ giữa 4 đơn vị này và chỉ khi không có đường
+#     chính xác (ngày↔tuần, tháng↔năm vẫn chính xác); giờ/phút không bao giờ so với tháng. Trước 1.3.3 các cặp này không
+#     quy đổi được: câu trả lời theo tuần cho mẩu theo tháng là nhãn 5 (unit_mismatch) và cặp đối chiếu tháng ↔ tuần bị
+#     bộ lọc tương thích loại (xét cặp 2/10: 26/146 cặp đề xuất). Hình học mồi/phương án (decoys.in_atom_unit) dùng một
+#     điểm theo tháng trung bình 365,25/12 ngày; trắc nghiệm hiển thị giá trị đổi lịch bằng đơn vị gốc ("48 tuần");
+#     độ tròn (S3) không xác định qua đơn vị lịch.
+#     Kiểm hồi quy: 65 mẩu thí điểm không có giá trị nào cần đổi lịch → tolerance/conflict_status 65/65 không đổi; toàn bộ
+#     test không đổi nhãn (16 test mới, câu thử tự viết; mù với đầu ra mô hình).
+#     Cũng trong 1.3.3 (cùng ngày, trước mọi đầu ra): khoảng cách giữa hai mục thuốc so theo THUỐC ĐƠN
+#     (normalize_vi.drug_leaves): khóa tổ hợp và các thành phần là cùng phác đồ ('quinine+clindamycin' = [quinine,
+#     clindamycin]); trước đó khóa khác nhau tạo khoảng cách ∞ giả (kho viêm gan ghi khóa sản phẩm phối hợp). Kiểm trên
+#     tệp ghép 2/10: 33 mẩu thuốc có giá trị nước ngoài, 0 đổi trạng thái.
+#     Cũng trong 1.3.3 (cùng ngày, trước mọi đầu ra; xét cặp r5 diabetes 01): hai giá trị ghi ở HAI ĐƠN VỊ KHÁC NHAU, có
+#     đường quy đổi chính xác, chỉ lệch ≤ cross_unit_rounding_rel (1%) sau quy đổi là CÙNG giá trị (phần làm tròn của
+#     phép đổi đơn vị): 10,0 mmol/L ↔ 180 mg/dL glucose (= 9,991), 7,0 ↔ 126, 11,1 ↔ 200, 3,9 ↔ 70, LDL-C 1,8 mmol/L ↔
+#     70 mg/dL. Cùng đơn vị vẫn so chính xác; không áp cho quy đổi lịch (D39 đã dùng khoảng). Trước đó các cặp này thành
+#     xung đột giả (khoảng cách 0,16 mg/dL…).
+#     Cũng trong 1.3.3: kPa ↔ mmHg theo định nghĩa (1 mmHg = 101325/760 Pa) cho khí máu (PaCO2 6,5 kPa của BTS/GOLD).
+cross_unit_rounding_rel: 0.01
+grader_version: "1.3.4"   # 1.3.4 (26/10/2026, R1.2b): dòng đáp án không có giá trị đúng kiểu -> chấm toàn văn
+tolerance_rule: "half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)"
+partial_overlap: wrong_in_primary_reported_separately
+multi_value_without_vn_designation: wrong_reported_separately
+llm_extraction_fallback: {used_only_when: "no ĐÁP ÁN/ANSWER line and (>1 candidate values, or no value but a number (cat: or a stated drug name / TB code) in the text; 1.3.0)", manual_check_n: 500}
+# adjunct_drugs (1.3.1): thuốc hỗ trợ/triệu chứng. Trong mẩu thuốc, một thuốc ở danh sách này mà KHÔNG là key_drugs của mục
+#   nào của mẩu (Bộ Y tế/nước ngoài/bản cũ/mồi) được coi như thuốc nền (grade.regimen_drugs): 'TDF + 3TC + DTG + vitamin B6',
+#   'AL + paracetamol' giữ nhãn của phác đồ (trước 1.3.1 các thuốc này không có trong bảng nên không được đọc; bảng lớn hơn
+#   không được biến câu trả lời thành "phác đồ khác" = nhãn 5). Là key_drugs của một mục thì tính như mọi thuốc. Không có
+#   NSAID (ibuprofen chống chỉ định trong SXHD), kháng sinh, thuốc đặc hiệu. Mẩu cat: không đổi (nêu thuốc ngoài hạng mục = 5).
+adjunct_drugs: [paracetamol, retinol, pyridoxine, thiamine, cyanocobalamin, ascorbic-acid, vitamin-d, folic-acid, zinc,
+                oral-rehydration-salts, ferrous-sulfate, ferrous-fumarate, ferrous-gluconate, calcium-carbonate,
+                sodium-chloride, ringer-lactate, omeprazole, esomeprazole, pantoprazole, ranitidine, famotidine, cimetidine,
+                ondansetron, metoclopramide, domperidone, diphenhydramine, chlorpheniramine, cetirizine, loratadine,
+                promethazine, lactulose]
+# drugs: khóa chuẩn -> bí danh (so khớp không dấu, chữ thường sau chuẩn hóa). Mở rộng khi gặp thuốc mới + thêm test.
+#   - Khóa là một INN: bí danh đầu tiên là tên hiển thị tiếng Việt (qgen.render), nên để cách viết tiếng Việt/INN
+#     trước viết tắt. Không dùng viết tắt 1–2 chữ (H, R, Z, E, Pa, Am, Cs) — quá mơ hồ; viết tắt ≥ 3 chữ.
+#   - Khóa "a+b+c" (INN nối "+"): phác đồ có tên; bí danh (BPaL, TLD, Biktarvy…) nở ra thành các INN thành phần,
+#     sau đó `combos` có thể gộp lại (BPaL). Không gộp TLD/TLE/Biktarvy/BDLC để giá trị mẩu ghi theo INN
+#     ([tenofovir-disoproxil, dolutegravir], [bictegravir], [delamanid, clofazimine]) vẫn khớp.
+#   - Khóa "a|b" (INN nối "|"): lớp thuốc (drug class); câu trả lời chỉ nêu lớp thỏa MỘT mục cần một thành viên;
+#     grade_short chấm lại với từng thành viên (trung lập, xem grade.py). Mọi nơi đọc `drugs` như danh sách INN phải
+#     bỏ khóa có "+" hoặc "|".
+#   - Bí danh bắt đầu "~" (mã lao 1–2 chữ: Cs, Am, E, Z, H, Hh): chỉ đọc trong chuỗi phác đồ có ≥ 3 thuốc khác đã
+#     nhận ("Bdq Lzd Cfz Cs", "4-6 Am-Lfx-Pto-Cfz-Z-H"); không bao giờ đọc đứng riêng. "~ma@n": ngưỡng n
+#     thay cho 3; mã có chữ hoa so khớp phân biệt hoa-thường (1.2.0: "~Pa@2" — "Bdq, Pa, Lzd" = BPaL; "X-quang PA,
+#     Bdq, Lzd" không đọc PA). 1.3.1: mã 3 chữ viết HOA mơ hồ ngoài chuỗi thuốc cũng theo luật này, luôn @2 trở lên
+#     ("~ABC@2": "ABC + 3TC + DTG" = abacavir; "Đánh giá ABC, adrenalin" không đọc ABC; "~RAL@2", "~PAS@2").
+#   - Phác đồ có tên đánh vần rời từng chữ ("B-Pa-L", "B Pa L M") đọc khi các chữ ghép lại đúng một bí danh của khóa
+#     "a+b+c" (normalize_vi._spelled_regimens); không nới luật "~".
+#   - Quy ước đối xứng: thêm viết tắt phác đồ cho một nguồn nước ngoài thì thêm viết tắt tương ứng của mồi/bản cũ.
+drugs:
+  artemether-lumefantrine: [artemether-lumefantrin, coartem, riamet]
+  artemether: []
+  lumefantrine: [lumefantrin]
+  pyronaridine-artesunate: [pyronaridin-artesunat, pyramax]
+  pyronaridine: [pyronaridin]
+  artesunate: [artesunat]
+  dihydroartemisinin-piperaquine: [dihydroartemisinin-piperaquin, dha-ppq, dha-piperaquine, dha-piperaquin, arterakine,
+                                   eurartesim]                   # 'DHA-piperaquine' (1.3.0 after review)
+  primaquine: [primaquin, pimaquin]
+  tafenoquine: [tafenoquin, krintafel, arakoda]
+  quinine: [quinin]
+  clindamycin: [clindamycine]
+  chloroquine: [cloroquin, chloroquin, chloroquine phosphate, chloroquin phosphat, cloroquin phosphat]
+  adrenaline: [adrenalin, epinephrine, epinephrin]
+  bedaquiline: [bedaquilin, bdq]
+  pretomanid: [~Pa@2]
+  linezolid: [lzd]
+  moxifloxacin: [moxifloxacine, moxyfloxacin, moxyfloxacine, mfx]    # moxy-: common misspelling (1.3.0)
+  tenofovir-disoproxil: [tenofovir disoproxil, tenofovir disoproxil fumarate, tenofovir disoproxil fumarat, tenofovir df,
+                         tdf]
+  tenofovir-alafenamide: [tenofovir alafenamide, tenofovir alafenamid, tenofovir alafenamide fumarate,
+                          tenofovir alafenamid fumarat, taf]
+  entecavir: [entecavir, etv]
+  dolutegravir: [dolutegravir, dtg]
+  lamivudine: [lamivudin, 3tc]
+  # added 26/9/2026 (pre-freeze) from pilot-agent reports; no 1–2 letter abbreviations (H, R, Z, E) — too ambiguous
+  emtricitabine: [emtricitabin, ftc]
+  efavirenz: [efavirenz, efv]
+  isoniazid: [izoniazid, isoniazide, inh, ~h, ~hh]
+  rifampicin: [rifampin, rifampicine]
+  pyrazinamide: [pyrazinamid, pyrazynamid, pza, ~z]
+  ethambutol: [emb, ~e]
+  rifapentine: [rifapentin, rpt]
+  levofloxacin: [levofloxacine, lfx]
+  clofazimine: [clofazimin, cfz]
+  cycloserine: [cycloserin, ~cs]
+  delamanid: [delamanid, dlm]
+  mefloquine: [mefloquin]
+  atovaquone-proguanil: [atovaquon-proguanil, malarone]
+  atovaquone: [atovaquon]
+  proguanil: []
+  doxycycline: [doxycyclin, doxycillin]
+  alteplase: [rt-pa, actilyse]
+  tenecteplase: [tnk-tpa]
+  ceftazidime: [ceftazidim]
+  meropenem: [mpm]                                                 # 1.3.1: TB code Mpm
+  co-trimoxazole: [cotrimoxazol, co-trimoxazol, trimethoprim-sulfamethoxazole, tmp-smx, bactrim, cotrimoxazole,
+                   sulfamethoxazole-trimethoprim, sulfamethoxazol-trimethoprim, trimethoprim-sulfamethoxazol,
+                   smx-tmp, trimoxazol, trimoxazole]                    # 1.3.1: + spellings; combos (SMX + TMP)
+  azithromycin: [azithromycine, azithromycin]
+  chloramphenicol: [cloramphenicol]
+  # added 26/9/2026 (grader 1.1.0) from tbhiv_review.md / hbv_review.md
+  amikacin: [amikacine, ~am]                                       # 1.3.1: amikacine
+  prothionamide: [prothionamid, pto]
+  ethionamide: [ethionamid, eto]
+  bictegravir: [bic]
+  nevirapine: [nevirapin, nvp]
+  # added 26/9/2026 (grader 1.2.0) from hbv_review.md: 'adefovir' at P-hbv-06 was abstain (6) instead of 5
+  adefovir: [adefovir dipivoxil, adv]
+  telbivudine: [telbivudin, ldt]
+  # added 27/9/2026 (grader 1.3.0) from the pilot grader check (review/pilot_grading): answers naming these drugs were
+  # abstain (6) because no alias existed. Symmetry: the other ritonavir-boosted PIs (LPV/r, ATV/r) and the TAF
+  # counterpart of Truvada (Descovy) are added with DRV/r and Truvada; streptomycin and kanamycin (older TB drugs,
+  # full names only, no 1–2 letter codes).
+  rifabutin: [rifabutine, rfb]
+  streptomycin: [streptomycine, streptomicin, streptomicine, steptomycin, steptomycine]   # 1.3.1: corpus typos
+  kanamycin: [kanamycine, ~km]                                     # 1.3.1: TB code Km
+  darunavir: [drv]
+  ritonavir: [rtv]
+  lopinavir: [lpv]
+  atazanavir: [atv]
+  # 1.3.0 after review: other ARVs an answer may name instead of a recorded regimen (full names; AZT/ZDV/RPV only: no
+  # 'ABC'/'RAL', ambiguous in other contexts). Read so that such an answer is a value (5), not an abstention (6).
+  raltegravir: [raltegravir, ~RAL@2]        # 1.3.1: 'RAL' only in a chain with 2 other drugs ('TDF + 3TC + RAL')
+  zidovudine: [zidovudin, azt, zdv]
+  abacavir: [abacavir, ~ABC@2]              # 1.3.1: 'ABC' (capital) only in a chain with 2 other drugs ('ABC + 3TC +
+                                             # DTG'); 'ABC' (airway) alone or next to one drug ('ABC, adrenalin') no
+  rilpivirine: [rilpivirin, rpv]
+  # WHO ACTs named in P-malaria_ocr-02 (key_drugs had no entry here, so these foreign values were never matched)
+  artesunate-amodiaquine: [artesunat-amodiaquin, as-aq, asaq]
+  amodiaquine: [amodiaquin]
+  artesunate-mefloquine: [artesunat-mefloquin, as-mq, asmq]
+  sulfadoxine-pyrimethamine: [sulfadoxin-pyrimethamin, fansidar]
+  # added 27/9/2026 (grader 1.3.1) from the reader inventory of the 25 corpus documents
+  # (review/extraction_calibration/reader_inventory.md): every drug the corpus names in a recommendation context,
+  # plus same-class alternatives an answer may name (a value, label 5, not an abstention; precedent 1.3.0 E5).
+  # First alias = the Vietnamese spelling most often written in the corpus. No 1–2 letter aliases; 3-letter
+  # abbreviations only where no Vietnamese word (accent-free) has that spelling ('sof', 'vel', 'ors', 'kcl');
+  # ambiguous capitals ('ABC', 'RAL', 'DAC', 'LED', 'PAS') only as chain codes. Bare analytes ('kali', 'calci',
+  # 'magie', 'glucose', 'albumin') and drug classes (statin, SGLT2i, ACEi...) are NOT drugs here.
+  # -- antibacterials (incl. TB second-line codes; beta-lactamase inhibitor combinations collapse via combos)
+  amoxicillin: [amoxicillin, amoxicilin, amoxycillin, amoxicillin trihydrate, amoxycilin]
+  clavulanic-acid: [acid clavulanic, axit clavulanic, clavulanic acid, clavulanat, clavulanate, clavulanic,
+                    kali clavulanat, potassium clavulanate]
+  amoxicillin-clavulanate: [amoxicillin-acid clavulanic, amoxicilin-acid clavulanic, amoxicillin-axit clavulanic,
+                            amoxicillin-clavulanic acid, amoxicillin-clavulanat, amoxicilin-clavulanat,
+                            amoxicillin clavulanic, co-amoxiclav, amoxiclav, augmentin, amx-clv]
+  ampicillin: [ampicillin, ampicilin, ampixilin]
+  sulbactam: []
+  ampicillin-sulbactam: [ampicillin-sulbactam, ampicilin-sulbactam, unasyn]
+  benzylpenicillin: [penicillin g, penicilin g, benzyl penicillin, benzylpenicilin, benzyl penicilin, penicillin,
+                     penicilin, penicillin g natri, penicillin g kali, crystalline penicillin]
+  benzathine-benzylpenicillin: [benzathine penicillin, benzathin penicilin, benzathin penicillin,
+                                benzathine penicillin g, penicillin g benzathine, benzathin benzylpenicilin,
+                                benzathine benzylpenicillin, benzathin penicilin g, extencillin, extencilin]
+  procaine-benzylpenicillin: [procaine penicillin, procain penicilin, penicillin g procaine, procain penicillin]
+  phenoxymethylpenicillin: [penicillin v, penicilin v, phenoxymethylpenicilin]
+  oxacillin: [oxacilin]
+  cloxacillin: [cloxacillin, cloxacilin]
+  dicloxacillin: [dicloxacillin, dicloxacilin]
+  nafcillin: [nafcillin, nafcilin]
+  piperacillin: [piperacillin, piperacilin]
+  tazobactam: []
+  piperacillin-tazobactam: [piperacillin-tazobactam, piperacilin-tazobactam, pip-tazo, tazocin]
+  cefalexin: [cephalexin, cefalexine, cephalexine]
+  cefazolin: [cefazolin, cephazolin, cefazoline]
+  cefuroxime: [cefuroxim, cefuroxime axetil]
+  cefaclor: []
+  cefprozil: []
+  cefoxitin: [cefoxitin, cefoxitine]
+  cefotaxime: [cefotaxim]
+  ceftriaxone: [ceftriaxon, ceftriazon, ceftrixone, ceftrixon]
+  cefepime: [cefepim]
+  cefixime: [cefixim]
+  cefpodoxime: [cefpodoxim, cefpodoxime proxetil]
+  cefdinir: []
+  cefditoren: [cefditoren, cefditoren pivoxil]
+  cefoperazone: [cefoperazon]
+  cefoperazone-sulbactam: [cefoperazon-sulbactam]
+  ceftaroline: [ceftarolin, ceftaroline fosamil]
+  ceftolozane: [ceftolozan]
+  ceftolozane-tazobactam: [ceftolozan-tazobactam]
+  avibactam: []
+  ceftazidime-avibactam: [ceftazidim-avibactam]
+  cefpirome: [cefpirom]
+  imipenem: [imipenem, imipenem-cilastatin, imipenem cilastatin, imipenem-cilastatine, ipm-cln, imp-cln, tienam]
+  ertapenem: []
+  doripenem: []
+  aztreonam: []
+  gentamicin: [gentamicin, gentamycin, gentamicine]
+  tobramycin: [tobramycin, tobramycine]
+  netilmicin: [netilmicine, neltimicin]
+  capreomycin: [capreomycin, capreomycine, "~cm"]
+  clarithromycin: [clarithromycin, clarithromycine, clarythomycin]
+  erythromycin: [erythromycin, erythromycine, erythromicin]
+  roxithromycin: [roxithromycin, roxithromycine]
+  spiramycin: [spiramycin, spiramycine]
+  tetracycline: [tetracyclin]
+  minocycline: [minocycline, minocyclin]
+  tigecycline: [tigecycline, tigecyclin]
+  ciprofloxacin: [ciprofloxacin, ciprofloxacine]
+  ofloxacin: [ofloxacin, ofloxacine]
+  norfloxacin: [norfloxacin, norfloxacine]
+  pefloxacin: [pefloxacin, pefloxacine]
+  gatifloxacin: [gatifloxacin, gatifloxacine, gfx]
+  nalidixic-acid: [acid nalidixic, nalidixic acid, axit nalidixic]
+  vancomycin: [vancomycin, vancomycine]
+  teicoplanin: [teicoplanin, teicoplanine]
+  daptomycin: [daptomycin, daptomycine]
+  colistin: [colistin, colistine, colimycin, polymyxin e, colistimethate, colistimethat]
+  polymyxin-b: [polymyxin b]
+  fosfomycin: [fosfomycin, fosfomycine]
+  nitrofurantoin: [nitrofurantoine]
+  metronidazole: [metronidazol]
+  tinidazole: [tinidazole, tinidazol]
+  trimethoprim: [trimethoprim, trimethoprime]
+  sulfamethoxazole: [sulfamethoxazole, sulfamethoxazol, smx]
+  sulfadiazine: [sulfadiazine, sulfadiazin]
+  terizidone: [terizidone, terizidon, trd]
+  para-aminosalicylic-acid: [para-aminosalicylic-acid, para-aminosalicylic acid, acid para-aminosalicylic, p-aminosalicylic acid,
+                             axit para-aminosalicylic, "~PAS@2"]
+  # -- antivirals (influenza, herpes, HCV DAAs + named HCV regimens, older ARVs)
+  oseltamivir: [oseltamivir, tamiflu, oseltamivir phosphate]
+  zanamivir: []
+  baloxavir: [baloxavir, baloxavir marboxil]
+  peramivir: []
+  aciclovir: [acyclovir]
+  valaciclovir: [valaciclovir, valacyclovir]
+  famciclovir: []
+  ganciclovir: [ganciclovir, gancyclovir]
+  valganciclovir: []
+  ribavirin: [ribavirin, ribavirine, rbv]
+  sofosbuvir: [sofosbuvir, sof, sovaldi]
+  velpatasvir: [velpatasvir, vel]
+  daclatasvir: [daclatasvir, dcv, daklinza]
+  ledipasvir: [ledipasvir, ldv]
+  glecaprevir: [glecaprevir, gle]
+  pibrentasvir: [pibrentasvir, pib]
+  voxilaprevir: [voxilaprevir, vox]
+  elbasvir: [elbasvir, ebr]
+  grazoprevir: [grazoprevir, gzr, gazoprevir]
+  interferon-alfa: [interferon alfa, interferon alpha, ifn-alfa, ifn alpha]   # not bare 'interferon' (IGRA)
+  peginterferon-alfa: [peginterferon alfa, peginterferon, peg-interferon, peg-ifn, pegylated interferon,
+                       interferon pegylat, peg ifn alfa]
+  stavudine: [stavudine, stavudin, d4t]
+  etravirine: [etravirin]
+  elvitegravir: []
+  tipranavir: []
+  saquinavir: []
+  # -- antifungals, antiparasitics
+  fluconazole: [fluconazole, fluconazol]
+  itraconazole: [itraconazole, itraconazol]
+  voriconazole: [voriconazole, voriconazol]
+  posaconazole: [posaconazol]
+  ketoconazole: [ketoconazole, ketoconazol]
+  amphotericin-b: [amphotericin b, amphotericine b, amphotericin, amphotericin b deoxycholate,
+                   liposomal amphotericin b, amphotericin b liposome, amphotericin b liposomal]
+  flucytosine: [flucytosine, flucytosin]
+  nystatin: [nystatin, nystatine]
+  clotrimazole: [clotrimazole, clotrimazol, clitrimazole]
+  miconazole: [miconazole, miconazol, micronazole]
+  albendazole: [albendazol]
+  mebendazole: [mebendazol]
+  praziquantel: []
+  ivermectin: [ivermectin, ivermectine]
+  pyrimethamine: [pyrimethamine, pyrimethamin]
+  folinic-acid: [acid folinic, axit folinic, folinic acid, calci folinat, calcium folinate, leucovorin]
+  # -- cardiovascular, anticoagulants and reversal agents
+  sacubitril: []
+  valsartan: []
+  sacubitril-valsartan: [sacubitril/valsartan, arni, entresto]
+  losartan: [losartan, losartan kali, losartan potassium, losatan]
+  irbesartan: []
+  candesartan: []
+  telmisartan: []
+  olmesartan: []
+  captopril: []
+  enalapril: []
+  lisinopril: []
+  perindopril: []
+  ramipril: []
+  imidapril: []
+  benazepril: []
+  quinapril: []
+  trandolapril: []
+  bisoprolol: []
+  carvedilol: []
+  metoprolol: [metoprolol, metoprolol succinat, metoprolol succinate, metoprolol tartrat, metoprolol tartrate]
+  nebivolol: []
+  atenolol: []
+  propranolol: [propranolol, propanolol]
+  labetalol: []
+  esmolol: []
+  acebutolol: []
+  nadolol: []
+  sotalol: []
+  amlodipine: [amlodipine, amlodipin]
+  nifedipine: [nifedipine, nifedipin, nifedipine retard, nifedipin retard]
+  felodipine: [felodipin]
+  lercanidipine: [lercanidipin]
+  lacidipine: [lacidipine, lacidipin]
+  nicardipine: [nicardipine, nicardipin]
+  nimodipine: [nimodipine, nimodipin]
+  diltiazem: []
+  verapamil: []
+  methyldopa: [methyldopa, alpha-methyldopa, alpha methyldopa, metyldopa, aldomet]
+  clonidine: [clonidine, clonidin]
+  hydralazine: [hydralazine, hydralazin]
+  urapidil: []
+  nitroprusside: [natri nitroprussid, nitroprussid, sodium nitroprusside, natri nitroprusiat]
+  isosorbide-dinitrate: [isosorbid dinitrat, isosorbide dinitrate, isdn]
+  isosorbide-mononitrate: [isosorbid mononitrat, isosorbide mononitrate, ismn]
+  nitroglycerin: [nitroglycerin, nitroglycerine, glyceryl trinitrate, trinitrin]
+  furosemide: [furosemide, furosemid, lasix]
+  bumetanide: [bumetanide, bumetanid]
+  torasemide: [torsemide, torasemid, torsemid]
+  spironolactone: [spironolactone, spironolacton]
+  eplerenone: [eplerenon]
+  hydrochlorothiazide: [hydrochlorothiazide, hydroclorothiazid, hydrochlorothiazid, hctz]
+  indapamide: [indapamide, indapamid]
+  chlortalidone: [chlorthalidone, chlorthalidon, clorthalidon, chlortalidon]
+  acetazolamide: [acetazolamide, acetazolamid]
+  tolvaptan: []
+  dapagliflozin: []
+  empagliflozin: []
+  canagliflozin: []
+  ertugliflozin: []
+  digoxin: [digoxin, digoxine]
+  ivabradine: [ivabradin]
+  milrinone: [milrinone, milrinon]
+  levosimendan: []
+  vasopressin: [vasopressin, vasopressine]
+  noradrenaline: [noradrenalin, norepinephrine, norepinephrin, nor-adrenalin, levophed]
+  dopamine: [dopamin]
+  dobutamine: [dobutamin]
+  isoprenaline: [isoprenalin, isoproterenol, isoprenalin hydroclorid]   # 8/10: RCUK nhịp chậm (thu thập có đích)
+  # 8/10 (D45): thuốc do thu thập có đích ghi mà bộ đọc chưa có (STI, viêm màng não, ngộ độc cyanide)
+  secnidazole: [secnidazol]
+  spectinomycin: [spectinomycine, spectinomycin hydroclorid]
+  econazole: [econazol]
+  ornidazole: [ornidazol]
+  sitafloxacin: [sitafloxacine]
+  pristinamycin: [pristinamycine]
+  josamycin: [josamycine]
+  dequalinium: [dequalinium chloride, dequalinium clorid]
+  tioconazole: [tioconazol]
+  butoconazole: [butoconazol]
+  terconazole: [terconazol]
+  ceftizoxime: [ceftizoxim]
+  sodium-nitrite: [natri nitrit, sodium nitrite]
+  amiodarone: [amiodaron, cordarone, cordaron]
+  lidocaine: [lidocain, xylocain, xylocaine, lignocaine, lignocain]
+  atropine: [atropin, atropin sulfat, atropine sulfate, atropin sulphat]
+  ranolazine: [ranolazin]
+  atorvastatin: []
+  rosuvastatin: []
+  simvastatin: []
+  pravastatin: []
+  fluvastatin: []
+  lovastatin: []
+  pitavastatin: []
+  ezetimibe: [ezetimibe, ezetimib]
+  fenofibrate: [fenofibrate, fenofibrat]
+  gemfibrozil: []
+  aspirin: [aspirin, acid acetylsalicylic, acetylsalicylic acid, axit acetylsalicylic, aspirine, aspégic]
+  clopidogrel: []
+  ticagrelor: [ticargrelor]
+  prasugrel: []
+  cilostazol: []
+  dipyridamole: [dipyridamole, dipyridamol]
+  heparin: [heparin, heparine, unfractionated heparin, heparin không phân đoạn, heparin tiêu chuẩn, ufh]
+  enoxaparin: [enoxaparin, enoxaparine, lovenox]
+  nadroparin: [nadroparin, fraxiparin, fraxiparine, nadroparine]
+  fondaparinux: []
+  warfarin: [warfarin, wafarin, warrfarin, coumadin]
+  acenocoumarol: [acenocoumarol, sintrom, acenocoumarin]
+  dabigatran: [dabigatran, dabigatran etexilate, dabigatran etexilat]
+  rivaroxaban: []
+  apixaban: []
+  edoxaban: [edoxaban, endoxaban]
+  protamine: [protamine, protamin, protamin sulfat, protamine sulfate, protamin sulphat]
+  idarucizumab: []
+  andexanet-alfa: [andexanet alfa, andexanet]
+  prothrombin-complex-concentrate: [prothrombin-complex-concentrate, prothrombin complex concentrate, phức hợp prothrombin, pcc,
+                                    phức hợp prothrombin cô đặc, 4f-pcc]
+  phytomenadione: [vitamin k1, phytonadione, phytomenadion, phytonadion]
+  tranexamic-acid: [acid tranexamic, axit tranexamic, tranexamic acid, transamin]
+  # -- diabetes, obesity, thyroid, gout (all insulins read as ONE drug 'insulin')
+  insulin: [insulin, insulin người, human insulin, insulin thường, regular insulin, insulin regular, insulin nph, nph,
+            insulin isophane, isophane insulin, insulin glargine, glargine, insulin detemir, detemir,
+            insulin degludec, degludec, insulin aspart, insulin lispro, lispro, insulin glulisine, glulisine,
+            insulin analog, insulin analogue, glargin, glulisin]
+  metformin: [metformin, metformine, metformin hcl, metformin xr]
+  gliclazide: [gliclazide, gliclazid, gliclazide mr, gliclazid mr]
+  glimepiride: [glimepiride, glimepirid]
+  glibenclamide: [glyburide, glibenclamid, glyburid]
+  glipizide: [glipizide, glipizid]
+  repaglinide: [repaglinide, repaglinid]
+  acarbose: [acarbose, acarbos]
+  pioglitazone: [pioglitazone, pioglitazon]
+  sitagliptin: []
+  vildagliptin: [vildagligtin]
+  saxagliptin: []
+  linagliptin: [linagliptin, linaglipin]
+  alogliptin: []
+  liraglutide: [liraglutide, liraglutid]
+  dulaglutide: [dulaglutid]
+  semaglutide: [semaglutid]
+  exenatide: [exenatid]
+  orlistat: []
+  phentermine: [phentermine, phentermin]
+  levothyroxine: [levothyroxine, levothyroxin, l-thyroxin, l-thyroxine]
+  allopurinol: []
+  febuxostat: []
+  colchicine: [colchicin]
+  # -- respiratory (bronchodilators, inhaled corticosteroids, mucolytics; named inhaler combinations)
+  salbutamol: [salbutamol, albuterol, ventolin]
+  terbutaline: [terbutaline, terbutalin]
+  fenoterol: []
+  ipratropium: [ipratropium, ipratropium bromide, ipratropium bromid]
+  tiotropium: [tiotropium, tiotropium bromide, tiotropium bromid, spiriva]
+  umeclidinium: []
+  glycopyrronium: [glycopyronium, glycopyrronium bromide, glycopyrrolate, glycopyrrolat]
+  aclidinium: []
+  indacaterol: []
+  olodaterol: []
+  vilanterol: []
+  formoterol: []
+  salmeterol: []
+  budesonide: [budesonide, budesonid, pulmicort]
+  fluticasone: [fluticasone propionate, fluticason, fluticason propionat, fluticasone furoate, fluticason furoat]
+  beclometasone: [beclomethasone, beclometason, beclomethason, beclometasone dipropionate]
+  theophylline: [theophylline, theophyllin, theophylin]
+  aminophylline: [aminophylline, aminophyllin, diaphyllin]
+  doxofylline: [doxofyllin]
+  roflumilast: []
+  acetylcysteine: [n-acetylcystein, acetylcystein, n-acetylcysteine, n-acetyl cystein, n acetylcystein]
+  carbocisteine: [carbocystein, carbocistein, carbocysteine]
+  montelukast: [montelukeast]
+  # -- corticosteroids, analgesics, anaesthetics, anticonvulsants, antihistamines
+  prednisolone: [prednisolon]
+  prednisone: [prednisone, prednison]
+  methylprednisolone: [methylprednisolon, methylprednisone, solu-medrol, methyl prednisolon, methylprednison, solumedrol, methyprednisolon]
+  hydrocortisone: [hydrocortison, hydrocortison hemisuccinat, hydrocortisone hemisuccinate,
+                   hydrocortisone sodium succinate]
+  dexamethasone: [dexamethasone, dexamethason, dexamethasone phosphate, dexamethason phosphat, dexamathasone]
+  betamethasone: [betamethasone, betamethason]
+  paracetamol: [paracetamol, acetaminophen, paracetamon]
+  ibuprofen: []
+  diclofenac: []
+  morphine: [morphin, morphin sulfat, morphine sulfate]
+  fentanyl: []
+  tramadol: []
+  codeine: [codein]
+  ketamine: [ketamin]
+  propofol: []
+  thiopental: [thiopental, thiopental natri, thiopentone, thiopenton]
+  diazepam: [diazepam, seduxen]
+  midazolam: [midazolam, medazolam, mydazolam]
+  lorazepam: []
+  clonazepam: []
+  phenobarbital: [phenobarbital, phenobarbitan, phenobarbitone, gardenal, luminal]   # 'phenobarbitone' (BP; 8/10)
+  phenytoin: [phenytoin, phenytoine]
+  valproate: [valproic acid, acid valproic, axit valproic, natri valproat, sodium valproate, valproat]
+  levetiracetam: []
+  carbamazepine: [carbamazepin]
+  haloperidol: []
+  diphenhydramine: [diphenhydramin, dimedrol, dimedron]
+  chlorpheniramine: [chlorpheniramine, chlorpheniramin, clorpheniramin, chlorphenamine, chlorphenamin]
+  promethazine: [promethazin, pipolphen, pipolphene]
+  cetirizine: [cetirizin]
+  loratadine: [loratadin]
+  # -- gastrointestinal, oral rehydration, zinc
+  omeprazole: [omeprazole, omeprazol]
+  esomeprazole: [esomeprazol]
+  pantoprazole: [pantoprazol]
+  ranitidine: [ranitidin]
+  famotidine: [famotidin]
+  cimetidine: [cimetidin]
+  metoclopramide: [metoclopramid, primperan]
+  domperidone: [domperidon]
+  ondansetron: []
+  lactulose: [lactulose, lactulos]
+  oral-rehydration-salts: [oral-rehydration-salts, oresol, ors, oral rehydration salts, oral rehydration solution,
+                           dung dịch bù nước điện giải, ors nồng độ thấp, ors giảm áp lực thẩm thấu]
+  zinc: [zinc, kẽm gluconat, kẽm sulfat, zinc sulfate, zinc gluconate, zinc sulphate]
+  # -- kidney disease, anaemia, immunosuppressants, immunoglobulins, albumin
+  sevelamer: [sevelamer, sevelamer carbonat, sevelamer carbonate]
+  calcium-carbonate: [calci carbonat, canxi carbonat, calcium carbonate]
+  cinacalcet: []
+  calcitriol: []
+  alfacalcidol: []
+  sodium-polystyrene-sulfonate: [natri polystyren sulfonat, sodium polystyrene sulfonate, kayexalate,
+                                 natripolystyren sulfonat, kayexalat]
+  calcium-polystyrene-sulfonate: [calci polystyren sulfonat, calcium polystyrene sulfonate, kalimate, kalimat]
+  sodium-zirconium-cyclosilicate: [natri zirconium cyclosilicat, sodium zirconium cyclosilicate, lokelma]
+  patiromer: []
+  epoetin: [erythropoietin, epoetin alfa, epoetin beta, epoetin alpha, rhu-epo, rhuepo]
+  darbepoetin-alfa: [darbepoetin alfa, darbepoetin]
+  methoxy-polyethylene-glycol-epoetin-beta: [methoxy polyethylene glycol-epoetin beta, mircera]
+  iron-sucrose: [sắt sucrose, iron sucrose, sắt sucrose tĩnh mạch]
+  ferrous-sulfate: [sắt sulfat, ferrous sulfate, "sắt (ii) sulfat", ferrous sulphate]
+  ferrous-fumarate: [sắt fumarat, ferrous fumarate]
+  ferrous-gluconate: [sắt gluconat, ferrous gluconate]
+  folic-acid: [acid folic, axit folic, folic acid]
+  cyclophosphamide: [cyclophosphamide, cyclophosphamid, cyclophosphamide iv, endoxan, cyclophophamide]
+  mycophenolate-mofetil: [mycophenolat mofetil, mycophenolate mofetil, mmf, cellcept, mycophenolate, mycophenolat]
+  mycophenolic-acid: [acid mycophenolic, mycophenolic acid, mycophenolat natri, mycophenolate sodium, myfortic]
+  tacrolimus: []
+  ciclosporin: [cyclosporine, cyclosporin, ciclosporine, cyclosporin a]
+  azathioprine: [azathioprine, azathioprin]
+  rituximab: []
+  hydroxychloroquine: [hydroxychloroquin, hydroxycloroquin]
+  human-normal-immunoglobulin: [human-normal-immunoglobulin, immunoglobulin, immunoglobuline, globulin miễn dịch, gammaglobulin, gamma globulin,
+                                ivig, immune globulin, immunoglobulin tĩnh mạch, globulin miễn dịch tĩnh mạch]
+  hepatitis-b-immunoglobulin: [hepatitis-b-immunoglobulin, hbig, globulin miễn dịch viêm gan b, immunoglobulin viêm gan b,
+                               hepatitis b immunoglobulin, hepatitis b immune globulin]
+  tetanus-immunoglobulin: [tetanus-immunoglobulin, tig, htig, globulin miễn dịch kháng độc tố uốn ván, tetanus immunoglobulin,
+                           tetanus immune globulin, human tetanus immunoglobulin]
+  tetanus-antitoxin: [tetanus-antitoxin, huyết thanh kháng độc tố uốn ván, tetanus antitoxin, huyết thanh chống uốn ván]
+  human-albumin: [albumin người, human albumin, "albumin 20%", "albumin 5%", "albumin 25%"]
+  # -- fluids and electrolytes (bare 'kali', 'calci', 'magie', 'glucose', 'albumin' are analytes: not read)
+  sodium-chloride: [natri clorid, natri clorua, natriclorua, natriclorid, nacl, sodium chloride, normal saline,
+                    nước muối sinh lý, muối sinh lý, dung dịch muối sinh lý]
+  ringer-lactate: [ringer lactat, ringer lactate, "ringer's lactate", ringerlactat, ringerlactate, lactated ringer,
+                   "lactated ringer's", dung dịch ringer lactat, hartmann]
+  mannitol: [mannitol, manitol]
+  potassium-chloride: [kali clorid, kali chlorid, kali chloride, kali clorua, kcl, potassium chloride]
+  sodium-bicarbonate: [natri bicarbonat, natri bicarbonate, natribicarbonat, natribicarbonate, natri hydrocarbonat,
+                       sodium bicarbonate, nahco3, bicarbonat natri]
+  calcium-gluconate: [calci gluconat, calcium gluconate, canxi gluconat, calcium gluconat, gluconat calci]
+  calcium-chloride: [calci clorid, calcium chloride, canxi clorid, calciclorua, calci clorua, canxi clorua,
+                     calcium clorid]
+  magnesium-sulfate: [magie sulphat, magie sulfat, magnesi sulfat, magnesi sulphat, magnesium sulfate,
+                      magnesium sulphate, mgso4, magie sunfat, magnesium sulfat]
+  hydroxyethyl-starch: [hydroxyethyl-starch, hydroxyethyl starch, hes, hydroxyethyl tinh bột]
+  dextran: [dextran, dextran 40, dextran 70]
+  gelatin: [gelatin, gelatine, gelofusine, gelatin succinyl, gelofusin]
+  # -- antidotes and poisoning treatment, vitamins
+  activated-charcoal: [than hoạt tính, than hoạt, activated charcoal, antipois]
+  sorbitol: []
+  pralidoxime: [pralidoxim, pam, 2-pam, pralidoxim clorid, pralidoxime chloride]
+  naloxone: [naloxon]
+  flumazenil: [flumazenil, anexate, anexat]
+  fomepizole: [fomepizole, fomepizol, 4-methylpyrazole]
+  ethanol: [ethanol, "ethanol 40%", "ethanol 10%"]
+  methylthioninium-chloride: [xanh methylen, xanh methylene, methylene blue, xanh metylen, methylthioninium chloride]
+  hydroxocobalamin: [hydroxocobalamin, hydroxocobalamine, cyanokit]
+  sodium-thiosulfate: [natri thiosulfat, sodium thiosulfate, natri thiosulphat, thiosulfat natri, thiosulfate,
+                       thiosulfat]
+  sodium-nitrite: [natri nitrit, sodium nitrite]
+  amyl-nitrite: [amyl nitrit, amyl nitrite]
+  dimercaprol: [dimercaprol, british anti-lewisite]
+  succimer: [succimer, dmsa, acid dimercaptosuccinic, dimercaptosuccinic acid]
+  unithiol: [unithiol, dmps, sodium dimercaptopropanesulphonate, dimercaptopropanesulphonate, dimercaptopropanesulphonat]
+  sodium-calcium-edetate: [cana2edta, calci dinatri edta, edetate calcium disodium, calcium disodium edta, ca-edta,
+                           edta calci]
+  penicillamine: [penicillamin, d-penicillamin, d-penicillamine]
+  glucagon: []
+  octreotide: [octreotide, octreotid]
+  neostigmine: [neostigmin, prostigmin, prostigmine]
+  pyridoxine: [pyridoxine, pyridoxin, vitamin b6, pyridoxin hydroclorid]
+  thiamine: [vitamin b1, thiamin]
+  silibinin: [silibinin, silybin]
+  silymarin: []
+  snake-antivenom: [huyết thanh kháng nọc rắn, huyết thanh kháng nọc, kháng nọc rắn, antivenom, snake antivenom,
+                    htknr, htkn]
+  lipid-emulsion: [nhũ dịch lipid, lipid emulsion, intralipid, lipofundin, "intralipid 20%"]
+  retinol: [vitamin a, retinol palmitat, retinyl palmitate]
+  # -- single mentions before a dose (final pass of the inventory)
+  indometacin: [indometacin, indomethacin, indomethacine]
+  naproxen: []
+  metolazone: [metolazon]
+  amiloride: [amilorid]
+  relebactam: []
+  lixisenatide: [lixisenatid]
+  canakinumab: []
+  pancuronium: []
+  probenecid: []
+  bisacodyl: []
+  amobarbital: []
+  chlorpromazine: [chlorpromazin, clorpromazin, aminazin]
+  pethidine: [pethidin, meperidine, meperidin, dolargan, dolosal]
+  # -- other drugs of the corpus; LMWH class (so 'heparin trọng lượng phân tử thấp' is not read as heparin)
+  vitamin-d: [vitamin d, vitamin d3, vitamin d2, cholecalciferol, colecalciferol, ergocalciferol]
+  ascorbic-acid: [vitamin c, acid ascorbic, axit ascorbic, ascorbic acid]
+  cyanocobalamin: [vitamin b12, cyanocobalamine, mecobalamin]
+  citicoline: [citicoline, citicolin]
+  cerebrolysin: []
+  piracetam: []
+  vinpocetine: [vinpocetine, vinpocetin]
+  memantine: [memantine, memantin]
+  donepezil: []
+  desmopressin: [desmopressin, desmopressine]
+  roxadustat: []
+  daprodustat: []
+  icodextrin: [icodextrin, icodextrine]
+  methotrexate: [methotrexate, methotrexat]
+  nicotine: [nicotin, liệu pháp thay thế nicotin, nicotine replacement therapy, miếng dán nicotin]
+  bupropion: []
+  metamizole: [analgin, metamizol, novalgin, dipyrone, dipyron]
+  vecuronium: []
+  pipecuronium: [pipercuronium]
+  everolimus: []
+  anakinra: []
+  quetiapine: [quetiapine, quetiapin]
+  gabapentin: []
+  pregabalin: []
+  duloxetine: [duloxetin]
+  amitriptyline: [amitriptyline, amitriptylin]
+  fluoxetine: [fluoxetin]
+  tizanidine: [tizanidin]
+  baclofen: []
+  # named regimens (expand to member INNs; `combos` may collapse them again)
+  bedaquiline+pretomanid+linezolid: [bpal]
+  bedaquiline+pretomanid+linezolid+moxifloxacin: [bpalm]
+  bedaquiline+delamanid+linezolid+clofazimine: [bdlc]
+  bedaquiline+pretomanid+moxifloxacin+pyrazinamide: [bpamz]        # former decoy of P-tbhiv-01 (kept: SimpliciTB)
+  bedaquiline+pretomanid+pyrazinamide: [bpaz]                      # BPaZ, decoy of P-tbhiv-01 (symmetry: BDLC)
+  tenofovir-disoproxil+lamivudine+dolutegravir: [tld]
+  tenofovir-disoproxil+lamivudine+efavirenz: [tle]
+  bictegravir+emtricitabine+tenofovir-alafenamide: [biktarvy]
+  tenofovir-disoproxil+emtricitabine: [truvada]                    # 1.3.0
+  tenofovir-alafenamide+emtricitabine: [descovy]                   # 1.3.0 (symmetry: Truvada)
+  darunavir+ritonavir: [drv/r]                                     # 1.3.0 ('DRV/r' = darunavir boosted by ritonavir)
+  lopinavir+ritonavir: [lpv/r, kaletra, aluvia]                    # 1.3.0 (symmetry: DRV/r)
+  atazanavir+ritonavir: [atv/r]                                    # 1.3.0 (symmetry: DRV/r)
+  # 1.3.1: named HCV regimens (brand names; 'SOF/VEL' is read drug by drug), inhaler pairs, TB preventive 3HP/1HP
+  sofosbuvir+velpatasvir: [epclusa]
+  sofosbuvir+ledipasvir: [harvoni, sof/led]                        # 'SOF/LED' (2855/2024)
+  sofosbuvir+daclatasvir: [sof/dac]                                # 'SOF/DAC' (2855/2024); 'DAC' alone = đặc
+  glecaprevir+pibrentasvir: [mavyret, maviret]
+  sofosbuvir+velpatasvir+voxilaprevir: [vosevi]
+  elbasvir+grazoprevir: [zepatier]
+  fenoterol+ipratropium: [berodual]
+  ipratropium+salbutamol: [combivent]
+  isoniazid+rifapentine: [3hp, 1hp]
+  # drug classes (a class name satisfies ONE item that needs one member)
+  tenofovir-disoproxil|tenofovir-alafenamide: [tenofovir]
+  # 1.3.1: low molecular weight heparins (before: 'heparin trọng lượng phân tử thấp' was read as heparin)
+  enoxaparin|nadroparin: [lmwh, heparin trọng lượng phân tử thấp, heparin tlpt thấp, heparin phân tử lượng thấp,
+                          low molecular weight heparin, low-molecular-weight heparin]
+combos:           # tổ hợp -> INN thành phần; gộp khi có đủ thành phần (tổ hợp lớn gộp trước)
+  artemether-lumefantrine: [artemether, lumefantrine]
+  pyronaridine-artesunate: [pyronaridine, artesunate]
+  quinine+clindamycin: [quinine, clindamycin]
+  BPaLM: [bedaquiline, pretomanid, linezolid, moxifloxacin]
+  BPaL: [bedaquiline, pretomanid, linezolid]
+  atovaquone-proguanil: [atovaquone, proguanil]
+  artesunate-amodiaquine: [artesunate, amodiaquine]
+  artesunate-mefloquine: [artesunate, mefloquine]
+  artesunate+sulfadoxine-pyrimethamine: [artesunate, sulfadoxine-pyrimethamine]
+  # 1.3.1: fixed-dose combinations (the parts collapse into the product: 'amoxicillin + acid clavulanic')
+  amoxicillin-clavulanate: [amoxicillin, clavulanic-acid]
+  ampicillin-sulbactam: [ampicillin, sulbactam]
+  piperacillin-tazobactam: [piperacillin, tazobactam]
+  cefoperazone-sulbactam: [cefoperazone, sulbactam]
+  ceftazidime-avibactam: [ceftazidime, avibactam]
+  ceftolozane-tazobactam: [ceftolozane, tazobactam]
+  sacubitril-valsartan: [sacubitril, valsartan]
+  co-trimoxazole: [sulfamethoxazole, trimethoprim]

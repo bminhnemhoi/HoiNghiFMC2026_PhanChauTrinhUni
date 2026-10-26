@@ -1,0 +1,34 @@
+{
+ "total_h": 99.0,
+ "without_A6_h": 99.0,
+ "without_A6_A4_h": 99.0,
+ "by_model_h": {
+  "qwen3_8b": 23.1,
+  "sailor2_8b": 44.0,
+  "vistral_7b": 31.9
+ },
+ "by_condition_h": {
+  "A0|short": 4.6,
+  "A1|mcq": 1.5,
+  "A1|short": 4.6,
+  "A2|short": 13.4,
+  "A2|short_sampled": 66.8,
+  "A3|short": 8.1
+ },
+ "laptop_h": 76.4,
+ "modal_cells": [
+  "vistral_7b|A2|short_sampled"
+ ],
+ "modal_laptop_equiv_h": 22.6,
+ "scenario": "D60: DR6 cuts A5/A6, A4, llama31_8b; Modal L4 for modal_cells",
+ "a4_sec_assumed": 90.0,
+ "throughput_source": "review/runs/throughput_2026-10-02.json",
+ "dr6_threshold_h": 80,
+ "requests_total": 78360,
+ "signal_sampling": {
+  "condition": "A2",
+  "n": 5,
+  "temperature": 0.7,
+  "top_p": 0.95
+ }
+}
