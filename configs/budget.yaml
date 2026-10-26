@@ -8,3 +8,10 @@ plan_usd:
   cheap_api_runs: 12
   frontier_runs: 16
   reserve: 4
+
+# GPU đám mây Modal (người dùng cho phép 26/10/2026; workspace thong2206hiuu, profile Modal `vnsoc`).
+# Trần riêng, không thuộc cap_usd ở trên. Chỉ dùng để chạy Ollama với đúng tag/digest GGUF đã đăng ký
+# (configs/models.yaml local_main); thử nhỏ trước, báo người dùng trước khi chạy lớn; ghi mỗi job vào docs/LOG.md.
+modal:
+  cap_usd: 10
+  profile: vnsoc
