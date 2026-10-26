@@ -1,0 +1,37 @@
+{
+ "title": "Whose Standard of Care? Conflicts between Vietnamese Ministry of Health treatment guidelines and foreign guidelines — conflict set v1 (values, citations, locations)",
+ "upload_type": "dataset",
+ "version": "v1",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "creators": [
+  {
+   "name": "Ngô, Bình Minh",
+   "affiliation": "Faculty of Information Technology, Ton Duc Thang University, Ho Chi Minh City, Vietnam"
+  },
+  {
+   "name": "Ngô, Bình Thống",
+   "affiliation": "Faculty of Medicine, Phan Chau Trinh University, Da Nang City, Vietnam"
+  },
+  {
+   "name": "Trần, Đoàn Mai Hương",
+   "affiliation": "Faculty of Odonto-Stomatology, Phan Chau Trinh University, Da Nang City, Vietnam"
+  }
+ ],
+ "description": "Structured values of 752 recommendations in 25 current Vietnamese Ministry of Health diagnosis-and-treatment documents that conflict with a named foreign guideline value, with the foreign values, citations, versions, locations and page hashes, superseded MoH values and the decoy values used in the preregistered study. No guideline text is included. Extraction and checks were done by AI agents (two independent passes plus an AI referee), not by clinicians. Code: MIT; data: CC BY 4.0.",
+ "keywords": [
+  "clinical guidelines",
+  "Vietnam",
+  "large language models",
+  "standard of care",
+  "guideline conflict",
+  "medical AI evaluation"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.17605/OSF.IO/JCWKD",
+   "relation": "isDocumentedBy",
+   "scheme": "doi"
+  }
+ ]
+}

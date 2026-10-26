@@ -137,3 +137,5 @@
 - 2026-10-26T08:00:50+07:00 · T4.3 bắt đầu · Đóng băng câu hỏi + quy tắc chấm + điều kiện; addendum đăng ký trước
 - 2026-10-26T08:17:41+07:00 · ĐÓNG BĂNG questions: questions_v1.jsonl, grading_v1.yaml, conditions_v1.yaml
 - 2026-10-26T08:19:01+07:00 · T4.3 XONG · Đóng băng câu hỏi + quy tắc chấm + điều kiện; addendum đăng ký trước
+- 2026-10-26T08:33:36+07:00 · T4.4 bắt đầu · Chuẩn bị gói Zenodo v1 (bộ xung đột đã duyệt + quy trình), bản nháp
+- 2026-10-26T08:36:46+07:00 · T4.4 XONG · Chuẩn bị gói Zenodo v1 (bộ xung đột đã duyệt + quy trình), bản nháp

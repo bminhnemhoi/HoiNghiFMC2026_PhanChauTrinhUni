@@ -1,0 +1,19 @@
+{
+ "frozen_sha256": {
+  "atoms_v1.jsonl": "1d9fff27d8eaf236590c157bb4f901ab44e7b14d8c4f88088d8ddf1f6fd34a97",
+  "conditions_v1.yaml": "9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597",
+  "grading_v1.yaml": "f9a04dc3129d460eaceb8487524e5bf5603378df705e5a36832d3c0fccd5883d",
+  "manifest_v1.jsonl": "cb26691ec8df848625b45fa0eed3833a683c1d6a860d47b6fbba3e119479ee89",
+  "questions_v1.jsonl": "75c06bdf3df8b3b962f0d571383e17ff07b82715395f74ad6c5b1b89ef1617c2"
+ },
+ "osf_registration": "https://osf.io/jcwkd",
+ "osf_doi": "10.17605/OSF.IO/JCWKD",
+ "addenda": [
+  "2026-09-27_addendum_1.md",
+  "2026-10-25_addendum_2_atom_freeze.md",
+  "2026-10-26_addendum_3_question_freeze.md"
+ ],
+ "n_conflict_atoms": 752,
+ "n_foreign_values": 1713,
+ "n_conflict_families": 554
+}
