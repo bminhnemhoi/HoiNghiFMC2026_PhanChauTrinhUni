@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-26T08:54:11+07:00",
+ "updated": "2026-10-26T10:48:48+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -116,7 +116,11 @@
   "R2.8",
   "R2.9",
   "R2.10",
-  "R2.11"
+  "R2.11",
+  "T1.12",
+  "HG1.12",
+  "T7.2P",
+  "HG7.2P"
  ],
  "tasks": {
   "T0.1": {
@@ -2912,8 +2916,14 @@
    "skippable": true,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "skipped",
+   "history": [
+    {
+     "t": "2026-10-26T10:48:48+07:00",
+     "event": "skip",
+     "note": "Hội nghị duyệt hình thức POSTER (email FMC 17/10/2026, mã P5), không báo cáo miệng; thay bằng T7.2P (E-Poster) + HG7.2P"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -4246,6 +4256,138 @@
    "history": [
     {
      "t": "2026-10-26T08:54:01+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T1.12": {
+   "id": "T1.12",
+   "title": "FMC: abstract hoàn thiện theo hướng dẫn mới (<=250 từ mỗi ngôn ngữ, hình thức POSTER, mã P5) — DOCX VI+EN, HẠN gửi 17h 01/11/2026",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T1.6"
+   ],
+   "outputs": [
+    "manuscript/build/fmc/final"
+   ],
+   "acceptance": "Dựng từ manuscript/fmc/abstract_fmc_250.md (cùng số liệu thí điểm với bản đã nộp, số qua registry); vnsoc.fmc kiểm <=250 từ (giới hạn cứng mới), tiêu đề in hoa 13 pt, thân 12 pt Times New Roman, mục đúng mẫu a_mau_hoi_nghi (OBJECTIVES), 3–5 từ khóa chữ thường cách ';', HÌNH THỨC BÁO CÁO: Poster, mã đề tài P5; ghi 'chưa có bác sĩ duyệt'; manuscript/build/fmc/final/ có 2 DOCX + nội dung email trả lời",
+   "check": "ls manuscript/build/fmc/final/*.docx >/dev/null",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T10:48:46+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG1.12": {
+   "id": "HG1.12",
+   "title": "Gửi abstract hoàn thiện (.docx) trả lời email FMC — HẠN 17h00 01/11/2026",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [
+    "T1.12"
+   ],
+   "outputs": [],
+   "acceptance": "",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Mở email FMC ngày 17/10 (conference@pctu.edu.vn) → Reply, đính kèm 2 file trong manuscript/build/fmc/final/, dán nội dung email Claude soạn sẵn (manuscript/build/fmc/final/email_reply.txt). Nếu chưa điền Google Form 'Presenting Author Information' thì điền luôn. Báo: XONG HG1.12 <ngày giờ gửi>",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T10:48:47+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T7.2P": {
+   "id": "T7.2P",
+   "title": "FMC: E-Poster A0 dọc (84,1×118,9 cm) theo mẫu PPTX của hội nghị — bản VI, HẠN nội bộ 25/11, gửi trước 17h 30/11/2026",
+   "phase": "P7",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T1.12"
+   ],
+   "outputs": [
+    "manuscript/build/fmc/poster"
+   ],
+   "acceptance": "PPTX + PDF từ a_mau_hoi_nghi/*Poster*.pptx: tiêu đề in hoa đậm 60 pt, đề mục 44 pt, thân 24–36 pt, chú thích 18 pt, font không chân, giãn 1,25–1,5; 4 phần (đặt vấn đề–mục tiêu, đối tượng–phương pháp, kết quả–bàn luận, kết luận–kiến nghị) + <=5 tài liệu đã kiểm; footer liên hệ tác giả *; chỉ số liệu thí điểm + số thiết kế đóng băng (registry), không kết quả chạy chính chưa phân tích xác nhận; ghi rõ 'AI kiểm, chưa có bác sĩ duyệt'; hình matplotlib PDF/PNG; logo do người dùng cung cấp nếu template thiếu",
+   "check": "ls manuscript/build/fmc/poster/*.pptx >/dev/null",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T10:48:47+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG7.2P": {
+   "id": "HG7.2P",
+   "title": "Duyệt và gửi E-Poster trả lời email FMC — HẠN 17h00 30/11/2026",
+   "phase": "P7",
+   "owner": "human",
+   "week": null,
+   "depends_on": [
+    "T7.2P"
+   ],
+   "outputs": [],
+   "acceptance": "",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Xem manuscript/build/fmc/poster/ (PPTX + PDF), góp ý nếu cần; gửi file trả lời email FMC 17/10. Báo: XONG HG7.2P <ngày giờ gửi>",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T10:48:47+07:00",
      "event": "add",
      "note": ""
     }

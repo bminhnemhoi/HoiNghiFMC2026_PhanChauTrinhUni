@@ -43,3 +43,6 @@ data/interim/atoms_matched_parts.jsonl
 data/interim/atoms_matched_rejects.jsonl
 # Bộ mẩu đã ghép (40 MB) dựng lại bằng: $PY -m vnsoc.match.review attach && $PY -m vnsoc.match.summary
 data/interim/atoms_matched.jsonl
+
+# Mẫu FMC 2026 nhận qua email (17/10/2026) — chỉ dùng làm khuôn, không phát hành lại
+a_mau_hoi_nghi/
