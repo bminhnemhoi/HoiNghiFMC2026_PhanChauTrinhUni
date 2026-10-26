@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-26T08:36:46+07:00",
+ "updated": "2026-10-26T08:54:11+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -104,7 +104,19 @@
   "T2.6b",
   "HG2.6c",
   "R1.2a",
-  "T4.1b"
+  "T4.1b",
+  "R2.1",
+  "R2.2",
+  "R2.3",
+  "R2.4",
+  "HGR2.4",
+  "R2.5",
+  "R2.6",
+  "R2.7",
+  "R2.8",
+  "R2.9",
+  "R2.10",
+  "R2.11"
  ],
  "tasks": {
   "T0.1": {
@@ -1954,8 +1966,19 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-10-26T08:37:03+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-10-26T08:54:11+07:00",
+     "event": "done",
+     "note": ""
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -1983,10 +2006,84 @@
    "timeout_s": null,
    "gate": null,
    "status": "pending",
-   "history": [],
+   "history": [
+    {
+     "t": "2026-10-26T08:53:53+07:00",
+     "event": "wait_for",
+     "note": "R2.1"
+    },
+    {
+     "t": "2026-10-26T08:53:54+07:00",
+     "event": "wait_for",
+     "note": "R2.2"
+    },
+    {
+     "t": "2026-10-26T08:53:54+07:00",
+     "event": "wait_for",
+     "note": "R2.3"
+    },
+    {
+     "t": "2026-10-26T08:53:55+07:00",
+     "event": "wait_for",
+     "note": "R2.4"
+    },
+    {
+     "t": "2026-10-26T08:53:56+07:00",
+     "event": "wait_for",
+     "note": "HGR2.4"
+    },
+    {
+     "t": "2026-10-26T08:53:56+07:00",
+     "event": "wait_for",
+     "note": "R2.5"
+    },
+    {
+     "t": "2026-10-26T08:53:57+07:00",
+     "event": "wait_for",
+     "note": "R2.6"
+    },
+    {
+     "t": "2026-10-26T08:53:58+07:00",
+     "event": "wait_for",
+     "note": "R2.7"
+    },
+    {
+     "t": "2026-10-26T08:53:59+07:00",
+     "event": "wait_for",
+     "note": "R2.8"
+    },
+    {
+     "t": "2026-10-26T08:53:59+07:00",
+     "event": "wait_for",
+     "note": "R2.9"
+    },
+    {
+     "t": "2026-10-26T08:54:00+07:00",
+     "event": "wait_for",
+     "note": "R2.10"
+    },
+    {
+     "t": "2026-10-26T08:54:01+07:00",
+     "event": "wait_for",
+     "note": "R2.11"
+    }
+   ],
    "note": "",
    "source": "plan",
-   "extra_depends": []
+   "extra_depends": [
+    "R2.1",
+    "R2.2",
+    "R2.3",
+    "R2.4",
+    "HGR2.4",
+    "R2.5",
+    "R2.6",
+    "R2.7",
+    "R2.8",
+    "R2.9",
+    "R2.10",
+    "R2.11"
+   ]
   },
   "T4.8": {
    "id": "T4.8",
@@ -3741,6 +3838,415 @@
     {
      "t": "2026-10-26T00:28:52+07:00",
      "event": "done",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.1": {
+   "id": "R2.1",
+   "title": "Sửa runner trước chạy chính: seed theo mẫu A2, Modal chia lô/ghi dần/chạy tiếp/sổ chi/chặn trần, dựng vistral bằng create + kiểm blob, runner laptop chặn lệch phiên bản/digest",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "src/vnsoc/run/ollama_local.py",
+    "scripts/modal_ollama.py",
+    "tests/test_runners.py"
+   ],
+   "acceptance": "Test: 5 mẫu A2 có seed khác nhau (ghi trong RunRecord) và đầu ra khác nhau trên ca thử; modal_ollama ghi từng lô, resume bỏ qua id đã xong, retry khi lỗi/preempt, dừng trước trần configs/budget.yaml theo sổ state/modal_ledger.csv; vistral dựng từ configs/ollama/vistral-7b-chat-vnsoc.json và kiểm blob a754ec11de43; ollama_local từ chối khi phiên bản/digest khác configs; dòng cuối bị cắt và dòng lỗi được chạy lại; lần kiểm Modal 26/10 ghi vào docs/LOG.md (rev-feasibility#3–6, minor)",
+   "check": "test -s tests/test_runners.py",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:53+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.2": {
+   "id": "R2.2",
+   "title": "Đính chính dự báo GPU (vistral dùng nhầm benchmark ChatML), đo lại thông lượng num_ctx 8192 n>=30, chọn lại ô Modal, phương án khi vượt",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "results/run_forecast.json",
+    "docs/DECISIONS.md"
+   ],
+   "acceptance": "forecast.py lấy thông lượng vistral từ benchmark mẫu Llama-2 (D33) hoặc benchmark mới; benchmark mới 3 mô hình × A1/A2/A3 ở num_ctx 8192, n>=30 câu ngoài nghiên cứu, đã ghi giờ vào LOG; run_forecast.json tính lại; D61 ghi hệ quả với DR6 (lần cắt nào còn cần) và trình tác giả nếu quyết định D60 đổi; phương án vượt dự báo chốt trước trong Addendum 4 (rev-feasibility#1,2,7)",
+   "check": "grep -q D61 docs/DECISIONS.md",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:54+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.3": {
+   "id": "R2.3",
+   "title": "Addendum 4 (trước chạy chính): kiểm nhãn sau chạy phân tầng theo nhãn×mô hình, hiệu chỉnh phân loại sai cho H1–H4, cỡ tập phân tích thật + lực mẫu M=3, estimand tập chạy + trọng số khám phá, phân tích độ nhạy (khớp quần thể đầy đủ, bản nước ngoài hiện hành, kho tham chiếu đầy đủ), phương án vượt GPU",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "prereg/addenda"
+   ],
+   "acceptance": "prereg/addenda/2026-1x-xx_addendum_4_*.md có: thủ tục kiểm nhãn sau chạy (cỡ mẫu, seed, phân tầng nhãn 4/6/mồi × 3 mô hình × ô), công thức hiệu chỉnh ma trận + cận xấu nhất, bảng cỡ tập H1/H2 tính bằng mã từ data/frozen + lực mẫu M=3, estimand H4/RQ3 = tập chạy D30 và phân tích trọng số khám phá, các phân tích độ nhạy ghi rõ 'sensitivity'; mã của các phân tích này có test; runset_v1.json có trong SHA256 (rev-methods#1,3; rev-editor#2,3; rev-novelty#1,3,4; rev-clinician#2,3)",
+   "check": "ls prereg/addenda/*addendum_4* >/dev/null",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:54+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.4": {
+   "id": "R2.4",
+   "title": "Gói kiểm của đồng tác giả (mẫu có seed: >=100 mẩu H1 vs ảnh trang PDF, >=150 câu trả lời kiểm bộ chấm gán nhãn mù, 50 mồi) + công cụ nhập; hoặc văn bản khai lệch dòng 44 + sửa CRediT",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "review/coauthor_check"
+   ],
+   "acceptance": "review/coauthor_check/ có mẫu rút bằng mã (seed ghi trước), phiếu CSV/HTML không lộ nhãn AI, hướng dẫn tiếng Việt, mã tính đồng thuận + KTC ghi registry coauthor.*; đoạn khai lệch sẵn cho Addendum 4 nếu tác giả chọn không làm (rev-editor#1, rev-novelty#2)",
+   "check": "test -d review/coauthor_check",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:55+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HGR2.4": {
+   "id": "HGR2.4",
+   "title": "Quyết định: đồng tác giả kiểm mẫu trước chạy chính, hay khai lệch",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [
+    "R2.4"
+   ],
+   "outputs": [],
+   "acceptance": "",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Xem review/coauthor_check/README.md. Lựa chọn A: hai đồng tác giả kiểm mẫu (khoảng 6–8 giờ mỗi người, trước 12/11), được chuẩn tham chiếu có người và giữ đúng bản đăng ký dòng 44, đây là điểm yếu lớn nhất hội đồng nêu. Lựa chọn B: không kiểm, Addendum 4 khai lệch, bỏ vai 'validation' khỏi CRediT; nhanh hơn nhưng khó qua phản biện Q1. Báo: XONG HGR2.4 A|B <ghi chú>",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:56+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.5": {
+   "id": "R2.5",
+   "title": "Errata mẩu sau đóng băng (không sửa dữ liệu đóng băng): DR8 giữa văn bản Bộ Y tế hiện hành chồng phạm vi, khoảng mã hóa thành điểm, cặp khác khái niệm; tập loại trừ độ nhạy",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "data/interim/errata_atoms_v1.csv"
+   ],
+   "acceptance": "data/interim/errata_atoms_v1.csv sinh bằng mã + kiểm AI A/B/trọng tài, đủ 11 mẩu sốt rét/cúm, A-2388_2024-p161-100 và mọi ca cùng mẫu tìm bằng quy tắc; ghi trong Addendum 4 theo quy tắc 'Atom errors found after the freeze'; phân tích độ nhạy loại errata (rev-clinician#1,4)",
+   "check": "test -s data/interim/errata_atoms_v1.csv",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:56+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.6": {
+   "id": "R2.6",
+   "title": "Errata câu hỏi: phương án MCQ ngược chiều/vô lý, rò khuôn mẫu; ghi giới hạn vignette (A6 không chạy)",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "data/interim/errata_questions_v1.csv"
+   ],
+   "acceptance": "Quét bằng mã toàn bộ MCQ (chiều dấu so với câu hỏi, filler ngoài miền quần thể) + kiểm AI; data/interim/errata_questions_v1.csv; câu lỗi bị loại ở phân tích độ nhạy MCQ; ghi trong Addendum 4; đoạn giới hạn vignette 'bệnh viện huyện' cho bài báo (rev-clinician#5,6)",
+   "check": "test -s data/interim/errata_questions_v1.csv",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:57+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.7": {
+   "id": "R2.7",
+   "title": "Driver dựng bảng phân tích từ RunRecord + bộ chấm + atoms_v1, loại 120 mẩu kiểm bộ chấm, dùng split đóng băng và báo lỗi rõ khi có 'unassigned'",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "src/vnsoc/analysis/build_frame.py"
+   ],
+   "acceptance": "src/vnsoc/analysis/build_frame.py + test trên RunRecord giả: đủ cột REQUIRED của confirmatory, loại mẩu kiểm bộ chấm và pilot đúng hệ, certified_rq3 không bao giờ chia lại khi split đóng băng tồn tại (raise nếu thiếu), chạy run_all end-to-end trên dữ liệu giả (rev-methods#2)",
+   "check": "test -s src/vnsoc/analysis/build_frame.py",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:58+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.8": {
+   "id": "R2.8",
+   "title": "Câu chữ khớp thiết kế sau DR6 (A4/A6/RQ4/Bazerbachi, 'No LLM judge', 'independent', 'greedy'), số nhãn 6 (9 vs 10), HUMAN_TODO + hạn HG4.5 trước P5 kèm Addendum 2–4",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "state/HUMAN_TODO.md"
+   ],
+   "acceptance": "manuscript/main.md, README Zenodo, Addendum 3 (bản chưa tải lên) khớp ma trận chạy thật; số nhãn 6 kiểm lại từ graded.jsonl; HG4.5 hạn <= 10/11 và liệt kê Addendum 2, 3, 4; HUMAN_TODO có việc tắt tự cập nhật Ollama (rev-editor#4,5; rev-feasibility#8)",
+   "check": "grep -q addendum_3 state/HUMAN_TODO.md",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:59+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.9": {
+   "id": "R2.9",
+   "title": "Tài liệu: kiểm và thêm Feng 2026 (arXiv 2610.09458), ProbeGuard (arXiv 2610.07570), 3 tài liệu mục 10 M1; định vị so với các bài này",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "manuscript/references.yaml"
+   ],
+   "acceptance": "Mỗi tài liệu qua scripts/verify_citations.py và vào manuscript/references.yaml; review/lit/2026-10b.md tóm tắt khác biệt; bảng định vị trong bản thảo (rev-novelty#4,5; rev-editor minor)",
+   "check": "grep -q 2610.09458 manuscript/references.yaml",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:53:59+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.10": {
+   "id": "R2.10",
+   "title": "Kiểm tương đương Modal cho vistral_7b (A2 lấy mẫu, có tính giá) + so sánh laptop chạy lại với chính nó",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "R2.1"
+   ],
+   "outputs": [
+    "docs/LOG.md"
+   ],
+   "acceptance": "Thử nhỏ có giá ghi sổ: vistral cùng digest blob trên L4 vs laptop, nhãn trùng và phân bố tín hiệu bất đồng; baseline laptop–laptop; ghi LOG + D-entry (rev-novelty#6, rev-methods minor)",
+   "check": "grep -q 'R2.10' docs/LOG.md",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:54:00+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.11": {
+   "id": "R2.11",
+   "title": "Gộp yêu cầu minor hội đồng M2",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T4.6"
+   ],
+   "outputs": [
+    "review/M2/response.md"
+   ],
+   "acceptance": "Mỗi minor trong review/M2/summary.md được làm hoặc giải trình trong review/M2/response.md",
+   "check": "test -s review/M2/response.md",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-10-26T08:54:01+07:00",
+     "event": "add",
      "note": ""
     }
    ],

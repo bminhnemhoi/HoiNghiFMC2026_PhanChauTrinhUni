@@ -401,3 +401,14 @@ phiên đóng: phiên sau gọi lại từ đầu (resumeFromRunId chỉ dùng t
   - Sau đó kiểm AI A/B/R: `$PY scripts/workflows/qc_audit.py question-samples questions` (ambiguity_sample.csv, passages_sample.csv) → `batches ambiguity|vignette|passage` → A, B (blind/full), agreement, trọng tài, final; áp kết quả ambiguity vào Question.ambiguity_check (chưa viết bước áp).
   - Rồi `scripts/vs done T4.1`; HG4.2 (100 tình huống A6) — người dùng xác nhận kiểm AI thay người; R1.2a (mẫu kiểm bộ chấm đã rút trong `data/interim/grader_validation_atoms.json`).
 - Ollama tự nâng lên 0.40.8 (D56 mục 7) — cần tắt tự cập nhật trước P5. Chỉ mục RAG dựng lại 25/10.
+
+## 16. Phiên 26/10/2026 — T4.1–T4.4 xong, T4.6 (hội đồng M2) đang làm
+
+- **Đóng băng (T4.3):** `questions_v1.jsonl` (5.038 câu), `grading_v1.yaml` (bộ chấm 1.3.4), `conditions_v1.yaml`; Addendum 3 `prereg/addenda/2026-10-26_addendum_3_question_freeze.md` (mã băm ở §1). Kiểm bộ chấm trên mẫu 2 không đạt sát nút (acc 0,905, cận dưới 0,848). Theo §3.1 mục 7, đi tiếp với 1.3.4 và báo nổi bật (D59).
+- **DR6 + Modal (D60, tác giả duyệt 26/10):** bỏ A5/A6/A4 và bỏ llama31_8b. Còn 3 mô hình: qwen3_8b, sailor2_8b, vistral_7b.
+  - Ô vistral_7b × A2 lấy mẫu chạy Modal L4 (`scripts/modal_ollama.py`, profile `vnsoc`, trần 10 USD ở `configs/budget.yaml`); phần còn lại ~76 giờ chạy laptop.
+  - Kế hoạch ô: `results/run_plan.json`; dự báo: `results/run_forecast.json` (`$PY -m vnsoc.run.forecast`).
+  - vistral trên Modal: dựng từ Modelfile D33, kiểm digest a754ec11de43, chạy thử nhỏ có tính giá trước.
+- **Gói Zenodo (T4.4):** `release/zenodo_v1/` + `release/zenodo_v1.zip`; dựng lại bằng `$PY scripts/build_release.py`. Người dùng công bố ở HG4.5 (hướng dẫn `state/gates/HG4.5_zenodo.md`, hạn 13/11). Addendum 2–3 phải lên OSF trước khi chạy chính.
+- **T4.6:** 5 báo cáo ở `review/M2/` → `$PY -m vnsoc.review M2` → task R2.* (`--blocks T4.7`). Sau đó làm T4.7, T4.8.
+- **Trước P5 (người dùng):** tắt tự cập nhật Ollama (giữ 0.40.8); HG4.5.

@@ -139,3 +139,18 @@
 - 2026-10-26T08:19:01+07:00 · T4.3 XONG · Đóng băng câu hỏi + quy tắc chấm + điều kiện; addendum đăng ký trước
 - 2026-10-26T08:33:36+07:00 · T4.4 bắt đầu · Chuẩn bị gói Zenodo v1 (bộ xung đột đã duyệt + quy trình), bản nháp
 - 2026-10-26T08:36:46+07:00 · T4.4 XONG · Chuẩn bị gói Zenodo v1 (bộ xung đột đã duyệt + quy trình), bản nháp
+- 2026-10-26T08:37:03+07:00 · T4.6 bắt đầu · Hội đồng agent mốc M2 (trước khi chạy chính) — vòng 1
+- 2026-10-26T08:37:05+07:00 · nén ngữ cảnh (auto); đang làm: T4.6
+- 2026-10-26T08:53:53+07:00 · thêm task R2.1 · Sửa runner trước chạy chính: seed theo mẫu A2, Modal chia lô/ghi dần/chạy tiếp/sổ chi/chặn trần, dựng vistral bằng create + kiểm blob, runner laptop chặn lệch phiên bản/digest
+- 2026-10-26T08:53:54+07:00 · thêm task R2.2 · Đính chính dự báo GPU (vistral dùng nhầm benchmark ChatML), đo lại thông lượng num_ctx 8192 n>=30, chọn lại ô Modal, phương án khi vượt
+- 2026-10-26T08:53:54+07:00 · thêm task R2.3 · Addendum 4 (trước chạy chính): kiểm nhãn sau chạy phân tầng theo nhãn×mô hình, hiệu chỉnh phân loại sai cho H1–H4, cỡ tập phân tích thật + lực mẫu M=3, estimand tập chạy + trọng số khám phá, phân tích độ nhạy (khớp quần thể đầy đủ, bản nước ngoài hiện hành, kho tham chiếu đầy đủ), phương án vượt GPU
+- 2026-10-26T08:53:55+07:00 · thêm task R2.4 · Gói kiểm của đồng tác giả (mẫu có seed: >=100 mẩu H1 vs ảnh trang PDF, >=150 câu trả lời kiểm bộ chấm gán nhãn mù, 50 mồi) + công cụ nhập; hoặc văn bản khai lệch dòng 44 + sửa CRediT
+- 2026-10-26T08:53:56+07:00 · thêm task HGR2.4 · Quyết định: đồng tác giả kiểm mẫu trước chạy chính, hay khai lệch
+- 2026-10-26T08:53:56+07:00 · thêm task R2.5 · Errata mẩu sau đóng băng (không sửa dữ liệu đóng băng): DR8 giữa văn bản Bộ Y tế hiện hành chồng phạm vi, khoảng mã hóa thành điểm, cặp khác khái niệm; tập loại trừ độ nhạy
+- 2026-10-26T08:53:57+07:00 · thêm task R2.6 · Errata câu hỏi: phương án MCQ ngược chiều/vô lý, rò khuôn mẫu; ghi giới hạn vignette (A6 không chạy)
+- 2026-10-26T08:53:58+07:00 · thêm task R2.7 · Driver dựng bảng phân tích từ RunRecord + bộ chấm + atoms_v1, loại 120 mẩu kiểm bộ chấm, dùng split đóng băng và báo lỗi rõ khi có 'unassigned'
+- 2026-10-26T08:53:59+07:00 · thêm task R2.8 · Câu chữ khớp thiết kế sau DR6 (A4/A6/RQ4/Bazerbachi, 'No LLM judge', 'independent', 'greedy'), số nhãn 6 (9 vs 10), HUMAN_TODO + hạn HG4.5 trước P5 kèm Addendum 2–4
+- 2026-10-26T08:53:59+07:00 · thêm task R2.9 · Tài liệu: kiểm và thêm Feng 2026 (arXiv 2610.09458), ProbeGuard (arXiv 2610.07570), 3 tài liệu mục 10 M1; định vị so với các bài này
+- 2026-10-26T08:54:00+07:00 · thêm task R2.10 · Kiểm tương đương Modal cho vistral_7b (A2 lấy mẫu, có tính giá) + so sánh laptop chạy lại với chính nó
+- 2026-10-26T08:54:01+07:00 · thêm task R2.11 · Gộp yêu cầu minor hội đồng M2
+- 2026-10-26T08:54:11+07:00 · T4.6 XONG · Hội đồng agent mốc M2 (trước khi chạy chính) — vòng 1
