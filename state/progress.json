@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-26T11:00:31+07:00",
+ "updated": "2026-10-31T18:45:49+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -4288,11 +4288,21 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T10:48:46+07:00",
      "event": "add",
+     "note": ""
+    },
+    {
+     "t": "2026-10-31T18:42:30+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-10-31T18:45:49+07:00",
+     "event": "done",
      "note": ""
     }
    ],

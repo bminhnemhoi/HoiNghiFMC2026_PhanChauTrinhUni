@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-10-26T11:00:31+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-10-31T18:45:49+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG4.5 — Công bố Zenodo v1 và tải addendum lên OSF (HẠN 2026-11-13)
 
@@ -24,4 +24,8 @@ Tập slide manuscript/build/fmc/slides.md (bản đã điền số; Claude có 
 Gõ: XONG HG7.3 <góp ý chính>. Nếu abstract không được nhận hoặc bạn không dự: XONG HG7.3 không tham dự.
 
 Xong khi: Đã trình bày
+
+## HG1.12 — Gửi abstract hoàn thiện (.docx) trả lời email FMC — HẠN 17h00 01/11/2026
+
+Mở email FMC ngày 17/10 (conference@pctu.edu.vn) → Reply, đính kèm 2 file trong manuscript/build/fmc/final/, dán nội dung email Claude soạn sẵn (manuscript/build/fmc/final/email_reply.txt). Nếu chưa điền Google Form 'Presenting Author Information' thì điền luôn. Báo: XONG HG1.12 <ngày giờ gửi>
 

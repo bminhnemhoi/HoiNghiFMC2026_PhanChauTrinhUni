@@ -98,3 +98,44 @@ def test_docx_from_conference_template(tmp_path):
 
 def test_nbsp_keeps_units_together():
     assert fmc.nbsp("của Bộ Y tế (p = 0,15)") == "của Bộ\u00a0Y\u00a0tế (p\u00a0=\u00a00,15)"
+
+
+SECT_EN_V2 = ["TITLE", "BACKGROUND", "OBJECTIVES", "METHODS", "RESULTS", "CONCLUSION", "KEYWORDS"]
+
+
+def md_v2(body="nội dung ngắn gọn", kw_en="x; y; z"):
+    out = ["# x", "", "## VI", ""]
+    for s in SECT_VI:
+        out += [f"### {s}", "", "Tên đề tài" if s == "TIÊU ĐỀ" else "a; b; c" if s == "TỪ KHÓA" else body, ""]
+    out += ["## EN", ""]
+    for s in SECT_EN_V2:
+        out += [f"### {s}", "", "Title" if s == "TITLE" else kw_en if s == "KEYWORDS" else body, ""]
+    return "\n".join(out)
+
+
+def test_final_limit_is_hard_250():
+    assert fmc.final_checks(fmc.parse(md_v2())) == []
+    long = fmc.parse(md_v2(body=" ".join(["từ"] * 50)))          # 5 x (50 + heading) > 250
+    assert any("> 250" in p for p in fmc.final_checks(long))
+    assert any("tên mục" in p for p in fmc.final_checks(fmc.parse(md().replace("ABSTRACT BOX", "X"))))
+
+
+def test_build_final_fills_both_parts(tmp_path):
+    from pathlib import Path
+
+    import docx
+
+    from vnsoc.paths import paths
+    tpl = paths().root / fmc.TEMPLATE_V2
+    if not tpl.exists():
+        pytest.skip("conference template not present")
+    authors = [{"name": "A B", "name_vi": "A B", "affiliation": "Khoa X, Việt Nam", "affiliation_en": "Fac X, Vietnam"},
+               {"name": "C D", "name_vi": "C D", "affiliation": "Khoa Y, Việt Nam", "affiliation_en": "Fac Y, Vietnam"}]
+    out = Path(tmp_path) / "a.docx"
+    fmc.build_docx_final(fmc.parse(md_v2()), out, authors, tpl)
+    text = "\n".join(p.text for p in docx.Document(str(out)).paragraphs)
+    for s in ("ĐẶT VẤN ĐỀ: nội dung", "TỪ KHÓA: a; b; c", "OBJECTIVES: nội dung", "KEYWORDS: x; y; z", "TÊN ĐỀ TÀI",
+              "TITLE", "Khoa Y, Việt Nam", "Fac X, Vietnam"):
+        assert s in text, s
+    for hint in ("[Tiêu đề", "[Tên của", "HƯỚNG DẪN", "GUIDELINES", "Enter content", "Điền nội dung", "Khoa/ Bộ"):
+        assert hint not in text, hint

@@ -288,9 +288,173 @@ def build_docx_template(doc: dict, out: Path, authors: list[dict], lang: str, te
     d.save(str(out))
 
 
+# T1.12 — the re-submission after acceptance (FMC email 17/10/2026, poster P5): the new guideline template holds the
+# Vietnamese and the English abstract in ONE file, each at most 250 words (a hard limit now, no longer a recommendation).
+TEMPLATE_V2 = Path("manuscript") / "fmc" / "template" / "FMC2026_Abstract-guidelines_v2.docx"
+WORDS_FINAL = 250
+SLOTS_EN = ("BACKGROUND", "OBJECTIVES", "METHODS", "RESULTS", "CONCLUSION")
+
+
+def final_checks(doc: dict) -> list[str]:
+    """Hard limits of the new guideline: title + 5 sections + keywords per language, at most 250 words per language
+    (the five sections with their headings, as printed), 3–5 lower-case keywords separated by ';', no placeholder."""
+    probs = []
+    for lang in ("vi", "en"):
+        secs = list(doc[lang].items())
+        if len(secs) != 7:
+            probs.append(f"{lang}: cần tiêu đề + 5 mục + từ khóa, có {len(secs)}")
+            continue
+        n = body_words(doc, lang)
+        if n > WORDS_FINAL:
+            probs.append(f"{lang}: {n} từ > {WORDS_FINAL}")
+        kws = [k.strip() for k in secs[-1][1].split(";") if k.strip()]
+        if not 3 <= len(kws) <= 5 or any(k != k.lower() for k in kws):
+            probs.append(f"{lang}: từ khóa phải 3–5, viết thường, cách nhau ';' (có {kws})")
+        if any("{{" in t for _, t in secs):
+            probs.append(f"{lang}: còn placeholder chưa điền")
+    if [s.upper() for s in list(doc["en"])[1:6]] != list(SLOTS_EN):
+        probs.append(f"en: tên mục phải là {SLOTS_EN} như mẫu")
+    return probs
+
+
+def build_docx_final(doc: dict, out: Path, authors: list[dict], template: Path) -> None:
+    """Fill the new two-language template (logos in the page header kept): Vietnamese part (title, authors with
+    superscript numbers, one affiliation per line, the five sections, keywords), then the English part (same, the
+    affiliations on one line as in the template, a KEYWORDS line added since the template has none). The template's
+    hint lines, HƯỚNG DẪN and GUIDELINES are removed; body line spacing 1.15 as in the Vietnamese part."""
+    from copy import deepcopy
+
+    from docx import Document
+    from docx.shared import Pt, RGBColor
+    from docx.text.paragraph import Paragraph
+
+    d = Document(str(template))
+
+    def find(prefix: str, start: int = 0) -> int:
+        ps = d.paragraphs
+        for i in range(start, len(ps)):
+            if ps[i].text.strip().startswith(prefix):
+                return i
+        raise ValueError(f"mẫu không có đoạn bắt đầu bằng {prefix!r}")
+
+    def fill(p, parts):
+        base = deepcopy(p.runs[0]._element.rPr) if p.runs and p.runs[0]._element.rPr is not None else None
+        for r in list(p.runs):
+            r._element.getparent().remove(r._element)
+        for text, fmt in parts:
+            r = p.add_run(text)
+            if base is not None:
+                r._element.insert(0, deepcopy(base))
+            for k, v in fmt.items():
+                if k == "color":
+                    r.font.color.rgb = RGBColor.from_string(v)
+                elif k == "size":
+                    r.font.size = Pt(v)
+                else:
+                    setattr(r.font, k, v)
+
+    def clone_after(p):
+        e = deepcopy(p._element)
+        p._element.addnext(e)
+        return Paragraph(e, p._parent)
+
+    def drop(p):
+        p._element.getparent().remove(p._element)
+
+    plain = {"bold": False, "italic": False, "superscript": False, "color": "000000", "size": 12}
+    label = {"bold": True, "italic": False, "superscript": False, "color": "153D63", "size": 12}
+    sup = dict(plain, superscript=True)
+
+    def byline(lang):
+        nm = (lambda a: a.get("name_vi") or a["name"]) if lang == "vi" else (lambda a: a["name"])
+        affil = (lambda a: a["affiliation"]) if lang == "vi" else (lambda a: a.get("affiliation_en") or a["affiliation"])
+        aff: list[str] = []
+        for a in authors:
+            if affil(a) not in aff:
+                aff.append(affil(a))
+        parts = []
+        for k, a in enumerate(authors):
+            parts += [((", " if k else "") + nm(a), plain), (str(aff.index(affil(a)) + 1), sup)]
+        return parts, aff
+
+    def sections(lang, first: int, last: int):
+        """Fill the five section slots between paragraph indices [first, last) and append the keywords line."""
+        secs = list(doc[lang].items())
+        names = SLOTS[:5] if lang == "vi" else SLOTS_EN
+        ps = d.paragraphs
+        slots = [next(i for i in range(first, last) if ps[i].text.strip().upper().startswith(s)) for s in names]
+        for i, (name, text) in zip(slots, secs[1:6]):
+            fill(ps[i], [(f"{name.upper()}: ", label), (nbsp(text), plain)])
+            ps[i].paragraph_format.line_spacing = 1.15
+        return ps[slots[-1]], secs[-1]
+
+    # Vietnamese part
+    fill(d.paragraphs[find("TIÊU ĐỀ")], [(nbsp(doc["vi"]["TIÊU ĐỀ"].upper()), {"size": 13})])
+    drop(d.paragraphs[find("[Tiêu đề")])
+    parts, aff = byline("vi")
+    i_au = find("Tên đầy đủ tác giả")
+    fill(d.paragraphs[i_au], parts)
+    slots = [p for p in d.paragraphs[i_au + 1:find("[Tên của")] if "Khoa/" in p.text]
+    while len(slots) < len(aff):
+        slots.append(clone_after(slots[-1]))
+    for k, p in enumerate(slots):
+        if k >= len(aff):
+            drop(p)
+            continue
+        fill(p, [(str(k + 1), sup), (aff[k] + (";" if k < len(aff) - 1 else ""), plain)])
+        p.paragraph_format.first_line_indent = 0
+    drop(d.paragraphs[find("[Tên của")])
+    i_vi_end = find("HƯỚNG DẪN")
+    _, (kname, kw) = sections("vi", find("ĐẶT VẤN ĐỀ"), i_vi_end)
+    fill(d.paragraphs[find("TỪ KHÓA")], [(f"{kname.upper()}: ", label), (kw, plain)])
+    drop(d.paragraphs[find("HƯỚNG DẪN")])
+
+    # English part on its own page: the template's empty paragraphs between the parts (they push it to a third
+    # page) are removed, except any holding a section break
+    i_kw, i_title = find("TỪ KHÓA"), find("TITLE OF ARTICLE")
+    for p in d.paragraphs[i_kw + 1:i_title]:
+        if not p.text.strip() and not p._element.xpath(".//w:sectPr"):
+            drop(p)
+    d.paragraphs[find("TITLE OF ARTICLE")].paragraph_format.page_break_before = True
+    fill(d.paragraphs[find("TITLE OF ARTICLE")], [(doc["en"]["TITLE"].upper(), {"size": 13})])
+    drop(d.paragraphs[find("[upper case")])
+    parts, aff = byline("en")
+    i_au = find("Author name")
+    fill(d.paragraphs[i_au], parts)
+    aff_parts = []
+    for k, a in enumerate(aff):
+        aff_parts += [(str(k + 1), sup), (a + ("; " if k < len(aff) - 1 else ""), plain)]
+    fill(d.paragraphs[i_au + 1], aff_parts)
+    i_en_end = find("GUIDELINES")
+    last, (kname, kw) = sections("en", find("BACKGROUND"), i_en_end)
+    kp = clone_after(last)
+    fill(kp, [(f"{kname.upper()}: ", label), (kw, plain)])
+    drop(d.paragraphs[find("GUIDELINES")])
+    out.parent.mkdir(parents=True, exist_ok=True)
+    d.save(str(out))
+
+
+def main_final(src: Path) -> int:
+    """Build manuscript/build/fmc/final/FMC2026_P5_Abstract_VI-EN.docx from the rendered final markdown."""
+    doc = parse(src.read_text(encoding="utf-8"))
+    probs = final_checks(doc)
+    for p in probs:
+        print("LỖI", p)
+    if probs:
+        return 1
+    cfg = yaml.safe_load((paths().configs / "project.yaml").read_text(encoding="utf-8"))
+    out = src.parent / "final" / "FMC2026_P5_Abstract_VI-EN.docx"
+    build_docx_final(doc, out, cfg["authors"], paths().root / TEMPLATE_V2)
+    print(f"VI {body_words(doc, 'vi')} từ; EN {body_words(doc, 'en')} từ (5 mục, kể cả tên mục; tối đa {WORDS_FINAL}) "
+          f"-> {out} ({out.stat().st_size} bytes)")
+    return 0
+
+
 def main(argv=None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     src = Path(argv[0])
+    if "--final" in argv:
+        return main_final(src)
     doc = parse(src.read_text(encoding="utf-8"))
     probs = checks(doc)
     for p in probs:

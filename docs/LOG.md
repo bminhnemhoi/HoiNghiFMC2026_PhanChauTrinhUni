@@ -162,3 +162,5 @@
 - 2026-10-26T10:48:48+07:00 · T7.2 bỏ qua · Hội nghị duyệt hình thức POSTER (email FMC 17/10/2026, mã P5), không báo cáo miệng; thay bằng T7.2P (E-Poster) + HG7.2P
 - 2026-10-26T11:00:31+07:00 · thêm task T1.13 · FMC: bản thảo toàn văn tiếng Việt, bản đầu (chỉ thí điểm + thiết kế) theo mẫu toàn văn — HẠN nội bộ 7/11, gửi trước 17h00 10/11/2026
 - 2026-10-26T11:00:31+07:00 · thêm task HG1.13 · Duyệt và gửi toàn văn (.docx) trả lời email FMC — HẠN 17h00 10/11/2026
+- 2026-10-31T18:42:30+07:00 · T1.12 bắt đầu · FMC: abstract hoàn thiện theo hướng dẫn mới (<=250 từ mỗi ngôn ngữ, hình thức POSTER, mã P5) — DOCX VI+EN, HẠN gửi 17h 01/11/2026
+- 2026-10-31T18:45:49+07:00 · T1.12 XONG · FMC: abstract hoàn thiện theo hướng dẫn mới (<=250 từ mỗi ngôn ngữ, hình thức POSTER, mã P5) — DOCX VI+EN, HẠN gửi 17h 01/11/2026
