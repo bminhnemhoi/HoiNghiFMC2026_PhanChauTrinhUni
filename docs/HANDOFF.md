@@ -447,3 +447,14 @@ OSF (MAIN_GATE trong engine.py đang là HG4.5) + cập nhật `state/gates/HG4.
 **Cảnh báo máy (18/11):** RAM trống có lúc 0,5/15,7 GB; pagefile C: tự phình tới 25,7 GB làm C: còn 0 GB (pytest lỗi
 ENOSPC — dùng `--basetemp=logs/pytest_tmp`); D: < 1 GB. Không chạy GPU khi nhiều agent đang chạy. Greedy qua Ollama trên
 laptop không lặp lại bit-by-bit giữa các lần nạp (26/30, D63).
+
+**Cuối phiên 18/11 (commit 50c72d1):** mọi agent đã xong. XONG: R2.1, R2.4–R2.9, T1.13 (toàn văn FMC 5 trang), T4.8,
+T5.1, T7.2P (poster). Errata: 49 mẩu (`data/interim/errata_atoms_v1.csv`), 72 câu trắc nghiệm (18 mục,
+`errata_questions_v1.csv`); cặp partial 8/60 khác khái niệm; khóa `errata.*`, `h1.*`, `power.*`, `size.*`, `b20.*`,
+`strict4.*` (phạm vi 'param' 78/242), `lowstakes.*` (35/622). Addendum 4 chỉ còn §5 (dự báo + phân phần cứng + phương án
+vượt) chờ đo thông lượng. CÒN CHẶN: R2.2 (máy: HG4.12 + khởi động lại), R2.3 (§5), R2.10 (tác giả duyệt Modal), R2.11 (vài
+dòng CHỜ người dùng), T4.7 (sau các R2). Thứ tự khi máy sẵn sàng: `scripts/bench_r22.py --n 30` → `vnsoc.run.forecast v2`
+→ D64 + Addendum 4 §5 → rerun 234 yêu cầu mẫu 1 (mốc lặp lại) → dựng lại `release/zenodo_v1.zip` + cập nhật
+`state/gates/HG4.5_zenodo.md` (SHA mới) → `/review-panel M2` vòng 2 (T4.7) → người dùng HG4.14 → chạy chính. Khóa bản thảo
+cần khớp tên khi có dữ liệu: `coauthor.*` (manuscript dùng a_all_ok_p…; kiểm scripts/analysis/coauthor_agreement.py),
+`api.*` (src/vnsoc/analysis/api_explore.py), `label_audit.*`, `runs.repeat_*`.
