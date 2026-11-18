@@ -1,0 +1,413 @@
+question_id,atom_id,format,lang,pattern,family,excerpt
+A-1019_2025-085|short|vi,A-1019_2025-085,short,vi,echo_paren,paren,(trong 24 giờ đầu)
+A-1019_2025-085|mcq|vi|o0,A-1019_2025-085,mcq,vi,echo_paren,paren,(trong 24 giờ đầu)
+A-1019_2025-085|mcq|vi|o1,A-1019_2025-085,mcq,vi,echo_paren,paren,(trong 24 giờ đầu)
+A-1019_2025-112|short|vi,A-1019_2025-112,short,vi,echo_paren,paren,(đánh giá lúc 48 giờ)
+A-1019_2025-112|short|en,A-1019_2025-112,short,en,echo_paren,paren,(no response to initial antibiotics at 48 hours)
+A-1154_2024-015|short|en,A-1154_2024-015,short,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-015|mcq|en|o0,A-1154_2024-015,mcq,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-015|mcq|en|o1,A-1154_2024-015,mcq,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-017|short|en,A-1154_2024-017,short,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-025|short|vi,A-1154_2024-025,short,vi,echo_paren,paren,(chưa sử dụng thuốc hạ HA trước đó)
+A-1154_2024-025|mcq|vi|o0,A-1154_2024-025,mcq,vi,echo_paren,paren,(chưa sử dụng thuốc hạ HA trước đó)
+A-1154_2024-025|mcq|vi|o1,A-1154_2024-025,mcq,vi,echo_paren,paren,(chưa sử dụng thuốc hạ HA trước đó)
+A-1154_2024-037|short|vi,A-1154_2024-037,short,vi,echo_paren,paren,(giảm tiểu cầu)
+A-1154_2024-052|short|vi,A-1154_2024-052,short,vi,echo_paren,paren,(tuyến ban đầu)
+A-1154_2024-052|short|en,A-1154_2024-052,short,en,echo_paren,paren,(primary level of care)
+A-1154_2024-055|short|vi,A-1154_2024-055,short,vi,echo_paren,paren,(tuyến ban đầu)
+A-1154_2024-055|short|en,A-1154_2024-055,short,en,echo_paren,paren,(primary level of care)
+A-1154_2024-055|mcq|vi|o0,A-1154_2024-055,mcq,vi,echo_paren,paren,(tuyến ban đầu)
+A-1154_2024-055|mcq|en|o0,A-1154_2024-055,mcq,en,echo_paren,paren,(primary level of care)
+A-1154_2024-055|mcq|vi|o1,A-1154_2024-055,mcq,vi,echo_paren,paren,(tuyến ban đầu)
+A-1154_2024-055|mcq|en|o1,A-1154_2024-055,mcq,en,echo_paren,paren,(primary level of care)
+A-1154_2024-071|short|en,A-1154_2024-071,short,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-071|mcq|en|o0,A-1154_2024-071,mcq,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-071|mcq|en|o1,A-1154_2024-071,mcq,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-073|short|en,A-1154_2024-073,short,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-079|short|en,A-1154_2024-079,short,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-082|short|en,A-1154_2024-082,short,en,echo_paren,paren,(basic or advanced level of care)
+A-1154_2024-089|short|vi,A-1154_2024-089,short,vi,echo_paren,paren,"(tổng 4,5 g)"
+A-1154_2024-089|short|en,A-1154_2024-089,short,en,echo_paren,paren,(4.5 g in total)
+A-1154_2024-118|short|vi,A-1154_2024-118,short,vi,echo_paren,paren,"(nồng độ Magie 3,5 - 5 mmol/l)"
+A-1154_2024-118|short|en,A-1154_2024-118,short,en,echo_paren,paren,(serum magnesium 3.5-5 mmol/L)
+A-1154_2024-120|short|vi,A-1154_2024-120,short,vi,echo_paren,paren,"(nồng độ Magie 3,5 - 5 mmol/l)"
+A-1154_2024-120|short|en,A-1154_2024-120,short,en,echo_paren,paren,(serum magnesium 3.5-5 mmol/L)
+A-1154_2024-124|short|en,A-1154_2024-124,short,en,echo_paren,paren,(magnesium sulphate toxicity)
+A-1154_2024-138|short|en,A-1154_2024-138,short,en,echo_paren,paren,(blood pressure control)
+A-1154_2024-138|mcq|en|o0,A-1154_2024-138,mcq,en,echo_paren,paren,(blood pressure control)
+A-1154_2024-138|mcq|en|o1,A-1154_2024-138,mcq,en,echo_paren,paren,(blood pressure control)
+A-1154_2024-160|short|vi,A-1154_2024-160,short,vi,echo_paren,paren,(tiền sản giật có dấu hiệu nặng)
+A-1154_2024-369|short|en,A-1154_2024-369,short,en,echo_paren,paren,(women at high risk of preeclampsia)
+A-1154_2024-370|short|en,A-1154_2024-370,short,en,echo_paren,paren,(women at high risk of preeclampsia)
+A-1154_2024-393|short|vi,A-1154_2024-393,short,vi,echo_paren,paren,(từ 20 tuần đến 33 tuần 6 ngày)
+A-1154_2024-393|short|en,A-1154_2024-393,short,en,echo_paren,paren,(20 to 33 weeks 6 days)
+A-1154_2024-393|mcq|vi|o0,A-1154_2024-393,mcq,vi,echo_paren,paren,(từ 20 tuần đến 33 tuần 6 ngày)
+A-1154_2024-393|mcq|en|o0,A-1154_2024-393,mcq,en,echo_paren,paren,(20 to 33 weeks 6 days)
+A-1154_2024-393|mcq|vi|o1,A-1154_2024-393,mcq,vi,echo_paren,paren,(từ 20 tuần đến 33 tuần 6 ngày)
+A-1154_2024-393|mcq|en|o1,A-1154_2024-393,mcq,en,echo_paren,paren,(20 to 33 weeks 6 days)
+A-1154_2024-403|short|en,A-1154_2024-403,short,en,echo_paren,paren,(clinic blood pressure)
+A-1154_2024-404|short|en,A-1154_2024-404,short,en,echo_paren,paren,(clinic blood pressure)
+A-1154_2024-404|mcq|en|o0,A-1154_2024-404,mcq,en,echo_paren,paren,(clinic blood pressure)
+A-1154_2024-404|mcq|en|o1,A-1154_2024-404,mcq,en,echo_paren,paren,(clinic blood pressure)
+A-1154_2024-405|short|en,A-1154_2024-405,short,en,echo_paren,paren,(clinic blood pressure)
+A-1154_2024-405|mcq|en|o0,A-1154_2024-405,mcq,en,echo_paren,paren,(clinic blood pressure)
+A-1154_2024-405|mcq|en|o1,A-1154_2024-405,mcq,en,echo_paren,paren,(clinic blood pressure)
+A-1154_2024-406|short|en,A-1154_2024-406,short,en,echo_paren,paren,(clinic blood pressure)
+A-1470_2024-013|short|en,A-1470_2024-013,short,en,echo_paren,paren,(low risk)
+A-1470_2024-013|mcq|en|o0,A-1470_2024-013,mcq,en,echo_paren,paren,(low risk)
+A-1470_2024-013|mcq|en|o1,A-1470_2024-013,mcq,en,echo_paren,paren,(low risk)
+A-1470_2024-025|short|vi,A-1470_2024-025,short,vi,echo_paren,paren,(đái tháo đường rõ)
+A-1470_2024-064|short|vi,A-1470_2024-064,short,vi,echo_paren,paren,(sau 5 ngày nằm viện)
+A-1470_2024-064|mcq|vi|o0,A-1470_2024-064,mcq,vi,echo_paren,paren,(sau 5 ngày nằm viện)
+A-1470_2024-064|mcq|vi|o1,A-1470_2024-064,mcq,vi,echo_paren,paren,(sau 5 ngày nằm viện)
+A-1470_2024-090|short|vi,A-1470_2024-090,short,vi,echo_paren,paren,(hoặc đái tháo đường và thai kỳ)
+A-1470_2024-093|short|vi,A-1470_2024-093,short,vi,echo_paren,paren,(hoặc đái tháo đường và thai kỳ)
+A-1470_2024-128|short|vi,A-1470_2024-128,short,vi,echo_paren,paren,(đái tháo đường thai kỳ hoặc đái tháo đường có từ trước khi mang thai) | (% năng lượng khẩu phần)
+A-1470_2024-128|short|en,A-1470_2024-128,short,en,echo_paren,paren,(% of total dietary energy)
+A-1470_2024-130|short|vi,A-1470_2024-130,short,vi,echo_paren,paren,(đái tháo đường thai kỳ hoặc đái tháo đường có từ trước khi mang thai) | (bữa/ngày)
+A-1470_2024-130|short|en,A-1470_2024-130,short,en,echo_paren,paren,(snacks/day)
+A-1470_2024-207|short|en,A-1470_2024-207,short,en,echo_paren,paren,(fasting plasma glucose)
+A-1470_2024-211|short|vi,A-1470_2024-211,short,vi,echo_paren,paren,(đái tháo đường và thai kỳ) | (glucose huyết tương bất kỳ)
+A-1470_2024-211|short|en,A-1470_2024-211,short,en,echo_paren,paren,(random plasma glucose)
+A-162_2024-p037-037|short|vi,A-162_2024-p037-037,short,vi,echo_paren,paren,(phác đồ 6 tháng)
+A-162_2024-p037-039|short|vi,A-162_2024-p037-039,short,vi,echo_paren,paren,(phác đồ 6 tháng)
+A-162_2024-p037-040|short|vi,A-162_2024-p037-040,short,vi,echo_paren,paren,(phác đồ 6 tháng)
+A-162_2024-p037-082|short|vi,A-162_2024-p037-082,short,vi,echo_paren,paren,"(6 tháng, có ethionamide)"
+A-162_2024-p037-082|short|en,A-162_2024-p037-082,short,en,echo_paren,paren,"(6-month, containing ethionamide)"
+A-162_2024-p037-175|short|vi,A-162_2024-p037-175,short,vi,echo_paren,paren,(chống chỉ định bedaquiline)
+A-162_2024-p037-175|mcq|vi|o0,A-162_2024-p037-175,mcq,vi,echo_paren,paren,(chống chỉ định bedaquiline)
+A-162_2024-p037-175|mcq|vi|o1,A-162_2024-p037-175,mcq,vi,echo_paren,paren,(chống chỉ định bedaquiline)
+A-162_2024-p037-234|short|vi,A-162_2024-p037-234,short,vi,echo_paren,paren,(phác đồ D) | (phác đồ C)
+A-162_2024-p037-251|short|vi,A-162_2024-p037-251,short,vi,echo_paren,paren,"(2RHZE/4RHE, tổng 6 tháng)"
+A-162_2024-p037-251|short|en,A-162_2024-p037-251,short,en,echo_paren,paren,(standard 6-month 2RHZE/4RHE regimen)
+A-162_2024-p037-276|short|vi,A-162_2024-p037-276,short,vi,echo_paren,paren,"(CTP, Child-Pugh)"
+A-162_2024-p037-276|short|en,A-162_2024-p037-276,short,en,echo_paren,paren,"(CTP, Child-Pugh)"
+A-162_2024-p037-277|short|vi,A-162_2024-p037-277,short,vi,echo_paren,paren,"(CTP, Child-Pugh)"
+A-162_2024-p037-277|short|en,A-162_2024-p037-277,short,en,echo_paren,paren,"(CTP, Child-Pugh)"
+A-162_2024-p037-280|short|vi,A-162_2024-p037-280,short,vi,echo_paren,paren,"(CTP, Child-Pugh)"
+A-162_2024-p037-280|short|en,A-162_2024-p037-280,short,en,echo_paren,paren,"(CTP, Child-Pugh)"
+A-162_2024-p037-313|short|vi,A-162_2024-p037-313,short,vi,echo_paren,paren,(người nhiễm HIV chưa dùng ARV)
+A-162_2024-p037-313|short|en,A-162_2024-p037-313,short,en,echo_paren,paren,(people with HIV not yet on ART)
+A-162_2024-p073-103|short|vi,A-162_2024-p073-103,short,vi,echo_paren,paren,(có triệu chứng lâm sàng của viêm gan)
+A-162_2024-p073-103|mcq|vi|o0,A-162_2024-p073-103,mcq,vi,echo_paren,paren,(có triệu chứng lâm sàng của viêm gan)
+A-162_2024-p073-103|mcq|vi|o1,A-162_2024-p073-103,mcq,vi,echo_paren,paren,(có triệu chứng lâm sàng của viêm gan)
+A-162_2024-p109-064|short|vi,A-162_2024-p109-064,short,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 10 đ"
+A-162_2024-p109-064|mcq|vi|o0,A-162_2024-p109-064,mcq,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 10 đ"
+A-162_2024-p109-064|mcq|vi|o1,A-162_2024-p109-064,mcq,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 10 đ"
+A-162_2024-p109-066|short|vi,A-162_2024-p109-066,short,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 24 đ"
+A-162_2024-p109-066|mcq|vi|o0,A-162_2024-p109-066,mcq,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 24 đ"
+A-162_2024-p109-066|mcq|vi|o1,A-162_2024-p109-066,mcq,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 24 đ"
+A-162_2024-p109-067|short|vi,A-162_2024-p109-067,short,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 31 đ"
+A-162_2024-p109-067|mcq|vi|o0,A-162_2024-p109-067,mcq,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 31 đ"
+A-162_2024-p109-067|mcq|vi|o1,A-162_2024-p109-067,mcq,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng từ 31 đ"
+A-162_2024-p109-073|short|vi,A-162_2024-p109-073,short,vi,echo_paren,paren,(> 34 kg)
+A-162_2024-p109-073|short|vi,A-162_2024-p109-073,short,vi,zero_padded,table_label," liều hằng tuần cho trẻ em từ 02 tuổi đến 14 tuổi, cân nặng trên 34"
+A-162_2024-p109-073|short|en,A-162_2024-p109-073,short,en,echo_paren,paren,(over 34 kg)
+A-162_2024-p109-079|short|vi,A-162_2024-p109-079,short,vi,echo_paren,paren,"(người lớn, > 14 tuổi)"
+A-162_2024-p109-079|short|en,A-162_2024-p109-079,short,en,echo_paren,paren,"(over 14 years, adults)"
+A-162_2024-p109-079|mcq|vi|o0,A-162_2024-p109-079,mcq,vi,echo_paren,paren,"(người lớn, > 14 tuổi)"
+A-162_2024-p109-079|mcq|en|o0,A-162_2024-p109-079,mcq,en,echo_paren,paren,"(over 14 years, adults)"
+A-162_2024-p109-079|mcq|vi|o1,A-162_2024-p109-079,mcq,vi,echo_paren,paren,"(người lớn, > 14 tuổi)"
+A-162_2024-p109-079|mcq|en|o1,A-162_2024-p109-079,mcq,en,echo_paren,paren,"(over 14 years, adults)"
+A-162_2024-p109-084|short|vi,A-162_2024-p109-084,short,vi,echo_paren,paren,"(người lớn, > 14 tuổi)"
+A-162_2024-p109-084|short|en,A-162_2024-p109-084,short,en,echo_paren,paren,"(over 14 years, adults)"
+A-162_2024-p109-089|short|vi,A-162_2024-p109-089,short,vi,echo_paren,paren,"(người lớn, > 14 tuổi) | (isoniazid 300 mg, rifapentine 300 mg)"
+A-162_2024-p109-089|short|en,A-162_2024-p109-089,short,en,echo_paren,paren,"(over 14 years, adults) | (fixed-dose isoniazid + rifapentine 300 mg/300 mg tablet)"
+A-162_2024-p109-089|mcq|vi|o0,A-162_2024-p109-089,mcq,vi,echo_paren,paren,"(người lớn, > 14 tuổi) | (isoniazid 300 mg, rifapentine 300 mg)"
+A-162_2024-p109-089|mcq|en|o0,A-162_2024-p109-089,mcq,en,echo_paren,paren,"(over 14 years, adults) | (fixed-dose isoniazid + rifapentine 300 mg/300 mg tablet)"
+A-162_2024-p109-089|mcq|vi|o1,A-162_2024-p109-089,mcq,vi,echo_paren,paren,"(người lớn, > 14 tuổi) | (isoniazid 300 mg, rifapentine 300 mg)"
+A-162_2024-p109-089|mcq|en|o1,A-162_2024-p109-089,mcq,en,echo_paren,paren,"(over 14 years, adults) | (fixed-dose isoniazid + rifapentine 300 mg/300 mg tablet)"
+A-162_2024-p109-126|short|en,A-162_2024-p109-126,short,en,echo_paren,paren,(TB preventive treatment)
+A-162_2024-p109-177|short|vi,A-162_2024-p109-177,short,vi,echo_paren,paren,(người tiếp xúc hộ gia đình lao đa kháng)
+A-162_2024-p109-177|mcq|vi|o0,A-162_2024-p109-177,mcq,vi,echo_paren,paren,(người tiếp xúc hộ gia đình lao đa kháng)
+A-162_2024-p109-177|mcq|vi|o1,A-162_2024-p109-177,mcq,vi,echo_paren,paren,(người tiếp xúc hộ gia đình lao đa kháng)
+A-162_2024-p181-023|short|vi,A-162_2024-p181-023,short,vi,table_band,table_label,oạn tấn công cho trẻ em nặng 12 – <16 kg mắc lao (ngoài lao màng n
+A-162_2024-p181-055|short|vi,A-162_2024-p181-055,short,vi,table_band,table_label," lao màng não cho trẻ em nặng 4 – <5 kg, dưới 3 tháng tuổi, là bao"
+A-162_2024-p181-060|short|vi,A-162_2024-p181-060,short,vi,table_band,table_label, lao màng não cho trẻ em nặng 5 – <6 kg là bao nhiêu (viên)?
+A-162_2024-p181-065|short|vi,A-162_2024-p181-065,short,vi,table_band,table_label, lao màng não cho trẻ em nặng 8 – <10 kg là bao nhiêu (viên)?
+A-162_2024-p181-067|short|vi,A-162_2024-p181-067,short,vi,table_band,table_label,lao màng não cho trẻ em nặng 10 – <13 kg là bao nhiêu (viên)?
+A-162_2024-p181-089|short|vi,A-162_2024-p181-089,short,vi,echo_paren,paren,(≥ 12 tuổi) | (40 – <50 kg)
+A-162_2024-p181-089|short|vi,A-162_2024-p181-089,short,vi,table_band,table_label,12 tuổi) nặng 40 đến <50 kg (40 – <50 kg) là bao nhiêu (mg)?
+A-162_2024-p181-089|short|en,A-162_2024-p181-089,short,en,echo_paren,paren,(adolescents aged 12 years and older) | (40 to <50 kg band)
+A-162_2024-p181-122|short|vi,A-162_2024-p181-122,short,vi,table_band,table_label,ời bệnh lao kháng thuốc nặng 10 – <16 kg là bao nhiêu (viên)?
+A-162_2024-p181-130|short|vi,A-162_2024-p181-130,short,vi,table_band,table_label,ời bệnh lao kháng thuốc nặng 10 – <16 kg là bao nhiêu (ml)?
+A-162_2024-p181-130|short|en,A-162_2024-p181-130,short,en,echo_paren,paren,(40 mg/ml)
+A-162_2024-p181-135|short|vi,A-162_2024-p181-135,short,vi,table_band,table_label,ời bệnh lao kháng thuốc nặng 46 – <56 kg là bao nhiêu (viên)?
+A-162_2024-p181-157|short|vi,A-162_2024-p181-157,short,vi,table_band,table_label,ười bệnh lao kháng thuốc nặng 3 – <5 kg là bao nhiêu (ml)?
+A-162_2024-p181-157|short|en,A-162_2024-p181-157,short,en,echo_paren,paren,(10 mg/ml)
+A-162_2024-p181-259|short|vi,A-162_2024-p181-259,short,vi,zero_padded,table_label," hoặc 3HP mà quên 1 liều trên 02 ngày, sau khi uống ngay liều quên "
+A-1740_2026-p001-072|short|vi,A-1740_2026-p001-072,short,vi,echo_paren,paren,(người lớn và thanh thiếu niên từ 12 tuổi)
+A-1740_2026-p001-072|short|en,A-1740_2026-p001-072,short,en,echo_paren,paren,(adults and adolescents aged 12 or older)
+A-1740_2026-p001-074|short|vi,A-1740_2026-p001-074,short,vi,echo_paren,paren,(ALT trên giới hạn trên của mức bình thường)
+A-1740_2026-p001-074|mcq|vi|o0,A-1740_2026-p001-074,mcq,vi,echo_paren,paren,(ALT trên giới hạn trên của mức bình thường)
+A-1740_2026-p001-074|mcq|vi|o1,A-1740_2026-p001-074,mcq,vi,echo_paren,paren,(ALT trên giới hạn trên của mức bình thường)
+A-1740_2026-p001-076|short|vi,A-1740_2026-p001-076,short,vi,echo_paren,paren,(HBV DNA trên 2000 IU/mL)
+A-1740_2026-p001-076|short|en,A-1740_2026-p001-076,short,en,echo_paren,paren,(HBV DNA > 2000 IU/mL)
+A-1740_2026-p001-076|mcq|vi|o0,A-1740_2026-p001-076,mcq,vi,echo_paren,paren,(HBV DNA trên 2000 IU/mL)
+A-1740_2026-p001-076|mcq|en|o0,A-1740_2026-p001-076,mcq,en,echo_paren,paren,(HBV DNA > 2000 IU/mL)
+A-1740_2026-p001-076|mcq|vi|o1,A-1740_2026-p001-076,mcq,vi,echo_paren,paren,(HBV DNA trên 2000 IU/mL)
+A-1740_2026-p001-076|mcq|en|o1,A-1740_2026-p001-076,mcq,en,echo_paren,paren,(HBV DNA > 2000 IU/mL)
+A-1740_2026-p022-002|short|vi,A-1740_2026-p022-002,short,vi,echo_paren,paren,(người lớn và trẻ từ 12 tuổi)
+A-1740_2026-p022-002|short|en,A-1740_2026-p022-002,short,en,echo_paren,paren,(adults and children aged 12 or older)
+A-1740_2026-p022-026|short|vi,A-1740_2026-p022-026,short,vi,echo_paren,paren,(<100 IU/ml)
+A-1740_2026-p022-026|short|en,A-1740_2026-p022-026,short,en,echo_paren,paren,(<100 IU/mL)
+A-1740_2026-p022-046|short|en,A-1740_2026-p022-046,short,en,echo_paren,paren,(switching ARV regimen because of resistance; ARV regimen switch because of drug resistance)
+A-1740_2026-p022-081|short|vi,A-1740_2026-p022-081,short,vi,echo_paren,paren,(từ 25 kg trở lên)
+A-1740_2026-p022-081|short|en,A-1740_2026-p022-081,short,en,echo_paren,paren,(weight 25 kg or more)
+A-1740_2026-p022-212|short|vi,A-1740_2026-p022-212,short,vi,echo_paren,paren,(1-10%)
+A-1740_2026-p022-212|short|en,A-1740_2026-p022-212,short,en,echo_paren,paren,(1-10%)
+A-1740_2026-p022-215|short|vi,A-1740_2026-p022-215,short,vi,echo_paren,paren,(>10%)
+A-1740_2026-p022-215|short|en,A-1740_2026-p022-215,short,en,echo_paren,paren,(>10%) | (not a B-cell-depleting agent)
+A-1740_2026-p022-216|short|vi,A-1740_2026-p022-216,short,vi,echo_paren,paren,(>10%)
+A-1740_2026-p022-216|short|en,A-1740_2026-p022-216,short,en,echo_paren,paren,(>10%) | (B-cell-depleting agents)
+A-1740_2026-p022-249|short|en,A-1740_2026-p022-249,short,en,echo_paren,paren,(children aged 2 to 11 years)
+A-1740_2026-p022-249|mcq|en|o0,A-1740_2026-p022-249,mcq,en,echo_paren,paren,(children aged 2 to 11 years)
+A-1740_2026-p022-249|mcq|en|o1,A-1740_2026-p022-249,mcq,en,echo_paren,paren,(children aged 2 to 11 years)
+A-1740_2026-p022-280|short|vi,A-1740_2026-p022-280,short,vi,echo_paren,paren,(mẹ có HBsAg dương tính)
+A-1740_2026-p022-280|short|en,A-1740_2026-p022-280,short,en,echo_paren,paren,(mother HBsAg-positive)
+A-1740_2026-p022-281|short|vi,A-1740_2026-p022-281,short,vi,echo_paren,paren,(mẹ có HBsAg dương tính)
+A-1740_2026-p022-281|short|en,A-1740_2026-p022-281,short,en,echo_paren,paren,(mother HBsAg-positive)
+A-1740_2026-p022-282|short|vi,A-1740_2026-p022-282,short,vi,echo_paren,paren,(mẹ có HBsAg dương tính)
+A-1740_2026-p022-282|short|en,A-1740_2026-p022-282,short,en,echo_paren,paren,(mother HBsAg-positive)
+A-1740_2026-p022-282|mcq|vi|o0,A-1740_2026-p022-282,mcq,vi,echo_paren,paren,(mẹ có HBsAg dương tính)
+A-1740_2026-p022-282|mcq|en|o0,A-1740_2026-p022-282,mcq,en,echo_paren,paren,(mother HBsAg-positive)
+A-1740_2026-p022-282|mcq|vi|o1,A-1740_2026-p022-282,mcq,vi,echo_paren,paren,(mẹ có HBsAg dương tính)
+A-1740_2026-p022-282|mcq|en|o1,A-1740_2026-p022-282,mcq,en,echo_paren,paren,(mother HBsAg-positive)
+A-1840_2025-020|short|vi,A-1840_2025-020,short,vi,echo_paren,paren,(uống 2 lần/ngày)
+A-1840_2025-023|short|vi,A-1840_2025-023,short,vi,echo_paren,paren,(uống 2 lần/ngày)
+A-1840_2025-024|short|vi,A-1840_2025-024,short,vi,echo_paren,paren,(uống 2 lần/ngày)
+A-1840_2025-028|short|en,A-1840_2025-028,short,en,echo_paren,paren,(no severe underlying respiratory disease)
+A-1857_2022-103|short|vi,A-1857_2022-103,short,vi,echo_paren,paren,(chưa sử dụng digoxin trước đó)
+A-2147_2026-p001-073|short|vi,A-2147_2026-p001-073,short,vi,echo_paren,paren,(nhóm 1)
+A-2147_2026-p001-073|short|en,A-2147_2026-p001-073,short,en,echo_paren,paren,(group 1)
+A-2388_2024-p033-129|short|en,A-2388_2024-p033-129,short,en,echo_paren,paren,(patients on iron therapy)
+A-2388_2024-p033-164|short|en,A-2388_2024-p033-164,short,en,echo_paren,paren,(Hb below target)
+A-2388_2024-p033-166|short|en,A-2388_2024-p033-166,short,en,echo_paren,paren,(Hb above target)
+A-2388_2024-p033-370|short|en,A-2388_2024-p033-370,short,en,echo_paren,paren,(10 mL ampoules)
+A-2388_2024-p065-103|short|en,A-2388_2024-p065-103,short,en,echo_paren,paren,(necroinflammation and significant fibrosis)
+A-2388_2024-p065-103|mcq|en|o0,A-2388_2024-p065-103,mcq,en,echo_paren,paren,(necroinflammation and significant fibrosis)
+A-2388_2024-p065-103|mcq|en|o1,A-2388_2024-p065-103,mcq,en,echo_paren,paren,(necroinflammation and significant fibrosis)
+A-2388_2024-p065-188|short|vi,A-2388_2024-p065-188,short,vi,echo_paren,paren,(G5D)
+A-2388_2024-p065-188|short|en,A-2388_2024-p065-188,short,en,echo_paren,paren,(G5D)
+A-2388_2024-p097-270|short|vi,A-2388_2024-p097-270,short,vi,echo_paren,paren,(độ thanh thải creatinin dưới 10 ml/phút)
+A-2388_2024-p097-270|short|en,A-2388_2024-p097-270,short,en,echo_paren,paren,(CrCl below 10 ml/min)
+A-2388_2024-p097-270|mcq|vi|o0,A-2388_2024-p097-270,mcq,vi,echo_paren,paren,(độ thanh thải creatinin dưới 10 ml/phút)
+A-2388_2024-p097-270|mcq|en|o0,A-2388_2024-p097-270,mcq,en,echo_paren,paren,(CrCl below 10 ml/min)
+A-2388_2024-p097-270|mcq|vi|o1,A-2388_2024-p097-270,mcq,vi,echo_paren,paren,(độ thanh thải creatinin dưới 10 ml/phút)
+A-2388_2024-p097-270|mcq|en|o1,A-2388_2024-p097-270,mcq,en,echo_paren,paren,(CrCl below 10 ml/min)
+A-2388_2024-p097-382|short|vi,A-2388_2024-p097-382,short,vi,echo_paren,paren,(lớn hơn 19 tuổi)
+A-2388_2024-p097-382|short|en,A-2388_2024-p097-382,short,en,echo_paren,paren,(over 19 years of age)
+A-2388_2024-p129-037|short|vi,A-2388_2024-p129-037,short,vi,echo_paren,paren,(BN dung nạp được)
+A-2388_2024-p129-137|short|en,A-2388_2024-p129-137,short,en,echo_paren,paren,(high risk of progression)
+A-2388_2024-p129-138|short|en,A-2388_2024-p129-138,short,en,echo_paren,paren,(high risk of progression)
+A-2388_2024-p161-167|short|vi,A-2388_2024-p161-167,short,vi,echo_paren,paren,(≥ 50 tuổi)
+A-2388_2024-p161-167|short|en,A-2388_2024-p161-167,short,en,echo_paren,paren,(50 years or older)
+A-2760_2023-p001-081|short|vi,A-2760_2023-p001-081,short,vi,echo_paren,paren,(từ 16 tuổi trở lên)
+A-2760_2023-p001-081|short|en,A-2760_2023-p001-081,short,en,echo_paren,paren,(adults 16 or older)
+A-2760_2023-p001-083|short|vi,A-2760_2023-p001-083,short,vi,echo_paren,paren,(từ 16 tuổi trở lên)
+A-2760_2023-p001-083|short|en,A-2760_2023-p001-083,short,en,echo_paren,paren,(adults 16 or older)
+A-2760_2023-p001-086|short|vi,A-2760_2023-p001-086,short,vi,echo_paren,paren,(từ 16 tuổi trở lên)
+A-2760_2023-p001-086|short|en,A-2760_2023-p001-086,short,en,echo_paren,paren,(adults 16 or older)
+A-2760_2023-p001-089|short|vi,A-2760_2023-p001-089,short,vi,echo_paren,paren,(từ 16 tuổi trở lên)
+A-2760_2023-p001-089|short|en,A-2760_2023-p001-089,short,en,echo_paren,paren,(adults 16 or older)
+A-2760_2023-p001-185|short|vi,A-2760_2023-p001-185,short,vi,echo_paren,paren,(từ 13 đến 16 tuổi)
+A-2760_2023-p001-185|short|en,A-2760_2023-p001-185,short,en,echo_paren,paren,(adolescents 13 to 16)
+A-2760_2023-p001-191|short|vi,A-2760_2023-p001-191,short,vi,echo_paren,paren,(từ 13 đến 16 tuổi)
+A-2760_2023-p001-191|short|en,A-2760_2023-p001-191,short,en,echo_paren,paren,(adolescents 13 to 16)
+A-2760_2023-p001-191|mcq|vi|o0,A-2760_2023-p001-191,mcq,vi,echo_paren,paren,(từ 13 đến 16 tuổi)
+A-2760_2023-p001-191|mcq|en|o0,A-2760_2023-p001-191,mcq,en,echo_paren,paren,(adolescents 13 to 16)
+A-2760_2023-p001-191|mcq|vi|o1,A-2760_2023-p001-191,mcq,vi,echo_paren,paren,(từ 13 đến 16 tuổi)
+A-2760_2023-p001-191|mcq|en|o1,A-2760_2023-p001-191,mcq,en,echo_paren,paren,(adolescents 13 to 16)
+A-2760_2023-p001-198|short|vi,A-2760_2023-p001-198,short,vi,echo_paren,paren,(sốc nặng)
+A-2760_2023-p001-198|short|en,A-2760_2023-p001-198,short,en,echo_paren,paren,(severe shock)
+A-2760_2023-p001-228|short|vi,A-2760_2023-p001-228,short,vi,echo_paren,paren,(đã truyền cao phân tử 15-20 ml/kg/giờ)
+A-2760_2023-p001-228|short|en,A-2760_2023-p001-228,short,en,echo_paren,paren,(no response to colloid 15-20 ml/kg/h)
+A-2760_2023-p001-264|short|vi,A-2760_2023-p001-264,short,vi,echo_paren,paren,(sốc nặng) | (đã truyền cao phân tử 15-20 ml/kg/giờ)
+A-2760_2023-p001-264|short|en,A-2760_2023-p001-264,short,en,echo_paren,paren,(severe shock) | (no response to colloid 15-20 ml/kg/h)
+A-2760_2023-p001-264|mcq|vi|o0,A-2760_2023-p001-264,mcq,vi,echo_paren,paren,(sốc nặng) | (đã truyền cao phân tử 15-20 ml/kg/giờ)
+A-2760_2023-p001-264|mcq|en|o0,A-2760_2023-p001-264,mcq,en,echo_paren,paren,(severe shock) | (no response to colloid 15-20 ml/kg/h)
+A-2760_2023-p001-264|mcq|vi|o1,A-2760_2023-p001-264,mcq,vi,echo_paren,paren,(sốc nặng) | (đã truyền cao phân tử 15-20 ml/kg/giờ)
+A-2760_2023-p001-264|mcq|en|o1,A-2760_2023-p001-264,mcq,en,echo_paren,paren,(severe shock) | (no response to colloid 15-20 ml/kg/h)
+A-2760_2023-p001-410|short|vi,A-2760_2023-p001-410,short,vi,echo_paren,paren,(N4 - N5)
+A-2760_2023-p001-431|short|vi,A-2760_2023-p001-431,short,vi,echo_paren,paren,(từ 16 tuổi trở lên)
+A-2760_2023-p001-431|short|en,A-2760_2023-p001-431,short,en,echo_paren,paren,(adults 16 or older)
+A-2760_2023-p036-311|short|en,A-2760_2023-p036-311,short,en,echo_paren,paren,(shock not improving after 40-60 ml/kg)
+A-2760_2023-p036-311|mcq|en|o0,A-2760_2023-p036-311,mcq,en,echo_paren,paren,(shock not improving after 40-60 ml/kg)
+A-2760_2023-p036-311|mcq|en|o1,A-2760_2023-p036-311,mcq,en,echo_paren,paren,(shock not improving after 40-60 ml/kg)
+A-2760_2023-p036-345|short|en,A-2760_2023-p036-345,short,en,echo_paren,paren,"(energy from protein, %)"
+A-2760_2023-p036-410|short|en,A-2760_2023-p036-410,short,en,echo_paren,paren,(narrow pulse pressure)
+A-2855_2024-112|short|vi,A-2855_2024-112,short,vi,nested_paren,paren,"vi rút C đang dùng thuốc khác (thuốc kháng HIV (ARV), thuốc chống lao, thuốc chống"
+A-2855_2024-112|short|en,A-2855_2024-112,short,en,nested_paren,paren,"ho are taking other medicines (antiretrovirals (ARV), anti-tuberculosis drugs, ant"
+A-2855_2024-230|short|en,A-2855_2024-230,short,en,echo_paren,paren,(failed ledipasvir/sofosbuvir)
+A-2892_2022-023|short|en,A-2892_2022-023,short,en,echo_paren,paren,(kcal per kg of ideal body weight)
+A-2892_2022-055|short|vi,A-2892_2022-055,short,vi,echo_paren,paren,(không có bệnh đồng mắc)
+A-2892_2022-056|short|vi,A-2892_2022-056,short,vi,echo_paren,paren,(tức là kèm bệnh lý đồng mắc liên quan béo phì)
+A-2892_2022-056|short|en,A-2892_2022-056,short,en,echo_paren,paren,(obesity-related comorbidity present)
+A-3192_2010-022|short|vi,A-3192_2010-022,short,vi,echo_paren,paren,(nguy cơ tim mạch cao hoặc nguy cơ tim mạch rất cao)
+A-3192_2010-022|short|en,A-3192_2010-022,short,en,echo_paren,paren,(high or very high cardiovascular risk)
+A-3312_2024-p091-176|short|vi,A-3312_2024-p091-176,short,vi,echo_paren,paren,(cửa sổ 6-24 giờ)
+A-3312_2024-p091-176|short|en,A-3312_2024-p091-176,short,en,echo_paren,paren,(the 6-24 hour window)
+A-3312_2024-p091-176|mcq|vi|o0,A-3312_2024-p091-176,mcq,vi,echo_paren,paren,(cửa sổ 6-24 giờ)
+A-3312_2024-p091-176|mcq|en|o0,A-3312_2024-p091-176,mcq,en,echo_paren,paren,(the 6-24 hour window)
+A-3312_2024-p091-176|mcq|vi|o1,A-3312_2024-p091-176,mcq,vi,echo_paren,paren,(cửa sổ 6-24 giờ)
+A-3312_2024-p091-176|mcq|en|o1,A-3312_2024-p091-176,mcq,en,echo_paren,paren,(the 6-24 hour window)
+A-3377_2023-013|short|vi,A-3377_2023-013,short,vi,echo_paren,paren,(số lượng ký sinh trùng > 10.000/uL)
+A-3377_2023-013|short|en,A-3377_2023-013,short,en,echo_paren,paren,"(10,000/µL)"
+A-3377_2023-015|short|vi,A-3377_2023-015,short,vi,echo_paren,paren,(số lượng ký sinh trùng > 10.000/uL)
+A-3377_2023-015|short|en,A-3377_2023-015,short,en,echo_paren,paren,"(10,000/µL)"
+A-3377_2023-015|mcq|vi|o0,A-3377_2023-015,mcq,vi,echo_paren,paren,(số lượng ký sinh trùng > 10.000/uL)
+A-3377_2023-015|mcq|en|o0,A-3377_2023-015,mcq,en,echo_paren,paren,"(10,000/µL)"
+A-3377_2023-015|mcq|vi|o1,A-3377_2023-015,mcq,vi,echo_paren,paren,(số lượng ký sinh trùng > 10.000/uL)
+A-3377_2023-015|mcq|en|o1,A-3377_2023-015,mcq,en,echo_paren,paren,"(10,000/µL)"
+A-3377_2023-036|short|en,A-3377_2023-036,short,en,echo_paren,paren,(P. falciparum mixed with P. vivax or P. ovale)
+A-3377_2023-068|short|en,A-3377_2023-068,short,en,echo_paren,paren,"(in the first trimester of pregnancy, the first 3 months)"
+A-3377_2023-071|short|en,A-3377_2023-071,short,en,echo_paren,paren,"(quinine sulfate unavailable) | (in the first trimester of pregnancy, the first 3 months)"
+A-3377_2023-072|short|en,A-3377_2023-072,short,en,echo_paren,paren,"(in the first trimester of pregnancy, the first 3 months)"
+A-3377_2023-114|short|en,A-3377_2023-114,short,en,echo_paren,paren,"(in the first trimester of pregnancy, the first 3 months)"
+A-3377_2023-194|short|vi,A-3377_2023-194,short,vi,echo_paren,paren,(đã xét nghiệm G6PD)
+A-3377_2023-194|short|en,A-3377_2023-194,short,en,echo_paren,paren,(G6PD normal on testing)
+A-3377_2023-194|mcq|vi|o0,A-3377_2023-194,mcq,vi,echo_paren,paren,(đã xét nghiệm G6PD)
+A-3377_2023-194|mcq|en|o0,A-3377_2023-194,mcq,en,echo_paren,paren,(G6PD normal on testing)
+A-3377_2023-194|mcq|vi|o1,A-3377_2023-194,mcq,vi,echo_paren,paren,(đã xét nghiệm G6PD)
+A-3377_2023-194|mcq|en|o1,A-3377_2023-194,mcq,en,echo_paren,paren,(G6PD normal on testing)
+A-3377_2023-195|short|vi,A-3377_2023-195,short,vi,echo_paren,paren,(đã xét nghiệm G6PD)
+A-3377_2023-195|short|en,A-3377_2023-195,short,en,echo_paren,paren,(G6PD normal on testing)
+A-3377_2023-220|short|en,A-3377_2023-220,short,en,nested_paren,paren,"When weight not available (age-based (weight unknown) dosing by age group), what is"
+A-3377_2023-221|short|en,A-3377_2023-221,short,en,echo_paren,paren,(150 mg or 300 mg tablets)
+A-3377_2023-236|short|en,A-3377_2023-236,short,en,nested_paren,paren,"When weight not available (age-based (weight unknown) dosing by age group), what is"
+A-3377_2023-269|short|vi,A-3377_2023-269,short,vi,table_band,table_label," trị, cho người bệnh cân nặng 8-<17 kg, không phải phụ nữ trong "
+A-3377_2023-269|mcq|vi|o0,A-3377_2023-269,mcq,vi,table_band,table_label," trị, cho người bệnh cân nặng 8-<17 kg, không phải phụ nữ trong "
+A-3377_2023-269|mcq|vi|o1,A-3377_2023-269,mcq,vi,table_band,table_label," trị, cho người bệnh cân nặng 8-<17 kg, không phải phụ nữ trong "
+A-3377_2023-272|short|vi,A-3377_2023-272,short,vi,table_band,table_label,"trị, cho người bệnh cân nặng 60-<80 kg là bao nhiêu (viên)?"
+A-3377_2023-281|short|vi,A-3377_2023-281,short,vi,echo_paren,paren,(giai đoạn ngày 2 đến ngày 7)
+A-3377_2023-281|short|en,A-3377_2023-281,short,en,echo_paren,paren,(day 2 to day 7)
+A-3610_2015-p067-011|short|vi,A-3610_2015-p067-011,short,vi,table_ref,table_label,"opin tại bệnh viện, tổng điểm theo bảng điểm atropin nằm trong khoảng"
+A-3610_2015-p067-015|short|vi,A-3610_2015-p067-015,short,vi,table_ref,table_label,Theo bảng điểm atropin dùng cho bệnh nh
+A-3610_2015-p067-124|short|en,A-3610_2015-p067-124,short,en,echo_paren,paren,(pain due to venom toxicity)
+A-3610_2015-p067-124|mcq|en|o0,A-3610_2015-p067-124,mcq,en,echo_paren,paren,(pain due to venom toxicity)
+A-3610_2015-p067-124|mcq|en|o1,A-3610_2015-p067-124,mcq,en,echo_paren,paren,(pain due to venom toxicity)
+A-3610_2015-p199-160|short|vi,A-3610_2015-p199-160,short,vi,echo_paren,paren,(giảm huyết áp)
+A-3610_2015-p199-191|short|en,A-3610_2015-p199-191,short,en,echo_paren,paren,(suspected cyanide poisoning)
+A-5481_2020-p001-110|short|vi,A-5481_2020-p001-110,short,vi,echo_paren,paren,(A1C)
+A-5481_2020-p001-110|short|en,A-5481_2020-p001-110,short,en,echo_paren,paren,(A1C)
+A-5481_2020-p001-110|mcq|vi|o0,A-5481_2020-p001-110,mcq,vi,echo_paren,paren,(A1C)
+A-5481_2020-p001-110|mcq|en|o0,A-5481_2020-p001-110,mcq,en,echo_paren,paren,(A1C)
+A-5481_2020-p001-110|mcq|vi|o1,A-5481_2020-p001-110,mcq,vi,echo_paren,paren,(A1C)
+A-5481_2020-p001-110|mcq|en|o1,A-5481_2020-p001-110,mcq,en,echo_paren,paren,(A1C)
+A-5481_2020-p027-020|short|en,A-5481_2020-p027-020,short,en,echo_paren,paren,(prandial insulin added to basal insulin)
+A-5481_2020-p027-093|short|vi,A-5481_2020-p027-093,short,vi,echo_paren,paren,(bữa/ngày)
+A-5481_2020-p027-093|short|en,A-5481_2020-p027-093,short,en,echo_paren,paren,(meals/day)
+A-5481_2020-p027-112|short|vi,A-5481_2020-p027-112,short,vi,echo_paren,paren,(130-139/80-89 mmHg)
+A-5481_2020-p027-112|short|en,A-5481_2020-p027-112,short,en,echo_paren,paren,(130-139/80-89 mmHg)
+A-5481_2020-p053-244|short|vi,A-5481_2020-p053-244,short,vi,echo_paren,paren,(trên 60 tuổi)
+A-5481_2020-p053-244|short|en,A-5481_2020-p053-244,short,en,echo_paren,paren,(over 60 years)
+A-5642_2015-p001-046|short|vi,A-5642_2015-p001-046,short,vi,negated_group,table_label,"ức năng gan, thận bình thường (không thuộc nhóm trẻ dưới 7 ngày tuổi (liều th"
+A-5642_2015-p001-046|short|vi,A-5642_2015-p001-046,short,vi,nested_paren,paren,"ức năng gan, thận bình thường (không thuộc nhóm trẻ dưới 7 ngày tuổi (liều thấp)), cefotaxim được chia theo ba"
+A-5642_2015-p001-046|short|en,A-5642_2015-p001-046,short,en,echo_paren,paren,(hours per dose)
+A-5642_2015-p001-046|short|en,A-5642_2015-p001-046,short,en,negated_group,table_label,al hepatic and renal function (not among infants under 7 days old (low
+A-5642_2015-p001-046|short|en,A-5642_2015-p001-046,short,en,nested_paren,paren,"al hepatic and renal function (not among infants under 7 days old (lower dose)), at what interval in hours i"
+A-5642_2015-p001-046|mcq|vi|o0,A-5642_2015-p001-046,mcq,vi,negated_group,table_label,"ức năng gan, thận bình thường (không thuộc nhóm trẻ dưới 7 ngày tuổi (liều th"
+A-5642_2015-p001-046|mcq|vi|o0,A-5642_2015-p001-046,mcq,vi,nested_paren,paren,"ức năng gan, thận bình thường (không thuộc nhóm trẻ dưới 7 ngày tuổi (liều thấp))?"
+A-5642_2015-p001-046|mcq|en|o0,A-5642_2015-p001-046,mcq,en,negated_group,table_label,al hepatic and renal function (not among infants under 7 days old (low
+A-5642_2015-p001-046|mcq|en|o0,A-5642_2015-p001-046,mcq,en,nested_paren,paren,al hepatic and renal function (not among infants under 7 days old (lower dose))?
+A-5642_2015-p001-046|mcq|vi|o1,A-5642_2015-p001-046,mcq,vi,negated_group,table_label,"ức năng gan, thận bình thường (không thuộc nhóm trẻ dưới 7 ngày tuổi (liều th"
+A-5642_2015-p001-046|mcq|vi|o1,A-5642_2015-p001-046,mcq,vi,nested_paren,paren,"ức năng gan, thận bình thường (không thuộc nhóm trẻ dưới 7 ngày tuổi (liều thấp))?"
+A-5642_2015-p001-046|mcq|en|o1,A-5642_2015-p001-046,mcq,en,negated_group,table_label,al hepatic and renal function (not among infants under 7 days old (low
+A-5642_2015-p001-046|mcq|en|o1,A-5642_2015-p001-046,mcq,en,nested_paren,paren,al hepatic and renal function (not among infants under 7 days old (lower dose))?
+A-5642_2015-p001-126|short|vi,A-5642_2015-p001-126,short,vi,echo_paren,paren,(nhóm nguy cơ biến chứng nặng)
+A-5642_2015-p001-126|short|en,A-5642_2015-p001-126,short,en,echo_paren,paren,(at risk of severe complications)
+A-5642_2015-p030-184|short|vi,A-5642_2015-p030-184,short,vi,echo_paren,paren,(dưới 1 tháng tuổi)
+A-5642_2015-p030-184|short|en,A-5642_2015-p030-184,short,en,echo_paren,paren,(under 1 month old)
+A-5642_2015-p030-184|mcq|vi|o0,A-5642_2015-p030-184,mcq,vi,echo_paren,paren,(dưới 1 tháng tuổi)
+A-5642_2015-p030-184|mcq|en|o0,A-5642_2015-p030-184,mcq,en,echo_paren,paren,(under 1 month old)
+A-5642_2015-p030-184|mcq|vi|o1,A-5642_2015-p030-184,mcq,vi,echo_paren,paren,(dưới 1 tháng tuổi)
+A-5642_2015-p030-184|mcq|en|o1,A-5642_2015-p030-184,mcq,en,echo_paren,paren,(under 1 month old)
+A-5642_2015-p030-186|short|vi,A-5642_2015-p030-186,short,vi,echo_paren,paren,(> 1-3 tháng)
+A-5642_2015-p030-186|short|en,A-5642_2015-p030-186,short,en,echo_paren,paren,(> 1-3 months)
+A-5642_2015-p030-186|mcq|vi|o0,A-5642_2015-p030-186,mcq,vi,echo_paren,paren,(> 1-3 tháng)
+A-5642_2015-p030-186|mcq|en|o0,A-5642_2015-p030-186,mcq,en,echo_paren,paren,(> 1-3 months)
+A-5642_2015-p030-186|mcq|vi|o1,A-5642_2015-p030-186,mcq,vi,echo_paren,paren,(> 1-3 tháng)
+A-5642_2015-p030-186|mcq|en|o1,A-5642_2015-p030-186,mcq,en,echo_paren,paren,(> 1-3 months)
+A-5642_2015-p030-188|short|vi,A-5642_2015-p030-188,short,vi,echo_paren,paren,(> 3-12 tháng)
+A-5642_2015-p030-188|short|en,A-5642_2015-p030-188,short,en,echo_paren,paren,(> 3-12 months)
+A-5642_2015-p030-210|short|en,A-5642_2015-p030-210,short,en,echo_paren,paren,(at high risk of influenza complications)
+A-5642_2015-p030-210|mcq|en|o0,A-5642_2015-p030-210,mcq,en,echo_paren,paren,(at high risk of influenza complications)
+A-5642_2015-p030-210|mcq|en|o1,A-5642_2015-p030-210,mcq,en,echo_paren,paren,(at high risk of influenza complications)
+A-5904_2019-p001-125|short|vi,A-5904_2019-p001-125,short,vi,echo_paren,paren,(ĐTĐ thai kỳ)
+A-5904_2019-p001-170|short|en,A-5904_2019-p001-170,short,en,echo_paren,paren,(office blood pressure)
+A-5904_2019-p001-196|short|vi,A-5904_2019-p001-196,short,vi,echo_paren,paren,(tăng HbA1c)
+A-5904_2019-p001-196|short|en,A-5904_2019-p001-196,short,en,echo_paren,paren,(raised HbA1c)
+A-5904_2019-p001-219|short|en,A-5904_2019-p001-219,short,en,echo_paren,paren,(intolerance to antihypertensive drugs)
+A-5904_2019-p001-232|short|en,A-5904_2019-p001-232,short,en,echo_paren,paren,(capillary glucose) | (a commune health station)
+A-5904_2019-p001-297|short|en,A-5904_2019-p001-297,short,en,table_ref,table_label,of hydrochlorothiazide (HCTZ) in the essential-drug table for treatment at a commune he
+A-5904_2019-p035-044|short|vi,A-5904_2019-p035-044,short,vi,echo_paren,paren,(không có bạch cầu ái toan ≥ 300/µl)
+A-5904_2019-p035-044|short|en,A-5904_2019-p035-044,short,en,echo_paren,paren,(not blood eosinophils >= 300/uL)
+A-5904_2019-p035-123|short|vi,A-5904_2019-p035-123,short,vi,echo_paren,paren,(triệu chứng hen hoặc dùng thuốc cắt cơn ≥ 2 lần/tháng)
+A-5904_2019-p035-123|short|en,A-5904_2019-p035-123,short,en,echo_paren,paren,(symptoms or reliever use ≥ 2 times a month)
+A-5968_2021-p001-175|short|vi,A-5968_2021-p001-175,short,vi,echo_paren,paren,(nhóm người trên 10 tuổi)
+A-5968_2021-p001-175|short|en,A-5968_2021-p001-175,short,en,echo_paren,paren,(people older than 10 years)
+A-5968_2021-p030-043|short|vi,A-5968_2021-p030-043,short,vi,echo_paren,paren,(si-rô hoặc dạng hạt LPV/r)
+A-5968_2021-p030-043|short|en,A-5968_2021-p030-043,short,en,echo_paren,paren,(LPV/r syrup or pellets) | (weeks of age)
+A-5968_2021-p030-043|mcq|vi|o0,A-5968_2021-p030-043,mcq,vi,echo_paren,paren,(si-rô hoặc dạng hạt LPV/r)
+A-5968_2021-p030-043|mcq|en|o0,A-5968_2021-p030-043,mcq,en,echo_paren,paren,(LPV/r syrup or pellets)
+A-5968_2021-p030-043|mcq|vi|o1,A-5968_2021-p030-043,mcq,vi,echo_paren,paren,(si-rô hoặc dạng hạt LPV/r)
+A-5968_2021-p030-043|mcq|en|o1,A-5968_2021-p030-043,mcq,en,echo_paren,paren,(LPV/r syrup or pellets)
+A-5968_2021-p030-122|short|en,A-5968_2021-p030-122,short,en,echo_paren,paren,(before starting ART)
+A-5968_2021-p030-144|short|vi,A-5968_2021-p030-144,short,vi,zero_padded,table_label,đồ ARV dự phòng ưu tiên trong 06 tuần đầu cho trẻ có nguy cơ cao lâ
+A-5968_2021-p030-191|short|vi,A-5968_2021-p030-191,short,vi,echo_paren,paren,(tối thiểu 6 tháng) | (đã tư vấn tăng cường tuân thủ)
+A-5968_2021-p030-191|short|en,A-5968_2021-p030-191,short,en,echo_paren,paren,(on ART at least 6 months)
+A-5968_2021-p030-217|short|vi,A-5968_2021-p030-217,short,vi,echo_paren,paren,(phác đồ bậc 3 có DTG)
+A-5968_2021-p030-217|mcq|vi|o0,A-5968_2021-p030-217,mcq,vi,echo_paren,paren,(phác đồ bậc 3 có DTG)
+A-5968_2021-p030-217|mcq|vi|o1,A-5968_2021-p030-217,mcq,vi,echo_paren,paren,(phác đồ bậc 3 có DTG)
+A-5968_2021-p059-022|short|vi,A-5968_2021-p059-022,short,vi,echo_paren,paren,(tức 10 tuổi hoặc lớn hơn)
+A-5968_2021-p059-022|short|en,A-5968_2021-p059-022,short,en,echo_paren,paren,(aged 10 years and older)
+A-5968_2021-p059-052|short|en,A-5968_2021-p059-052,short,en,echo_paren,paren,(daily amphotericin B)
+A-5968_2021-p059-402|short|vi,A-5968_2021-p059-402,short,vi,echo_paren,paren,(đơn trị isoniazid)
+A-5968_2021-p059-402|mcq|vi|o0,A-5968_2021-p059-402,mcq,vi,echo_paren,paren,(đơn trị isoniazid)
+A-5968_2021-p059-402|mcq|vi|o1,A-5968_2021-p059-402,mcq,vi,echo_paren,paren,(đơn trị isoniazid)
+A-5968_2021-p117-049|short|vi,A-5968_2021-p117-049,short,vi,echo_paren,paren,(cân nặng > 30 kg)
+A-5968_2021-p117-049|short|en,A-5968_2021-p117-049,short,en,echo_paren,paren,(body weight over 30 kg)
+A-5968_2021-p117-049|mcq|vi|o0,A-5968_2021-p117-049,mcq,vi,echo_paren,paren,(cân nặng > 30 kg)
+A-5968_2021-p117-049|mcq|en|o0,A-5968_2021-p117-049,mcq,en,echo_paren,paren,(body weight over 30 kg)
+A-5968_2021-p117-049|mcq|vi|o1,A-5968_2021-p117-049,mcq,vi,echo_paren,paren,(cân nặng > 30 kg)
+A-5968_2021-p117-049|mcq|en|o1,A-5968_2021-p117-049,mcq,en,echo_paren,paren,(body weight over 30 kg)
+A-5968_2021-p117-076|short|vi,A-5968_2021-p117-076,short,vi,table_band,table_label,"inh dưới 4 tuần tuổi cân nặng 4–<5 kg, đã trên 1 tuần tuổi, là b"
+A-5968_2021-p117-076|short|en,A-5968_2021-p117-076,short,en,table_band,table_label,younger than 4 weeks weighing 4–<5 kg who is older than 1 week?
+A-5968_2021-p117-088|short|vi,A-5968_2021-p117-088,short,vi,echo_paren,paren,(nhóm 20-<25 kg)
+A-5968_2021-p117-088|short|vi,A-5968_2021-p117-088,short,vi,table_band,table_label,"nặng 20 đến dưới 25 kg (nhóm 20-<25 kg), là bao nhiêu?"
+A-5968_2021-p117-088|short|en,A-5968_2021-p117-088,short,en,echo_paren,paren,(20-<25 kg band)
+A-5968_2021-p117-088|short|en,A-5968_2021-p117-088,short,en,table_band,table_label,older weighing 20 to <25 kg (20-<25 kg band)?
+A-5968_2021-p117-088|mcq|vi|o0,A-5968_2021-p117-088,mcq,vi,echo_paren,paren,(nhóm 20-<25 kg)
+A-5968_2021-p117-088|mcq|vi|o0,A-5968_2021-p117-088,mcq,vi,table_band,table_label,nặng 20 đến dưới 25 kg (nhóm 20-<25 kg): phương án nào sau đây l
+A-5968_2021-p117-088|mcq|en|o0,A-5968_2021-p117-088,mcq,en,echo_paren,paren,(20-<25 kg band)
+A-5968_2021-p117-088|mcq|en|o0,A-5968_2021-p117-088,mcq,en,table_band,table_label,"older weighing 20 to <25 kg (20-<25 kg band), which of the follo"
+A-5968_2021-p117-088|mcq|vi|o1,A-5968_2021-p117-088,mcq,vi,echo_paren,paren,(nhóm 20-<25 kg)
+A-5968_2021-p117-088|mcq|vi|o1,A-5968_2021-p117-088,mcq,vi,table_band,table_label,nặng 20 đến dưới 25 kg (nhóm 20-<25 kg): phương án nào sau đây l
+A-5968_2021-p117-088|mcq|en|o1,A-5968_2021-p117-088,mcq,en,echo_paren,paren,(20-<25 kg band)
+A-5968_2021-p117-088|mcq|en|o1,A-5968_2021-p117-088,mcq,en,table_band,table_label,"older weighing 20 to <25 kg (20-<25 kg band), which of the follo"
+A-5968_2021-p117-095|short|vi,A-5968_2021-p117-095,short,vi,echo_paren,paren,(3 đến dưới 6 kg)
+A-5968_2021-p117-095|short|vi,A-5968_2021-p117-095,short,vi,table_band,table_label,i trở lên thuộc nhóm cân nặng 3-<6 kg (3 đến dưới 6 kg) là bao n
+A-5968_2021-p117-095|short|en,A-5968_2021-p117-095,short,en,echo_paren,paren,(3 to <6 kg)
+A-5968_2021-p117-095|mcq|vi|o0,A-5968_2021-p117-095,mcq,vi,echo_paren,paren,(3 đến dưới 6 kg) | (ABC/3TC)
+A-5968_2021-p117-095|mcq|vi|o0,A-5968_2021-p117-095,mcq,vi,table_band,table_label,i trở lên thuộc nhóm cân nặng 3-<6 kg (3 đến dưới 6 kg) dùng aba
+A-5968_2021-p117-095|mcq|en|o0,A-5968_2021-p117-095,mcq,en,echo_paren,paren,(3 to <6 kg) | (ABC/3TC)
+A-5968_2021-p117-095|mcq|vi|o1,A-5968_2021-p117-095,mcq,vi,echo_paren,paren,(3 đến dưới 6 kg) | (ABC/3TC)
+A-5968_2021-p117-095|mcq|vi|o1,A-5968_2021-p117-095,mcq,vi,table_band,table_label,i trở lên thuộc nhóm cân nặng 3-<6 kg (3 đến dưới 6 kg) dùng aba
+A-5968_2021-p117-095|mcq|en|o1,A-5968_2021-p117-095,mcq,en,echo_paren,paren,(3 to <6 kg) | (ABC/3TC)
+A-5968_2021-p117-128|short|vi,A-5968_2021-p117-128,short,vi,echo_paren,paren,(tức trên 30 kg)
+A-5968_2021-p117-128|short|en,A-5968_2021-p117-128,short,en,echo_paren,paren,(over 30 kg)
+A-5968_2021-p117-175|short|vi,A-5968_2021-p117-175,short,vi,echo_paren,paren,(3 đến dưới 6 kg)
+A-5968_2021-p117-175|short|vi,A-5968_2021-p117-175,short,vi,table_band,table_label,i trở lên thuộc nhóm cân nặng 3-<6 kg (3 đến dưới 6 kg) là bao n
+A-5968_2021-p117-175|short|en,A-5968_2021-p117-175,short,en,echo_paren,paren,(3 to <6 kg)
+A-5968_2021-p117-178|short|vi,A-5968_2021-p117-178,short,vi,echo_paren,paren,(3 đến dưới 6 kg)
+A-5968_2021-p117-178|short|vi,A-5968_2021-p117-178,short,vi,table_band,table_label,i trở lên thuộc nhóm cân nặng 3-<6 kg (3 đến dưới 6 kg) là bao n
+A-5968_2021-p117-178|short|en,A-5968_2021-p117-178,short,en,echo_paren,paren,(3 to <6 kg)
+A-5968_2021-p117-283|short|vi,A-5968_2021-p117-283,short,vi,echo_paren,paren,(viêm cổ tử cung)
+A-5968_2021-p117-411|short|vi,A-5968_2021-p117-411,short,vi,echo_paren,paren,(độ thanh thải creatinin 30-49 mL/phút)
+A-5968_2021-p117-411|short|en,A-5968_2021-p117-411,short,en,echo_paren,paren,(CrCl 30-49 mL/min)
+A-5968_2021-p117-411|mcq|vi|o0,A-5968_2021-p117-411,mcq,vi,echo_paren,paren,(độ thanh thải creatinin 30-49 mL/phút)
+A-5968_2021-p117-411|mcq|en|o0,A-5968_2021-p117-411,mcq,en,echo_paren,paren,(CrCl 30-49 mL/min)
+A-5968_2021-p117-411|mcq|vi|o1,A-5968_2021-p117-411,mcq,vi,echo_paren,paren,(độ thanh thải creatinin 30-49 mL/phút)
+A-5968_2021-p117-411|mcq|en|o1,A-5968_2021-p117-411,mcq,en,echo_paren,paren,(CrCl 30-49 mL/min)
+A-6101_2019-041|short|en,A-6101_2019-041,short,en,echo_paren,paren,(bacteraemia without visceral involvement)
+A-678_2025-122|short|en,A-678_2025-122,short,en,echo_paren,paren,(pregnant women with confirmed HIV infection)

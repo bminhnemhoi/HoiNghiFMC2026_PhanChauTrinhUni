@@ -1,0 +1,2 @@
+time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
+2026-10-26T08:10:00,D60-equivalence,qwen3_8b,all,234,462.1,0.137,0.137,actual from modal billing report 26/10 (L4 0.1013 + CPU 0.030 + RAM 0.0029 + egress 0.0028)

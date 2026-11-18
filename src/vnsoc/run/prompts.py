@@ -96,8 +96,20 @@ def cue(lang: str, root=None) -> str:
     return conditions(root)["prompts"][lang]["A1"].split("{question}")[0]
 
 
+def format_passages(chunks: list[dict], lang: str) -> str:
+    """A2 excerpts in retrieval order, one block each: '[P1] (<document>, tr. 12–13) <chunk text>' (EN: 'pp.'/'p.').
+    The IDs P1…Pk are what the model cites on the NGUỒN:/SOURCE: line (**Operationalisation**, Addendum 4)."""
+    out = []
+    for i, c in enumerate(chunks, 1):
+        a, b = c["page_first"], c["page_last"]
+        pages = f"{a}" if a == b else f"{a}–{b}"
+        loc = f"tr. {pages}" if lang == "vi" else (f"p. {pages}" if a == b else f"pp. {pages}")
+        out.append(f"[P{i}] ({doc_label(c['doc'], lang)}, {loc}) {c['text'].strip()}")
+    return "\n\n".join(out)
+
+
 def short_prompt(question: dict, condition: str, atom: dict | None = None, passage: str | None = None,
-                 root=None) -> str:
+                 root=None, retrieved: list[dict] | None = None) -> str:
     P = conditions(root)["prompts"][question["language"]]
     q = question["text"].strip()
     fill = {"answer_line": P["answer_line"], "question": q}
@@ -108,8 +120,12 @@ def short_prompt(question: dict, condition: str, atom: dict | None = None, passa
             raise ValueError("A3 cần atom + đoạn oracle")
         fill.update(doc=doc_label(atom["guideline"], question["language"]), section=section_label(atom),
                     passage=passage)
-    elif condition in ("A2", "A4", "A5"):
-        raise NotImplementedError(f"{condition}: cần đoạn truy xuất/chương (T5.1, T5.3)")
+    elif condition == "A2":
+        if not retrieved:
+            raise ValueError("A2 cần các đoạn truy xuất (data/processed/rag/retrieved_v1.jsonl)")
+        fill["passages"] = format_passages(retrieved, question["language"])
+    elif condition in ("A4", "A5"):
+        raise NotImplementedError(f"{condition}: không chạy (DR6, D60)")
     elif condition == "A6":
         fill["vignette"] = q
     return P[condition].format(**fill)
@@ -127,9 +143,9 @@ def mcq_prompt(question: dict, condition: str = "A1", root=None) -> str:
 
 
 def messages(question: dict, condition: str, atom: dict | None = None, passage: str | None = None,
-             root=None) -> list[dict]:
+             root=None, retrieved: list[dict] | None = None) -> list[dict]:
     text = (mcq_prompt(question, condition, root) if question["format"] == "mcq"
-            else short_prompt(question, condition, atom, passage, root))
+            else short_prompt(question, condition, atom, passage, root, retrieved))
     return [{"role": "user", "content": text}]
 
 

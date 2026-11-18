@@ -29,8 +29,12 @@ def _finish(reason, tokens_out, max_tokens) -> str | None:
 
 
 def records(index: dict[str, dict], raw_rows: list[dict], model_version: str, backend: str, date: str) -> list[dict]:
+    """One RunRecord per planned request: rows sent again after an error (resume) are de-duplicated first — the last
+    successful row wins (vnsoc.run.engine.dedupe)."""
+    from vnsoc.run.engine import dedupe
+
     out = []
-    for r in raw_rows:
+    for r in dedupe(raw_rows):
         meta = index.get(r["request_id"])
         if meta is None:
             raise ValueError(f"request_id không có trong index: {r['request_id']}")
@@ -51,7 +55,7 @@ def records(index: dict[str, dict], raw_rows: list[dict], model_version: str, ba
                    "logprob_answer": lps[k] if k < len(lps) else None, "backend": backend,
                    "finish_reason": _finish(whys[k] if k < len(whys) else None, touts[k] if k < len(touts) else None,
                                             meta["max_tokens"]),
-                   "options": r.get("options") or {},
+                   "options": r.get("options") or {}, "engine": r.get("engine"),
                    "error": r.get("error") or (None if text is not None else "no output")}
             out.append(RunRecord.model_validate(rec).model_dump())
     return out
@@ -62,7 +66,8 @@ def main(argv=None) -> int:
     ap.add_argument("--index", required=True)
     ap.add_argument("--raw", nargs="+", required=True)
     ap.add_argument("--model-version", required=True)
-    ap.add_argument("--backend", required=True, choices=["vllm", "hf", "openai_batch", "gemini_batch", "api_sync", "ollama"])
+    ap.add_argument("--backend", required=True,
+                    choices=["vllm", "hf", "openai_batch", "gemini_batch", "api_sync", "ollama", "anthropic_batch"])
     ap.add_argument("--date", required=True)
     ap.add_argument("--out", required=True)
     a = ap.parse_args(argv)
@@ -71,7 +76,9 @@ def main(argv=None) -> int:
         if line.strip():
             d = json.loads(line)
             index[d["request_id"]] = d
-    raw = [json.loads(x) for f in a.raw for x in Path(f).read_text(encoding="utf-8").splitlines() if x.strip()]
+    from vnsoc.run.engine import read_rows
+
+    raw = [row for f in a.raw for row in read_rows(f)[0]]      # tolerant of a truncated last line
     recs = records(index, raw, a.model_version, a.backend, a.date)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8")

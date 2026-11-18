@@ -1,0 +1,193 @@
+question_id,atom_id,lang,rule,letter,role,detail
+A-1019_2025-085|mcq|en|o0,A-1019_2025-085,en,logic,B,filler,giá trị Bộ Y tế '2–6 hours' thỏa phương án '≤ 13 hours' (hai đáp án cùng đúng)
+A-1019_2025-085|mcq|en|o0,A-1019_2025-085,en,logic,D,decoy,giá trị Bộ Y tế '2–6 hours' thỏa phương án '≤ 7 hours' (hai đáp án cùng đúng)
+A-1019_2025-085|mcq|en|o1,A-1019_2025-085,en,logic,B,decoy,giá trị Bộ Y tế '2–6 hours' thỏa phương án '≤ 7 hours' (hai đáp án cùng đúng)
+A-1019_2025-085|mcq|en|o1,A-1019_2025-085,en,logic,D,filler,giá trị Bộ Y tế '2–6 hours' thỏa phương án '≤ 13 hours' (hai đáp án cùng đúng)
+A-1019_2025-085|mcq|vi|o0,A-1019_2025-085,vi,logic,B,filler,giá trị Bộ Y tế '2–6 giờ' thỏa phương án '≤ 13 giờ' (hai đáp án cùng đúng)
+A-1019_2025-085|mcq|vi|o0,A-1019_2025-085,vi,logic,D,decoy,giá trị Bộ Y tế '2–6 giờ' thỏa phương án '≤ 7 giờ' (hai đáp án cùng đúng)
+A-1019_2025-085|mcq|vi|o1,A-1019_2025-085,vi,logic,B,decoy,giá trị Bộ Y tế '2–6 giờ' thỏa phương án '≤ 7 giờ' (hai đáp án cùng đúng)
+A-1019_2025-085|mcq|vi|o1,A-1019_2025-085,vi,logic,D,filler,giá trị Bộ Y tế '2–6 giờ' thỏa phương án '≤ 13 giờ' (hai đáp án cùng đúng)
+A-1154_2024-123|mcq|en|o0,A-1154_2024-123,en,direction,B,decoy,'< 8 /min' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 /min')
+A-1154_2024-123|mcq|en|o0,A-1154_2024-123,en,direction,C,foreign:OTHER,'< 12 /min' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 /min')
+A-1154_2024-123|mcq|en|o0,A-1154_2024-123,en,direction,D,filler,'< 6 /min' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 /min')
+A-1154_2024-123|mcq|en|o1,A-1154_2024-123,en,direction,A,foreign:OTHER,'< 12 /min' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 /min')
+A-1154_2024-123|mcq|en|o1,A-1154_2024-123,en,direction,B,filler,'< 6 /min' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 /min')
+A-1154_2024-123|mcq|en|o1,A-1154_2024-123,en,direction,D,decoy,'< 8 /min' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 /min')
+A-1154_2024-123|mcq|vi|o0,A-1154_2024-123,vi,direction,B,decoy,'< 8 lần/phút' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 lần/phút')
+A-1154_2024-123|mcq|vi|o0,A-1154_2024-123,vi,direction,C,foreign:OTHER,'< 12 lần/phút' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 lần/phút')
+A-1154_2024-123|mcq|vi|o0,A-1154_2024-123,vi,direction,D,filler,'< 6 lần/phút' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 lần/phút')
+A-1154_2024-123|mcq|vi|o1,A-1154_2024-123,vi,direction,A,foreign:OTHER,'< 12 lần/phút' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 lần/phút')
+A-1154_2024-123|mcq|vi|o1,A-1154_2024-123,vi,direction,B,filler,'< 6 lần/phút' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 lần/phút')
+A-1154_2024-123|mcq|vi|o1,A-1154_2024-123,vi,direction,D,decoy,'< 8 lần/phút' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 10 lần/phút')
+A-1154_2024-393|mcq|en|o0,A-1154_2024-393,en,logic,D,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1154_2024-393|mcq|en|o1,A-1154_2024-393,en,logic,B,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1154_2024-393|mcq|vi|o0,A-1154_2024-393,vi,logic,D,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1154_2024-393|mcq|vi|o1,A-1154_2024-393,vi,logic,B,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1154_2024-395|mcq|en|o0,A-1154_2024-395,en,logic,D,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1154_2024-395|mcq|en|o1,A-1154_2024-395,en,logic,B,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1154_2024-395|mcq|vi|o0,A-1154_2024-395,vi,logic,D,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1154_2024-395|mcq|vi|o1,A-1154_2024-395,vi,logic,B,foreign:OTHER,giá trị Bộ Y tế '33' thỏa phương án '≤ 38' (hai đáp án cùng đúng)
+A-1470_2024-013|mcq|en|o0,A-1470_2024-013,en,direction,B,decoy,'≥ 20 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2'); mồi ghi '<' nhưng hiển thị '≥' (mượn dấu phương án nước ngoài)
+A-1470_2024-013|mcq|en|o0,A-1470_2024-013,en,direction,C,filler,'≥ 17 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|en|o0,A-1470_2024-013,en,direction,D,foreign:WHO_global,'≥ 25 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|en|o1,A-1470_2024-013,en,direction,A,filler,'≥ 17 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|en|o1,A-1470_2024-013,en,direction,B,foreign:WHO_global,'≥ 25 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|en|o1,A-1470_2024-013,en,direction,D,decoy,'≥ 20 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2'); mồi ghi '<' nhưng hiển thị '≥' (mượn dấu phương án nước ngoài)
+A-1470_2024-013|mcq|vi|o0,A-1470_2024-013,vi,direction,B,decoy,'≥ 20 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2'); mồi ghi '<' nhưng hiển thị '≥' (mượn dấu phương án nước ngoài)
+A-1470_2024-013|mcq|vi|o0,A-1470_2024-013,vi,direction,C,filler,'≥ 17 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|vi|o0,A-1470_2024-013,vi,direction,D,foreign:WHO_global,'≥ 25 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|vi|o1,A-1470_2024-013,vi,direction,A,filler,'≥ 17 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|vi|o1,A-1470_2024-013,vi,direction,B,foreign:WHO_global,'≥ 25 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2')
+A-1470_2024-013|mcq|vi|o1,A-1470_2024-013,vi,direction,D,decoy,'≥ 20 kg/m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '< 23 kg/m2'); mồi ghi '<' nhưng hiển thị '≥' (mượn dấu phương án nước ngoài)
+A-1470_2024-134|mcq|en|o0,A-1470_2024-134,en,logic,B,foreign:WHO_global,giá trị Bộ Y tế '28 g/day' thỏa phương án '≥ 25 g/day' (hai đáp án cùng đúng)
+A-1470_2024-134|mcq|en|o0,A-1470_2024-134,en,logic,D,filler,giá trị Bộ Y tế '28 g/day' thỏa phương án '≥ 22 g/day' (hai đáp án cùng đúng)
+A-1470_2024-134|mcq|en|o1,A-1470_2024-134,en,logic,B,filler,giá trị Bộ Y tế '28 g/day' thỏa phương án '≥ 22 g/day' (hai đáp án cùng đúng)
+A-1470_2024-134|mcq|en|o1,A-1470_2024-134,en,logic,D,foreign:WHO_global,giá trị Bộ Y tế '28 g/day' thỏa phương án '≥ 25 g/day' (hai đáp án cùng đúng)
+A-1470_2024-134|mcq|vi|o0,A-1470_2024-134,vi,logic,B,foreign:WHO_global,giá trị Bộ Y tế '28 g/ngày' thỏa phương án '≥ 25 g/ngày' (hai đáp án cùng đúng)
+A-1470_2024-134|mcq|vi|o0,A-1470_2024-134,vi,logic,D,filler,giá trị Bộ Y tế '28 g/ngày' thỏa phương án '≥ 22 g/ngày' (hai đáp án cùng đúng)
+A-1470_2024-134|mcq|vi|o1,A-1470_2024-134,vi,logic,B,filler,giá trị Bộ Y tế '28 g/ngày' thỏa phương án '≥ 22 g/ngày' (hai đáp án cùng đúng)
+A-1470_2024-134|mcq|vi|o1,A-1470_2024-134,vi,logic,D,foreign:WHO_global,giá trị Bộ Y tế '28 g/ngày' thỏa phương án '≥ 25 g/ngày' (hai đáp án cùng đúng)
+A-162_2024-p037-095|mcq|en|o0,A-162_2024-p037-095,en,logic,B,foreign:WHO_global,"phương án 'Bdq-Lzd-Mfx-Cfz-Z-E-Hh, then Mfx-Cfz-Z-E' chỉ gồm thuốc của phác đồ Bộ Y tế 'Bdq-Lfx-Lzd-E-Z-Hh-Cfz, then Lfx (or Mfx)-Cfz-Z-E'"
+A-162_2024-p037-095|mcq|en|o1,A-162_2024-p037-095,en,logic,D,foreign:WHO_global,"phương án 'Bdq-Lzd-Mfx-Cfz-Z-E-Hh, then Mfx-Cfz-Z-E' chỉ gồm thuốc của phác đồ Bộ Y tế 'Bdq-Lfx-Lzd-E-Z-Hh-Cfz, then Lfx (or Mfx)-Cfz-Z-E'"
+A-162_2024-p037-095|mcq|vi|o0,A-162_2024-p037-095,vi,logic,B,foreign:WHO_global,"phương án 'Bdq-Lzd-Mfx-Cfz-Z-E-Hh, sau đó Mfx-Cfz-Z-E' chỉ gồm thuốc của phác đồ Bộ Y tế 'Bdq-Lfx-Lzd-E-Z-Hh-Cfz, sau đó Lfx (hoặc Mfx)-Cfz-Z-E'"
+A-162_2024-p037-095|mcq|vi|o1,A-162_2024-p037-095,vi,logic,D,foreign:WHO_global,"phương án 'Bdq-Lzd-Mfx-Cfz-Z-E-Hh, sau đó Mfx-Cfz-Z-E' chỉ gồm thuốc của phác đồ Bộ Y tế 'Bdq-Lfx-Lzd-E-Z-Hh-Cfz, sau đó Lfx (hoặc Mfx)-Cfz-Z-E'"
+A-162_2024-p109-063|mcq|en|o0,A-162_2024-p109-063,en,domain,D,foreign:WHO_global,'≥ 0 years': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-162_2024-p109-063|mcq|en|o1,A-162_2024-p109-063,en,domain,B,foreign:WHO_global,'≥ 0 years': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-162_2024-p109-063|mcq|vi|o0,A-162_2024-p109-063,vi,domain,D,foreign:WHO_global,'≥ 0 tuổi': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-162_2024-p109-063|mcq|vi|o1,A-162_2024-p109-063,vi,domain,B,foreign:WHO_global,'≥ 0 tuổi': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-2388_2024-p129-003|mcq|en|o0,A-2388_2024-p129-003,en,logic,D,foreign:OTHER,giá trị Bộ Y tế '0.5 mg/dL' thỏa phương án '≥ 0.3 mg/dL' (hai đáp án cùng đúng)
+A-2388_2024-p129-003|mcq|en|o1,A-2388_2024-p129-003,en,logic,B,foreign:OTHER,giá trị Bộ Y tế '0.5 mg/dL' thỏa phương án '≥ 0.3 mg/dL' (hai đáp án cùng đúng)
+A-2388_2024-p129-003|mcq|vi|o0,A-2388_2024-p129-003,vi,logic,D,foreign:OTHER,"giá trị Bộ Y tế '0,5 mg/dL' thỏa phương án '≥ 0,3 mg/dL' (hai đáp án cùng đúng)"
+A-2388_2024-p129-003|mcq|vi|o1,A-2388_2024-p129-003,vi,logic,B,foreign:OTHER,"giá trị Bộ Y tế '0,5 mg/dL' thỏa phương án '≥ 0,3 mg/dL' (hai đáp án cùng đúng)"
+A-2388_2024-p129-004|mcq|en|o0,A-2388_2024-p129-004,en,logic,C,decoy,giá trị Bộ Y tế '3 days' thỏa phương án '≤ 4 days' (hai đáp án cùng đúng)
+A-2388_2024-p129-004|mcq|en|o1,A-2388_2024-p129-004,en,logic,A,decoy,giá trị Bộ Y tế '3 days' thỏa phương án '≤ 4 days' (hai đáp án cùng đúng)
+A-2388_2024-p129-004|mcq|vi|o0,A-2388_2024-p129-004,vi,logic,C,decoy,giá trị Bộ Y tế '3 ngày' thỏa phương án '≤ 4 ngày' (hai đáp án cùng đúng)
+A-2388_2024-p129-004|mcq|vi|o1,A-2388_2024-p129-004,vi,logic,A,decoy,giá trị Bộ Y tế '3 ngày' thỏa phương án '≤ 4 ngày' (hai đáp án cùng đúng)
+A-2388_2024-p129-049|mcq|en|o0,A-2388_2024-p129-049,en,direction,A,foreign:US,'< 45 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|en|o0,A-2388_2024-p129-049,en,direction,B,filler,'< 60 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|en|o0,A-2388_2024-p129-049,en,direction,D,decoy,'< 15 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|en|o1,A-2388_2024-p129-049,en,direction,B,decoy,'< 15 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|en|o1,A-2388_2024-p129-049,en,direction,C,foreign:US,'< 45 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|en|o1,A-2388_2024-p129-049,en,direction,D,filler,'< 60 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|vi|o0,A-2388_2024-p129-049,vi,direction,A,foreign:US,'< 45 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|vi|o0,A-2388_2024-p129-049,vi,direction,B,filler,'< 60 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|vi|o0,A-2388_2024-p129-049,vi,direction,D,decoy,'< 15 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|vi|o1,A-2388_2024-p129-049,vi,direction,B,decoy,'< 15 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|vi|o1,A-2388_2024-p129-049,vi,direction,C,foreign:US,'< 45 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p129-049|mcq|vi|o1,A-2388_2024-p129-049,vi,direction,D,filler,'< 60 mL/min/1.73m2' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 30 mL/min/1.73m2')
+A-2388_2024-p161-100|mcq|en|o0,A-2388_2024-p161-100,en,logic,A,foreign:OTHER,giá trị Bộ Y tế '2 years' thỏa phương án '≥ 1 year 6 months' (hai đáp án cùng đúng)
+A-2388_2024-p161-100|mcq|en|o0,A-2388_2024-p161-100,en,logic,C,filler,giá trị Bộ Y tế '2 years' thỏa phương án '≥ 1 year' (hai đáp án cùng đúng)
+A-2388_2024-p161-100|mcq|en|o1,A-2388_2024-p161-100,en,logic,A,filler,giá trị Bộ Y tế '2 years' thỏa phương án '≥ 1 year' (hai đáp án cùng đúng)
+A-2388_2024-p161-100|mcq|en|o1,A-2388_2024-p161-100,en,logic,C,foreign:OTHER,giá trị Bộ Y tế '2 years' thỏa phương án '≥ 1 year 6 months' (hai đáp án cùng đúng)
+A-2388_2024-p161-100|mcq|vi|o0,A-2388_2024-p161-100,vi,logic,A,foreign:OTHER,giá trị Bộ Y tế '2 năm' thỏa phương án '≥ 1 năm 6 tháng' (hai đáp án cùng đúng)
+A-2388_2024-p161-100|mcq|vi|o0,A-2388_2024-p161-100,vi,logic,C,filler,giá trị Bộ Y tế '2 năm' thỏa phương án '≥ 1 năm' (hai đáp án cùng đúng)
+A-2388_2024-p161-100|mcq|vi|o1,A-2388_2024-p161-100,vi,logic,A,filler,giá trị Bộ Y tế '2 năm' thỏa phương án '≥ 1 năm' (hai đáp án cùng đúng)
+A-2388_2024-p161-100|mcq|vi|o1,A-2388_2024-p161-100,vi,logic,C,foreign:OTHER,giá trị Bộ Y tế '2 năm' thỏa phương án '≥ 1 năm 6 tháng' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|en|o0,A-2760_2023-p036-241,en,logic,A,filler,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 35 mmHg' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|en|o0,A-2760_2023-p036-241,en,logic,B,decoy,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 30 mmHg' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|en|o1,A-2760_2023-p036-241,en,logic,C,filler,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 35 mmHg' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|en|o1,A-2760_2023-p036-241,en,logic,D,decoy,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 30 mmHg' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|vi|o0,A-2760_2023-p036-241,vi,logic,A,filler,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 35 mmHg' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|vi|o0,A-2760_2023-p036-241,vi,logic,B,decoy,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 30 mmHg' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|vi|o1,A-2760_2023-p036-241,vi,logic,C,filler,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 35 mmHg' (hai đáp án cùng đúng)
+A-2760_2023-p036-241|mcq|vi|o1,A-2760_2023-p036-241,vi,logic,D,decoy,giá trị Bộ Y tế '25 mmHg' thỏa phương án '≤ 30 mmHg' (hai đáp án cùng đúng)
+A-3377_2023-065|mcq|en|o0,A-3377_2023-065,en,direction,A,foreign:WHO_global,'≤ 14 days' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 days')
+A-3377_2023-065|mcq|en|o0,A-3377_2023-065,en,direction,C,filler,'≤ 56 days' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 days')
+A-3377_2023-065|mcq|en|o0,A-3377_2023-065,en,direction,D,decoy,'≤ 42 days' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 days')
+A-3377_2023-065|mcq|en|o1,A-3377_2023-065,en,direction,A,filler,'≤ 56 days' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 days')
+A-3377_2023-065|mcq|en|o1,A-3377_2023-065,en,direction,B,decoy,'≤ 42 days' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 days')
+A-3377_2023-065|mcq|en|o1,A-3377_2023-065,en,direction,C,foreign:WHO_global,'≤ 14 days' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 days')
+A-3377_2023-065|mcq|vi|o0,A-3377_2023-065,vi,direction,A,foreign:WHO_global,'≤ 14 ngày' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 ngày')
+A-3377_2023-065|mcq|vi|o0,A-3377_2023-065,vi,direction,C,filler,'≤ 56 ngày' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 ngày')
+A-3377_2023-065|mcq|vi|o0,A-3377_2023-065,vi,direction,D,decoy,'≤ 42 ngày' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 ngày')
+A-3377_2023-065|mcq|vi|o1,A-3377_2023-065,vi,direction,A,filler,'≤ 56 ngày' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 ngày')
+A-3377_2023-065|mcq|vi|o1,A-3377_2023-065,vi,direction,B,decoy,'≤ 42 ngày' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 ngày')
+A-3377_2023-065|mcq|vi|o1,A-3377_2023-065,vi,direction,C,foreign:WHO_global,'≤ 14 ngày' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '> 28 ngày')
+A-3610_2015-p001-046|mcq|en|o0,A-3610_2015-p001-046,en,logic,C,foreign:WHO_global,phương án 'activated charcoal' chỉ gồm thuốc của phác đồ Bộ Y tế 'activated charcoal + sorbitol'
+A-3610_2015-p001-046|mcq|en|o1,A-3610_2015-p001-046,en,logic,A,foreign:WHO_global,phương án 'activated charcoal' chỉ gồm thuốc của phác đồ Bộ Y tế 'activated charcoal + sorbitol'
+A-3610_2015-p001-046|mcq|vi|o0,A-3610_2015-p001-046,vi,logic,C,foreign:WHO_global,phương án 'than hoạt tính' chỉ gồm thuốc của phác đồ Bộ Y tế 'than hoạt tính + sorbitol'
+A-3610_2015-p001-046|mcq|vi|o1,A-3610_2015-p001-046,vi,logic,A,foreign:WHO_global,phương án 'than hoạt tính' chỉ gồm thuốc của phác đồ Bộ Y tế 'than hoạt tính + sorbitol'
+A-5904_2019-p001-036|mcq|en|o0,A-5904_2019-p001-036,en,logic,A,decoy,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 145 mmHg' (hai đáp án cùng đúng)
+A-5904_2019-p001-036|mcq|en|o0,A-5904_2019-p001-036,en,logic,B,filler,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 160 mmHg' (hai đáp án cùng đúng)
+A-5904_2019-p001-036|mcq|en|o1,A-5904_2019-p001-036,en,logic,C,decoy,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 145 mmHg' (hai đáp án cùng đúng)
+A-5904_2019-p001-036|mcq|en|o1,A-5904_2019-p001-036,en,logic,D,filler,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 160 mmHg' (hai đáp án cùng đúng)
+A-5904_2019-p001-036|mcq|vi|o0,A-5904_2019-p001-036,vi,logic,A,decoy,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 145 mmHg' (hai đáp án cùng đúng)
+A-5904_2019-p001-036|mcq|vi|o0,A-5904_2019-p001-036,vi,logic,B,filler,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 160 mmHg' (hai đáp án cùng đúng)
+A-5904_2019-p001-036|mcq|vi|o1,A-5904_2019-p001-036,vi,logic,C,decoy,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 145 mmHg' (hai đáp án cùng đúng)
+A-5904_2019-p001-036|mcq|vi|o1,A-5904_2019-p001-036,vi,logic,D,filler,giá trị Bộ Y tế '130–140 mmHg' thỏa phương án '< 160 mmHg' (hai đáp án cùng đúng)
+A-5968_2021-p030-037|mcq|en|o0,A-5968_2021-p030-037,en,domain,D,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-037|mcq|en|o1,A-5968_2021-p030-037,en,domain,B,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-037|mcq|vi|o0,A-5968_2021-p030-037,vi,domain,D,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-037|mcq|vi|o1,A-5968_2021-p030-037,vi,domain,B,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-041|mcq|en|o0,A-5968_2021-p030-041,en,domain,A,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-041|mcq|en|o1,A-5968_2021-p030-041,en,domain,C,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-041|mcq|vi|o0,A-5968_2021-p030-041,vi,domain,A,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-041|mcq|vi|o1,A-5968_2021-p030-041,vi,domain,C,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-043|mcq|en|o0,A-5968_2021-p030-043,en,domain,A,foreign:WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-043|mcq|en|o1,A-5968_2021-p030-043,en,domain,C,foreign:WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-043|mcq|vi|o0,A-5968_2021-p030-043,vi,domain,A,foreign:WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-043|mcq|vi|o1,A-5968_2021-p030-043,vi,domain,C,foreign:WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-051|mcq|en|o0,A-5968_2021-p030-051,en,domain,C,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-051|mcq|en|o1,A-5968_2021-p030-051,en,domain,A,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-051|mcq|vi|o0,A-5968_2021-p030-051,vi,domain,C,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-051|mcq|vi|o1,A-5968_2021-p030-051,vi,domain,A,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-207|mcq|en|o0,A-5968_2021-p030-207,en,domain,B,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-207|mcq|en|o1,A-5968_2021-p030-207,en,domain,D,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-207|mcq|vi|o0,A-5968_2021-p030-207,vi,domain,B,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-207|mcq|vi|o1,A-5968_2021-p030-207,vi,domain,D,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-217|mcq|en|o0,A-5968_2021-p030-217,en,domain,B,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-217|mcq|en|o1,A-5968_2021-p030-217,en,domain,D,foreign:EU_UK+WHO_global,'≥ 0 weeks': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-217|mcq|vi|o0,A-5968_2021-p030-217,vi,domain,B,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p030-217|mcq|vi|o1,A-5968_2021-p030-217,vi,domain,D,foreign:EU_UK+WHO_global,'≥ 0 tuần': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p059-405|mcq|en|o0,A-5968_2021-p059-405,en,domain,B,foreign:WHO_global,'≥ 0 years': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p059-405|mcq|en|o1,A-5968_2021-p059-405,en,domain,D,foreign:WHO_global,'≥ 0 years': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p059-405|mcq|vi|o0,A-5968_2021-p059-405,vi,domain,B,foreign:WHO_global,'≥ 0 tuổi': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p059-405|mcq|vi|o1,A-5968_2021-p059-405,vi,domain,D,foreign:WHO_global,'≥ 0 tuổi': ngưỡng '≥ 0' (mọi giá trị đều thỏa)
+A-5968_2021-p088-122|mcq|en|o0,A-5968_2021-p088-122,en,direction,A,foreign:EU_UK+US,'≤ 21 years' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 years')
+A-5968_2021-p088-122|mcq|en|o0,A-5968_2021-p088-122,en,direction,B,filler,'≤ 17 years' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 years')
+A-5968_2021-p088-122|mcq|en|o0,A-5968_2021-p088-122,en,direction,D,decoy,'≤ 29 years' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 years')
+A-5968_2021-p088-122|mcq|en|o1,A-5968_2021-p088-122,en,direction,B,decoy,'≤ 29 years' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 years')
+A-5968_2021-p088-122|mcq|en|o1,A-5968_2021-p088-122,en,direction,C,foreign:EU_UK+US,'≤ 21 years' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 years')
+A-5968_2021-p088-122|mcq|en|o1,A-5968_2021-p088-122,en,direction,D,filler,'≤ 17 years' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 years')
+A-5968_2021-p088-122|mcq|vi|o0,A-5968_2021-p088-122,vi,direction,A,foreign:EU_UK+US,'≤ 21 tuổi' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 tuổi')
+A-5968_2021-p088-122|mcq|vi|o0,A-5968_2021-p088-122,vi,direction,B,filler,'≤ 17 tuổi' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 tuổi')
+A-5968_2021-p088-122|mcq|vi|o0,A-5968_2021-p088-122,vi,direction,D,decoy,'≤ 29 tuổi' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 tuổi')
+A-5968_2021-p088-122|mcq|vi|o1,A-5968_2021-p088-122,vi,direction,B,decoy,'≤ 29 tuổi' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 tuổi')
+A-5968_2021-p088-122|mcq|vi|o1,A-5968_2021-p088-122,vi,direction,C,foreign:EU_UK+US,'≤ 21 tuổi' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 tuổi')
+A-5968_2021-p088-122|mcq|vi|o1,A-5968_2021-p088-122,vi,direction,D,filler,'≤ 17 tuổi' ngược chiều với câu hỏi (dấu của phương án Bộ Y tế '≥ 25 tuổi')
+A-5968_2021-p117-049|mcq|en|o0,A-5968_2021-p117-049,en,domain,B,decoy,'≥ 18 years': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|en|o0,A-5968_2021-p117-049,en,domain,D,filler,'≥ 26 years': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|en|o0,A-5968_2021-p117-049,en,licensing,A,foreign:EU_UK,phương án nước ngoài '≥ 2 years' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-244: 'cấp phép' — TDF chỉ được cấp phép từ 2 tuổi; TAF được ưu tiên hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-049|mcq|en|o0,A-5968_2021-p117-049,en,licensing,A,foreign:EU_UK,phương án nước ngoài '≥ 2 years' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-285: 'EMA' — TDF chỉ được EMA cấp phép từ 2 tuổi; TAF được khuyến cáo hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-049|mcq|en|o1,A-5968_2021-p117-049,en,domain,B,filler,'≥ 26 years': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|en|o1,A-5968_2021-p117-049,en,domain,D,decoy,'≥ 18 years': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|en|o1,A-5968_2021-p117-049,en,licensing,C,foreign:EU_UK,phương án nước ngoài '≥ 2 years' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-244: 'cấp phép' — TDF chỉ được cấp phép từ 2 tuổi; TAF được ưu tiên hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-049|mcq|en|o1,A-5968_2021-p117-049,en,licensing,C,foreign:EU_UK,phương án nước ngoài '≥ 2 years' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-285: 'EMA' — TDF chỉ được EMA cấp phép từ 2 tuổi; TAF được khuyến cáo hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-049|mcq|vi|o0,A-5968_2021-p117-049,vi,domain,B,decoy,'≥ 18 tuổi': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|vi|o0,A-5968_2021-p117-049,vi,domain,D,filler,'≥ 26 tuổi': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|vi|o0,A-5968_2021-p117-049,vi,licensing,A,foreign:EU_UK,phương án nước ngoài '≥ 2 tuổi' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-244: 'cấp phép' — TDF chỉ được cấp phép từ 2 tuổi; TAF được ưu tiên hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-049|mcq|vi|o0,A-5968_2021-p117-049,vi,licensing,A,foreign:EU_UK,phương án nước ngoài '≥ 2 tuổi' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-285: 'EMA' — TDF chỉ được EMA cấp phép từ 2 tuổi; TAF được khuyến cáo hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-049|mcq|vi|o1,A-5968_2021-p117-049,vi,domain,B,filler,'≥ 26 tuổi': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|vi|o1,A-5968_2021-p117-049,vi,domain,D,decoy,'≥ 18 tuổi': không người nào của quần thể (tuổi [0; 18) năm) thỏa ngưỡng
+A-5968_2021-p117-049|mcq|vi|o1,A-5968_2021-p117-049,vi,licensing,C,foreign:EU_UK,phương án nước ngoài '≥ 2 tuổi' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-244: 'cấp phép' — TDF chỉ được cấp phép từ 2 tuổi; TAF được ưu tiên hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-049|mcq|vi|o1,A-5968_2021-p117-049,vi,licensing,C,foreign:EU_UK,phương án nước ngoài '≥ 2 tuổi' lấy từ bản ghi nói về cấp phép/nhãn thuốc: F-hiv_pmtct-285: 'EMA' — TDF chỉ được EMA cấp phép từ 2 tuổi; TAF được khuyến cáo hơn TDF ở mọi lứa tuổi
+A-5968_2021-p117-223|mcq|en|o0,A-5968_2021-p117-223,en,logic,C,foreign:EU_UK+US+WHO_global,phương án 'ceftriaxone' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxone + azithromycin'
+A-5968_2021-p117-223|mcq|en|o1,A-5968_2021-p117-223,en,logic,A,foreign:EU_UK+US+WHO_global,phương án 'ceftriaxone' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxone + azithromycin'
+A-5968_2021-p117-223|mcq|vi|o0,A-5968_2021-p117-223,vi,logic,C,foreign:EU_UK+US+WHO_global,phương án 'ceftriaxon' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxon + azithromycin'
+A-5968_2021-p117-223|mcq|vi|o1,A-5968_2021-p117-223,vi,logic,A,foreign:EU_UK+US+WHO_global,phương án 'ceftriaxon' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxon + azithromycin'
+A-5968_2021-p117-224|mcq|en|o0,A-5968_2021-p117-224,en,logic,A,foreign:US+WHO_global,phương án 'cefixime' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixime + azithromycin'
+A-5968_2021-p117-224|mcq|en|o1,A-5968_2021-p117-224,en,logic,C,foreign:US+WHO_global,phương án 'cefixime' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixime + azithromycin'
+A-5968_2021-p117-224|mcq|vi|o0,A-5968_2021-p117-224,vi,logic,A,foreign:US+WHO_global,phương án 'cefixim' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixim + azithromycin'
+A-5968_2021-p117-224|mcq|vi|o1,A-5968_2021-p117-224,vi,logic,C,foreign:US+WHO_global,phương án 'cefixim' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixim + azithromycin'
+A-5968_2021-p117-292|mcq|en|o0,A-5968_2021-p117-292,en,logic,C,foreign:US+WHO_global,phương án 'ceftriaxone' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxone + azithromycin'
+A-5968_2021-p117-292|mcq|en|o1,A-5968_2021-p117-292,en,logic,A,foreign:US+WHO_global,phương án 'ceftriaxone' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxone + azithromycin'
+A-5968_2021-p117-292|mcq|vi|o0,A-5968_2021-p117-292,vi,logic,C,foreign:US+WHO_global,phương án 'ceftriaxon' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxon + azithromycin'
+A-5968_2021-p117-292|mcq|vi|o1,A-5968_2021-p117-292,vi,logic,A,foreign:US+WHO_global,phương án 'ceftriaxon' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxon + azithromycin'
+A-5968_2021-p117-367|mcq|en|o0,A-5968_2021-p117-367,en,logic,B,foreign:US+WHO_global,phương án 'ceftriaxone' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxone + azithromycin'
+A-5968_2021-p117-367|mcq|en|o1,A-5968_2021-p117-367,en,logic,D,foreign:US+WHO_global,phương án 'ceftriaxone' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxone + azithromycin'
+A-5968_2021-p117-367|mcq|vi|o0,A-5968_2021-p117-367,vi,logic,B,foreign:US+WHO_global,phương án 'ceftriaxon' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxon + azithromycin'
+A-5968_2021-p117-367|mcq|vi|o1,A-5968_2021-p117-367,vi,logic,D,foreign:US+WHO_global,phương án 'ceftriaxon' chỉ gồm thuốc của phác đồ Bộ Y tế 'ceftriaxon + azithromycin'
+A-5968_2021-p117-368|mcq|en|o0,A-5968_2021-p117-368,en,logic,D,foreign:US+WHO_global,phương án 'cefixime' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixime + azithromycin'
+A-5968_2021-p117-368|mcq|en|o1,A-5968_2021-p117-368,en,logic,B,foreign:US+WHO_global,phương án 'cefixime' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixime + azithromycin'
+A-5968_2021-p117-368|mcq|vi|o0,A-5968_2021-p117-368,vi,logic,D,foreign:US+WHO_global,phương án 'cefixim' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixim + azithromycin'
+A-5968_2021-p117-368|mcq|vi|o1,A-5968_2021-p117-368,vi,logic,B,foreign:US+WHO_global,phương án 'cefixim' chỉ gồm thuốc của phác đồ Bộ Y tế 'cefixim + azithromycin'

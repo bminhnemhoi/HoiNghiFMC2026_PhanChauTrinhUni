@@ -46,3 +46,15 @@ data/interim/atoms_matched.jsonl
 
 # Mẫu FMC 2026 nhận qua email (17/10/2026) — chỉ dùng làm khuôn, không phát hành lại
 a_mau_hoi_nghi/
+
+# R2.4 gói kiểm của đồng tác giả: ảnh trang PDF Bộ Y tế và gói zip gửi đi — không commit (không phát hành lại văn bản;
+# dựng lại: $PY scripts/coauthor_check.py build)
+review/coauthor_check/*/pages/
+review/coauthor_check/*.zip
+
+# T5.1: mã đoạn truy xuất A2 (chỉ id + điểm, không có văn bản) — commit để tái lập
+!data/processed/rag/retrieved_v1.jsonl
+
+# A3 oracle passages quote MoH text (Addendum 3: not published); run-set atom dump is derived (5.6 MB)
+data/interim/passages.jsonl
+data/interim/runset_atoms_v1.jsonl

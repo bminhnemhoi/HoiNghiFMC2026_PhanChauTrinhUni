@@ -57,6 +57,7 @@ def conflict_rows(atoms: list[dict], excluded: set[str]) -> tuple[list[dict], li
                                               "values": clean_items(s.get("values"))}
                                              for s in a.get("superseded") or []], ensure_ascii=False),
             "decoy": json.dumps(clean_items(a.get("decoy")), ensure_ascii=False),
+            "decoy_rule": a.get("decoy_rule"),          # R2.8 / rev-novelty#7: rule-generated, agent-proposed or borrowed
             "decoy_plausible": a.get("decoy_plausible"), "tolerance": a.get("tolerance"),
             "conflict_family": a.get("conflict_family"), "k_foreign": a.get("k_foreign"),
             "confirmatory_eligible": a.get("confirmatory_eligible"),
@@ -108,7 +109,8 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 
 They contain only structured values, citations and locations. They do not contain the text of the Vietnamese Ministry
 of Health documents or of any foreign guideline; consult the cited official sources for the text. Values were extracted
-and checked by AI agents (two independent passes and an AI referee), not by clinicians.
+and checked by AI agents (two AI passes under a fixed protocol and an AI referee; all are Claude agents, so the passes
+are separate but not independent checks), not by clinicians.
 """
 
 
@@ -143,8 +145,10 @@ def main(argv=None) -> int:
                             "diagnosis-and-treatment documents that conflict with a named foreign guideline value, with "
                             "the foreign values, citations, versions, locations and page hashes, superseded MoH values "
                             "and the decoy values used in the preregistered study. No guideline text is included. "
-                            "Extraction and checks were done by AI agents (two independent passes plus an AI referee), "
-                            "not by clinicians. Code: MIT; data: CC BY 4.0."),
+                            "Extraction and checks were done by AI agents (two AI passes plus an AI referee, all Claude "
+                            "agents, so not independent checks), not by clinicians. Decoys were built by registered "
+                            "rules, proposed by an AI agent or borrowed from another record (column decoy_rule). "
+                            "Code: MIT; data: CC BY 4.0."),
             "keywords": ["clinical guidelines", "Vietnam", "large language models", "standard of care",
                          "guideline conflict", "medical AI evaluation"],
             "related_identifiers": [{"identifier": "10.17605/OSF.IO/JCWKD", "relation": "isDocumentedBy",

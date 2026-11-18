@@ -1,0 +1,55 @@
+scope,measure,n,denominator,pct,note
+conflict_with_questions,n_conflict_atoms,663,663,100.0,frozen atoms_v1 conflict_status = conflict
+conflict_with_questions,only_superseded,50,663,7.5,every conflicting record has current_within_system = no
+conflict_with_questions,only_non_guideline,71,663,10.7,every conflicting record has source_type = non_guideline
+conflict_with_questions,only_superseded_and_non_guideline,3,663,0.5,every conflicting record is both superseded and non_guideline
+conflict_with_questions,only_superseded_or_non_guideline,124,663,18.7,every conflicting record is superseded or non_guideline (union incl. mixed)
+conflict_with_questions,only_not_confirmed_current_or_non_guideline,155,663,23.4,every conflicting record is no/unclear or non_guideline
+conflict_with_questions,only_unclear,33,663,5.0,every conflicting record has current_within_system = unclear
+conflict_with_questions,only_non_guideline_excluding_formulary,41,663,6.2,as only_non_guideline but WHO Model Formulary counted as guideline
+conflict_with_questions,only_superseded_or_non_guideline_excluding_formulary,94,663,14.2,"as only_superseded_or_non_guideline, formulary as guideline"
+conflict_with_questions,reviewer_proxy_only_le2015,140,663,21.1,reviewer's proxy: all conflicting records have version year <= 2015
+conflict_with_questions,reviewer_proxy_only_keyword_non_guideline,34,663,5.1,reviewer's proxy: source name matches slide|newsroom|fact sheet|press
+conflict_with_questions,recomputed_drop_superseded_and_non_guideline__conflict,539,663,81.3,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_with_questions,recomputed_drop_superseded_and_non_guideline__concordant,52,663,7.8,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_superseded_and_non_guideline__no_counterpart,72,663,10.9,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_superseded_and_non_guideline__indistinguishable,0,663,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_current_confirmed_and_guideline_only__conflict,508,663,76.6,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_with_questions,recomputed_current_confirmed_and_guideline_only__concordant,50,663,7.5,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_current_confirmed_and_guideline_only__no_counterpart,105,663,15.8,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_current_confirmed_and_guideline_only__indistinguishable,0,663,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_superseded_only__conflict,613,663,92.5,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_with_questions,recomputed_drop_superseded_only__concordant,34,663,5.1,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_superseded_only__no_counterpart,16,663,2.4,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_superseded_only__indistinguishable,0,663,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_non_guideline_only__conflict,592,663,89.3,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_with_questions,recomputed_drop_non_guideline_only__concordant,23,663,3.5,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_non_guideline_only__no_counterpart,48,663,7.2,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_with_questions,recomputed_drop_non_guideline_only__indistinguishable,0,663,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,n_conflict_atoms,752,752,100.0,frozen atoms_v1 conflict_status = conflict
+conflict_all,only_superseded,53,752,7.0,every conflicting record has current_within_system = no
+conflict_all,only_non_guideline,82,752,10.9,every conflicting record has source_type = non_guideline
+conflict_all,only_superseded_and_non_guideline,3,752,0.4,every conflicting record is both superseded and non_guideline
+conflict_all,only_superseded_or_non_guideline,138,752,18.4,every conflicting record is superseded or non_guideline (union incl. mixed)
+conflict_all,only_not_confirmed_current_or_non_guideline,174,752,23.1,every conflicting record is no/unclear or non_guideline
+conflict_all,only_unclear,37,752,4.9,every conflicting record has current_within_system = unclear
+conflict_all,only_non_guideline_excluding_formulary,50,752,6.6,as only_non_guideline but WHO Model Formulary counted as guideline
+conflict_all,only_superseded_or_non_guideline_excluding_formulary,106,752,14.1,"as only_superseded_or_non_guideline, formulary as guideline"
+conflict_all,reviewer_proxy_only_le2015,152,752,20.2,reviewer's proxy: all conflicting records have version year <= 2015
+conflict_all,reviewer_proxy_only_keyword_non_guideline,43,752,5.7,reviewer's proxy: source name matches slide|newsroom|fact sheet|press
+conflict_all,recomputed_drop_superseded_and_non_guideline__conflict,614,752,81.6,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_all,recomputed_drop_superseded_and_non_guideline__concordant,54,752,7.2,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_superseded_and_non_guideline__no_counterpart,84,752,11.2,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_superseded_and_non_guideline__indistinguishable,0,752,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_current_confirmed_and_guideline_only__conflict,578,752,76.9,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_all,recomputed_current_confirmed_and_guideline_only__concordant,52,752,6.9,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_current_confirmed_and_guideline_only__no_counterpart,122,752,16.2,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_current_confirmed_and_guideline_only__indistinguishable,0,752,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_superseded_only__conflict,699,752,93.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_all,recomputed_drop_superseded_only__concordant,36,752,4.8,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_superseded_only__no_counterpart,17,752,2.3,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_superseded_only__indistinguishable,0,752,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_non_guideline_only__conflict,670,752,89.1,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed (remaining conflict)"
+conflict_all,recomputed_drop_non_guideline_only__concordant,27,752,3.6,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_non_guideline_only__no_counterpart,55,752,7.3,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"
+conflict_all,recomputed_drop_non_guideline_only__indistinguishable,0,752,0.0,"vnsoc.grade.conflict_status on the filtered foreign records, tolerance recomputed"

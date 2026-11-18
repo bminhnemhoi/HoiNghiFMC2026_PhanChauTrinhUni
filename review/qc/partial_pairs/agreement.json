@@ -1,0 +1,17 @@
+{
+ "n_items": 62,
+ "agree": 55,
+ "pct_agree": 88.7,
+ "pct_agree_cp95": [
+  78.1,
+  95.3
+ ],
+ "kappa": 0.525,
+ "table": {
+  "different_concept|different_concept": 5,
+  "different_concept|same_concept": 5,
+  "same_concept|different_concept": 2,
+  "same_concept|same_concept": 50
+ },
+ "n_referee": 7
+}

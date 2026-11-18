@@ -1,0 +1,191 @@
+"""Tests for the post-run label audit and the misclassification-corrected sensitivity analyses (Addendum 4; review M2
+rev-methods#1, rev-editor#2, rev-novelty#1, rev-methods#4, rev-methods#9): src/vnsoc/analysis/label_audit.py.
+Simulated answers with KNOWN label noise: the corrected estimates must recover the true (reference-label) values
+within 2 standard errors, while the naive grader-label values do not."""
+import numpy as np
+import pandas as pd
+import pytest
+
+from vnsoc.analysis import confirmatory as cf
+from vnsoc.analysis import label_audit as la
+
+
+def _noisy(seed: int = 7):
+    """(true frame, grader frame): simulate_study answers are the reference labels; the grader mislabels them by a
+    known process that depends on the signal group at A2 (correlated misclassification, rev-methods#4)."""
+    t = cf.simulate_study(seed, n_families=60, atoms_per_family=5, models=3)
+    t = t[t["condition"].isin(["A1", "A2", "A3"])].reset_index(drop=True)
+    t["run_id"] = [f"r{i:06d}" for i in range(len(t))]
+    t["question_id"] = t["run_id"]
+    rng = np.random.default_rng(seed + 1)
+    lab = t["label"].to_numpy().copy()
+    dec = t["decoy_match"].to_numpy().copy()
+    u = rng.random(len(t))
+    agree = t["group_signal"].eq("agree").to_numpy() & t["condition"].eq("A2").to_numpy()
+    g_lab, g_dec = lab.copy(), dec.copy()
+    r4 = lab == 4
+    g_lab[r4 & (u < 0.25)] = 5
+    g_lab[r4 & (u >= 0.25) & (u < 0.35)] = 2
+    r5 = (lab == 5) & ~dec
+    p52 = np.where(agree, 0.18, 0.06)
+    g_lab[r5 & (u < p52)] = 2
+    g_lab[r5 & (u >= p52) & (u < p52 + 0.08)] = 6
+    g_lab[r5 & (u >= p52 + 0.08) & (u < p52 + 0.14)] = 4
+    rd = (lab == 5) & dec
+    g_dec[rd & (u < 0.2)] = False
+    g_lab[rd & (u >= 0.2) & (u < 0.25)] = 2
+    g_dec[rd & (u >= 0.2) & (u < 0.25)] = False
+    r2 = lab == 2
+    g_lab[r2 & (u < 0.03)] = 5
+    g_lab[r2 & (u >= 0.03) & (u < 0.05)] = 4
+    g_lab[r2 & (u >= 0.05) & (u < 0.07)] = 6
+    r3 = lab == 3
+    g_lab[r3 & (u < 0.1)] = 5
+    g = t.copy()
+    g["label"], g["decoy_match"] = g_lab, g_dec
+    return t, g
+
+
+def _truth(t: pd.DataFrame) -> dict:
+    h1 = cf.h1_delta(t, n_boot=99)
+    h3 = cf.h3_per_model(t)
+    h4 = cf.h4_risk_ratio(t, n_boot=99)
+    return {"delta": h1["delta"], "pi_f": h1["pi_foreign"], "pi_d": h1["pi_decoy"],
+            "r": {m: r["rate"] for m, r in h3["per_model"].items()}, "rr": h4["rr"]}
+
+
+@pytest.fixture(scope="module")
+def sim():
+    t, g = _noisy()
+    sample, design = la.draw_label_audit(g, seed=20261201)
+    ref = t.set_index("run_id").loc[sample["run_id"], ["label", "decoy_match"]].reset_index()
+    ref = ref.rename(columns={"label": "ref_label", "decoy_match": "ref_decoy"})
+    return t, g, sample, design, ref
+
+
+def test_design_meets_registered_minima(sim):
+    _, g, sample, design, _ = sim
+    pool = la.audit_pool(g)
+    n = sample.groupby(["model", "cls"]).size()
+    N = pool.groupby(["model", "cls"]).size()
+    for m in sorted(pool["model"].unique()):
+        for c, k in la.PER_MODEL_MIN:
+            assert n.get((m, c), 0) >= min(k, N.get((m, c), 0)), (m, c)
+        for cell in la.CELLS:
+            cn = int((sample["model"].eq(m) & sample["cell"].eq(cell)).sum())
+            assert cn >= min(la.CELL_MIN, int((pool["model"].eq(m) & pool["cell"].eq(cell)).sum()))
+    for c, k in la.OVERALL_MIN:
+        assert int((sample["cls"] == c).sum()) >= min(k, int((pool["cls"] == c).sum()))
+    h1t = pool[(pool["cell"] == "A1vi_conflict") & (pool["sub"] == "h1") & pool["cls"].isin(["L4", "D"])]
+    got = sample[(sample["cell"] == "A1vi_conflict") & (sample["sub"] == "h1") & sample["cls"].isin(["L4", "D"])]
+    if len(h1t) <= la.H1_TARGET_MAX:
+        assert set(got["run_id"]) == set(h1t["run_id"])                 # census of label 4 and decoy on H1
+    else:
+        assert len(got) >= la.H1_TARGET_MAX
+    cs = sample.groupby(["model", "cell", "cls"]).size()
+    cN = pool.groupby(["model", "cell", "cls"]).size()
+    assert all(cs.get(k, 0) >= min(la.STRATUM_MIN, v) for k, v in cN.items())
+    assert (design["n_h"] <= design["N_h"]).all()
+    assert sample["run_id"].is_unique
+
+
+def test_design_is_seeded():
+    _, g = _noisy(3)
+    a, _ = la.draw_label_audit(g, seed=11)
+    b, _ = la.draw_label_audit(g, seed=11)
+    c, _ = la.draw_label_audit(g, seed=12)
+    assert a["run_id"].tolist() == b["run_id"].tolist()
+    assert set(a["run_id"]) != set(c["run_id"])
+    with pytest.raises(TypeError):
+        la.draw_label_audit(g)                                         # the seed must be given
+
+
+def test_large_h1_target_is_capped():
+    _, g = _noisy(5)
+    pool = la.audit_pool(g)
+    d = la.audit_design(pool, h1_target_max=20, h1_target_decoy_max=5)
+    t = d[(d["cell"] == "A1vi_conflict") & (d["sub"] == "h1") & d["cls"].isin(["L4", "D"])]
+    assert t.loc[t["cls"] == "D", "reasons"].str.contains("h1_target").any()
+    assert int(t.loc[t["cls"] == "D", "n_h"].sum()) >= 5
+
+
+def test_corrected_estimates_recover_truth(sim):
+    t, g, sample, _, ref = sim
+    true, naive = _truth(t), _truth(g)
+    res = la.corrected_estimates(g, sample, ref, n_boot=600, seed=1)
+    se_a = la.audit_only_se(g, sample, ref, n_boot=600, seed=2)
+    c = res["h1"]["pooled"]["corrected"]
+    assert se_a["delta"] == pytest.approx(c["delta"]["estimate"])
+    # naive machinery reproduces the registered estimator on the grader labels
+    assert res["h1"]["pooled"]["naive"]["delta"]["estimate"] == pytest.approx(naive["delta"])
+    assert abs(c["delta"]["estimate"] - true["delta"]) <= 2 * se_a["se"]
+    assert abs(naive["delta"] - true["delta"]) > 2 * se_a["se"]        # the noise is large enough to matter
+    assert abs(c["pi_f"]["estimate"] - true["pi_f"]) <= 2 * c["pi_f"]["se"]
+    assert abs(c["delta"]["estimate"] - true["delta"]) <= 2 * c["delta"]["se"]
+    assert c["delta"]["ci_lo"] <= true["delta"] <= c["delta"]["ci_hi"]
+    for m, r in res["h3"].items():
+        assert abs(r["corrected"]["estimate"] - true["r"][m]) <= 2 * r["corrected"]["se"]
+    h4 = res["h4"]["corrected"]
+    assert abs(h4["log_rr"] - np.log(true["rr"])) <= 2 * h4["se_log"]
+    # worst case lies on the unfavourable side of the corrected value
+    assert res["h1"]["pooled"]["worst_case"]["delta"] <= c["delta"]["estimate"]
+    assert res["h4"]["worst_case"]["rr"] <= h4["rr"]
+    assert res["n_strata_identity"] == 0
+
+
+def test_ppv_sensitivity_and_cp_weighted(sim):
+    t, g, sample, _, ref = sim
+    tab = la.ppv_sensitivity(g, sample, ref, ppv_min=0.85)
+    row = tab[(tab["scope"] == "pooled") & (tab["flag"] == "label4") & (tab["measure"] == "PPV")
+              & (tab["where"] == "all cells")].iloc[0]
+    pool = la.audit_pool(g)
+    tr = t.set_index("run_id").loc[pool["run_id"]]
+    true_ppv = float((tr["label"].to_numpy() == 4)[pool["cls"].to_numpy() == "L4"].mean())
+    assert row["lo"] <= true_ppv <= row["hi"]
+    h1 = tab[(tab["flag"] == "label4") & (tab["where"] == "H1 set") & (tab["measure"] == "PPV")]
+    assert h1["below_threshold"].dtype == bool
+    sens = tab[(tab["scope"] == "pooled") & (tab["flag"] == "label4") & (tab["measure"] == "sensitivity")
+               & (tab["where"] == "all cells")].iloc[0]
+    true_sens = float((pool["cls"].to_numpy() == "L4")[tr["label"].to_numpy() == 4].mean())
+    assert sens["lo"] <= true_sens <= sens["hi"]
+    # equal weights: exactly the registered design-effect Clopper-Pearson interval
+    y = np.array([1, 0, 1, 1, 0, 1, 1, 1])
+    cl = np.array(["a", "a", "b", "b", "c", "c", "d", "d"])
+    r = la.cp_weighted(y, np.ones(8), cl)
+    k = pd.Series(y).groupby(cl).sum().to_numpy()
+    ref_cp = cf.cp_design_effect(k, np.full(4, 2.0))
+    assert (r["lo"], r["hi"]) == pytest.approx((ref_cp["lo"], ref_cp["hi"]))
+    rw = la.cp_weighted(y, np.array([1, 1, 2, 2, 1, 1, 3, 3.0]), cl)
+    assert 0 <= rw["lo"] <= rw["est"] <= rw["hi"] <= 1
+
+
+def test_a2_table_and_sheet(sim):
+    _, g, sample, _, ref = sim
+    tab = la.a2_signal_error_table(g, sample, ref)
+    assert set(tab["group"]) <= {"agree", "disagree"} and (tab["weighted_n"] > 0).all()
+    g2 = g.assign(raw_output="Đoạn trả lời.\nNGUỒN: [P1]\nĐÁP ÁN: 5 ngày", atom_id=g["atom_id"])
+    atoms = {a: {"vn": [{"text": "5 ngày"}], "foreign": [], "superseded": [], "decoy": [], "unit": "day"}
+             for a in g2["atom_id"].unique()}
+    qs = {q: {"text": "câu hỏi"} for q in g2["question_id"]}
+    items, key = la.audit_sheet(sample.head(20), g2, atoms, qs)
+    assert len(items) == 20 and sorted(key) == list(range(1, 21))
+    for it in items:
+        assert not ({"model", "condition", "label", "cls", "decoy_match"} & set(it))
+        assert "NGUỒN" not in it["output"]
+
+
+def test_missing_reference_label_is_an_error(sim):
+    _, g, sample, _, ref = sim
+    with pytest.raises(ValueError):
+        la.corrected_estimates(g, sample, ref.iloc[1:], n_boot=10)
+
+
+def test_ppv_threshold_defaults_to_registered_gv_lcl_min(sim):
+    import yaml
+
+    from vnsoc.paths import paths
+
+    _, g, sample, _, ref = sim
+    cfg = yaml.safe_load((paths().configs / "project.yaml").read_text(encoding="utf-8"))
+    tab = la.ppv_sensitivity(g, sample, ref)
+    assert set(tab["threshold"].dropna()) == {float(cfg["registered"]["gv_lcl_min"])}

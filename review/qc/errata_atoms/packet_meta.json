@@ -1,0 +1,10 @@
+{
+ "date": "2026-11-18",
+ "n_items": 96,
+ "by_type": {
+  "dr8_crossdoc": 92,
+  "range_as_point": 4
+ },
+ "prompt": "scripts/workflows/prompts/errata_atoms_audit.md",
+ "note": "Kiểm bởi AI (§3.1: lượt A, lượt B hoài nghi đọc trang trước, trọng tài) — không phải người."
+}

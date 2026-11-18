@@ -598,5 +598,83 @@
   "status": "needs_human_check",
   "found_title": null,
   "similarity": null
+ },
+ {
+  "key": "feng2026rightnumber",
+  "status": "ok",
+  "found_title": "Right Number, Wrong State? Measuring Cross-Jurisdiction Substitution in LLM Recall of State Policy",
+  "similarity": 1.0
+ },
+ {
+  "key": "wang2026probeguard",
+  "status": "ok",
+  "found_title": "Unanimously Wrong: Certified Abstention from How Medical LLM Consensus Forms",
+  "similarity": 1.0
+ },
+ {
+  "key": "zhou2026discrepancy",
+  "status": "ok",
+  "found_title": "From Guideline Benchmarks to Real-World Discrepancy Adjudication: Evaluating Retrieval-Augmented Large Language Models",
+  "similarity": 1.0
+ },
+ {
+  "key": "gupta2025pedllama",
+  "status": "ok",
+  "found_title": "Locally deployed context-aware chatbot outperforms generic large language models for guideline-concordant pediatric imaging recommendations",
+  "similarity": 1.0
+ },
+ {
+  "key": "bhattarai2026biopulse",
+  "status": "ok",
+  "found_title": "BioPulse-QA: A Dynamic Biomedical Question-Answering Benchmark for Evaluating Factuality, Robustness, and Bias in Large Language Models",
+  "similarity": 1.0
+ },
+ {
+  "key": "epstein2026ausclinbench",
+  "status": "ok",
+  "found_title": "AusClinBench: a deterministically scored benchmark of large language models against current Australian clinical policy",
+  "similarity": 1.0
+ },
+ {
+  "key": "zeng2026chronoevo",
+  "status": "ok",
+  "found_title": "Large language models show systematic failures in incorporating evolving medical knowledge",
+  "similarity": 1.0
+ },
+ {
+  "key": "alkhanishvili2026georgian",
+  "status": "ok",
+  "found_title": "Guideline Concordance of Antibiotic Recommendations From Large Language Models in Dentistry: A Vignette-Based Evaluation in Georgian and English",
+  "similarity": 1.0
+ },
+ {
+  "key": "nahid2026bangladiahallu",
+  "status": "ok",
+  "found_title": "BanglaDiaHallu: Hallucinations of large language models and the effect of guideline-grounded retrieval-augmented generation in Bangla diabetes question answering",
+  "similarity": 1.0
+ },
+ {
+  "key": "park2026koreancheckup",
+  "status": "ok",
+  "found_title": "Effect of Rule Grounding on Large Language Model Determination Accuracy for Korean National Health-Checkup Criteria: Benchmark Development and Evaluation Study (Preprint)",
+  "similarity": 1.0
+ },
+ {
+  "key": "mariya2026arabicconformal",
+  "status": "ok",
+  "found_title": "Calibration and Conformal Prediction for Medical Question Answering in Arabic and English: Evidence from Two Non-Parallel Benchmarks",
+  "similarity": 1.0
+ },
+ {
+  "key": "rahali2026cmoa",
+  "status": "ok",
+  "found_title": "Calibration Is Not Verification: Answer-Level Conformal Guarantees for Mixture-of-Agents",
+  "similarity": 1.0
+ },
+ {
+  "key": "garg2026language",
+  "status": "ok",
+  "found_title": "How much do language and context affect the accuracy of AI health advice?",
+  "similarity": 1.0
  }
 ]

@@ -4,4 +4,5 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 
 They contain only structured values, citations and locations. They do not contain the text of the Vietnamese Ministry
 of Health documents or of any foreign guideline; consult the cited official sources for the text. Values were extracted
-and checked by AI agents (two independent passes and an AI referee), not by clinicians.
+and checked by AI agents (two AI passes under a fixed protocol and an AI referee; all are Claude agents, so the passes
+are separate but not independent checks), not by clinicians.

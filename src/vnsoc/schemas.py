@@ -238,8 +238,9 @@ class RunRecord(Strict):
     logprob_answer: float | None = None
     finish_reason: str | None = None          # 'stop' | 'length' (truncated at max_tokens) | ...
     options: dict = {}                        # backend decoding options actually sent (seed, num_ctx, ...)
-    backend: Literal["vllm", "hf", "openai_batch", "gemini_batch", "api_sync", "ollama"]
+    backend: Literal["vllm", "hf", "openai_batch", "gemini_batch", "api_sync", "ollama", "anthropic_batch"]
     error: str | None = None
+    engine: str | None = None                 # R2.1: served engine + hardware of THIS record (laptop | modal-L4 | API)
 
 
 class GradeRecord(Strict):

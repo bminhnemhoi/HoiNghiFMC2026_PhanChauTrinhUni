@@ -1105,3 +1105,157 @@
   source: lit-scout 2026-09-27
   group: methods
   note: phần mềm, không có DOI hay CITATION.cff; main.md chưa có chỗ đánh dấu để trích
+# --- R2.9 (lit-scout 2026-11-18): hội đồng M2 rev-novelty#5 / mục 10 M1 ---
+# Metadata lấy từ DataCite (arXiv 10.48550), Crossref /works/<doi> và PubMed efetch ngày 2026-11-18; không từ trí nhớ.
+# Feng 2026 và ProbeGuard đã đọc toàn văn bản HTML arXiv (v2 và v1); phân tích ở review/lit/2026-10b.md.
+- key: feng2026rightnumber
+  title: 'Right Number, Wrong State? Measuring Cross-Jurisdiction Substitution in LLM Recall of State Policy'
+  authors: Feng J
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2610.09458
+  arxiv: '2610.09458'
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: trung bình
+  note: 'arXiv v2 (12/10/2026), đã đọc toàn văn HTML; Medicaid 51 khu vực x 3 đại lượng = 153 mục; Claude Sonnet 5.5 và GPT-5.6 Sol; L1 (mọi câu sai trùng bang khác) 37/47 so với L3 chính 10/25 và L4 (loại mọi số trong hồ sơ của chính bang) 8/15 mục tái lập; "3-5x" là L1 so với L4'
+- key: wang2026probeguard
+  title: 'Unanimously Wrong: Certified Abstention from How Medical LLM Consensus Forms'
+  authors: Wang X, Wang T, Yang CC
+  year: 2026
+  venue: 'arXiv preprint (arXiv comment: Accepted at the GenAI4Health Workshop at NeurIPS 2026)'
+  doi: 10.48550/arXiv.2610.07570
+  arxiv: '2610.07570'
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: trung bình
+  note: 'ProbeGuard, arXiv v1, đã đọc toàn văn HTML; Learn-then-Test phân tầng theo quá trình đồng thuận; MedQA/MMLU-Pro y/MedMCQA (trắc nghiệm), MedXpertQA; Qwen3-8B, Llama-3.1-8B, HuatuoGPT-o1-8B; 13,4% phiếu đồng thuận tuyệt đối ở MedQA sai (100/746)'
+- key: zhou2026discrepancy
+  title: 'From Guideline Benchmarks to Real-World Discrepancy Adjudication: Evaluating Retrieval-Augmented Large Language Models'
+  authors: Zhou W, Wang C, Wu J, et al.
+  year: 2026
+  venue: SSRN preprint (posted content, chưa bình duyệt)
+  doi: 10.2139/ssrn.6965075
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9; mục 10 M1)
+  group: moi
+  overlap: thấp
+  note: 'CẦN NGƯỜI KIỂM danh sách tác giả: Crossref chỉ ghi Zhou Wenyu, Wang Chengzhe, Wu Jinfeng và một mục giữ chỗ "See PDF"; trang SSRN không mở được tự động. Nội dung (tóm tắt Crossref): 150 cặp hỏi-đáp từ 15 hướng dẫn thấp khớp Trung Quốc, Baichuan-M2/Qwen3-235B/GPT-5 có/không RAG, chuyên gia chấm mù; chấm tự động bằng AI cho điểm cao hơn chuyên gia'
+- key: gupta2025pedllama
+  title: Locally deployed context-aware chatbot outperforms generic large language models for guideline-concordant pediatric imaging recommendations
+  authors: Gupta A, Rangarajan K, Krishna Kumar RG, Anshal S
+  year: 2025
+  venue: Pediatric Radiology 56(9):2048-2055
+  doi: 10.1007/s00247-025-06453-6
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9; mục 10 M1)
+  group: moi
+  overlap: thấp
+  note: 'online 13/11/2025 (Crossref); PubMed 41231298 ghi số in 2026;56(9); tóm tắt từ PubMed: ped-Llama = Llama-3.1-8B chạy tại chỗ + RAG trên ACR Appropriateness Criteria, 50 tình huống; 80% "usually appropriate" so với 46-54% của Llama-3.1-8B, GPT-4o, Claude Opus'
+- key: bhattarai2026biopulse
+  title: 'BioPulse-QA: A Dynamic Biomedical Question-Answering Benchmark for Evaluating Factuality, Robustness, and Bias in Large Language Models'
+  authors: Bhattarai K, Keloth VK, Wright D, et al.
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2601.12632
+  arxiv: '2601.12632'
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9; mục 10 M1)
+  group: moi
+  overlap: thấp
+  note: '6 tác giả (Bhattarai, Keloth, Wright, Loza, Ren, Xu); 2.280 cặp hỏi-đáp từ tài liệu mới công bố (nhãn thuốc, đề cương thử nghiệm, hướng dẫn lâm sàng) sau ngày phát hành mô hình; GPT-4o, GPT-o1, Gemini-2.0-Flash, Llama-3.1-8B'
+# --- R2.9 (lit-scout 2026-11-18): cập nhật tài liệu 01/09-18/11/2026, xem review/lit/2026-11.md ---
+- key: epstein2026ausclinbench
+  title: 'AusClinBench: a deterministically scored benchmark of large language models against current Australian clinical policy'
+  authors: Epstein DS
+  year: 2026
+  venue: 'arXiv preprint (arXiv comment: technical report, benchmark version 1.4.1; not peer reviewed; answer keys not yet independently reviewed)'
+  doi: 10.48550/arXiv.2610.31993
+  arxiv: '2610.31993'
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: cao
+  note: 'đã đọc toàn văn PDF v1; 142 câu từ quy định/hướng dẫn Úc, khớp chính xác, 28 mô hình (07-10/2026), mù và có điều khoản chi phối; 684/791 cặp sai là lỗi nhớ; lỗi ở mục ATSI gồm quy tắc cho dân số chung, quy tắc Úc cũ và quy tắc nước khác (tác giả ghi là ví dụ, không phải tỉ lệ); đáp án do một bác sĩ đa khoa'
+- key: zeng2026chronoevo
+  title: Large language models show systematic failures in incorporating evolving medical knowledge
+  authors: Zeng M, Zhan Z, Yu K, Zhang R
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2610.30631
+  arxiv: '2610.30631'
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: trung bình
+  note: 'ChronoEvo, arXiv v2; đã đọc toàn văn HTML; 1.709 thay đổi khuyến cáo, 275 chuỗi hướng dẫn (dựng từ quan hệ của TempoMed); 3 điều kiện closed-book/prior-only/full-evidence; 14 mô hình; GPT-5 chấm + 2 bác sĩ 300 câu'
+- key: alkhanishvili2026georgian
+  title: 'Guideline Concordance of Antibiotic Recommendations From Large Language Models in Dentistry: A Vignette-Based Evaluation in Georgian and English'
+  authors: Alkhanishvili Z, Gogilashvili K, Gvasalia N, et al.
+  year: 2026
+  venue: Cureus 18(9):e117183
+  doi: 10.7759/cureus.117183
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: trung bình
+  note: '9 tác giả (Crossref); tập/số theo PubMed 42964451; đăng ký trước; Claude, ChatGPT, Gemini bản miễn phí; Georgia không có hướng dẫn quốc gia nên khóa theo SDCEP/ADA/AHA; đồng thuận đủ 95,0% (tiếng Anh) so với 76,7% (tiếng Gruzia)'
+- key: nahid2026bangladiahallu
+  title: 'BanglaDiaHallu: Hallucinations of large language models and the effect of guideline-grounded retrieval-augmented generation in Bangla diabetes question answering'
+  authors: Nahid KH, Anam M, Saon MTH, et al.
+  year: 2026
+  venue: medRxiv preprint (chưa bình duyệt)
+  doi: 10.64898/2026.10.14.26365587
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: trung bình
+  note: 'thứ tự họ-tên theo trường family/given của Crossref (Nahid / Kamrul Hasan...), cần người kiểm; 40 câu hỏi tiếng Bangla, mô hình mở chạy tại chỗ, RAG trên hướng dẫn đái tháo đường quốc gia Bangladesh; 2 bác sĩ chấm'
+- key: park2026koreancheckup
+  title: 'Effect of Rule Grounding on Large Language Model Determination Accuracy for Korean National Health-Checkup Criteria: Benchmark Development and Evaluation Study (Preprint)'
+  authors: Park H, Hwangbo Y, Lee J
+  year: 2026
+  venue: JMIR Preprints (bản thảo chưa bình duyệt; nhóm JMIR Medical Informatics)
+  doi: 10.2196/preprints.110836
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: thấp
+  note: 'tiêu chí khám sức khỏe quốc gia Hàn Quốc; nhãn vàng kiểm bằng bộ luật tất định; Claude Fable 5 và GPT-5.6 Sol, zero-shot và có luật, 10 lượt'
+- key: mariya2026arabicconformal
+  title: 'Calibration and Conformal Prediction for Medical Question Answering in Arabic and English: Evidence from Two Non-Parallel Benchmarks'
+  authors: Mariya
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2611.16821
+  arxiv: '2611.16821'
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: thấp
+  note: 'một tác giả, DataCite ghi tên đơn "Mariya"; Qwen2.5-7B và Jais-7B 4-bit; MedMCQA tiếng Anh và MedAraBench tiếng Ả Rập; conformal tách đạt độ phủ danh nghĩa nhưng tập lớn khi độ đúng thấp'
+- key: rahali2026cmoa
+  title: 'Calibration Is Not Verification: Answer-Level Conformal Guarantees for Mixture-of-Agents'
+  authors: Rahali N, Wang Z, Liu ZS
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2609.25959
+  arxiv: '2609.25959'
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: thấp
+  note: 'arXiv v2; đồng thuận giữa các agent không phải là kiểm chứng: các mô hình tương quan có thể lặp cùng một hiểu lầm, hiệu chỉnh chỉ chọn ngưỡng nên không sửa được lỗi chung (bổ trợ cho ProbeGuard khi bàn H4)'
+- key: garg2026language
+  title: How much do language and context affect the accuracy of AI health advice?
+  authors: Garg P, Fetzer T
+  year: 2026
+  venue: BMJ Health & Care Informatics 33(1):e102056
+  doi: 10.1136/bmjhci-2026-102056
+  checked_by_human: false
+  source: lit-scout 2026-11-18 (R2.9)
+  group: moi
+  overlap: thấp
+  note: '7 LLM; danh mục công bố y tế được phép của Anh/EU dịch ra 21 ngôn ngữ; độ nhạy giảm theo khoảng cách cú pháp với tiếng Anh (liên quan H2)'

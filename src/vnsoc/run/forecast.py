@@ -85,8 +85,65 @@ def hours(pl: dict[str, int], sec: dict[str, dict], a4_sec: float) -> dict:
             "by_condition_h": {k: round(v, 1) for k, v in sorted(by_cond.items())}}
 
 
+CELL_OF = {("A0", "short"): "A1|short|0", ("A1", "short"): "A1|short|0", ("A2", "short"): "A2|short|0",
+           ("A2", "short_sampled"): "A2|short|1", ("A3", "short"): "A3|short|0", ("A1", "mcq"): "A1|mcq|0"}
+
+
+def hours_v2(pl: dict[str, int], tp: dict[str, dict], stat: str = "sec_mean") -> dict[str, float]:
+    """Laptop hours per model from a R2.2 throughput file (scripts/bench_r22.py; cells A1/A2/A2-sample/A3/MCQ)."""
+    out: Counter = Counter()
+    for k, n in pl.items():
+        m, cond, _, fmt = k.split("|")
+        out[m] += n * tp[m][CELL_OF[(cond, fmt)]][stat] / 3600
+    return {m: round(h, 2) for m, h in out.items()}
+
+
+def forecast_v2(pl: dict[str, int], tp: dict[str, dict], modal_models: tuple[str, ...] = (),
+                wall_speedup: float = 1.53, usd_per_l4_hour: float = 0.80 * 1.35) -> dict:
+    """R2.2: laptop hours at the mean and at the 90th percentile of the measured seconds per request; models in
+    `modal_models` run entirely on a Modal L4 (one hardware per model, rev-feasibility#11), at the wall-clock speed-up
+    measured on 26/10 (1.53×, rev-feasibility#6) and the L4 rate incl. CPU/memory overhead."""
+    mean, p90 = hours_v2(pl, tp, "sec_mean"), hours_v2(pl, tp, "sec_p90")
+    lap = [m for m in mean if m not in modal_models]
+    l4_h = {m: round(mean[m] / wall_speedup, 2) for m in modal_models}
+    l4_h90 = {m: round(p90[m] / wall_speedup, 2) for m in modal_models}
+    return {"laptop_h_by_model_mean": mean, "laptop_h_by_model_p90": p90,
+            "laptop_models": lap, "modal_models": list(modal_models),
+            "laptop_h_mean": round(sum(mean[m] for m in lap), 1), "laptop_h_p90": round(sum(p90[m] for m in lap), 1),
+            "modal_l4_h_mean": round(sum(l4_h.values()), 1), "modal_l4_h_p90": round(sum(l4_h90.values()), 1),
+            "modal_usd_mean": round(sum(l4_h.values()) * usd_per_l4_hour, 2),
+            "modal_usd_p90": round(sum(l4_h90.values()) * usd_per_l4_hour, 2),
+            "all_laptop_h_mean": round(sum(mean.values()), 1), "all_laptop_h_p90": round(sum(p90.values()), 1),
+            "wall_speedup_assumed": wall_speedup, "usd_per_l4_hour": usd_per_l4_hour,
+            "requests_total": sum(pl.values())}
+
+
+def main_v2(argv) -> int:
+    """$PY -m vnsoc.run.forecast v2 --throughput review/runs/throughput_2026-11-18.json [--modal sailor2_8b]
+    Reads the REGISTERED plan (results/run_plan.json, unchanged) and writes results/run_forecast.json."""
+    import argparse
+
+    ap = argparse.ArgumentParser(prog="forecast v2")
+    ap.add_argument("--throughput", required=True)
+    ap.add_argument("--modal", nargs="*", default=[])
+    ap.add_argument("--speedup", type=float, default=1.53)
+    a = ap.parse_args(argv)
+    P = paths()
+    pl = json.loads((P.root / "results" / "run_plan.json").read_text(encoding="utf-8"))
+    tp = json.loads((P.root / a.throughput).read_text(encoding="utf-8"))
+    fc = forecast_v2(pl, tp["models"], tuple(a.modal), a.speedup)
+    fc.update({"throughput_source": a.throughput, "throughput_date": tp.get("date"), "n_per_cell": tp.get("n_per_cell"),
+               "dr6_threshold_h": 80, "scenario": f"R2.2/D61: Modal L4 for whole models {a.modal or 'none'}",
+               "supersedes": "D60 forecast (vistral read from the ChatML benchmark, num_ctx 4096, n = 6; rev-feasibility#1–2)"})
+    (P.root / "results" / "run_forecast.json").write_text(json.dumps(fc, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(fc, ensure_ascii=False))
+    return 0
+
+
 def main(argv=None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
+    if argv and argv[0] == "v2":
+        return main_v2(argv[1:])
     a4_sec = float(argv[argv.index("--a4-sec") + 1]) if "--a4-sec" in argv else 90.0
     P = paths()
     qs = [json.loads(x) for x in (P.root / "data" / "interim" / "questions.jsonl").read_text(encoding="utf-8").splitlines()

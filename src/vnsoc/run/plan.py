@@ -52,7 +52,149 @@ def build(questions: list[dict], atoms: dict[str, dict], passages: dict[str, str
     return reqs, index, plan
 
 
+MAIN_SHORT = ("A0", "A1", "A2", "A3")
+MAIN_MCQ = ("A1",)
+
+
+def load_retrieved(path) -> dict[str, list[str]]:
+    """question_id -> top-k chunk ids (data/processed/rag/retrieved_v1.jsonl; the first line is metadata)."""
+    out = {}
+    for x in Path(path).read_text(encoding="utf-8").splitlines():
+        if x.strip():
+            d = json.loads(x)
+            if not d.get("_meta"):
+                out[d["question_id"]] = d["chunk_ids"]
+    return out
+
+
+def build_main(questions: list[dict], atoms: dict[str, dict], passages: dict[str, str],
+               retrieved: dict[str, list[str]], chunks: dict[str, dict], model_keys: list[str],
+               signal_models: tuple[str, ...] | None = None, last_atoms: frozenset[str] = frozenset(),
+               stage: str = "main", root=None) -> tuple[list[dict], list[dict], dict, dict[str, list[dict]]]:
+    """Main-study request set (R2.1; prereg §2.5 run matrix after DR6/D60): every short question at A0, A1, A2, A3
+    (A3 only with an oracle passage) greedily (sample 0; temperature 0, seed 0), the RQ3 signal samples at A2
+    (conditions signal_sampling: n, temperature, top_p; seed `engine.sample_seed`) for the models in `signal_models`,
+    every MCQ at A1. Vignettes (A6), A4 and A5 are not run (DR6). Messages are stored once per prompt hash
+    (returned `prompts`), requests point to them. Queue order per model (rev-feasibility#7, DR6 overrun plan):
+    greedy cells, then signal samples, and the atoms in `last_atoms` (grader-validation atoms, excluded from every
+    analysis) at the very end. Returns (requests, index, plan counts, prompts)."""
+    from vnsoc.run.engine import engine_config, sample_seed
+
+    cond = conditions(root)
+    dec, sig = cond["decoding"], cond["signal_sampling"]
+    eng = engine_config(root)
+    mcq_max = int(eng.get("mcq_max_tokens", dec["max_tokens"]))          # prereg §2.5: MCQ max 384 new tokens
+    ctx_default, ctx_by = int(eng.get("num_ctx", 4096)), eng.get("num_ctx_by_condition") or {}
+    signal_models = tuple(model_keys) if signal_models is None else signal_models
+    prompts: dict[str, list[dict]] = {}
+    rows: list[tuple[tuple, dict, dict]] = []
+    plan: dict[str, int] = {}
+    mk_order = {m: i for i, m in enumerate(model_keys)}
+    for qi, q in enumerate(questions):
+        fmt = q["format"]
+        conds = MAIN_SHORT if fmt == "short" else MAIN_MCQ if fmt == "mcq" else ()
+        a = atoms[q["atom_id"]]
+        for c in conds:
+            passage = passages.get(q.get("oracle_passage_id") or "") if c == "A3" else None
+            if c == "A3" and not passage:
+                continue
+            rids = retrieved.get(q["question_id"]) if c == "A2" else None
+            if c == "A2" and not rids:
+                raise ValueError(f"thiếu truy xuất A2 cho {q['question_id']}")
+            msgs = messages(q, c, a, passage, root, [chunks[i] for i in rids] if rids else None)
+            ph = prompt_hash(msgs)
+            prompts[ph] = msgs
+            for mk in model_keys:
+                ks = [0] + (list(range(1, sig["n"] + 1)) if c == sig["condition"] and fmt == "short"
+                            and mk in signal_models else [])
+                max_new = mcq_max if fmt == "mcq" else dec["max_tokens"]
+                for k in ks:
+                    if k == 0:
+                        sampling = {"temperature": dec["temperature"], "max_tokens": max_new, "seed": dec["seed"]}
+                    else:
+                        sampling = {"temperature": sig["temperature"], "top_p": sig["top_p"],
+                                    "max_tokens": max_new, "seed": sample_seed(q["question_id"], c, k)}
+                    rid = request_id(q["question_id"], c, mk, k)
+                    req = {"request_id": rid, "model_key": mk, "prompt_hash": ph, "sampling": sampling,
+                           "num_ctx": int(ctx_by.get(c, ctx_default)), "stage": stage}
+                    meta = {"request_id": rid, "question_id": q["question_id"], "atom_id": q["atom_id"],
+                            "format": fmt, "language": q["language"], "condition": c, "model_key": mk,
+                            "sample_idx": k, "temperature": sampling["temperature"], "top_p": sampling.get("top_p"),
+                            "seed": sampling["seed"], "max_tokens": sampling["max_tokens"], "prompt_hash": ph,
+                            "num_ctx": req["num_ctx"], "retrieved_ids": list(rids or [])}
+                    key = (mk_order[mk], q["atom_id"] in last_atoms, k > 0, qi, c, k)
+                    rows.append((key, req, meta))
+                    pk = f"{mk}|{c}|{q['language']}|{'short_sampled' if k > 0 else fmt}"
+                    plan[pk] = plan.get(pk, 0) + 1
+    rows.sort(key=lambda t: t[0])
+    return [r for _, r, _ in rows], [m for _, _, m in rows], dict(sorted(plan.items())), prompts
+
+
+def load_requests(path, model_key: str | None = None) -> list[dict]:
+    """Requests of a request file with their messages resolved from the sibling prompts.jsonl when the request only
+    carries a prompt_hash (main-study format)."""
+    p = Path(path)
+    reqs = [json.loads(x) for x in p.read_text(encoding="utf-8").splitlines() if x.strip()]
+    if model_key:
+        reqs = [r for r in reqs if r["model_key"] == model_key]
+    if any("messages" not in r for r in reqs):
+        pf = p.with_name("prompts.jsonl")
+        prompts = {d["prompt_hash"]: d["messages"] for d in _jsonl(pf)}
+        for r in reqs:
+            if "messages" not in r:
+                r["messages"] = prompts[r["prompt_hash"]]
+    return reqs
+
+
+def main_cli(argv=None) -> int:
+    """$PY -m vnsoc.run.plan main --models qwen3_8b sailor2_8b vistral_7b --out data/runs/main/requests
+    [--claude claude_sonnet_5_5 claude_haiku_5_5 --claude-out data/runs/claude/requests]"""
+    from vnsoc.paths import paths as _paths
+
+    ap = argparse.ArgumentParser(prog="run.plan main")
+    ap.add_argument("--models", nargs="+", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--plan-check", default="results/run_plan.json", help="kế hoạch đã đăng ký phải khớp (\"\" = bỏ)")
+    ap.add_argument("--no-signal", action="store_true", help="không sinh 5 mẫu A2 (nhánh API)")
+    ap.add_argument("--stage", default="main")
+    a = ap.parse_args(argv)
+    P = _paths()
+    fz = P.root / "data" / "frozen"
+    atoms = {x["atom_id"]: x for x in _jsonl(fz / "atoms_v1.jsonl")}
+    qs = _jsonl(fz / "questions_v1.jsonl")
+    passages = {x["passage_id"]: x["text"] for x in _jsonl(P.root / "data" / "interim" / "passages.jsonl")}
+    rag = P.root / "data" / "processed" / "rag"
+    chunks = {c["chunk_id"]: c for c in _jsonl(rag / "chunks.jsonl")}
+    retrieved = load_retrieved(rag / "retrieved_v1.jsonl")
+    gv = set()
+    for f in sorted((P.root / "data" / "interim").glob("grader_validation_atoms*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        d = d.get("strata", d)
+        gv |= {i for v in (d.values() if isinstance(d, dict) else [d]) for i in v}
+    reqs, index, plan, prompts = build_main(qs, atoms, passages, retrieved, chunks, a.models,
+                                            signal_models=() if a.no_signal else None, last_atoms=frozenset(gv),
+                                            stage=a.stage)
+    if a.plan_check:
+        reg = json.loads((P.root / a.plan_check).read_text(encoding="utf-8"))
+        reg = {k: v for k, v in reg.items() if k.split("|")[0] in a.models}
+        if reg != plan:
+            diff = sorted(set(reg.items()) ^ set(plan.items()))[:10]
+            raise SystemExit(f"kế hoạch dựng KHÔNG khớp {a.plan_check}: {diff}")
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "prompts.jsonl").write_text("".join(json.dumps({"prompt_hash": h, "messages": m}, ensure_ascii=False) + "\n"
+                                               for h, m in sorted(prompts.items())), encoding="utf-8")
+    for name, rows in (("requests.jsonl", reqs), ("index.jsonl", index)):
+        (out / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    (out / "plan.json").write_text(json.dumps(plan, indent=1), encoding="utf-8")
+    print(f"{len(reqs)} yêu cầu, {len(prompts)} prompt, {len(plan)} ô → {out} (grader-validation cuối hàng: {len(gv)} mẩu)")
+    return 0
+
+
 def main(argv=None) -> int:
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "main":
+        return main_cli(argv[1:])
     ap = argparse.ArgumentParser(prog="run.plan")
     ap.add_argument("--questions", required=True)
     ap.add_argument("--atoms", required=True)

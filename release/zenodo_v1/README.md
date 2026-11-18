@@ -9,9 +9,9 @@ This record contains structured guideline values, not guideline text. It lists r
 
 It also gives superseded MoH values and the decoy values used in the study.
 
-It belongs to the study preregistered on OSF: https://osf.io/jcwkd (DOI 10.17605/OSF.IO/JCWKD), with Addenda 1–3. The study measures how locally run open-weight language models answer these questions, and whether their non-MoH answers can be attributed to a named foreign guideline or to a superseded MoH version.
+It belongs to the study preregistered on OSF: https://osf.io/jcwkd (DOI 10.17605/OSF.IO/JCWKD), with Addenda 1–4. The study measures how three small open-weight language models (4-bit, run with Ollama on a laptop GPU and, for some runs, on a cloud GPU with the same engine and weights) answer these questions, and whether their non-MoH answers can be attributed to a named foreign guideline or to a superseded MoH version; two commercial models are evaluated in an exploratory arm (Addendum 4).
 
-**What this record is not.** It does not contain the text of any MoH document or foreign guideline. Read the cited official sources for the text. The values were extracted and checked by AI agents: two independent passes and an AI referee, under the protocol of Section 3.1 of the registration. **No clinician reviewed them.** Do not use the record as clinical guidance.
+**What this record is not.** It does not contain the text of any MoH document or foreign guideline. Read the cited official sources for the text. The values were extracted and checked by AI agents under the protocol of Section 3.1 of the registration: two AI passes (the second reads the official page before the recorded values) and an AI referee. All passes are Claude agents, so they are separate but not independent checks. Two student co-authors check a sample by hand (Addendum 4). **No clinician reviewed the values.** Errata found after the freeze are listed separately and never edited into this file. Do not use the record as clinical guidance.
 
 ## Files
 
@@ -34,7 +34,7 @@ It belongs to the study preregistered on OSF: https://osf.io/jcwkd (DOI 10.17605
 | `population` | Population and setting attributes, as JSON. |
 | `moh_values` | The current MoH value set, as JSON. Its items are `{lo, hi, unit, cmp}` for numbers, `{sys, dia}` for blood pressure, `{key_drugs}` for regimens, `{label}` for categories and `{seq, unit}` for schedules. |
 | `superseded_values` | Values of the superseded MoH document, as JSON: `[{moh_document, values}]`. |
-| `decoy` | The decoy value: a value of the same kind that belongs to no recorded source, built by the registered rule. `decoy_plausible` is the AI-audit rating. |
+| `decoy`, `decoy_rule` | The decoy value: a value of the same kind that belongs to no recorded source. `decoy_rule` gives its origin: built by a registered rule (`mirror_arith`, `mirror_geom`, `mirror_far`), proposed by an AI agent (`agent_proposed`) or borrowed from another record (`borrowed`). `decoy_plausible` is the AI-audit rating. |
 | `tolerance` | Matching tolerance computed by code, in the atom's unit. |
 | `conflict_family`, `k_foreign` | Mechanical conflict family (the cluster unit of the analyses) and the number of distinct conflicting foreign values. |
 | `confirmatory_eligible` | False when the atom restates another atom or the MoH document is internally inconsistent. |

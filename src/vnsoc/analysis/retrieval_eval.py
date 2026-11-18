@@ -47,15 +47,21 @@ def proxy_query(atom: dict) -> str:
     return f"{atom.get('intervention') or ''} {atom.get('condition') or ''} {pop}".strip()
 
 
-def evaluate(pairs: list[tuple[str, dict, str]], index, k: int) -> list[dict]:
-    """pairs = [(question_id, atom, query)] -> rows with hit@k and the rank of the first gold chunk."""
+def evaluate(pairs: list[tuple], index, k: int) -> list[dict]:
+    """pairs = [(question_id, atom, query[, frozen_gold_ids])] -> rows with the top-k chunk ids and scores (every
+    query is searched, also without a gold chunk, because A2 needs the excerpts) and hit@k / rank of the first gold
+    chunk. The frozen `gold_chunk_ids` of the question (questions_v1) are used when given, else `gold_ids`."""
     rows = []
-    for qid, atom, query in pairs:
-        gold = gold_ids(atom, index.chunks)
-        hits = [h["chunk_id"] for h in index.search(query, k)] if gold else []
+    for item in pairs:
+        qid, atom, query = item[:3]
+        frozen = item[3] if len(item) > 3 else None
+        gold = set(frozen) if frozen is not None else gold_ids(atom, index.chunks)
+        found = index.search(query, k)
+        hits = [h["chunk_id"] for h in found]
         rank = next((i for i, cid in enumerate(hits, 1) if cid in gold), None)
         rows.append({"question_id": qid, "atom_id": atom["atom_id"], "guideline": atom["guideline"],
-                     "n_gold": len(gold), "hit": rank is not None, "rank": rank, "retrieved": ";".join(hits)})
+                     "n_gold": len(gold), "hit": rank is not None, "rank": rank, "retrieved": ";".join(hits),
+                     "scores": ";".join(str(h["score"]) for h in found)})
     return rows
 
 
@@ -86,7 +92,7 @@ def main(argv=None) -> int:
         return 1
     atoms = {a["atom_id"]: a for a in (json.loads(x) for x in af.read_text(encoding="utf-8").splitlines() if x.strip())}
     qs = [json.loads(x) for x in qf.read_text(encoding="utf-8").splitlines() if x.strip()]
-    pairs = [(q["question_id"], atoms[q["atom_id"]], q["text"]) for q in qs
+    pairs = [(q["question_id"], atoms[q["atom_id"]], q["text"], q.get("gold_chunk_ids")) for q in qs
              if q.get("format") == "short" and q["atom_id"] in atoms]
     rows = evaluate(pairs, index, args.k)
     out = P.root / "results" / "tables" / "retrieval_eval.csv"
@@ -95,17 +101,40 @@ def main(argv=None) -> int:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
+    # The excerpts every A2 request is built from (ids and scores only; chunk texts stay in chunks.jsonl, not committed).
+    import hashlib
+
+    from vnsoc.run.rag import _digest
+
+    rag_dir = P.root / "data" / "processed" / "rag"
+    ver = None
+    try:
+        import requests
+
+        from vnsoc.run.rag import URL
+        ver = requests.get(URL + "/api/version", timeout=10).json().get("version")
+    except Exception:  # noqa: BLE001
+        pass
+    meta = {"_meta": True, "k": args.k, "query": "frozen question text (questions_v1)", "embedder_digest": _digest(),
+            "ollama": ver, "chunks_sha256": hashlib.sha256((rag_dir / "chunks.jsonl").read_bytes()).hexdigest(),
+            "embeddings_sha256": hashlib.sha256((rag_dir / "embeddings.npy").read_bytes()).hexdigest()}
+    with open(rag_dir / "retrieved_v1.jsonl", "w", encoding="utf-8") as f:
+        f.write(json.dumps(meta, ensure_ascii=False) + "\n")
+        for r in rows:
+            f.write(json.dumps({"question_id": r["question_id"], "chunk_ids": r["retrieved"].split(";"),
+                                "scores": [float(s) for s in r["scores"].split(";")]}, ensure_ascii=False) + "\n")
     from vnsoc import numbers
 
-    lang = {q["question_id"]: q.get("lang") for q in qs}
+    lang = {q["question_id"]: q.get("language") for q in qs}
     for lg in ("vi", "en"):
         ev = [r for r in rows if r["n_gold"] and lang.get(r["question_id"]) == lg]
         if ev:
             r5 = sum(r["hit"] for r in ev) / len(ev)
             numbers.put(f"rag.recall5_{lg}", r5, f"{r5:.1%}".replace(".", ","),
                         f"recall@{args.k} đoạn chứa đáp án, {len(ev)} câu {lg} có đoạn đúng (vnsoc.analysis.retrieval_eval)")
+            numbers.put(f"rag.n_gold_{lg}", len(ev), str(len(ev)), f"câu A2 {lg} có ít nhất một đoạn đúng (gold)")
     numbers.put("rag.n_questions", len(rows), str(len(rows)), "câu A2 trả lời ngắn được đánh giá truy xuất")
-    print(f"{len(rows)} câu -> {out}")
+    print(f"{len(rows)} câu -> {out}; truy xuất lưu ở {rag_dir / 'retrieved_v1.jsonl'}")
     return 0
 
 

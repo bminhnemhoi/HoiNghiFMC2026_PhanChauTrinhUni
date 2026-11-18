@@ -1,0 +1,39 @@
+{
+ "parts": [
+  {
+   "part": "A",
+   "seed": 20261118,
+   "pool": 242,
+   "pool_families": 191,
+   "pool_guidelines": 23,
+   "n": 100,
+   "both": 20
+  },
+  {
+   "part": "B",
+   "seed": 20261119,
+   "pool": 466,
+   "pool_certainty": 41,
+   "certainty": 41,
+   "n": 200,
+   "both": 40
+  },
+  {
+   "part": "C",
+   "seed": 20261120,
+   "pool_plausible": 242,
+   "pool_implausible": 223,
+   "n": 50
+  }
+ ],
+ "inputs": {
+  "data/frozen/atoms_v1.jsonl": "1d9fff27d8eaf236590c157bb4f901ab44e7b14d8c4f88088d8ddf1f6fd34a97",
+  "data/frozen/questions_v1.jsonl": "75c06bdf3df8b3b962f0d571383e17ff07b82715395f74ad6c5b1b89ef1617c2",
+  "review/grader_validation/final.jsonl": "b6e851a95071d4fe7e1693aaf7b464c2b75adf38c107c455ba991703d0a87ae3",
+  "review/grader_validation/graded.jsonl": "ba1dcfccf3ad6a31276319d67fed632d0200d854f1f0b38fab4aa89c1b3c2b68",
+  "review/grader_validation_2/final.jsonl": "7e8912002ecf7c4f337041772b11368149794ee9b12d235da344ad1808d5dac1",
+  "review/grader_validation_2/graded.jsonl": "8de7397d3de28701bbe2427d39226ecc05212d9ee45345726de3f8d65a1d0f46",
+  "review/adjudication/context_pass.jsonl": "179b2a0e44a978fe6b7843ca6a43c711a6406ce0047f5b8c66f044e1d77f2641",
+  "review/adjudication/decoy_ratings.jsonl": "a3e9c212b8dddc0a89fd344c75c85b321468eb0d0be66d91154811c3c61478fe"
+ }
+}

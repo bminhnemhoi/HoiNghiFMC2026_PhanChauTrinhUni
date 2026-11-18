@@ -486,5 +486,482 @@ def main(argv=None) -> int:
     return 1 if probs else 0
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# T1.13 — full text (toàn văn) for the FMC 2026 proceedings, in Vietnamese, filled into the conference's Full-Text
+# Manuscript template (a_mau_hoi_nghi/, not committed; logos in the page header kept). Source:
+# manuscript/fmc/fulltext_fmc.md, structured as
+#   "## TIÊU ĐỀ" (Vietnamese title) · "## TÓM TẮT" (### Đặt vấn đề … ### Từ khóa) · "## TITLE" · "## ABSTRACT"
+#   (### Background … ### Keywords) · body sections "## I. …" to "## V. …" · "## TÀI LIỆU THAM KHẢO" (generated) ·
+#   "## GHI CHÚ CUỐI" (the closing statement on prior publication).
+# Body blocks, separated by blank lines: paragraphs ("#### 2.1. Heading" on the line before = run-in heading),
+# tables ("**Bảng n.** caption", then pipe rows, optional "*note*" line), figures ("![Hình n. caption](path)").
+# Citations: [@key] or [@key1; @key2], numbered in order of first citation (Vancouver). Build:
+#   $PY scripts/build_fmc_fulltext.py
+
+FT_TEMPLATE_DIR = Path("a_mau_hoi_nghi")
+FT_TEMPLATE_GLOB = "*Full-Text*.docx"          # "FMC2026 - Mẫu toàn văn - Full-Text Manuscript.docx" (NFD file name)
+FT_SECTIONS = ("I. ĐẶT VẤN ĐỀ", "II. ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU", "III. KẾT QUẢ", "IV. BÀN LUẬN",
+               "V. KẾT LUẬN")
+FT_ABS_VI = ("Đặt vấn đề", "Mục tiêu", "Phương pháp", "Kết quả", "Kết luận", "Từ khóa")
+FT_ABS_EN = ("Background", "Objectives", "Methods", "Results", "Conclusion", "Keywords")
+FT_PAGES_MAX, FT_WORDS_MAX, FT_REFS_MIN, FT_REFS_MAX, FT_FLOATS_MAX = 5, 250, 10, 15, 4
+FT_UNPUBLISHED = "Bài báo chưa được đăng trên tạp chí khoa học trong nước hoặc quốc tế."
+FT_AI_CHECK = "AI kiểm, chưa có bác sĩ duyệt"
+FT_FORBIDDEN = (r"độc lập", r"\bindependent", r"bác sĩ đã duyệt", r"\bA[456]\b", r"\bRQ4\b")
+CITE = re.compile(r"\[@([^\]]+)\]")
+JOURNAL_ABBREV = {"European Radiology": "Eur Radiol", "Frontiers in Oncology": "Front Oncol",
+                  "Liver International": "Liver Int", "Nature Medicine": "Nat Med", "Biometrika": "Biometrika",
+                  "JMIR Formative Research": "JMIR Form Res", "BMJ Health & Care Informatics": "BMJ Health Care Inform",
+                  "Diabetes Care": "Diabetes Care"}
+TITLE_KEEP = {"Vietnam", "Vietnamese", "Kenyan", "Chinese", "German", "Brazilian", "South", "East", "Asia", "Asian",
+              "English", "Japanese", "African", "Europe", "European", "American", "Bayesian"}
+
+
+def render_placeholders(text: str, reg: dict) -> tuple[str, set[str]]:
+    """Fill {{key}}, {{key|en}} and {{=constant}} from a registry dict exactly as vnsoc.numbers.render does, for one
+    text in memory (the full-text build must not re-render other manuscript files). Returns (text, missing keys)."""
+    from vnsoc.numbers import EN, PH, en_format
+
+    missing: set[str] = set()
+
+    def sub(m):
+        k = m.group(1)
+        if k.startswith("="):
+            return k[1:]
+        base = k.removesuffix(EN)
+        if base not in reg:
+            missing.add(k)
+            return m.group(0)
+        d = str(reg[base]["display"])
+        return en_format(d) if k.endswith(EN) else d
+
+    return PH.sub(sub, text), missing
+
+
+def _strip_comments(md: str) -> str:
+    return re.sub(r"<!--.*?-->", "", md, flags=re.S)
+
+
+def parse_fulltext(md: str) -> dict:
+    """Full-text markdown -> {"title_vi", "title_en", "vi": {label: text}, "en": {label: text},
+    "sections": [(heading, [block, ...])], "end_note"}. Blocks: ("p", text, run_in_heading | None),
+    ("table", caption, rows, note) and ("figure", caption, path). Placeholders are kept as they are."""
+    doc: dict = {"title_vi": "", "title_en": "", "vi": {}, "en": {}, "sections": [], "end_note": ""}
+    top, sub, chunk, chunks = None, None, [], []
+
+    def flush():
+        if chunk:
+            chunks.append(list(chunk))
+            chunk.clear()
+
+    def close_section():
+        flush()
+        if top and top not in ("TIÊU ĐỀ", "TÓM TẮT", "TITLE", "ABSTRACT", "TÀI LIỆU THAM KHẢO", "GHI CHÚ CUỐI"):
+            doc["sections"].append((top, _blocks(chunks)))
+        chunks.clear()
+
+    for line in _strip_comments(md).splitlines():
+        if line.startswith("## "):
+            close_section()
+            top, sub = line[3:].strip(), None
+            continue
+        if line.startswith("# ") or top is None:
+            continue
+        if top in ("TÓM TẮT", "ABSTRACT"):
+            lang = "vi" if top == "TÓM TẮT" else "en"
+            if line.startswith("### "):
+                sub = line[4:].strip()
+                doc[lang][sub] = ""
+            elif line.strip() and sub:
+                doc[lang][sub] = (doc[lang][sub] + " " + line.strip()).strip()
+            continue
+        if top in ("TIÊU ĐỀ", "TITLE", "GHI CHÚ CUỐI"):
+            key = {"TIÊU ĐỀ": "title_vi", "TITLE": "title_en", "GHI CHÚ CUỐI": "end_note"}[top]
+            if line.strip():
+                doc[key] = (doc[key] + " " + line.strip()).strip()
+            continue
+        if top == "TÀI LIỆU THAM KHẢO":              # generated from the citations
+            continue
+        if line.strip():
+            chunk.append(line.rstrip())
+        else:
+            flush()
+    close_section()
+    return doc
+
+
+def _blocks(chunks: list[list[str]]) -> list[tuple]:
+    out: list[tuple] = []
+    run_in = None
+    for ch in chunks:
+        if ch[0].startswith("#### "):
+            run_in, ch = ch[0][5:].strip(), ch[1:]
+            if not ch:
+                continue
+        first = ch[0].strip()
+        fig = re.match(r"!\[(.*)\]\((.+)\)\s*$", first)
+        if fig:
+            out.append(("figure", fig.group(1).strip(), fig.group(2).strip()))
+        elif first.startswith("**Bảng"):
+            rows, note = [], ""
+            for ln in ch[1:]:
+                s = ln.strip()
+                if s.startswith("|"):
+                    cells = [c.strip() for c in s.strip("|").split("|")]
+                    if not all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
+                        rows.append(cells)
+                else:
+                    note = (note + " " + s).strip()
+            out.append(("table", first, rows, note))
+        else:
+            out.append(("p", " ".join(x.strip() for x in ch), run_in))
+            run_in = None
+    return out
+
+
+def _compress(nums: list[int]) -> str:
+    """[1, 2, 3, 5] -> '1–3, 5'; two consecutive numbers stay separate ('1, 2')."""
+    out, i = [], 0
+    while i < len(nums):
+        j = i
+        while j + 1 < len(nums) and nums[j + 1] == nums[j] + 1:
+            j += 1
+        out.append(f"{nums[i]}–{nums[j]}" if j - i >= 2 else ", ".join(str(n) for n in nums[i:j + 1]))
+        i = j + 1
+    return ", ".join(out)
+
+
+def number_citations(doc: dict) -> list[str]:
+    """Replace [@key; …] by [n, …] in every body block, numbering keys in order of first citation; returns the keys."""
+    order: list[str] = []
+
+    def repl(m):
+        nums = []
+        for k in (x.strip().lstrip("@") for x in m.group(1).split(";")):
+            if k not in order:
+                order.append(k)
+            nums.append(order.index(k) + 1)
+        return "[" + _compress(sorted(set(nums))) + "]"
+
+    for i, (head, blocks) in enumerate(doc["sections"]):
+        new = []
+        for b in blocks:
+            if b[0] == "p":
+                new.append(("p", CITE.sub(repl, b[1]), b[2]))
+            elif b[0] == "table":
+                new.append(("table", CITE.sub(repl, b[1]), [[CITE.sub(repl, c) for c in r] for r in b[2]],
+                            CITE.sub(repl, b[3])))
+            else:
+                new.append(("figure", CITE.sub(repl, b[1]), b[2]))
+        doc["sections"][i] = (head, new)
+    return order
+
+
+def sentence_case(title: str) -> str:
+    """Vancouver (NLM) article titles: capital only for the first word, the word after '?'/'!', proper nouns
+    (TITLE_KEEP) and abbreviations; other plain capitalised words are lower-cased, also after ':'."""
+    out, start = [], True
+    for tok in title.split(" "):
+        parts = re.split(r"([-‐–])", tok)
+        new = []
+        for p in parts:
+            core = p.strip("'’\",.;:?!()")
+            if not start and (core == "A" or (re.fullmatch(r"[A-Z][a-z]+", core) and core not in TITLE_KEEP)):
+                p = p.replace(core, core.lower(), 1)
+            new.append(p)
+            if core:
+                start = False
+        out.append("".join(new))
+        if tok.endswith(("?", "!")):
+            start = True
+    return " ".join(out)
+
+
+def _pages(p: str) -> str:
+    """'7444-7453' -> '7444-53'; 'e95867-e95867' -> 'e95867' (NLM page ranges)."""
+    m = re.fullmatch(r"([A-Za-z]*)(\d+)[-–]([A-Za-z]*)(\d+)", p)
+    if not m:
+        return p
+    pre, a, _, b = m.groups()
+    if a == b:
+        return pre + a
+    if len(a) == len(b):
+        k = 0
+        while k < len(a) - 1 and a[k] == b[k]:
+            k += 1
+        b = b[k:]
+    return f"{pre}{a}-{b}"
+
+
+def vancouver(r: dict) -> str:
+    """One references.yaml entry -> a Vancouver (NLM) reference string."""
+    import html
+
+    authors = html.unescape(r.get("authors") or "").strip().rstrip(".")
+    title = sentence_case(" ".join(html.unescape(r.get("title") or "").split()))
+    title += "" if title.endswith(("?", "!", ".")) else "."
+    venue, year = html.unescape(r.get("venue") or "").strip(), r.get("year")
+    if venue.lower().startswith("arxiv"):
+        s = f"{authors}. {title[:-1] if title.endswith('.') else title} [Preprint]. arXiv; {year}."
+    elif venue.startswith(("Findings of", "Proceedings of")):
+        m = re.match(r"^(.*):(\d+[-–]\d+)$", venue)
+        name, pages = (m.group(1), _pages(m.group(2))) if m else (venue, "")
+        s = f"{authors}. {title} In: {name}; {year}." + (f" p. {pages}." if pages else "")
+    else:
+        m = re.match(r"^(.*?)\s+(\d+)(?:\(([^)]+)\))?(?::(\S+))?$", venue)
+        if m:
+            name, vol, iss, pages = m.groups()
+            s = (f"{authors}. {title} {JOURNAL_ABBREV.get(name, name)}. {year};{vol}" + (f"({iss})" if iss else "")
+                 + (f":{_pages(pages)}" if pages else "") + ".")
+        else:
+            s = f"{authors}. {title} {venue}. {year}."
+    if r.get("doi"):
+        s += f" doi:{r['doi']}"
+    return s
+
+
+def ft_words(doc: dict, lang: str) -> int:
+    """Words of the five abstract sections with their labels (keywords excluded), counted like MS Word."""
+    secs = list(doc[lang].items())[:5]
+    return sum(words(t) + words(n + ":") for n, t in secs)
+
+
+def fulltext_checks(doc: dict, cited: list[str], refs_ok: set[str]) -> list[str]:
+    """Hard rules of the full-text template (and of the task) that can be checked on the text."""
+    probs = []
+    for lang, names in (("vi", FT_ABS_VI), ("en", FT_ABS_EN)):
+        if tuple(doc[lang]) != names:
+            probs.append(f"{lang}: tóm tắt cần đúng các mục {names}, có {tuple(doc[lang])}")
+            continue
+        if ft_words(doc, lang) > FT_WORDS_MAX:
+            probs.append(f"{lang}: tóm tắt {ft_words(doc, lang)} từ > {FT_WORDS_MAX}")
+        kws = [k.strip() for k in doc[lang][names[-1]].split(";") if k.strip()]
+        if not 3 <= len(kws) <= 5 or any(k != k.lower() for k in kws):
+            probs.append(f"{lang}: từ khóa phải 3–5, viết thường, cách nhau ';' (có {kws})")
+    heads = tuple(h for h, _ in doc["sections"])
+    if heads[:len(FT_SECTIONS)] != FT_SECTIONS:
+        probs.append(f"các phần phải là {FT_SECTIONS}, có {heads}")
+    disc = dict(doc["sections"]).get("IV. BÀN LUẬN", [])
+    if any(b[0] != "p" or b[2] for b in disc):
+        probs.append("Bàn luận phải viết liền: không mục con, bảng hay hình")
+    floats = [b for _, bl in doc["sections"] for b in bl if b[0] in ("table", "figure")]
+    if len(floats) > FT_FLOATS_MAX:
+        probs.append(f"{len(floats)} bảng/hình > {FT_FLOATS_MAX}")
+    if not FT_REFS_MIN <= len(cited) <= FT_REFS_MAX:
+        probs.append(f"{len(cited)} tài liệu tham khảo (cần {FT_REFS_MIN}–{FT_REFS_MAX})")
+    bad = [k for k in cited if k not in refs_ok]
+    if bad:
+        probs.append(f"tài liệu chưa kiểm (không 'ok' trong citations_verified.json): {bad}")
+    body = " ".join(b[1] if b[0] != "table" else b[1] + " " + " ".join(" ".join(r) for r in b[2]) + " " + b[3]
+                    for _, bl in doc["sections"] for b in bl)
+    allt = " ".join([doc["title_vi"], doc["title_en"], *doc["vi"].values(), *doc["en"].values(), body])
+    if "{{" in allt:
+        probs.append("còn placeholder chưa điền")
+    if FT_AI_CHECK not in body:
+        probs.append(f"thiếu câu '{FT_AI_CHECK}'")
+    if doc["end_note"] != FT_UNPUBLISHED:
+        probs.append(f"ghi chú cuối phải là '{FT_UNPUBLISHED}'")
+    for pat in FT_FORBIDDEN:
+        if re.search(pat, allt, flags=re.I):
+            probs.append(f"có cụm bị cấm: {pat}")
+    return probs
+
+
+def ft_template(root: Path) -> Path:
+    found = sorted((root / FT_TEMPLATE_DIR).glob(FT_TEMPLATE_GLOB))
+    if not found:
+        raise FileNotFoundError(f"không có mẫu toàn văn {FT_TEMPLATE_DIR / FT_TEMPLATE_GLOB}")
+    return found[0]
+
+
+def _md_runs(text: str) -> list[tuple[str, dict]]:
+    """'a **b** *c*' -> [(a, {}), (b, bold), (c, italic)] (only ** and * marks)."""
+    out = []
+    for part in re.split(r"(\*\*.+?\*\*|\*[^*]+?\*)", text):
+        if not part:
+            continue
+        if part.startswith("**") and part.endswith("**"):
+            out.append((part[2:-2], {"bold": True}))
+        elif part.startswith("*") and part.endswith("*") and len(part) > 2:
+            out.append((part[1:-1], {"italic": True}))
+        else:
+            out.append((part, {}))
+    return out
+
+
+def build_docx_fulltext(doc: dict, refs: list[str], out: Path, authors: list[dict], template: Path,
+                        root: Path, fig_width_cm: float = 16.0) -> None:
+    """Fill the Full-Text Manuscript template: the template body (English and Vietnamese skeletons, guidance lines) is
+    replaced by the paper; the page header with the conference logos is kept. Page A4, margins 2/2/2.5/2 cm, Times
+    New Roman, title 13 pt, body 12 pt, line spacing 1.15, justified; tables and references 11 pt; table titles
+    above, figure titles below."""
+    from docx import Document
+    from docx.enum.table import WD_TABLE_ALIGNMENT
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    from docx.shared import Cm, Pt
+
+    d = Document(str(template))
+    body = d.element.body
+    for el in list(body):
+        if not el.tag.endswith("}sectPr"):
+            body.remove(el)
+    s = d.sections[0]
+    for hp in list(s.header.paragraphs)[1:]:        # the logo row is kept as it is; the two empty lines under it
+        if not hp.text.strip() and not hp._element.xpath(".//w:drawing"):   # only push the text down on every page
+            hp._element.getparent().remove(hp._element)
+    s.header_distance = Cm(0.9)                     # logos 0.37 cm higher, 8 pt gap below them: body starts where
+    s.header.paragraphs[0].paragraph_format.space_after = Pt(8)    # it did with the template header
+    s.page_width, s.page_height = Cm(21.0), Cm(29.7)
+    s.top_margin = s.bottom_margin = Cm(2)
+    s.left_margin, s.right_margin = Cm(2.5), Cm(2)
+    st = d.styles["Normal"]
+    st.font.name, st.font.size = "Times New Roman", Pt(12)
+    for att in ("w:eastAsia", "w:cs"):
+        st.element.rPr.rFonts.set(qn(att), "Times New Roman")
+    st.paragraph_format.line_spacing = 1.15
+    st.paragraph_format.space_before = st.paragraph_format.space_after = Pt(0)
+    J, C, L = WD_ALIGN_PARAGRAPH.JUSTIFY, WD_ALIGN_PARAGRAPH.CENTER, WD_ALIGN_PARAGRAPH.LEFT
+
+    def par(parts, align=J, size=12, before=0, after=2, keep=False, line=1.15, hanging=None, container=None):
+        p = (container or d).add_paragraph()
+        pf = p.paragraph_format
+        pf.alignment, pf.space_before, pf.space_after, pf.line_spacing = align, Pt(before), Pt(after), line
+        if keep:
+            pf.keep_with_next = True
+        if hanging:
+            pf.left_indent, pf.first_line_indent = Cm(hanging), Cm(-hanging)
+        for text, fmt in parts:
+            r = p.add_run(nbsp(text))
+            r.font.size = Pt(fmt.get("size", size))
+            r.bold, r.italic = fmt.get("bold"), fmt.get("italic")
+            if fmt.get("sup"):
+                r.font.superscript = True
+        return p
+
+    def heading(text, before=4):
+        return par([(text, {"bold": True})], align=L, before=before, after=2, keep=True)
+
+    # front matter: title, authors with superscript affiliation numbers, one affiliation per line, contact
+    par([(doc["title_vi"].upper(), {"bold": True, "size": 13})], align=C, after=6)
+    aff: list[str] = []
+    for a in authors:
+        if a["affiliation"] not in aff:
+            aff.append(a["affiliation"])
+    parts = []
+    for k, a in enumerate(authors):
+        parts += [((", " if k else "") + (a.get("name_vi") or a["name"]), {}),
+                  (str(aff.index(a["affiliation"]) + 1), {"sup": True})]
+    par(parts, align=C, after=0)
+    for k, x in enumerate(aff):
+        par([(str(k + 1), {"sup": True}), (x, {})], align=C, after=0)
+    corr = [a for a in authors if a.get("corresponding") and a.get("email")]
+    if corr:
+        par([(f"Tác giả liên hệ: {corr[0].get('name_vi') or corr[0]['name']}, {corr[0]['email']}", {"italic": True})],
+            align=C, size=11, after=6)
+
+    def abstract(lang, head):
+        """The five sections in one paragraph with run-in bold labels (Vietnamese journal style), keywords below."""
+        heading(head, before=3)
+        names = list(doc[lang])
+        parts = []
+        for n in names[:-1]:
+            parts += [(f"{n}: ", {"bold": True}), (doc[lang][n] + " ", {})]
+        par(parts, after=2)
+        par([(f"{names[-1]}: ", {"bold": True}), (doc[lang][names[-1]], {})], after=2)
+
+    abstract("vi", "TÓM TẮT")
+    par([(doc["title_en"].upper(), {"bold": True})], align=C, before=6, after=3, keep=True)
+    abstract("en", "ABSTRACT")
+
+    def shade(cell, fill="E7E6E6"):
+        tcpr = cell._element.get_or_add_tcPr()
+        sh = OxmlElement("w:shd")
+        sh.set(qn("w:val"), "clear"), sh.set(qn("w:color"), "auto"), sh.set(qn("w:fill"), fill)
+        tcpr.append(sh)
+
+    def widths(rows, total=16.5):
+        """Two columns: a label column and a text column; more columns: a row-label column and equal number columns."""
+        ncol = len(rows[0])
+        if ncol == 2:
+            return [3.4, total - 3.4]
+        first = 2.1
+        return [first] + [(total - first) / (ncol - 1)] * (ncol - 1)
+
+    for head, blocks in doc["sections"]:
+        heading(head)
+        for b in blocks:
+            if b[0] == "p":
+                runs = ([(b[2] + " ", {"bold": True})] if b[2] else []) + _md_runs(b[1])
+                par(runs)
+            elif b[0] == "table":
+                _, cap, rows, note = b
+                par(_md_runs(cap), align=C, before=4, after=3, keep=True)
+                t = d.add_table(rows=len(rows), cols=len(rows[0]))
+                t.style = d.styles["Table Grid"]
+                t.alignment = WD_TABLE_ALIGNMENT.CENTER
+                ws = widths(rows)
+                numeric = len(rows[0]) > 2
+                for i, r in enumerate(rows):
+                    for j, txt in enumerate(r):
+                        cell = t.cell(i, j)
+                        cell.width = Cm(ws[j])
+                        p = cell.paragraphs[0]
+                        pf = p.paragraph_format
+                        pf.space_before = pf.space_after = Pt(1)
+                        pf.line_spacing = 1.0
+                        pf.alignment = C if (numeric and (i == 0 or j > 0)) else L
+                        if i == 0:
+                            pf.keep_with_next = True
+                        for text, fmt in _md_runs(txt):
+                            run = p.add_run(nbsp(text))
+                            run.font.size = Pt(11)
+                            run.bold = True if i == 0 else fmt.get("bold")
+                            run.italic = fmt.get("italic")
+                        if i == 0:
+                            shade(cell)
+                tr = t.rows[0]._tr.get_or_add_trPr()
+                h = OxmlElement("w:tblHeader")
+                h.set(qn("w:val"), "true")
+                tr.append(h)
+                if note:
+                    par(_md_runs(note), size=11, before=2, after=6)
+                else:
+                    par([("", {})], size=4, after=0)
+            else:
+                _, cap, rel = b
+                p = par([], align=C, before=4, after=0, keep=True)
+                p.add_run().add_picture(str(root / rel), width=Cm(fig_width_cm))
+                par(_md_runs(cap), align=C, before=2, after=6)
+    heading("TÀI LIỆU THAM KHẢO")
+    for k, ref in enumerate(refs, 1):
+        par([(f"{k}. ", {}), (ref, {})], align=L, size=11, after=1, hanging=0.6)    # justified would stretch
+                                                                                    # the line before a long DOI
+    par([(doc["end_note"], {"italic": True})], align=J, before=6, after=0)
+    _drop_embedded_fonts(d)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    d.save(str(out))
+
+
+def _drop_embedded_fonts(d) -> None:
+    """The template embeds standard Microsoft fonts (Times New Roman, Calibri, Aptos…: ~4.5 MB). Embedding is switched
+    off and the font parts are dropped: the file shrinks to a few hundred KB, the look is unchanged on any computer
+    with these standard fonts, and Word's PDF export no longer has to process them."""
+    from docx.oxml.ns import qn
+
+    for el in d.settings.element.findall(qn("w:embedTrueTypeFonts")) + d.settings.element.findall(
+            qn("w:saveSubsetFonts")):
+        el.getparent().remove(el)
+    for rel in list(d.part.rels.values()):
+        if rel.reltype.endswith("/fontTable"):
+            ft = rel.target_part
+            blob = re.sub(rb"<w:embed(?:Regular|Bold|Italic|BoldItalic)\b[^>]*/>", b"", ft.blob)
+            ft._blob = blob
+            for rid, r in list(ft.rels.items()):
+                if r.reltype.endswith("/font"):
+                    del ft.rels[rid]
+
+
 if __name__ == "__main__":
     sys.exit(main())

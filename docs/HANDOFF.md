@@ -412,3 +412,38 @@ phiên đóng: phiên sau gọi lại từ đầu (resumeFromRunId chỉ dùng t
 - **Gói Zenodo (T4.4):** `release/zenodo_v1/` + `release/zenodo_v1.zip`; dựng lại bằng `$PY scripts/build_release.py`. Người dùng công bố ở HG4.5 (hướng dẫn `state/gates/HG4.5_zenodo.md`, hạn 13/11). Addendum 2–3 phải lên OSF trước khi chạy chính.
 - **T4.6:** 5 báo cáo ở `review/M2/` → `$PY -m vnsoc.review M2` → task R2.* (`--blocks T4.7`). Sau đó làm T4.7, T4.8.
 - **Trước P5 (người dùng):** tắt tự cập nhật Ollama (giữ 0.40.8); HG4.5.
+
+## 17. Phiên 18/11/2026 — chuẩn bị chạy chính sau hội đồng M2 (ĐỌC MỤC NÀY TRƯỚC)
+
+**Quyết định của tác giả (D61):** nhánh KHÁM PHÁ Claude Sonnet 5.5 + Haiku 5.5 qua Message Batches (không gộp vào
+H1–H4/RQ3); hai đồng tác giả kiểm mẫu bằng người; dùng thêm Modal (chờ duyệt trần — workspace thong2206hiuu đã dùng
+28,59 USD credit tháng 11 cho app khác); làm bản toàn văn FMC (hạn 10/11 đã qua, gửi muộn kèm thư).
+
+**Đã xong (có test):** R2.1 runner (`src/vnsoc/run/engine.py`, `ollama_local.py`, `scripts/modal_ollama.py`,
+`tests/test_runners.py`) — ghim Ollama **0.40.16** + SHA-256 manifest/trọng số (`configs/models.yaml local_engine`), seed
+mẫu A2 theo yêu cầu, resume an toàn, chặn `stage: main` tới khi cổng addendum xong, Modal chia khúc + sổ chi
+`state/modal_ledger.csv`; bộ dựng chính `$PY -m vnsoc.run.plan main --models qwen3_8b sailor2_8b vistral_7b --out
+data/runs/main/requests` (78.360 = run_plan.json; trắc nghiệm 384 token; num_ctx 4.096, A2 8.192 — D63); T5.1
+(`data/processed/rag/retrieved_v1.jsonl`; recall@5 VI 82,8%, EN 41,9%); nhánh Claude (`vnsoc.run.api_batch
+build|submit|poll|fetch|ping`; batch đủ `data/runs/claude/batches/`, chạy thử `data/runs/claude/smoke/batches/`; cận trên
+21,15 + 1,06 USD); R2.4 gói đồng tác giả (`review/coauthor_check/`); R2.9 tài liệu (13 mục mới); quét MCQ (30 mục bị cờ,
+`review/qc/mcq_errata/`); cờ nguồn nước ngoài (`data/interim/foreign_record_flags_v1.csv`,
+`results/tables/conflict_by_foreign_currency.csv`) + gói cặp partial (`review/qc/partial_pairs/`, 62 mục).
+
+**Đang chạy lúc viết (agent nền):** T1.13 toàn văn FMC, T7.2P poster, mã phân tích M2 (`src/vnsoc/analysis/` các tệp
+mới + `scripts/analysis/addendum4_numbers.py`), R2.5 errata mẩu (`scripts/workflows/errata_atoms.py`), kiểm A/B MCQ,
+T4.8/R2.8 bản thảo (`manuscript/main.md`, `manuscript/tripod_llm_checklist.md`). Phiên bị ngắt: xem tệp đầu ra nào đã có,
+agent dở thì giao lại với cùng phạm vi.
+
+**Việc tiếp theo:** (1) kiểm A/B/trọng tài cho `review/qc/{mcq_errata,errata_atoms,partial_pairs}/` (prompt
+`scripts/workflows/prompts/*_audit.md`; A và B là hai agent riêng, B đọc trang trước; `agreement` → trọng tài → `final`)
+→ `data/interim/errata_*_v1.csv` → đóng R2.5, R2.6; (2) điền các mục [PENDING] của
+`prereg/addenda/2026-11-18_addendum_4_pre_run.md`; (3) khi máy rảnh (sau HG4.12 + khởi động lại): `scripts/bench_r22.py
+--n 30` → `$PY -m vnsoc.run.forecast v2 --throughput review/runs/throughput_<ngày>.json [--modal <mô hình>]` → D-entry →
+Addendum 4 §5; chạy lại 234 yêu cầu mẫu 1 (mốc lặp lại); (4) có khóa API (HG4.11): `api_batch ping` rồi batch chạy thử
+(T5.6C); (5) cập nhật `review/M2/response.md` → T4.7 hội đồng M2 vòng 2; (6) tạo cổng riêng cho việc tải Addendum 2–4 lên
+OSF (MAIN_GATE trong engine.py đang là HG4.5) + cập nhật `state/gates/HG4.5_zenodo.md`; (7) chạy chính.
+
+**Cảnh báo máy (18/11):** RAM trống có lúc 0,5/15,7 GB; pagefile C: tự phình tới 25,7 GB làm C: còn 0 GB (pytest lỗi
+ENOSPC — dùng `--basetemp=logs/pytest_tmp`); D: < 1 GB. Không chạy GPU khi nhiều agent đang chạy. Greedy qua Ollama trên
+laptop không lặp lại bit-by-bit giữa các lần nạp (26/30, D63).

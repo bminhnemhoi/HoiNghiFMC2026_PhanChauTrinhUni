@@ -79,6 +79,59 @@ local_pilot:                           # DECISIONS 2026-09-26: thí điểm cụ
     think: false                       # tương đương enable_thinking=False
     max_model_len: 8192
     backend: ollama
+local_engine:                          # R2.1 (hội đồng M2, rev-feasibility#5/#9): ghim engine cho runner laptop + Modal (vnsoc.run.engine)
+  # Ollama tự nâng 0.40.8 → 0.40.16 (phát hiện 18/11/2026, lần 3 sau D47, D56). Addendum 4 đăng ký 0.40.16 cho MỌI lượt chạy chính
+  # (laptop và Modal), trước yêu cầu chính đầu tiên; runner từ chối khi phiên bản/manifest/blob khác các giá trị dưới.
+  ollama_version: "0.40.16"
+  # Bản đăng ký §2.5 'Decoding': cửa sổ 4.096 token cho A0–A3, trắc nghiệm tối đa 384 token mới, trả lời ngắn 128.
+  # Lệch (Addendum 4, D63): A2 dùng 8.192 — prompt A2 dài nhất 9.498 ký tự ≈ 4.500 token qwen3 (2,10 ký tự/token) > 4.096 − 128,
+  # Ollama cắt đầu prompt mà không báo lỗi. Mỗi yêu cầu mang num_ctx riêng (vnsoc.run.plan.build_main).
+  num_ctx: 4096
+  num_ctx_by_condition: {A2: 8192}
+  mcq_max_tokens: 384
+  max_attempts: 3                      # số lần chạy lại một yêu cầu lỗi khi resume (rev-feasibility#10)
+  models_dir_laptop: "D:\\ollama\\models"
+  # Băm SHA-256 đầy đủ (manifest = sha256 của tệp manifest = 'digest' của /api/tags; weights = lớp application/vnd.ollama.image.model)
+  pins:
+    qwen3_8b: {tag: "qwen3:8b", manifest: "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+               weights: "a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f", think: false}
+    sailor2_8b: {tag: "sailor2:8b", manifest: "f08f378f040abfce5e8bcda0ea6913bbd13e33febd3b4403e75187568e83c6ef",
+                 weights: "617bf8228b8d512cb8b7e4aa9d683bb7907eb60fcd1a4c2fe8e32cd22b6e9b39"}
+    vistral_7b: {tag: "vistral-7b-chat-vnsoc", manifest: "5709609f289418b511d55a2d9d5920faae1b95a741f09580a9d705e96cf34e31",
+                 weights: "d7a2da04a18ef169248da63ffd4de4218338257ba6741e19dcbfaf1e42d3382a",
+                 create_from: "configs/ollama/vistral-7b-chat-vnsoc.json",
+                 base_tag: "hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0",
+                 base_manifest: "a754ec11de43592968dbb35d5034c1a8cb3bde9f6d1b8b50a5e99c05d82e2c55"}
+    bge_m3: {tag: "bge-m3:latest", manifest: "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+             weights: "daec91ffb5dd0c27411bd71f29932917c49cf529a641d0168496c3a501e3062c"}
+api_claude:                            # Nhánh KHÁM PHÁ (tác giả chọn 18/11/2026; Addendum 4, trước yêu cầu đầu tiên). Không gộp vào H1–H4/RQ3.
+  # Nguồn: https://platform.claude.com/docs/en/about-claude/models/overview (tra 18/11/2026): giá/MTok chuẩn, Batch giảm 50%;
+  # 'Reliable knowledge cutoff' và 'Training data cutoff' đều Jun 2026. Không đặt temperature/top_p (mô hình 5.5 trả 400 khi khác mặc định):
+  # giải mã mặc định của nhà cung cấp, một mẫu mỗi câu; thinking tắt; effort thấp nhất; max_tokens 128 như mô hình mở.
+  - key: claude_sonnet_5_5
+    provider: anthropic
+    model: claude-sonnet-5-5
+    price_in: 2.0
+    price_out: 10.0
+    batch_discount: 0.5
+    price_checked: 2026-11-18
+    max_tokens: 128
+    thinking: {type: between_tools}    # = thinking tắt trên Sonnet 5.5 ('disabled' trả 400)
+    effort: low
+    cutoff_used: "2026-06-01"
+    cutoff_basis: stated               # "Reliable knowledge cutoff: Jun 2026"
+  - key: claude_haiku_5_5
+    provider: anthropic
+    model: claude-haiku-5-5
+    price_in: 0.10                     # prompt <= 100K token
+    price_out: 0.50
+    batch_discount: 0.5
+    price_checked: 2026-11-18
+    max_tokens: 128
+    thinking: {type: disabled}         # nhận ở effort <= high
+    effort: low
+    cutoff_used: "2026-06-01"
+    cutoff_basis: stated
 local_main:                            # R1.4 (review/M1/response.md; review/M1/R1.4_cutoffs.md): ứng viên nghiên cứu chính, chạy cục bộ
   # Laptop RTX 4050 6 GB qua Ollama (DECISIONS 2026-09-26T20:40). Nguồn tra 27/9/2026. cutoff_used là ngày đưa vào
   # vnsoc.match.atom_flags.knowable_foreign: knowledge_cutoff khi tác giả công bố (lấy NGÀY ĐẦU của tháng), nếu không
@@ -144,7 +197,7 @@ local_main:                            # R1.4 (review/M1/response.md; review/M1/
     cutoff_source: https://huggingface.co/Viet-Mistral/Vistral-7B-Chat   # model card không nêu; báo cáo kỹ thuật chưa công bố theo model card
     cutoff_used: "2024-01-23"
     cutoff_basis: release_upper_bound    # ngày tải bản GGUF Q4_0 (commit uonlp 2024-01-23T21:14Z), muộn hơn createdAt bản gốc
-    ollama_tag: "vistral-7b-chat-vnsoc"  # D33 (2/10/2026): cùng trọng số hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0 (a754ec11de43), mẫu hội thoại Llama-2
+    ollama_tag: "vistral-7b-chat-vnsoc"  # D33 (2/10/2026): cùng trọng số hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0 (manifest a754ec11de43; blob trọng số GGUF d7a2da04a18e — R2.1), mẫu hội thoại Llama-2
     #   "[INST] {prompt} [/INST]" + dừng "</s>", "[INST]" theo README/template_chat.json của repo GGUF (tải 2/10/2026); tạo lại bằng
     #   POST /api/create với configs/ollama/vistral-7b-chat-vnsoc.json. Ollama tự áp ChatML cho bản GGUF gốc → mô hình không dừng
     #   (chạm trần 128 token ở 11/12 câu A2/A3, cả ở 256); với mẫu đúng: 0/18 bị cắt (review/runs/throughput_2026-10-02*.json).

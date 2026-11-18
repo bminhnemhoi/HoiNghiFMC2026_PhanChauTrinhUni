@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-18",
+ "n_conflict_atoms": 752,
+ "dr8_rows": 787,
+ "dr8_atoms_covered": 752,
+ "dr8_flagged_atoms": 92,
+ "dr8_flagged_pairs": 127,
+ "dr8_flagged_h1": 32,
+ "dr8_leave_conflict": 41,
+ "dr8_leave_conflict_h1": 16,
+ "dr8_status_if_corrected": {
+  "concordant": 41,
+  "conflict": 51
+ },
+ "dr8_rejected_coincidences": 3111,
+ "dr8_rejected_by_rule": {
+  "C": 2888,
+  "P": 223
+ },
+ "range_rows": 766,
+ "range_reencodable": 17,
+ "range_reencodable_atoms": 17,
+ "range_status_changes_atoms": 4,
+ "range_conflict_atoms_leaving_conflict": 3,
+ "range_leave_conflict_h1": 2,
+ "range_status_changes_by_from_to": {
+  "conflict->concordant": 3,
+  "concordant->conflict": 1
+ }
+}

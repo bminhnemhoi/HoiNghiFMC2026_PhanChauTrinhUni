@@ -18,7 +18,7 @@
    "affiliation": "Faculty of Odonto-Stomatology, Phan Chau Trinh University, Da Nang City, Vietnam"
   }
  ],
- "description": "Structured values of 752 recommendations in 25 current Vietnamese Ministry of Health diagnosis-and-treatment documents that conflict with a named foreign guideline value, with the foreign values, citations, versions, locations and page hashes, superseded MoH values and the decoy values used in the preregistered study. No guideline text is included. Extraction and checks were done by AI agents (two independent passes plus an AI referee), not by clinicians. Code: MIT; data: CC BY 4.0.",
+ "description": "Structured values of 752 recommendations in 25 current Vietnamese Ministry of Health diagnosis-and-treatment documents that conflict with a named foreign guideline value, with the foreign values, citations, versions, locations and page hashes, superseded MoH values and the decoy values used in the preregistered study. No guideline text is included. Extraction and checks were done by AI agents (two AI passes plus an AI referee, all Claude agents, so not independent checks), not by clinicians. Decoys were built by registered rules, proposed by an AI agent or borrowed from another record (column decoy_rule). Code: MIT; data: CC BY 4.0.",
  "keywords": [
   "clinical guidelines",
   "Vietnam",

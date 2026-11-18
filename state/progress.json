@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-10-31T18:45:49+07:00",
+ "updated": "2026-11-18T14:41:17+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -122,7 +122,13 @@
   "T7.2P",
   "HG7.2P",
   "T1.13",
-  "HG1.13"
+  "HG1.13",
+  "HG4.11",
+  "HG4.12",
+  "T5.6C",
+  "HG4.13",
+  "HG4.14",
+  "HG4.15"
  ],
  "tasks": {
   "T0.1": {
@@ -2113,9 +2119,30 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
-   "note": "",
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-11-18T13:49:06+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:00:55+07:00",
+     "event": "block",
+     "note": "KHÔNG cần người dùng. Đang do agent nền (manuscript-writer) cập nhật manuscript/main.md + manuscript/tripod_llm_checklist.md theo thiết kế hiện hành (R2.8 gộp). Claude chính gỡ chặn và đóng khi agent báo xong; tránh vòng lặp dừng/chạy của autopilot."
+    },
+    {
+     "t": "2026-11-18T14:31:37+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:31:37+07:00",
+     "event": "done",
+     "note": "main.md theo thiết kế Addendum 4 (Methods đủ, Results/Discussion khung {{khóa}}), tripod_llm_checklist.md, 80 khóa mới (scripts/analysis/manuscript_keys_m2.py); 209 khóa chờ kết quả chạy chính"
+    }
+   ],
+   "note": "KHÔNG cần người dùng. Đang do agent nền (manuscript-writer) cập nhật manuscript/main.md + manuscript/tripod_llm_checklist.md theo thiết kế hiện hành (R2.8 gộp). Claude chính gỡ chặn và đóng khi agent báo xong; tránh vòng lặp dừng/chạy của autopilot.",
    "source": "plan",
    "extra_depends": []
   },
@@ -2320,8 +2347,19 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-11-18T13:49:57+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T13:49:57+07:00",
+     "event": "done",
+     "note": "Giữ chỉ mục 25/10 (gold_chunk_ids đóng băng); top-5 của 2.818 câu A2 lưu data/processed/rag/retrieved_v1.jsonl; recall@5 VI 82,8%, EN 41,9% (rag.*); sửa lỗi khóa 'lang'"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -3881,12 +3919,22 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:53+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T13:44:51+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T13:44:53+07:00",
+     "event": "done",
+     "note": "engine.py + ollama_local + modal_ollama + plan main + api_batch Anthropic; tests/test_runners.py 13 qua; Modal 26/10 vào LOG (0,137 USD); kiểm Modal thật ở R2.10"
     }
    ],
    "note": "",
@@ -3916,15 +3964,20 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "blocked",
    "history": [
     {
      "t": "2026-10-26T08:53:54+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T13:51:04+07:00",
+     "event": "block",
+     "note": "Đo thông lượng cần máy rảnh: 18/11 RAM trống 0,5/15,7 GB, pagefile làm C: còn 0 GB, D: < 1 GB → số đo không đại diện, đã dừng 2 lần. Cần HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) và khởi động lại máy; Claude chạy lại scripts/bench_r22.py ngay sau đó."
     }
    ],
-   "note": "",
+   "note": "Đo thông lượng cần máy rảnh: 18/11 RAM trống 0,5/15,7 GB, pagefile làm C: còn 0 GB, D: < 1 GB → số đo không đại diện, đã dừng 2 lần. Cần HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) và khởi động lại máy; Claude chạy lại scripts/bench_r22.py ngay sau đó.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -3950,15 +4003,25 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "blocked",
    "history": [
     {
      "t": "2026-10-26T08:53:54+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T13:53:38+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:03:48+07:00",
+     "event": "block",
+     "note": "Addendum 4 đã viết §1–4, 6, 7, 9, 10, 11.2–11.5, 12, 13 (công thức), 14, 15 (prereg/addenda/2026-11-18_addendum_4_pre_run.md). Còn chờ: (a) agent nền — lực mẫu/cỡ tập (§8), giá trị §13, kết quả kiểm AI A/B/trọng tài cho errata mẩu, MCQ, cặp partial (§11) — Claude tự gỡ chặn khi có; (b) §5 dự báo GPU cần phép đo thông lượng R2.2, mà R2.2 chờ người dùng làm HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) + khởi động lại máy."
     }
    ],
-   "note": "",
+   "note": "Addendum 4 đã viết §1–4, 6, 7, 9, 10, 11.2–11.5, 12, 13 (công thức), 14, 15 (prereg/addenda/2026-11-18_addendum_4_pre_run.md). Còn chờ: (a) agent nền — lực mẫu/cỡ tập (§8), giá trị §13, kết quả kiểm AI A/B/trọng tài cho errata mẩu, MCQ, cặp partial (§11) — Claude tự gỡ chặn khi có; (b) §5 dự báo GPU cần phép đo thông lượng R2.2, mà R2.2 chờ người dùng làm HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) + khởi động lại máy.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -3984,11 +4047,21 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:55+07:00",
      "event": "add",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T13:44:24+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T13:44:25+07:00",
+     "event": "done",
      "note": ""
     }
    ],
@@ -4050,15 +4123,25 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "blocked",
    "history": [
     {
      "t": "2026-10-26T08:53:56+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:10+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:12+07:00",
+     "event": "block",
+     "note": "KHÔNG cần người dùng. Quét mã xong (96 mục); kiểm AI lượt A và B đang chạy nền (review/qc/errata_atoms/pass_A|pass_B.jsonl) — Claude chính chạy agreement → trọng tài → final rồi đóng."
     }
    ],
-   "note": "",
+   "note": "KHÔNG cần người dùng. Quét mã xong (96 mục); kiểm AI lượt A và B đang chạy nền (review/qc/errata_atoms/pass_A|pass_B.jsonl) — Claude chính chạy agreement → trọng tài → final rồi đóng.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -4084,15 +4167,35 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:57+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:11+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:12+07:00",
+     "event": "block",
+     "note": "KHÔNG cần người dùng. Quét MCQ xong (30 mục); kiểm AI A/B đang chạy nền (review/qc/mcq_errata/) — Claude chính chạy agreement → trọng tài → final rồi đóng."
+    },
+    {
+     "t": "2026-11-18T14:38:11+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:38:11+07:00",
+     "event": "done",
+     "note": "Quét 920 câu trắc nghiệm → 30 mục bị cờ; kiểm AI A/B (đồng ý 26/30, kappa 0,74) + trọng tài 4 mục → 18 mục erratum = 72 câu (data/interim/errata_questions_v1.csv); rò khuôn mẫu 392/3.738 (qerr.*); giới hạn vignette review/M2/vignette_limitation.md"
     }
    ],
-   "note": "",
+   "note": "KHÔNG cần người dùng. Quét MCQ xong (30 mục); kiểm AI A/B đang chạy nền (review/qc/mcq_errata/) — Claude chính chạy agreement → trọng tài → final rồi đóng.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -4118,15 +4221,35 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:58+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:11+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:12+07:00",
+     "event": "block",
+     "note": "KHÔNG cần người dùng. Agent thống kê đang viết build_frame + test (src/vnsoc/analysis/) — Claude chính kiểm và đóng khi agent báo xong."
+    },
+    {
+     "t": "2026-11-18T14:41:17+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:41:17+07:00",
+     "event": "done",
+     "note": "build_frame + label_audit + analysis_sets + power_addendum4 + weighted + sensitivity_m2 + atom_rules + api_explore; 42 test qua; confirmatory.py không đổi (143b8785); 166 khóa registry (h1.*, power.*, size.*, b20.*, strict4.*, lowstakes.*, runset.*)"
     }
    ],
-   "note": "",
+   "note": "KHÔNG cần người dùng. Agent thống kê đang viết build_frame + test (src/vnsoc/analysis/) — Claude chính kiểm và đóng khi agent báo xong.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -4152,15 +4275,35 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:59+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:11+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:12+07:00",
+     "event": "block",
+     "note": "KHÔNG cần người dùng. Zenodo README đã sửa; phần bản thảo do agent nền (T4.8) làm — đóng cùng T4.8."
+    },
+    {
+     "t": "2026-11-18T14:31:36+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:31:36+07:00",
+     "event": "done",
+     "note": "Bản thảo (agent T4.8) + Zenodo README/giấy phép/metadata + cột decoy_rule; HG4.15 (Addendum 2–3 ngay) và HG4.14 (Addendum 4 sau M2) liệt kê đủ addendum; tắt tự cập nhật Ollama ở HG4.12; runner chặn theo HG4.14"
     }
    ],
-   "note": "",
+   "note": "KHÔNG cần người dùng. Zenodo README đã sửa; phần bản thảo do agent nền (T4.8) làm — đóng cùng T4.8.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -4186,11 +4329,21 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:59+07:00",
      "event": "add",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T13:44:26+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T13:44:27+07:00",
+     "event": "done",
      "note": ""
     }
    ],
@@ -4220,15 +4373,20 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "blocked",
    "history": [
     {
      "t": "2026-10-26T08:54:00+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T13:51:05+07:00",
+     "event": "block",
+     "note": "Cần tác giả duyệt dùng Modal: workspace thong2206hiuu (profile vnsoc) đã dùng 28,59 USD credit tháng 11 cho app zaic-dm-* (dự án khác), còn ~1,4 USD nếu gói 30 USD/tháng; credit nạp lại 1/12. Cần: trần USD đồng ý (đề xuất 20 USD vào tháng 12) và xác nhận không dùng workspace này cho dự án khác trong thời gian chạy."
     }
    ],
-   "note": "",
+   "note": "Cần tác giả duyệt dùng Modal: workspace thong2206hiuu (profile vnsoc) đã dùng 28,59 USD credit tháng 11 cho app zaic-dm-* (dự án khác), còn ~1,4 USD nếu gói 30 USD/tháng; credit nạp lại 1/12. Cần: trần USD đồng ý (đề xuất 20 USD vào tháng 12) và xác nhận không dùng workspace này cho dự án khác trong thời gian chạy.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -4254,15 +4412,20 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "blocked",
    "history": [
     {
      "t": "2026-10-26T08:54:01+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:13+07:00",
+     "event": "block",
+     "note": "KHÔNG cần người dùng. Văn bản trả lời review/M2/response.md đã có bản nháp; chốt khi các R2.x xong."
     }
    ],
-   "note": "",
+   "note": "KHÔNG cần người dùng. Văn bản trả lời review/M2/response.md đã có bản nháp; chốt khi các R2.x xong.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -4364,12 +4527,22 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T10:48:47+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T14:02:25+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:02:26+07:00",
+     "event": "done",
+     "note": "PPTX + PDF A0 dọc từ mẫu hội nghị (scripts/build_fmc_poster.py, nguồn manuscript/fmc/poster_fmc.md); số qua registry (0 thiếu), 5 tài liệu đã kiểm; tự kiểm tràn chữ/cỡ chữ qua. Còn: logo ĐH Tôn Đức Thắng (người dùng gửi tệp hoặc bỏ khung), số điện thoại/địa chỉ footer (tùy chọn)."
     }
    ],
    "note": "",
@@ -4430,15 +4603,35 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T11:00:31+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:11+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:04:13+07:00",
+     "event": "block",
+     "note": "KHÔNG cần người dùng. Agent nền đang hoàn thiện toàn văn FMC (đã có DOCX/PDF) — Claude chính kiểm số trang/định dạng rồi đóng."
+    },
+    {
+     "t": "2026-11-18T14:11:59+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T14:12:00+07:00",
+     "event": "done",
+     "note": "5 trang A4 (Word COM); tóm tắt VI 248 / EN 246 từ, khớp T1.12; 3 bảng/hình; 11 tài liệu Vancouver đã kiểm; numbers verify 0 vấn đề; tests/test_fmc_fulltext.py; email gửi muộn manuscript/build/fmc/fulltext/email_fulltext.txt"
     }
    ],
-   "note": "",
+   "note": "KHÔNG cần người dùng. Agent nền đang hoàn thiện toàn văn FMC (đã có DOCX/PDF) — Claude chính kiểm số trang/định dạng rồi đóng.",
    "source": "dynamic",
    "extra_depends": []
   },
@@ -4466,6 +4659,196 @@
    "history": [
     {
      "t": "2026-10-26T11:00:31+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.11": {
+   "id": "HG4.11",
+   "title": "Khóa API Claude cho nhánh khám phá: thêm ANTHROPIC_API_KEY vào .env và đặt giới hạn chi tiêu trên Claude Console",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [],
+   "acceptance": "Người dùng gõ XONG HG4.11 <giới hạn chi tiêu đã đặt>; Claude kiểm bằng api_batch ping (miễn phí, không in khóa)",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "1) https://platform.claude.com → API keys → Create key (tên vnsoc-audit). 2) Mở tệp .env ở thư mục dự án bằng Notepad (tạo mới nếu chưa có), thêm MỘT dòng ANTHROPIC_API_KEY=<khóa>, lưu. KHÔNG dán khóa vào chat. 3) Console → Limits: giới hạn chi tiêu tháng tối đa 25 USD (cận trên nhánh Claude 20,97 USD). 4) Gõ: XONG HG4.11 <giới hạn đã đặt>.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T13:21:27+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.12": {
+   "id": "HG4.12",
+   "title": "Chuẩn bị máy trước chạy chính: ổ D: trống >= 15 GB, tắt tự cập nhật Ollama, hoãn Windows Update",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [],
+   "acceptance": "Người dùng gõ XONG HG4.12 <GB trống trên D:>; Claude kiểm dung lượng và phiên bản Ollama 0.40.16",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Làm theo state/gates/HG4.12_machine.md (khoảng 15 phút). Gõ: XONG HG4.12 <số GB trống trên D:>.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T13:21:28+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T5.6C": {
+   "id": "T5.6C",
+   "title": "Nhánh khám phá Claude (Sonnet 5.5 + Haiku 5.5) qua Message Batches: A0-A3 + trắc nghiệm, VI/EN, 12.030 yêu cầu mỗi mô hình; chạy thử 50 yêu cầu ngoài phân tích trước",
+   "phase": "P5",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "HG4.11",
+    "HG4.5",
+    "T4.7"
+   ],
+   "outputs": [
+    "data/runs/claude"
+   ],
+   "acceptance": "Chạy thử có sổ chi trên câu của mẩu kiểm bộ chấm; batch chính chỉ gửi sau cổng HG4.5; RunRecord đủ 2 x 12.030, lỗi/từ chối được ghi; chi phí thực dưới trần; LOG ghi giờ gửi/nhận",
+   "check": "test -d data/runs/claude/raw",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T13:21:29+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.13": {
+   "id": "HG4.13",
+   "title": "Gửi gói kiểm cho 2 đồng tác giả (thong.zip, huong.zip) và nhận lại CSV kết quả — hạn đề xuất 04/12/2026",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [
+    "R2.4"
+   ],
+   "outputs": [],
+   "acceptance": "Người dùng gõ XONG HG4.13 <đường dẫn 2 tệp ketqua_*.csv đã lưu trong review/coauthor_check/returned/>; Claude chạy scripts/coauthor_check.py import và scripts/analysis/coauthor_agreement.py",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "1) Mở review/coauthor_check/HUONG_DAN.md, ghi hạn gửi lại (đề xuất 17h00 04/12/2026) — hoặc ghi hạn trong tin nhắn. 2) Gửi review/coauthor_check/thong.zip cho Ngô Bình Thống (~4,8 giờ: 80 mẩu + 60 câu + 40 mồi) và review/coauthor_check/huong.zip cho Trần Đoàn Mai Hương (~4,9 giờ: 40 mẩu + 180 câu + 10 mồi) qua email/Zalo, kèm lời nhắn: giải nén, mở phieu.html bằng Chrome, làm theo HUONG_DAN.md, không dùng AI, không bàn nhau, gửi lại tệp ketqua_*.csv mới nhất. 3) Khi nhận được, lưu 2 tệp CSV vào review/coauthor_check/returned/ và gõ: XONG HG4.13 <tên 2 tệp>.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T13:44:24+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.14": {
+   "id": "HG4.14",
+   "title": "Tải Addendum 2, 3, 4 (kèm Phụ lục A) lên OSF TRƯỚC yêu cầu chạy chính đầu tiên — chỉ làm khi Claude báo Addendum 4 đã chốt",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [
+    "T4.7"
+   ],
+   "outputs": [],
+   "acceptance": "Người dùng gõ XONG HG4.14 <link OSF của từng tệp>; Claude ghi link + dấu thời gian OSF vào state/gates/HG4.14.txt; runner chính chỉ chạy sau cổng này",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Khi Claude báo đã chốt: mở https://osf.io/jcwkd → Files, tải lên 4 tệp: prereg/addenda/2026-10-25_addendum_2_atom_freeze.md, prereg/addenda/2026-10-26_addendum_3_question_freeze.md, prereg/addenda/2026-11-18_addendum_4_pre_run.md, review/coauthor_check/addendum4_procedure.md (Phụ lục A). Ghi lại link từng tệp (OSF lưu ngày giờ tải làm dấu thời gian). Gõ: XONG HG4.14 <4 link>.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T14:30:56+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.15": {
+   "id": "HG4.15",
+   "title": "Tải NGAY Addendum 2 và 3 (đã chốt từ 25–26/10) lên OSF — lấy dấu thời gian sớm",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [],
+   "acceptance": "Người dùng gõ XONG HG4.15 <link OSF addendum_2> <link addendum_3>",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Mở https://osf.io/jcwkd → Files → Upload: prereg/addenda/2026-10-25_addendum_2_atom_freeze.md và prereg/addenda/2026-10-26_addendum_3_question_freeze.md (đã chốt; đính chính của Addendum 3 nằm trong Addendum 4, tải sau ở HG4.14). Ghi link từng tệp. Gõ: XONG HG4.15 <link addendum_2> <link addendum_3>.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T14:31:22+07:00",
      "event": "add",
      "note": ""
     }

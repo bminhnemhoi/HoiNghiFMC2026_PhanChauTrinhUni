@@ -1,0 +1,50 @@
+{
+ "n": 60,
+ "different_concept": 8,
+ "unsure": 0,
+ "rate_different": 0.1333,
+ "rate_cp95": [
+  0.0594,
+  0.2459
+ ],
+ "rate_unsure_as_different": 0.1333,
+ "rate_unsure_as_different_cp95": [
+  0.0594,
+  0.2459
+ ],
+ "by_stratum": {
+  "classification": {
+   "n": 3,
+   "different": 0
+  },
+  "dose": {
+   "n": 9,
+   "different": 1
+  },
+  "duration": {
+   "n": 8,
+   "different": 0
+  },
+  "first_line": {
+   "n": 19,
+   "different": 4
+  },
+  "procedure": {
+   "n": 1,
+   "different": 0
+  },
+  "target": {
+   "n": 4,
+   "different": 1
+  },
+  "threshold": {
+   "n": 16,
+   "different": 2
+  }
+ },
+ "reviewer_examples": {
+  "A-1154_2024-395": "same_concept",
+  "A-5904_2019-p001-166": "different_concept"
+ },
+ "note": "AI audit (two passes + AI referee), not a person; proportional stratified sample, unweighted"
+}

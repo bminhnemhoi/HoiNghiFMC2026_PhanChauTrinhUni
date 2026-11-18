@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -29,7 +30,7 @@ def _cfg(model_key: str) -> dict:
     import yaml
 
     models = yaml.safe_load((paths().configs / "models.yaml").read_text(encoding="utf-8"))
-    for group in ("api_cheap", "api_frontier"):
+    for group in ("api_cheap", "api_frontier", "api_claude"):
         for m in models.get(group, []):
             if m["key"] == model_key:
                 if not m.get("model") or "FILL" in str(m.get("model")):
@@ -105,15 +106,140 @@ def actual_cost(tokens_in: int, tokens_out: int, price_in: float, price_out: flo
     return round((tokens_in * price_in + tokens_out * price_out) / 1e6 * 0.5, 4)
 
 
+# ------------------------------------------------------------------------------ Anthropic (Claude) — exploratory arm
+# Message Batches API (50% of standard prices). The model IDs, prices, thinking switch and effort come from
+# configs/models.yaml api_claude (checked on platform.claude.com 18/11/2026). No temperature/top_p is sent: the 5.5
+# models reject non-default sampling values, so the provider's default decoding is used, one sample per question.
+_CID_OK = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
+
+
+def anthropic_custom_id(request_id: str) -> str:
+    """Batch custom_id (^[a-zA-Z0-9_-]{1,64}$) for a project request_id (which contains '|'): 'r' + 40 hex of
+    SHA-256; the mapping is kept in state/api_jobs.jsonl so results map back."""
+    return "r" + hashlib.sha256(request_id.encode("utf-8")).hexdigest()[:40]
+
+
+def anthropic_request(custom_id: str, cfg: dict, messages: list[dict], max_tokens: int | None = None) -> dict:
+    """One batch entry {custom_id, params}: same user message as the open models, the request's max new tokens
+    (short answers 128, MCQ 384 as registered; else the model config), thinking off (Sonnet 5.5:
+    {'type': 'between_tools'}; Haiku 5.5: {'type': 'disabled'}), lowest effort."""
+    if not _CID_OK.match(custom_id):
+        raise ValueError(f"custom_id không hợp lệ: {custom_id}")
+    sys_txt = "\n".join(m["content"] for m in messages if m["role"] == "system")
+    params = {"model": cfg["model"], "max_tokens": int(max_tokens or cfg.get("max_tokens", 128)),
+              "messages": [{"role": m["role"], "content": m["content"]} for m in messages if m["role"] != "system"]}
+    if sys_txt:
+        params["system"] = sys_txt
+    if cfg.get("thinking"):
+        params["thinking"] = dict(cfg["thinking"])
+    if cfg.get("effort"):
+        params["output_config"] = {"effort": cfg["effort"]}
+    return {"custom_id": custom_id, "params": params}
+
+
+def parse_anthropic_result(item: dict) -> dict:
+    """A batch result (as a dict: custom_id + result{type, message|error}) -> fields of a raw output row. Text is
+    read from `text` blocks by type (a response may start with a thinking block); a refusal is an error."""
+    cid = item.get("custom_id")
+    res = item.get("result") or {}
+    typ = res.get("type")
+    if typ != "succeeded":
+        err = res.get("error") or {}
+        if isinstance(err, dict) and isinstance(err.get("error"), dict):
+            err = err["error"]
+        return {"custom_id": cid, "text": None, "tokens_in": None, "tokens_out": None, "stop_reason": None,
+                "model": None, "error": f"{typ}: {json.dumps(err, ensure_ascii=False)[:300]}"}
+    msg = res.get("message") or {}
+    text = "".join(b.get("text", "") for b in msg.get("content") or [] if b.get("type") == "text")
+    u = msg.get("usage") or {}
+    tin = (u.get("input_tokens") or 0) + (u.get("cache_read_input_tokens") or 0) + (u.get("cache_creation_input_tokens") or 0)
+    why = msg.get("stop_reason")
+    err = f"refusal: {json.dumps(msg.get('stop_details'), ensure_ascii=False)[:200]}" if why == "refusal" else None
+    return {"custom_id": cid, "text": None if err else text, "tokens_in": tin, "tokens_out": u.get("output_tokens"),
+            "stop_reason": why, "model": msg.get("model"), "error": err}
+
+
+def anthropic_upper_bound_usd(entries: list[dict], cfg: dict, chars_per_token: float = 2.0) -> float:
+    """Reservation for budget.reserve(): input at 2 characters per token (conservative for Vietnamese) and every
+    answer at max_tokens, at the batch price."""
+    chars = sum(len(json.dumps(e["params"]["messages"], ensure_ascii=False)) for e in entries)
+    tin = chars / chars_per_token
+    tout = sum(e["params"]["max_tokens"] for e in entries)
+    disc = float(cfg.get("batch_discount", 0.5))
+    return round((tin * cfg["price_in"] + tout * cfg["price_out"]) / 1e6 * disc, 4)
+
+
+def anthropic_cost(tokens_in: int, tokens_out: int, cfg: dict) -> float:
+    disc = float(cfg.get("batch_discount", 0.5))
+    return round((tokens_in * cfg["price_in"] + tokens_out * cfg["price_out"]) / 1e6 * disc, 4)
+
+
+def _anthropic_client():
+    """Anthropic client; the key is read by python-dotenv from the project .env (never printed, CLAUDE.md rule 9)."""
+    import anthropic
+    from dotenv import load_dotenv
+
+    load_dotenv(paths().root / ".env", override=False)
+    return anthropic.Anthropic(max_retries=4)
+
+
+def anthropic_build(requests_path: str, model_key: str, out: str, limit: int = 0) -> dict:
+    """Batch entries for one Claude model from a request file built by `vnsoc.run.plan main` (prompts resolved from
+    prompts.jsonl); writes <out> (JSONL of entries) and <out>.map.json (custom_id -> request_id)."""
+    from vnsoc.run.plan import load_requests
+
+    cfg = _cfg(model_key)
+    reqs = load_requests(requests_path, model_key)
+    reqs = reqs[:limit] if limit else reqs
+    entries, cmap = [], {}
+    for r in reqs:
+        cid = anthropic_custom_id(r["request_id"])
+        if cid in cmap:
+            raise ValueError(f"trùng custom_id {cid}")
+        cmap[cid] = r["request_id"]
+        entries.append(anthropic_request(cid, cfg, r["messages"], (r.get("sampling") or {}).get("max_tokens")))
+    Path(out).parent.mkdir(parents=True, exist_ok=True)
+    Path(out).write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries), encoding="utf-8")
+    Path(out + ".map.json").write_text(json.dumps(cmap, ensure_ascii=False), encoding="utf-8")
+    stages = sorted({r.get("stage") or "" for r in reqs})
+    Path(out + ".meta.json").write_text(json.dumps({"stages": stages, "requests": requests_path,
+                                                    "model_key": model_key}, ensure_ascii=False), encoding="utf-8")
+    ub = anthropic_upper_bound_usd(entries, cfg)
+    return {"model_key": model_key, "entries": len(entries), "upper_bound_usd": ub, "out": out, "stages": stages}
+
+
+def anthropic_ping(model_key: str) -> dict:
+    """Free check that the key in .env works and the registered model exists (Models API; no tokens billed)."""
+    cfg = _cfg(model_key)
+    m = _anthropic_client().models.retrieve(cfg["model"])
+    d = m.model_dump(mode="json")
+    caps = d.get("capabilities") or {}
+    return {"id": d.get("id"), "display_name": d.get("display_name"), "max_input_tokens": d.get("max_input_tokens"),
+            "max_tokens": d.get("max_tokens"), "thinking": (caps.get("thinking") or {}).get("types")}
+
+
 # ------------------------------------------------------------------------------ vendor calls
 def submit(model_key: str, batch_path: str, task: str) -> str:
     cfg = _cfg(model_key)
     lines = [json.loads(x) for x in Path(batch_path).read_text(encoding="utf-8").splitlines() if x.strip()]
-    est = estimate_batch_cost(lines, cfg["price_in"], cfg["price_out"], cfg.get("max_tokens", 128),
-                              cfg.get("reasoning_allowance", 0))
+    if cfg["provider"] == "anthropic":
+        meta_f = Path(batch_path + ".meta.json")
+        stages = json.loads(meta_f.read_text(encoding="utf-8")).get("stages", []) if meta_f.exists() else ["main"]
+        if "main" in stages:
+            from vnsoc.run.engine import MAIN_GATE, gate_done
+
+            if not gate_done(MAIN_GATE):
+                raise SystemExit(f"chặn: batch chạy chính trước khi cổng {MAIN_GATE} (Addendum 2–4 lên OSF) xong")
+        est = anthropic_upper_bound_usd(lines, cfg)
+    else:
+        est = estimate_batch_cost(lines, cfg["price_in"], cfg["price_out"], cfg.get("max_tokens", 128),
+                                  cfg.get("reasoning_allowance", 0))
     job_tmp = f"{model_key}-{hashlib.sha1(batch_path.encode()).hexdigest()[:8]}"
     budget.reserve(cfg["provider"], cfg["model"], job_tmp, task, est, note=batch_path)  # raises if over cap
-    if cfg["provider"] == "openai":
+    if cfg["provider"] == "anthropic":
+        job = _anthropic_client().messages.batches.create(requests=lines)
+        job_id = job.id
+    elif cfg["provider"] == "openai":
         from openai import OpenAI
 
         client = OpenAI()
@@ -151,7 +277,12 @@ def _job(job_id: str) -> dict:
 
 def poll(job_id: str) -> str:
     cfg = _cfg(_job(job_id)["model_key"])
-    if cfg["provider"] == "openai":
+    if cfg["provider"] == "anthropic":
+        b = _anthropic_client().messages.batches.retrieve(job_id)
+        c = b.request_counts
+        st = (f"{b.processing_status} (processing {c.processing}, succeeded {c.succeeded}, errored {c.errored}, "
+              f"canceled {c.canceled}, expired {c.expired})")
+    elif cfg["provider"] == "openai":
         from openai import OpenAI
 
         st = OpenAI().batches.retrieve(job_id).status
@@ -163,9 +294,45 @@ def poll(job_id: str) -> str:
     return st
 
 
+def fetch_anthropic(job_id: str, out: str, meta: dict, cfg: dict) -> dict:
+    """Results of an ended Claude batch -> raw output rows in the laptop-runner format (one per request_id; the
+    custom_id map is <batch>.map.json), then budget.settle with the billed tokens."""
+    client = _anthropic_client()
+    b = client.messages.batches.retrieve(job_id)
+    if b.processing_status != "ended":
+        raise SystemExit(f"batch {job_id} chưa xong: {b.processing_status}")
+    cmap = json.loads(Path(meta["batch"] + ".map.json").read_text(encoding="utf-8"))
+    params = {}
+    for x in Path(meta["batch"]).read_text(encoding="utf-8").splitlines():
+        if x.strip():
+            e = json.loads(x)
+            params[e["custom_id"]] = {k: v for k, v in e["params"].items() if k != "messages"}
+    rows, tin, tout = [], 0, 0
+    for res in client.messages.batches.results(job_id):
+        p = parse_anthropic_result(res.model_dump(mode="json"))
+        tin += p["tokens_in"] or 0
+        tout += p["tokens_out"] or 0
+        rows.append({"request_id": cmap[p["custom_id"]], "outputs": [p["text"]], "tokens_in": p["tokens_in"],
+                     "tokens_out": [p["tokens_out"]], "cum_logprob": [None], "model_key": meta["model_key"],
+                     "error": p["error"], "done_reason": [p["stop_reason"]], "options": params.get(p["custom_id"], {}),
+                     "engine": f"anthropic {p['model'] or cfg['model']} message-batch {job_id}", "job_id": job_id})
+    Path(out).parent.mkdir(parents=True, exist_ok=True)
+    with open(out, "a", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    cost = anthropic_cost(tin, tout, cfg)
+    budget.settle(meta["ledger_id"], cost, note=f"{job_id} in={tin} out={tout}")
+    print(f"OK {len(rows)} dòng → {out}; chi phí thực {cost:.4f} USD. {budget.status_line()}")
+    return {"rows": len(rows), "errors": sum(1 for r in rows if r["error"]), "tokens_in": tin, "tokens_out": tout,
+            "usd": cost}
+
+
 def fetch(job_id: str, out: str) -> None:
     meta = _job(job_id)
     cfg = _cfg(meta["model_key"])
+    if cfg["provider"] == "anthropic":
+        fetch_anthropic(job_id, out, meta, cfg)
+        return
     rows = []
     if cfg["provider"] == "openai":
         from openai import OpenAI
@@ -204,6 +371,10 @@ def main(argv=None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("submit"); s.add_argument("--model-key", required=True)
     s.add_argument("--batch", required=True); s.add_argument("--task", required=True)
+    s = sub.add_parser("build", help="Claude: mục batch từ tệp yêu cầu của vnsoc.run.plan main")
+    s.add_argument("--requests", required=True); s.add_argument("--model-key", required=True)
+    s.add_argument("--out", required=True); s.add_argument("--limit", type=int, default=0)
+    s = sub.add_parser("ping", help="Claude: kiểm khóa + mô hình (miễn phí)"); s.add_argument("--model-key", required=True)
     s = sub.add_parser("poll"); s.add_argument("--job", required=True)
     s = sub.add_parser("fetch"); s.add_argument("--job", required=True); s.add_argument("--out", required=True)
     a = ap.parse_args(argv)
@@ -213,6 +384,16 @@ def main(argv=None) -> int:
         except budget.BudgetExceeded as e:
             print(e, file=sys.stderr)
             return 1
+    elif a.cmd == "build":
+        print(json.dumps(anthropic_build(a.requests, a.model_key, a.out, a.limit), ensure_ascii=False))
+    elif a.cmd == "ping":
+        import anthropic
+
+        try:
+            print(json.dumps(anthropic_ping(a.model_key), ensure_ascii=False))
+        except (anthropic.AuthenticationError, TypeError):    # TypeError: SDK found no credential at all
+            print("CHƯA CÓ KHÓA HỢP LỆ: thêm dòng ANTHROPIC_API_KEY=... vào tệp .env ở thư mục dự án", file=sys.stderr)
+            return 3
     elif a.cmd == "poll":
         poll(a.job)
     elif a.cmd == "fetch":
