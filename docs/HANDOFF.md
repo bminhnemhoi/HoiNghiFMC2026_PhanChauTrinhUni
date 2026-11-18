@@ -458,3 +458,30 @@ dòng CHỜ người dùng), T4.7 (sau các R2). Thứ tự khi máy sẵn sàng
 `state/gates/HG4.5_zenodo.md` (SHA mới) → `/review-panel M2` vòng 2 (T4.7) → người dùng HG4.14 → chạy chính. Khóa bản thảo
 cần khớp tên khi có dữ liệu: `coauthor.*` (manuscript dùng a_all_ok_p…; kiểm scripts/analysis/coauthor_agreement.py),
 `api.*` (src/vnsoc/analysis/api_explore.py), `label_audit.*`, `runs.repeat_*`.
+
+## 18. Phiên 18/11/2026 tối — Modal + Claude đo xong, R2.x xong, hội đồng M2 vòng 2 (ĐỌC MỤC NÀY TRƯỚC)
+
+**Đã xong:** đo trên Modal (L4 + A10G; `review/runs/throughput_modal_2026-11-18.json`, `agreement_2026-11-18.json`,
+`scripts/run_agreement.py`): cùng GPU + tuần tự + cùng thứ tự → 150/150 giống hệt (tái lập tuyệt đối); song song 4 hoặc
+đổi GPU → ~3–6% nhãn khác. **D65:** cả 3 mô hình mở chạy Modal **A10G tuần tự**, từ 01/12 (credit tháng 12), dự báo
+16,2 giờ GPU, 24,07 USD (P90 24,92; không đệm prompt 38,70) — `$PY -m vnsoc.run.forecast v3 --gpu A10G --raw ...
+--sample-factor 0.45`. Sửa lỗi hàng đợi xen cửa sổ 4.096/8.192 (16.913 → 11 lần nạp lại; `plan.build_main`; dựng lại
+`data/runs/main/requests`). Claude chạy thử 2 lần (0,11 USD): giới hạn 1.024 token (128/384 bị cắt 16/25, 21/25);
+ước nhánh chính Haiku 1,44 + Sonnet 31,2 USD; gửi theo khúc nguyên mẩu bằng `$PY -m vnsoc.run.claude_arm --model-key
+<m> --requests data/runs/claude/requests/requests.jsonl --out data/runs/claude/raw/main_<m>.jsonl [--dry-run]` (Haiku
+trước; quy tắc dừng). Addendum 4 xong §1–15 (chỉ còn ô trần Modal ở §5 — điền khi người dùng gõ XONG HG4.16). R2.2,
+R2.3, R2.10, R2.11 xong; `review/M2/response.md` cập nhật. Runner Modal: GPU qua `VNSOC_MODAL_GPU`, bản ghi có
+`container`. Zip Zenodo dựng lại (SHA-256 d191eccc…; `state/gates/HG4.5_zenodo.md`). Khóa mới `repro.*`, `fc.*`
+(`scripts/analysis/repro_keys.py`); Methods bản thảo cập nhật phần cứng + nhánh Claude.
+
+**Đang chạy lúc viết:** hội đồng M2 vòng 2 (5 agent → `review/M2_r2/rev-*.md`) và kiểm toán độc lập
+(`review/audit_2026-11-18.md`). Sau đó: `$PY -m vnsoc.review M2_r2` → ĐẠT thì `scripts/vs done T4.7`; CẦN SỬA thì sửa
+yêu cầu major trong khả năng, rồi tạo cổng HGM2 cho người dùng quyết (không vòng 3).
+
+**Chờ người dùng:** HG4.16 (trần Modal, đề xuất 30 USD), HG4.11 (giới hạn chi tiêu Console ≥ 36 USD — HUMAN_TODO còn
+ghi 25, vs không có lệnh sửa), HG4.15 + HG4.14 (tải Addendum 2–4 lên OSF; `scripts/osf_upload_addenda.py` do người dùng
+chạy), HG4.13 (đồng tác giả, 04/12), HG7.2P (poster 30/11), HG5.9 (đăng ký FMC 30/11), HG4.5 (Zenodo).
+**Thứ tự chạy chính (sau HG4.14 + HG4.16):** Claude Haiku → Sonnet (claude_arm, nền) song song với Modal: 3 lệnh
+`VNSOC_MODAL_GPU=A10G modal run scripts/modal_ollama.py --requests data/runs/main/requests/requests.jsonl --model-key <m>
+--out data/runs/open/raw/<m>.jsonl --job T5.2 [--accept-manifest cho vistral]` — kiểm vượt sau 10% mẫu A2 (Addendum 4
+§5); cân nhắc trần con cho mỗi mô hình khi chạy 3 tiến trình cùng lúc (sổ chi đọc/ghi song song).

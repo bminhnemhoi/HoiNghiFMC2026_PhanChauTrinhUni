@@ -71,15 +71,64 @@ def summarise(rows: list[dict], cell_of: dict[str, str]) -> dict:
     return res
 
 
+def run_modal(a, sel: list[dict], day: str) -> int:
+    """Same questions and cells on a Modal L4 through the registered Modal runner (one container per model, chunks
+    written as they finish, ledger + cap). Writes review/runs/throughput_modal_<day>.json."""
+    import os
+    import subprocess
+
+    work = ROOT / "data" / "runs" / f"bench_modal_{day}"
+    (work / "raw").mkdir(parents=True, exist_ok=True)
+    reqf = work / "requests.jsonl"
+    reqf.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in sel), encoding="utf-8")
+    cell_of = {r["request_id"]: r["bench_cell"] for r in sel}
+    modal_exe = str(ROOT / ".venv" / "Scripts" / "modal.exe")
+    env = dict(os.environ, MODAL_PROFILE="vnsoc", PYTHONUTF8="1", PYTHONPATH=str(ROOT / "src"))
+    result = {"date": day, "n_per_cell": a.n, "seed": a.seed, "hardware": "modal-L4",
+              "source": "grader-validation atoms", "runner": "scripts/modal_ollama.py", "models": {}, "wall_s": {}}
+    for m in a.models:
+        raw = work / "raw" / f"{m}.jsonl"
+        cmd = [modal_exe, "run", str(ROOT / "scripts" / "modal_ollama.py"), "--requests", str(reqf), "--model-key", m,
+               "--out", str(raw), "--job", "R2.2-modal", "--sec-per-request", "3"]
+        if m in a.accept_manifest:
+            cmd.append("--accept-manifest")
+        t0 = time.time()
+        p = subprocess.run(cmd, env=env, cwd=str(ROOT), capture_output=True, text=True, encoding="utf-8",
+                           errors="replace")
+        print(f"== {m} exit {p.returncode}\n{p.stdout[-2500:]}\n{p.stderr[-1500:]}", flush=True)
+        if not raw.exists():
+            continue
+        rows = [json.loads(x) for x in raw.read_text(encoding="utf-8").splitlines() if x.strip()]
+        result["models"][m] = summarise(rows, cell_of)
+        result["wall_s"][m] = round(time.time() - t0, 1)
+        st = Path(str(raw) + ".stats.json")
+        if st.exists():
+            result.setdefault("engine", {})[m] = json.loads(st.read_text(encoding="utf-8"))
+    out = ROOT / "review" / "runs" / f"throughput_modal_{day}.json"
+    if out.exists():                              # merge with models measured in an earlier call the same day
+        old = json.loads(out.read_text(encoding="utf-8"))
+        for key in ("models", "wall_s", "engine"):
+            merged = dict(old.get(key) or {})
+            merged.update(result.get(key) or {})
+            result[key] = merged
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"-> {out}")
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=30)
     ap.add_argument("--seed", type=int, default=20261118)
     ap.add_argument("--models", nargs="+", default=["qwen3_8b", "sailor2_8b", "vistral_7b"])
     ap.add_argument("--requests", default=str(ROOT / "data" / "runs" / "main" / "requests" / "requests.jsonl"))
+    ap.add_argument("--modal", action="store_true", help="đo trên Modal L4 qua scripts/modal_ollama.py (profile vnsoc)")
+    ap.add_argument("--accept-manifest", nargs="*", default=[], help="mô hình được chấp nhận manifest khác laptop")
     a = ap.parse_args(argv)
     day = dt.date.today().isoformat()
     sel = select(load_requests(a.requests), a.models, a.n, a.seed, _gv_atoms())
+    if a.modal:
+        return run_modal(a, sel, day)
     work = ROOT / "data" / "runs" / f"bench_{day}"
     (work / "raw").mkdir(parents=True, exist_ok=True)
     reqf = work / "requests.jsonl"

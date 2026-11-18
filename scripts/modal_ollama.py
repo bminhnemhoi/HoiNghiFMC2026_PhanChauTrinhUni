@@ -28,15 +28,31 @@ from pathlib import Path
 import modal
 
 ROOT = Path(__file__).resolve().parents[1]
-GPU = "L4"
-GPU_USD_PER_S = 0.80 / 3600          # `modal billing rates` 18/11/2026: Nvidia L4 $0.80/hour
+import os as _os
+
+# Rates from `modal billing rates` on 18/11/2026 (USD per hour, GPU only).
+GPU_RATES = {"T4": 0.59, "L4": 0.80, "A10G": 1.10, "L40S": 1.95, "A100-40GB": 2.10, "A100-80GB": 2.50, "H100": 3.95}
 OVERHEAD = 1.35                      # CPU + memory: 26/10 billing L4 0.1013 + CPU 0.030 + RAM 0.0029 USD (≈ 1.33×)
+SCALEDOWN_S = 240                    # idle seconds billed after the last chunk before the container stops
 
 
 def _engine_cfg() -> dict:
     import yaml
 
     return yaml.safe_load((ROOT / "configs" / "models.yaml").read_text(encoding="utf-8"))["local_engine"]
+
+
+def _registered_gpu() -> str:
+    try:
+        return str(_engine_cfg()["modal_gpu"])
+    except Exception:  # noqa: BLE001  (inside the container configs/ is not shipped; the image env carries the GPU)
+        return _os.environ.get("VNSOC_MODAL_GPU", "A10G")
+
+
+# GPU type (D65, Addendum 4 §5): configs/models.yaml local_engine.modal_gpu; VNSOC_MODAL_GPU overrides it for
+# benchmarks only (main-stage requests refuse any other GPU, see main()).
+GPU = _os.environ.get("VNSOC_MODAL_GPU") or _registered_gpu()
+GPU_USD_PER_S = GPU_RATES[GPU] / 3600
 
 
 try:                                 # local process (modal run): read the pinned version; the container gets it baked
@@ -50,7 +66,7 @@ image = (modal.Image.debian_slim(python_version="3.12")
          .apt_install("curl", "ca-certificates", "zstd")
          .run_commands(f"curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION={OLLAMA_VERSION} sh")
          .pip_install("requests", "pyyaml")
-         .env({"VNSOC_OLLAMA_VERSION": OLLAMA_VERSION})
+         .env({"VNSOC_OLLAMA_VERSION": OLLAMA_VERSION, "VNSOC_MODAL_GPU": GPU})
          .add_local_python_source("vnsoc"))
 models_vol = modal.Volume.from_name("vnsoc-ollama-models", create_if_missing=True)
 app = modal.App("vnsoc-ollama", image=image)
@@ -68,9 +84,14 @@ class Server:
 
         from vnsoc.run.engine import weights_from_modelfile
 
+        import os
+
         self.s = json.loads(self.spec)
         self.url = "http://127.0.0.1:11434"
-        self.srv = subprocess.Popen(["ollama", "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        self.par = int(self.s.get("parallel", 1) or 1)
+        env = dict(os.environ, OLLAMA_NUM_PARALLEL=str(self.par), OLLAMA_MAX_LOADED_MODELS="1")
+        self.log = open("/tmp/ollama.log", "w")          # noqa: SIM115  (kept open for the server's lifetime)
+        self.srv = subprocess.Popen(["ollama", "serve"], stdout=self.log, stderr=subprocess.STDOUT, env=env)
         for _ in range(90):
             try:
                 requests.get(self.url + "/api/version", timeout=2)
@@ -96,36 +117,69 @@ class Server:
                      "template": show.get("template"), "parameters": show.get("parameters"),
                      "quantization": (m.get("details") or {}).get("quantization_level")}
         self.ok = (self.info["weights"] == pin["weights"] and self.info["ollama"] == self.s["ollama_version"])
+        # host provenance (review M2 round 2): outputs of two of three models differed between some containers, so the
+        # GPU, driver and the compute library Ollama selected are recorded with every container
+        try:
+            q = subprocess.run(["nvidia-smi", "--query-gpu=name,driver_version,memory.total,vbios_version",
+                                "--format=csv,noheader"], capture_output=True, text=True, timeout=30).stdout.strip()
+        except Exception as e:  # noqa: BLE001
+            q = f"nvidia-smi failed: {e}"
+        self.info["gpu_host"] = q
+        self.info["cuda_env"] = {k: os.environ.get(k) for k in ("CUDA_VERSION", "NVIDIA_DRIVER_CAPABILITIES")}
+        self.info["container"] = os.environ.get("MODAL_TASK_ID")
+
+    def _compute_lines(self) -> list[str]:
+        try:
+            with open("/tmp/ollama.log", encoding="utf-8", errors="replace") as f:
+                return [ln.strip()[:400] for ln in f if "inference compute" in ln or "library=" in ln][:6]
+        except OSError:
+            return []
 
     @modal.method()
     def describe(self) -> dict:
-        return {**self.info, "ok": self.ok}
+        return {**self.info, "ok": self.ok, "ollama_compute": self._compute_lines()}
 
     @modal.method()
     def run_chunk(self, reqs: list[dict]) -> dict:
         import requests
 
-        from vnsoc.run.engine import chat_body
+        from vnsoc.run.engine import chat_body, token_logprobs
 
         if not self.ok:
             raise RuntimeError(f"engine/blob khác pin: {self.info}")
         tag = self.s["pin"]["tag"]
-        label = f"ollama {self.info['ollama']} {tag} {self.info['quantization']} {self.info['manifest'][:12]} modal-{GPU}"
-        out, t0 = [], time.time()
-        for r in reqs:
+        label = (f"ollama {self.info['ollama']} {tag} {self.info['quantization']} {self.info['manifest'][:12]} "
+                 f"modal-{GPU}" + (f" par{self.par}" if self.par > 1 else ""))
+
+        def one(r: dict) -> dict:
             body = chat_body(r, tag, self.s["num_ctx"], self.s.get("think"))
             t1 = time.time()
             try:
-                res = requests.post(self.url + "/api/chat", json=body, timeout=600)
+                res = requests.post(self.url + "/api/chat", json=body, timeout=900)
                 js = res.json() if res.content else {}
                 err = js.get("error") or (None if res.ok else f"HTTP {res.status_code}")
                 text = None if err else (js.get("message") or {}).get("content", "")
                 tin, tout, why = js.get("prompt_eval_count"), js.get("eval_count"), js.get("done_reason")
+                tlp = None if err else token_logprobs(js)
             except Exception as e:  # noqa: BLE001
                 text, err, tin, tout, why = None, f"{type(e).__name__}: {str(e)[:300]}", None, None, None
-            out.append({"request_id": r["request_id"], "outputs": [text], "tokens_in": tin, "tokens_out": [tout],
-                        "cum_logprob": [None], "model_key": self.s["model_key"], "error": err, "done_reason": [why],
-                        "options": body["options"], "seconds": round(time.time() - t1, 3), "engine": label})
+                tlp = None
+            # `container`: Modal task id. Ollama reuses the cached prompt prefix of the previous request in the same
+            # container, so an exact replay needs the same request order and the same container boundaries (D65).
+            return {"request_id": r["request_id"], "outputs": [text], "tokens_in": tin, "tokens_out": [tout],
+                    "cum_logprob": [sum(x[1] for x in tlp) if tlp else None], "token_logprobs": [tlp],
+                    "model_key": self.s["model_key"], "error": err, "done_reason": [why],
+                    "options": body["options"], "seconds": round(time.time() - t1, 3), "engine": label,
+                    "parallel": self.par, "container": _os.environ.get("MODAL_TASK_ID")}
+
+        t0 = time.time()
+        if self.par > 1:                 # N requests in flight; Ollama batches them (OLLAMA_NUM_PARALLEL = N)
+            from concurrent.futures import ThreadPoolExecutor
+
+            with ThreadPoolExecutor(max_workers=self.par) as ex:
+                out = list(ex.map(one, reqs))
+        else:
+            out = [one(r) for r in reqs]
         return {"rows": out, "seconds": round(time.time() - t0, 1)}
 
 
@@ -150,33 +204,57 @@ def ledger_add(**row) -> None:
         w.writerow({k: row.get(k, "") for k in FIELDS})
 
 
-def cap_usd() -> float:
+def _modal_cfg() -> dict:
     import yaml
 
-    return float(yaml.safe_load((ROOT / "configs" / "budget.yaml").read_text(encoding="utf-8"))["modal"]["cap_usd"])
+    return yaml.safe_load((ROOT / "configs" / "budget.yaml").read_text(encoding="utf-8"))["modal"]
 
 
-def _spec(model_key: str) -> dict:
+def cap_usd() -> float:
+    return float(_modal_cfg()["cap_usd"])
+
+
+def job_total(job: str) -> float:
+    if not LEDGER.exists() or not job:
+        return 0.0
+    with LEDGER.open(encoding="utf-8") as f:
+        return round(sum(float(r["est_usd"] or 0) for r in csv.DictReader(f) if r["job"] == job), 4)
+
+
+def _spec(model_key: str, parallel: int = 1) -> dict:
     eng = _engine_cfg()
     p = dict(eng["pins"][model_key])
     if p.get("create_from"):
         p["create"] = json.loads((ROOT / p["create_from"]).read_text(encoding="utf-8"))
     return {"model_key": model_key, "pin": p, "think": p.get("think"), "num_ctx": eng.get("num_ctx", 8192),
-            "ollama_version": eng["ollama_version"]}
+            "ollama_version": eng["ollama_version"], "parallel": int(parallel)}
 
 
 @app.local_entrypoint()
 def main(requests: str, model_key: str, out: str, limit: int = 0, dry_run: bool = False, check_only: bool = False,
          chunk: int = 500, max_chunk_minutes: int = 30, sec_per_request: float = 3.0, job: str = "",
-         accept_manifest: bool = False):
+         accept_manifest: bool = False, parallel: int = 1, max_usd: float = 0.0):
     from vnsoc.run import engine
     from vnsoc.run.plan import load_requests
 
-    spec = _spec(model_key)
+    spec = _spec(model_key, parallel)
     pin = spec["pin"]
     eng = _engine_cfg()
     reqs = load_requests(requests, model_key)
     engine.require_gate(reqs)
+    if any(r.get("stage") == "main" for r in reqs):   # D65 / Addendum 4 §5
+        nb = _modal_cfg().get("not_before")
+        if nb and dt.date.today().isoformat() < str(nb):
+            raise SystemExit(f"chặn: yêu cầu chạy chính trước ngày {nb} (configs/budget.yaml modal.not_before)")
+        if GPU != _registered_gpu():
+            raise SystemExit(f"chặn: chạy chính phải dùng GPU {_registered_gpu()} (đang {GPU})")
+        if parallel != 1:
+            raise SystemExit("chặn: chạy chính tuần tự (parallel = 1), Addendum 4 §5")
+        if accept_manifest:
+            raise SystemExit("chặn: --accept-manifest chỉ dùng cho phép đo thử; manifest Modal hợp lệ ghim ở manifest_alt")
+        if not max_usd:
+            raise SystemExit("chặn: chạy chính cần --max-usd (trần con của job, tổng các job <= modal.cap_usd)")
+        engine.require_registered_request_file(requests)      # registered request/prompt files (Addendum 4 §4)
     outp = Path(out)
     outp.parent.mkdir(parents=True, exist_ok=True)
     engine.repair_tail(outp)
@@ -193,15 +271,30 @@ def main(requests: str, model_key: str, out: str, limit: int = 0, dry_run: bool 
     if dry_run:
         return
     srv = Server(spec=json.dumps(spec))
-    d = srv.describe.remote()
+    t_start = time.time()
+    d = srv.describe.remote()          # first call: container start + model pull/create + load (billed)
+    start_s = time.time() - t_start
+    ledger_add(time=dt.datetime.now().isoformat(timespec="seconds"), job=job, model_key=model_key, chunk="start",
+               n_requests=0, wall_s=round(start_s, 1), est_usd=round(start_s * GPU_USD_PER_S * OVERHEAD, 4),
+               cum_usd="", note=f"container start ({GPU}; {str(d.get('gpu_host'))[:80]}; {d.get('container')})")
     print(f"  phục vụ: Ollama {d['ollama']} · manifest {str(d['manifest'])[:12]} · trọng số {str(d['weights'])[:12]}"
-          f" · khớp pin: {d['ok']}")
-    if d["manifest"] != pin["manifest"]:
-        print(f"  CẢNH BÁO: manifest {str(d['manifest'])[:12]} ≠ laptop {pin['manifest'][:12]} "
-              f"(template giống laptop: {d.get('template') == (pin.get('create') or {}).get('template', d.get('template'))})")
+          f" · khớp pin: {d['ok']} · khởi động {start_s:.0f} s")
+    print(f"  máy: {d.get('gpu_host')} · {d.get('container')}")
+    for x in (d.get("ollama_compute") or [])[:2]:
+        print(f"  ollama: {x}")
+    alt = pin.get("manifest_alt") or []
+    manifest_ok = d["manifest"] == pin["manifest"] or d["manifest"] in alt
+    template_ok = (not pin.get("create")) or d.get("template") == pin["create"].get("template")
+    if not template_ok:
+        raise SystemExit("dừng: template phục vụ khác spec đăng ký (configs/ollama/*.json)")
+    if not manifest_ok:
+        print(f"  CẢNH BÁO: manifest {str(d['manifest'])[:12]} không thuộc pin {[x[:12] for x in [pin['manifest'], *alt]]}")
         if not accept_manifest and not check_only:
-            raise SystemExit("dừng: manifest khác laptop (dùng --accept-manifest nếu trọng số + template + tham số giống)")
+            raise SystemExit("dừng: manifest khác pin (đo thử: --accept-manifest khi trọng số + template giống)")
     if check_only or not d["ok"]:
+        ledger_add(time=dt.datetime.now().isoformat(timespec="seconds"), job=job, model_key=model_key, chunk="idle",
+                   n_requests=0, wall_s=SCALEDOWN_S, est_usd=round(SCALEDOWN_S * GPU_USD_PER_S * OVERHEAD, 4),
+                   cum_usd="", note="scaledown window (billed)")
         if not d["ok"]:
             raise SystemExit("dừng: phiên bản Ollama hoặc blob trọng số khác pin")
         return
@@ -211,8 +304,12 @@ def main(requests: str, model_key: str, out: str, limit: int = 0, dry_run: bool 
     while i < len(todo):
         part = todo[i:i + size]
         est = len(part) * per_req * GPU_USD_PER_S * OVERHEAD
-        if ledger_total() + est > cap:
-            print(f"DỪNG trước trần: sổ chi {ledger_total():.2f} + khúc {est:.2f} > {cap:.2f} USD")
+        idle = SCALEDOWN_S * GPU_USD_PER_S * OVERHEAD
+        if ledger_total() + est + idle > cap:
+            print(f"DỪNG trước trần: sổ chi {ledger_total():.2f} + khúc {est:.2f} + chờ tắt {idle:.2f} > {cap:.2f} USD")
+            break
+        if max_usd and job_total(job) + est + idle > max_usd:
+            print(f"DỪNG trước trần con của job {job}: {job_total(job):.2f} + {est:.2f} + {idle:.2f} > {max_usd:.2f} USD")
             break
         res, t0 = None, time.time()
         for attempt in range(1, 4):
@@ -244,8 +341,12 @@ def main(requests: str, model_key: str, out: str, limit: int = 0, dry_run: bool 
               f"~{usd:.3f} USD · sổ chi {ledger_total():.2f}/{cap:.2f}")
         i += len(part)
         n_chunk += 1
+    ledger_add(time=dt.datetime.now().isoformat(timespec="seconds"), job=job, model_key=model_key, chunk="idle",
+               n_requests=0, wall_s=SCALEDOWN_S, est_usd=round(SCALEDOWN_S * GPU_USD_PER_S * OVERHEAD, 4), cum_usd="",
+               note="scaledown window after the last chunk (billed)")
     stats = {"model_key": model_key, **{k: d[k] for k in ("ollama", "manifest", "weights", "quantization")},
-             "hardware": f"modal-{GPU}", "requests_sent": i, "resume": {**st, "unreadable_lines": bad},
+             "gpu_host": d.get("gpu_host"), "ollama_compute": d.get("ollama_compute"), "container": d.get("container"),
+             "hardware": f"modal-{GPU}", "parallel": parallel, "requests_sent": i, "resume": {**st, "unreadable_lines": bad},
              "ledger_usd": ledger_total(), "cap_usd": cap, "job": job}
     Path(str(outp) + ".stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(stats, ensure_ascii=False))

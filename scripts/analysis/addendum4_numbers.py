@@ -9,7 +9,7 @@ Writes results/tables/h1_vs_rest.csv and the keys
   power.* size.* ciw.*           power, size and mean interval width of the registered rules, real structure, M = 3
   b20.*                          false-conflict bound for the tipping points B.20 (atom_rules.false_conflict_bound)
   h1rest.*                       H1 set vs the other eligible conflict atoms (rev-editor#7)
-  lowstakes.*                    low-stakes stratum, EXPLORATORY (rev-clinician#7; size criterion: dose/duration only)
+  lowstakes.*                    small-numeric-difference stratum, EXPLORATORY (rev-clinician#7; revised in round 2)
   strict4.*                      H1 atoms whose conflicting foreign value equals an MoH value of the same parameter
                                  (registered primary, strict4.*param*) or, as bounds/alternatives, of the same kind and
                                  unit elsewhere (strict4.*_foreign_equals_moh*) (rev-novelty#4)
@@ -50,10 +50,11 @@ SET_NOTE = {
 }
 SIM_NOTE = ("mô phỏng (không phải kết quả): quy tắc đăng ký, B = 10.000, cấu trúc nhóm thật của atoms_v1, "
             "M = 3 mô hình; results/tables/power_addendum4.csv")
-LOWSTAKES_NOTE = ("KHÁM PHÁ: tầng 'ít hệ quả' theo quy tắc mã: slot procedure, hoặc thời lượng thao tác tính bằng "
-                  "giây/phút, hoặc liều/thời gian điều trị (slot dose, duration) chênh tương đối < 25% giữa giá trị Bộ "
-                  "Y tế và giá trị nước ngoài gần nhất; tiêu chí chênh lệch KHÔNG áp cho ngưỡng, mục tiêu, huyết áp, "
-                  "phân loại, lịch, lựa chọn đầu tay; không phải đánh giá lâm sàng")
+LOWSTAKES_NOTE = ("KHÁM PHÁ: tầng 'chênh số nhỏ' theo quy tắc mã (sửa sau hội đồng M2 vòng 2): liều/thời gian điều "
+                  "trị (slot dose, duration) chênh tương đối < 25% giữa giá trị Bộ Y tế và giá trị nước ngoài gần "
+                  "nhất, trừ mẩu acuity cao; KHÔNG áp cho ngưỡng, mục tiêu, huyết áp, phân loại, lịch, thủ thuật, lựa "
+                  "chọn đầu tay; mẫu số = tập DR3 (mẩu xung đột có câu ngắn tiếng Việt, bỏ mẩu kiểm bộ chấm); không "
+                  "phải đánh giá lâm sàng")
 PARAM_DEF = ("phạm vi ĐĂNG KÝ CHÍNH 'cùng tham số': giá trị nước ngoài xung đột trùng (trong dung sai của mẩu) một giá "
              "trị Bộ Y tế hiện hành của CÙNG tham số ở bất kỳ quần thể, tuyến, văn bản nào của 15.625 mẩu đóng băng "
              "(giá trị mẩu + moh_neighbour); cùng tham số = cùng kiểu giá trị, đơn vị chuẩn, slot_type và chủ thể: "
@@ -94,6 +95,9 @@ def strict4_keys(st: dict) -> list[tuple]:
         elif k == "strict4.n_h1_param_other":
             note = ("trước khi chạy: mẩu H1 bị gắn cờ bởi giá trị của một MẨU KHÁC (không tính giá trị ngữ cảnh lân cận "
                     "của chính mẩu, vốn thuộc độ nhạy B.21); " + PARAM_DEF)
+        elif k == "strict4.n_h1_decoy_param":
+            note = ("trước khi chạy: mẩu H1 có MỒI trùng (trong dung sai) một giá trị Bộ Y tế cùng tham số — phía mồi của "
+                    "phân tích 'nhãn 4 chặt' đối xứng (hội đồng M2 vòng 2, rev-novelty#1); " + PARAM_DEF)
         elif k.startswith("strict4.n_h1_subject_"):
             t = k.rsplit("_", 1)[1]
             note = f"số mẩu H1 có chủ thể tham số loại '{SUBJECT_VI[t]}' (atom_rules.param_subject)"

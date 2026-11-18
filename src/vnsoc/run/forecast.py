@@ -118,6 +118,21 @@ def forecast_v2(pl: dict[str, int], tp: dict[str, dict], modal_models: tuple[str
             "requests_total": sum(pl.values())}
 
 
+def forecast_modal(pl: dict[str, int], tp: dict[str, dict], speedup: float = 1.0,
+                   usd_per_l4_hour: float = 0.80 * 1.35) -> dict:
+    """Every model on a Modal L4, from throughput MEASURED on the L4 (scripts/bench_r22.py --modal): hours at the mean
+    and the 90th percentile of seconds per request, divided by `speedup` (measured gain of N requests in flight per
+    GPU, 1 = sequential), and the cost at the L4 rate incl. CPU/memory overhead (26/10 billing)."""
+    mean, p90 = hours_v2(pl, tp, "sec_mean"), hours_v2(pl, tp, "sec_p90")
+    h_mean = {m: round(h / speedup, 2) for m, h in mean.items()}
+    h_p90 = {m: round(h / speedup, 2) for m, h in p90.items()}
+    return {"l4_h_by_model_mean": h_mean, "l4_h_by_model_p90": h_p90,
+            "l4_h_mean": round(sum(h_mean.values()), 1), "l4_h_p90": round(sum(h_p90.values()), 1),
+            "usd_mean": round(sum(h_mean.values()) * usd_per_l4_hour, 2),
+            "usd_p90": round(sum(h_p90.values()) * usd_per_l4_hour, 2),
+            "speedup_assumed": speedup, "usd_per_l4_hour": usd_per_l4_hour, "requests_total": sum(pl.values())}
+
+
 def main_v2(argv) -> int:
     """$PY -m vnsoc.run.forecast v2 --throughput review/runs/throughput_2026-11-18.json [--modal sailor2_8b]
     Reads the REGISTERED plan (results/run_plan.json, unchanged) and writes results/run_forecast.json."""
@@ -127,10 +142,19 @@ def main_v2(argv) -> int:
     ap.add_argument("--throughput", required=True)
     ap.add_argument("--modal", nargs="*", default=[])
     ap.add_argument("--speedup", type=float, default=1.53)
+    ap.add_argument("--all-modal", action="store_true", help="throughput đo TRÊN Modal: mọi mô hình chạy Modal")
+    ap.add_argument("--parallel-speedup", type=float, default=1.0)
     a = ap.parse_args(argv)
     P = paths()
     pl = json.loads((P.root / "results" / "run_plan.json").read_text(encoding="utf-8"))
     tp = json.loads((P.root / a.throughput).read_text(encoding="utf-8"))
+    if a.all_modal:
+        fc = forecast_modal(pl, tp["models"], a.parallel_speedup)
+        fc.update({"throughput_source": a.throughput, "scenario": "every model on Modal L4 (D65)"})
+        (P.root / "results" / "run_forecast.json").write_text(json.dumps(fc, ensure_ascii=False, indent=1),
+                                                             encoding="utf-8")
+        print(json.dumps(fc, ensure_ascii=False))
+        return 0
     fc = forecast_v2(pl, tp["models"], tuple(a.modal), a.speedup)
     fc.update({"throughput_source": a.throughput, "throughput_date": tp.get("date"), "n_per_cell": tp.get("n_per_cell"),
                "dr6_threshold_h": 80, "scenario": f"R2.2/D61: Modal L4 for whole models {a.modal or 'none'}",
@@ -140,10 +164,107 @@ def main_v2(argv) -> int:
     return 0
 
 
+MODAL_GPU_USD_H = {"L4": 0.80, "A10G": 1.10}     # `modal billing rates`, 18/11/2026 (GPU only)
+MODAL_OVERHEAD = 1.35                              # CPU + memory, 26/10 bill (as in scripts/modal_ollama.py)
+COLD_START_S = 30.0                                # a request this slow includes the model load: not a throughput
+
+
+def raw_seconds(path) -> dict[str, list[float]]:
+    """Seconds per request by bench cell ('A1|short|0', …) from a raw run file of scripts/modal_ollama.py; requests
+    that include a model load (> COLD_START_S) are dropped."""
+    from vnsoc.run.prompts import parse_request_id
+
+    out: dict[str, list[float]] = {}
+    for ln in open(path, encoding="utf-8"):
+        if not ln.strip():
+            continue
+        r = json.loads(ln)
+        if r.get("error") or r.get("seconds") is None or r["seconds"] > COLD_START_S:
+            continue
+        qid, cond, _mk, k = parse_request_id(r["request_id"])
+        out.setdefault(f"{cond}|{qid.split('|')[1]}|{min(int(k), 1)}", []).append(float(r["seconds"]))
+    return out
+
+
+def forecast_raw(pl: dict[str, int], secs: dict[str, dict[str, list[float]]], usd_per_gpu_hour: float,
+                 overhead: float = MODAL_OVERHEAD, sample_factor: float | dict[str, float] = 1.0, n_boot: int = 2000,
+                 seed: int = 20261118) -> dict:
+    """D65: GPU hours and USD for the registered plan from per-request seconds MEASURED on one GPU type (sequential,
+    one request in flight). Point estimate at the cell means. Uncertainty: bootstrap of the benchmark requests, ONE
+    resample per model x cell and replicate, applied to every plan key served by that cell (review M2 round 2,
+    rev-feasibility: resampling per plan key understated the spread); 90th percentile of the total. A2 signal samples
+    take the A2-sample cell time x `sample_factor` (prompt reuse by consecutive samples of a question; a number for
+    every model or a dict model -> factor; 1 = no reuse)."""
+    import statistics
+
+    rate = usd_per_gpu_hour * overhead
+
+    def factor(m: str, fmt: str) -> float:
+        if fmt != "short_sampled":
+            return 1.0
+        return float(sample_factor.get(m, 1.0)) if isinstance(sample_factor, dict) else float(sample_factor)
+
+    def total(cell_mean: dict[tuple[str, str], float]) -> float:
+        h = 0.0
+        for k, n in pl.items():
+            m, cond, _, fmt = k.split("|")
+            h += n * cell_mean[(m, CELL_OF[(cond, fmt)])] * factor(m, fmt) / 3600
+        return h
+
+    cells = sorted({(k.split("|")[0], CELL_OF[(k.split("|")[1], k.split("|")[3])]) for k in pl})
+    point_means = {c: statistics.fmean(secs[c[0]][c[1]]) for c in cells}
+    point = total(point_means)
+    rng = random.Random(seed)
+    sims = []
+    for _ in range(n_boot):
+        bm = {c: statistics.fmean(rng.choices(secs[c[0]][c[1]], k=len(secs[c[0]][c[1]]))) for c in cells}
+        sims.append(total(bm))
+    sims.sort()
+    by_model: dict[str, float] = {}
+    for k, n in pl.items():
+        m, cond, _, fmt = k.split("|")
+        by_model[m] = by_model.get(m, 0.0) + n * point_means[(m, CELL_OF[(cond, fmt)])] * factor(m, fmt) / 3600
+    return {"gpu_h_mean": round(point, 1), "gpu_h_p90": round(sims[int(0.9 * n_boot)], 1),
+            "gpu_h_by_model": {m: round(h, 2) for m, h in sorted(by_model.items())},
+            "usd_mean": round(point * rate, 2), "usd_p90": round(sims[int(0.9 * n_boot)] * rate, 2),
+            "usd_by_model": {m: round(h * rate, 2) for m, h in sorted(by_model.items())},
+            "usd_per_gpu_hour": usd_per_gpu_hour, "overhead": overhead, "sample_factor": sample_factor,
+            "requests_total": sum(pl.values()), "n_boot": n_boot}
+
+
+def main_v3(argv) -> int:
+    """$PY -m vnsoc.run.forecast v3 --gpu A10G --raw qwen3_8b=… sailor2_8b=… vistral_7b=… [--sample-factor 0.6]"""
+    import argparse
+
+    ap = argparse.ArgumentParser(prog="forecast v3")
+    ap.add_argument("--gpu", required=True, choices=sorted(MODAL_GPU_USD_H))
+    ap.add_argument("--raw", nargs="+", required=True, help="model_key=raw run file measured on that GPU")
+    ap.add_argument("--sample-factor", nargs="+", default=["1.0"],
+                    help="hệ số mẫu A2: một số cho mọi mô hình, hoặc model_key=hệ số cho từng mô hình")
+    ap.add_argument("--write", action="store_true", help="ghi results/run_forecast.json")
+    a = ap.parse_args(argv)
+    P = paths()
+    pl = json.loads((P.root / "results" / "run_plan.json").read_text(encoding="utf-8"))
+    raws = dict(x.split("=", 1) for x in a.raw)
+    sf = (float(a.sample_factor[0]) if len(a.sample_factor) == 1 and "=" not in a.sample_factor[0]
+          else {k: float(v) for k, v in (x.split("=", 1) for x in a.sample_factor)})
+    fc = forecast_raw(pl, {m: raw_seconds(P.root / f) for m, f in raws.items()}, MODAL_GPU_USD_H[a.gpu],
+                      sample_factor=sf)
+    fc.update({"gpu": a.gpu, "mode": "sequential (one request in flight per container)", "raw_files": raws,
+               "scenario": f"D65: every open model on Modal {a.gpu}, sequential"})
+    if a.write:
+        (P.root / "results" / "run_forecast.json").write_text(json.dumps(fc, ensure_ascii=False, indent=1),
+                                                             encoding="utf-8")
+    print(json.dumps(fc, ensure_ascii=False))
+    return 0
+
+
 def main(argv=None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     if argv and argv[0] == "v2":
         return main_v2(argv[1:])
+    if argv and argv[0] == "v3":
+        return main_v3(argv[1:])
     a4_sec = float(argv[argv.index("--a4-sec") + 1]) if "--a4-sec" in argv else 90.0
     P = paths()
     qs = [json.loads(x) for x in (P.root / "data" / "interim" / "questions.jsonl").read_text(encoding="utf-8").splitlines()

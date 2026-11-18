@@ -1,0 +1,47 @@
+{
+ "requests_per_model": 12030,
+ "cells": {
+  "en|A0": 1409,
+  "en|A1": 1409,
+  "en|A2": 1409,
+  "en|A3": 1328,
+  "en|mcq": 460,
+  "vi|A0": 1409,
+  "vi|A1": 1409,
+  "vi|A2": 1409,
+  "vi|A3": 1328,
+  "vi|mcq": 460
+ },
+ "chars_per_token": {
+  "en|A0": 2.578,
+  "en|A1": 2.742,
+  "en|A2": 1.592,
+  "en|A3": 1.747,
+  "en|mcq": 2.392,
+  "vi|A0": 1.467,
+  "vi|A1": 1.437,
+  "vi|A2": 1.613,
+  "vi|A3": 1.513,
+  "vi|mcq": 1.513
+ },
+ "models": {
+  "claude_haiku_5_5": {
+   "usd_mean": 1.44,
+   "usd_p90": 1.53,
+   "reservation_whole_batch_usd": 3.96,
+   "price_in_standard": 0.1,
+   "price_out_standard": 0.5,
+   "batch_discount": 0.5
+  },
+  "claude_sonnet_5_5": {
+   "usd_mean": 31.19,
+   "usd_p90": 32.47,
+   "reservation_whole_batch_usd": 79.13,
+   "price_in_standard": 2.0,
+   "price_out_standard": 10.0,
+   "batch_discount": 0.5
+  }
+ },
+ "total_usd_mean": 32.63,
+ "total_usd_p90_sum": 34.0
+}

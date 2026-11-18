@@ -85,13 +85,15 @@ Analysis code: `scripts/analysis/coauthor_agreement.py`. Results enter the numbe
   - the share of the 10 AI-implausible decoys that the human also rates implausible;
   - percent agreement and Cohen's κ on all 50 decoys, as a sample statistic of the stratified draw. Unclear verdicts are excluded and counted.
 - **Human–human.** Percent agreement and κ between the two reviewers on the shared items: Part A pooled over the five criteria (per-criterion agreement also reported), and Part B on the labels.
+- **Per reviewer** (second review round, rev-clinician#9; descriptive). Human–grader and human–AI agreement in Part B, and the Part A shares, are also reported for each reviewer separately, because the reviewers study different subjects (medicine; odonto-stomatology) and one of them labels most of the English responses.
 
 ## 6. Timing and completeness
 
-- **Before unlocking.** The check is completed, and the returned files are imported, before the confirmatory analysis is unlocked, that is, before any main-study output is graded or opened.
+- **Unlocking (defined in the second review round; rev-editor#2, rev-methods#10).** Unlocking is a recorded event: the first time any main-study output is graded or opened. It is written once to `state/gates/unlock.json` (time, reason, SHA-256 of the imported files) by `vnsoc.analysis.unlock`, and the analysis code refuses to read main-study output files before that record exists. Unlocking may be recorded only (a) after both reviewers' returned files are imported complete, or (b) on or after **11 December 2026** without them. The returned files are due on **4 December 2026**. In case (b) the fallback statement of Section 9 applies and the record says so; the first recorded event cannot be moved.
+- **Before unlocking.** The check is completed, and the returned files are imported, before unlocking.
 - **Import checks.** `scripts/coauthor_check.py import` rejects a returned file with an unknown, missing, duplicated or invalid answer. A raw copy of each returned file and its SHA-256 are kept in `review/coauthor_check/returned/`.
 - **Registry condition.** The analysis writes registry keys only when every assigned item has a complete answer.
-- **Fallback.** If the check is not completed before unlocking, Section 9 applies.
+- **Fallback.** If the check is not completed before unlocking (case (b)), Section 9 applies. If neither part is complete, the co-authors' CRediT role 'validation' is not claimed.
 
 ## 7. Low agreement or errors found
 
@@ -107,6 +109,7 @@ Analysis code: `scripts/analysis/coauthor_agreement.py`. Results enter the numbe
 
 ## 8. Reporting in the paper
 
+- **Scope stated.** The human check covers the MoH side (Part A), the grader's labels (Part B) and the decoys (Part C). No person checks the foreign values or the MoH–foreign pairing, which are checked by AI only (the larger error source in Section 13 of Addendum 4: wrong pairs 10/100 against extraction errors 5/100); this is stated as a limitation. Part B shows the reviewer the reference values, so it measures agreement given that table and cannot detect errors in the table itself.
 - **Separate reporting.** Human checks and AI checks are reported in separate subsections of Methods and Results, and in separate rows of the data-quality table. Wording: "checked by two student co-authors (medicine; odonto-stomatology), not physicians". Every AI check keeps its label "checked by AI, not by a person".
 - **Numbers.** All numbers come from the registry keys `coauthor.*`. The manuscript placeholders `coauthor.atoms_n` and `coauthor.labels_n` are provided, together with `coauthor.decoys_n`; `coauthor.vignettes_n` is dropped because vignettes are not checked.
 - **CRediT.** The "validation" role is described as what each reviewer did: checking atoms against official PDF pages and rating decoy plausibility (Binh Thong Ngo); labelling graded responses (Tran Doan Mai Huong; both reviewers also did part of the other's main task).

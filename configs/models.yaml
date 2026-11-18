@@ -90,6 +90,9 @@ local_engine:                          # R2.1 (hội đồng M2, rev-feasibility
   num_ctx_by_condition: {A2: 8192}
   mcq_max_tokens: 384
   max_attempts: 3                      # số lần chạy lại một yêu cầu lỗi khi resume (rev-feasibility#10)
+  # D65 (Addendum 4 §5): mọi yêu cầu chính của 3 mô hình mở chạy Modal MỘT loại GPU, 1 yêu cầu/lần (tái lập tuyệt đối).
+  # scripts/modal_ollama.py đọc giá trị này (biến môi trường VNSOC_MODAL_GPU chỉ dùng cho phép đo thử).
+  modal_gpu: A10G
   models_dir_laptop: "D:\\ollama\\models"
   # Băm SHA-256 đầy đủ (manifest = sha256 của tệp manifest = 'digest' của /api/tags; weights = lớp application/vnd.ollama.image.model)
   pins:
@@ -101,13 +104,19 @@ local_engine:                          # R2.1 (hội đồng M2, rev-feasibility
                  weights: "d7a2da04a18ef169248da63ffd4de4218338257ba6741e19dcbfaf1e42d3382a",
                  create_from: "configs/ollama/vistral-7b-chat-vnsoc.json",
                  base_tag: "hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0",
-                 base_manifest: "a754ec11de43592968dbb35d5034c1a8cb3bde9f6d1b8b50a5e99c05d82e2c55"}
+                 base_manifest: "a754ec11de43592968dbb35d5034c1a8cb3bde9f6d1b8b50a5e99c05d82e2c55",
+                 # D65: trên Modal tag được dựng lại từ create_from → manifest khác laptop; trọng số + template giống hệt
+                 # (đo 18/11 trên L4 và A10G). Runner chấp nhận ĐÚNG manifest này, ngoài ra từ chối (không cần cờ).
+                 manifest_alt: ["4b59c7da14073d07bfdbb98082d1d2a96ad2ee6357818a488db8d5b9aee0d889"]}
     bge_m3: {tag: "bge-m3:latest", manifest: "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
              weights: "daec91ffb5dd0c27411bd71f29932917c49cf529a641d0168496c3a501e3062c"}
 api_claude:                            # Nhánh KHÁM PHÁ (tác giả chọn 18/11/2026; Addendum 4, trước yêu cầu đầu tiên). Không gộp vào H1–H4/RQ3.
   # Nguồn: https://platform.claude.com/docs/en/about-claude/models/overview (tra 18/11/2026): giá/MTok chuẩn, Batch giảm 50%;
   # 'Reliable knowledge cutoff' và 'Training data cutoff' đều Jun 2026. Không đặt temperature/top_p (mô hình 5.5 trả 400 khi khác mặc định):
-  # giải mã mặc định của nhà cung cấp, một mẫu mỗi câu; thinking tắt; effort thấp nhất; max_tokens 128 như mô hình mở.
+  # giải mã mặc định của nhà cung cấp, một mẫu mỗi câu; thinking tắt; effort thấp nhất.
+  # max_tokens_override 1024 (D65): chạy thử 18/11 với trần 128/384 như mô hình mở → 16/25 (Haiku) và 21/25 (Sonnet) câu bị cắt,
+  # chỉ 10/25 và 5/25 có dòng đáp án (mẫu ANS_LINE của bộ chấm); ở 1024: 0/25 bị cắt, 25/25 có dòng đáp án; prompt giữ nguyên,
+  # chỉ nới trần cho nhánh API (khai ở Addendum 4 §6).
   - key: claude_sonnet_5_5
     provider: anthropic
     model: claude-sonnet-5-5
@@ -116,6 +125,7 @@ api_claude:                            # Nhánh KHÁM PHÁ (tác giả chọn 18
     batch_discount: 0.5
     price_checked: 2026-11-18
     max_tokens: 128
+    max_tokens_override: 1024
     thinking: {type: between_tools}    # = thinking tắt trên Sonnet 5.5 ('disabled' trả 400)
     effort: low
     cutoff_used: "2026-06-01"
@@ -128,6 +138,7 @@ api_claude:                            # Nhánh KHÁM PHÁ (tác giả chọn 18
     batch_discount: 0.5
     price_checked: 2026-11-18
     max_tokens: 128
+    max_tokens_override: 1024
     thinking: {type: disabled}         # nhận ở effort <= high
     effort: low
     cutoff_used: "2026-06-01"

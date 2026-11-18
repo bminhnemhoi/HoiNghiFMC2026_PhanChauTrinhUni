@@ -54,12 +54,32 @@ def test_low_stakes_rule():
           "decoy": [], "superseded": []}
     r = ar.low_stakes(bp)                                                    # 140/90 vs 130/80: not low-stakes
     assert r["rel_diff"] == pytest.approx(10 / 90) and not r["low_stakes"]
-    # procedural criteria kept: slot 'procedure', or a duration in seconds or minutes
+    # review M2 round 2 (rev-clinician major 3): no slot branch — a short duration with a large gap is not low-stakes,
+    # and a high-acuity atom is never low-stakes
     puff = _num_atom("p", 30, 60, unit="s", slot="duration")
     r = ar.low_stakes(puff)
-    assert r["low_stakes"] and r["low_stakes_by_slot"] and not r["low_stakes_by_reldiff"]
-    assert ar.low_stakes(_num_atom("pr", 5, 10, unit="min", slot="procedure"))["low_stakes_by_slot"]
+    assert not r["low_stakes"] and not r["low_stakes_by_slot"]
+    hi = dict(_num_atom("h", 100, 120, unit="mg", slot="dose"), acuity="high")
+    assert not ar.low_stakes(hi)["low_stakes"]
+    assert not ar.low_stakes(_num_atom("pr", 5, 6, unit="min", slot="procedure"))["low_stakes"]   # never by slot
     assert not ar.low_stakes(_num_atom("c", 5, 5))["low_stakes"]
+
+
+def test_one_sided_rules():
+    # foreign minimum met by the MoH value (rev-clinician major 2c)
+    a = _num_atom("o", 28, 25, unit="g", slot="dose")
+    a["foreign"][0]["values"][0]["cmp"] = ">="
+    assert ar.one_sided_satisfied(a)
+    b = _num_atom("o2", 20, 25, unit="g", slot="dose")
+    b["foreign"][0]["values"][0]["cmp"] = ">="
+    assert not ar.one_sided_satisfied(b)                       # MoH 20 g does not meet 'at least 25 g'
+    # MoH bound met by the foreign value (round-2 referee): 'not more than 7 days' vs 5 days
+    c = _num_atom("m", 7, 5, unit="day", slot="duration", cmp="<=")
+    assert ar.moh_bound_met(c)
+    d = _num_atom("m2", 7, 10, unit="day", slot="duration", cmp="<=")
+    assert not ar.moh_bound_met(d)                             # 10 days exceeds the MoH maximum
+    e = _num_atom("m3", 7, 5, unit="%", slot="target", cmp="<")
+    assert not ar.moh_bound_met(e)                             # targets: a value inside a bound is another cut-off
 
 
 # ------------------------------------------------------------------ B.20 (rev-methods#5)
@@ -203,6 +223,27 @@ def test_label4_strict_and_h1_strict():
     assert fp.iloc[0] is True and fp.iloc[1] is True and pd.isna(fp.iloc[2])
     _named(atoms["y"], "Liều azithromycin (trẻ em)")
     assert sm.label4_strict(fr, atoms, drugs=DRUGS).iloc[0] is False
+
+
+def test_symmetric_strict_withdraws_decoy_matches_too():
+    # review M2 round 2 (rev-novelty#1): the decoy baseline gets the same strictness as label 4
+    df = cf.simulate_study(4, n_families=30, atoms_per_family=4, models=2)
+    cell = df["condition"].eq("A1") & df["language"].eq("vi") & df["has_decoy"] & df["conflict_status"].eq("conflict")
+    lab4, dec = df.index[df["label"].eq(4) & cell], df.index[df["decoy_match"].astype(bool) & cell]
+    strict = pd.Series(np.nan, index=df.index, dtype=object)
+    strict.loc[lab4] = True
+    dstrict = pd.Series(np.nan, index=df.index, dtype=object)
+    dstrict.loc[dec] = True
+    dstrict.loc[dec[:5]] = False
+    r = sm.h1_strict(df, strict, n_boot=99, dstrict=dstrict)
+    assert r["n_decoy_not_strict"] == 5 and r["strict"]["pi_decoy"] == pytest.approx(r["registered"]["pi_decoy"])
+    assert r["strict_symmetric"]["pi_decoy"] < r["registered"]["pi_decoy"]
+    # parsed-value test on the decoy side, scope 'all'
+    atoms = {"x": _num_atom("x", 100, 150, unit="mg", decoy=50), "y": _num_atom("y", 50, 300, unit="mg")}
+    fr = pd.DataFrame({"atom_id": ["x", "x"], "label": [5, 5], "format": ["short"] * 2, "decoy_match": [True, False],
+                       "parsed": [(repr(nv.Num(50.0, 50.0, "mg")),), (repr(nv.Num(70.0, 70.0, "mg")),)]})
+    d = sm.decoy_strict(fr, atoms, scope="all")
+    assert d.iloc[0] is False and pd.isna(d.iloc[1])          # 50 mg is an MoH value of atom y: withdrawn
 
 
 # ------------------------------------------------------------------ weighting (rev-methods#3)

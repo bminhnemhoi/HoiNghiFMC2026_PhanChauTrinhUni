@@ -159,8 +159,8 @@ def parse_anthropic_result(item: dict) -> dict:
             "stop_reason": why, "model": msg.get("model"), "error": err}
 
 
-def anthropic_upper_bound_usd(entries: list[dict], cfg: dict, chars_per_token: float = 2.0) -> float:
-    """Reservation for budget.reserve(): input at 2 characters per token (conservative for Vietnamese) and every
+def anthropic_upper_bound_usd(entries: list[dict], cfg: dict, chars_per_token: float = 1.4) -> float:
+    """Reservation for budget.reserve(): input at 1.4 characters per token (smoke 18/11: 1.64 on these prompts) and every
     answer at max_tokens, at the batch price."""
     chars = sum(len(json.dumps(e["params"]["messages"], ensure_ascii=False)) for e in entries)
     tin = chars / chars_per_token
@@ -197,7 +197,8 @@ def anthropic_build(requests_path: str, model_key: str, out: str, limit: int = 0
         if cid in cmap:
             raise ValueError(f"trùng custom_id {cid}")
         cmap[cid] = r["request_id"]
-        entries.append(anthropic_request(cid, cfg, r["messages"], (r.get("sampling") or {}).get("max_tokens")))
+        entries.append(anthropic_request(cid, cfg, r["messages"], cfg.get("max_tokens_override")
+                                         or (r.get("sampling") or {}).get("max_tokens")))
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     Path(out).write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries), encoding="utf-8")
     Path(out + ".map.json").write_text(json.dumps(cmap, ensure_ascii=False), encoding="utf-8")

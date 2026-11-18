@@ -121,6 +121,28 @@ def verify_frozen(root: Path) -> dict:
         if sums.get(name) != got:
             raise RuntimeError(f"{name}: SHA-256 {got[:12]} khác SHA256SUMS ({str(sums.get(name))[:12]})")
         out[name] = got
+    # every other line too (review M2 round 2 integrity audit D5): frozen files always; raw PDFs when present
+    # (data/raw is not committed); the one mislabelled line of the freeze commit is resolved through
+    # configs/registered_inputs.yaml frozen_sums_errata
+    try:
+        from vnsoc.run.engine import registered_inputs
+
+        relabel = registered_inputs(root).get("frozen_sums_errata") or {}
+    except FileNotFoundError:
+        relabel = {}
+    for name, h in sums.items():
+        if name in out:
+            continue
+        target = relabel.get(name, name)
+        p = (root / "data" / target) if target.startswith("raw/") else (fzd / target)
+        if not p.exists():
+            if target.startswith("raw/"):
+                continue
+            raise RuntimeError(f"{name}: tệp đóng băng không có")
+        got = _sha256(p)
+        if got != h:
+            raise RuntimeError(f"{name} ({target}): SHA-256 {got[:12]} khác SHA256SUMS ({h[:12]})")
+        out[name] = got
     frozen_g = yaml.safe_load((fzd / "grading_v1.yaml").read_text(encoding="utf-8"))
     live_g = yaml.safe_load((root / "configs" / "grading.yaml").read_text(encoding="utf-8"))
     if frozen_g != live_g:
@@ -146,8 +168,8 @@ def load_errata(root: Path | None = None) -> tuple[dict, dict]:
     optional column reason. They never change the primary analysis; run_main(exclude_atoms=..., ...) is the
     registered sensitivity analysis."""
     d = paths(root).root / "data" / "interim"
-    return _read_ids_csv(d / "errata_atoms_v1.csv", "atom_id"), _read_ids_csv(d / "errata_questions_v1.csv",
-                                                                             "question_id")
+    atoms_f = d / "errata_atoms_v2.csv" if (d / "errata_atoms_v2.csv").exists() else d / "errata_atoms_v1.csv"
+    return _read_ids_csv(atoms_f, "atom_id"), _read_ids_csv(d / "errata_questions_v1.csv", "question_id")
 
 
 def _passage_flags(root: Path) -> dict:
@@ -261,13 +283,18 @@ def load_frozen(root=None, *, verify: bool = True) -> Frozen:
     if not rs_path.exists():
         rs_path = r / "data" / "interim" / "runset_v1.json"
     runset = json.loads(rs_path.read_text(encoding="utf-8"))
+    if verify:              # review M2 round 2 (rev-methods#8): registered analysis inputs, never silently skipped
+        from vnsoc.run.engine import verify_registered
+
+        verify_registered("analysis", r)
     gv = {}
     for n, sfx in ((1, ""), (2, "_2")):
         p = r / "data" / "interim" / f"grader_validation_atoms{sfx}.json"
-        if p.exists():
-            for ids in json.loads(p.read_text(encoding="utf-8"))["strata"].values():
-                for i in ids:
-                    gv[i] = n
+        if not p.exists():
+            raise FileNotFoundError(f"thiếu danh sách mẩu kiểm bộ chấm {p.name} (D58: các mẩu này bị loại khỏi phân tích)")
+        for ids in json.loads(p.read_text(encoding="utf-8"))["strata"].values():
+            for i in ids:
+                gv[i] = n
     issued = {}
     man = fzd / "manifest_v1.jsonl"
     if man.exists():
@@ -281,10 +308,17 @@ def load_frozen(root=None, *, verify: bool = True) -> Frozen:
 
 # ------------------------------------------------------------------ run records
 def read_run_records(files: Iterable[str | Path]) -> list[dict]:
-    """RunRecords from JSONL or JSONL.gz files (data/runs/...)."""
+    """RunRecords from JSONL or JSONL.gz files (data/runs/...). Main-study output files (data/runs/open/,
+    data/runs/claude/raw/main_*) are read only after the recorded unlocking event (Addendum 4 Annex A §6;
+    vnsoc.analysis.unlock)."""
+    from vnsoc.analysis import unlock
+
+    files = [Path(f) for f in files]
+    if any(unlock.is_main_output(f) for f in files):
+        unlock.require_unlocked()
     out = []
     for f in files:
-        out += _jsonl(Path(f))
+        out += _jsonl(f)
     return out
 
 

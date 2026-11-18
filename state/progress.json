@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-11-18T14:56:41+07:00",
+ "updated": "2026-11-18T20:26:54+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -128,7 +128,11 @@
   "T5.6C",
   "HG4.13",
   "HG4.14",
-  "HG4.15"
+  "HG4.15",
+  "HG4.16",
+  "HG4.17",
+  "R2.12",
+  "HGM2"
  ],
  "tasks": {
   "T0.1": {
@@ -2078,6 +2082,11 @@
      "t": "2026-10-26T08:54:01+07:00",
      "event": "wait_for",
      "note": "R2.11"
+    },
+    {
+     "t": "2026-11-18T20:26:54+07:00",
+     "event": "wait_for",
+     "note": "HGM2"
     }
    ],
    "note": "",
@@ -2094,7 +2103,8 @@
     "R2.8",
     "R2.9",
     "R2.10",
-    "R2.11"
+    "R2.11",
+    "HGM2"
    ]
   },
   "T4.8": {
@@ -2388,10 +2398,18 @@
    "timeout_s": null,
    "gate": null,
    "status": "pending",
-   "history": [],
+   "history": [
+    {
+     "t": "2026-11-18T17:58:14+07:00",
+     "event": "wait_for",
+     "note": "HG4.16"
+    }
+   ],
    "note": "",
    "source": "plan",
-   "extra_depends": []
+   "extra_depends": [
+    "HG4.16"
+   ]
   },
   "T5.3": {
    "id": "T5.3",
@@ -2417,10 +2435,18 @@
    "timeout_s": null,
    "gate": null,
    "status": "pending",
-   "history": [],
+   "history": [
+    {
+     "t": "2026-11-18T17:58:14+07:00",
+     "event": "wait_for",
+     "note": "HG4.16"
+    }
+   ],
    "note": "",
    "source": "plan",
-   "extra_depends": []
+   "extra_depends": [
+    "HG4.16"
+   ]
   },
   "T5.4": {
    "id": "T5.4",
@@ -2502,8 +2528,14 @@
    "skippable": true,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "skipped",
+   "history": [
+    {
+     "t": "2026-11-18T16:30:57+07:00",
+     "event": "skip",
+     "note": "Thay bằng nhánh khám phá Claude T5.6C (tác giả quyết 18/11/2026, D61; Addendum 4 §6)"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -2530,8 +2562,14 @@
    "skippable": true,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "skipped",
+   "history": [
+    {
+     "t": "2026-11-18T16:30:57+07:00",
+     "event": "skip",
+     "note": "A5/A6 không chạy theo DR6 (tác giả quyết 26/10/2026, D60; Addendum 3)"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -3964,7 +4002,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "blocked",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:54+07:00",
@@ -3975,6 +4013,16 @@
      "t": "2026-11-18T13:51:04+07:00",
      "event": "block",
      "note": "Đo thông lượng cần máy rảnh: 18/11 RAM trống 0,5/15,7 GB, pagefile làm C: còn 0 GB, D: < 1 GB → số đo không đại diện, đã dừng 2 lần. Cần HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) và khởi động lại máy; Claude chạy lại scripts/bench_r22.py ngay sau đó."
+    },
+    {
+     "t": "2026-11-18T17:58:04+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T17:58:05+07:00",
+     "event": "done",
+     "note": "Đo lại trên Modal 18/11 (laptop quá tải, không đại diện): 3 mô hình × 5 ô × 30 câu mẩu kiểm bộ chấm, L4 + A10G; dự báo v3 A10G tuần tự 16,2 giờ GPU, 24,07 USD (P90 24,92; không đệm prompt 38,70); D65 + Addendum 4 §5; DR6/D60 giữ nguyên"
     }
    ],
    "note": "Đo thông lượng cần máy rảnh: 18/11 RAM trống 0,5/15,7 GB, pagefile làm C: còn 0 GB, D: < 1 GB → số đo không đại diện, đã dừng 2 lần. Cần HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) và khởi động lại máy; Claude chạy lại scripts/bench_r22.py ngay sau đó.",
@@ -4003,7 +4051,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "blocked",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:54+07:00",
@@ -4019,6 +4067,16 @@
      "t": "2026-11-18T14:03:48+07:00",
      "event": "block",
      "note": "Addendum 4 đã viết §1–4, 6, 7, 9, 10, 11.2–11.5, 12, 13 (công thức), 14, 15 (prereg/addenda/2026-11-18_addendum_4_pre_run.md). Còn chờ: (a) agent nền — lực mẫu/cỡ tập (§8), giá trị §13, kết quả kiểm AI A/B/trọng tài cho errata mẩu, MCQ, cặp partial (§11) — Claude tự gỡ chặn khi có; (b) §5 dự báo GPU cần phép đo thông lượng R2.2, mà R2.2 chờ người dùng làm HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) + khởi động lại máy."
+    },
+    {
+     "t": "2026-11-18T17:59:50+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T17:59:50+07:00",
+     "event": "done",
+     "note": "Addendum 4 đủ §1–15: §5 (đo Modal L4/A10G, tái lập, phần cứng A10G tuần tự, dự báo v3 24,07 USD P90 24,92, ngưỡng vượt + thứ tự hành động, DR6 giữ), §6 (Claude 1.024 token, chi phí, chia khúc + quy tắc dừng), §4 (hàng đợi gom cửa sổ); chỉ còn ô trần Modal do tác giả điền qua HG4.16 trước HG4.14"
     }
    ],
    "note": "Addendum 4 đã viết §1–4, 6, 7, 9, 10, 11.2–11.5, 12, 13 (công thức), 14, 15 (prereg/addenda/2026-11-18_addendum_4_pre_run.md). Còn chờ: (a) agent nền — lực mẫu/cỡ tập (§8), giá trị §13, kết quả kiểm AI A/B/trọng tài cho errata mẩu, MCQ, cặp partial (§11) — Claude tự gỡ chặn khi có; (b) §5 dự báo GPU cần phép đo thông lượng R2.2, mà R2.2 chờ người dùng làm HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) + khởi động lại máy.",
@@ -4383,7 +4441,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "blocked",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:54:00+07:00",
@@ -4394,6 +4452,16 @@
      "t": "2026-11-18T13:51:05+07:00",
      "event": "block",
      "note": "Cần tác giả duyệt dùng Modal: workspace thong2206hiuu (profile vnsoc) đã dùng 28,59 USD credit tháng 11 cho app zaic-dm-* (dự án khác), còn ~1,4 USD nếu gói 30 USD/tháng; credit nạp lại 1/12. Cần: trần USD đồng ý (đề xuất 20 USD vào tháng 12) và xác nhận không dùng workspace này cho dự án khác trong thời gian chạy."
+    },
+    {
+     "t": "2026-11-18T17:58:05+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T17:58:05+07:00",
+     "event": "done",
+     "note": "Mọi mô hình chạy Modal một loại GPU (không trộn phần cứng) → kiểm tương đương laptop–Modal không còn cần; đo tái lập: L4 tuần tự cùng thứ tự 150/150 giống hệt; song song 4 nhãn 113/117; L4–A10G nhãn 95,8%; laptop–Modal 109/116; laptop–laptop 55/58; vistral manifest Modal khác, trọng số + template khớp (D65, LOG 18/11)"
     }
    ],
    "note": "Cần tác giả duyệt dùng Modal: workspace thong2206hiuu (profile vnsoc) đã dùng 28,59 USD credit tháng 11 cho app zaic-dm-* (dự án khác), còn ~1,4 USD nếu gói 30 USD/tháng; credit nạp lại 1/12. Cần: trần USD đồng ý (đề xuất 20 USD vào tháng 12) và xác nhận không dùng workspace này cho dự án khác trong thời gian chạy.",
@@ -4422,7 +4490,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "blocked",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:54:01+07:00",
@@ -4433,6 +4501,16 @@
      "t": "2026-11-18T14:04:13+07:00",
      "event": "block",
      "note": "KHÔNG cần người dùng. Văn bản trả lời review/M2/response.md đã có bản nháp; chốt khi các R2.x xong."
+    },
+    {
+     "t": "2026-11-18T17:59:51+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T17:59:51+07:00",
+     "event": "done",
+     "note": "review/M2/response.md: mọi yêu cầu XONG hoặc giải trình; còn chờ người: đồng tác giả kiểm (HG4.13), tải OSF (HG4.14/HG4.15)"
     }
    ],
    "note": "KHÔNG cần người dùng. Văn bản trả lời review/M2/response.md đã có bản nháp; chốt khi các R2.x xong.",
@@ -4767,11 +4845,18 @@
      "t": "2026-11-18T13:21:29+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T19:24:47+07:00",
+     "event": "wait_for",
+     "note": "HG4.17"
     }
    ],
    "note": "",
    "source": "dynamic",
-   "extra_depends": []
+   "extra_depends": [
+    "HG4.17"
+   ]
   },
   "HG4.13": {
    "id": "HG4.13",
@@ -4831,11 +4916,18 @@
      "t": "2026-11-18T14:30:56+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-18T19:51:31+07:00",
+     "event": "wait_for",
+     "note": "R2.12"
     }
    ],
    "note": "",
    "source": "dynamic",
-   "extra_depends": []
+   "extra_depends": [
+    "R2.12"
+   ]
   },
   "HG4.15": {
    "id": "HG4.15",
@@ -4859,6 +4951,138 @@
    "history": [
     {
      "t": "2026-11-18T14:31:22+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.16": {
+   "id": "HG4.16",
+   "title": "Duyệt Modal cho chạy chính: A10G tuần tự, trần USD, chạy từ 01/12/2026",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [
+    "configs/budget.yaml"
+   ],
+   "acceptance": "Người dùng gõ XONG HG4.16 <trần USD> (ví dụ: XONG HG4.16 30); Claude ghi trần vào configs/budget.yaml modal.cap_usd, điền Addendum 4 §5 (trần + ngày) trước khi tải OSF (HG4.14), ghi DECISIONS",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Tài khoản: Modal workspace thong2206hiuu (profile vnsoc). Tháng 11/2026 đã dùng ~29,2/30 USD credit (28,73 cho dự án zaic-dm-*, phần còn lại là dự án này; đo 18/11 hết 1,10 USD). Credit tháng 12 nạp lại 01/12. Dự báo chạy chính (3 mô hình mở, 78.360 yêu cầu, A10G, 1 yêu cầu/lần để tái lập tuyệt đối): ~24 USD (P90 ~25); xấu nhất nếu không dùng lại được đệm prompt: ~39 USD. Đề xuất trần 30 USD (= credit tháng 12; runner tự dừng trước trần; kiểm vượt sau 10% mẫu). Việc cần làm: (1) chọn trần; (2) không chạy dự án zaic-dm-* trên workspace này trong 01–03/12 (để credit đủ); (3) nếu muốn cho phép vượt credit: kiểm thẻ thanh toán trên modal.com/settings (không bắt buộc với trần 30). Gõ: XONG HG4.16 30",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T17:58:14+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.17": {
+   "id": "HG4.17",
+   "title": "Đặt giới hạn chi tiêu Claude Console ≥ 36 USD (thay mức 25 USD đã cũ trong hướng dẫn HG4.11)",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [],
+   "acceptance": "Người dùng gõ XONG HG4.17 <mức đã đặt, ≥ 36>; Claude kiểm bằng api_batch ping (miễn phí) và ghi vào state/gates",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Dự báo nhánh Claude đã sửa sau chạy thử 18/11 (giới hạn 1.024 token): Haiku 1,44 + Sonnet 31,19 = 32,63 USD (P90 ~34), cộng 0,11 USD đã chi; trần API của dự án 40 USD. Nếu giới hạn Console thấp hơn (ví dụ 25 USD như hướng dẫn HG4.11 cũ), lô Sonnet sẽ bị nhà cung cấp chặn giữa khúc. Việc cần làm: platform.claude.com → Settings → Limits → đặt giới hạn chi tiêu tháng 36–40 USD. Không dán khóa vào chat. Gõ: XONG HG4.17 36",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T19:24:47+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "R2.12": {
+   "id": "R2.12",
+   "title": "Chốt Addendum 4 trước khi tải OSF: điền trần Modal (HG4.16), tên bài (HGM2), băm errata v2; không còn ô [__]",
+   "phase": "P4",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "HG4.16",
+    "HGR2.4"
+   ],
+   "outputs": [],
+   "acceptance": "prereg/addenda/2026-11-18_addendum_4_pre_run.md không còn '[__]', '[TITLE' hay '[ERRATA_V2_SHA]'; configs/budget.yaml modal.cap_usd = trần tác giả đặt; SHA-256 của Addendum 4 và Phụ lục A ghi vào state/gates/HG4.14_files.txt; D-entry ghi quyết định",
+   "check": "! grep -q '\\[__\\]\\|\\[TITLE\\|\\[ERRATA_V2_SHA\\]' prereg/addenda/2026-11-18_addendum_4_pre_run.md",
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T19:51:31+07:00",
+     "event": "add",
+     "note": ""
+    },
+    {
+     "t": "2026-11-18T20:26:54+07:00",
+     "event": "wait_for",
+     "note": "HGM2"
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": [
+    "HGM2"
+   ]
+  },
+  "HGM2": {
+   "id": "HGM2",
+   "title": "Quyết định sau hội đồng M2 (vòng 2 CẦN SỬA 6,44/7,0; không lỗi chết người) — chấp nhận bản sửa, chọn tên bài, có thêm phần D hay không",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [],
+   "acceptance": "Người dùng gõ một dòng: XONG HGM2 <A hoặc B> tên=<1 hoặc 2> phầnD=<có hoặc không>; Claude ghi quyết định vào review/M2_r2/response.md và DECISIONS, điền tên bài vào Addendum 4 §16 (R2.12)",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Hội đồng AI vòng 2: CẦN SỬA (6,44/7,0; 0 lỗi chết người; 0 bác bỏ). Sau vòng 2 Claude đã sửa MỌI mục major (review/M2_r2/response.md): pin manifest vistral + chặn GPU/song song/tệp chưa đăng ký; băm mọi đầu vào chạy; thứ tự hàng đợi ngẫu nhiên có seed; dự báo sửa (28,7 USD, P90 29,9); errata kiểm lại lần 2 (51 mẩu, A/B κ 0,69); quy tắc 'chênh số nhỏ' sửa; điểm đảo chiều thay cận xấu nhất; nhãn 4 chặt đối xứng; quy tắc diễn đạt kết quả §16; mở khóa có ngày (04/12, muộn nhất 11/12); bật log-prob (bản đăng ký yêu cầu, trước đây bị thiếu); tái lập: chỉ qwen tuyệt đối, sailor2/vistral trùng nhãn 97–98%. LỰA CHỌN A (khuyến nghị): chấp nhận và đi tiếp → Claude chốt Addendum (R2.12) → bạn tải OSF (HG4.15, HG4.14) → chạy từ 01/12. Được: kịp lịch nộp 01/2027; mất: không có vòng phản biện thứ 3 của AI (quy trình không cho). LỰA CHỌN B: dừng để nhờ người thật (giảng viên hướng dẫn hoặc bác sĩ) đọc Addendum 4 trước khi tải OSF. Được: thêm một lớp kiểm của người; mất: lùi lịch, có thể không kịp chạy trong credit tháng 12. TÊN BÀI: 1 = tên đăng ký 'Whose Standard of Care? Jurisdictional Defaults, Guideline Staleness and Certified Abstention of LLMs on Vietnamese Ministry of Health Guidelines'; 2 (khuyến nghị) = 'Whose Standard of Care? Attributing Deviations of Small Open-Weight Language Models From Vietnamese Ministry of Health Guidelines to Foreign and Superseded Sources: Preregistered Audit Study'. PHẦN D (tùy chọn): thêm vào gói đồng tác giả ~30 bản ghi nước ngoài của tập H1 để người kiểm giá trị/đơn vị/quần thể theo URL đã lưu — được: phía nước ngoài có người kiểm (nguồn lỗi lớn nhất); mất: đồng tác giả thêm khoảng 1–1,5 giờ, Claude phải dựng lại gói zip trước khi bạn gửi (HG4.13). Không chọn D thì bài ghi rõ phía nước ngoài chỉ AI kiểm. Ví dụ: XONG HGM2 A tên=2 phầnD=không",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-11-18T20:26:54+07:00",
      "event": "add",
      "note": ""
     }

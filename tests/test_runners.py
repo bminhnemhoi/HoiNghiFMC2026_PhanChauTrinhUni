@@ -57,6 +57,13 @@ def test_build_main_matrix_seeds_and_queue_order():
     assert all(x.startswith("A-2|") for x in m1[:first_a1])
     a2_ids = [x for x in m1 if x.startswith("A-2|")]
     assert not any(x.endswith(("|1", "|2")) for x in a2_ids[:3])                          # greedy first
+    # one model load per context window inside each block (num_ctx 4096 for A0/A1/A3/MCQ, 8192 for A2)
+    by_rid = {r["request_id"]: r for r in reqs}
+    for blk in ([x for x in a2_ids], [x for x in m1 if x.startswith("A-1|")]):
+        ctx = [by_rid[x]["num_ctx"] for x in blk]
+        assert sum(1 for i in range(1, len(ctx)) if ctx[i] != ctx[i - 1]) == 1, ctx
+    s = [x for x in a2_ids if not x.endswith("|0")]                                      # samples consecutive
+    assert s == [f"A-2|short|vi|A2|m1|{k}" for k in range(1, 6)]
     meta = {m["request_id"]: m for m in index}
     assert meta["A-1|short|vi|A2|m1|0"]["retrieved_ids"] == list(CHUNKS)
     assert "[P5]" in prompts[meta["A-1|short|vi|A2|m1|0"]["prompt_hash"]][0]["content"]
@@ -176,6 +183,9 @@ def test_main_stage_requests_blocked_until_gate(tmp_path, monkeypatch):
         ollama_local.run(str(_reqs(tmp_path, "main")), "qwen3_8b", str(tmp_path / "raw.jsonl"))
     assert not seen
     monkeypatch.setattr(engine, "gate_done", lambda gate=engine.MAIN_GATE, root=None: True)
+    with pytest.raises(engine.InputChanged):                       # gate done, but not the registered request file
+        ollama_local.run(str(_reqs(tmp_path, "main")), "qwen3_8b", str(tmp_path / "raw.jsonl"))
+    monkeypatch.setattr(engine, "require_registered_request_file", lambda path, root=None: None)
     assert ollama_local.run(str(_reqs(tmp_path, "main")), "qwen3_8b", str(tmp_path / "raw.jsonl"))["requests"] == 6
 
 
@@ -214,8 +224,8 @@ def test_anthropic_entries_and_parsing():
         "type": "error", "error": {"type": "invalid_request_error", "message": "bad"}}}})
     assert err["error"].startswith("errored") and "invalid_request_error" in err["error"]
     big = api_batch.anthropic_request(cid, cfg, [{"role": "user", "content": "x" * 20000}])
-    ub = api_batch.anthropic_upper_bound_usd([big], cfg)          # 10k input tokens + 128 output at batch price
-    assert ub == pytest.approx((10000 * 2.0 + 128 * 10.0) / 1e6 * 0.5, rel=0.01)
+    ub = api_batch.anthropic_upper_bound_usd([big], cfg)          # 20k chars at 1.4 chars/token + 128 output, batch price
+    assert ub == pytest.approx((20000 / 1.4 * 2.0 + 128 * 10.0) / 1e6 * 0.5, rel=0.01)
     assert api_batch.anthropic_cost(1_000_000, 100_000, cfg) == pytest.approx(1.5)
 
 
@@ -237,3 +247,72 @@ def test_modal_ledger_and_cap(tmp_path, monkeypatch):
     assert mo.cap_usd() > 0
     s = mo._spec("vistral_7b")
     assert s["pin"]["create"]["model"] == "vistral-7b-chat-vnsoc" and s["pin"]["weights"].startswith("d7a2da04a18e")
+
+
+def test_main_queue_uses_seeded_random_atom_order():
+    import random
+
+    ids = [f"A-{i}" for i in range(1, 9)]
+    qs = [_q(a, atom_id=a, oracle_passage_id=None) for a in ids]
+    atoms = {a: dict(ATOM, atom_id=a) for a in ids}
+    retr = {f"{a}|short|vi": list(CHUNKS) for a in ids}
+    reqs, _, _, _ = plan.build_main(qs, atoms, {}, retr, CHUNKS, ["m1"], signal_models=())
+    first4096 = [r["request_id"].split("|")[0] for r in reqs if r["num_ctx"] == 4096]
+    seen = list(dict.fromkeys(first4096))
+    want = sorted(ids)
+    random.Random(plan.QUEUE_SEED).shuffle(want)
+    assert seen == want and seen != sorted(ids)
+
+
+def test_collect_claude_records_carry_the_call_sent():
+    # review M2 round 2 (rev-editor#6): temperature not set (provider default), 1,024 tokens, stop reason normalised
+    from vnsoc.run import collect
+
+    meta = {"r1": {"model_key": "claude_haiku_5_5", "atom_id": "A-1", "question_id": "A-1|short|vi", "format": "short",
+                   "language": "vi", "condition": "A1", "sample_idx": 0, "temperature": 0.0, "max_tokens": 128,
+                   "prompt_hash": "h", "retrieved_ids": []}}
+    row = {"request_id": "r1", "outputs": ["... ĐÁP ÁN: 5 mg"], "tokens_in": 10, "tokens_out": [1024],
+           "done_reason": ["max_tokens"], "options": {"model": "claude-haiku-5-5", "max_tokens": 1024},
+           "engine": "anthropic claude-haiku-5-5-20261001 message-batch msgbatch_x", "error": None}
+    rec = collect.records(meta, [row], "claude-haiku-5-5", "anthropic_batch", "2026-11-18")[0]
+    assert rec["temperature"] is None and rec["max_tokens"] == 1024 and rec["finish_reason"] == "length"
+    assert rec["model_version"] == "claude-haiku-5-5-20261001"
+
+
+def test_registered_inputs_refuse_changed_files(tmp_path, monkeypatch):
+    # review M2 round 2 (rev-editor#3, rev-methods#8): a changed or unregistered input stops the run
+    import yaml
+
+    from vnsoc.paths import paths
+
+    root = tmp_path
+    (root / "configs").mkdir()
+    (root / "data" / "runs" / "main" / "requests").mkdir(parents=True)
+    req = root / "data" / "runs" / "main" / "requests" / "requests.jsonl"
+    req.write_text('{"request_id": "x"}\n', encoding="utf-8")
+    h = engine.file_sha256(req)
+    (root / "configs" / "registered_inputs.yaml").write_text(
+        yaml.safe_dump({"runs": {"data/runs/main/requests/requests.jsonl": h}}), encoding="utf-8")
+    monkeypatch.setattr("vnsoc.paths.paths", lambda r=None: paths(root))
+    engine.require_registered_request_file(req, root=root)
+    req.write_text('{"request_id": "y"}\n', encoding="utf-8")
+    with pytest.raises(engine.InputChanged):
+        engine.require_registered_request_file(req, root=root)
+    other = root / "data" / "runs" / "main" / "requests" / "other.jsonl"
+    other.write_text("", encoding="utf-8")
+    with pytest.raises(engine.InputChanged):
+        engine.require_registered_request_file(other, root=root)
+
+
+def test_logprobs_requested_and_answer_span_mean():
+    # registration §2.5 'Record per call' (mean token log-probability of the answer span); review M2 round 2
+    body = engine.chat_body({"messages": [], "sampling": {"temperature": 0.0}}, "qwen3:8b", 4096, False)
+    assert body["logprobs"] is True and "logprobs" not in body["options"]
+    js = {"logprobs": [{"token": "Liều ", "logprob": -0.1}, {"token": "là 5 mg.\n", "logprob": -0.2},
+                       {"token": "ĐÁP ÁN:", "logprob": -0.3}, {"token": " 5", "logprob": -1.0},
+                       {"token": " mg", "logprob": -0.5}]}
+    tl = engine.token_logprobs(js)
+    text = "".join(t for t, _ in tl)
+    assert engine.answer_logprob(text, tl) == pytest.approx((-1.0 - 0.5) / 2)     # only the answer-line value
+    assert engine.answer_logprob("không có dòng đáp án", [["không có dòng đáp án", -0.4]]) == pytest.approx(-0.4)
+    assert engine.token_logprobs({}) is None and engine.answer_logprob(text, None) is None

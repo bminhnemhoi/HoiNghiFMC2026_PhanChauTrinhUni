@@ -400,8 +400,74 @@ def _summ(est: float, boot: np.ndarray, level: float) -> dict:
             "ci_hi": float(np.quantile(b, 1 - a2)), "n_boot": int(len(b))}
 
 
+def _bisect(fn, lo: float, hi: float, increasing: bool, tol: float = 1e-4) -> float:
+    """Root of a monotone step function on [lo, hi] (fn(lo) and fn(hi) of opposite signs)."""
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        if (fn(mid) >= 0) == increasing:
+            hi = mid
+        else:
+            lo = mid
+        if hi - lo < tol:
+            break
+    return (lo + hi) / 2
+
+
+def tipping_points(A0: np.ndarray, K0: np.ndarray, TA: np.ndarray, TK: np.ndarray, mu_0: np.ndarray,
+                   mu_b: np.ndarray, mask: np.ndarray, is4: np.ndarray, isD: np.ndarray,
+                   level: float = cf.CI_LEVEL) -> dict:
+    """Tipping-point analysis of H1 (Addendum 4 §7; review M2 round 2, rev-methods#2), replacing the worst-case bound
+    in reporting. Two one-parameter departures from the audit, everything else at the audit's calibration:
+      ppv_l4      a common PPV p of grader label 4 (E[F | class L4] = p in every L4 stratum of the H1 cell);
+                  p_point: corrected Delta = 0; p_lower: the lower confidence limit of corrected Delta = 0
+                  (bootstrap of clusters and audit, as for Delta). H1's corrected lower limit stays above 0 for
+                  every PPV above p_lower.
+      decoy_miss  a common rate q of true decoy matches among answers the grader did NOT flag (E[D | class != D] = q);
+                  q_point: Delta = 0; q_lower: the lower limit of Delta = 0; H1's corrected lower limit stays above
+                  0 for every miss rate below q_lower.
+    None = not reached in [0, 1] (p: even a PPV of 1 leaves the lower limit <= 0; q: even q = 1 keeps it > 0).
+    'audit' gives the audit's own value of each parameter on the same cell (answer-weighted)."""
+    a2 = (1 - level) / 2
+    m4, mD = is4 * mask, isD * mask
+    n0, nb = float((A0 * mask).sum()), (TA * mask).sum(-1)
+    if n0 <= 0:
+        return {}
+    f_all0 = float((A0 * mu_0[:, 0] * mask).sum())
+    f_oth0 = float((A0 * mu_0[:, 0] * mask * (1 - is4)).sum())
+    d_all0 = float((K0 * mu_0[:, 1] * mask).sum())
+    d_flag0 = float((K0 * mu_0[:, 1] * mD).sum())
+    l4_0, kn_0 = float((A0 * m4).sum()), float((K0 * mask * (1 - isD)).sum())
+    fb_all = (TA * mu_b[:, :, 0] * mask).sum(-1)
+    fb_oth = (TA * mu_b[:, :, 0] * mask * (1 - is4)).sum(-1)
+    db_all = (TK * mu_b[:, :, 1] * mask).sum(-1)
+    db_flag = (TK * mu_b[:, :, 1] * mD).sum(-1)
+    l4_b, kn_b = (TA * m4).sum(-1), (TK * mask * (1 - isD)).sum(-1)
+    ok = nb > 0
+
+    def low_p(p: float) -> float:
+        return float(np.quantile(((fb_oth + p * l4_b - db_all) / nb)[ok], a2))
+
+    def low_q(q: float) -> float:
+        return float(np.quantile(((fb_all - db_flag - q * kn_b) / nb)[ok], a2))
+
+    out = {"label": "sensitivity analysis (Addendum 4 §7): tipping points of corrected Delta"}
+    if l4_0 > 0:
+        p_point = (d_all0 - f_oth0) / l4_0
+        p_lower = (0.0 if low_p(0.0) >= 0 else None if low_p(1.0) < 0 else _bisect(low_p, 0.0, 1.0, True))
+        out["ppv_l4"] = {"p_point": float(p_point) if 0 <= p_point <= 1 else (0.0 if p_point < 0 else None),
+                         "p_lower": p_lower,
+                         "audit": float((A0 * mu_0[:, 0] * m4).sum() / l4_0)}
+    if kn_0 > 0:
+        q_point = (f_all0 - d_flag0) / kn_0
+        q_lower = (None if low_q(1.0) >= 0 else 0.0 if low_q(0.0) < 0 else _bisect(low_q, 0.0, 1.0, False))
+        out["decoy_miss"] = {"q_point": float(q_point) if 0 <= q_point <= 1 else (None if q_point > 1 else 0.0),
+                             "q_lower": q_lower,
+                             "audit": float((K0 * mu_0[:, 1] * mask * (1 - isD)).sum() / kn_0)}
+    return out
+
+
 def corrected_estimates(frame: pd.DataFrame, sample: pd.DataFrame, reference: pd.DataFrame, *,
-                        n_boot: int = 2000, seed: int = cf.BOOT_SEED, level: float = cf.CI_LEVEL,
+                        n_boot: int = cf.N_BOOT, seed: int = cf.BOOT_SEED, level: float = cf.CI_LEVEL,
                         min_sub: int = MIN_SUB, cluster_audit: bool = True) -> dict:
     """Misclassification-corrected pi_f, pi_d, Delta (H1), r_m (H3) and RR_MH (H4) with the naive (grader-label)
     values from the same machinery, simultaneous bootstrap intervals and worst-case values (module docstring).
@@ -449,7 +515,11 @@ def corrected_estimates(frame: pd.DataFrame, sample: pd.DataFrame, reference: pd
             r[kind] = {"delta": _summ(float(d0), db, level), "pi_f": _summ(float(pf0), pfb, level),
                        "pi_d": _summ(float(pd0), pdb, level)}
         pfw, pdw, dw = h1_stats(A.sum(0), K.sum(0), lo[:, 0], hi[:, 1], mask)
-        r["worst_case"] = {"delta": float(dw), "pi_f": float(pfw), "pi_d": float(pdw)}
+        r["worst_case"] = {"delta": float(dw), "pi_f": float(pfw), "pi_d": float(pdw),
+                           "note": "descriptive only; uninformative by construction (review M2 round 2, "
+                                   "rev-methods#2) — the tipping points are reported instead"}
+        r["tipping"] = tipping_points(A.sum(0), K.sum(0), TA, TK, mu_0, mu_b, mask,
+                                      (cal.cls == "L4").astype(float), (cal.cls == "D").astype(float), level)
         res_h1[name] = r
     out["h1"] = res_h1
     out["h1"]["n_responses"] = int(len(h1))

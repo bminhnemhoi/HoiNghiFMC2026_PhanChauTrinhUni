@@ -1,0 +1,26 @@
+# SHA-256 of every input that Addendum 4 registers before the first main-study request (review M2 round 2:
+# rev-editor#3, rev-methods#3d, rev-methods#8). Checked by code: vnsoc.run.engine.verify_registered.
+#   analysis  — read by vnsoc.analysis.build_frame.load_frozen (refuses to build any frame on a missing or changed file)
+#   runs      — the main request set and the Claude request set; the runners refuse stage=main requests unless the
+#               request file (and its prompts file) equals the registered one
+# A changed file needs a new registered value, recorded in docs/DECISIONS.md and an addendum, BEFORE it is used.
+analysis:
+  data/interim/runset_v1.json: 2a2ac781e1077bbe9863b742c38fb0e886dbe00b0063c45c739e41b8e7700e5b
+  data/interim/grader_validation_atoms.json: ac559a99215e04df12321a640715da83e72e08a16d1dfb8873a881810863998e
+  data/interim/grader_validation_atoms_2.json: 97b254bc2510af15a72c9c414ed2b6405a0aeac4e290934ba9573509730f8a34
+  data/interim/errata_questions_v1.csv: fce14ec39630ee525a9bad717ebbe39505be1c9fa7500b50c820ea47998fa86a
+  # errata_atoms: v2 (round-2 AI audit, review/qc/errata_r2) is the analysis input; v1 is kept unchanged for the record
+  data/interim/errata_atoms_v1.csv: a6ce91ae26fe52dbe094e7b908156d9b29c4dea5bcda28cbf6bc8833c6547888
+  data/interim/errata_atoms_v2.csv: 13629d3867c5e9799d6839eed1c17af997ce3908943f2f65218c07c6b5a06bd5
+runs:
+  data/processed/rag/retrieved_v1.jsonl: e38e8f9c27d5e9aef72e2555c12ee8953cc73da60be5e4f328a377bedafc70c9
+  data/runs/main/requests/requests.jsonl: e3d2075df46ad0927dc1c7f6536c664043e468171f359d98fae3e0866178a8db
+  data/runs/main/requests/prompts.jsonl: c944f9308b17c3bf9aeebbdd2aff5a72c8189fc0e58483c3f6d86a5807e2ccb6
+  data/runs/main/requests/index.jsonl: 047a7d3eb7e57e2de2404387e31522df9fc46d35769193af9bb6b54c001c2364
+  results/run_plan.json: 39c8eca4f06368da0b456e78e6bb80a81a0dc2dfaedcfc072efcbe168a30e42e
+  data/runs/claude/requests/requests.jsonl: a7b788c5b28139cb0835e7b10265dc8c3caead4c42c3211a11024c40067766b8
+  data/runs/claude/requests/prompts.jsonl: c944f9308b17c3bf9aeebbdd2aff5a72c8189fc0e58483c3f6d86a5807e2ccb6
+# data/frozen/SHA256SUMS line 'raw/5904_2019.pdf' carries the hash of data/raw/5904_2019__9e6bbe13.pdf, the copy every
+# 5904/2019 atom was extracted from (label error of the freeze commit 6e49b85; no data changed; Addendum 4 §14).
+frozen_sums_errata:
+  raw/5904_2019.pdf: raw/5904_2019__9e6bbe13.pdf

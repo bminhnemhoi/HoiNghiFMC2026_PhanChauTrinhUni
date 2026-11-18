@@ -200,6 +200,8 @@ def strict4_prerun(fz, meta: pd.DataFrame | None = None) -> dict:
                 out[f"strict4.n_h1_subject_{t}"] = sum(1 for a in h1 if subj[a] == t)
                 out[f"strict4.n_h1_param_{t}"] = sum(1 for a in h1 if subj[a] == t and hit[a])
             out["strict4.atoms_param"] = sorted(a for a, v in hit.items() if v)
+            # decoy side of the symmetric strict analysis (review M2 round 2, rev-novelty#1)
+            out["strict4.n_h1_decoy_param"] = sum(1 for a in h1 if _decoy_hit(fz.atoms[a], idx))
             continue
         sfx = "" if scope == "all" else f"_{scope}"
         out[f"strict4.n_h1_foreign_equals_moh{sfx}"] = n_hit
@@ -208,6 +210,18 @@ def strict4_prerun(fz, meta: pd.DataFrame | None = None) -> dict:
         if scope == "all":
             out["strict4.atoms"] = sorted(a for a, v in hit.items() if v)
     return out
+
+
+def _decoy_hit(atom: dict, idx: Mapping, scope: str | None = None) -> bool:
+    """Does the atom's frozen decoy equal, within the atom's tolerance, a current MoH value in the index's scope?"""
+    for d in atom.get("decoy") or []:
+        try:
+            val = ar._item_value(d, atom)
+        except (KeyError, TypeError, ValueError):
+            continue
+        if ar.matches_moh_elsewhere(val, atom, idx, scope) is not None:
+            return True
+    return False
 
 
 def _nearest_hit(atom: dict, idx: Mapping, scope: str | None = None) -> bool:

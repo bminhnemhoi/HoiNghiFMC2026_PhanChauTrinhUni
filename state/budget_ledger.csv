@@ -1,0 +1,9 @@
+timestamp,provider,model,job_id,task,kind,est_usd,actual_usd,note
+2026-11-18T17:12:37+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-48cf9698,T5.6C,reserve,0.0021,,data/runs/claude/smoke/batches/claude_haiku_5_5.jsonl
+2026-11-18T17:12:44+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-4c2ff077,T5.6C,reserve,0.0429,,data/runs/claude/smoke/batches/claude_sonnet_5_5.jsonl
+2026-11-18T17:18:01+07:00,,,claude_haiku_5_5-48cf9698,,settle,,0.0021,msgbatch_01WUg5T3v7pYdceci3tDHapt in=22907 out=3825
+2026-11-18T17:18:08+07:00,,,claude_sonnet_5_5-4c2ff077,,settle,,0.0455,msgbatch_019rvJhY9ck2QWgSLZakH7fj in=22907 out=4513
+2026-11-18T17:19:09+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-e0ff818b,T5.6C,reserve,0.0078,,data/runs/claude/smoke2/batches/claude_haiku_5_5.jsonl
+2026-11-18T17:19:15+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-f13d0149,T5.6C,reserve,0.1555,,data/runs/claude/smoke2/batches/claude_sonnet_5_5.jsonl
+2026-11-18T17:23:03+07:00,,,claude_haiku_5_5-e0ff818b,,settle,,0.0026,msgbatch_01GAeeKrVZbsXqRaes1BAoKk in=22907 out=5960
+2026-11-18T17:23:17+07:00,,,claude_sonnet_5_5-f13d0149,,settle,,0.0606,msgbatch_015D86wx2tWVgwXZCLg9TwCH in=22907 out=7539

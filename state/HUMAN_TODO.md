@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-11-18T14:56:41+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-11-18T20:26:54+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG3.13 — Kiểm lại lần hai 20% mẩu xung đột (độ tin cậy nội bộ) (HẠN 2026-11-22)
 
@@ -72,9 +72,21 @@ Mở https://osf.io/jcwkd → Files → Upload: prereg/addenda/2026-10-25_addend
 
 Xong khi: Người dùng gõ XONG HG4.15 <link OSF addendum_2> <link addendum_3>
 
-## Việc Claude bị chặn, cần bạn gỡ
+## HG4.16 — Duyệt Modal cho chạy chính: A10G tuần tự, trần USD, chạy từ 01/12/2026
 
-- **R2.2** Đính chính dự báo GPU (vistral dùng nhầm benchmark ChatML), đo lại thông lượng num_ctx 8192 n>=30, chọn lại ô Modal, phương án khi vượt: Đo thông lượng cần máy rảnh: 18/11 RAM trống 0,5/15,7 GB, pagefile làm C: còn 0 GB, D: < 1 GB → số đo không đại diện, đã dừng 2 lần. Cần HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) và khởi động lại máy; Claude chạy lại scripts/bench_r22.py ngay sau đó.
-- **R2.3** Addendum 4 (trước chạy chính): kiểm nhãn sau chạy phân tầng theo nhãn×mô hình, hiệu chỉnh phân loại sai cho H1–H4, cỡ tập phân tích thật + lực mẫu M=3, estimand tập chạy + trọng số khám phá, phân tích độ nhạy (khớp quần thể đầy đủ, bản nước ngoài hiện hành, kho tham chiếu đầy đủ), phương án vượt GPU: Addendum 4 đã viết §1–4, 6, 7, 9, 10, 11.2–11.5, 12, 13 (công thức), 14, 15 (prereg/addenda/2026-11-18_addendum_4_pre_run.md). Còn chờ: (a) agent nền — lực mẫu/cỡ tập (§8), giá trị §13, kết quả kiểm AI A/B/trọng tài cho errata mẩu, MCQ, cặp partial (§11) — Claude tự gỡ chặn khi có; (b) §5 dự báo GPU cần phép đo thông lượng R2.2, mà R2.2 chờ người dùng làm HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) + khởi động lại máy.
-- **R2.10** Kiểm tương đương Modal cho vistral_7b (A2 lấy mẫu, có tính giá) + so sánh laptop chạy lại với chính nó: Cần tác giả duyệt dùng Modal: workspace thong2206hiuu (profile vnsoc) đã dùng 28,59 USD credit tháng 11 cho app zaic-dm-* (dự án khác), còn ~1,4 USD nếu gói 30 USD/tháng; credit nạp lại 1/12. Cần: trần USD đồng ý (đề xuất 20 USD vào tháng 12) và xác nhận không dùng workspace này cho dự án khác trong thời gian chạy.
-- **R2.11** Gộp yêu cầu minor hội đồng M2: KHÔNG cần người dùng. Văn bản trả lời review/M2/response.md đã có bản nháp; chốt khi các R2.x xong.
+Tài khoản: Modal workspace thong2206hiuu (profile vnsoc). Tháng 11/2026 đã dùng ~29,2/30 USD credit (28,73 cho dự án zaic-dm-*, phần còn lại là dự án này; đo 18/11 hết 1,10 USD). Credit tháng 12 nạp lại 01/12. Dự báo chạy chính (3 mô hình mở, 78.360 yêu cầu, A10G, 1 yêu cầu/lần để tái lập tuyệt đối): ~24 USD (P90 ~25); xấu nhất nếu không dùng lại được đệm prompt: ~39 USD. Đề xuất trần 30 USD (= credit tháng 12; runner tự dừng trước trần; kiểm vượt sau 10% mẫu). Việc cần làm: (1) chọn trần; (2) không chạy dự án zaic-dm-* trên workspace này trong 01–03/12 (để credit đủ); (3) nếu muốn cho phép vượt credit: kiểm thẻ thanh toán trên modal.com/settings (không bắt buộc với trần 30). Gõ: XONG HG4.16 30
+
+Xong khi: Người dùng gõ XONG HG4.16 <trần USD> (ví dụ: XONG HG4.16 30); Claude ghi trần vào configs/budget.yaml modal.cap_usd, điền Addendum 4 §5 (trần + ngày) trước khi tải OSF (HG4.14), ghi DECISIONS
+
+## HG4.17 — Đặt giới hạn chi tiêu Claude Console ≥ 36 USD (thay mức 25 USD đã cũ trong hướng dẫn HG4.11)
+
+Dự báo nhánh Claude đã sửa sau chạy thử 18/11 (giới hạn 1.024 token): Haiku 1,44 + Sonnet 31,19 = 32,63 USD (P90 ~34), cộng 0,11 USD đã chi; trần API của dự án 40 USD. Nếu giới hạn Console thấp hơn (ví dụ 25 USD như hướng dẫn HG4.11 cũ), lô Sonnet sẽ bị nhà cung cấp chặn giữa khúc. Việc cần làm: platform.claude.com → Settings → Limits → đặt giới hạn chi tiêu tháng 36–40 USD. Không dán khóa vào chat. Gõ: XONG HG4.17 36
+
+Xong khi: Người dùng gõ XONG HG4.17 <mức đã đặt, ≥ 36>; Claude kiểm bằng api_batch ping (miễn phí) và ghi vào state/gates
+
+## HGM2 — Quyết định sau hội đồng M2 (vòng 2 CẦN SỬA 6,44/7,0; không lỗi chết người) — chấp nhận bản sửa, chọn tên bài, có thêm phần D hay không
+
+Hội đồng AI vòng 2: CẦN SỬA (6,44/7,0; 0 lỗi chết người; 0 bác bỏ). Sau vòng 2 Claude đã sửa MỌI mục major (review/M2_r2/response.md): pin manifest vistral + chặn GPU/song song/tệp chưa đăng ký; băm mọi đầu vào chạy; thứ tự hàng đợi ngẫu nhiên có seed; dự báo sửa (28,7 USD, P90 29,9); errata kiểm lại lần 2 (51 mẩu, A/B κ 0,69); quy tắc 'chênh số nhỏ' sửa; điểm đảo chiều thay cận xấu nhất; nhãn 4 chặt đối xứng; quy tắc diễn đạt kết quả §16; mở khóa có ngày (04/12, muộn nhất 11/12); bật log-prob (bản đăng ký yêu cầu, trước đây bị thiếu); tái lập: chỉ qwen tuyệt đối, sailor2/vistral trùng nhãn 97–98%. LỰA CHỌN A (khuyến nghị): chấp nhận và đi tiếp → Claude chốt Addendum (R2.12) → bạn tải OSF (HG4.15, HG4.14) → chạy từ 01/12. Được: kịp lịch nộp 01/2027; mất: không có vòng phản biện thứ 3 của AI (quy trình không cho). LỰA CHỌN B: dừng để nhờ người thật (giảng viên hướng dẫn hoặc bác sĩ) đọc Addendum 4 trước khi tải OSF. Được: thêm một lớp kiểm của người; mất: lùi lịch, có thể không kịp chạy trong credit tháng 12. TÊN BÀI: 1 = tên đăng ký 'Whose Standard of Care? Jurisdictional Defaults, Guideline Staleness and Certified Abstention of LLMs on Vietnamese Ministry of Health Guidelines'; 2 (khuyến nghị) = 'Whose Standard of Care? Attributing Deviations of Small Open-Weight Language Models From Vietnamese Ministry of Health Guidelines to Foreign and Superseded Sources: Preregistered Audit Study'. PHẦN D (tùy chọn): thêm vào gói đồng tác giả ~30 bản ghi nước ngoài của tập H1 để người kiểm giá trị/đơn vị/quần thể theo URL đã lưu — được: phía nước ngoài có người kiểm (nguồn lỗi lớn nhất); mất: đồng tác giả thêm khoảng 1–1,5 giờ, Claude phải dựng lại gói zip trước khi bạn gửi (HG4.13). Không chọn D thì bài ghi rõ phía nước ngoài chỉ AI kiểm. Ví dụ: XONG HGM2 A tên=2 phầnD=không
+
+Xong khi: Người dùng gõ một dòng: XONG HGM2 <A hoặc B> tên=<1 hoặc 2> phầnD=<có hoặc không>; Claude ghi quyết định vào review/M2_r2/response.md và DECISIONS, điền tên bài vào Addendum 4 §16 (R2.12)
+

@@ -74,7 +74,45 @@ def chat_body(req: dict, tag: str, num_ctx: int, think: bool | None = None) -> d
                         "top_p": s.get("top_p", 1.0)}}
     if think is not None:
         body["think"] = think
+    # registration §2.5 'Record per call': the mean token log-probability of the answer span (open models), an RQ3
+    # score feature; Ollama returns per-token log-probabilities when asked (top-level `logprobs`, docs.ollama.com/api/
+    # chat). Addendum 1 required this check before the runs; it was found missing on 18/11/2026 (review M2 round 2).
+    body["logprobs"] = True
     return body
+
+
+def token_logprobs(js: dict) -> list[list] | None:
+    """[[token, logprob], ...] of an Ollama /api/chat response (None when the runtime returned none)."""
+    lp = js.get("logprobs")
+    if not lp:
+        return None
+    return [[x.get("token", ""), float(x["logprob"])] for x in lp if x.get("logprob") is not None]
+
+
+def answer_logprob(text: str | None, toklp: list[list] | None) -> float | None:
+    """Mean token log-probability of the ANSWER SPAN (registration §2.5): the tokens overlapping the span that the
+    frozen grader reads (vnsoc.grade.answer_span: the value after the last answer line, else the whole output).
+    Character offsets come from the concatenated token strings; None when the span cannot be located (the registered
+    missing-value rule of §5.1.7 then applies)."""
+    if not text or not toklp:
+        return None
+    from vnsoc.grade import answer_span
+
+    span, method = answer_span(text)
+    joined = "".join(t for t, _ in toklp)
+    if not span:
+        return None
+    start = joined.rfind(span) if method == "answer_line" else joined.find(span[: max(1, min(len(span), 40))])
+    if start < 0:
+        return None
+    end = start + len(span) if method == "answer_line" else len(joined)
+    pos, vals = 0, []
+    for tok, lp in toklp:
+        a, b = pos, pos + len(tok)
+        if b > start and a < end:
+            vals.append(lp)
+        pos = b
+    return sum(vals) / len(vals) if vals else None
 
 
 # ----------------------------------------------------------------------------------------------- resume
@@ -187,6 +225,70 @@ def check_pins(model_key: str, version: str | None, manifest: str | None, weight
         raise EngineMismatch(f"{model_key}: " + "; ".join(bad))
     return {"model_key": model_key, "tag": p["tag"], "ollama": version, "manifest": p["manifest"],
             "weights": p["weights"]}
+
+
+# ----------------------------------------------------------------------------------------------- registered inputs
+class InputChanged(RuntimeError):
+    pass
+
+
+def file_sha256(path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def registered_inputs(root=None) -> dict:
+    import yaml
+
+    from vnsoc.paths import paths
+
+    return yaml.safe_load((paths(root).configs / "registered_inputs.yaml").read_text(encoding="utf-8"))
+
+
+def verify_registered(group: str, root=None, only=None) -> dict:
+    """SHA-256 of the files of `group` ('analysis' | 'runs') of configs/registered_inputs.yaml (optionally `only`
+    those paths, repo-relative) against the registered values; raises InputChanged on a missing or changed file
+    (review M2 round 2: rev-editor#3, rev-methods#8). Returns {path: sha256}."""
+    from vnsoc.paths import paths
+
+    P = paths(root)
+    reg = registered_inputs(root).get(group) or {}
+    want = {k: v for k, v in reg.items() if only is None or k in set(only)}
+    if only is not None:
+        missing_keys = set(only) - set(reg)
+        if missing_keys:
+            raise InputChanged(f"không có trong configs/registered_inputs.yaml [{group}]: {sorted(missing_keys)}")
+    out = {}
+    for rel, h in want.items():
+        p = P.root / rel
+        if not p.exists():
+            raise InputChanged(f"thiếu tệp đã đăng ký: {rel}")
+        got = file_sha256(p)
+        if got != h:
+            raise InputChanged(f"{rel}: SHA-256 {got[:12]} khác giá trị đăng ký {h[:12]} (configs/registered_inputs.yaml)")
+        out[rel] = got
+    return out
+
+
+def require_registered_request_file(requests_path, root=None) -> None:
+    """A stage=main request file must be one of the registered request files, unchanged, with its prompts/index
+    siblings and the inputs they were built from (retrieved excerpts, run plan)."""
+    from vnsoc.paths import paths
+
+    P = paths(root)
+    try:
+        rel = Path(requests_path).resolve().relative_to(P.root.resolve()).as_posix()
+    except ValueError as e:
+        raise InputChanged(f"tệp yêu cầu chạy chính {requests_path} nằm ngoài dự án") from e
+    reg = registered_inputs(root).get("runs") or {}
+    if rel not in reg:
+        raise InputChanged(f"tệp yêu cầu chạy chính {rel} không phải tệp đã đăng ký")
+    folder = rel.rsplit("/", 1)[0]
+    only = [k for k in reg if k.startswith(folder + "/")] + [k for k in reg if not k.startswith("data/runs/")]
+    verify_registered("runs", root, only=only)
 
 
 # ----------------------------------------------------------------------------------------------- gate

@@ -228,7 +228,7 @@ class RunRecord(Strict):
     language: Literal["vi", "en"]
     condition: Literal["A0", "A1", "A2", "A3", "A4", "A5", "A6"]
     sample_idx: int = 0
-    temperature: float
+    temperature: float | None                 # None = the provider's default decoding (API arm: not settable)
     max_tokens: int
     prompt_hash: str
     retrieved_ids: list[str] = []
@@ -241,6 +241,7 @@ class RunRecord(Strict):
     backend: Literal["vllm", "hf", "openai_batch", "gemini_batch", "api_sync", "ollama", "anthropic_batch"]
     error: str | None = None
     engine: str | None = None                 # R2.1: served engine + hardware of THIS record (laptop | modal-L4 | API)
+    container: str | None = None              # D65: Modal task id (prompt-prefix cache scope; exact replay needs it)
 
 
 class GradeRecord(Strict):

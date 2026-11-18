@@ -8,7 +8,7 @@ Gói chỉ có giá trị + trích dẫn + vị trí (không có văn bản Bộ
 2. Bấm **New upload**.
 3. **Upload files:** giải nén `release/zenodo_v1.zip` rồi kéo vào các tệp: `conflicts_v1.csv`, `foreign_values_v1.csv`,
    `provenance.json`, `README.md`, `LICENSE-DATA.txt`, `LICENSE-CODE.txt`
-   (zip: SHA-256 16b6773b0be1ee0359065895f924c06e149852138e5befcd56223f5c4a32b766).
+   (zip dựng lại 18/11/2026 sau khi sửa README: SHA-256 cf1dfa24cd08494c556d46737781e4bd673ac70a7cf315e7e762788664d78feb).
 4. **Do you already have a DOI?** → No → bấm **Get a DOI now!** (giữ chỗ DOI).
 5. **Resource type:** Dataset. **Title / Description / Keywords:** chép từ `release/zenodo_v1/.zenodo.json`.
 6. **Creators** (đúng thứ tự, kèm đơn vị):

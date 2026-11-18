@@ -189,3 +189,38 @@ def test_ppv_threshold_defaults_to_registered_gv_lcl_min(sim):
     cfg = yaml.safe_load((paths().configs / "project.yaml").read_text(encoding="utf-8"))
     tab = la.ppv_sensitivity(g, sample, ref)
     assert set(tab["threshold"].dropna()) == {float(cfg["registered"]["gv_lcl_min"])}
+
+
+def test_tipping_points_are_consistent(sim):
+    # review M2 round 2 (rev-methods#2): the tipping points replace the worst-case bound in reporting
+    t, g, sample, _, ref = sim
+    res = la.corrected_estimates(g, sample, ref, n_boot=400, seed=3)
+    tp = res["h1"]["pooled"]["tipping"]
+    c = res["h1"]["pooled"]["corrected"]["delta"]
+    p, q = tp["ppv_l4"], tp["decoy_miss"]
+    assert 0.0 <= p["audit"] <= 1.0 and 0.0 <= q["audit"] <= 1.0
+    if c["estimate"] > 0:                       # Delta > 0 at the audit's own calibration
+        assert p["p_point"] is None or p["p_point"] <= p["audit"] + 1e-9
+        assert q["q_point"] is None or q["q_point"] >= q["audit"] - 1e-9
+    if c["ci_lo"] > 0:                          # the lower limit is positive: the tipping values bracket the audit
+        assert p["p_lower"] is None or p["p_lower"] <= p["audit"] + 0.02
+        assert q["q_lower"] is None or q["q_lower"] >= q["audit"] - 0.02
+    # the lower limit needs a higher PPV / lower miss rate than the point estimate
+    if p["p_point"] is not None and p["p_lower"] is not None:
+        assert p["p_lower"] >= p["p_point"] - 1e-6
+    if q["q_point"] is not None and q["q_lower"] is not None:
+        assert q["q_lower"] <= q["q_point"] + 1e-6
+
+
+def test_tipping_points_closed_form():
+    # one H1 cell, two strata: L4 (A=10 answers) and L5 (A=10); K = A (k = 1); no bootstrap spread
+    A0 = np.array([10.0, 10.0])
+    K0 = A0.copy()
+    mu = np.array([[0.8, 0.0, 0, 0, 1], [0.0, 0.1, 0, 0, 1]])      # E[F|L4] 0.8, E[D|L5] 0.1
+    TA, TK = A0[None, :].repeat(5, 0), K0[None, :].repeat(5, 0)
+    tp = la.tipping_points(A0, K0, TA, TK, mu, mu[None].repeat(5, 0), np.ones(2), np.array([1.0, 0.0]),
+                           np.array([0.0, 0.0]))
+    # Delta(p) = (10 p - 10*0.1)/20 = 0 at p = 0.1 ; Delta(q) = (10*0.8 - 20 q)/20 = 0 at q = 0.4
+    assert tp["ppv_l4"]["p_point"] == pytest.approx(0.1) and tp["ppv_l4"]["p_lower"] == pytest.approx(0.1, abs=1e-3)
+    assert tp["decoy_miss"]["q_point"] == pytest.approx(0.4) and tp["decoy_miss"]["q_lower"] == pytest.approx(0.4, abs=1e-3)
+    assert tp["ppv_l4"]["audit"] == pytest.approx(0.8)

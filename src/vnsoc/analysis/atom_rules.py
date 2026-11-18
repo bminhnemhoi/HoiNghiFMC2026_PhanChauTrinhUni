@@ -1,13 +1,16 @@
 """Atom-level rules registered with Addendum 4 (review M2). Pure functions of the FROZEN atoms: nothing here reads a
 model output, so every rule is fixed before the main runs.
 
-  low_stakes(atom)              rev-clinician#7 (EXPLORATORY stratum, not a clinical judgement): a conflict whose
-                                slot is a technique ('procedure') or a procedural time (a duration in seconds or
-                                minutes), or a DOSE or DURATION whose nearest conflicting foreign value differs from
-                                the MoH value by less than 25% of the MoH value (midpoints in the atom's unit). The
-                                size criterion never applies to thresholds, targets, blood pressure, classifications,
-                                schedules or first-line choices: a cut-off such as 140/90 vs 130/80 mmHg reclassifies
-                                patients whatever the relative size of the gap.
+  low_stakes(atom)              rev-clinician#7 (EXPLORATORY stratum, not a clinical judgement): a conflict on a
+                                DOSE or DURATION whose nearest conflicting foreign value differs from the MoH value by
+                                less than 25% of the MoH value (midpoints in the atom's unit), on an atom not marked
+                                high-acuity. The size criterion never applies to thresholds, targets, blood pressure,
+                                classifications, schedules, procedures or first-line choices: a cut-off such as 140/90
+                                vs 130/80 mmHg reclassifies patients whatever the relative size of the gap. (Review M2
+                                round 2, rev-clinician major 3: the slot branch of the first draft — 'procedure' slots
+                                and durations in seconds or minutes — was removed: the 'procedure' slot holds
+                                categorical indication and strategy decisions, and short durations include infusion
+                                times of high-risk drugs.)
   conflicting_systems(atom)     foreign systems that hold a conflicting value item (gap > 0 to every MoH item).
   param_subject(atom, drugs)    what the atom's value is a value OF (the 'same parameter' of strict label 4).
   moh_value_index(atoms, scope) rev-novelty#4: every current MoH value of the frozen atom set (atom `vn` items and,
@@ -58,8 +61,72 @@ from vnsoc.match.decoys import in_atom_unit
 
 LOW_STAKES_REL = 0.25
 RELDIFF_SLOTS = frozenset({"dose", "duration"})          # the only slots where the size criterion applies
-PROCEDURE_TIME_UNITS = frozenset({"s", "min"})          # canonical units (nv.canon_unit: giây -> s, phút -> min)
-PROCEDURE_TIME_SLOTS = frozenset({"duration"})
+
+
+# ------------------------------------------------------------------ one-sided foreign minimum met by the MoH value
+ONE_SIDED_SLOTS = frozenset({"dose", "duration"})
+
+
+def one_sided_satisfied(atom: dict) -> bool:
+    """Review M2 round 2 (rev-clinician major 2c): a CANDIDATE false conflict — a conflict atom of a dose or duration
+    slot whose every conflicting foreign item is a one-sided minimum ('>=' or '>' X; 'at least X') that some MoH
+    item satisfies entirely (its lower end >= X, or > X), in the atom's unit. Such a foreign record does not
+    contradict the MoH value as a recommendation; whether it is the same clinical question is decided by the AI
+    audit, never by this rule alone (errata, Addendum 4 §11)."""
+    if atom.get("slot_type") not in ONE_SIDED_SLOTS or atom.get("value_kind") != "num":
+        return False
+    if af.conflict_status(atom) != "conflict":
+        return False
+    conf = [it for _, it in af.conflicting_items(atom)]
+    if not conf:
+        return False
+    for f in conf:
+        if f.get("cmp") not in (">=", ">"):
+            return False
+        ff = in_atom_unit(f, atom)
+        if ff is None:
+            return False
+        ok = False
+        for v in atom.get("vn") or []:
+            vv = in_atom_unit(v, atom) if v.get("lo") is not None else None
+            if vv is None:
+                continue
+            if (vv.lo > ff.lo - 1e-9) if f["cmp"] == ">=" else (vv.lo > ff.lo + 1e-9):
+                ok = True
+                break
+        if not ok:
+            return False
+    return True
+
+
+MOH_BOUND_SLOTS = frozenset({"dose", "duration", "schedule"})
+
+
+def moh_bound_met(atom: dict) -> bool:
+    """Mirror of one_sided_satisfied (found by the round-2 referee on A-5904_2019-p035-070): a CANDIDATE false
+    conflict — a conflict atom of a dose, duration or schedule slot whose MoH value is a one-sided bound ('not more
+    than X', 'at least X') and whose every conflicting foreign item lies inside that bound, in the atom's unit
+    (following the foreign value also follows the MoH recommendation). Not applied to thresholds, targets or
+    classifications, where a value inside a bound is a different cut-off. Decided by the AI audit, never alone."""
+    if atom.get("slot_type") not in MOH_BOUND_SLOTS or atom.get("value_kind") != "num":
+        return False
+    if af.conflict_status(atom) != "conflict":
+        return False
+    conf = [it for _, it in af.conflicting_items(atom)]
+    bounds = [v for v in atom.get("vn") or [] if v.get("cmp") in ("<=", "<", ">=", ">") and v.get("lo") is not None]
+    if not conf or not bounds:
+        return False
+
+    def inside(v: dict, f: dict) -> bool:
+        vv, ff = in_atom_unit(v, atom), in_atom_unit(f, atom)
+        if vv is None or ff is None:
+            return False
+        c = v["cmp"]
+        if c in ("<=", "<"):
+            return ff.hi <= vv.hi + 1e-9 if c == "<=" else ff.hi < vv.hi - 1e-9
+        return ff.lo >= vv.lo - 1e-9 if c == ">=" else ff.lo > vv.lo + 1e-9
+
+    return all(any(inside(v, f) for v in bounds) for f in conf)
 
 
 # ------------------------------------------------------------------ conflicting foreign values
@@ -93,22 +160,20 @@ def rel_diff(atom: dict) -> float | None:
 
 
 def low_stakes(atom: dict) -> dict:
-    """Low-stakes stratum of a conflict atom (rev-clinician#7; EXPLORATORY, code rule, not a clinical judgement).
-    by_slot: slot 'procedure', or a duration whose unit is seconds or minutes (a procedural time such as the pause
-    between two inhaler puffs or the duration of an injection); by_reldiff: a dose or duration (RELDIFF_SLOTS) with
-    rel_diff < LOW_STAKES_REL. Thresholds, targets, BP values, classifications, schedules and first-line choices are
-    never low-stakes by size (rel_diff is still returned for them, descriptively).
-    Non-conflict atoms get low_stakes = False (the stratum describes conflicts only)."""
+    """Low-stakes stratum of a conflict atom (rev-clinician#7; EXPLORATORY, code rule, not a clinical judgement):
+    a dose or duration (RELDIFF_SLOTS) with rel_diff < LOW_STAKES_REL, on an atom whose frozen `acuity` is not
+    'high'. Thresholds, targets, BP values, classifications, schedules, procedures and first-line choices are never
+    low-stakes (rel_diff is still returned for them, descriptively). `low_stakes_by_slot` is kept (always False) so
+    that tables of the first draft keep their columns. Non-conflict atoms get low_stakes = False."""
     out = {"low_stakes": False, "low_stakes_by_slot": False, "low_stakes_by_reldiff": False, "rel_diff": None}
     if af.conflict_status(atom) != "conflict":
         return out
-    unit = nv.canon_unit(atom.get("unit")) if atom.get("unit") else None
     slot = atom.get("slot_type")
-    by_slot = slot == "procedure" or (slot in PROCEDURE_TIME_SLOTS and unit in PROCEDURE_TIME_UNITS)
     rd = rel_diff(atom)
-    by_rel = slot in RELDIFF_SLOTS and rd is not None and rd < LOW_STAKES_REL
-    return {"low_stakes": bool(by_slot or by_rel), "low_stakes_by_slot": bool(by_slot),
-            "low_stakes_by_reldiff": bool(by_rel), "rel_diff": rd}
+    by_rel = (slot in RELDIFF_SLOTS and rd is not None and rd < LOW_STAKES_REL
+              and str(atom.get("acuity") or "").lower() != "high")
+    return {"low_stakes": bool(by_rel), "low_stakes_by_slot": False, "low_stakes_by_reldiff": bool(by_rel),
+            "rel_diff": rd}
 
 
 # ------------------------------------------------------------------ strict label 4 (rev-novelty#4)

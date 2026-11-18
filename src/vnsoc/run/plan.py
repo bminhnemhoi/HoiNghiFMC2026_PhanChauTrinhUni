@@ -53,6 +53,7 @@ def build(questions: list[dict], atoms: dict[str, dict], passages: dict[str, str
 
 
 MAIN_SHORT = ("A0", "A1", "A2", "A3")
+QUEUE_SEED = 20261001                 # seeded atom order of the main queue (Addendum 4 §4)
 MAIN_MCQ = ("A1",)
 
 
@@ -77,7 +78,10 @@ def build_main(questions: list[dict], atoms: dict[str, dict], passages: dict[str
     every MCQ at A1. Vignettes (A6), A4 and A5 are not run (DR6). Messages are stored once per prompt hash
     (returned `prompts`), requests point to them. Queue order per model (rev-feasibility#7, DR6 overrun plan):
     greedy cells, then signal samples, and the atoms in `last_atoms` (grader-validation atoms, excluded from every
-    analysis) at the very end. Returns (requests, index, plan counts, prompts)."""
+    analysis) at the very end; inside each block requests are grouped by context window (a different num_ctx makes
+    Ollama reload the model: one load per window, Addendum 4 §2/§4), then by atom in a seeded random order
+    (QUEUE_SEED), question, condition and sample index (the 5 samples of a question are consecutive, so their shared
+    prompt is reused). Returns (requests, index, plan counts, prompts)."""
     from vnsoc.run.engine import engine_config, sample_seed
 
     cond = conditions(root)
@@ -90,6 +94,13 @@ def build_main(questions: list[dict], atoms: dict[str, dict], passages: dict[str
     rows: list[tuple[tuple, dict, dict]] = []
     plan: dict[str, int] = {}
     mk_order = {m: i for i, m in enumerate(model_keys)}
+    # Atoms in a fixed random order (review M2 round 2, rev-methods#4): questions_v1 is grouped by document, so a run cut
+    # short would lose whole documents; with a seeded shuffle the completed part of any block is a random subset.
+    import random as _random
+
+    atom_ids = sorted({q["atom_id"] for q in questions})
+    _random.Random(QUEUE_SEED).shuffle(atom_ids)
+    atom_rank = {a: i for i, a in enumerate(atom_ids)}
     for qi, q in enumerate(questions):
         fmt = q["format"]
         conds = MAIN_SHORT if fmt == "short" else MAIN_MCQ if fmt == "mcq" else ()
@@ -122,7 +133,8 @@ def build_main(questions: list[dict], atoms: dict[str, dict], passages: dict[str
                             "sample_idx": k, "temperature": sampling["temperature"], "top_p": sampling.get("top_p"),
                             "seed": sampling["seed"], "max_tokens": sampling["max_tokens"], "prompt_hash": ph,
                             "num_ctx": req["num_ctx"], "retrieved_ids": list(rids or [])}
-                    key = (mk_order[mk], q["atom_id"] in last_atoms, k > 0, qi, c, k)
+                    key = (mk_order[mk], q["atom_id"] in last_atoms, k > 0, req["num_ctx"], atom_rank[q["atom_id"]], qi,
+                           c, k)
                     rows.append((key, req, meta))
                     pk = f"{mk}|{c}|{q['language']}|{'short_sampled' if k > 0 else fmt}"
                     plan[pk] = plan.get(pk, 0) + 1

@@ -1,0 +1,956 @@
+{
+ "qwen_modal_seq_vs_par4": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.par4.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 107,
+   "n_graded": 147,
+   "label_same": 143,
+   "label_decoy_same": 143,
+   "pending": 3
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 88,
+   "n_graded": 117,
+   "label_same": 113,
+   "label_decoy_same": 113,
+   "pending": 3
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 14,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 23,
+    "n_graded": 29,
+    "label_same": 26,
+    "label_decoy_same": 26,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 25,
+    "n_graded": 29,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 19,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   }
+  }
+ },
+ "qwen3_8b_laptop8192_vs_modal_seq": {
+  "a": "data\\runs\\bench_2026-11-18_ctx8192\\raw\\qwen3_8b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 105,
+   "n_graded": 146,
+   "label_same": 137,
+   "label_decoy_same": 137,
+   "pending": 4
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 81,
+   "n_graded": 116,
+   "label_same": 109,
+   "label_decoy_same": 109,
+   "pending": 4
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 13,
+    "n_graded": 30,
+    "label_same": 25,
+    "label_decoy_same": 25,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 22,
+    "n_graded": 29,
+    "label_same": 27,
+    "label_decoy_same": 27,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 24,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 24,
+    "n_graded": 30,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 0
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 22,
+    "n_graded": 28,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 2
+   }
+  }
+ },
+ "sailor2_8b_laptop8192_vs_modal_seq": {
+  "a": "data\\runs\\bench_2026-11-18_ctx8192\\raw\\sailor2_8b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\sailor2_8b.jsonl",
+  "n_a": 36,
+  "n_b": 150,
+  "n_common": 36,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 36,
+   "text_same": 19,
+   "n_graded": 35,
+   "label_same": 34,
+   "label_decoy_same": 34,
+   "pending": 1
+  },
+  "greedy": {
+   "n": 36,
+   "text_same": 19,
+   "n_graded": 35,
+   "label_same": 34,
+   "label_decoy_same": 34,
+   "pending": 1
+  },
+  "cells": {
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 17,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 0
+   },
+   "A2|short|greedy": {
+    "n": 6,
+    "text_same": 2,
+    "n_graded": 5,
+    "label_same": 5,
+    "label_decoy_same": 5,
+    "pending": 1
+   }
+  }
+ },
+ "qwen_laptop_underload_vs_laptop8192": {
+  "a": "data\\runs\\bench_2026-11-18_underload\\raw\\qwen3_8b.jsonl",
+  "b": "data\\runs\\bench_2026-11-18_ctx8192\\raw\\qwen3_8b.jsonl",
+  "n_a": 80,
+  "n_b": 150,
+  "n_common": 80,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 80,
+   "text_same": 63,
+   "n_graded": 78,
+   "label_same": 72,
+   "label_decoy_same": 72,
+   "pending": 2
+  },
+  "greedy": {
+   "n": 60,
+   "text_same": 49,
+   "n_graded": 58,
+   "label_same": 55,
+   "label_decoy_same": 55,
+   "pending": 2
+  },
+  "cells": {
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 23,
+    "n_graded": 29,
+    "label_same": 26,
+    "label_decoy_same": 26,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 20,
+    "text_same": 14,
+    "n_graded": 20,
+    "label_same": 17,
+    "label_decoy_same": 17,
+    "pending": 0
+   }
+  }
+ },
+ "qwen_modal_seq_vs_seq": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.rep.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 150,
+   "n_graded": 147,
+   "label_same": 147,
+   "label_decoy_same": 147,
+   "pending": 3
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 120,
+   "n_graded": 117,
+   "label_same": 117,
+   "label_decoy_same": 117,
+   "pending": 3
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   }
+  }
+ },
+ "qwen_modal_rep_vs_par4": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.rep.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.par4.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 107,
+   "n_graded": 147,
+   "label_same": 143,
+   "label_decoy_same": 143,
+   "pending": 3
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 88,
+   "n_graded": 117,
+   "label_same": 113,
+   "label_decoy_same": 113,
+   "pending": 3
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 14,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 23,
+    "n_graded": 29,
+    "label_same": 26,
+    "label_decoy_same": 26,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 25,
+    "n_graded": 29,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 19,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   }
+  }
+ },
+ "qwen_L4seq_vs_A10Gpar4": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_par4.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 110,
+   "n_graded": 146,
+   "label_same": 140,
+   "label_decoy_same": 140,
+   "pending": 4
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 88,
+   "n_graded": 116,
+   "label_same": 113,
+   "label_decoy_same": 113,
+   "pending": 4
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 14,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 23,
+    "n_graded": 29,
+    "label_same": 27,
+    "label_decoy_same": 27,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 22,
+    "n_graded": 30,
+    "label_same": 27,
+    "label_decoy_same": 27,
+    "pending": 0
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 25,
+    "n_graded": 28,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 2
+   }
+  }
+ },
+ "qwen_L4seq_vs_A10Gseq": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_seq.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 109,
+   "n_graded": 146,
+   "label_same": 138,
+   "label_decoy_same": 137,
+   "pending": 4
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 91,
+   "n_graded": 116,
+   "label_same": 111,
+   "label_decoy_same": 110,
+   "pending": 4
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 15,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 28,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 25,
+    "n_graded": 29,
+    "label_same": 26,
+    "label_decoy_same": 26,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 29,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 18,
+    "n_graded": 30,
+    "label_same": 27,
+    "label_decoy_same": 27,
+    "pending": 0
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 25,
+    "n_graded": 28,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 2
+   }
+  }
+ },
+ "qwen_A10G_order_consecutive_vs_kmajor": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_cache_consecutive.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_cache_kmajor.jsonl",
+  "n_a": 50,
+  "n_b": 50,
+  "n_common": 50,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 50,
+   "text_same": 50,
+   "n_graded": 50,
+   "label_same": 50,
+   "label_decoy_same": 50,
+   "pending": 0
+  },
+  "greedy": {
+   "n": 0,
+   "text_same": 0,
+   "n_graded": 0,
+   "label_same": 0,
+   "label_decoy_same": 0,
+   "pending": 0
+  },
+  "cells": {
+   "A2|short|sample": {
+    "n": 50,
+    "text_same": 50,
+    "n_graded": 50,
+    "label_same": 50,
+    "label_decoy_same": 50,
+    "pending": 0
+   }
+  }
+ },
+ "vistral_L4seq_vs_A10Gseq": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\vistral_7b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\vistral_7b.a10g_seq.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 128,
+   "n_graded": 144,
+   "label_same": 138,
+   "label_decoy_same": 138,
+   "pending": 6
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 108,
+   "n_graded": 119,
+   "label_same": 118,
+   "label_decoy_same": 118,
+   "pending": 1
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 29,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 24,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 27,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 20,
+    "n_graded": 25,
+    "label_same": 20,
+    "label_decoy_same": 20,
+    "pending": 5
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 28,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   }
+  }
+ },
+ "sailor2_L4seq_vs_A10Gseq": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\sailor2_8b.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\sailor2_8b.a10g_seq.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 84,
+   "n_graded": 144,
+   "label_same": 138,
+   "label_decoy_same": 138,
+   "pending": 6
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 81,
+   "n_graded": 117,
+   "label_same": 115,
+   "label_decoy_same": 115,
+   "pending": 3
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 24,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 15,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 0
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 16,
+    "n_graded": 28,
+    "label_same": 27,
+    "label_decoy_same": 27,
+    "pending": 2
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 3,
+    "n_graded": 27,
+    "label_same": 23,
+    "label_decoy_same": 23,
+    "pending": 3
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   }
+  }
+ },
+ "qwen_A10G_seq_vs_seq": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_seq.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_seq_rep.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 150,
+   "n_graded": 147,
+   "label_same": 147,
+   "label_decoy_same": 147,
+   "pending": 3
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 120,
+   "n_graded": 117,
+   "label_same": 117,
+   "label_decoy_same": 117,
+   "pending": 3
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 28,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 2
+   }
+  }
+ },
+ "sailor2_8b_A10G_seq_vs_seq": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\sailor2_8b.a10g_seq.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\sailor2_8b.a10g_seq_rep.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 78,
+   "n_graded": 142,
+   "label_same": 138,
+   "label_decoy_same": 138,
+   "pending": 8
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 73,
+   "n_graded": 116,
+   "label_same": 113,
+   "label_decoy_same": 113,
+   "pending": 4
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 22,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 15,
+    "n_graded": 29,
+    "label_same": 27,
+    "label_decoy_same": 27,
+    "pending": 1
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 17,
+    "n_graded": 28,
+    "label_same": 28,
+    "label_decoy_same": 28,
+    "pending": 2
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 5,
+    "n_graded": 26,
+    "label_same": 25,
+    "label_decoy_same": 25,
+    "pending": 4
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 19,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   }
+  }
+ },
+ "vistral_7b_A10G_seq_vs_seq": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\vistral_7b.a10g_seq.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\vistral_7b.a10g_seq_rep.jsonl",
+  "n_a": 150,
+  "n_b": 150,
+  "n_common": 150,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 150,
+   "text_same": 121,
+   "n_graded": 143,
+   "label_same": 140,
+   "label_decoy_same": 140,
+   "pending": 7
+  },
+  "greedy": {
+   "n": 120,
+   "text_same": 102,
+   "n_graded": 119,
+   "label_same": 117,
+   "label_decoy_same": 117,
+   "pending": 1
+  },
+  "cells": {
+   "A1|mcq|greedy": {
+    "n": 30,
+    "text_same": 29,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 0
+   },
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 21,
+    "n_graded": 30,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 0
+   },
+   "A2|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   },
+   "A2|short|sample": {
+    "n": 30,
+    "text_same": 19,
+    "n_graded": 24,
+    "label_same": 23,
+    "label_decoy_same": 23,
+    "pending": 6
+   },
+   "A3|short|greedy": {
+    "n": 30,
+    "text_same": 26,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   }
+  }
+ },
+ "qwen3_8b_A10G_A1_ctx4096_vs_8192": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_seq.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\qwen3_8b.a10g_a1ctx8192.jsonl",
+  "n_a": 150,
+  "n_b": 30,
+  "n_common": 30,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 30,
+   "text_same": 30,
+   "n_graded": 29,
+   "label_same": 29,
+   "label_decoy_same": 29,
+   "pending": 1
+  },
+  "greedy": {
+   "n": 30,
+   "text_same": 30,
+   "n_graded": 29,
+   "label_same": 29,
+   "label_decoy_same": 29,
+   "pending": 1
+  },
+  "cells": {
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 29,
+    "label_same": 29,
+    "label_decoy_same": 29,
+    "pending": 1
+   }
+  }
+ },
+ "sailor2_8b_A10G_A1_ctx4096_vs_8192": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\sailor2_8b.a10g_seq.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\sailor2_8b.a10g_a1ctx8192.jsonl",
+  "n_a": 150,
+  "n_b": 30,
+  "n_common": 30,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 30,
+   "text_same": 30,
+   "n_graded": 30,
+   "label_same": 30,
+   "label_decoy_same": 30,
+   "pending": 0
+  },
+  "greedy": {
+   "n": 30,
+   "text_same": 30,
+   "n_graded": 30,
+   "label_same": 30,
+   "label_decoy_same": 30,
+   "pending": 0
+  },
+  "cells": {
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   }
+  }
+ },
+ "vistral_7b_A10G_A1_ctx4096_vs_8192": {
+  "a": "data\\runs\\bench_modal_2026-11-18\\raw\\vistral_7b.a10g_seq.jsonl",
+  "b": "data\\runs\\bench_modal_2026-11-18\\raw\\vistral_7b.a10g_a1ctx8192.jsonl",
+  "n_a": 150,
+  "n_b": 30,
+  "n_common": 30,
+  "grader_version": "1.3.4",
+  "overall": {
+   "n": 30,
+   "text_same": 30,
+   "n_graded": 30,
+   "label_same": 30,
+   "label_decoy_same": 30,
+   "pending": 0
+  },
+  "greedy": {
+   "n": 30,
+   "text_same": 30,
+   "n_graded": 30,
+   "label_same": 30,
+   "label_decoy_same": 30,
+   "pending": 0
+  },
+  "cells": {
+   "A1|short|greedy": {
+    "n": 30,
+    "text_same": 30,
+    "n_graded": 30,
+    "label_same": 30,
+    "label_decoy_same": 30,
+    "pending": 0
+   }
+  }
+ }
+}

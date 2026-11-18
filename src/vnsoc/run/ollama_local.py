@@ -101,6 +101,8 @@ def run(requests_path: str, model_key: str, out: str, tag: str | None = None, nu
     reqs = [json.loads(x) for x in Path(requests_path).read_text(encoding="utf-8").splitlines() if x.strip()]
     reqs = [r for r in reqs if r["model_key"] == model_key]
     engine.require_gate(reqs)
+    if any(r.get("stage") == "main" for r in reqs):          # registered request/prompt files (Addendum 4 §4)
+        engine.require_registered_request_file(requests_path)
     info = model_info(tag)
     if pin_check:
         engine.check_pins(model_key, info["ollama"], info["digest"], info["weights"])
@@ -126,14 +128,17 @@ def run(requests_path: str, model_key: str, out: str, tag: str | None = None, nu
                 err = res.get("error")
                 text = None if err else (res.get("message") or {}).get("content", "")
                 tin, tout, why = res.get("prompt_eval_count"), res.get("eval_count"), res.get("done_reason")
+                tlp = None if err else engine.token_logprobs(res)
             except Exception as e:  # noqa: BLE001
                 text, err, tin, tout, why = None, f"{type(e).__name__}: {str(e)[:300]}", None, None, None
+                tlp = None
             n_out += tout or 0
             n_err += bool(err)
             if body["options"]["num_ctx"] not in loads:
                 loads[body["options"]["num_ctx"]] = gpu_share(tag)
             f.write(json.dumps({"request_id": r["request_id"], "outputs": [text], "tokens_in": tin,
-                                "tokens_out": [tout], "cum_logprob": [None], "model_key": model_key, "error": err,
+                                "tokens_out": [tout], "model_key": model_key, "error": err,
+                                "cum_logprob": [sum(x[1] for x in tlp) if tlp else None], "token_logprobs": [tlp],
                                 "done_reason": [why], "options": body["options"], "seconds": round(time.time() - t1, 3),
                                 "engine": tag_label}, ensure_ascii=False) + "\n")
             f.flush()

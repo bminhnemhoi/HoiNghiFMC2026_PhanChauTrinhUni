@@ -7,8 +7,11 @@ is labelled; none changes a registered decision (prereg §5.3 item 4).
                                     of care or document of the frozen atom set (atom values and neighbouring-context
                                     values). Registered primary scope 'param'; definition in vnsoc.analysis.atom_rules.
                                     The wider scopes 'slot' and 'all' (same kind and unit anywhere) are bounds.
-  h1_strict(conf, flags)            pi_f and Delta both ways (registered label 4; strict label 4: a non-strict label 4
-                                    is counted as label 5, the decoy baseline unchanged), registered interval rule.
+  h1_strict(conf, flags, dstrict)   pi_f and Delta both ways (registered label 4; strict label 4: a non-strict label 4
+                                    is counted as label 5) and, with `dstrict` (decoy_strict), the SYMMETRIC variant in
+                                    which a decoy match equal to an MoH value in the same scope is withdrawn too.
+  h1_ladder(conf, atoms)            EXPLORATORY attribution ladder after Feng (2026): registered, N1, then the
+                                    symmetric strict analysis in the scopes param, slot, all.
   h1_k1(conf)                       Addendum 4: H1 by the registered rule on the atoms with k_i = 1 only.
   h1_beside(conf)                   H1 with the two analyses reported beside it because the simulated size of the
                                     registered rule with the real structure exceeds its limit (power_addendum4.csv):
@@ -58,19 +61,91 @@ def label4_strict(frame: pd.DataFrame, atoms: Mapping[str, dict], index: Mapping
     return out
 
 
-def h1_strict(conf: pd.DataFrame, strict: pd.Series, *, n_boot: int = cf.N_BOOT, seed: int = cf.BOOT_SEED,
-              models=None) -> dict:
-    """H1 quantities with the registered label 4 and with the strict label 4 (non-strict label 4 -> label 5; the
-    decoy-match flag and k_i unchanged). Sensitivity: reported beside H1, never replacing it."""
-    reg = cf.h1_delta(conf, n_boot=n_boot, seed=seed, models=models)
+def decoy_strict(frame: pd.DataFrame, atoms: Mapping[str, dict], index: Mapping | None = None,
+                 scope: str | None = None, drugs: Mapping | None = None, combos: Mapping | None = None) -> pd.Series:
+    """The decoy side of the SYMMETRIC strict analysis (review M2 round 2, rev-novelty#1): per row, True = a decoy
+    match none of whose answered values equals a current MoH value in the scope, False = a decoy match that does,
+    NaN = not a short-answer decoy match. Same test as label4_strict, applied to the decoy baseline."""
+    from vnsoc.analysis.build_frame import value_from_repr
+
+    if index is None:
+        scope = scope or ar.STRICT_PRIMARY
+        index = ar.moh_value_index(atoms.values(), scope=scope, drugs=drugs, combos=combos)
+    scope = ar._resolve_scope(index, scope)
+    out = pd.Series(np.nan, index=frame.index, dtype=object)
+    dm = frame["decoy_match"].astype("boolean").fillna(False).astype(bool) & frame["format"].eq("short")
+    for i in frame.index[dm]:
+        r = frame.loc[i]
+        hit = None
+        for x in r["parsed"] or ():
+            hit = ar.matches_moh_elsewhere(value_from_repr(x), atoms[r["atom_id"]], index, scope)
+            if hit:
+                break
+        out.at[i] = hit is None
+    return out
+
+
+def _strict_frame(conf: pd.DataFrame, strict: pd.Series, dstrict: pd.Series | None) -> tuple[pd.DataFrame, int, int]:
     alt = conf.copy()
     non_strict = alt["label"].eq(4) & strict.reindex(alt.index).eq(False)
     alt.loc[non_strict, "label"] = 5
+    n_d = 0
+    if dstrict is not None:
+        d_non = alt["decoy_match"].astype("boolean").fillna(False).astype(bool) & dstrict.reindex(alt.index).eq(False)
+        alt.loc[d_non, "decoy_match"] = False
+        n_d = int(d_non.sum())
+    return alt, int(non_strict.sum()), n_d
+
+
+def h1_strict(conf: pd.DataFrame, strict: pd.Series, *, n_boot: int = cf.N_BOOT, seed: int = cf.BOOT_SEED,
+              models=None, dstrict: pd.Series | None = None) -> dict:
+    """H1 quantities with the registered label 4 and with the strict label 4 (non-strict label 4 -> label 5; decoy
+    flag and k_i unchanged: Addendum 4 §10(c) as first drafted), and, when `dstrict` is given, the SYMMETRIC variant
+    (review M2 round 2, rev-novelty#1): a decoy match whose value equals an MoH value in the same scope no longer
+    counts as a decoy match either. Sensitivity: reported beside H1, never replacing it."""
+    reg = cf.h1_delta(conf, n_boot=n_boot, seed=seed, models=models)
+    alt, n4, _ = _strict_frame(conf, strict, None)
     st = cf.h1_delta(alt, n_boot=n_boot, seed=seed, models=models)
     keys = ("delta", "ci_lo", "ci_hi", "pi_foreign", "pi_decoy", "excess", "confirmed", "n_responses")
-    return {"label": "sensitivity (Addendum 4, rev-novelty#4): strict label 4",
-            "registered": {k: reg[k] for k in keys}, "strict": {k: st[k] for k in keys},
-            "n_label4": int(conf["label"].eq(4).sum()), "n_label4_not_strict": int(non_strict.sum())}
+    out = {"label": "sensitivity (Addendum 4, rev-novelty#4): strict label 4",
+           "registered": {k: reg[k] for k in keys}, "strict": {k: st[k] for k in keys},
+           "n_label4": int(conf["label"].eq(4).sum()), "n_label4_not_strict": n4}
+    if dstrict is not None:
+        sym, _, nd = _strict_frame(conf, strict, dstrict)
+        ss = cf.h1_delta(sym, n_boot=n_boot, seed=seed, models=models)
+        out["strict_symmetric"] = {k: ss[k] for k in keys}
+        out["n_decoy_not_strict"] = nd
+    return out
+
+
+LADDER = ("registered", "N1", "param", "slot", "all")
+
+
+def h1_ladder(conf: pd.DataFrame, atoms: Mapping[str, dict], *, drugs: Mapping | None = None,
+              combos: Mapping | None = None, n_boot: int = cf.N_BOOT, seed: int = cf.BOOT_SEED,
+              models=None) -> list[dict]:
+    """EXPLORATORY attribution ladder after Feng (2026) (review M2 round 2, rev-novelty#1): H1 Delta as the credit for
+    a foreign match is withdrawn from answers that could be MoH values of another context, in widening steps —
+    registered; N1 (the registered subset without an MoH-neighbour overlap, prereg robustness check); then the
+    symmetric strict analysis in the scopes 'param' (registered primary of §10(c)), 'slot' and 'all' (same kind and
+    unit anywhere). Each row: rung, Delta, interval, pi_f, pi_d, responses."""
+    keys = ("delta", "ci_lo", "ci_hi", "pi_foreign", "pi_decoy", "n_responses")
+    rows = []
+    reg = cf.h1_delta(conf, n_boot=n_boot, seed=seed, models=models)
+    rows.append({"rung": "registered", **{k: reg[k] for k in keys}})
+    if "moh_neighbour_overlap" in conf.columns:
+        n1 = conf[~conf["moh_neighbour_overlap"].astype("boolean").fillna(False).astype(bool)]
+        r = cf.h1_delta(n1, n_boot=n_boot, seed=seed, models=models)
+        rows.append({"rung": "N1", **{k: r[k] for k in keys}})
+    for scope in ("param", "slot", "all"):
+        kw = {"drugs": drugs, "combos": combos} if scope == "param" else {}
+        idx = ar.moh_value_index(atoms.values(), scope=scope, **kw)
+        st = label4_strict(conf, atoms, index=idx, scope=scope)
+        ds = decoy_strict(conf, atoms, index=idx, scope=scope)
+        alt, n4, nd = _strict_frame(conf, st, ds)
+        r = cf.h1_delta(alt, n_boot=n_boot, seed=seed, models=models)
+        rows.append({"rung": scope, **{k: r[k] for k in keys}, "n_label4_withdrawn": n4, "n_decoy_withdrawn": nd})
+    return rows
 
 
 _H1_KEYS = ("delta", "ci_lo", "ci_hi", "p_one_sided", "confirmed", "pi_foreign", "pi_decoy", "n_atoms",

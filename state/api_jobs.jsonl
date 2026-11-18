@@ -1,0 +1,4 @@
+{"job_id": "msgbatch_01WUg5T3v7pYdceci3tDHapt", "ledger_id": "claude_haiku_5_5-48cf9698", "model_key": "claude_haiku_5_5", "task": "T5.6C", "batch": "data/runs/claude/smoke/batches/claude_haiku_5_5.jsonl", "est_usd": 0.0021}
+{"job_id": "msgbatch_019rvJhY9ck2QWgSLZakH7fj", "ledger_id": "claude_sonnet_5_5-4c2ff077", "model_key": "claude_sonnet_5_5", "task": "T5.6C", "batch": "data/runs/claude/smoke/batches/claude_sonnet_5_5.jsonl", "est_usd": 0.0429}
+{"job_id": "msgbatch_01GAeeKrVZbsXqRaes1BAoKk", "ledger_id": "claude_haiku_5_5-e0ff818b", "model_key": "claude_haiku_5_5", "task": "T5.6C", "batch": "data/runs/claude/smoke2/batches/claude_haiku_5_5.jsonl", "est_usd": 0.0078}
+{"job_id": "msgbatch_015D86wx2tWVgwXZCLg9TwCH", "ledger_id": "claude_sonnet_5_5-f13d0149", "model_key": "claude_sonnet_5_5", "task": "T5.6C", "batch": "data/runs/claude/smoke2/batches/claude_sonnet_5_5.jsonl", "est_usd": 0.1555}
