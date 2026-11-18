@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-11-18T14:41:17+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-11-18T14:56:41+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG3.13 — Kiểm lại lần hai 20% mẩu xung đột (độ tin cậy nội bộ) (HẠN 2026-11-22)
 
@@ -76,6 +76,5 @@ Xong khi: Người dùng gõ XONG HG4.15 <link OSF addendum_2> <link addendum_3>
 
 - **R2.2** Đính chính dự báo GPU (vistral dùng nhầm benchmark ChatML), đo lại thông lượng num_ctx 8192 n>=30, chọn lại ô Modal, phương án khi vượt: Đo thông lượng cần máy rảnh: 18/11 RAM trống 0,5/15,7 GB, pagefile làm C: còn 0 GB, D: < 1 GB → số đo không đại diện, đã dừng 2 lần. Cần HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) và khởi động lại máy; Claude chạy lại scripts/bench_r22.py ngay sau đó.
 - **R2.3** Addendum 4 (trước chạy chính): kiểm nhãn sau chạy phân tầng theo nhãn×mô hình, hiệu chỉnh phân loại sai cho H1–H4, cỡ tập phân tích thật + lực mẫu M=3, estimand tập chạy + trọng số khám phá, phân tích độ nhạy (khớp quần thể đầy đủ, bản nước ngoài hiện hành, kho tham chiếu đầy đủ), phương án vượt GPU: Addendum 4 đã viết §1–4, 6, 7, 9, 10, 11.2–11.5, 12, 13 (công thức), 14, 15 (prereg/addenda/2026-11-18_addendum_4_pre_run.md). Còn chờ: (a) agent nền — lực mẫu/cỡ tập (§8), giá trị §13, kết quả kiểm AI A/B/trọng tài cho errata mẩu, MCQ, cặp partial (§11) — Claude tự gỡ chặn khi có; (b) §5 dự báo GPU cần phép đo thông lượng R2.2, mà R2.2 chờ người dùng làm HG4.12 (D: trống >= 15 GB, tắt tự cập nhật Ollama) + khởi động lại máy.
-- **R2.5** Errata mẩu sau đóng băng (không sửa dữ liệu đóng băng): DR8 giữa văn bản Bộ Y tế hiện hành chồng phạm vi, khoảng mã hóa thành điểm, cặp khác khái niệm; tập loại trừ độ nhạy: KHÔNG cần người dùng. Quét mã xong (96 mục); kiểm AI lượt A và B đang chạy nền (review/qc/errata_atoms/pass_A|pass_B.jsonl) — Claude chính chạy agreement → trọng tài → final rồi đóng.
 - **R2.10** Kiểm tương đương Modal cho vistral_7b (A2 lấy mẫu, có tính giá) + so sánh laptop chạy lại với chính nó: Cần tác giả duyệt dùng Modal: workspace thong2206hiuu (profile vnsoc) đã dùng 28,59 USD credit tháng 11 cho app zaic-dm-* (dự án khác), còn ~1,4 USD nếu gói 30 USD/tháng; credit nạp lại 1/12. Cần: trần USD đồng ý (đề xuất 20 USD vào tháng 12) và xác nhận không dùng workspace này cho dự án khác trong thời gian chạy.
 - **R2.11** Gộp yêu cầu minor hội đồng M2: KHÔNG cần người dùng. Văn bản trả lời review/M2/response.md đã có bản nháp; chốt khi các R2.x xong.

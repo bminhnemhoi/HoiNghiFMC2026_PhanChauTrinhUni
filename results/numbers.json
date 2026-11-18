@@ -587,6 +587,62 @@
   "source": "src/vnsoc/analysis/design_counts.py",
   "value": 20
  },
+ "errata.n_atoms": {
+  "display": "49",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "mẩu errata sau đóng băng xác nhận bằng kiểm AI A/B/trọng tài (DR8 giữa văn bản + khoảng mã hóa thành điểm) (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 49
+ },
+ "errata.n_conflict_to_concordant": {
+  "display": "45",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "mẩu conflict thành concordant nếu áp errata (DR8 hợp tập / khoảng đúng) (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 45
+ },
+ "errata.n_dr8": {
+  "display": "48",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "errata loại DR8 giữa các văn bản Bộ Y tế hiện hành (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 48
+ },
+ "errata.n_h1_atoms": {
+  "display": "16",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "mẩu errata thuộc tập H1 (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 16
+ },
+ "errata.n_question_items": {
+  "display": "18",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "mục trắc nghiệm (mẩu) errata (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 18
+ },
+ "errata.n_questions": {
+  "display": "72",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "câu trắc nghiệm errata (VI/EN × 2 thứ tự) sau kiểm AI A/B/trọng tài (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 72
+ },
+ "errata.n_range": {
+  "display": "1",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "errata loại khoảng bị mã hóa thành điểm (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 1
+ },
+ "errata.n_status_changed": {
+  "display": "45",
+  "generated": "2026-11-18T14:56:23+07:00",
+  "note": "mẩu errata mà trạng thái tính lại khác trạng thái đóng băng (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 45
+ },
  "fcur.n_conflict_q": {
   "display": "663",
   "generated": "2026-11-18T14:28:31+07:00",
