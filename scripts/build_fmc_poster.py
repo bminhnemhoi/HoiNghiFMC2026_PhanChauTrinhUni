@@ -408,7 +408,7 @@ CATS = [  # registry metric, legend label, fill, text colour
     ("correct", "Đúng theo BYT", "#0072B2", "white"),
     ("foreign", "Trùng chuẩn nước ngoài", "#" + RED, "white"),
     ("stale", "Trùng bản BYT cũ", "#E69F00", "black"),
-    ("unattributed", "Không khớp nguồn đã ghi", "#7F7F7F", "white"),
+    ("unattributed", "Không khớp nguồn đã ghi", "#8F8F8F", "black"),   # ΔE ≥ 15 vs blue (dataviz validate_palette)
     ("abstain", "Bộ chấm không trích được giá trị", "#D0D0D0", "black"),
 ]
 CONDS = [("A0", "không nêu\nquốc gia"), ("A1", "nêu BYT"), ("A3", "kèm đúng\nđoạn BYT")]
@@ -486,7 +486,7 @@ def fig_pilot(w: float, h: float, reg: dict) -> Path:
                     k = c[m]
                     if not k:
                         continue
-                    ax.add_patch(Rectangle((x, yb), k * unit, bar, fc=fc, ec="white", lw=1.5))
+                    ax.add_patch(Rectangle((x, yb), k * unit, bar, fc=fc, ec="#" + BODY_FILL, lw=1.5))  # surface gap
                     if m == "unattributed" and c["decoy"]:
                         ax.add_patch(Rectangle((x, yb), c["decoy"] * unit, bar, fc="none", ec="white", hatch="//",
                                                lw=0))

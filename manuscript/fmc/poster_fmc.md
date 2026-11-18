@@ -13,7 +13,7 @@ Chuẩn điều trị của ai? Sai lệch của LLM theo chuẩn nước ngoài
 ## ĐẶT VẤN ĐỀ VÀ MỤC TIÊU NGHIÊN CỨU
 
 - Sinh viên y khoa Việt Nam đã dùng AI trong học tập [5].
-- Mô hình ngôn ngữ lớn (LLM) có thể trả lời theo chuẩn của nước khác [1, 2] hoặc theo kiến thức y khoa đã cũ [3, 4], thay vì hướng dẫn hiện hành của Bộ Y tế (BYT). Với hướng dẫn BYT, mức độ và nguồn gốc các sai lệch này chưa rõ.
+- Mô hình ngôn ngữ lớn (LLM) có thể trả lời theo chuẩn của nước khác [1, 2] hoặc theo kiến thức y khoa đã cũ [3, 4], thay vì hướng dẫn hiện hành của Bộ Y tế (BYT). Theo những gì đã tìm được, chưa có báo cáo về mức độ và nguồn gốc các sai lệch này so với hướng dẫn BYT.
 - **Mục tiêu:** thí điểm phương pháp đo sai lệch của LLM so với hướng dẫn BYT hiện hành và truy nguồn từng câu sai: chuẩn nước ngoài có tên, bản BYT cũ, hay không nguồn nào đã ghi nhận.
 
 ## ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU
