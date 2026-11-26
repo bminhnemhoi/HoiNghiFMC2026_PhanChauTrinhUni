@@ -58,3 +58,5 @@ review/coauthor_check/*.zip
 # A3 oracle passages quote MoH text (Addendum 3: not published); run-set atom dump is derived (5.6 MB)
 data/interim/passages.jsonl
 data/interim/runset_atoms_v1.jsonl
+# synthetic dress-rehearsal outputs (scripts/rehearsal/; never real model outputs)
+data/rehearsal/

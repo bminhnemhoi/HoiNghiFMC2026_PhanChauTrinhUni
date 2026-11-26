@@ -459,29 +459,27 @@ dòng CHỜ người dùng), T4.7 (sau các R2). Thứ tự khi máy sẵn sàng
 cần khớp tên khi có dữ liệu: `coauthor.*` (manuscript dùng a_all_ok_p…; kiểm scripts/analysis/coauthor_agreement.py),
 `api.*` (src/vnsoc/analysis/api_explore.py), `label_audit.*`, `runs.repeat_*`.
 
-## 18. Phiên 18/11/2026 tối — Modal + Claude đo xong, R2.x xong, hội đồng M2 vòng 2 (ĐỌC MỤC NÀY TRƯỚC)
+## 18. Phiên 18/11/2026 tối — sau hội đồng M2 vòng 2 (ĐỌC MỤC NÀY TRƯỚC)
 
-**Đã xong:** đo trên Modal (L4 + A10G; `review/runs/throughput_modal_2026-11-18.json`, `agreement_2026-11-18.json`,
-`scripts/run_agreement.py`): cùng GPU + tuần tự + cùng thứ tự → 150/150 giống hệt (tái lập tuyệt đối); song song 4 hoặc
-đổi GPU → ~3–6% nhãn khác. **D65:** cả 3 mô hình mở chạy Modal **A10G tuần tự**, từ 01/12 (credit tháng 12), dự báo
-16,2 giờ GPU, 24,07 USD (P90 24,92; không đệm prompt 38,70) — `$PY -m vnsoc.run.forecast v3 --gpu A10G --raw ...
---sample-factor 0.45`. Sửa lỗi hàng đợi xen cửa sổ 4.096/8.192 (16.913 → 11 lần nạp lại; `plan.build_main`; dựng lại
-`data/runs/main/requests`). Claude chạy thử 2 lần (0,11 USD): giới hạn 1.024 token (128/384 bị cắt 16/25, 21/25);
-ước nhánh chính Haiku 1,44 + Sonnet 31,2 USD; gửi theo khúc nguyên mẩu bằng `$PY -m vnsoc.run.claude_arm --model-key
-<m> --requests data/runs/claude/requests/requests.jsonl --out data/runs/claude/raw/main_<m>.jsonl [--dry-run]` (Haiku
-trước; quy tắc dừng). Addendum 4 xong §1–15 (chỉ còn ô trần Modal ở §5 — điền khi người dùng gõ XONG HG4.16). R2.2,
-R2.3, R2.10, R2.11 xong; `review/M2/response.md` cập nhật. Runner Modal: GPU qua `VNSOC_MODAL_GPU`, bản ghi có
-`container`. Zip Zenodo dựng lại (SHA-256 d191eccc…; `state/gates/HG4.5_zenodo.md`). Khóa mới `repro.*`, `fc.*`
-(`scripts/analysis/repro_keys.py`); Methods bản thảo cập nhật phần cứng + nhánh Claude.
+**Trạng thái:** mọi R2.x xong; hội đồng M2 vòng 2 CẦN SỬA (6,44/7,0; không lỗi chết người) → Claude đã sửa mọi mục major
+(`review/M2_r2/response.md`), cổng **HGM2** chờ tác giả quyết (A = chấp nhận & đi tiếp, tên bài 1/2, phần D có/không).
+Kiểm toán độc lập `review/audit_2026-11-18.md` (7 sai lệch nhỏ đã sửa). Commit aaf63b0 (chưa push).
 
-**Đang chạy lúc viết:** hội đồng M2 vòng 2 (5 agent → `review/M2_r2/rev-*.md`) và kiểm toán độc lập
-(`review/audit_2026-11-18.md`). Sau đó: `$PY -m vnsoc.review M2_r2` → ĐẠT thì `scripts/vs done T4.7`; CẦN SỬA thì sửa
-yêu cầu major trong khả năng, rồi tạo cổng HGM2 cho người dùng quyết (không vòng 3).
+**Thiết kế chạy chính (D65, D66; Addendum 4 §1–§6, §16):** Modal **A10G tuần tự**, 1 container/mô hình, từ **01/12**
+(`configs/budget.yaml modal.not_before`), trần con `--max-usd` (qwen 9,7, sailor2 16,4, vistral 7,7), trần tổng ≥ 36 USD
+(HG4.16); runner từ chối GPU khác/song song/`--accept-manifest`/tệp yêu cầu chưa đăng ký (`configs/registered_inputs.yaml`);
+bật `logprobs`; hàng đợi gom cửa sổ + thứ tự mẩu ngẫu nhiên có seed. Dự báo 19,3 giờ, 28,66 USD (P90 29,93). Tái lập: chỉ
+qwen tuyệt đối; sailor2/vistral trùng nhãn 97–98% giữa container (runner ghi GPU/driver/thư viện CUDA/container).
+Claude: `vnsoc.run.claude_arm` (khúc nguyên mẩu, mẩu kiểm bộ chấm cuối, quy tắc dừng), dự báo 32,63 USD
+(`scripts/analysis/claude_cost_forecast.py`), Console ≥ 36 USD (HG4.17).
 
-**Chờ người dùng:** HG4.16 (trần Modal, đề xuất 30 USD), HG4.11 (giới hạn chi tiêu Console ≥ 36 USD — HUMAN_TODO còn
-ghi 25, vs không có lệnh sửa), HG4.15 + HG4.14 (tải Addendum 2–4 lên OSF; `scripts/osf_upload_addenda.py` do người dùng
-chạy), HG4.13 (đồng tác giả, 04/12), HG7.2P (poster 30/11), HG5.9 (đăng ký FMC 30/11), HG4.5 (Zenodo).
-**Thứ tự chạy chính (sau HG4.14 + HG4.16):** Claude Haiku → Sonnet (claude_arm, nền) song song với Modal: 3 lệnh
-`VNSOC_MODAL_GPU=A10G modal run scripts/modal_ollama.py --requests data/runs/main/requests/requests.jsonl --model-key <m>
---out data/runs/open/raw/<m>.jsonl --job T5.2 [--accept-manifest cho vistral]` — kiểm vượt sau 10% mẫu A2 (Addendum 4
-§5); cân nhắc trần con cho mỗi mô hình khi chạy 3 tiến trình cùng lúc (sổ chi đọc/ghi song song).
+**Errata:** v2 `data/interim/errata_atoms_v2.csv` (51 mẩu; A/B κ 0,69; `scripts/workflows/errata_r2.py`). **Vòng 2b đang
+chạy** (21 mục `moh_bound` — giá trị nước ngoài nằm trong giới hạn một phía của Bộ Y tế ở liều/thời gian/lịch;
+`review/qc/errata_r2/packet_b.jsonl`, `pass_A_b.jsonl`, `pass_B_b.jsonl`): khi xong → `errata_r2.py agreement_b` → trọng
+tài (`referee_b.jsonl`, đọc theo `_read`) → `errata_r2.py final` → cập nhật SHA ở `configs/registered_inputs.yaml` và
+Addendum §4/§11.1, `scripts/analysis/errata_counts.py`.
+
+**Thứ tự tiếp theo:** (1) xong 2b; (2) tác giả: HGM2, HG4.16 (36), HG4.17 (36), HGR2.4, HG4.15; (3) Claude R2.12 (điền
+trần/tên bài vào Addendum, hết '[__]') → `/verify` → commit; (4) tác giả HG4.14 (tải Addendum 2–4 + Phụ lục A lên OSF,
+`scripts/osf_upload_addenda.py`); (5) `$PY scripts/launch_main.py check` → `claude --go` ngay sau HG4.14 + HG4.11/HG4.17; `modal --go` từ 01/12; `monitor` sau 10% mẫu A2 và mỗi khúc (chỉ đọc thời gian); ngắt thử–chạy tiếp ở khúc 1 (rev-feasibility#9); (6) HG4.13 (đồng tác
+giả, hạn 04/12) → mở khóa `$PY -m vnsoc.analysis.unlock unlock` (muộn nhất 11/12) → chấm điểm T6.1.
