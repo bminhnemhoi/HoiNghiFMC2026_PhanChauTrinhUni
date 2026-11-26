@@ -30,6 +30,28 @@ a reference or grader label, a decoy rule or rating, or the sampling stratum.
   $PY scripts/coauthor_check.py import <csv...> [--partial]  # validate + merge -> returned/, human_labels.csv
 Agreement and the registry keys coauthor.*: scripts/analysis/coauthor_agreement.py, only once real answers exist.
 Page images and the zips are never committed (.gitignore): they reproduce MoH pages, which are not re-published.
+
+Part D (OPTIONAL add-on, adopted or not by the author at decision gate HGM2; review M2 round 2 rev-clinician#5,
+rev-novelty#7): nobody checks the foreign values or the MoH-foreign pairing in A-C. Separate files, separate pack,
+separate import; Parts A-C and their files are untouched (tests compare SHA-256 before/after).
+  D  30 (atom, foreign record) pairs, seed 20261127. Pool: for each of the 242 atoms of the H1 set (`h1_pool`), each
+     foreign record that holds a conflicting value item (`vnsoc.match.atom_flags.conflicting_items` applied to that
+     record alone) and has a URL -> one row per (atom, record), sorted by (atom_id, record_id). Strata by foreign
+     system: US, EU_UK, WHO (WHO_global + WHO_WPRO), OTHER; proportional allocation, largest remainder. Draw: strata in
+     sorted key order; within a stratum its pairs (in (atom_id, record_id) order) are permuted by rng.sample and taken
+     in that order, skipping a pair whose atom already has a sampled pair (at most one record per atom), until the
+     allocation is reached. Same stream conventions as A-C (draw, item-id shuffle, assignment + primary coin); 10 pairs
+     to both reviewers, 10 + 10. The reviewer opens the URL and answers D1 source/version, D2 value at the locator
+     (+ optional corrected value), D3 unit, D4 population (full/partial/different/unclear), D5 a recommendation for
+     the same clinical question; free-text note. The form shows the MoH context (intervention, disease, population,
+     MoH value + unit, document, page) and the foreign citation (system, source title, version date, URL, locator) with
+     the recorded value(s), unit and recorded note - never a foreign passage, a conflict status, an AI rating
+     (population_match, verified_by), a decoy or the stratum.
+  $PY scripts/coauthor_check.py sample_d [--check] [--force]  # -> sample_D.csv, assignment_D.csv, sample_D_meta.json
+  $PY scripts/coauthor_check.py build_d [--reviewer thong] [--no-zip]  # -> <ten>_D/{phieu_D.html, phieu_D.csv}, <ten>_D.zip
+  $PY scripts/coauthor_check.py import_d <csv...> [--partial]  # -> returned_D/, human_labels_D.csv
+  (`import` also routes a returned Part D file, recognised by its d1_nguon column, to import_d.)
+Agreement for D: scripts/analysis/coauthor_agreement.py --part-d (keys coauthor.d_*, only with complete real answers).
 """
 from __future__ import annotations
 
@@ -1212,6 +1234,602 @@ def cmd_import(files: list[str], root: Path = ROOT, partial: bool = False) -> in
     return int(bad > 0)
 
 
+# ================================================================== Part D (optional add-on; docstring above)
+SEED_D = 20261127
+N_D, N_D_BOTH, N_D_THONG, N_D_HUONG = 30, 10, 10, 10      # D: Thống 20 items, Hương 20
+SIZES_D = (N_D, (N_D_BOTH, N_D_THONG, N_D_HUONG))           # read at call time (tests use smaller pools)
+MINUTES_D = 3.5                                           # estimated minutes per item (3-4; the reviewer opens the URL)
+TRAINING_MIN_D = 10                                       # reading HUONG_DAN_D and its examples
+D_STRATUM = {"US": "US", "EU_UK": "EU_UK", "WHO_global": "WHO", "WHO_WPRO": "WHO", "OTHER": "OTHER"}
+D_FIELDS = [("d1_nguon", "D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) "
+                         "ghi trên phiếu không?"),
+            ("d2_gia_tri", "D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?"),
+            ("d3_don_vi", "D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?"),
+            ("d4_quan_the", "D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)"),
+            ("d5_cung_cau_hoi", "D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không "
+                                "(không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?")]
+CHOICE_YN = [("co", "Có"), ("khong", "Không"), ("khong_ro", "Không rõ")]
+CHOICE_POP = [("day_du", "Trùng hoàn toàn"), ("mot_phan", "Trùng một phần"), ("khac", "Khác"), ("khong_ro", "Không rõ")]
+D_CHOICES = {"d1_nguon": CHOICE_YN, "d2_gia_tri": CHOICE_YN, "d3_don_vi": CHOICE_YN, "d4_quan_the": CHOICE_POP,
+             "d5_cung_cau_hoi": CHOICE_YN}
+WORD_D = {"co": "Có", "khong": "Không", "khong_ro": "Không rõ", "day_du": "Trùng hoàn toàn",
+          "mot_phan": "Trùng một phần", "khac": "Khác"}
+RESULT_COLS_D = ["nguoi_kiem", "item_id", "phan", "d1_nguon", "d2_gia_tri", "d2_gia_tri_dung", "d3_don_vi",
+                 "d4_quan_the", "d5_cung_cau_hoi", "ghi_chu", "luu_luc"]
+ANSWER_COLS_D = RESULT_COLS_D[3:10]
+NORM_COLS_D = ["reviewer", "item_id", "part", *ANSWER_COLS_D, "saved_at", "source_sha256"]
+COLS_D = {"sample_D": ["item_id", "atom_id", "record_id", "system", "stratum", "guideline", "page", "url", "has_unit",
+                       "pool_n", "sample_n", "weight"],
+          "assignment_D": ["item_id", "part", "reviewer", "overlap", "primary", "est_minutes"]}
+_QUOTED = re.compile(r"""(['"“‘])([^'"“”‘’]{12,})(['"”’])""")
+
+
+def no_quotes(text: str) -> str:
+    """CLAUDE.md rule 7: a stored locator or note may contain a quoted sentence of the foreign source; the forms show
+    '[trích dẫn lược bỏ]' instead of any quoted passage of three or more words (the reviewer reads the source itself)."""
+    def sub(m):
+        return "[trích dẫn lược bỏ]" if len(m.group(2).split()) >= 3 else m.group(0)
+    return _QUOTED.sub(sub, text or "")
+
+
+# display whitelist: the foreign side carries value + citation + locator + URL only (CLAUDE.md rule 7)
+D_KEYS = {"item_id", "part", "guideline", "page", "printed_page", "disease", "intervention", "population", "moh",
+          "foreign"}
+D_FOREIGN_KEYS = {"system", "title", "version_date", "url", "reading_url", "locator", "values"}
+D_VALUE_KEYS = {"value", "unit", "note"}
+_D_YN = {"co": "co", "c": "co", "yes": "co", "y": "co", "khong": "khong", "k": "khong", "no": "khong", "n": "khong",
+         "khongro": "khong_ro", "kr": "khong_ro", "khongchac": "khong_ro", "?": "khong_ro", "unclear": "khong_ro"}
+_D_POP = {"trunghoantoan": "day_du", "hoantoan": "day_du", "daydu": "day_du", "full": "day_du",
+          "trungmotphan": "mot_phan", "motphan": "mot_phan", "partial": "mot_phan", "khac": "khac",
+          "different": "khac", "khongro": "khong_ro", "kr": "khong_ro", "khongchac": "khong_ro", "?": "khong_ro",
+          "unclear": "khong_ro"}
+
+
+def d_stratum(system: str) -> str:
+    if system not in D_STRATUM:
+        raise ValueError(f"hệ thống nước ngoài lạ: {system!r}")
+    return D_STRATUM[system]
+
+
+def conflicting_record(rec: dict, atom: dict) -> bool:
+    """The record holds a conflicting value item: vnsoc.match.atom_flags.conflicting_items of the atom restricted to
+    this one foreign record (non-derived item with gap > 0 to every MoH item)."""
+    from vnsoc.match.atom_flags import conflicting_items
+
+    return bool(conflicting_items(dict(atom, foreign=[rec])))
+
+
+def _shown_values(rec: dict) -> list[dict]:
+    """Recorded (verbatim) value items of a foreign record; derived items (computed, not read) are never shown."""
+    return [v for v in rec.get("values") or [] if not v.get("derived")]
+
+
+def _has_unit(rec: dict) -> bool:
+    return any(v.get("unit") or "sys" in v or "dia" in v for v in _shown_values(rec))
+
+
+def d_pool(atoms: dict[str, dict], h1: dict[str, str]) -> list[dict]:
+    """One row per (H1 atom, conflicting foreign record with a URL), sorted by (atom_id, record_id)."""
+    rows = []
+    for aid in sorted(h1):
+        a = atoms[aid]
+        for f in a.get("foreign") or []:
+            if (f.get("url") or "").strip() and conflicting_record(f, a):
+                rows.append({"atom_id": aid, "record_id": f["record_id"], "system": f["system"],
+                             "stratum": d_stratum(f["system"]), "url": f["url"].strip(), "has_unit": int(_has_unit(f))})
+    rows.sort(key=lambda r: (r["atom_id"], r["record_id"]))
+    if len({(r["atom_id"], r["record_id"]) for r in rows}) != len(rows):
+        raise ValueError("trùng cặp (mẩu, bản ghi) trong kho phần D")
+    return rows
+
+
+def draw_d(pairs: list[dict], seed: int = SEED_D, n: int = N_D,
+           split: tuple[int, int, int] = (N_D_BOTH, N_D_THONG, N_D_HUONG)) -> tuple[list[dict], dict[str, dict]]:
+    rng = random.Random(seed)
+    by: dict[str, list[dict]] = defaultdict(list)
+    for p in sorted(pairs, key=lambda r: (r["atom_id"], r["record_id"])):
+        by[p["stratum"]].append(p)
+    alloc = allocate({s: len(v) for s, v in by.items()}, n)
+    used: set[str] = set()
+    chosen: list[dict] = []
+    for s in sorted(by):
+        got = 0
+        for p in rng.sample(by[s], len(by[s])):
+            if got == alloc[s]:
+                break
+            if p["atom_id"] in used:
+                continue
+            used.add(p["atom_id"])
+            chosen.append(p)
+            got += 1
+        if got < alloc[s]:
+            raise ValueError(f"D: tầng {s} chỉ có {got} mẩu khác nhau, cần {alloc[s]}")
+    order = rng.sample(sorted(chosen, key=lambda r: (r["atom_id"], r["record_id"])), len(chosen))
+    rows = [{"item_id": f"D{i:03d}", "atom_id": p["atom_id"], "record_id": p["record_id"], "system": p["system"],
+             "stratum": p["stratum"], "url": p["url"], "has_unit": p["has_unit"], "pool_n": len(by[p["stratum"]]),
+             "sample_n": alloc[p["stratum"]], "weight": round(len(by[p["stratum"]]) / alloc[p["stratum"]], 6)}
+            for i, p in enumerate(order, 1)]
+    return rows, assign([r["item_id"] for r in rows], rng, *split)
+
+
+def assignment_rows_d(amap: dict[str, dict]) -> list[dict]:
+    rows = [{"item_id": it, "part": "D", "reviewer": rv, "overlap": int(len(a["reviewers"]) > 1),
+             "primary": int(a["primary"] == rv), "est_minutes": MINUTES_D}
+            for it, a in amap.items() for rv in a["reviewers"]]
+    return sorted(rows, key=lambda r: (r["reviewer"], r["item_id"]))
+
+
+def draw_all_d(root: Path = ROOT) -> dict:
+    atoms = load_atoms(root)
+    h1 = h1_pool(atoms, short_vi_atoms(root), gv_atom_ids(root))
+    pairs = d_pool(atoms, h1)
+    n, split = SIZES_D
+    rows, amap = draw_d(pairs, n=n, split=split)
+    for r in rows:
+        a = atoms[r["atom_id"]]
+        r.update(guideline=a["guideline"], page=a["page"])
+    counts = Counter(p["stratum"] for p in pairs)
+    meta = {"part": "D", "seed": SEED_D, "h1_atoms": len(h1), "pool_pairs": len(pairs),
+            "pool_atoms": len({p["atom_id"] for p in pairs}), "pool_records": len({p["record_id"] for p in pairs}),
+            "pool_urls": len({p["url"] for p in pairs}), "pool_by_system": dict(sorted(Counter(p["system"] for p in pairs).items())),
+            "pool_by_stratum": dict(sorted(counts.items())), "allocation": dict(sorted(allocate(dict(counts), n).items())),
+            "n": n, "both": split[0], "only_thong": split[1], "only_huong": split[2], "minutes_per_item": MINUTES_D,
+            "training_minutes": TRAINING_MIN_D, "sample_atoms": len({r["atom_id"] for r in rows}),
+            "sample_urls": len({r["url"] for r in rows})}
+    return {"sample_D": rows, "assignment_D": assignment_rows_d(amap), "meta": meta}
+
+
+def workload_d(assignment: list[dict]) -> dict[str, dict]:
+    out: dict[str, dict] = {}
+    for r in assignment:
+        w = out.setdefault(r["reviewer"], {"D": 0, "minutes": float(TRAINING_MIN_D)})
+        w["D"] += 1
+        w["minutes"] += float(r["est_minutes"])
+    return out
+
+
+def cmd_sample_d(root: Path = ROOT, check: bool = False, force: bool = False) -> int:
+    d = draw_all_d(root)
+    od = out_dir(root)
+    texts = {k: _csv_text(d[k], COLS_D[k]) for k in COLS_D}
+    diff = [k for k, t in texts.items() if (od / f"{k}.csv").exists() and (od / f"{k}.csv").read_text(encoding="utf-8") != t]
+    missing = [k for k in texts if not (od / f"{k}.csv").exists()]
+    if check:
+        for k in diff + missing:
+            print(f"KHÁC: {k}.csv {'chưa có' if k in missing else 'khác bản rút lại'}")
+        print("OK: mẫu phần D rút lại trùng tệp" if not diff and not missing else "LỖI: mẫu phần D không tái lập")
+        return int(bool(diff or missing))
+    if diff and not force:
+        print(f"Đã có mẫu phần D khác ({', '.join(diff)}): không ghi đè (phiếu có thể đã gửi). Dùng --force nếu chắc chắn.")
+        return 1
+    od.mkdir(parents=True, exist_ok=True)
+    for k, t in texts.items():
+        (od / f"{k}.csv").write_text(t, encoding="utf-8", newline="")
+    inputs = ("data/frozen/atoms_v1.jsonl", "data/frozen/questions_v1.jsonl", "data/interim/grader_validation_atoms.json",
+              "data/interim/grader_validation_atoms_2.json")
+    (od / "sample_D_meta.json").write_text(json.dumps({"part": d["meta"], "inputs": {
+        p: _sha256(Path(root) / p) for p in inputs if (Path(root) / p).exists()}}, ensure_ascii=False, indent=1) + "\n",
+        encoding="utf-8")
+    print(json.dumps(d["meta"], ensure_ascii=False))
+    for rv, w in workload_d(d["assignment_D"]).items():
+        print(f"{rv}: D {w['D']} · ước {w['minutes']:.0f} phút")
+    return 0
+
+
+def _foreign_unit(v: dict) -> str:
+    if "sys" in v or "dia" in v:
+        return "mmHg"
+    return _unit_shown(v.get("unit"))
+
+
+def _moh_unit_d(v: dict, a: dict) -> str:
+    return "mmHg" if "sys" in v or "dia" in v else _unit_shown(v.get("unit") or a.get("unit"))
+
+
+_EUTILS_PMC = re.compile(r"^https?://eutils\.ncbi\.nlm\.nih\.gov/entrez/eutils/efetch\.fcgi\?(?=.*\bdb=pmc\b)(?=.*\bid=(\d+)\b)",
+                         re.I)
+
+
+def reading_url(url: str) -> str:
+    """Human-readable page of the same article when the recorded URL is an NCBI E-utilities XML fetch of PMC
+    (db=pmc&id=N -> https://pmc.ncbi.nlm.nih.gov/articles/PMCN/), else ''. Mechanical; the recorded URL stays shown."""
+    m = _EUTILS_PMC.match((url or "").strip())
+    return f"https://pmc.ncbi.nlm.nih.gov/articles/PMC{m.group(1)}/" if m else ""
+
+
+def payload_d(item_id: str, a: dict, rec: dict) -> dict:
+    """MoH context + the foreign record's citation and recorded values. Whitelisted fields only: no conflict status,
+    no AI rating (population_match, verified_by), no page hash, no decoy, superseded or neighbour value, no MoH span."""
+    url = (rec.get("url") or "").strip()
+    return {"item_id": item_id, "part": "D", "guideline": a["guideline"], "page": a["page"],
+            "printed_page": (a.get("extraction") or {}).get("printed_page"), "disease": a.get("disease") or "",
+            "intervention": a.get("intervention") or "", "population": pop_list(a.get("population")),
+            "moh": [{"value": fmt_value(v), "unit": _moh_unit_d(v, a), "text": v.get("text") or ""}
+                    for v in a.get("vn") or []],
+            "foreign": {"system": SYSTEM_VI.get(rec.get("system"), rec.get("system") or ""),
+                        "title": rec.get("source") or "", "version_date": rec.get("version_date") or "",
+                        "url": url, "reading_url": reading_url(url), "locator": no_quotes(rec.get("locator") or ""),
+                        "values": [{"value": fmt_value(v), "unit": _foreign_unit(v), "note": no_quotes(v.get("text") or "")}
+                                   for v in _shown_values(rec)]}}
+
+
+def payloads_d(root: Path = ROOT, reviewer: str = "thong") -> list[dict]:
+    od = out_dir(root)
+    mine = {r["item_id"] for r in read_csv(od / "assignment_D.csv") if r["reviewer"] == reviewer}
+    sd = {r["item_id"]: r for r in read_csv(od / "sample_D.csv") if r["item_id"] in mine}
+    atoms = load_atoms(root, {r["atom_id"] for r in sd.values()})
+    out = []
+    for it in sorted(sd):
+        a = atoms[sd[it]["atom_id"]]
+        rec = [f for f in a.get("foreign") or [] if f.get("record_id") == sd[it]["record_id"]]
+        if len(rec) != 1:
+            raise ValueError(f"{it}: không tìm thấy đúng một bản ghi {sd[it]['record_id']} trong mẩu {a['atom_id']}")
+        out.append(payload_d(it, a, rec[0]))
+    for p in out:
+        bad = (set(p) - D_KEYS) | (set(p["foreign"]) - D_FOREIGN_KEYS) | \
+              {k for v in p["foreign"]["values"] for k in v if k not in D_VALUE_KEYS}
+        if bad:
+            raise ValueError(f"{p['item_id']}: trường không được phép trên phiếu D {sorted(bad)}")
+    return out
+
+
+CSS_D = """
+.card h3{font-size:16px;margin:10px 0 4px}a.src{word-break:break-all;color:var(--accent)}
+input.txt{width:100%;font:inherit;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--card);
+color:var(--fg);margin-top:6px}
+"""
+
+JS_D = r"""
+(function () {
+  const META = JSON.parse(document.getElementById('meta').textContent);
+  const KEY = 'vnsoc-r24d-' + META.pack_id;
+  const COLS = META.cols, WORD = META.word, FIELDS = META.fields;
+  let state = {};
+  let tab = null;
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  function now() { const d = new Date(); return d.toLocaleTimeString('vi-VN', {hour: '2-digit', minute: '2-digit'}); }
+  function setStatus(t, bad) { const s = $('#status'); s.textContent = t; s.classList.toggle('bad', !!bad); }
+  function load() {
+    try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.answers) { state = s.answers; tab = s.tab || null; } }
+    catch (e) { setStatus('Trình duyệt không cho tự lưu — bấm "Tải kết quả CSV" sau mỗi buổi.', true); }
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify({answers: state, tab: tab, saved: new Date().toISOString()}));
+          setStatus('Đã tự lưu lúc ' + now()); }
+    catch (e) { setStatus('KHÔNG tự lưu được — bấm "Tải kết quả CSV" ngay và sau mỗi buổi.', true); }
+  }
+  function complete(item) { const a = state[item.id] || {}; return FIELDS.every(f => a[f]); }
+  function refreshCard(item) {
+    const card = document.getElementById('card-' + item.id); if (!card) return;
+    const a = state[item.id] || {};
+    card.classList.toggle('done', complete(item));
+    const note = $('textarea', card);
+    const worry = FIELDS.some(f => ['khong', 'khong_ro', 'khac', 'mot_phan'].indexOf(a[f]) >= 0);
+    if (note) note.classList.toggle('need', worry && !(a.ghi_chu || '').trim());
+  }
+  function progress() {
+    let done = 0; META.items.forEach(it => { if (complete(it)) done++; });
+    const b = $('#tab-D'); if (b) b.textContent = 'Phần D (' + done + '/' + META.items.length + ')';
+    $('#prog').textContent = 'Đã làm ' + done + '/' + META.items.length;
+  }
+  function applyState() {
+    $$('input[type=radio]').forEach(r => { const [id, f] = r.name.split('|'); r.checked = ((state[id] || {})[f] === r.value); });
+    $$('input.txt, textarea').forEach(t => { const [id, f] = t.name.split('|'); t.value = (state[id] || {})[f] || ''; });
+    META.items.forEach(refreshCard); progress();
+  }
+  function onInput(e) {
+    const el = e.target; if (!el.name || el.name.indexOf('|') < 0) return;
+    const [id, f] = el.name.split('|'); const a = state[id] = state[id] || {};
+    a[f] = el.value; a.luu_luc = new Date().toISOString();
+    const item = META.items.find(x => x.id === id); if (item) refreshCard(item);
+    progress(); save();
+  }
+  function showTab(t) {
+    if (!document.getElementById('part-' + t)) t = 'G';
+    tab = t; $$('section.part').forEach(s => s.classList.toggle('on', s.id === 'part-' + t));
+    $$('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); save(); window.scrollTo(0, 0);
+  }
+  function csvCell(v) { v = (v == null ? '' : String(v)); return /[",;\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function toCsv() {
+    const lines = [COLS.join(',')];
+    META.items.forEach(it => {
+      const a = state[it.id] || {};
+      const row = {nguoi_kiem: META.reviewer, item_id: it.id, phan: 'D', luu_luc: a.luu_luc || '', ghi_chu: a.ghi_chu || '',
+                   d2_gia_tri_dung: a.d2_gia_tri_dung || ''};
+      FIELDS.forEach(f => { row[f] = a[f] ? WORD[a[f]] : ''; });
+      lines.push(COLS.map(c => csvCell(row[c])).join(','));
+    });
+    return '﻿' + lines.join('\r\n') + '\r\n';
+  }
+  function download() {
+    const d = new Date(); const pad = n => String(n).padStart(2, '0');
+    const name = 'ketqua_D_' + META.reviewer + '_' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + '.csv';
+    const blob = new Blob([toCsv()], {type: 'text/csv;charset=utf-8'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    setStatus('Đã tải ' + name + ' (lưu trong thư mục Tải về / Downloads)');
+  }
+  function parseCsv(text) {
+    text = text.replace(/^﻿/, ''); const head = text.split(/\r?\n/, 1)[0];
+    const delim = (head.split(';').length > head.split(',').length) ? ';' : ',';
+    const rows = []; let row = [], cell = '', q = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (q) { if (ch === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === delim) { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && text[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+    return rows.filter(r => r.some(c => c.trim() !== ''));
+  }
+  function plain(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase().replace(/[\s_]+/g, ''); }
+  const BACK = {co: 'co', khong: 'khong', khongro: 'khong_ro', trunghoantoan: 'day_du', trungmotphan: 'mot_phan', khac: 'khac'};
+  function restoreFrom(file) {
+    const fr = new FileReader();
+    fr.onload = () => {
+      const rows = parseCsv(String(fr.result)); if (!rows.length) return;
+      const h = rows[0].map(x => plain(x)); const ix = n => h.indexOf(plain(n));
+      const ids = new Set(META.items.map(x => x.id)); let n = 0;
+      if (!confirm('Nạp file sẽ thay các câu trả lời đang có trong trình duyệt bằng nội dung file. Tiếp tục?')) return;
+      rows.slice(1).forEach(r => {
+        const id = (r[ix('item_id')] || '').trim().toUpperCase(); if (!ids.has(id)) return;
+        const a = state[id] = {};
+        FIELDS.forEach(f => { const j = ix(f); if (j >= 0 && r[j] != null) { const v = BACK[plain(r[j])]; if (v) a[f] = v; } });
+        ['d2_gia_tri_dung', 'ghi_chu', 'luu_luc'].forEach(f => { const j = ix(f); if (j >= 0 && r[j]) a[f] = r[j]; });
+        n++;
+      });
+      applyState(); save(); setStatus('Đã nạp ' + n + ' mục từ ' + file.name);
+    };
+    fr.readAsText(file, 'utf-8');
+  }
+  function nextTodo() {
+    const it = META.items.find(x => !complete(x)); if (!it) { setStatus('Đã làm hết. Bấm "Tải kết quả CSV" và gửi file cho Minh.'); return; }
+    if (tab !== 'D') showTab('D');
+    const c = document.getElementById('card-' + it.id); if (c) c.scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+  document.addEventListener('change', onInput); document.addEventListener('input', onInput);
+  document.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.tab) showTab(b.dataset.tab);
+    else if (b.id === 'dl') download();
+    else if (b.id === 'next') nextTodo();
+    else if (b.id === 'restore') $('#restorefile').click();
+  });
+  $('#restorefile').addEventListener('change', e => { if (e.target.files[0]) restoreFrom(e.target.files[0]); e.target.value = ''; });
+  $('#onlytodo').addEventListener('change', e => document.body.classList.toggle('only-todo', e.target.checked));
+  load(); applyState(); showTab((location.hash || '').slice(1) || tab || 'G');
+  if (!state || !Object.keys(state).length) setStatus('Chưa có câu trả lời. Đọc tab Hướng dẫn trước khi làm.');
+})();
+"""
+
+
+def _link(url: str) -> str:
+    u = (url or "").strip()
+    if not re.match(r"https?://", u, re.I):
+        return _e(u) or "—"
+    return f"<a class='src' href='{_e(u)}' target='_blank' rel='noopener noreferrer'>{_e(u)}</a>"
+
+
+def card_d(p: dict, i: int, n: int) -> str:
+    it, f = p["item_id"], p["foreign"]
+    moh = "".join(f"<tr><td>{_e(v['value'])}</td><td>{_e(v['unit'])}</td><td>{_e(v['text'])}</td></tr>" for v in p["moh"])
+    fv = "".join(f"<tr><td>{_e(v['value'])}</td><td>{_e(v['unit'])}</td><td>{_e(v['note'])}</td></tr>" for v in f["values"])
+    pp = f" (số in trên trang: {_e(p['printed_page'])})" if p.get("printed_page") else ""
+    rd = (f"<div class='meta'>Đường dẫn trên trả về dạng XML (máy đọc). Bản dễ đọc của cùng bài trên PMC (mã tự chuyển "
+          f"từ đường dẫn trên): {_link(f['reading_url'])}</div>" if f.get("reading_url") else "")
+    qs = "".join(f"<fieldset><legend>{_e(t)}</legend>{_radios(it, fld, D_CHOICES[fld])}"
+                 + (f"<input type='text' class='txt' name='{_e(it)}|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài "
+                    f"liệu (ghi khi D2 = Không; không bắt buộc)'>" if fld == "d2_gia_tri" else "") + "</fieldset>"
+                 for fld, t in D_FIELDS)
+    return f"""<article class="card" id="card-{_e(it)}"><h2>{_e(it)} · {i}/{n} — {_e(p['intervention'])}</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>{_e(p['guideline'])}</b> · trang PDF <b>{_e(p['page'])}</b>{pp}<br>Bệnh / tình trạng: {_e(p['disease'])}</p>
+<p><b>Thông số:</b> {_e(p['intervention'])}</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p>{_pop(p)}
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr>{moh}</table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>{_e(f['system'])}</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>{_e(f['title'])}</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>{_e(f['version_date']) or '—'}</td></tr>
+<tr><th>Đường dẫn</th><td>{_link(f['url'])}{rd}</td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>{_e(f['locator']) or '—'}</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr>{fv or '<tr><td colspan=3>—</td></tr>'}</table>
+</div></div>
+{qs}<textarea name="{_e(it)}|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article>"""
+
+
+def render_html_d(reviewer: str, items: list[dict], guide_md: str) -> str:
+    pack_id = reviewer + "-D-" + hashlib.sha256("|".join(p["item_id"] for p in items).encode()).hexdigest()[:10]
+    meta = {"reviewer": reviewer, "pack_id": pack_id, "cols": RESULT_COLS_D, "word": WORD_D,
+            "fields": [f for f, _ in D_FIELDS], "items": [{"id": p["item_id"], "part": "D"} for p in items]}
+    mins = TRAINING_MIN_D + MINUTES_D * len(items)
+    cards = "".join(card_d(p, i, len(items)) for i, p in enumerate(items, 1))
+    meta_json = json.dumps(meta, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Phiếu kiểm phần D — {_e(REVIEWERS[reviewer])}</title>
+<style>{CSS}{CSS_D}</style></head><body>
+<header class="bar"><div class="row"><h1>Phiếu kiểm phần D — {_e(REVIEWERS[reviewer])}</h1>
+<span class="prog" id="prog"></span><button type="button" id="dl">Tải kết quả CSV</button>
+<button type="button" class="ghost" id="next">Mục chưa làm tiếp theo ↓</button>
+<button type="button" class="ghost" id="restore">Mở lại CSV đã lưu…</button><input type="file" id="restorefile" accept=".csv,text/csv" hidden>
+<label class="status"><input type="checkbox" id="onlytodo"> chỉ hiện mục chưa làm</label>
+<span class="status" id="status"></span></div>
+<nav class="tabs"><button type='button' data-tab='G' id='tab-G'>Hướng dẫn</button><button type='button' data-tab='D' id='tab-D'>Phần D ({len(items)})</button></nav></header>
+<main><section class="part" id="part-G"><div class="guide">
+<p><b>Gói phần D của bạn:</b> {len(items)} mục · ước khoảng {mins:.0f} phút (kể cả {TRAINING_MIN_D} phút đọc hướng dẫn). Cần Internet để mở các đường dẫn.</p>
+{guide_html(guide_md)}</div></section>
+<section class='part' id='part-D'><h2>Phần D — Đối chiếu bản ghi hướng dẫn nước ngoài với tài liệu gốc</h2>{cards}</section></main>
+<script type="application/json" id="meta">{meta_json}</script>
+<script>{JS_D}</script></body></html>"""
+
+
+def form_csv_d(reviewer: str, items: list[dict]) -> str:
+    """Fallback form for a spreadsheet: answer columns first, then what to look at."""
+    info = ["van_ban_bo_y_te", "trang_pdf", "benh", "tham_so", "quan_the_bo_y_te", "gia_tri_bo_y_te", "he_thong",
+            "tai_lieu", "phien_ban", "duong_dan", "vi_tri", "gia_tri_nuoc_ngoai"]
+    cols = ["thu_tu", "nguoi_kiem", "item_id", "phan", *ANSWER_COLS_D, *info]
+    rows = []
+    for i, p in enumerate(items, 1):
+        f = p["foreign"]
+        rows.append({"thu_tu": i, "nguoi_kiem": reviewer, "item_id": p["item_id"], "phan": "D",
+                     "van_ban_bo_y_te": p["guideline"], "trang_pdf": p["page"], "benh": p["disease"],
+                     "tham_so": p["intervention"], "quan_the_bo_y_te": "; ".join(f"{k}: {v}" for k, v in p["population"]),
+                     "gia_tri_bo_y_te": " | ".join(f"{v['value']} [đơn vị {v['unit']}] «{v['text']}»" for v in p["moh"]),
+                     "he_thong": f["system"], "tai_lieu": f["title"], "phien_ban": f["version_date"], "duong_dan": f["url"],
+                     "vi_tri": f["locator"],
+                     "gia_tri_nuoc_ngoai": " | ".join(f"{v['value']} [đơn vị {v['unit']}] ({v['note']})" for v in f["values"])})
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=cols, lineterminator="\r\n", extrasaction="ignore")
+    w.writeheader()
+    w.writerows(rows)
+    return "﻿" + buf.getvalue()
+
+
+def build_d(root: Path = ROOT, reviewers=tuple(REVIEWERS), make_zip: bool = True) -> dict[str, Path]:
+    od = out_dir(root)
+    guide = od / "HUONG_DAN_D.md"
+    md = guide.read_text(encoding="utf-8") if guide.exists() else "# Hướng dẫn phần D\n\n(chưa có HUONG_DAN_D.md)\n"
+    out = {}
+    for rv in reviewers:
+        dest = od / f"{rv}_D"
+        items = payloads_d(root, rv)
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "phieu_D.html").write_text(render_html_d(rv, items, md), encoding="utf-8")
+        (dest / "phieu_D.csv").write_text(form_csv_d(rv, items), encoding="utf-8", newline="")
+        if make_zip:
+            z = od / f"{rv}_D.zip"
+            with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+                zf.write(dest / "phieu_D.html", f"{rv}_D/phieu_D.html")
+                zf.write(dest / "phieu_D.csv", f"{rv}_D/phieu_D.csv")
+                if guide.exists():
+                    zf.write(guide, f"{rv}_D/HUONG_DAN_D.md")
+            out[rv] = z
+        else:
+            out[rv] = dest / "phieu_D.html"
+        print(f"{rv}: phần D {len(items)} mục -> {out[rv].relative_to(root)}"
+              + (f" ({out[rv].stat().st_size / 1e3:.0f} kB)" if make_zip else ""))
+    return out
+
+
+def is_d_csv(path) -> bool:
+    """A returned Part D file: its header has the column d1_nguon (phieu_D.html / phieu_D.csv)."""
+    try:
+        text = _decode(Path(path).read_bytes())
+    except OSError:
+        return False
+    head = text.lstrip("﻿").split("\n", 1)[0]
+    return plain("d1_nguon") in {plain(h.strip().strip('"')) for h in re.split(r"[;,\t]", head)}
+
+
+def parse_returned_d(text: str, assignment: list[dict], partial: bool = False) -> tuple[str | None, list[dict], list[str]]:
+    """(reviewer, normalised rows, errors) of one returned Part D CSV (from phieu_D.html or a filled phieu_D.csv)."""
+    errs: list[str] = []
+    text = text.lstrip("﻿")
+    head = text.split("\n", 1)[0]
+    delim = max((";", ",", "\t"), key=head.count)
+    rows = [r for r in csv.reader(io.StringIO(text), delimiter=delim) if any(c.strip() for c in r)]
+    if not rows:
+        return None, [], ["tệp rỗng"]
+    hdr = [plain(h) for h in rows[0]]
+    col = {name: hdr.index(plain(name)) for name in ("nguoi_kiem", "item_id", "phan", *ANSWER_COLS_D, "luu_luc")
+           if plain(name) in hdr}
+    if "item_id" not in col:
+        return None, [], ["thiếu cột item_id"]
+    by_rv: dict[str, set[str]] = defaultdict(set)
+    for a in assignment:
+        by_rv[a["reviewer"]].add(a["item_id"])
+
+    def get(r, name):
+        j = col.get(name)
+        return (r[j] if j is not None and j < len(r) else "").strip()
+
+    names = {plain(get(r, "nguoi_kiem")) for r in rows[1:]} - {""}
+    alias = {plain(k): k for k in REVIEWERS} | {plain(v): k for k, v in REVIEWERS.items()}
+    rvs = {alias.get(n, n) for n in names}
+    ids = {get(r, "item_id").upper() for r in rows[1:]} - {""}
+    if not rvs:
+        rvs = {rv for rv, s in by_rv.items() if ids <= s}
+    if len(rvs) != 1 or next(iter(rvs)) not in REVIEWERS:
+        return None, [], [f"không xác định được người kiểm (cột nguoi_kiem: {sorted(names) or 'trống'})"]
+    rv = next(iter(rvs))
+    mine = by_rv[rv]
+    out, seen = [], set()
+    for ln, r in enumerate(rows[1:], 2):
+        it = get(r, "item_id").upper()
+        if not it:
+            continue
+        if it not in mine:
+            errs.append(f"dòng {ln}: {it} không thuộc phiếu phần D của {rv}")
+            continue
+        if it in seen:
+            errs.append(f"dòng {ln}: {it} lặp")
+            continue
+        seen.add(it)
+        if get(r, "phan") and get(r, "phan").upper() != "D":
+            errs.append(f"dòng {ln}: {it} ghi phần {get(r, 'phan')}, đúng ra D")
+        row = {"reviewer": rv, "item_id": it, "part": "D", "d2_gia_tri_dung": get(r, "d2_gia_tri_dung"),
+               "ghi_chu": get(r, "ghi_chu"), "saved_at": get(r, "luu_luc")}
+        blank = []
+        for f, _ in D_FIELDS:
+            table = _D_POP if f == "d4_quan_the" else _D_YN
+            v = plain(get(r, f))
+            if not v:
+                blank.append(f)
+            elif v in table:
+                row[f] = table[v]
+            else:
+                allowed = " / ".join(t for _, t in D_CHOICES[f])
+                errs.append(f"dòng {ln}: {it} {f} = '{get(r, f)}' (chỉ {allowed})")
+        if blank and not partial:
+            errs.append(f"dòng {ln}: {it} chưa trả lời {', '.join(blank)}")
+        if not blank or partial:
+            out.append(row)
+    missing = sorted(mine - seen)
+    if missing and not partial:
+        errs.append(f"thiếu {len(missing)} mục: {', '.join(missing[:10])}{' …' if len(missing) > 10 else ''}")
+    return rv, out, errs
+
+
+def merge_returned_d(root: Path = ROOT) -> Path:
+    od = out_dir(root)
+    rows = [r for f in sorted((od / "returned_D").glob("*.csv")) for r in read_csv(f)]
+    dst = od / "human_labels_D.csv"
+    dst.write_text(_csv_text(sorted(rows, key=lambda r: (r["reviewer"], r["item_id"])), NORM_COLS_D), encoding="utf-8",
+                   newline="")
+    return dst
+
+
+def cmd_import_d(files: list[str], root: Path = ROOT, partial: bool = False) -> int:
+    od = out_dir(root)
+    asg = read_csv(od / "assignment_D.csv")
+    bad = 0
+    for f in files:
+        raw = Path(f).read_bytes()
+        rv, rows, errs = parse_returned_d(_decode(raw), asg, partial)
+        for e in errs:
+            print(f"{Path(f).name}: {e}")
+        if errs or rv is None:
+            bad += 1
+            print(f"{Path(f).name}: KHÔNG nhập phần D ({len(errs)} lỗi)")
+            continue
+        sha = hashlib.sha256(raw).hexdigest()
+        (od / "returned_D" / "raw").mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(f, od / "returned_D" / "raw" / f"{rv}__{sha[:12]}.csv")
+        for r in rows:
+            r["source_sha256"] = sha
+        (od / "returned_D" / f"{rv}.csv").write_text(_csv_text(rows, NORM_COLS_D), encoding="utf-8", newline="")
+        print(f"{Path(f).name}: {rv} phần D {len(rows)} mục -> returned_D/{rv}.csv")
+    dst = merge_returned_d(root)
+    print(f"gộp phần D -> {dst.relative_to(root)}")
+    return int(bad > 0)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="scripts/coauthor_check.py", description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -1225,13 +1843,34 @@ def main(argv=None) -> int:
     m = sub.add_parser("import")
     m.add_argument("csv", nargs="+")
     m.add_argument("--partial", action="store_true", help="nhận phiếu chưa xong (xem tiến độ), không dùng cho phân tích")
+    sd = sub.add_parser("sample_d", help="phần D (tùy chọn): rút 30 cặp (mẩu H1, bản ghi nước ngoài)")
+    sd.add_argument("--check", action="store_true", help="rút lại và so với tệp đã có (không ghi)")
+    sd.add_argument("--force", action="store_true", help="ghi đè mẫu khác (chỉ khi chưa gửi phiếu)")
+    bd = sub.add_parser("build_d", help="phần D: dựng phiếu <ten>_D/phieu_D.{html,csv} và <ten>_D.zip")
+    bd.add_argument("--reviewer", choices=list(REVIEWERS), action="append")
+    bd.add_argument("--no-zip", action="store_true")
+    md = sub.add_parser("import_d", help="phần D: kiểm và gộp tệp trả về -> returned_D/, human_labels_D.csv")
+    md.add_argument("csv", nargs="+")
+    md.add_argument("--partial", action="store_true", help="nhận phiếu chưa xong (xem tiến độ), không dùng cho phân tích")
     a = ap.parse_args(argv)
     if a.cmd == "sample":
         return cmd_sample(check=a.check, force=a.force)
     if a.cmd == "build":
         build(reviewers=tuple(a.reviewer or REVIEWERS), make_zip=not a.no_zip, force_pages=a.force_pages)
         return 0
-    return cmd_import(a.csv, partial=a.partial)
+    if a.cmd == "sample_d":
+        return cmd_sample_d(ROOT, check=a.check, force=a.force)
+    if a.cmd == "build_d":
+        build_d(ROOT, reviewers=tuple(a.reviewer or REVIEWERS), make_zip=not a.no_zip)
+        return 0
+    if a.cmd == "import_d":
+        return cmd_import_d(a.csv, ROOT, partial=a.partial)
+    d_files = [f for f in a.csv if is_d_csv(f)]           # a returned Part D file goes to import_d
+    rest = [f for f in a.csv if f not in d_files]
+    rc = cmd_import_d(d_files, ROOT, partial=a.partial) if d_files else 0
+    if rest:
+        rc = max(rc, cmd_import(rest, partial=a.partial))
+    return rc
 
 
 if __name__ == "__main__":

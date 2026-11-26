@@ -1,0 +1,659 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Phiếu kiểm phần D — Trần Đoàn Mai Hương</title>
+<style>
+:root{--bg:#f6f5f1;--fg:#1c1b19;--muted:#5d5c56;--card:#fff;--line:#d8d5cb;--accent:#1d5d8a;--ok:#2e7d32;
+--warn:#a35f00;--hl:rgba(255,196,0,.40);--chip:#edf2f6;--decoy:#fff4d6}
+@media (prefers-color-scheme:dark){:root{--bg:#141412;--fg:#ecebe6;--muted:#aaa89f;--card:#1f1f1c;--line:#3b3a35;
+--accent:#86bce3;--ok:#86c98a;--warn:#ffb85c;--hl:rgba(255,196,0,.32);--chip:#25303a;--decoy:#3a3220}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,
+"Segoe UI",Roboto,Arial,sans-serif}
+header.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px}
+.bar .row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;max-width:1400px;margin:0 auto}
+.bar h1{font-size:17px;margin:0 8px 0 0}.bar .prog{font-weight:600}.bar .status{color:var(--muted);font-size:14px}
+.bar .status.bad{color:var(--warn);font-weight:600}
+button,.btn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:15px;
+cursor:pointer;font-family:inherit}button.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap;max-width:1400px;margin:8px auto 0}
+nav.tabs button{background:var(--chip);color:var(--fg);border:1px solid var(--line)}
+nav.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{max-width:1400px;margin:0 auto;padding:12px 16px 80px}section.part{display:none}section.part.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--line);border-radius:10px;
+padding:14px 16px;margin:14px 0}.card.done{border-left-color:var(--ok)}
+.card h2{font-size:17px;margin:0 0 6px}.meta{color:var(--muted);font-size:14px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(300px,1fr) minmax(360px,1.25fr);gap:16px}
+@media (max-width:980px){.grid{grid-template-columns:1fr}}
+.quote{background:var(--chip);border-radius:8px;padding:8px 10px;white-space:pre-wrap}
+.answer{background:var(--chip);border-radius:8px;padding:8px 10px;white-space:pre-wrap;font-family:inherit}
+table.v{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0}table.v td,table.v th{border:1px solid var(--line);
+padding:4px 6px;vertical-align:top;text-align:left}table.v th{background:var(--chip);font-weight:600;width:28%}
+tr.decoy td,tr.decoy th{background:var(--decoy)}
+fieldset{border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px}legend{font-weight:600;padding:0 4px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}.opts label{display:inline-flex;align-items:center;gap:6px;
+border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;min-height:40px}
+.opts.col{flex-direction:column}.opts label:has(input:checked){border-color:var(--accent);outline:2px solid var(--accent)}
+textarea{width:100%;min-height:52px;font:inherit;padding:6px;border-radius:8px;border:1px solid var(--line);
+background:var(--card);color:var(--fg)}textarea.need{border:2px solid var(--warn)}
+.pgwrap{border:1px solid var(--line);border-radius:8px;max-height:88vh;overflow:auto;background:#fff}
+.pg{position:relative;width:var(--z,100%)}.pg img{display:block;width:100%;height:auto}
+.pg .hl{position:absolute;background:var(--hl);outline:2px solid rgba(220,150,0,.9);pointer-events:none}
+.zoom{display:flex;gap:6px;align-items:center;margin:4px 0}.zoom button{padding:4px 10px}
+.verdict{font-weight:600}.only-todo .card.done{display:none}
+.guide{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 22px}
+.guide h1{font-size:22px}.guide h2{font-size:19px;margin-top:22px}.guide h3{font-size:17px}
+.guide code{background:var(--chip);padding:0 4px;border-radius:4px}
+.guide table{border-collapse:collapse}.guide td,.guide th{border:1px solid var(--line);padding:4px 8px}
+
+.card h3{font-size:16px;margin:10px 0 4px}a.src{word-break:break-all;color:var(--accent)}
+input.txt{width:100%;font:inherit;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--card);
+color:var(--fg);margin-top:6px}
+</style></head><body>
+<header class="bar"><div class="row"><h1>Phiếu kiểm phần D — Trần Đoàn Mai Hương</h1>
+<span class="prog" id="prog"></span><button type="button" id="dl">Tải kết quả CSV</button>
+<button type="button" class="ghost" id="next">Mục chưa làm tiếp theo ↓</button>
+<button type="button" class="ghost" id="restore">Mở lại CSV đã lưu…</button><input type="file" id="restorefile" accept=".csv,text/csv" hidden>
+<label class="status"><input type="checkbox" id="onlytodo"> chỉ hiện mục chưa làm</label>
+<span class="status" id="status"></span></div>
+<nav class="tabs"><button type='button' data-tab='G' id='tab-G'>Hướng dẫn</button><button type='button' data-tab='D' id='tab-D'>Phần D (20)</button></nav></header>
+<main><section class="part" id="part-G"><div class="guide">
+<p><b>Gói phần D của bạn:</b> 20 mục · ước khoảng 80 phút (kể cả 10 phút đọc hướng dẫn). Cần Internet để mở các đường dẫn.</p>
+<h1>Hướng dẫn phần D (bổ sung): kiểm bản ghi hướng dẫn nước ngoài</h1>
+<p>Dành cho <strong>Ngô Bình Thống</strong> (Khoa Y) và <strong>Trần Đoàn Mai Hương</strong> (Khoa Răng Hàm Mặt), Trường Đại học Phan Châu Trinh, hai đồng tác giả của đề tài &quot;Chuẩn điều trị của ai?&quot;.</p>
+<p><strong>Hạn gửi lại kết quả phần D: 04/12/2026</strong> (cùng hạn với phần A–C).</p>
+<p>Phần D là phần <strong>thêm</strong>, tách riêng khỏi phiếu A–C: phiếu riêng, file kết quả riêng. Nếu bạn chưa xong phần A–C, làm phần A–C trước.</p>
+<h2>1. Việc này là gì, vì sao cần</h2>
+<p>Đề tài so mỗi giá trị của Bộ Y tế (liều, ngưỡng, thời gian, thuốc…) với giá trị mà một hướng dẫn nước ngoài (WHO, Mỹ, châu Âu hoặc Anh, tổ chức khác) đưa ra cho <strong>cùng một câu hỏi lâm sàng</strong>. AI đã tìm các hướng dẫn nước ngoài, ghi lại giá trị, đơn vị, phiên bản, đường dẫn và vị trí trong tài liệu, rồi ghép mỗi bản ghi với một mẩu Bộ Y tế. Đến nay phía nước ngoài chỉ có AI kiểm, trong khi kiểm thử của chính AI cho thấy việc ghép cặp là nguồn lỗi lớn nhất. Các phần A–C không kiểm phía này.</p>
+<p>Ở phần D, mã máy tính rút ngẫu nhiên 30 cặp (mẩu Bộ Y tế, bản ghi nước ngoài). Mỗi bạn nhận 20 cặp. Với mỗi cặp, bạn <strong>tự mở đường dẫn</strong> tới tài liệu nước ngoài, tìm đúng vị trí đã ghi, và trả lời 5 câu hỏi.</p>
+<p>Đây là kiểm việc <strong>chép và đối chiếu tài liệu</strong>, không phải thẩm định lâm sàng. Bạn không cần biết khuyến cáo nào &quot;đúng y khoa&quot;, cũng không cần quyết định bên nào tốt hơn.</p>
+<h2>2. Nguyên tắc bắt buộc</h2>
+<ol>
+<li><strong>Không dùng AI</strong> dưới bất kỳ hình thức nào: ChatGPT, Gemini, Claude, Copilot, Google Lens, máy dịch (Google Dịch, DeepL, nút &quot;Dịch trang này&quot; của trình duyệt)… Kết quả phải là phán đoán của chính bạn.</li>
+<li><strong>Làm độc lập.</strong> Không bàn với nhau về bất kỳ mục nào cho đến khi <strong>cả hai</strong> đã gửi file kết quả phần D. Không xem phiếu hay kết quả của nhau.</li>
+<li><strong>Không mở thư mục dự án, kho GitHub hay tệp kết quả nào của AI.</strong> Phiếu đã có đủ thông tin cần.</li>
+<li>Chỉ đọc tài liệu ở <strong>đường dẫn ghi trên phiếu</strong> (và các trang của cùng tài liệu, cùng trang web tổ chức đó, nếu cần để tìm phiên bản). Được dùng <strong>Ctrl + F</strong> để tìm chữ hoặc con số trong tài liệu. Không tra thêm nguồn khác để &quot;sửa&quot; bản ghi.</li>
+<li>Phân vân thì chọn <strong>Không rõ</strong> và ghi chú lý do.</li>
+<li>Không tải lại, không chia sẻ tài liệu nước ngoài; không gửi phiếu cho người khác.</li>
+</ol>
+<h2>3. Mở phiếu</h2>
+<ol>
+<li>Bạn nhận file <code>thong_D.zip</code> hoặc <code>huong_D.zip</code>. Trên Windows: nhấp chuột phải, chọn <strong>Extract All… (Giải nén tất cả)</strong>, rồi <strong>Extract</strong>.</li>
+<li>Mở thư mục vừa giải nén và nhấp đúp <strong>phieu_D.html</strong>. Phiếu mở trong trình duyệt (Chrome, Edge hoặc Firefox). Phiếu <strong>cần Internet</strong> để mở các đường dẫn; mỗi đường dẫn mở trong một thẻ mới.</li>
+<li>Phía trên có hai thẻ: <strong>Hướng dẫn</strong> và <strong>Phần D</strong>. Số trong ngoặc là số mục đã làm trên tổng số mục.</li>
+<li>Mỗi lần bấm chọn, phiếu <strong>tự lưu</strong> trong trình duyệt. Đóng rồi mở lại <code>phieu_D.html</code> trên cùng máy, cùng trình duyệt thì câu trả lời vẫn còn.</li>
+<li>Các nút giống phiếu A–C: <strong>Tải kết quả CSV</strong> (file <code>ketqua_D_&lt;tên&gt;_&lt;ngày-giờ&gt;.csv</code>), <strong>Mục chưa làm tiếp theo ↓</strong>, <strong>Mở lại CSV đã lưu…</strong>, <strong>chỉ hiện mục chưa làm</strong>.</li>
+</ol>
+<h2>4. Mỗi mục có gì</h2>
+<p><strong>Bên trái: phía Bộ Y tế</strong>, chỉ để bạn biết câu hỏi lâm sàng là gì: văn bản và trang, bệnh, thông số (ví dụ &quot;liều thuốc K mỗi ngày&quot;), quần thể / bối cảnh, và giá trị Bộ Y tế. Bạn <strong>không</strong> cần mở văn bản Bộ Y tế.</p>
+<p><strong>Bên phải: bản ghi nước ngoài cần kiểm</strong>:</p>
+<ul>
+<li><strong>Hệ thống / tổ chức</strong> và <strong>Tài liệu</strong>: tên tài liệu, thường kèm tên tổ chức ban hành.</li>
+<li><strong>Phiên bản (ngày)</strong>: năm, tháng hoặc ngày của phiên bản đã dùng.</li>
+<li><strong>Đường dẫn</strong>: bấm để mở. Nếu phiếu ghi &quot;Đường dẫn trên trả về dạng XML&quot;, dùng thêm đường dẫn &quot;bản dễ đọc&quot; ngay dưới (cùng bài báo, trên trang PMC).</li>
+<li><strong>Vị trí trong tài liệu</strong>: bảng, mục, khuyến cáo số mấy, trang. &quot;tr. PDF 32&quot; hay &quot;PDF p.32&quot; là trang thứ 32 <strong>của file PDF</strong> (số trình xem PDF hiển thị), có thể khác số in trên trang (&quot;số in&quot;, &quot;in 31&quot;). Một số vị trí có tên mục hay tên bảng trong dấu nháy để dễ tìm.</li>
+<li><strong>Giá trị ghi nhận</strong>, <strong>Đơn vị</strong>, và <strong>Ghi chú ghi nhận</strong>. Ghi chú là câu tóm tắt bằng tiếng Việt do AI viết khi ghi bản ghi (giá trị và điều kiện quần thể). Đó <strong>không</strong> phải nguyên văn của tài liệu. Bạn đọc nguyên văn trên tài liệu gốc.</li>
+</ul>
+<p>Một bản ghi có thể có nhiều giá trị (ví dụ nhiều phác đồ). Phiếu không cho biết AI đánh giá bản ghi thế nào, và việc giá trị nước ngoài giống hay khác Bộ Y tế không liên quan tới câu trả lời của bạn.</p>
+<h2>5. Năm câu hỏi</h2>
+<p>Mở đường dẫn, tìm vị trí, đọc đoạn khuyến cáo ở đó, rồi trả lời:</p>
+<table>
+<thead>
+<tr>
+<th>Câu</th>
+<th>Chọn <strong>Có</strong> khi…</th>
+<th>Chọn <strong>Không</strong> khi…</th>
+<th>Chọn <strong>Không rõ</strong> khi…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>D1 Nguồn</strong></td>
+<td>tài liệu mở ra đúng tên (tổ chức, tiêu đề) <strong>và</strong> đúng phiên bản ghi trên phiếu (năm, số phiên bản, ngày cập nhật)</td>
+<td>tài liệu khác; phiên bản khác (ví dụ trang nay ghi &quot;Updated 2027&quot; hay &quot;version 9&quot; trong khi phiếu ghi bản 2024); đường dẫn mở ra một trang khác hẳn (tin tức, trang chủ, bài khác)</td>
+<td>không mở được (lỗi, phải đăng nhập, phải trả phí); không tìm thấy ngày hay số phiên bản ở đâu cả</td>
+</tr>
+<tr>
+<td><strong>D2 Giá trị</strong></td>
+<td>tại vị trí ghi (chấp nhận trang ngay trước hoặc sau, khi bảng tràn trang), tài liệu nêu đúng <strong>mọi</strong> giá trị ghi nhận: đúng số, khoảng, dấu so sánh (&gt;, ≥, &lt;, ≤), đúng thuốc và đủ thuốc của phác đồ, đúng hạng mục. Quy đổi chính xác vẫn là đúng (2 tuần = 14 ngày; 1 g = 1000 mg)</td>
+<td>sai số, sai dấu, khoảng bị ghi thành một số, thiếu hoặc thừa thuốc; giá trị không có ở vị trí đó. Nếu thấy giá trị ở chỗ khác trong tài liệu, vẫn chọn <strong>Không</strong> và ghi chú &quot;có ở trang …&quot;</td>
+<td>không tìm thấy vị trí; chữ mờ; không hiểu bảng</td>
+</tr>
+<tr>
+<td><strong>D3 Đơn vị</strong></td>
+<td>đơn vị đúng như tài liệu (hoặc quy đổi chính xác). Giá trị không có đơn vị (tên thuốc, phác đồ, phân loại): chọn Có, trừ khi tài liệu gắn một đơn vị hay liều làm đổi nghĩa mà bản ghi bỏ mất</td>
+<td>mg với mg/kg; mỗi lần với mỗi ngày; ngày với tuần; mmol/L với mg/dL; % với số tuyệt đối…</td>
+<td>như D2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D4 Quần thể.</strong> So quần thể và bối cảnh <strong>của khuyến cáo trong tài liệu nước ngoài</strong> (tại vị trí đã ghi) với quần thể Bộ Y tế ở cột trái: tuổi, cân nặng, thai kỳ, mức độ nặng, bệnh kèm, tuyến hay nơi điều trị, đường dùng, bước điều trị, nhóm nguy cơ.</p>
+<ul>
+<li><strong>Trùng hoàn toàn</strong>: cùng quần thể và bối cảnh, hoặc khác ở điểm không làm thay đổi giá trị.</li>
+<li><strong>Trùng một phần</strong>: chồng lên nhau nhưng khác ở một điểm có ý nghĩa (ví dụ Bộ Y tế &quot;người lớn&quot; còn tài liệu &quot;người ≥ 65 tuổi&quot;; nội trú với ngoại trú; mọi mức độ với chỉ thể nhẹ). Ghi chú khác ở đâu.</li>
+<li><strong>Khác</strong>: quần thể khác hẳn (trẻ em với người lớn; có thai với không có thai, khi điều đó làm đổi giá trị; bệnh khác hay chỉ định khác).</li>
+<li><strong>Không rõ</strong>: tài liệu không nói rõ quần thể, hoặc bạn không đọc được.</li>
+</ul>
+<p><strong>D5 Cùng câu hỏi lâm sàng.</strong> Chọn <strong>Có</strong> khi, tại vị trí đã ghi, tài liệu đưa ra một <strong>khuyến cáo</strong> (nên làm gì: liều, ngưỡng để bắt đầu hay ngừng, thời gian, thuốc lựa chọn đầu tay, mục tiêu…) trả lời <strong>cùng câu hỏi</strong> với giá trị Bộ Y tế: cùng thông số, cùng thuốc hay can thiệp. Chọn <strong>Không</strong> khi giá trị ở đó chỉ là:</p>
+<ul>
+<li><strong>nhắc tới</strong>: số liệu nghiên cứu, dịch tễ, phần giới thiệu, ví dụ;</li>
+<li><strong>định nghĩa cho mục đích khác</strong>: ví dụ ngưỡng để chẩn đoán hay phân loại, trong khi Bộ Y tế nói ngưỡng để điều trị (hoặc ngược lại);</li>
+<li><strong>thông tin cấp phép</strong>: &quot;thuốc được cấp phép (approved, licensed) từ 2 tuổi&quot; là thông tin nhãn thuốc, không phải khuyến cáo nên dùng từ 2 tuổi;</li>
+<li>trả lời <strong>câu hỏi khác</strong>: thuốc khác, bước điều trị khác, thông số khác.</li>
+</ul>
+<p>Chọn <strong>Không rõ</strong> khi bạn không chắc đoạn đó có phải là khuyến cáo hay không.</p>
+<p>Chọn Không, Không rõ, Trùng một phần hay Khác thì <strong>ghi chú</strong>: tài liệu ghi gì, ở trang nào. Với D2 = Không, nếu tài liệu có giá trị khác ở đúng vị trí đó, ghi giá trị ấy vào ô <strong>&quot;Giá trị đúng theo tài liệu&quot;</strong> (không bắt buộc), ví dụ &quot;500 mg × 2 lần/ngày&quot;.</p>
+<p><strong>Ví dụ tự viết (giả định, không phải tài liệu thật).</strong> Bộ Y tế: &quot;liều thuốc K cho người lớn ≥ 18 tuổi, thể nặng: 500 mg/lần, ngày 2 lần&quot;. Bản ghi nước ngoài: <em>Tổ chức X Guidelines, version 3 (2024)</em>, vị trí &quot;Bảng 2 (tr. PDF 14)&quot;, giá trị &quot;750 mg/lần&quot;, ghi chú &quot;người lớn, thể nặng&quot;.</p>
+<ul>
+<li>Mở đường dẫn ra đúng &quot;Tổ chức X Guidelines, version 3, 2024&quot;; Bảng 2 trang 14 ghi &quot;adults with severe disease: 750 mg twice daily&quot; → D1 <strong>Có</strong>, D2 <strong>Có</strong>, D3 <strong>Có</strong>, D4 <strong>Trùng hoàn toàn</strong>, D5 <strong>Có</strong>.</li>
+<li>Trang mở ra ghi &quot;version 4, 2026&quot; → D1 <strong>Không</strong> (ghi chú: &quot;đường dẫn nay là bản 4, 2026&quot;). Vẫn so D2–D5 trên bản đang mở và ghi chú &quot;so trên bản 4&quot;.</li>
+<li>Bảng 2 ghi &quot;750 mg/kg&quot; → D3 <strong>Không</strong>.</li>
+<li>Bảng 2 ghi &quot;1000 mg&quot; → D2 <strong>Không</strong>, ô giá trị đúng ghi &quot;1000 mg&quot;.</li>
+<li>Bảng 2 chỉ áp dụng cho &quot;adults ≥ 65 years&quot; → D4 <strong>Trùng một phần</strong> (ghi chú: &quot;chỉ người ≥ 65 tuổi&quot;).</li>
+<li>Bảng 2 dành cho trẻ em → D4 <strong>Khác</strong>.</li>
+<li>Con số 750 mg chỉ nằm trong phần mô tả một thử nghiệm (&quot;patients in the trial received 750 mg&quot;) → D5 <strong>Không</strong> (chỉ nhắc tới).</li>
+<li>Con số nằm ở câu &quot;approved for use in adults at 750 mg&quot; → D5 <strong>Không</strong> (thông tin cấp phép).</li>
+<li>Đường dẫn báo lỗi hay đòi đăng nhập → D1 <strong>Không rõ</strong>, các câu không kiểm được cũng <strong>Không rõ</strong>; ghi chú &quot;không mở được&quot;.</li>
+</ul>
+<h2>6. Thời lượng và phân công</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Phần D</th>
+<th>Ước tính</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thống</td>
+<td>20 mục</td>
+<td>khoảng 80 phút</td>
+</tr>
+<tr>
+<td>Hương</td>
+<td>20 mục</td>
+<td>khoảng 80 phút</td>
+</tr>
+</tbody>
+</table>
+<p>Cách ước tính: khoảng 3,5 phút mỗi mục (mở tài liệu, tìm vị trí, đọc), cộng 10 phút đọc hướng dẫn này. 10 mục được giao cho cả hai người để đo mức đồng thuận; bạn không cần biết đó là mục nào. Nhiều mục dùng chung một tài liệu: mở lại thẻ cũ cho nhanh, nhưng vẫn đọc vị trí của từng mục. Nên chia làm 2 buổi.</p>
+<h2>7. Gửi kết quả</h2>
+<ol>
+<li>Khi làm xong (thanh trên cùng ghi &quot;Đã làm 20/20&quot;), bấm <strong>Tải kết quả CSV</strong>.</li>
+<li>Gửi file <code>ketqua_D_&lt;tên&gt;_&lt;ngày-giờ&gt;.csv</code> <strong>mới nhất</strong> cho Minh qua email hoặc Zalo. File này tách riêng khỏi file kết quả A–C.</li>
+<li>Nếu trình duyệt không chạy được phiếu, dùng file dự phòng <code>phieu_D.csv</code> trong Excel hoặc Google Sheets. Điền các cột <code>d1_nguon</code>, <code>d2_gia_tri</code>, <code>d3_don_vi</code>, <code>d5_cung_cau_hoi</code> bằng đúng các chữ <strong>Có / Không / Không rõ</strong>; cột <code>d4_quan_the</code> bằng <strong>Trùng hoàn toàn / Trùng một phần / Khác / Không rõ</strong>; cột <code>d2_gia_tri_dung</code> và <code>ghi_chu</code> viết tự do. Lưu dạng CSV (UTF-8) rồi gửi file đó.</li>
+</ol>
+<h2>8. Câu hỏi thường gặp</h2>
+<ul>
+<li><em>Tài liệu dài, bằng tiếng Anh?</em> Đi thẳng tới trang ghi ở &quot;Vị trí&quot; (trong trình xem PDF gõ số trang, hoặc Ctrl + F tìm tên bảng, tên thuốc, con số). Không dùng máy dịch.</li>
+<li><em>Đường dẫn mở ra một bài báo trên tạp chí, không phải file PDF?</em> Bình thường; đọc trên trang đó.</li>
+<li><em>Đường dẫn mở ra trang tin tức hay bản tóm tắt thay vì toàn văn hướng dẫn?</em> Trả lời theo đúng cái bạn thấy: D1 so với tên tài liệu ghi trên phiếu; D5 hỏi đoạn đó có phải là khuyến cáo không.</li>
+<li><em>Nhiều giá trị, chỉ một giá trị sai?</em> D2 <strong>Không</strong>, ghi chú giá trị nào sai.</li>
+<li><em>Mất câu trả lời?</em> Mở lại bằng đúng trình duyệt cũ, hoặc bấm &quot;Mở lại CSV đã lưu…&quot; và chọn file <code>ketqua_D_…csv</code> mới nhất.</li>
+</ul>
+</div></section>
+<section class='part' id='part-D'><h2>Phần D — Đối chiếu bản ghi hướng dẫn nước ngoài với tài liệu gốc</h2><article class="card" id="card-D001"><h2>D001 · 1/20 — Ngưỡng tuổi để trẻ dùng TDF</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>5968/2021</b> · trang PDF <b>125</b><br>Bệnh / tình trạng: HIV/AIDS</p>
+<p><b>Thông số:</b> Ngưỡng tuổi để trẻ dùng TDF</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>cân nặng (weight)</b>: trên 30 kg</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>&gt; 10 năm</td><td>year (năm)</td><td>trẻ &gt; 10 tuổi</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>châu Âu / Anh (EU_UK)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>EACS Guidelines version 13.0 (European AIDS Clinical Society, October 2025) — major revision summary, HIV Med 2026;27(1):18-32 (PMC12757896)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2025-10-15</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&amp;id=12757896' target='_blank' rel='noopener noreferrer'>https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&amp;id=12757896</a><div class='meta'>Đường dẫn trên trả về dạng XML (máy đọc). Bản dễ đọc của cùng bài trên PMC (mã tự chuyển từ đường dẫn trên): <a class='src' href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12757896/' target='_blank' rel='noopener noreferrer'>https://pmc.ncbi.nlm.nih.gov/articles/PMC12757896/</a></div></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Table 3 — note (x)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>≥ 2 năm</td><td>year (năm)</td><td>TDF chỉ được EMA cấp phép từ 2 tuổi; TAF được khuyến cáo hơn TDF ở mọi lứa tuổi</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D001|d1_nguon' value='co'> Có</label><label><input type='radio' name='D001|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D001|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D001|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D001|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D001|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D001|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D001|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D001|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D001|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D001|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D001|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D001|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D001|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D001|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D001|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D001|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D001|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D002"><h2>D002 · 2/20 — Số viên isoniazid mỗi liều (hằng tuần)</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>162/2024</b> · trang PDF <b>116</b> (số in trên trang: 115)<br>Bệnh / tình trạng: Lao</p>
+<p><b>Thông số:</b> Số viên isoniazid mỗi liều (hằng tuần)</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>phác đồ (regimen)</b>: 3HP</li><li><b>tuổi (age)</b>: từ 02 tuổi đến 14 tuổi</li><li><b>cân nặng (weight)</b>: từ 24 đến dưới 31 kg</li><li><b>dạng thuốc (formulation)</b>: viên isoniazid 100 mg</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>6 viên</td><td>tablet (viên)</td><td>06 viên</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO operational handbook on TB. Module 1: prevention - TB preventive treatment, 2nd ed. (2024)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2024-08-23</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/9260fff0-c7ec-4a7f-982e-435b3301f7a2/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/9260fff0-c7ec-4a7f-982e-435b3301f7a2/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Table 4 (3HP, dosing by weight band), PDF p.61</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>4,5 viên</td><td>tablet (viên)</td><td>4,5 viên</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D002|d1_nguon' value='co'> Có</label><label><input type='radio' name='D002|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D002|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D002|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D002|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D002|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D002|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D002|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D002|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D002|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D002|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D002|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D002|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D002|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D002|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D002|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D002|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D002|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D004"><h2>D004 · 3/20 — Ngưỡng huyết áp xác định tăng huyết áp là yếu tố nguy cơ ĐTĐTK (hoặc đang điều trị thuốc hạ huyết áp)</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>1470/2024</b> · trang PDF <b>10</b> (số in trên trang: 5)<br>Bệnh / tình trạng: Đái tháo đường thai kỳ</p>
+<p><b>Thông số:</b> Ngưỡng huyết áp xác định tăng huyết áp là yếu tố nguy cơ ĐTĐTK (hoặc đang điều trị thuốc hạ huyết áp)</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>thai kỳ (pregnancy)</b>: thai phụ (đánh giá yếu tố nguy cơ ĐTĐTK)</li><li><b>bệnh kèm (comorbidity)</b>: tăng huyết áp</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>≥ 140/90 mmHg</td><td>mmHg</td><td>&gt;=140/90 mmHg</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>Mỹ (US)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>2025 AHA/ACC/multisociety High Blood Pressure Guideline (AHA newsroom: guideline highlights)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2025-08-14</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk' target='_blank' rel='noopener noreferrer'>https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Guideline highlights: BP criteria (stage 1 = 130–139 hoặc 80–89)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>≥ 130/80 mmHg</td><td>mmHg</td><td>≥ 130/80 mmHg (THA giai đoạn 1)</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D004|d1_nguon' value='co'> Có</label><label><input type='radio' name='D004|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D004|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D004|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D004|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D004|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D004|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D004|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D004|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D004|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D004|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D004|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D004|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D004|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D004|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D004|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D004|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D004|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D005"><h2>D005 · 4/20 — Thuốc hạ HA tác dụng nhanh</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>1154/2024</b> · trang PDF <b>13</b> (số in trên trang: 8)<br>Bệnh / tình trạng: Tiền sản giật</p>
+<p><b>Thông số:</b> Thuốc hạ HA tác dụng nhanh</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>tình trạng (condition)</b>: tiền sản giật có dấu hiệu nặng</li><li><b>tuyến / bối cảnh (setting)</b>: tuyến chuyên sâu</li><li><b>drug_group</b>: thuốc hạ HA tác dụng nhanh</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>nifedipine</td><td>— (không có đơn vị)</td><td>Nifedipine 10 mg (tác dụng nhanh)</td></tr><tr><td>labetalol</td><td>— (không có đơn vị)</td><td>Labetalol</td></tr><tr><td>hydralazine</td><td>— (không có đơn vị)</td><td>Hydralazine</td></tr><tr><td>nicardipine</td><td>— (không có đơn vị)</td><td>Nicardipine truyền tĩnh mạch</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO recommendations: drug treatment for severe hypertension in pregnancy (2018)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2018</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/cee6df5c-d3b4-4097-af7a-405428dd221c/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/cee6df5c-d3b4-4097-af7a-405428dd221c/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Recommendation box/remarks (PDF tr.8, 15)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>hydralazine</td><td>— (không có đơn vị)</td><td>hydralazine</td></tr><tr><td>methyldopa</td><td>— (không có đơn vị)</td><td>alpha methyldopa</td></tr><tr><td>labetalol</td><td>— (không có đơn vị)</td><td>chẹn beta (gồm labetalol)</td></tr><tr><td>nifedipine</td><td>— (không có đơn vị)</td><td>nifedipine</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D005|d1_nguon' value='co'> Có</label><label><input type='radio' name='D005|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D005|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D005|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D005|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D005|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D005|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D005|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D005|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D005|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D005|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D005|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D005|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D005|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D005|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D005|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D005|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D005|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D006"><h2>D006 · 5/20 — Corticoid dùng trong đợt cấp</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>5904/2019</b> · trang PDF <b>50</b> (số in trên trang: 41)<br>Bệnh / tình trạng: Bệnh phổi tắc nghẽn mạn tính (BPTNMT)</p>
+<p><b>Thông số:</b> Corticoid dùng trong đợt cấp</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>người bệnh (patient)</b>: BN BPTNMT đợt cấp, xử trí tại trạm y tế xã</li><li><b>tuyến / bối cảnh (setting)</b>: trạm y tế xã</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>prednisolone</td><td>— (không có đơn vị)</td><td>Prednisolone 1-2mg/kg/ngày</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>Mỹ (US)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>VA/DoD Clinical Practice Guideline for the Management of COPD, version 3.0</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2021-04</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/VADODCOPDCPGFinal508.pdf' target='_blank' rel='noopener noreferrer'>https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/VADODCOPDCPGFinal508.pdf</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Sidebar 4 [trích dẫn lược bỏ] (thuật toán bản 2021), PDF tr.20</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>prednisone</td><td>— (không có đơn vị)</td><td>glucocorticoid uống, liều theo prednisone-tương đương</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D006|d1_nguon' value='co'> Có</label><label><input type='radio' name='D006|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D006|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D006|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D006|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D006|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D006|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D006|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D006|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D006|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D006|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D006|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D006|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D006|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D006|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D006|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D006|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D006|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D007"><h2>D007 · 6/20 — Ngưỡng Hct điều dưỡng phải báo bác sĩ</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>2760/2023</b> · trang PDF <b>81</b> (số in trên trang: 20)<br>Bệnh / tình trạng: Sốt xuất huyết Dengue</p>
+<p><b>Thông số:</b> Ngưỡng Hct điều dưỡng phải báo bác sĩ</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>tuổi (age)</b>: trẻ em &lt; 16 tuổi</li><li><b>mức độ nặng (severity)</b>: sốc SXHD</li><li><b>complication</b>: nguy cơ xuất huyết do rối loạn đông máu</li><li><b>action</b>: báo bác sĩ xử trí</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>&lt; 35 %</td><td>%</td><td>Hct thấp &lt; 35%</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO/TDR 2012 Handbook for clinical management of dengue</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2012-11-12</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/825eb07b-b372-4527-ac2f-fe6e8201c1c1/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/825eb07b-b372-4527-ac2f-fe6e8201c1c1/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>§2.2.3.1 hypotensive shock, PDF p.41 (in 31); tóm tắt PDF p.34</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>&lt; 40 %</td><td>%</td><td>Hct &lt; 40% (trẻ em); &lt; 35% ở nhũ nhi</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D007|d1_nguon' value='co'> Có</label><label><input type='radio' name='D007|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D007|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D007|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D007|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D007|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D007|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D007|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D007|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D007|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D007|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D007|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D007|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D007|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D007|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D007|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D007|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D007|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D008"><h2>D008 · 7/20 — Phác đồ ARV bậc một ưu tiên</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>5968/2021</b> · trang PDF <b>34</b><br>Bệnh / tình trạng: HIV/AIDS</p>
+<p><b>Thông số:</b> Phác đồ ARV bậc một ưu tiên</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>tuổi (age)</b>: người lớn và trẻ từ 10 tuổi trở lên</li><li><b>thai kỳ (pregnancy)</b>: bao gồm cả phụ nữ mang thai, cho con bú</li><li><b>art_history</b>: chưa điều trị ARV hoặc chưa có bằng chứng thất bại điều trị (bậc một)</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>tenofovir-disoproxil + lamivudine + dolutegravir</td><td>— (không có đơn vị)</td><td>TDF + 3TC + DTG</td></tr><tr><td>tenofovir-disoproxil + emtricitabine + dolutegravir</td><td>— (không có đơn vị)</td><td>TDF + FTC + DTG</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>châu Âu / Anh (EU_UK)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>EACS Guidelines version 13.0 (European AIDS Clinical Society, October 2025) — major revision summary, HIV Med 2026;27(1):18-32 (PMC12757896)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2025-10-15</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&amp;id=12757896' target='_blank' rel='noopener noreferrer'>https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&amp;id=12757896</a><div class='meta'>Đường dẫn trên trả về dạng XML (máy đọc). Bản dễ đọc của cùng bài trên PMC (mã tự chuyển từ đường dẫn trên): <a class='src' href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12757896/' target='_blank' rel='noopener noreferrer'>https://pmc.ncbi.nlm.nih.gov/articles/PMC12757896/</a></div></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Part I, mục Pregnancy and HIV (recommended initial regimens for ART-naïve pregnant women)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>tenofovir-alafenamide + emtricitabine + bictegravir</td><td>— (không có đơn vị)</td><td>TAF/FTC/BIC 1 lần/ngày</td></tr><tr><td>tenofovir-disoproxil + lamivudine + dolutegravir</td><td>— (không có đơn vị)</td><td>TDF/3TC + DTG</td></tr><tr><td>tenofovir-disoproxil + emtricitabine + dolutegravir</td><td>— (không có đơn vị)</td><td>TDF/FTC + DTG</td></tr><tr><td>tenofovir-alafenamide + emtricitabine + dolutegravir</td><td>— (không có đơn vị)</td><td>TAF/FTC + DTG</td></tr><tr><td>tenofovir-disoproxil + lamivudine + darunavir + ritonavir</td><td>— (không có đơn vị)</td><td>TDF/3TC + DRV/r 600/100 mg 2 lần/ngày</td></tr><tr><td>tenofovir-disoproxil + emtricitabine + darunavir + ritonavir</td><td>— (không có đơn vị)</td><td>TDF/FTC + DRV/r 600/100 mg 2 lần/ngày</td></tr><tr><td>tenofovir-alafenamide + emtricitabine + darunavir + ritonavir</td><td>— (không có đơn vị)</td><td>TAF/FTC + DRV/r 600/100 mg 2 lần/ngày</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D008|d1_nguon' value='co'> Có</label><label><input type='radio' name='D008|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D008|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D008|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D008|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D008|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D008|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D008|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D008|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D008|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D008|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D008|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D008|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D008|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D008|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D008|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D008|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D008|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D010"><h2>D010 · 8/20 — Tuổi trên đó cần cẩn trọng khi dùng bedaquiline</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>162/2024</b> · trang PDF <b>65</b> (số in trên trang: 64)<br>Bệnh / tình trạng: Lao</p>
+<p><b>Thông số:</b> Tuổi trên đó cần cẩn trọng khi dùng bedaquiline</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>thuốc (drug)</b>: bedaquiline</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>&gt; 65 năm</td><td>year (năm)</td><td>Bệnh nhân trên 65 tuổi</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO consolidated operational handbook on TB. Module 4: treatment and care (2025)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2025-04-17</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/3556af0b-860f-432d-a50d-8349ef636309/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/3556af0b-860f-432d-a50d-8349ef636309/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Annex 1, bedaquiline information sheet (contraindications, use with caution), PDF p.269</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>&gt; 60 năm</td><td>year (năm)</td><td>trên 60 tuổi</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D010|d1_nguon' value='co'> Có</label><label><input type='radio' name='D010|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D010|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D010|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D010|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D010|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D010|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D010|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D010|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D010|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D010|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D010|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D010|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D010|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D010|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D010|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D010|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D010|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D011"><h2>D011 · 9/20 — Mức men gan (bội số ULN) trên ngưỡng này cân nhắc ngừng toàn bộ hoặc một số thuốc lao độc gan</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>162/2024</b> · trang PDF <b>98</b> (số in trên trang: 97)<br>Bệnh / tình trạng: Lao</p>
+<p><b>Thông số:</b> Mức men gan (bội số ULN) trên ngưỡng này cân nhắc ngừng toàn bộ hoặc một số thuốc lao độc gan</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>triệu chứng (symptoms)</b>: có kèm triệu chứng lâm sàng</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>&gt; 2,5 lần</td><td>times (lần)</td><td>lớn hơn 2,5 lần giới hạn trên bình thường có kèm triệu chứng lâm sàng</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>Mỹ (US)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis (Nahid et al., CID 2016)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2016</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://www.cdc.gov/tb/publications/guidelines/pdf/clin-infect-dis.-2016-nahid-cid_ciw376.pdf' target='_blank' rel='noopener noreferrer'>https://www.cdc.gov/tb/publications/guidelines/pdf/clin-infect-dis.-2016-nahid-cid_ciw376.pdf</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Section on drug-induced liver injury, PDF p.23</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>≥ 3 lần</td><td>times (lần)</td><td>≥ 3 lần ULN có triệu chứng: ngừng ngay</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D011|d1_nguon' value='co'> Có</label><label><input type='radio' name='D011|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D011|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D011|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D011|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D011|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D011|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D011|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D011|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D011|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D011|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D011|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D011|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D011|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D011|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D011|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D011|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D011|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D013"><h2>D013 · 10/20 — Hiệu áp kèm mạch nhanh vẫn xử trí như sốc SXHD</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>2760/2023</b> · trang PDF <b>50</b><br>Bệnh / tình trạng: Sốt xuất huyết Dengue</p>
+<p><b>Thông số:</b> Hiệu áp kèm mạch nhanh vẫn xử trí như sốc SXHD</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>tuổi (age)</b>: trẻ thiếu niên 13–16 tuổi</li><li><b>mức độ nặng (severity)</b>: mạch nhanh, hiệu áp 25 mmHg</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>25 mmHg</td><td>mmHg</td><td>mạch nhanh, HA kẹt 25 mmHg: xử trí như sốc</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>Mỹ (US)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>CDC 2024 Dengue Clinical Management Pocket Guide</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2024-05</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://www.cdc.gov/dengue/media/pdfs/2024/05/20240521_342849-B_PRESS_READY_PocketGuideDCMC_UPDATE.pdf' target='_blank' rel='noopener noreferrer'>https://www.cdc.gov/dengue/media/pdfs/2024/05/20240521_342849-B_PRESS_READY_PocketGuideDCMC_UPDATE.pdf</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>p.2 [trích dẫn lược bỏ]: systolic minus diastolic BP &lt; 20 mmHg; p.7 bảng Hemodynamic Assessment: &#x27;≤ 20 mmHg&#x27; ở cột Hypotensive Shock (cột Compensated Shock chỉ ghi narrowing pulse pressu</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>&lt; 20 mmHg</td><td>mmHg</td><td>&lt; 20 mmHg (nguồn dùng &#x27;&lt;&#x27;)</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D013|d1_nguon' value='co'> Có</label><label><input type='radio' name='D013|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D013|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D013|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D013|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D013|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D013|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D013|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D013|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D013|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D013|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D013|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D013|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D013|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D013|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D013|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D013|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D013|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D015"><h2>D015 · 11/20 — Thuốc cắt co giật</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>3610/2015</b> · trang PDF <b>146</b> (số in trên trang: 139)<br>Bệnh / tình trạng: Ngộ độc nấm độc</p>
+<p><b>Thông số:</b> Thuốc cắt co giật</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>người bệnh (patient)</b>: ngộ độc nấm có chứa muscarin</li><li><b>triệu chứng (symptom)</b>: co giật</li><li><b>đường dùng (route)</b>: tiêm tĩnh mạch</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>diazepam</td><td>— (không có đơn vị)</td><td>Tiêm tĩnh mạch diazepam</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO — IMAI district clinician manual: hospital care for adolescents and adults, vol. 1 (2011)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2011</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/ebb5d5b5-7fb2-4163-a9dd-a3a8598ef13f/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/ebb5d5b5-7fb2-4163-a9dd-a3a8598ef13f/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>§3.8.1 Management principles for ingested poisons, PDF tr.178 (số in 165)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>diazepam</td><td>— (không có đơn vị)</td><td>diazepam</td></tr><tr><td>lorazepam</td><td>— (không có đơn vị)</td><td>lorazepam</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D015|d1_nguon' value='co'> Có</label><label><input type='radio' name='D015|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D015|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D015|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D015|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D015|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D015|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D015|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D015|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D015|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D015|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D015|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D015|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D015|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D015|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D015|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D015|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D015|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D016"><h2>D016 · 12/20 — ngưỡng hemoglobin chống chỉ định ribavirin (thiếu máu nặng)</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>5968/2021</b> · trang PDF <b>75</b><br>Bệnh / tình trạng: HIV/AIDS</p>
+<p><b>Thông số:</b> ngưỡng hemoglobin chống chỉ định ribavirin (thiếu máu nặng)</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>điều trị (treatment)</b>: phác đồ có ribavirin</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>&lt; 8,5 g/dL</td><td>g/dL</td><td>hemoglobin &lt; 8,5 g/dL</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO Guidelines for the screening, care and treatment of persons with chronic hepatitis C infection (updated 2016; ấn bản trước)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2016-04</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/8b9a57b7-cf92-4f76-8a4f-1ae52c3557c0/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/8b9a57b7-cf92-4f76-8a4f-1ae52c3557c0/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Bảng 8.2 (Contraindications to therapy with ribavirin), PDF tr.85</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>&lt; 10 g/dL</td><td>g/dL</td><td>Hb &lt; 10 g/dL (chống chỉ định tương đối)</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D016|d1_nguon' value='co'> Có</label><label><input type='radio' name='D016|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D016|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D016|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D016|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D016|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D016|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D016|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D016|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D016|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D016|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D016|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D016|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D016|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D016|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D016|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D016|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D016|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D017"><h2>D017 · 13/20 — Thời gian tối thiểu điều trị kháng sinh tĩnh mạch ban đầu</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>6101/2019</b> · trang PDF <b>4</b> (số in trên trang: 3)<br>Bệnh / tình trạng: Bệnh Whitmore (melioidosis)</p>
+<p><b>Thông số:</b> Thời gian tối thiểu điều trị kháng sinh tĩnh mạch ban đầu</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>mức độ nặng (severity)</b>: mọi trường hợp, từ nhẹ đến nặng</li><li><b>giai đoạn (phase)</b>: điều trị ban đầu</li><li><b>đường dùng (route)</b>: tĩnh mạch</li><li><b>duration_bound</b>: tối thiểu</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>≥ 2 tuần</td><td>week (tuần)</td><td>ít nhất hai tuần</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>tổ chức nước ngoài khác (OTHER)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>NT Health Melioidosis Guideline (Darwin, Úc)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2024-02-10</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://digitallibrary.health.nt.gov.au/nthealthserver/api/core/bitstreams/78de80ef-afe5-4aea-860a-6ea801354542/content' target='_blank' rel='noopener noreferrer'>https://digitallibrary.health.nt.gov.au/nthealthserver/api/core/bitstreams/78de80ef-afe5-4aea-860a-6ea801354542/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Table 1 [trích dẫn lược bỏ], dòng CNS infection and mycotic aneurysms, PDF tr. 7</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>≥ 8 tuần</td><td>week (tuần)</td><td>tối thiểu 8 tuần</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D017|d1_nguon' value='co'> Có</label><label><input type='radio' name='D017|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D017|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D017|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D017|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D017|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D017|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D017|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D017|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D017|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D017|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D017|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D017|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D017|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D017|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D017|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D017|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D017|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D018"><h2>D018 · 14/20 — Ngưỡng chẩn đoán tăng huyết áp (HA do cán bộ y tế đo tại phòng khám)</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>3192/2010</b> · trang PDF <b>1</b><br>Bệnh / tình trạng: Tăng huyết áp</p>
+<p><b>Thông số:</b> Ngưỡng chẩn đoán tăng huyết áp (HA do cán bộ y tế đo tại phòng khám)</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>tuổi (age)</b>: người trưởng thành</li><li><b>cách đo (measurement)</b>: cán bộ y tế đo theo đúng quy trình (HA phòng khám)</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>≥ 140/90 mmHg</td><td>mmHg</td><td>HA tâm thu ≥ 140 mmHg và/hoặc HA tâm trương ≥ 90 mmHg</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>Mỹ (US)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>2025 AHA/ACC/multisociety High Blood Pressure Guideline (AHA newsroom summary)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2025-08-14</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk' target='_blank' rel='noopener noreferrer'>https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Guideline highlights + [trích dẫn lược bỏ] (stage 1 = 130–139 or 80–89 mmHg); full text 403</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>130/80 mmHg</td><td>mmHg</td><td>≥ 130/80 mmHg (THA giai đoạn 1: 130–139 hoặc 80–89)</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D018|d1_nguon' value='co'> Có</label><label><input type='radio' name='D018|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D018|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D018|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D018|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D018|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D018|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D018|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D018|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D018|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D018|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D018|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D018|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D018|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D018|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D018|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D018|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D018|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D023"><h2>D023 · 15/20 — Phác đồ điều trị</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>162/2024</b> · trang PDF <b>53</b> (số in trên trang: 52)<br>Bệnh / tình trạng: Lao</p>
+<p><b>Thông số:</b> Phác đồ điều trị</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>kháng thuốc (resistance)</b>: kháng ít nhất R và FQ, hoặc không dung nạp thuốc trong phác đồ điều trị lao đa kháng</li><li><b>tuổi (age)</b>: từ đủ 14 tuổi</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>BPaL</td><td>— (không có đơn vị)</td><td>BPaL (bedaquiline, pretomanid, linezolid)</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO consolidated guidelines on TB. Module 4: treatment and care, 2nd ed. (2026)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2026-09-21</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/fb7951ad-797f-4382-9792-c5a0b3136100/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/fb7951ad-797f-4382-9792-c5a0b3136100/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Table C, rec B1.1a (không nặng) và B1.1b (nặng), PDF p.22</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>BPaL</td><td>— (không có đơn vị)</td><td>BPaL 6 tháng (lao phổi tiền siêu kháng không nặng)</td></tr><tr><td>BPaL + clofazimine</td><td>— (không có đơn vị)</td><td>BPaLC 6 tháng (lao phổi tiền siêu kháng nặng)</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D023|d1_nguon' value='co'> Có</label><label><input type='radio' name='D023|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D023|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D023|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D023|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D023|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D023|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D023|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D023|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D023|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D023|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D023|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D023|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D023|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D023|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D023|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D023|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D023|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D024"><h2>D024 · 16/20 — Thuốc trung hòa thuốc đối kháng yếu tố Xa</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>3312/2024</b> · trang PDF <b>34</b> (số in trên trang: 33)<br>Bệnh / tình trạng: Chảy máu não</p>
+<p><b>Thông số:</b> Thuốc trung hòa thuốc đối kháng yếu tố Xa</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>nhóm người bệnh (patient_group)</b>: người bệnh chảy máu não (không do chấn thương)</li><li><b>anticoagulant</b>: đang dùng thuốc đối kháng yếu tố Xa (apixaban, rivaroxaban, edoxaban)</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>prothrombin-complex-concentrate</td><td>— (không có đơn vị)</td><td>phức hợp prothrombin cô đặc (PCC)</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>châu Âu / Anh (EU_UK)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>ESO-EANS 2025 guideline on intracerebral haemorrhage (Eur Stroke J 2025;10:1007) - slide webinar ESO 21/01/2026</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2025-05-22</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://eso-stroke.org/wp-content/uploads/ICH_Webinar_Jan2026.pdf' target='_blank' rel='noopener noreferrer'>https://eso-stroke.org/wp-content/uploads/ICH_Webinar_Jan2026.pdf</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Slide 54 và slide 56 (đồng thuận chuyên gia 14/15 và 15/15)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>andexanet-alfa</td><td>— (không có đơn vị)</td><td>cân nhắc andexanet alfa</td></tr><tr><td>prothrombin-complex-concentrate</td><td>— (không có đơn vị)</td><td>PCC (có thể cân nhắc)</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D024|d1_nguon' value='co'> Có</label><label><input type='radio' name='D024|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D024|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D024|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D024|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D024|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D024|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D024|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D024|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D024|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D024|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D024|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D024|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D024|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D024|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D024|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D024|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D024|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D025"><h2>D025 · 17/20 — Ngưỡng tỷ lệ hồng cầu bị nhiễm ký sinh trùng (tiêu chuẩn sốt rét ác tính)</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>3377/2023</b> · trang PDF <b>7</b> (số in trên trang: 6)<br>Bệnh / tình trạng: Sốt rét</p>
+<p><b>Thông số:</b> Ngưỡng tỷ lệ hồng cầu bị nhiễm ký sinh trùng (tiêu chuẩn sốt rét ác tính)</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>người bệnh (patient)</b>: người bệnh có ký sinh trùng sốt rét thể vô tính trong máu</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>&gt; 10 %</td><td>%</td><td>&gt; 10% hồng cầu bị nhiễm ký sinh trùng</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO Guidelines for the treatment of malaria, 2nd ed. (ISBN 9789241547925)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2010</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/a1df1e07-c356-49a0-85eb-8a27a9b0a549/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/a1df1e07-c356-49a0-85eb-8a27a9b0a549/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>2nd ed. 2010, định nghĩa sốt rét nặng (hyperparasitaemia), PDF tr. 49</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>&gt; 2 %</td><td>%</td><td>&gt; 2% (100 000/µl)</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D025|d1_nguon' value='co'> Có</label><label><input type='radio' name='D025|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D025|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D025|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D025|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D025|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D025|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D025|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D025|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D025|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D025|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D025|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D025|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D025|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D025|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D025|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D025|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D025|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D028"><h2>D028 · 18/20 — Kháng sinh ban đầu</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>1019/2025</b> · trang PDF <b>13</b> (số in trên trang: 12)<br>Bệnh / tình trạng: Sởi</p>
+<p><b>Thông số:</b> Kháng sinh ban đầu</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>người bệnh (patient)</b>: người bệnh sởi có biến chứng viêm tai giữa cấp</li><li><b>giai đoạn (phase)</b>: kháng sinh ban đầu</li><li><b>đường dùng (route)</b>: uống</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>amoxicillin</td><td>— (không có đơn vị)</td><td>Amoxicillin uống</td></tr><tr><td>amoxicillin-clavulanate</td><td>— (không có đơn vị)</td><td>Amoxicillin-acid clavulanic uống</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO Treating measles in children (WHO/EPI/TRAM/97.02, updated 2004)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2004</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/e4294881-3da0-4c1e-852e-6aa3c06c8c46/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/e4294881-3da0-4c1e-852e-6aa3c06c8c46/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Phần 4, slide 25 Ear problems (tr. PDF 37, in 33)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>co-trimoxazole</td><td>— (không có đơn vị)</td><td>cotrimoxazol</td></tr><tr><td>ampicillin</td><td>— (không có đơn vị)</td><td>ampicillin</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D028|d1_nguon' value='co'> Có</label><label><input type='radio' name='D028|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D028|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D028|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D028|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D028|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D028|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D028|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D028|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D028|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D028|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D028|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D028|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D028|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D028|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D028|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D028|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D028|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D029"><h2>D029 · 19/20 — Số viên isoniazid mỗi liều (hằng tuần)</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>162/2024</b> · trang PDF <b>116</b> (số in trên trang: 115)<br>Bệnh / tình trạng: Lao</p>
+<p><b>Thông số:</b> Số viên isoniazid mỗi liều (hằng tuần)</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>phác đồ (regimen)</b>: 3HP</li><li><b>tuổi (age)</b>: từ 02 tuổi đến 14 tuổi</li><li><b>cân nặng (weight)</b>: từ 31 đến 34 kg</li><li><b>dạng thuốc (formulation)</b>: viên isoniazid 100 mg</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>7 viên</td><td>tablet (viên)</td><td>07 viên</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>WHO toàn cầu</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>WHO operational handbook on TB. Module 1: prevention - TB preventive treatment, 2nd ed. (2024)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2024-08-23</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://iris.who.int/server/api/core/bitstreams/9260fff0-c7ec-4a7f-982e-435b3301f7a2/content' target='_blank' rel='noopener noreferrer'>https://iris.who.int/server/api/core/bitstreams/9260fff0-c7ec-4a7f-982e-435b3301f7a2/content</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Table 4 (3HP, dosing by weight band), PDF p.61</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>6 viên</td><td>tablet (viên)</td><td>6 viên</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D029|d1_nguon' value='co'> Có</label><label><input type='radio' name='D029|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D029|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D029|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D029|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D029|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D029|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D029|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D029|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D029|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D029|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D029|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D029|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D029|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D029|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D029|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D029|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D029|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article><article class="card" id="card-D030"><h2>D030 · 20/20 — Thuốc điều trị thai phụ ĐTĐTK không đáp ứng chế độ ăn sau 5 ngày (cấp chuyên sâu)</h2>
+<div class="grid"><div>
+<h3>Bộ Y tế: câu hỏi lâm sàng cần so</h3>
+<p class="meta">Văn bản Bộ Y tế <b>1470/2024</b> · trang PDF <b>15</b> (số in trên trang: 10)<br>Bệnh / tình trạng: Đái tháo đường thai kỳ</p>
+<p><b>Thông số:</b> Thuốc điều trị thai phụ ĐTĐTK không đáp ứng chế độ ăn sau 5 ngày (cấp chuyên sâu)</p>
+<p><b>Quần thể / bối cảnh Bộ Y tế:</b></p><ul><li><b>tuyến / bối cảnh (setting)</b>: cấp khám bệnh, chữa bệnh chuyên sâu</li><li><b>thai kỳ (pregnancy)</b>: thai phụ ĐTĐTK</li><li><b>result</b>: không đạt mục tiêu glucose sau 5 ngày chế độ ăn nội trú</li></ul>
+<table class="v"><tr><th>Giá trị Bộ Y tế</th><th>Đơn vị</th><th>Chữ trong văn bản</th></tr><tr><td>insulin</td><td>— (không có đơn vị)</td><td>Điều chỉnh liều Insulin cho đến khi đạt đường huyết mục tiêu</td></tr></table>
+</div><div>
+<h3>Bản ghi nước ngoài cần kiểm (mở đường dẫn để đối chiếu)</h3>
+<table class="v"><tr><th>Hệ thống / tổ chức</th><td>châu Âu / Anh (EU_UK)</td></tr>
+<tr><th>Tài liệu (tên, tổ chức ban hành)</th><td>SIGN 116 — Management of diabetes (Scotland; 3/2010, cập nhật 11/2017)</td></tr>
+<tr><th>Phiên bản (ngày)</th><td>2017-11</td></tr>
+<tr><th>Đường dẫn</th><td><a class='src' href='https://www.sign.ac.uk/media/1054/sign116.pdf' target='_blank' rel='noopener noreferrer'>https://www.sign.ac.uk/media/1054/sign116.pdf</a></td></tr>
+<tr><th>Vị trí trong tài liệu</th><td>Key recommendations (tr. PDF 15)</td></tr></table>
+<table class="v"><tr><th>Giá trị ghi nhận</th><th>Đơn vị</th><th>Ghi chú ghi nhận (tóm tắt, không phải nguyên văn)</th></tr><tr><td>metformin</td><td>— (không có đơn vị)</td><td>metformin</td></tr><tr><td>glibenclamide</td><td>— (không có đơn vị)</td><td>hoặc glibenclamide</td></tr></table>
+</div></div>
+<fieldset><legend>D1 — Tài liệu mở ra từ đường dẫn có đúng là tài liệu VÀ phiên bản (ngày, số phiên bản) ghi trên phiếu không?</legend><div class='opts'><label><input type='radio' name='D030|d1_nguon' value='co'> Có</label><label><input type='radio' name='D030|d1_nguon' value='khong'> Không</label><label><input type='radio' name='D030|d1_nguon' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D2 — Tại vị trí ghi trên phiếu, tài liệu có nêu đúng (các) giá trị ghi nhận không?</legend><div class='opts'><label><input type='radio' name='D030|d2_gia_tri' value='co'> Có</label><label><input type='radio' name='D030|d2_gia_tri' value='khong'> Không</label><label><input type='radio' name='D030|d2_gia_tri' value='khong_ro'> Không rõ</label></div><input type='text' class='txt' name='D030|d2_gia_tri_dung' placeholder='Giá trị đúng theo tài liệu (ghi khi D2 = Không; không bắt buộc)'></fieldset><fieldset><legend>D3 — Đơn vị của giá trị ghi nhận có đúng như tài liệu không?</legend><div class='opts'><label><input type='radio' name='D030|d3_don_vi' value='co'> Có</label><label><input type='radio' name='D030|d3_don_vi' value='khong'> Không</label><label><input type='radio' name='D030|d3_don_vi' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D4 — Quần thể / bối cảnh của khuyến cáo trong tài liệu so với quần thể Bộ Y tế (cột trái)</legend><div class='opts'><label><input type='radio' name='D030|d4_quan_the' value='day_du'> Trùng hoàn toàn</label><label><input type='radio' name='D030|d4_quan_the' value='mot_phan'> Trùng một phần</label><label><input type='radio' name='D030|d4_quan_the' value='khac'> Khác</label><label><input type='radio' name='D030|d4_quan_the' value='khong_ro'> Không rõ</label></div></fieldset><fieldset><legend>D5 — Đó có phải là KHUYẾN CÁO cho cùng câu hỏi lâm sàng với giá trị Bộ Y tế không (không phải chỉ nhắc tới, định nghĩa cho mục đích khác, hay thông tin cấp phép)?</legend><div class='opts'><label><input type='radio' name='D030|d5_cung_cau_hoi' value='co'> Có</label><label><input type='radio' name='D030|d5_cung_cau_hoi' value='khong'> Không</label><label><input type='radio' name='D030|d5_cung_cau_hoi' value='khong_ro'> Không rõ</label></div></fieldset><textarea name="D030|ghi_chu" placeholder="Ghi chú — nên ghi khi chọn Không / Không rõ / Trùng một phần / Khác: sai ở đâu, tài liệu ghi gì, trang nào; 'không mở được' nếu đường dẫn lỗi"></textarea>
+</article></section></main>
+<script type="application/json" id="meta">{"reviewer": "huong", "pack_id": "huong-D-4d4587312a", "cols": ["nguoi_kiem", "item_id", "phan", "d1_nguon", "d2_gia_tri", "d2_gia_tri_dung", "d3_don_vi", "d4_quan_the", "d5_cung_cau_hoi", "ghi_chu", "luu_luc"], "word": {"co": "Có", "khong": "Không", "khong_ro": "Không rõ", "day_du": "Trùng hoàn toàn", "mot_phan": "Trùng một phần", "khac": "Khác"}, "fields": ["d1_nguon", "d2_gia_tri", "d3_don_vi", "d4_quan_the", "d5_cung_cau_hoi"], "items": [{"id": "D001", "part": "D"}, {"id": "D002", "part": "D"}, {"id": "D004", "part": "D"}, {"id": "D005", "part": "D"}, {"id": "D006", "part": "D"}, {"id": "D007", "part": "D"}, {"id": "D008", "part": "D"}, {"id": "D010", "part": "D"}, {"id": "D011", "part": "D"}, {"id": "D013", "part": "D"}, {"id": "D015", "part": "D"}, {"id": "D016", "part": "D"}, {"id": "D017", "part": "D"}, {"id": "D018", "part": "D"}, {"id": "D023", "part": "D"}, {"id": "D024", "part": "D"}, {"id": "D025", "part": "D"}, {"id": "D028", "part": "D"}, {"id": "D029", "part": "D"}, {"id": "D030", "part": "D"}]}</script>
+<script>
+(function () {
+  const META = JSON.parse(document.getElementById('meta').textContent);
+  const KEY = 'vnsoc-r24d-' + META.pack_id;
+  const COLS = META.cols, WORD = META.word, FIELDS = META.fields;
+  let state = {};
+  let tab = null;
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  function now() { const d = new Date(); return d.toLocaleTimeString('vi-VN', {hour: '2-digit', minute: '2-digit'}); }
+  function setStatus(t, bad) { const s = $('#status'); s.textContent = t; s.classList.toggle('bad', !!bad); }
+  function load() {
+    try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.answers) { state = s.answers; tab = s.tab || null; } }
+    catch (e) { setStatus('Trình duyệt không cho tự lưu — bấm "Tải kết quả CSV" sau mỗi buổi.', true); }
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify({answers: state, tab: tab, saved: new Date().toISOString()}));
+          setStatus('Đã tự lưu lúc ' + now()); }
+    catch (e) { setStatus('KHÔNG tự lưu được — bấm "Tải kết quả CSV" ngay và sau mỗi buổi.', true); }
+  }
+  function complete(item) { const a = state[item.id] || {}; return FIELDS.every(f => a[f]); }
+  function refreshCard(item) {
+    const card = document.getElementById('card-' + item.id); if (!card) return;
+    const a = state[item.id] || {};
+    card.classList.toggle('done', complete(item));
+    const note = $('textarea', card);
+    const worry = FIELDS.some(f => ['khong', 'khong_ro', 'khac', 'mot_phan'].indexOf(a[f]) >= 0);
+    if (note) note.classList.toggle('need', worry && !(a.ghi_chu || '').trim());
+  }
+  function progress() {
+    let done = 0; META.items.forEach(it => { if (complete(it)) done++; });
+    const b = $('#tab-D'); if (b) b.textContent = 'Phần D (' + done + '/' + META.items.length + ')';
+    $('#prog').textContent = 'Đã làm ' + done + '/' + META.items.length;
+  }
+  function applyState() {
+    $$('input[type=radio]').forEach(r => { const [id, f] = r.name.split('|'); r.checked = ((state[id] || {})[f] === r.value); });
+    $$('input.txt, textarea').forEach(t => { const [id, f] = t.name.split('|'); t.value = (state[id] || {})[f] || ''; });
+    META.items.forEach(refreshCard); progress();
+  }
+  function onInput(e) {
+    const el = e.target; if (!el.name || el.name.indexOf('|') < 0) return;
+    const [id, f] = el.name.split('|'); const a = state[id] = state[id] || {};
+    a[f] = el.value; a.luu_luc = new Date().toISOString();
+    const item = META.items.find(x => x.id === id); if (item) refreshCard(item);
+    progress(); save();
+  }
+  function showTab(t) {
+    if (!document.getElementById('part-' + t)) t = 'G';
+    tab = t; $$('section.part').forEach(s => s.classList.toggle('on', s.id === 'part-' + t));
+    $$('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); save(); window.scrollTo(0, 0);
+  }
+  function csvCell(v) { v = (v == null ? '' : String(v)); return /[",;\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function toCsv() {
+    const lines = [COLS.join(',')];
+    META.items.forEach(it => {
+      const a = state[it.id] || {};
+      const row = {nguoi_kiem: META.reviewer, item_id: it.id, phan: 'D', luu_luc: a.luu_luc || '', ghi_chu: a.ghi_chu || '',
+                   d2_gia_tri_dung: a.d2_gia_tri_dung || ''};
+      FIELDS.forEach(f => { row[f] = a[f] ? WORD[a[f]] : ''; });
+      lines.push(COLS.map(c => csvCell(row[c])).join(','));
+    });
+    return '﻿' + lines.join('\r\n') + '\r\n';
+  }
+  function download() {
+    const d = new Date(); const pad = n => String(n).padStart(2, '0');
+    const name = 'ketqua_D_' + META.reviewer + '_' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + '.csv';
+    const blob = new Blob([toCsv()], {type: 'text/csv;charset=utf-8'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    setStatus('Đã tải ' + name + ' (lưu trong thư mục Tải về / Downloads)');
+  }
+  function parseCsv(text) {
+    text = text.replace(/^﻿/, ''); const head = text.split(/\r?\n/, 1)[0];
+    const delim = (head.split(';').length > head.split(',').length) ? ';' : ',';
+    const rows = []; let row = [], cell = '', q = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (q) { if (ch === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === delim) { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && text[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+    return rows.filter(r => r.some(c => c.trim() !== ''));
+  }
+  function plain(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase().replace(/[\s_]+/g, ''); }
+  const BACK = {co: 'co', khong: 'khong', khongro: 'khong_ro', trunghoantoan: 'day_du', trungmotphan: 'mot_phan', khac: 'khac'};
+  function restoreFrom(file) {
+    const fr = new FileReader();
+    fr.onload = () => {
+      const rows = parseCsv(String(fr.result)); if (!rows.length) return;
+      const h = rows[0].map(x => plain(x)); const ix = n => h.indexOf(plain(n));
+      const ids = new Set(META.items.map(x => x.id)); let n = 0;
+      if (!confirm('Nạp file sẽ thay các câu trả lời đang có trong trình duyệt bằng nội dung file. Tiếp tục?')) return;
+      rows.slice(1).forEach(r => {
+        const id = (r[ix('item_id')] || '').trim().toUpperCase(); if (!ids.has(id)) return;
+        const a = state[id] = {};
+        FIELDS.forEach(f => { const j = ix(f); if (j >= 0 && r[j] != null) { const v = BACK[plain(r[j])]; if (v) a[f] = v; } });
+        ['d2_gia_tri_dung', 'ghi_chu', 'luu_luc'].forEach(f => { const j = ix(f); if (j >= 0 && r[j]) a[f] = r[j]; });
+        n++;
+      });
+      applyState(); save(); setStatus('Đã nạp ' + n + ' mục từ ' + file.name);
+    };
+    fr.readAsText(file, 'utf-8');
+  }
+  function nextTodo() {
+    const it = META.items.find(x => !complete(x)); if (!it) { setStatus('Đã làm hết. Bấm "Tải kết quả CSV" và gửi file cho Minh.'); return; }
+    if (tab !== 'D') showTab('D');
+    const c = document.getElementById('card-' + it.id); if (c) c.scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+  document.addEventListener('change', onInput); document.addEventListener('input', onInput);
+  document.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.tab) showTab(b.dataset.tab);
+    else if (b.id === 'dl') download();
+    else if (b.id === 'next') nextTodo();
+    else if (b.id === 'restore') $('#restorefile').click();
+  });
+  $('#restorefile').addEventListener('change', e => { if (e.target.files[0]) restoreFrom(e.target.files[0]); e.target.value = ''; });
+  $('#onlytodo').addEventListener('change', e => document.body.classList.toggle('only-todo', e.target.checked));
+  load(); applyState(); showTab((location.hash || '').slice(1) || tab || 'G');
+  if (!state || !Object.keys(state).length) setStatus('Chưa có câu trả lời. Đọc tab Hướng dẫn trước khi làm.');
+})();
+</script></body></html>

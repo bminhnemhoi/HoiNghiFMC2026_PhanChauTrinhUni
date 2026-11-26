@@ -1,0 +1,44 @@
+{
+ "part": {
+  "part": "D",
+  "seed": 20261127,
+  "h1_atoms": 242,
+  "pool_pairs": 368,
+  "pool_atoms": 242,
+  "pool_records": 274,
+  "pool_urls": 117,
+  "pool_by_system": {
+   "EU_UK": 61,
+   "OTHER": 41,
+   "US": 84,
+   "WHO_WPRO": 4,
+   "WHO_global": 178
+  },
+  "pool_by_stratum": {
+   "EU_UK": 61,
+   "OTHER": 41,
+   "US": 84,
+   "WHO": 182
+  },
+  "allocation": {
+   "EU_UK": 5,
+   "OTHER": 3,
+   "US": 7,
+   "WHO": 15
+  },
+  "n": 30,
+  "both": 10,
+  "only_thong": 10,
+  "only_huong": 10,
+  "minutes_per_item": 3.5,
+  "training_minutes": 10,
+  "sample_atoms": 30,
+  "sample_urls": 22
+ },
+ "inputs": {
+  "data/frozen/atoms_v1.jsonl": "1d9fff27d8eaf236590c157bb4f901ab44e7b14d8c4f88088d8ddf1f6fd34a97",
+  "data/frozen/questions_v1.jsonl": "75c06bdf3df8b3b962f0d571383e17ff07b82715395f74ad6c5b1b89ef1617c2",
+  "data/interim/grader_validation_atoms.json": "ac559a99215e04df12321a640715da83e72e08a16d1dfb8873a881810863998e",
+  "data/interim/grader_validation_atoms_2.json": "97b254bc2510af15a72c9c414ed2b6405a0aeac4e290934ba9573509730f8a34"
+ }
+}

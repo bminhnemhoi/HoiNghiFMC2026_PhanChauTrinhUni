@@ -25,6 +25,23 @@ has a complete human answer (real data) and not with --dry-run.
 
   $PY scripts/analysis/coauthor_agreement.py
   $PY scripts/analysis/coauthor_agreement.py --dry-run
+
+Part D (OPTIONAL add-on; only if the author adopts it at HGM2 and files the Annex A Part D section) is analysed by a
+separate call, `--part-d`, from human_labels_D.csv, sample_D.csv and assignment_D.csv; the A-C path above is unchanged.
+  D  per criterion D1 source/version, D2 value at the locator, D3 unit, D5 recommendation for the same clinical
+     question: the share of decided answers (Có/Không) that are 'Có' ('Không rõ' counted apart; strict variant counts
+     it as not correct); D4 population: share 'full', share 'full or partial', share 'different'; pair correct
+     (D4 full/partial and D5 'Có': the human counterpart of the AI matching-QC precision); all criteria correct; any
+     criterion wrong. Design-effect Clopper-Pearson with the foreign SOURCE DOCUMENT (URL) as cluster (pairs citing one
+     document share D1 and are correlated); exact CP when every URL holds one pair. Human-AI on D4 only (the AI's
+     recorded population_match full/partial; every sampled record was attached by the automatic pipeline after an AI
+     pairing decision match/partial, verified_by = 'auto', so the D1-D3, D5 shares are agreement with the AI pipeline,
+     kappa undefined). Human-human on the 10 shared pairs: % and kappa pooled over
+     D1, D2, D3, D5, and D4 separately (percentile cluster bootstrap over URLs, registered B and seed). Strata counts
+     and a nominal-weight point estimate of 'all correct' are descriptive (the one-record-per-atom rule makes the
+     stratum weights nominal). Keys coauthor.d_* (registry_items_d) and agreement_D.{json,md} are written only when
+     every assigned Part D item has a complete answer and not with --dry-run.
+  $PY scripts/analysis/coauthor_agreement.py --part-d [--dry-run]
 """
 from __future__ import annotations
 
@@ -342,10 +359,213 @@ def markdown(res: dict) -> str:
     return "\n".join(lines)
 
 
+# ================================================================== Part D (optional add-on)
+NOTE_D = ("kiểm bằng người, phần D bổ sung (bản ghi nước ngoài của tập H1, mở URL và vị trí đã lưu): 2 đồng tác giả, "
+          "sinh viên Y và Răng Hàm Mặt (không phải bác sĩ)")
+D_CRIT = {"d1_nguon": "source", "d2_gia_tri": "value", "d3_don_vi": "unit", "d5_cung_cau_hoi": "same_question"}
+D_POP = "d4_quan_the"
+D_YN = ["co", "khong", "khong_ro"]
+D_POPCAT = ["day_du", "mot_phan", "khac", "khong_ro"]
+AI_POP = {"full": "day_du", "partial": "mot_phan", "none": "khac", "different": "khac"}
+PLANNED_D_KEYS = [f"coauthor.d_{x}" for x in (
+    "n", "clusters", *(f"{c}_{s}" for c in ("source", "value", "unit", "same_question") for s in ("p", "lo", "hi", "n", "k",
+                                                                                                  "unsure")),
+    "unit_has_unit_p", "pop_full_p", "pop_full_or_partial_p", "pop_different_p", "pop_unsure", "pair_ok_p",
+    "pair_ok_strict_p", "all_ok_p", "any_wrong_p", "pop_ai_agree_p", "hh_agree_p", "hh_kappa", "hh_pop_agree_p",
+    "hh_pop_kappa")]                                       # documentation; registry_items_d gives the full list (_lo/_hi/_n/_k)
+
+
+def load_d(root: Path = ROOT) -> dict | None:
+    """Part D inputs, or None when the Part D sample has not been drawn."""
+    od = cc.out_dir(root)
+    if not (od / "sample_D.csv").exists():
+        return None
+    human = cc.read_csv(od / "human_labels_D.csv") if (od / "human_labels_D.csv").exists() else []
+    return {"human": human, "assignment": cc.read_csv(od / "assignment_D.csv"),
+            "D": {r["item_id"]: r for r in cc.read_csv(od / "sample_D.csv")}}
+
+
+def completeness_d(human: list[dict], assignment: list[dict]) -> list[str]:
+    have = {(h["reviewer"], h["item_id"]): h for h in human}
+    need = [*D_CRIT, D_POP]
+    return [f"{a['reviewer']}:{a['item_id']}" for a in assignment
+            if (h := have.get((a["reviewer"], a["item_id"]))) is None or any(not h.get(f) for f in need)]
+
+
+def _d_ok(h: dict) -> bool:
+    return all(h.get(f) == "co" for f in D_CRIT) and h.get(D_POP) in ("day_du", "mot_phan")
+
+
+def _d_wrong(h: dict) -> bool:
+    return any(h.get(f) == "khong" for f in D_CRIT) or h.get(D_POP) == "khac"
+
+
+def part_d(d: dict, n_boot: int, seed: int, ai_pop: dict | None = None) -> dict:
+    """ai_pop: item_id -> the AI's recorded population_match of the sampled record (full/partial); never on a form."""
+    primary, both = ratings(d["human"], d["assignment"])
+    items = sorted(i for i in primary if i in d["D"])
+
+    def cl(i):
+        return d["D"][i]["url"]
+
+    out: dict = {"n_items": len(items), "clusters": len({cl(i) for i in items}),
+                 "strata": dict(Counter(d["D"][i]["stratum"] for i in items))}
+    for f, name in D_CRIT.items():
+        vals = [primary[i].get(f) for i in items]
+        out[name] = dict(prop([(cl(i), v == "co") for i, v in zip(items, vals) if v in ("co", "khong")]),
+                         unsure=sum(v == "khong_ro" for v in vals),
+                         strict=prop([(cl(i), v == "co") for i, v in zip(items, vals)]))
+    out["unit_has_unit"] = prop([(cl(i), primary[i].get("d3_don_vi") == "co") for i in items
+                                 if d["D"][i].get("has_unit") == "1" and primary[i].get("d3_don_vi") in ("co", "khong")])
+    pop = {i: primary[i].get(D_POP) for i in items}
+    dec = [i for i in items if pop[i] in ("day_du", "mot_phan", "khac")]
+    out["population"] = {"full": prop([(cl(i), pop[i] == "day_du") for i in dec]),
+                         "full_or_partial": prop([(cl(i), pop[i] in ("day_du", "mot_phan")) for i in dec]),
+                         "different": prop([(cl(i), pop[i] == "khac") for i in dec]),
+                         "unsure": sum(pop[i] == "khong_ro" for i in items), "counts": dict(Counter(pop.values()))}
+    pair_dec = [i for i in dec if primary[i].get("d5_cung_cau_hoi") in ("co", "khong")]
+    out["pair_ok"] = prop([(cl(i), pop[i] != "khac" and primary[i].get("d5_cung_cau_hoi") == "co") for i in pair_dec])
+    out["pair_ok_strict"] = prop([(cl(i), pop[i] in ("day_du", "mot_phan") and primary[i].get("d5_cung_cau_hoi") == "co")
+                                  for i in items])
+    out["all_ok"] = prop([(cl(i), _d_ok(primary[i])) for i in items])
+    out["any_wrong"] = prop([(cl(i), _d_wrong(primary[i])) for i in items])
+    w = {i: float(d["D"][i]["weight"]) for i in items}
+    out["all_ok_w"] = (sum(w[i] for i in items if _d_ok(primary[i])) / sum(w.values())) if items else None
+    out["by_stratum"] = {s: {"n": sum(d["D"][i]["stratum"] == s for i in items),
+                             "all_ok": sum(d["D"][i]["stratum"] == s and _d_ok(primary[i]) for i in items),
+                             "any_wrong": sum(d["D"][i]["stratum"] == s and _d_wrong(primary[i]) for i in items)}
+                         for s in sorted({d["D"][i]["stratum"] for i in items})}
+    if ai_pop is not None:
+        rows = [(cl(i), pop[i], AI_POP.get(ai_pop.get(i) or "")) for i in dec if AI_POP.get(ai_pop.get(i) or "")]
+        out["pop_ai_agree"] = prop([(c, h == a) for c, h, a in rows])
+        out["pop_ai_confusion"] = dict(Counter(f"{h}->{a}" for _, h, a in rows))
+    hh = [(cl(i), t.get(f), h.get(f), 1.0) for i, (t, h) in sorted(both.items()) if i in d["D"] for f in D_CRIT]
+    out["human_human"] = pairs_stats(hh, D_YN, n_boot, seed)
+    out["human_human_population"] = pairs_stats([(cl(i), t.get(D_POP), h.get(D_POP), 1.0)
+                                                 for i, (t, h) in sorted(both.items()) if i in d["D"]],
+                                                D_POPCAT, n_boot, seed)
+    out["human_human_by_criterion"] = {name: prop([(cl(i), t.get(f) == h.get(f)) for i, (t, h) in sorted(both.items())
+                                                   if i in d["D"]]) for f, name in {**D_CRIT, D_POP: "population"}.items()}
+    return out
+
+
+def analyse_d(d: dict, n_boot: int | None = None, seed: int | None = None, ai_pop: dict | None = None) -> dict:
+    nb, sd = _settings()
+    n_boot, seed = n_boot or nb, seed if seed is not None else sd
+    return {"D": part_d(d, n_boot, seed, ai_pop), "missing": completeness_d(d["human"], d["assignment"]),
+            "reviewers": sorted({h["reviewer"] for h in d["human"]}), "n_boot": n_boot, "seed": seed}
+
+
+def registry_items_d(res: dict) -> list[tuple[str, object, str]]:
+    """(key, value, display) of the coauthor.d_* registry keys (Part D)."""
+    out: list[tuple[str, object, str]] = []
+    D = res["D"]
+
+    def p3(key, r):
+        if r and r.get("p") is not None:
+            out.extend([(f"{key}_p", round(r["p"], 4), _vn(r["p"])), (f"{key}_lo", round(r["lo"], 4), _vn(r["lo"])),
+                        (f"{key}_hi", round(r["hi"], 4), _vn(r["hi"])), (f"{key}_n", r["n"], str(r["n"])),
+                        (f"{key}_k", r["k"], str(r["k"]))])
+
+    def kap(key, r):
+        if r.get("kappa") is not None and r.get("kappa_lo") is not None:
+            out.extend([(key, round(r["kappa"], 4), _vn(r["kappa"])), (f"{key}_lo", round(r["kappa_lo"], 4),
+                        _vn(r["kappa_lo"])), (f"{key}_hi", round(r["kappa_hi"], 4), _vn(r["kappa_hi"]))])
+
+    out.append(("coauthor.d_n", D["n_items"], str(D["n_items"])))
+    out.append(("coauthor.d_clusters", D["clusters"], str(D["clusters"])))
+    for name in D_CRIT.values():
+        p3(f"coauthor.d_{name}", D[name])
+        out.append((f"coauthor.d_{name}_unsure", D[name]["unsure"], str(D[name]["unsure"])))
+    p3("coauthor.d_unit_has_unit", D["unit_has_unit"])
+    p3("coauthor.d_pop_full", D["population"]["full"])
+    p3("coauthor.d_pop_full_or_partial", D["population"]["full_or_partial"])
+    p3("coauthor.d_pop_different", D["population"]["different"])
+    out.append(("coauthor.d_pop_unsure", D["population"]["unsure"], str(D["population"]["unsure"])))
+    for k in ("pair_ok", "pair_ok_strict", "all_ok", "any_wrong"):
+        p3(f"coauthor.d_{k}", D[k])
+    if "pop_ai_agree" in D:
+        p3("coauthor.d_pop_ai_agree", D["pop_ai_agree"])
+    if D["human_human"].get("n"):
+        p3("coauthor.d_hh_agree", D["human_human"]["agree"])
+        kap("coauthor.d_hh_kappa", D["human_human"])
+    if D["human_human_population"].get("n"):
+        p3("coauthor.d_hh_pop_agree", D["human_human_population"]["agree"])
+        kap("coauthor.d_hh_pop_kappa", D["human_human_population"])
+    return out
+
+
+def markdown_d(res: dict) -> str:
+    D = res["D"]
+
+    def pr(r):
+        return f"{r['k']}/{r['n']} = {_vn(r['p'])} [{_vn(r['lo'])}; {_vn(r['hi'])}]" if r and r.get("p") is not None else "—"
+
+    def kp(r):
+        return f"{_vn(r.get('kappa'))} [{_vn(r.get('kappa_lo'))}; {_vn(r.get('kappa_hi'))}]" if r.get("n") else "—"
+
+    names = {"source": "D1 nguồn và phiên bản", "value": "D2 giá trị tại vị trí", "unit": "D3 đơn vị",
+             "same_question": "D5 khuyến cáo cùng câu hỏi"}
+    lines = ["# Kiểm mẫu bằng người, phần D (bổ sung): bản ghi nước ngoài của tập H1", "",
+             f"Người kiểm: {', '.join(res['reviewers'])} — sinh viên Y và Răng Hàm Mặt, **không phải bác sĩ**. "
+             f"KTC 95%: Clopper–Pearson (hiệu ứng thiết kế, cụm = tài liệu nguồn/URL, {D['clusters']} cụm); bootstrap "
+             f"cụm (B = {res['n_boot']}, seed {res['seed']}) cho kappa.", "",
+             "| Tiêu chí | Có / quyết định | Không rõ |", "|---|---|---|"]
+    lines += [f"| {names[n]} | {pr(D[n])} | {D[n]['unsure']} |" for n in D_CRIT.values()]
+    P = D["population"]
+    lines += ["", f"- D3 chỉ trên mục có đơn vị: {pr(D['unit_has_unit'])}",
+              f"- D4 quần thể: trùng hoàn toàn {pr(P['full'])}; hoàn toàn hoặc một phần {pr(P['full_or_partial'])}; "
+              f"khác {pr(P['different'])}; không rõ {P['unsure']}",
+              f"- Cặp đúng (D4 hoàn toàn/một phần và D5 Có): {pr(D['pair_ok'])}; tính Không rõ là sai: {pr(D['pair_ok_strict'])}",
+              f"- Đúng mọi tiêu chí: {pr(D['all_ok'])} (trọng số danh nghĩa: {_vn(D['all_ok_w'])}); có ít nhất một "
+              f"tiêu chí sai: {pr(D['any_wrong'])}",
+              f"- Theo tầng: {D['by_stratum']}"]
+    if "pop_ai_agree" in D:
+        lines.append(f"- D4 người–AI (population_match): {pr(D['pop_ai_agree'])}; {D['pop_ai_confusion']}")
+    lines += [f"- Người–người (D1, D2, D3, D5 gộp): {pr(D['human_human'].get('agree'))}; kappa {kp(D['human_human'])}",
+              f"- Người–người D4: {pr(D['human_human_population'].get('agree'))}; kappa {kp(D['human_human_population'])}", ""]
+    return "\n".join(lines)
+
+
+def main_d(dry_run: bool = False, root: Path = ROOT) -> int:
+    d = load_d(root)
+    if d is None:
+        print("Chưa rút mẫu phần D (review/coauthor_check/sample_D.csv): không tính, không ghi.")
+        return 0
+    if not d["human"]:
+        print("Chưa có câu trả lời phần D (review/coauthor_check/human_labels_D.csv): không tính, không ghi.")
+        return 0
+    atoms = cc.load_atoms(root, {r["atom_id"] for r in d["D"].values()})
+    ai_pop = {}
+    for it, r in d["D"].items():
+        rec = [f for f in atoms[r["atom_id"]].get("foreign") or [] if f.get("record_id") == r["record_id"]]
+        ai_pop[it] = rec[0].get("population_match") if rec else None
+    res = analyse_d(d, ai_pop=ai_pop)
+    print(markdown_d(res))
+    if res["missing"]:
+        print(f"Chưa đủ phần D: thiếu {len(res['missing'])} mục ({', '.join(res['missing'][:8])} …): không ghi registry.")
+        return 2 if not dry_run else 0
+    if dry_run:
+        return 0
+    from vnsoc.numbers import put
+
+    items = registry_items_d(res)
+    for key, value, display in items:
+        put(key, value, display, NOTE_D)
+    od = cc.out_dir(root)
+    (od / "agreement_D.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8")
+    (od / "agreement_D.md").write_text(markdown_d(res), encoding="utf-8")
+    print(f"registry: {len(items)} khóa coauthor.d_*; -> review/coauthor_check/agreement_D.{{json,md}}")
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="scripts/analysis/coauthor_agreement.py")
     ap.add_argument("--dry-run", action="store_true", help="tính và in, không ghi registry hay tệp")
+    ap.add_argument("--part-d", action="store_true", help="chỉ phần D bổ sung (nếu tác giả đã chọn thêm ở HGM2)")
     a = ap.parse_args(argv)
+    if a.part_d:
+        return main_d(a.dry_run)
     d = load()
     if not d["human"]:
         print("Chưa có câu trả lời của đồng tác giả (review/coauthor_check/human_labels.csv): không tính, không ghi.")
