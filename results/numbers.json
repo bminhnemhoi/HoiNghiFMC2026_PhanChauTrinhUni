@@ -588,102 +588,116 @@
   "value": 20
  },
  "errata.n_atoms": {
-  "display": "51",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "display": "65",
+  "generated": "2026-11-27T04:15:02+07:00",
   "note": "mẩu errata sau đóng băng (errata_atoms_v2.csv; kiểm AI A/B/trọng tài) (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
-  "value": 51
+  "value": 65
  },
  "errata.n_conflict_to_concordant": {
-  "display": "39",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "display": "53",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "mẩu conflict thành concordant nếu áp errata (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
-  "value": 39
+  "value": 53
  },
  "errata.n_dr8": {
   "display": "29",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "errata loại DR8 giữa các văn bản Bộ Y tế hiện hành (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 29
  },
  "errata.n_dr8_samedoc": {
   "display": "2",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "errata: giá trị nước ngoài được chính văn bản Bộ Y tế (trang khác) chấp nhận (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 2
  },
+ "errata.n_foreign_encoding": {
+  "display": "1",
+  "generated": "2026-11-27T04:15:03+07:00",
+  "note": "errata: bản ghi nước ngoài mã hóa sai chiều (mức trần thành mức sàn); trạng thái không đổi (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 1
+ },
  "errata.n_foreign_value_wrong": {
   "display": "5",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "errata: giá trị nước ngoài không phải câu trả lời của nguồn cho câu hỏi này (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 5
  },
  "errata.n_h1_atoms": {
-  "display": "17",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "display": "19",
+  "generated": "2026-11-27T04:15:02+07:00",
   "note": "mẩu errata thuộc tập H1 (tính từ khung phân tích, loại mẩu kiểm bộ chấm) (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
-  "value": 17
+  "value": 19
  },
  "errata.n_h1_leave_conflict": {
-  "display": "13",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "display": "15",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "mẩu errata thuộc tập H1 rời trạng thái conflict nếu áp errata (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
-  "value": 13
+  "value": 15
  },
  "errata.n_leave_conflict": {
-  "display": "44",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "display": "58",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "mẩu conflict rời trạng thái conflict nếu áp errata (concordant, no_counterpart...) (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
-  "value": 44
+  "value": 58
+ },
+ "errata.n_moh_bound_met": {
+  "display": "15",
+  "generated": "2026-11-27T04:15:03+07:00",
+  "note": "errata (vòng 2b): giá trị nước ngoài nằm trong giới hạn một phía của Bộ Y tế (liều/thời gian/lịch) (scripts/analysis/errata_counts.py)",
+  "source": "scripts/analysis/errata_counts.py",
+  "value": 15
  },
  "errata.n_one_sided_met": {
   "display": "9",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "errata: giá trị nước ngoài là mức tối thiểu một phía mà giá trị Bộ Y tế đáp ứng (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 9
  },
  "errata.n_pair_concept": {
   "display": "5",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "errata: cặp so khác khái niệm lâm sàng (kiểm cặp partial) (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 5
  },
  "errata.n_question_items": {
   "display": "18",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "mục trắc nghiệm (mẩu) errata (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 18
  },
  "errata.n_questions": {
   "display": "72",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "câu trắc nghiệm errata (VI/EN × 2 thứ tự) sau kiểm AI A/B/trọng tài (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 72
  },
  "errata.n_range": {
   "display": "1",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "errata loại khoảng bị mã hóa thành điểm (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
   "value": 1
  },
  "errata.n_status_changed": {
-  "display": "44",
-  "generated": "2026-11-18T20:24:48+07:00",
+  "display": "58",
+  "generated": "2026-11-27T04:15:03+07:00",
   "note": "mẩu errata mà trạng thái tính lại khác trạng thái đóng băng (scripts/analysis/errata_counts.py)",
   "source": "scripts/analysis/errata_counts.py",
-  "value": 44
+  "value": 58
  },
  "fc.gpu_h_mean": {
   "display": "19,3",

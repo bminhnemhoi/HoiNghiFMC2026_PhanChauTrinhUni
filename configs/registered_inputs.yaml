@@ -11,7 +11,7 @@ analysis:
   data/interim/errata_questions_v1.csv: fce14ec39630ee525a9bad717ebbe39505be1c9fa7500b50c820ea47998fa86a
   # errata_atoms: v2 (round-2 AI audit, review/qc/errata_r2) is the analysis input; v1 is kept unchanged for the record
   data/interim/errata_atoms_v1.csv: a6ce91ae26fe52dbe094e7b908156d9b29c4dea5bcda28cbf6bc8833c6547888
-  data/interim/errata_atoms_v2.csv: 13629d3867c5e9799d6839eed1c17af997ce3908943f2f65218c07c6b5a06bd5
+  data/interim/errata_atoms_v2.csv: fa8a6b47414445540433ba126875a3632d69a904002ce256d34311ea97c7e2bc
 runs:
   data/processed/rag/retrieved_v1.jsonl: e38e8f9c27d5e9aef72e2555c12ee8953cc73da60be5e4f328a377bedafc70c9
   data/runs/main/requests/requests.jsonl: e3d2075df46ad0927dc1c7f6536c664043e468171f359d98fae3e0866178a8db

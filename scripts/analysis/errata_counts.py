@@ -43,7 +43,7 @@ def summary(atoms: list[dict], questions: list[dict], h1: set[str]) -> dict:
            "n_status_changed": len(changed), "n_conflict_to_concordant": len(to_conc), "n_leave_conflict": len(leave),
            "n_dr8": types.get("dr8_crossdoc", 0), "n_range": types.get("range_as_point", 0),
            "n_questions": len(questions), "n_question_items": len({r["atom_id"] for r in questions})}
-    for t in ("dr8_samedoc", "foreign_value_wrong", "one_sided_met", "pair_concept"):
+    for t in ("dr8_samedoc", "foreign_value_wrong", "one_sided_met", "moh_bound_met", "pair_concept", "foreign_encoding"):
         out[f"n_{t}"] = types.get(t, 0)
     return out
 
@@ -70,6 +70,8 @@ def main() -> int:
         "n_foreign_value_wrong": "errata: giá trị nước ngoài không phải câu trả lời của nguồn cho câu hỏi này",
         "n_one_sided_met": "errata: giá trị nước ngoài là mức tối thiểu một phía mà giá trị Bộ Y tế đáp ứng",
         "n_pair_concept": "errata: cặp so khác khái niệm lâm sàng (kiểm cặp partial)",
+        "n_moh_bound_met": "errata (vòng 2b): giá trị nước ngoài nằm trong giới hạn một phía của Bộ Y tế (liều/thời gian/lịch)",
+        "n_foreign_encoding": "errata: bản ghi nước ngoài mã hóa sai chiều (mức trần thành mức sàn); trạng thái không đổi",
     }
     for k, v in s.items():
         numbers.put(f"errata.{k}", v, f"{v:,}".replace(",", "."), notes[k] + " (scripts/analysis/errata_counts.py)")
