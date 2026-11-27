@@ -19,6 +19,7 @@ Later deviations, all declared before any main-study output existed, were these.
 - **Extraction quality (DR1).** Extraction precision missed its threshold twice, and the first author decided as DR1 provides (second addendum; Multimedia Appendix 3, §2.4).
 - **Grader validation.** The grader failed its held-out validation twice, and the study proceeds with the last version as registered (third addendum; Multimedia Appendix 5, §2).
 - **Resource cuts (DR6).** DR6 cut A4, A5, A6 and Llama-3.1-8B-Instruct (third addendum; Multimedia Appendix 4, §4).
+- **RQ4 not run.** Its distribution of deviations over the national list of core clinical problems was registered on the condition that the atoms were mapped to that list. The mapping was not done: the list was available only as page images, and in September 2026, before the registration, the first author decided to leave it for later work. The registered text kept RQ4 with its condition and did not state this decision. The vignette part of RQ4 needed A6, which DR6 cut. RQ4 was therefore not run; no result for it is reported.
 - **Hardware.** Every main request of the open models is served on a rented cloud GPU, whereas the registration specified one laptop (third and fourth addenda; Multimedia Appendix 4, §1.3).
 - **Engine version.** The Ollama engine updated itself to version {{=0.40.16}} before any main request, and that version is registered for every main run (fourth addendum).
 - **A2 context window.** A2 uses a context window of {{runplan.num_ctx_a2|en}} tokens instead of the registered {{design.num_ctx|en}}, and the grader-validation runs used the larger window for every condition (fourth addendum; Multimedia Appendix 4, §3).
@@ -50,7 +51,7 @@ No hypothesis, decision rule, α, δ or coverage level changed. Analyses not in 
 | C12: precautions for pilot atoms (out of grader validation and RQ3; held-out validation; B.1 beside H1 and H3) | First | Yes (respond to the risk created by C4) | B.1 reported beside H1 and H3 |
 | Extraction precision missed its threshold twice; DR1 decision by the first author | Second | Not stated; basis: quality samples of the main atoms | Every slot type kept for confirmatory analyses; procedure slot dropped from descriptive analyses |
 | Grader failed its held-out validation twice; last version used, as registered | Third | Not stated; basis: held-out validation on non-pilot atoms | Failure reported next to every confirmatory result; post-run label audit (fourth addendum) |
-| DR6 cut A4, A5, A6 and Llama-3.1-8B-Instruct | Third | Not stated; basis: compute forecast | Three models; RQ4 not run |
+| DR6 cut A4, A5, A6 and Llama-3.1-8B-Instruct | Third | Not stated; basis: compute forecast | Three models; vignette part of RQ4 not run |
 | Main requests of the open models on a rented cloud GPU instead of the laptop | Third and fourth | Not stated; basis: compute forecast and resources | Labels reproducible across containers, not bit for bit |
 | Ollama engine updated to {{=0.40.16}}, registered for every main run | Fourth | Not stated; basis: the engine updated itself | None stated |
 | A2 context window of {{runplan.num_ctx_a2|en}} instead of {{design.num_ctx|en}} tokens | Fourth | Not stated; basis: length of the longest A2 prompts | A2 answers (H4, RQ3) |

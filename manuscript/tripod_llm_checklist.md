@@ -73,7 +73,7 @@
 
 ### 4. Objectives
 - **Item:** study objectives, stating whether the study develops, fine-tunes or evaluates an LLM.
-- **Where:** Abstract, Objective; Introduction (RQ1–RQ3; RQ4 registered and cut under DR6); Methods, Study Design and Reporting (codes in Textbox 1).
+- **Where:** Abstract, Objective; Introduction (RQ1–RQ3; RQ4 registered and not run: conditional mapping not done, vignette condition cut under DR6); Methods, Study Design and Reporting (codes in Textbox 1).
 - **Status:** Reported (evaluation only; the commercial-model arm is exploratory).
 
 ---
