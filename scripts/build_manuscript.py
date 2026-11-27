@@ -1,0 +1,127 @@
+"""Journal manuscript (JMIR Medical Informatics) as DOCX: main text and Multimedia Appendices, citations numbered by
+citeproc in the JMIR style. A build for checking layout and references at any stage; the submission package (T8.1)
+uses the same path once every placeholder has its value.
+
+  $PY scripts/build_manuscript.py            # -> manuscript/build/journal/{main.docx, multimedia_appendix_N.docx,
+                                             #    references.json, build_report.txt}
+
+Steps: (1) `vnsoc.numbers render` fills registry placeholders into manuscript/build/ (placeholders without a value stay
+visible); (2) manuscript/references.yaml -> CSL-JSON (only keys cited in the rendered files); (3) pandoc --citeproc
+with manuscript/csl/journal-of-medical-internet-research.csl (CSL repository, JMIR style). Reports citation keys
+that pandoc could not resolve, references not yet verified (citations_verified.json) and unresolved placeholders.
+"""
+from __future__ import annotations
+
+import json
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+MAN = ROOT / "manuscript"
+BUILD = MAN / "build"
+OUT = BUILD / "journal"
+CSL = MAN / "csl" / "journal-of-medical-internet-research.csl"
+CITE = re.compile(r"@([A-Za-z][A-Za-z0-9_]+)")
+VENUE = re.compile(r"^(?P<j>.*?)\s+(?P<v>\d+)(?:\((?P<i>[^)]+)\))?:(?P<p>[A-Za-z]?\d[\w\-–]*)\s*$")
+
+
+def pandoc() -> str:
+    exe = shutil.which("pandoc") or str(Path.home() / "AppData" / "Local" / "Pandoc" / "pandoc.exe")
+    if not Path(exe).exists() and not shutil.which("pandoc"):
+        raise SystemExit("không tìm thấy pandoc")
+    return exe
+
+
+def authors(s) -> list[dict]:
+    names = s if isinstance(s, list) else [x.strip() for x in str(s).split(",")]
+    out = []
+    for n in names:
+        n = n.strip().rstrip(".")
+        if not n:
+            continue
+        if n.lower() in ("et al", "et al."):
+            out.append({"literal": "et al"})
+            continue
+        parts = n.split()
+        if len(parts) >= 2 and parts[-1].isupper() and len(parts[-1]) <= 4:       # "Feng J", "Bui MT"
+            out.append({"family": " ".join(parts[:-1]), "given": " ".join(parts[-1])})   # "MT" -> "M T": keep initials
+        else:
+            out.append({"literal": n})
+    return out
+
+
+def csl_item(r: dict) -> dict:
+    it = {"id": r["key"], "title": r["title"], "author": authors(r.get("authors", "")),
+          "issued": {"date-parts": [[int(r["year"])]]}}
+    venue = str(r.get("venue") or "")
+    if r.get("doi"):
+        it["DOI"] = r["doi"]
+    if r.get("url"):
+        it["URL"] = r["url"]
+    if r.get("arxiv") or "preprint" in venue.lower():
+        it["type"] = "article"
+        it["publisher"] = "medRxiv" if "medrxiv" in venue.lower() else ("arXiv" if r.get("arxiv") else venue)
+        if r.get("arxiv"):
+            it["number"] = f"arXiv:{r['arxiv']}"
+    elif r.get("url") and not r.get("doi"):
+        it["type"] = "webpage"
+        it["container-title"] = venue
+    else:
+        it["type"] = "article-journal"
+        m = VENUE.match(venue)
+        if m:
+            it["container-title"], it["volume"], it["page"] = m["j"], m["v"], m["p"]
+            if m["i"]:
+                it["issue"] = m["i"]
+        else:
+            it["container-title"] = venue
+    return it
+
+
+def main() -> int:
+    r = subprocess.run([sys.executable, "-m", "vnsoc.numbers", "render"], cwd=ROOT, capture_output=True, text=True,
+                       encoding="utf-8", errors="replace")
+    if r.returncode != 0:
+        print(r.stdout[-1500:], r.stderr[-1500:])
+        return 1
+    files = [BUILD / "main.md"] + sorted((BUILD / "appendix").glob("appendix_*.md"))
+    if not files[0].exists():
+        raise SystemExit("render không tạo manuscript/build/main.md")
+    refs = {x["key"]: x for x in yaml.safe_load((MAN / "references.yaml").read_text(encoding="utf-8"))}
+    status = {x["key"]: x["status"] for x in json.loads((MAN / "citations_verified.json").read_text(encoding="utf-8"))}
+    cited: set[str] = set()
+    for f in files:
+        t = re.sub(r"<!--.*?-->", " ", f.read_text(encoding="utf-8"), flags=re.S)
+        cited |= {k for k in CITE.findall(t) if k in refs}
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "references.json").write_text(json.dumps([csl_item(refs[k]) for k in sorted(cited)], ensure_ascii=False,
+                                                    indent=1), encoding="utf-8")
+    exe, report = pandoc(), []
+    for f in files:
+        num = re.match(r"appendix_(\d+)", f.stem)
+        name = "main.docx" if f.name == "main.md" else f"multimedia_appendix_{num[1] if num else f.stem}.docx"
+        p = subprocess.run([exe, str(f), "--from", "markdown+pipe_tables+footnotes-implicit_figures", "--citeproc",
+                            "--bibliography", str(OUT / "references.json"), "--csl", str(CSL),
+                            "--resource-path", str(ROOT), "-o", str(OUT / name)],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        warn = [x for x in p.stderr.splitlines() if x.strip()]
+        report.append(f"{name}: exit {p.returncode}; {len(warn)} cảnh báo")
+        report += [f"  {w}" for w in warn[:20]]
+    left = sum(len(re.findall(r"\{\{", f.read_text(encoding="utf-8"))) for f in files)
+    unverified = sorted(k for k in cited if status.get(k) != "ok")
+    report += [f"trích dẫn: {len(cited)} khóa; chưa kiểm xong (HG7.3): {', '.join(unverified) or 'không'}",
+               f"placeholder chưa có giá trị trong bản dựng: {left}"]
+    (OUT / "build_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
+    print("\n".join(report))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
