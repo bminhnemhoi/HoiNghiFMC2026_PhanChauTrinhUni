@@ -317,6 +317,22 @@ def final_checks(doc: dict) -> list[str]:
     return probs
 
 
+
+def _set_props(d, authors: list[dict], title: str, subject: str) -> None:
+    """Document properties of a submitted file: the corresponding author, the paper title and what the file is (the
+    conference templates otherwise carry their own authors, e.g. the organisers' staff)."""
+    import datetime as _dt
+
+    corr = next((a for a in authors if a.get("corresponding")), authors[0])
+    name = corr.get("name_vi") or corr["name"]
+    cp = d.core_properties
+    cp.author, cp.last_modified_by = name, name
+    cp.title, cp.subject = title, subject
+    cp.keywords, cp.comments = "FMC 2026; P5", ""
+    now = _dt.datetime.now(_dt.timezone.utc).replace(microsecond=0, tzinfo=None)
+    cp.created, cp.modified = now, now
+
+
 def build_docx_final(doc: dict, out: Path, authors: list[dict], template: Path) -> None:
     """Fill the new two-language template (logos in the page header kept): Vietnamese part (title, authors with
     superscript numbers, one affiliation per line, the five sections, keywords), then the English part (same, the
@@ -430,6 +446,8 @@ def build_docx_final(doc: dict, out: Path, authors: list[dict], template: Path) 
     kp = clone_after(last)
     fill(kp, [(f"{kname.upper()}: ", label), (kw, plain)])
     drop(d.paragraphs[find("GUIDELINES")])
+    _set_props(d, authors, " ".join(str(next(iter(doc["vi"].values()))).split()),
+               "FMC 2026 — Abstract hoàn thiện (tiếng Việt và tiếng Anh), mã đề tài P5")
     out.parent.mkdir(parents=True, exist_ok=True)
     d.save(str(out))
 
@@ -940,6 +958,7 @@ def build_docx_fulltext(doc: dict, refs: list[str], out: Path, authors: list[dic
                                                                                     # the line before a long DOI
     par([(doc["end_note"], {"italic": True})], align=J, before=6, after=0)
     _drop_embedded_fonts(d)
+    _set_props(d, authors, " ".join(doc["title_vi"].split()), "FMC 2026 — Bản thảo toàn văn, mã đề tài P5")
     out.parent.mkdir(parents=True, exist_ok=True)
     d.save(str(out))
 
