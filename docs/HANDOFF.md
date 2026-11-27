@@ -530,3 +530,25 @@ kết quả `review/premain_2026-11-27/` (rev-editor, rev-novelty) đã áp ph�
 mốc GT-FENG (khám phá, không tốn tiền) và đối chứng dương "gợi ý nước ngoài" (726 yêu cầu, ~0,3 USD; phải vào Addendum 4 và
 bộ yêu cầu đăng ký trước khi tải OSF); hòa CRediT với khai báo AI (đề xuất ở revision_log §6); duyệt câu A3 của tóm tắt;
 cho bỏ T5.5 (đã thay bằng nhánh Claude; task không skippable). Sau đó: R2.12 → HG4.15/HG4.14 (OSF) → chạy chính từ 01/12.
+
+## 21. Phiên 27/11/2026 tối — hoàn thiện phần bản thảo không phụ thuộc kết quả (ĐỌC MỤC NÀY TRƯỚC)
+
+**Đã làm (commit 2784cd0 → f7c205e):**
+- Phụ lục 3 §1.3: ai kiểm lại chuỗi thay thế = kiểm toán AI (integrity-auditor, 27/9, `review/supersession_audit.md`);
+  số qua khóa `supaudit.*` (`scripts/analysis/appendix3_keys.py`); 3 quan hệ suy luận nêu tên; 3192/2010 không có trang QĐ.
+  Dòng 82: mẩu ngoài khung chọn mẫu → Bảng A3.13 (`runset.n_excluded*`). Mã `read_by` của Bảng A3.2 giải nghĩa.
+- Bảng A3.1 có cột `source_posted_on` (2 tệp Google Drive: 1154/2024 do BVĐK Sa Đéc đăng, 4845/2016 do BV Nhi TƯ đăng).
+- Türksayar 2026: câu trích khớp tóm tắt PubMed (lượt chính, bốn LLM, tỉ lệ trên mọi câu trả lời).
+- Bảng 2 (`scripts/analysis/table2_corpus.py`) và Bảng 3 (`scripts/analysis/table3_models.py`) dựng trước chạy, chèn khi
+  dựng bằng dòng `<!-- table: results/tables/X.md -->`; hình chèn bằng `<!-- figure: results/figures/X.png -->`
+  (`scripts/build_manuscript.insert_tables`). Hình 4 ↔ 5 đổi số theo thứ tự trích (Hình 4 = cận chứng nhận, Hình 5 = trôi
+  phiên bản; tên tệp đổi theo).
+- RQ4 viết lại cho đúng: phần 128 vấn đề cốt lõi đăng ký có điều kiện (ánh xạ T4.10) mà ánh xạ không làm (tác giả quyết
+  27/9, trước đăng ký); phần tình huống A6 bị DR6 cắt (bài chính, Phụ lục 1, 6, 8 §3, checklist, Hình 1).
+- XLSX phụ lục có ngày tạo cố định (dựng lại không đổi byte).
+
+**DR7 (văn bản ban hành sau 27/9 thay văn bản trong kho):** chưa ai kiểm từ 27/9 → giao agent corpus-librarian kiểm
+(báo cáo `review/dr7_check_2026-11-27.md`). Kết quả: xem LOG.
+
+**Còn cho người dùng xác nhận (quy tắc 3, không có DOI):** holm1979sequential, korn1998survey, nguyen2023vistral,
+qwen2025blog — mở URL trong `manuscript/references.yaml`, đối chiếu tên/tác giả/năm.
