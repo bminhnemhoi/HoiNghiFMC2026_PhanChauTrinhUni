@@ -280,6 +280,19 @@ class Build:
 
 
 # ------------------------------------------------------------------ Appendix 3
+DRIVE_PAGE = re.compile(r"(?:đăng tại|đăng \()\s*((?:https?://)?[\w.-]+\.(?:vn|org|com)/\S+?\.html?)", re.I)
+
+
+def posted_on(m: dict) -> str:
+    """For a file hosted on a file-sharing service (Google Drive), the official hospital page that posted the link, as
+    recorded in the manifest note; empty for files on an official host."""
+    if "drive.google" not in str(m.get("source_host") or m.get("source_url") or ""):
+        return ""
+    hit = DRIVE_PAGE.search(m.get("notes") or "")
+    page = hit[1] if hit else ""
+    return (page if page.startswith("http") else f"https://{page}") if page else "not recorded"
+
+
 def corpus_tables(b: Build, fz) -> None:
     from vnsoc.extract.corpus_priority import FREEZE, priority_order, seed_docs, load_scope
     from vnsoc.run.engine import registered_inputs
@@ -343,7 +356,8 @@ def corpus_tables(b: Build, fz) -> None:
             "included_by_rule": pr["included"] if pr else False, "in_corpus": m["in_corpus"],
             "reason_en": r_en, "reason_vi": r_vi, "supersedes": join(m["supersedes"]),
             "superseded_by": join(m["superseded_by"]), "partially_amended_by": join(m["partially_amended_by"]),
-            "source_url": m.get("source_url"), "source_host": m.get("source_host"), "downloaded": m.get("downloaded"),
+            "source_url": m.get("source_url"), "source_host": m.get("source_host"),
+            "source_posted_on": posted_on(m), "downloaded": m.get("downloaded"),
             "sha256_manifest": m.get("sha256"), "sha256_frozen_sums": h_sums,
             "frozen_sums_note": (f"SHA256SUMS line {raw} carries the hash of data/{relabel[raw]} "
                                  "(registered label erratum, configs/registered_inputs.yaml)") if raw in relabel else "",
@@ -367,7 +381,8 @@ def corpus_tables(b: Build, fz) -> None:
                 note=r["frozen_sums_note"])
     b.table(3, 1, "corpus_catalogue", df,
             "Every catalogued MoH document of the frozen manifest (data/frozen/manifest_v1.jsonl): validity, official "
-            "source URL, download date, SHA-256 (manifest and data/frozen/SHA256SUMS), text layer or OCR, pages, the "
+            "source URL (for a file hosted on Google Drive, also the official hospital page that posted the link, column "
+            "source_posted_on), download date, SHA-256 (manifest and data/frozen/SHA256SUMS), text layer or OCR, pages, the "
             "mechanical priority rank and tier (vnsoc.extract.corpus_priority on results/tables/corpus_triage.csv), "
             "inclusion, and the number of frozen atoms (current documents) or of atoms carrying a superseded value "
             "from the document (superseded documents).")

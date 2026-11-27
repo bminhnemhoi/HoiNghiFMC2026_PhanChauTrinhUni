@@ -9,7 +9,7 @@ This appendix gives the full specification that the main text summarizes in Meth
 
 ### 1.1 Catalogue and Sources
 
-We catalogued candidate MoH decisions and circulars and classified each by validity, availability of an official PDF and presence of a text layer (§1.4). Documents were downloaded only from official hosts (kcb.vn, moh.gov.vn, vncdc.gov.vn, and official pages of provincial health departments and hospitals), and the URL, download date and SHA256 hash of every file were recorded. Unofficial legal aggregators were never scraped.
+We catalogued candidate MoH decisions and circulars and classified each by validity, availability of an official PDF and presence of a text layer (§1.4). Documents were downloaded only from official hosts (kcb.vn, moh.gov.vn, vncdc.gov.vn, and official pages of provincial health departments and hospitals), and the URL, download date and SHA256 hash of every file were recorded. Unofficial legal aggregators were never scraped. Two catalogued files, one of them an included guideline (Decision 1154/QĐ-BYT of 2024, which is not on kcb.vn), are hosted on Google Drive; each was downloaded from the link posted on the official website of a public hospital, which is recorded in Table A3.1 (column source_posted_on). For the included guideline, whose file holds the guidance without the decision page, the AI audit of §1.3 read the decision's own clause on validity and replacement in the digitally signed scan of the decision posted on the same page.
 
 ### 1.2 Eligibility, Ranking and Decision Rules DR2 and DR7
 
