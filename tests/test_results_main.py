@@ -505,3 +505,18 @@ def test_errata_mcq_and_attrib_keys_from_rehearsal():
     for k in ("h1.errata_mcq_delta", "h1.noerrata_mcq_delta", "rq1.mcq_noerrq_delta", "h1.errata_as", "h1.noerrata_as",
               "drift.latest_bias", "drift.latest_bias_n_both", "h4.novistral_rr", "h4.fallback_gpu_text"):
         assert k in K.rows, k
+
+
+def test_glmm_stage_reports_missing_r(drv, monkeypatch, tmp_path):
+    from vnsoc.analysis import glmm_prep as gp
+
+    monkeypatch.setattr(gp, "RSCRIPT", str(tmp_path / "no_R" / "Rscript.exe"))
+
+    class FZ:
+        atoms = {"a": {"atom_id": "a", "slot_type": "dose", "conflict_status": "conflict", "superseded": []}}
+
+    conf = pd.DataFrame({"model": ["qwen3_8b"], "language": ["vi"], "condition": ["A1"], "format": ["short"],
+                         "conflict_status": ["conflict"], "atom_id": ["a"], "guideline": ["g"], "label": [4],
+                         "run_id": ["a|short|vi|A1|qwen3_8b|0#0"]})
+    r = drv.glmm(conf, FZ(), tmp_path / "out", tmp_path / "work")
+    assert r["computed"] is False and r["n_rows"] == 1 and r["ref_slot"] == "dose"

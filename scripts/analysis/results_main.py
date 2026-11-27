@@ -541,6 +541,41 @@ def drift(conf: pd.DataFrame, fz) -> dict:
     return out
 
 
+# ------------------------------------------------------------------ stage: descriptive GLMMs (R)
+def glmm(conf: pd.DataFrame, fz, out: Path, work: Path) -> dict:
+    """Descriptive GLMMs exactly as registered (prereg §5.1.8; analysis_R/glmm_descriptive.R; no decision depends on
+    them): greedy answers of the main models, grader-validation atoms removed (the confirmatory frame), conflict atoms
+    at A1-A3 (the R script selects them). Outputs: <out>/glmm/*.csv and glmm_meta.json."""
+    import shutil
+    import subprocess
+
+    from vnsoc.analysis import glmm_prep as gp
+
+    atoms = list(fz.atoms.values())
+    d = conf.assign(group=np.where(conf["conflict_status"].eq("conflict"), "conflict",
+                                   conf["conflict_status"].astype(str)))
+    inp = gp.prepare(d, atoms)
+    ref = gp.reference_slot(atoms)
+    gdir = out / "glmm"
+    if gdir.exists():
+        shutil.rmtree(gdir)
+    gdir.mkdir(parents=True)
+    work.mkdir(parents=True, exist_ok=True)
+    path = work / "glmm_input.parquet"
+    inp.to_parquet(path, index=False)
+    if not Path(gp.RSCRIPT).exists():
+        return {"computed": False, "reason": f"không có Rscript ({gp.RSCRIPT})", "n_rows": int(len(inp)), "ref_slot": ref}
+    r = subprocess.run([gp.RSCRIPT, str(ROOT / "analysis_R" / "glmm_descriptive.R"), str(path), ref, str(gdir)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    meta_p = gdir / "glmm_meta.json"
+    meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.exists() else {}
+    res = {"computed": r.returncode == 0, "returncode": r.returncode, "n_rows": int(len(inp)), "ref_slot": ref,
+           "files": sorted(x.name for x in gdir.glob("*")), "meta": meta}
+    if r.returncode != 0:
+        res["stderr_tail"] = r.stderr[-1500:]
+    return res
+
+
 def planned_cells(real: bool, atoms: set) -> dict:
     """Planned requests per run-plan cell: the registered plan (real data); in a rehearsal on a fraction of the atoms,
     the same cells counted from the registered index restricted to those atoms."""
@@ -712,6 +747,7 @@ def main(argv=None) -> int:
                          "hoặc 'pending' (chuyển sang trích LLM; mặc định khi tập dượt); quyết định của người dùng")
     ap.add_argument("--out")
     ap.add_argument("--jobs", type=int, default=1, help="số tiến trình chấm song song (cùng kết quả)")
+    ap.add_argument("--skip-glmm", action="store_true", help="bỏ qua GLMM mô tả trong R (prereg §5.1.8)")
     ap.add_argument("--n-boot", type=int, default=cf.N_BOOT)
     ap.add_argument("--rq3-splits", type=int, default=cf.RQ3_REGIME_B_SPLITS)
     ap.add_argument("--rerandomisations", type=int, default=cf.RQ3_RERANDOMISATIONS)
@@ -794,6 +830,11 @@ def main(argv=None) -> int:
             label_audit_stage(conf, sample, a.audit_reference, R, a, csample)
     with T.stage("describe"):
         describe(records, b, conf, fz, R, info, a, real)
+    if not a.skip_glmm:
+        with T.stage("glmm"):
+            R["glmm"] = glmm(conf, fz, out, work)
+        print(f"  GLMM: {'xong' if R['glmm'].get('computed') else 'KHÔNG chạy được'} ({R['glmm'].get('n_rows')} dòng; "
+              f"slot tham chiếu {R['glmm'].get('ref_slot')})")
     with T.stage("keys"):
         R["rule_h1"] = rm.reporting_rule_h1(R["main"]["h1"], {
             "b10": R["main"].get("h1_guideline_clusters"),
