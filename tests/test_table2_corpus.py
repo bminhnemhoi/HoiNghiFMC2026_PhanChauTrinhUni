@@ -62,3 +62,14 @@ def test_main_text_table2_uses_the_marker():
     t = (ROOT / "manuscript" / "main.md").read_text(encoding="utf-8")
     assert "<!-- table: results/tables/table2_corpus.md" in t
     assert "| [generated] | | | | | | |" not in t
+
+
+def test_insert_figures_keeps_blank_line(tmp_path):
+    (tmp_path / "results" / "figures").mkdir(parents=True)
+    (tmp_path / "results" / "figures" / "f.png").write_bytes(b"png")
+    text = "<!-- figure: results/figures/f.png (x) -->\n\n**Figure 1.** Caption\n<!-- figure: results/figures/g.png -->\n"
+    out, missing = BM.insert_tables(text, tmp_path)
+    assert out.startswith("![](results/figures/f.png){width=100%}\n\n**Figure 1.**")
+    assert missing == ["results/figures/g.png"]
+    with pytest.raises(SystemExit):
+        BM.insert_tables("<!-- figure: data/raw/x.png -->\n", tmp_path)

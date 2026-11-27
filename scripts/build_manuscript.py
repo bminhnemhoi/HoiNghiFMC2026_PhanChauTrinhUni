@@ -85,7 +85,8 @@ def csl_item(r: dict) -> dict:
     return it
 
 
-TABLE_MARK = re.compile(r"^<!--\s*table:\s*(\S+?)\s*(?:\(.*?\))?\s*-->\s*$", re.M)
+TABLE_MARK = re.compile(r"^<!--\s*table:\s*(\S+?)\s*(?:\(.*?\))?\s*-->[ \t]*$", re.M)
+FIG_MARK = re.compile(r"^<!--\s*figure:\s*(\S+?)\s*(?:\(.*?\))?\s*-->[ \t]*$", re.M)
 
 
 def insert_tables(text: str, root: Path = ROOT) -> tuple[str, list[str]]:
@@ -103,7 +104,17 @@ def insert_tables(text: str, root: Path = ROOT) -> tuple[str, list[str]]:
             return f"[Table not generated yet: {rel}]"
         return p.read_text(encoding="utf-8").rstrip("\n")
 
-    return TABLE_MARK.sub(sub, text), missing
+    def fig(m: re.Match) -> str:
+        rel = m.group(1)
+        p = (root / rel).resolve()
+        if not str(p).startswith(str((root / "results" / "figures").resolve())):
+            raise SystemExit(f"figure marker outside results/figures: {rel}")
+        if not p.exists():
+            missing.append(rel)
+            return f"[Figure not generated yet: {rel}]"
+        return f"![]({p.relative_to(root.resolve()).as_posix()}){{width=100%}}"
+
+    return FIG_MARK.sub(fig, TABLE_MARK.sub(sub, text)), missing
 
 
 def main() -> int:
@@ -144,7 +155,7 @@ def main() -> int:
     unverified = sorted(k for k in cited if status.get(k) != "ok")
     report += [f"trích dẫn: {len(cited)} khóa; chưa kiểm xong (HG7.3): {', '.join(unverified) or 'không'}",
                f"placeholder chưa có giá trị trong bản dựng: {left}",
-               f"bảng chưa dựng: {', '.join(tables_missing) or 'không'}"]
+               f"bảng/hình chưa dựng: {', '.join(tables_missing) or 'không'}"]
     (OUT / "build_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
     print("\n".join(report))
     return 0
