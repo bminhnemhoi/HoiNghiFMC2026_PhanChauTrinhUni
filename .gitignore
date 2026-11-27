@@ -61,3 +61,5 @@ data/interim/runset_atoms_v1.jsonl
 # synthetic dress-rehearsal outputs (scripts/rehearsal/; never real model outputs)
 data/rehearsal/
 results/rehearsal*/
+# personal portrait for the FMC Short Bio (not versioned)
+manuscript/fmc/assets/photo_presenter.*
