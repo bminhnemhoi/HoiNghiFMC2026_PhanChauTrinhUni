@@ -223,6 +223,44 @@ Pilot khóa mới    tính được ngay (mục 1) — nên làm trước để 
 - Tài liệu tham khảo: pandoc + CSL AMA (JMIR) từ references.yaml khi dựng bản nộp (T8.1).
 ```
 
+## 7. Từ phản biện trước lượt chạy chính (tháng Mười Một năm 2026)
+
+Việc còn lại (nhật ký sửa nằm trong khối dưới):
+
+```text
+Nhật ký sửa: review/premain_2026-11-27/revision_log.md
+Chuyển thì (rev-editor #13) — khi việc đã xong thật, sửa câu sang quá khứ:
+- Abstract Methods (cả ba bản trong manuscript/abstract_options.md và main.md): "two student co-authors, not physicians,
+  check samples" -> "checked samples" sau khi hai file trả về được nhập (hạn 4/12/2026) hoặc thay bằng câu fallback Annex A.
+- Methods, Verification Protocol: "(due December 4, 2026)" và "cannot run until ..." -> ghi ngày nhập thật hoặc fallback.
+- Methods, Preregistration and Deviations; Appendix 8 §1: "the second to fourth are uploaded to OSF before the first
+  main-study request [DATE: TODO]" -> ngày tải lên OSF thật (sau cổng tải lên).
+- Ethical Considerations: "the sample checks are done by two of the authors" -> "were done".
+- Acknowledgments, Prior presentation: "were accepted for poster presentation" -> "were presented" sau 12/12/2026.
+Türksayar 2026 (rev-editor #13): mới đọc qua tóm tắt PubMed (lit update §7). Đọc toàn văn trước khi nộp, đối chiếu câu ở
+  Appendix 1 §1.1 ("more than a third of closed-book answers ... supplying the current criteria made every answer correct"),
+  ghi vào báo cáo tài liệu là đã đọc toàn văn.
+Tác giả quyết (không sửa trong lượt này):
+- CRediT + AI Use Disclosure (rev-editor #3): bản đề xuất ở revision_log.md mục "CRediT and AI disclosure"; câu trả lời
+  khai báo AI trong hệ thống nộp bài của JMIR phải khớp.
+- Ghi vào docs/DECISIONS.md: ba bản tóm tắt + phương án thay thế trong manuscript/abstract_options.md được đóng băng
+  trước yêu cầu chạy chính đầu tiên (rev-editor #2), kèm hash commit.
+- rev-novelty #7 (mốc Rule 7 của GT-FENG, đối chứng dương gợi ý nước ngoài) và #8 (phần D của Annex A: người kiểm giá trị
+  nước ngoài): chưa làm, cần quyết trước HG4.14; nếu không làm, Limitations phải nêu "no positive control" và số 1/466.
+Kiểm khi nộp:
+- Mẫu Word JMIR: nhãn dòng đăng ký ("Trial Registration"), vị trí AI Use Disclosure (hiện là tiểu mục trong
+  Acknowledgments), thứ tự phần cuối.
+- qwen2025blog (trích ở Appendix 4 §1.1 cho câu tiếng Việt của Qwen3) đang needs_human_check -> HG7.3, cùng korn1998survey,
+  holm1979sequential, nguyen2023vistral.
+- Trích dẫn đề xuất chưa thêm (rev-novelty #5, #14c): hướng dẫn hội chuyên ngành Việt Nam (doi 10.58354/jvc.101.2022.1387,
+  Crossref ghi 2026, DOI ghi 2022) cho câu Limitations về hướng dẫn hội chuyên ngành; Polus 2026 (doi 10.7759/cureus.104111);
+  arXiv 2609.15964; arXiv 2606.15910; arXiv 2510.15418 -> lit-scout thêm và chạy verify_citations.py nếu tác giả muốn.
+- Độ dài: khóa h2.decision_text khi không ủng hộ dài 9 từ; bản A' có thể chạm 449 từ (giới hạn 450). Nếu H3/H4 "not
+  computed", A' vượt 450 -> statistician rút gọn chuỗi đó trong results_main.py, không thêm câu mới vào tóm tắt.
+- vnsoc.numbers: ALLOW chưa có "Textbox", nên bài viết "Textbox {{=1}}" (dạng hằng số); có thể thêm "Textbox" vào ALLOW.
+- Bảng 1 trong bài chính đã rút gọn (Bảng A1.1 đầy đủ ở Appendix 1 §4); ô trích từ bài khác vẫn cần đối chiếu bản gốc.
+```
+
 ## 6. Từ kiểm toán abstract FMC (thí điểm, tháng Chín năm 2026)
 
 ```text

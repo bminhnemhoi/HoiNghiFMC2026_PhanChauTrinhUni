@@ -38,7 +38,7 @@
 - **Where:** Abstract, Methods (atoms, counterparts, decoys, request count) and Results (H1 set). The RQ3 splits are described in the main text (Methods, Certified Abstention (RQ3)) and in full in Multimedia Appendix 6, §11. **Status:** Reported in part; splits in the main text and Multimedia Appendix 6.
 
 #### 2f. Name and version of the LLMs
-- **Where:** Abstract, Methods, which gives the model class and number ("three self-hosted, four-bit, open-weight 7B–8B models", "two Claude models"); names and pinned versions are in Methods, Open-Weight Models (Confirmatory) and Exploratory Arm; Table 3; Multimedia Appendix 4, §1.1, §5 and §7. **Status:** TODO: add the five model names to the abstract if the word limit allows.
+- **Where:** Abstract, Methods, which gives the model class and number ("three self-hosted, four-bit, open-weight models with {{=7}}–{{=8}} billion parameters", "two Claude models"); names and pinned versions are in Methods, Open-Weight Models (Confirmatory) and Exploratory Arm; Table 3; Multimedia Appendix 4, §1.1, §5 and §7. **Status:** Model names are not in the abstract: every abstract version is at the word limit (manuscript/abstract_options.md); they are in Methods and Table 3.
 
 #### 2g. LLM-building steps (fine-tuning, reward modeling, RLHF)
 - **Status:** Not applicable (no model was built or tuned).
@@ -64,7 +64,7 @@
 
 ### 3a. Background
 - **Item:** healthcare context and use case, rationale for evaluating the LLM, references to existing approaches and models.
-- **Where:** Introduction (MoH guidance as the reference that matters in Vietnam; evidence of jurisdictional defaults and outdated knowledge; national-guideline benchmarks; Table 1, positioning against the closest prior work); full account of prior work in Multimedia Appendix 1, §1.
+- **Where:** Introduction (MoH guidance as the reference that matters in Vietnam; evidence of jurisdictional defaults and outdated knowledge; national-guideline benchmarks; Table 1, positioning against the closest prior work); full account of prior work in Multimedia Appendix 1, §1, and the full version of Table 1 in Multimedia Appendix 1, §4 (Table A1.1).
 - **Status:** Reported.
 
 ### 3b. Target population, intended use and intended users
@@ -73,7 +73,7 @@
 
 ### 4. Objectives
 - **Item:** study objectives, stating whether the study develops, fine-tunes or evaluates an LLM.
-- **Where:** Abstract, Objective; Introduction (RQ1–RQ4, with RQ4 not run under DR6); Methods, Study Design and Reporting.
+- **Where:** Abstract, Objective; Introduction (RQ1–RQ3; RQ4 registered and cut under DR6); Methods, Study Design and Reporting (codes in Textbox 1).
 - **Status:** Reported (evaluation only; the commercial-model arm is exploratory).
 
 ---
@@ -159,7 +159,7 @@
 - **Status:** Reported.
 
 ### 9b. Data used to develop the prompts
-- **Where:** Methods, Question Sets; Preliminary Feasibility Study (Pilot); Preregistration and Deviations (pilot-informed changes C1–C12); Multimedia Appendix 7; Multimedia Appendix 8, §2.
+- **Where:** Methods, Question Sets; Preliminary Feasibility Study (Pilot); Preregistration and Deviations (pilot-informed changes C1–C12); Multimedia Appendix 7; Multimedia Appendix 8, §2 and Table A8.1.
 - **Status:** Reported.
 
 ### 10. Pre-processing before summarization
@@ -195,7 +195,7 @@
 - **Where:** Data Availability. **Status:** Reported (TODO: repository URL and archived DOI).
 
 ### 15. Patient and public involvement
-- **Status:** Item scoped to healthcare-setting evaluations; not required for this design. TODO: add one sentence stating that no patients or members of the public were involved (authors confirm).
+- **Where:** Methods, Ethical Considerations. **Status:** Item scoped to healthcare-setting evaluations; reported anyway in one sentence (no patients or members of the public were involved; authors confirm).
 
 ---
 
@@ -214,7 +214,7 @@
 - **Status:** Not applicable. Numbers of atoms, families and responses per analysis set are given in Results, Corpus, Atoms and Questions; Methods, Analysis Sets and Power; Table 4; Multimedia Appendix 6, §7.
 
 ### 17. Performance on the pre-specified metrics
-- **Where:** Results, RQ1, RQ2 and RQ3; Exploratory Arm; Table 4; Table 5; Figure 2; Figure 3; Figure 4; Figure 5; sensitivity and exploratory results in Multimedia Appendix 6, §13; data-quality results in Multimedia Appendix 5, §7.
+- **Where:** Results, RQ1, RQ2 and RQ3; Exploratory Analyses; Table 4; Table 5; Figure 2; Figure 3; Figure 4; Figure 5; sensitivity and exploratory results in Multimedia Appendix 6, §13 and Table A6.1; data-quality results in Multimedia Appendix 5, §7 and Table A5.1.
 - **Status:** After main runs.
 
 ### 18. LLM updating

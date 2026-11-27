@@ -1,8 +1,8 @@
-<!-- manuscript/appendix/appendix_8_preregistration_and_deviations.md: Multimedia Appendix 8 (manuscript restructure; change log review/manuscript_restructure_2026-11-27.md). Full text moved from manuscript/main.md, Methods: Preregistration and Deviations. Replaces the planned Supplement S8. Wording kept; the later deviations are set out one per item, with the same sentences; only cross-references were updated. -->
+<!-- manuscript/appendix/appendix_8_preregistration_and_deviations.md: Multimedia Appendix 8 (manuscript restructure; change log review/manuscript_restructure_2026-11-27.md). Full text moved from manuscript/main.md, Methods: Preregistration and Deviations. Replaces the planned Supplement S8. Wording kept; the later deviations are set out one per item, with the same sentences; only cross-references were updated. Revised on 27 November 2026 for the pre-run reviews review/premain_2026-11-27/rev_editor.md and rev_novelty.md (wording and structure only; change log review/premain_2026-11-27/revision_log.md). -->
 
 # Multimedia Appendix 8. Preregistration Timeline, Deviations and Operationalizations
 
-This appendix gives in full the preregistration timeline and every deviation that the main text lists in one line each (Methods, Preregistration and Deviations). Section names in parentheses refer to the main text unless a Multimedia Appendix is named. The registration (DOI 10.17605/OSF.IO/JCWKD) and its four addenda are on OSF; the addenda are also kept in the study repository (prereg/addenda).
+This appendix gives in full the preregistration timeline and every deviation that the main text summarizes (Methods, Preregistration and Deviations); Table A8.1 lists every change with its provenance. Section names in parentheses refer to the main text unless a Multimedia Appendix is named. The registration (DOI 10.17605/OSF.IO/JCWKD) and its four addenda are on OSF; the addenda are also kept in the study repository (prereg/addenda).
 
 ## 1. Timeline
 
@@ -30,6 +30,37 @@ Later deviations, all declared before any main-study output existed, were these.
 - **Additions of the fourth addendum.** The fourth addendum also adds the post-run label audit, the sensitivity analyses listed in Multimedia Appendix 6 (§4) and the reporting rules, and fixes the errata procedure (Multimedia Appendix 3, §6).
 
 No hypothesis, decision rule, α, δ or coverage level changed. Analyses not in the registration or its addenda are labeled exploratory.
+
+**Table A8.1.** Every change since the last registration text committed before the pilot outputs were opened, with its provenance. "Informed by pilot outputs" follows the definition of the first addendum: whether the content of model outputs, or results computed from them, led to the change. For the later deviations, the addenda do not state this column; the basis given is the one stated in the addendum (authors to confirm before submission). No change altered a hypothesis, the analysis sets of H1–H4, a decision rule, α, δ, a coverage level or the registered interval rule.
+
+| Change | Addendum | Informed by pilot outputs? | Bearing on the confirmatory analyses |
+| --- | --- | --- | --- |
+| Registration deposited on OSF after the pilot outputs had been opened; the local git commit is the only earlier record | First | Not applicable (timing of the deposit) | Pilot-informed changes are listed below; precautions C12 |
+| C1: one laptop, locally run four-bit models, no paid API; atom extraction, translation and answer extraction by Claude agents (hardware and API later revised by the fourth addendum) | First | No (resources; author's decision) | No commercial model in any confirmatory analysis |
+| C2: AI audit protocol (two passes and an adjudicator) for checks assigned to people; code-only cross-check | First | No for the delegation; partly for the protocol details (the reviewers read the pilot audit) | Reference standard checked by AI and code, not by a person |
+| C3: no clinician (DR12 from the start); code surrogates for clinical variables | First | No | No clinician-only sensitivity analyses |
+| C4: main study graded with grader_version {{=1.3.0}} instead of {{=1.2.0}} | First | Yes (grader errors in the pilot outputs) | Grader version of every confirmatory label (later versions after the held-out validation) |
+| C5: multiple-choice token limit raised; short answers unchanged | First | Yes (truncated pilot multiple-choice outputs) | Multiple-choice replication only (secondary) |
+| C6: local run settings (context window, four-bit weights, Vistral-7B-Chat at Q4_0, DR6, DR10 and DR11 wording) | First | No (timing only and public model pages) | Run settings, no analysis change |
+| C7: attributable share as a co-primary descriptive outcome reported with H1 | First | Yes (most non-concordant pilot answers matched no recorded source) | Descriptive, without a test; never changes the H1 decision |
+| C8: plan for interpreting a non-supported H1 or H3 | First | Yes (the reviewers read the pilot signals) | Wording of conclusions, no decision change |
+| C9: knowable foreign values (B.26) and one exploratory row | First | No model output; prompted by the recorded foreign version dates | Sensitivity analysis beside H1 and H3 |
+| C10: scope stated as open-weight models run locally | First | Partly (follows C1; stressed after the pilot results were read) | Statement of scope |
+| C11: four A3 passages of pilot atoms rebuilt from a newer MoH document | First | No (follows the citation audit) | A3 passages of four pilot atoms |
+| C12: precautions for pilot atoms (out of grader validation and RQ3; held-out validation; B.1 beside H1 and H3) | First | Yes (respond to the risk created by C4) | B.1 reported beside H1 and H3 |
+| Extraction precision missed its threshold twice; DR1 decision by the first author | Second | Not stated; basis: quality samples of the main atoms | Every slot type kept for confirmatory analyses; procedure slot dropped from descriptive analyses |
+| Grader failed its held-out validation twice; last version used, as registered | Third | Not stated; basis: held-out validation on non-pilot atoms | Failure reported next to every confirmatory result; post-run label audit (fourth addendum) |
+| DR6 cut A4, A5, A6 and Llama-3.1-8B-Instruct | Third | Not stated; basis: compute forecast | Three models; RQ4 not run |
+| Main requests of the open models on a rented cloud GPU instead of the laptop | Third and fourth | Not stated; basis: compute forecast and resources | Labels reproducible across containers, not bit for bit |
+| Ollama engine updated to {{=0.40.16}}, registered for every main run | Fourth | Not stated; basis: the engine updated itself | None stated |
+| A2 context window of {{runplan.num_ctx_a2|en}} instead of {{design.num_ctx|en}} tokens | Fourth | Not stated; basis: length of the longest A2 prompts | A2 answers (H4, RQ3) |
+| Token log-probabilities requested, as the registration lists | Fourth | Not stated; basis: pre-run review | RQ3 feature |
+| Exploratory arm of two commercial models through a paid API | Fourth | Not stated; basis: author's decision after the pre-run review | None: never pooled; no confirmatory hypothesis, Holm family, DR3 or RQ3 |
+| LLM extraction of answers without an answer line; AI reference labels in the post-run label audit | Fourth | Not stated | Labels deciding hypotheses stay rule-based; corrected estimates are sensitivity analyses |
+| Grader termination guard (grader code {{=1.3.5}}), outside DR9 | Fourth | No model output read; basis: rehearsal on synthetic outputs | Same grade as the frozen grader wherever it returns; both versions reported |
+| Sample checks by the two student co-authors scheduled (Annex A) | Fourth | Not stated; basis: author's decision | Reported separately from every AI check; exploratory exclusion of atoms marked wrong |
+| Post-run label audit, sensitivity analyses (a)–(h), reporting rules and errata procedure | Fourth | Not stated; basis: pre-run review | Sensitivity analyses and wording rules; no decision change |
+| Operationalizations: back-translation by code comparison, A2 excerpt format, sample seeds and queue order | Third and fourth | Not stated | Implementation of registered steps |
 
 ## 4. Operationalizations
 

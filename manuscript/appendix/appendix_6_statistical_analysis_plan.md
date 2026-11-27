@@ -1,8 +1,8 @@
-<!-- manuscript/appendix/appendix_6_statistical_analysis_plan.md: Multimedia Appendix 6 (manuscript restructure; change log review/manuscript_restructure_2026-11-27.md). Full text moved from manuscript/main.md: Methods (Statistical Analysis subsections other than H1 (Primary) and the Reporting Rules, which stay in the main text; Certified Abstention) and Results (sensitivity and exploratory results beyond those kept in the main text). Replaces the planned Supplement S5. Wording kept; only cross-references were updated. Results paragraphs are templates filled by analysis code. -->
+<!-- manuscript/appendix/appendix_6_statistical_analysis_plan.md: Multimedia Appendix 6 (manuscript restructure; change log review/manuscript_restructure_2026-11-27.md). Full text moved from manuscript/main.md: Methods (Statistical Analysis subsections other than H1 (Primary) and the Reporting Rules, which stay in the main text; Certified Abstention) and Results (sensitivity and exploratory results beyond those kept in the main text). Replaces the planned Supplement S5. Wording kept; only cross-references were updated. Results paragraphs are templates filled by analysis code. Revised on 27 November 2026 for the pre-run reviews review/premain_2026-11-27/rev_editor.md and rev_novelty.md (wording and structure only; change log review/premain_2026-11-27/revision_log.md). -->
 
 # Multimedia Appendix 6. Statistical Analysis Plan, Sensitivity and Exploratory Analyses
 
-This appendix gives the full statistical specification that the main text summarizes in Methods (Statistical Analysis; Certified Abstention) and the sensitivity and exploratory results that the main text does not report in full. The primary hypothesis H1 (definition, estimators, decision rule, clusters, α and the smallest effect of interest) and the reporting rules fixed before the runs are stated in full in the main text (Methods, H1 (Primary); Reporting Rules Fixed Before the Runs) and are not repeated here, except for the rationale of the H1 decision rule (§2). Section names in parentheses refer to the main text unless a Multimedia Appendix is named. Every analysis below is labeled sensitivity or exploratory where it is reported, and none can reverse a confirmatory decision.
+This appendix gives the full statistical specification that the main text summarizes in Methods (Statistical Analysis; Certified Abstention) and the sensitivity and exploratory results that the main text does not report in full. The primary hypothesis H1 (definition, estimators, decision rule, clusters, α and the smallest effect of interest) and the reporting rules fixed before the runs are stated in full in the main text (Methods, H1 (Primary); Reporting Rules Fixed Before the Runs, Textbox 3) and are not repeated here, except for the rationale of the H1 decision rule (§2). Section names in parentheses refer to the main text unless a Multimedia Appendix is named. Every analysis below is labeled sensitivity or exploratory where it is reported, and none can reverse a confirmatory decision.
 
 ## 1. Outcome Indicators
 
@@ -34,7 +34,7 @@ H2 is designed as a value-level replication of the language-driven defaults repo
 
 ### 5.2 H3
 
-H3 states that, under A3 with Vietnamese questions, the rate of foreign or superseded answers (L3 or L4) on conflict atoms stays above {{=0.05}} in at least half of the open models, that is, in at least two of the three. For each model, the one-sided P value for a rate at most {{=0.05}} and its interval come from a clustered exact interval (a design-effect Clopper–Pearson construction [TODO-CITE Korn and Graubard 1998]) with families as clusters. The per-model P values are combined by a Bonferroni partial-conjunction P value for "at least two of three models", twice the second-smallest P value, which is valid under any dependence between models [@benjamini2008partial]. The literal protocol criterion (the number of models whose lower limit exceeds {{=0.05}}) is reported descriptively. H3 is also reported without passages that themselves state a non-MoH value (B.22), without pilot atoms (B.1) and on knowable pairs (B.26). A stubbornness rate, the share of L3 or L4 answers at A3, is reported descriptively on conflict and version-drift atoms together.
+H3 states that, under A3 with Vietnamese questions, the rate of foreign or superseded answers (L3 or L4) on conflict atoms stays above {{=0.05}} in at least half of the open models, that is, in at least two of the three. For each model, the one-sided P value for a rate at most {{=0.05}} and its interval come from a clustered exact interval (a design-effect Clopper–Pearson construction [@korn1998survey]) with families as clusters. The per-model P values are combined by a Bonferroni partial-conjunction P value for "at least two of three models", twice the second-smallest P value, which is valid under any dependence between models [@benjamini2008partial]. The literal protocol criterion (the number of models whose lower limit exceeds {{=0.05}}) is reported descriptively. H3 is also reported without passages that themselves state a non-MoH value (B.22), without pilot atoms (B.1) and on knowable pairs (B.26). A stubbornness rate, the share of L3 or L4 answers at A3, is reported descriptively on conflict and version-drift atoms together.
 
 ### 5.3 H4
 
@@ -42,7 +42,7 @@ H4 states that, with every question answered, answers in the disagreement group 
 
 ## 6. Multiplicity
 
-H2, H3 and H4 form one family, adjusted by the Holm step-down procedure [TODO-CITE Holm 1979] at a familywise one-sided level of {{design.alpha_one_sided|en}}. The family always has three members; a hypothesis that cannot be computed enters with a P value of one. Unadjusted intervals are reported alongside. Results against a hypothesis are reported with the same prominence as results for it.
+H2, H3 and H4 form one family, adjusted by the Holm step-down procedure [@holm1979sequential] at a familywise one-sided level of {{design.alpha_one_sided|en}}. The family always has three members; a hypothesis that cannot be computed enters with a P value of one. Unadjusted intervals are reported alongside. Results against a hypothesis are reported with the same prominence as results for it.
 
 ## 7. Analysis Sets, Power and Size
 
@@ -76,7 +76,7 @@ The guarantee of regime (a) holds only for questions drawn at random from the sa
 
 ## 13. Results of the Sensitivity and Exploratory Analyses
 
-[Skeleton. Every number is a registry placeholder produced by analysis code; sentences are templates to be edited once the numbers exist. Results kept in the main text (Table 4 and the analyses of the reporting rule) are not repeated here.]
+[Skeleton. Every number is a registry placeholder produced by analysis code; sentences are templates to be edited once the numbers exist. Results kept in the main text (Table 4 and the analyses of the reporting rule) are not repeated here; the robustness and sensitivity rows moved from Table 4 are in Table A6.1.]
 
 **H1: robustness and further sensitivity analyses.** S1: {{h1.s1_delta_ci|en}}; S2: {{h1.s2_delta_ci|en}}; S3: {{h1.s3_delta_ci|en}}; N1: {{h1.n1_delta_ci|en}}; H1 is {{h1.robust_text}}. Without pilot and seed-table atoms (B.1), Δ was {{h1.b1_delta|en}} ({{h1.b1_delta_ci|en}}); on knowable pairs (B.26), {{h1.b26_delta|en}} ({{h1.b26_delta_ci|en}}); with plausible decoys only (B.11), {{h1.b11_delta_ci|en}}. With full population matches only, Δ was {{h1.fullpop_delta|en}} ({{h1.fullpop_delta_ci|en}}); with current guideline sources only, {{h1.current_delta|en}} ({{h1.current_delta_ci|en}}). By decoy origin, Δ was {{h1.delta_rule|en}} with rule-generated mirrors ({{decoy.h1_rule_n|en}} atoms), {{h1.delta_borrowed|en}} with borrowed decoys ({{decoy.h1_borrowed_n|en}}) and {{h1.delta_agent|en}} with agent-proposed decoys ({{decoy.h1_agent_n|en}}). L4 answers on pairs without any knowable foreign value numbered {{h1.l4_not_knowable|en}} (exploratory). The tipping point was {{h1.tipping_point|en}} atoms against a plausible number of false conflicts of {{b20.false_h1|en}}. Without the {{lowstakes.n_h1|en}} H1 atoms with small numeric differences (exploratory; code rule), Δ was {{h1.nolowstakes_delta|en}}.
 
@@ -90,7 +90,7 @@ The guarantee of regime (a) holds only for questions drawn at random from the sa
 
 **H1 set compared with the other eligible conflict atoms.** Total-variation distance by slot type {{h1rest.tvd_slot|en}}. [Table by slot type, guideline and foreign system to be generated by analysis code.]
 
-**H3 without passages that state a non-MoH value (B.22).** The rates ranged from {{h3.b22_min|en}} to {{h3.b22_max|en}}; B.1 and B.26 are in Table 4 of the main text.
+**H3 without passages that state a non-MoH value (B.22).** The rates ranged from {{h3.b22_min|en}} to {{h3.b22_max|en}}; B.1 and B.26 are in Table A6.1.
 
 **H4 sensitivity analyses.** Weighted to the question universe (exploratory), the risk ratio was {{h4.rr_weighted|en}}. Without Vistral-7B-Chat, RR_MH was {{h4.novistral_rr|en}} ({{h4.novistral_rr_ci|en}}); the capacity-fallback GPU was {{h4.fallback_gpu_text}} (sensitivity analysis f).
 
@@ -101,3 +101,14 @@ The guarantee of regime (a) holds only for questions drawn at random from the sa
 **Exploratory commercial-model arm.** [Exploratory, descriptive, never pooled with the open models.] With the exact passage (A3, Vietnamese), foreign or superseded answers were {{api.sonnet_a3_vi_l34|en}} (Claude Sonnet {{=5.5}}) and {{api.haiku_a3_vi_l34|en}} (Claude Haiku {{=5.5}}); in the multiple-choice replication, Δ was {{api.sonnet_mcq_delta|en}} and {{api.haiku_mcq_delta|en}}. These are single samples at the provider's default decoding with up to {{=1024}} new tokens, on questions written by Claude agents, and they are not directly comparable with the open models' greedy answers; descriptive comparisons with the open models use only the atoms that both arms answered, and no test compares them. [Label distribution by condition and language, A2 decomposition and the comparison on shared atoms: tables to be generated by analysis code.]
 
 **Run cells, quantization check and descriptive model.** [To be generated by analysis code: run cells below the completeness threshold, if any; missingness by cell and the extreme-imputation analyses if they apply; the eight-bit quantization check; and the descriptive mixed model.]
+
+**Table A6.1.** Robustness and further sensitivity analyses of H1 and H3 (rows moved from Table 4 of the main text, with the analysis by decoy origin). None can reverse a confirmatory decision.
+
+| Analysis | Set (n) | Estimate | Interval | One-sided P | Holm-adjusted P | Decision |
+| --- | --- | --- | --- | --- | --- | --- |
+| H1, full population matches only (sensitivity) | {{h1.fullpop_n|en}} | {{h1.fullpop_delta|en}} | {{h1.fullpop_delta_ci|en}} | — | — | — |
+| H1, B.1 (no pilot or seed atoms) | {{h1.b1_n|en}} | {{h1.b1_delta|en}} | {{h1.b1_delta_ci|en}} | — | — | — |
+| H1, B.26 (knowable pairs) | {{h1.b26_n|en}} | {{h1.b26_delta|en}} | {{h1.b26_delta_ci|en}} | — | — | — |
+| H1, S1, S2, S3, N1 | — | — | this section, first paragraph | — | — | {{h1.robust_text}} |
+| H3, B.1 and B.26 | — | {{h3.b1_range|en}}; {{h3.b26_range|en}} | — | — | — | — |
+| H1 by decoy origin (g): rule-generated ({{decoy.h1_rule_n|en}}), borrowed ({{decoy.h1_borrowed_n|en}}) and agent-proposed ({{decoy.h1_agent_n|en}}) decoys | — | {{h1.delta_rule|en}}; {{h1.delta_borrowed|en}}; {{h1.delta_agent|en}} | — | — | — | — |

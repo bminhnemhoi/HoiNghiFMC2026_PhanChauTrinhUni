@@ -29,6 +29,7 @@ def test_numbers(proj):
     assert numbers.bare_numbers("accuracy 87.5% in 400 atoms") == ["87.5%", "400"]
     assert numbers.bare_numbers("see Multimedia Appendix 3, §2.1, and Supplement S5") == []   # labels, not results
     assert numbers.bare_numbers("Appendix 3 lists 12 atoms") == ["12"]
+    assert numbers.bare_numbers("see Textbox 1") == [] and numbers.bare_numbers("Textbox 2 has 7 codes") == ["7"]
     (P.manuscript / "main.md").write_text("Design: 25–35 guidelines ({{=25–35}}), α = {{=0,10}}; bogus {{=0,37}}\n")
     assert numbers.verify(proj) == 1                               # 0,37 is not a configured constant
     (P.manuscript / "main.md").write_text("Design: {{=25–35}} guidelines, α = {{=0,10}}\n")

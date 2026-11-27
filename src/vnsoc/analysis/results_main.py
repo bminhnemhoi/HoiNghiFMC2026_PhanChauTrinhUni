@@ -205,7 +205,7 @@ def label_audit_rule(ppv_lo, sens_lo, tipping: Mapping | None, miss_hi, threshol
 def holm_text(h: Mapping, name: str) -> str:
     r = (h or {}).get(name) or {}
     if r.get("missing"):
-        return "not computed (entered the Holm family with P = 1)"
+        return "not computed (P = 1 in the Holm family)"
     return "supported" if r.get("reject") else "not supported"
 
 
