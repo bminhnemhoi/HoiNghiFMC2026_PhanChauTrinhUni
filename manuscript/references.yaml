@@ -1178,7 +1178,7 @@
   source: lit-scout 2026-11-18 (R2.9)
   group: moi
   overlap: cao
-  note: 'đã đọc toàn văn PDF v1; 142 câu từ quy định/hướng dẫn Úc, khớp chính xác, 28 mô hình (07-10/2026), mù và có điều khoản chi phối; 684/791 cặp sai là lỗi nhớ; lỗi ở mục ATSI gồm quy tắc cho dân số chung, quy tắc Úc cũ và quy tắc nước khác (tác giả ghi là ví dụ, không phải tỉ lệ); đáp án do một bác sĩ đa khoa'
+  note: 'đã đọc toàn văn PDF v1; 142 câu từ quy định/hướng dẫn Úc, khớp chính xác, 28 mô hình (07-10/2026), mù và có điều khoản chi phối; 684/791 cặp sai là lỗi nhớ; lỗi ở mục ATSI gồm quy tắc cho dân số chung, quy tắc Úc cũ và quy tắc nước khác (tác giả ghi là ví dụ, không phải tỉ lệ); §3.11 (thí nghiệm khám phá tháng 7, 10 mô hình): 153/571 câu sai mù phân loại được, 66% quy tắc Úc cũ, 22% quy tắc nước khác, 12% không quy tắc nào (lit-scout 27/11); đáp án do một bác sĩ đa khoa'
 - key: zeng2026chronoevo
   title: Large language models show systematic failures in incorporating evolving medical knowledge
   authors: Zeng M, Zhan Z, Yu K, Zhang R
@@ -1259,3 +1259,46 @@
   group: moi
   overlap: thấp
   note: '7 LLM; danh mục công bố y tế được phép của Anh/EU dịch ra 21 ngôn ngữ; độ nhạy giảm theo khoảng cách cú pháp với tiếng Anh (liên quan H2)'
+- key: feng2026gtfeng
+  title: 'GT-FENG: General Theory of Factual Evaluation and Normative Grounding in Language Models'
+  authors: Feng J
+  year: 2026
+  venue: arXiv preprint (v2, 16 November 2026)
+  doi: 10.48550/arXiv.2611.18279
+  arxiv: '2611.18279'
+  checked_by_human: false
+  source: lit-scout 2026-11-27
+  group: moi
+  overlap: cao
+  note: 'khung tổng quát quy câu sai về quy tắc có tài liệu theo đại lượng, khu vực, thời gian, định nghĩa; thứ tự ưu tiên; giá trị chung của hai nguồn không quy được (mơ hồ nguồn); Rule 7 định nghĩa mốc ngẫu nhiên "local perturbation baseline" nhưng ví dụ Medicaid chỉ báo số quan sát; không lâm sàng; đã đọc toàn văn HTML v2 (lit-scout)'
+- key: turksayar2026cirse
+  title: 'Large Language Models and a Recently Revised Radiology Classification: Modified CIRSE Grading With and Without Current Criteria'
+  authors: Türksayar O, Özgül H, Dablan A, et al.
+  year: 2026
+  venue: Academic Radiology (online ahead of print, 20 November 2026); PMID 43064601
+  doi: 10.1016/j.acra.2026.11.014
+  checked_by_human: false
+  source: lit-scout 2026-11-27
+  group: moi
+  overlap: trung_binh
+  note: '64 vignette, 4 mô hình thương mại; closed-book 36,5% câu trả lời theo bậc đã bị thay; có tiêu chí hiện hành thì 64/64; đọc tóm tắt PubMed'
+- key: qwen2025qwen3_8b_card
+  title: Qwen3-8B (model card)
+  authors: Qwen Team
+  year: 2025
+  venue: Hugging Face model card, Qwen/Qwen3-8B (accessed 27 November 2026)
+  url: https://huggingface.co/Qwen/Qwen3-8B
+  checked_by_human: false
+  source: lit-scout 2026-11-27
+  group: methods
+  note: 'model card không liệt kê tiếng Việt; tiếng Việt có trong qwen2025blog; cần HG7.3'
+- key: sail2024sailor2chatcard
+  title: Sailor2-8B-Chat (model card)
+  authors: Sea AI Lab (Sailor2 Team)
+  year: 2024
+  venue: Hugging Face model card, sail/Sailor2-8B-Chat (accessed 27 November 2026)
+  url: https://huggingface.co/sail/Sailor2-8B-Chat
+  checked_by_human: false
+  source: lit-scout 2026-11-27
+  group: methods
+  note: 'model card: 15 ngôn ngữ, có tiếng Việt; trích dẫn chính thức là dou2025sailor2; cần HG7.3'

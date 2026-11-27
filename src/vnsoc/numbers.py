@@ -30,7 +30,7 @@ def en_format(display: str) -> str:
 ALLOW = [
     r"\b(?:19|20)\d{2}[a-z]?\b",                   # years
     r"\b(?:H[1-5]|RQ[1-4]|A[0-6]|DR\d{1,2}|S\d{1,2}|T\d|M[1-4])\b",  # design labels
-    r"\b(?:Figure|Fig\.|Table|Hình|Bảng|Supplement|Phụ lục)\s+S?\d+[a-z]?",
+    r"\b(?:Figure|Fig\.|Table|Hình|Bảng|Supplement|Phụ lục|Appendix)\s+S?\d+[a-z]?",   # JMIR "Multimedia Appendix 3"
     r"\[\d+(?:[,–-]\s*\d+)*\]",                # numeric citations [3], [4-6]
     r"\b10\.\d{4,9}/\S+",                           # DOIs
     r"\barXiv:?\s*\d{4}\.\d{4,5}",

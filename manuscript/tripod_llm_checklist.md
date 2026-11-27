@@ -1,8 +1,8 @@
-<!-- manuscript/tripod_llm_checklist.md: Supplement S6 draft (task T4.8; review M2 rev-editor#9). Item numbers and scope codes from the TRIPOD-LLM checklist (Gallifant et al, Nat Med 2025; PMC author manuscript PMC12104976, tables "TRIPOD-LLM Checklist" and "TRIPOD-LLM for Abstracts", read 18 November 2026). Item texts are summarized, not copied. Section names refer to manuscript/main.md. Page or line numbers are added at typesetting. -->
+<!-- manuscript/tripod_llm_checklist.md: Multimedia Appendix 2 draft (task T4.8; review M2 rev-editor#9; locations updated for the JMIR restructure into a main text plus Multimedia Appendices, change log review/manuscript_restructure_2026-11-27.md). Item numbers and scope codes from the TRIPOD-LLM checklist (Gallifant et al, Nat Med 2025; PMC author manuscript PMC12104976, tables "TRIPOD-LLM Checklist" and "TRIPOD-LLM for Abstracts", read 18 November 2026). Item texts are summarized, not copied. Section names without an appendix refer to the main text, manuscript/main.md; Multimedia Appendices 1 and 3-8 are the files manuscript/appendix/appendix_N_*.md. Page or line numbers are added at typesetting. -->
 
-# Supplement S6. TRIPOD-LLM Checklist, Mapped to the Manuscript (Draft)
+# Multimedia Appendix 2. TRIPOD-LLM Checklist, Mapped to the Manuscript (Draft)
 
-**Reporting guideline.** TRIPOD-LLM [@gallifant2025tripodllm] (doi:10.1038/s41591-024-03425-5). Each item below gives a short summary of the checklist item, where the manuscript reports it, and its status. The full item wording is in the published checklist.
+**Reporting guideline.** TRIPOD-LLM [@gallifant2025tripodllm] (doi:10.1038/s41591-024-03425-5). Each item below gives a short summary of the checklist item, where the manuscript reports it, and its status. The full item wording is in the published checklist. "Main text" locations are sections of the article; "Multimedia Appendix N, §x" locations are numbered sections of the appendix files.
 
 **Research design and task (TRIPOD-LLM categories).** Research design: LLM evaluation, with a new evaluation method (value-level attribution of non-concordant answers with a decoy control). The study is not an evaluation in a healthcare setting, does not develop or fine-tune a model, and uses no patient data. LLM tasks: short-answer question answering, multiple-choice question answering (classification) and question answering with retrieved passages.
 
@@ -15,7 +15,7 @@
 ### 1. Title
 - **Item:** identify the study as developing, fine-tuning or evaluating an LLM, with the task, the target population and the outcome.
 - **Where:** Title.
-- **Status:** Reported. The title names the evaluated models (small open-weight language models, with an exploratory comparison of two commercial models), the reference standard (Vietnamese Ministry of Health guidelines), the outcome (deviations attributed to foreign and superseded sources) and the design (preregistered audit study).
+- **Status:** Reported. The title names the evaluated models (small open-weight language models, with an exploratory comparison of two commercial models), the reference standard (Vietnamese Ministry of Health guidelines), the outcome (deviations attributed to foreign and superseded sources) and the design (preregistered audit study). The final title is chosen by the author at human gate HGM2.
 
 ### 2. Abstract
 - **Item:** structured abstract following TRIPOD-LLM for Abstracts (items listed below).
@@ -32,13 +32,13 @@
 - **Where:** Abstract, Objective. **Status:** Reported (evaluation only).
 
 #### 2d. Key elements of the study setting
-- **Where:** Abstract, Methods (corpus freeze, locally run open models, two languages, four context conditions, exploratory commercial arm). **Status:** Reported.
+- **Where:** Abstract, Methods (corpus freeze, self-hosted open models, two languages, four context conditions, exploratory commercial arm). **Status:** Reported.
 
 #### 2e. Data used, data splits and any selective use of data
-- **Where:** Abstract, Methods (atoms, counterparts, decoys, request count) and Results (H1 set). The RQ3 splits are described in the main text only (Methods, Certified Abstention). **Status:** Reported in part; splits in the main text.
+- **Where:** Abstract, Methods (atoms, counterparts, decoys, request count) and Results (H1 set). The RQ3 splits are described in the main text (Methods, Certified Abstention (RQ3)) and in full in Multimedia Appendix 6, §11. **Status:** Reported in part; splits in the main text and Multimedia Appendix 6.
 
 #### 2f. Name and version of the LLMs
-- **Where:** Abstract, Methods, which gives the model class and number ("three open-weight 7B–8B models", "two Claude models"); names and pinned versions are in Methods and Table 3. **Status:** TODO: add the five model names to the abstract if the word limit allows.
+- **Where:** Abstract, Methods, which gives the model class and number ("three self-hosted, four-bit, open-weight 7B–8B models", "two Claude models"); names and pinned versions are in Methods, Open-Weight Models (Confirmatory) and Exploratory Arm; Table 3; Multimedia Appendix 4, §1.1, §5 and §7. **Status:** TODO: add the five model names to the abstract if the word limit allows.
 
 #### 2g. LLM-building steps (fine-tuning, reward modeling, RLHF)
 - **Status:** Not applicable (no model was built or tuned).
@@ -47,7 +47,7 @@
 - **Where:** Abstract, Methods (questions in two languages under four context conditions; answers labeled by a rule-based grader). **Status:** Reported.
 
 #### 2i. Evaluation data, endpoint, held-out status and measures
-- **Where:** Abstract, Methods (H1 endpoint, decoy baseline, family-clustered intervals; checks of the reference standard). **Status:** Reported.
+- **Where:** Abstract, Methods (H1 endpoint, decoy baseline; checks of the reference standard) and Results (Δ with its interval). **Status:** Reported.
 
 #### 2j. Overall report and interpretation of the main results
 - **Where:** Abstract, Results and Conclusions. **Status:** After main runs (placeholders and pre-written options).
@@ -64,11 +64,11 @@
 
 ### 3a. Background
 - **Item:** healthcare context and use case, rationale for evaluating the LLM, references to existing approaches and models.
-- **Where:** Introduction (MoH guidance as the reference that matters in Vietnam; evidence of jurisdictional defaults and outdated knowledge; national-guideline benchmarks; Table 1, positioning against the closest prior work).
+- **Where:** Introduction (MoH guidance as the reference that matters in Vietnam; evidence of jurisdictional defaults and outdated knowledge; national-guideline benchmarks; Table 1, positioning against the closest prior work); full account of prior work in Multimedia Appendix 1, §1.
 - **Status:** Reported.
 
 ### 3b. Target population, intended use and intended users
-- **Where:** Introduction (medical students and clinicians in Vietnam who consult LLMs; open models that institutions can deploy on premises); Discussion, Implications for Medical Education in Vietnam; Ethical Considerations (released materials are not for clinical decisions).
+- **Where:** Introduction (medical students and clinicians in Vietnam who consult LLMs; open models that institutions can deploy on premises); Discussion, Implications for Medical Education in Vietnam; Methods, Ethical Considerations (released materials are not for clinical decisions).
 - **Status:** Reported.
 
 ### 4. Objectives
@@ -82,84 +82,84 @@
 
 ### 5a. Data sources and rationale
 - **Item:** sources of training, tuning and evaluation data, and why they were used.
-- **Where:** Methods, Guideline Corpus and Supersession Chains; Recommendation Atoms and Verbatim Verification; Foreign and Superseded Counterparts; Question Sets. The training data of the evaluated models are not known beyond the developers' documentation (Methods, Open-Weight Models; Exploratory Arm).
+- **Where:** Methods, Reference Standard; Guideline Corpus and Supersession Chains; Recommendation Atoms and Verbatim Verification; Foreign and Superseded Counterparts; Question Sets; in full in Multimedia Appendix 3, §1 to §5. The training data of the evaluated models are not known beyond the developers' documentation (Methods, Open-Weight Models (Confirmatory); Multimedia Appendix 4, §1.2 and §5).
 - **Status:** Reported.
 
 ### 5b. Description of the data points
 - **Item:** quantitative and qualitative description of the data (source, languages, countries of origin).
-- **Where:** Results, Corpus, Atoms and Questions; Table 2; Figure 1; Supplements S1 and S2.
-- **Status:** Reported (pre-run counts from the registry; Table 2 generated at build).
+- **Where:** Results, Corpus, Atoms and Questions; Table 2; Figure 1; Multimedia Appendix 3 (§1.4 document catalogue, §2.1 atom content, §3.1 foreign value store).
+- **Status:** Reported (pre-run counts from the registry; Table 2 and the catalogue generated at build).
 
 ### 5c. Dates of the oldest and newest text items
-- **Where:** Methods, Reference Standard (corpus freeze date) and Guideline Corpus (eligibility by issue date); Table 2 (year of each guideline); Methods, Open-Weight Models (training cutoffs used as upper bounds) and Exploratory Arm (stated cutoff of the commercial models).
-- **Status:** TODO: state the issue dates of the oldest and newest corpus documents and the range of version dates of the foreign records, generated from the frozen manifest and the counterpart store, in Table 2 or Supplement S1.
+- **Where:** Methods, Reference Standard (corpus freeze date) and Guideline Corpus and Supersession Chains (eligibility by issue date); Table 2 (year of each guideline); Methods, Open-Weight Models (Confirmatory) (training cutoffs used as upper bounds; Multimedia Appendix 4, §1.2); Multimedia Appendix 4, §5 (stated cutoff of the commercial models).
+- **Status:** TODO: state the issue dates of the oldest and newest corpus documents and the range of version dates of the foreign records, generated from the frozen manifest and the counterpart store, in Table 2 or Multimedia Appendix 3, §1.4 (placeholder there).
 
 ### 5d. Pre-processing and quality checking
-- **Where:** Methods, Recommendation Atoms (span verification by code, context check, extraction quality and DR1); Decoys (plausibility rating and regeneration); Question Sets (code checks, AI ambiguity audit, passage checks, errata after the freezes); Verification Protocol (AI audits, checks by code, student co-author sample checks); Results, Data Quality.
+- **Where:** Methods, Recommendation Atoms and Verbatim Verification (span verification by code, context check, extraction quality and DR1); Decoys (plausibility rating and regeneration); Question Sets (code checks, AI ambiguity audit, errata after the freezes); Verification Protocol (AI audits, checks by code, student co-author sample checks); Results, Data Quality. In full: Multimedia Appendix 3, §2.2 to §2.4, §4.2, §5 and §6; Multimedia Appendix 5, §4 to §7.
 - **Status:** Reported for the pre-run checks; the post-run label audit after main runs; the co-author results after co-author check.
 
 ### 5e. Missing and imbalanced data; reasons for omitting data
-- **Where:** Methods, Missing Data; Decoys (atoms without an acceptable decoy excluded from H1 and H2); Question Sets (removed questions); Statistical Analysis (indistinguishable, grader-validation and pilot exclusions); Decoding and the Request Set (DR6 cuts); H4 (run set over-represents conflict atoms; weighted analyses exploratory).
-- **Status:** Reported for the design; missingness per run cell after main runs.
+- **Where:** Methods, Other Analyses and Multimedia Appendix 6, §10 (missing data); Methods, Decoys (atoms without an acceptable decoy excluded from H1 and H2); Results, Corpus, Atoms and Questions (removed questions) and Multimedia Appendix 3, §5.1; Methods, H1 (Primary) and Certified Abstention (RQ3) (grader-validation, indistinguishable and pilot exclusions); Methods, Preregistration and Deviations (DR6 cuts); Methods, H2, H3 and H4 (the run set over-represents conflict atoms) and Multimedia Appendix 6, §5.3 (weighted analyses exploratory).
+- **Status:** Reported for the design; missingness per run cell after main runs (Multimedia Appendix 6, §13).
 
 ### 6a. LLM name, version and last date of training
-- **Where:** Methods, Open-Weight Models (pinned Ollama tags and SHA256 digests of manifests and weights; training cutoffs as upper bounds); Exploratory Arm (model identifiers; stated cutoff); Table 3; Supplement S3.
+- **Where:** Methods, Open-Weight Models (Confirmatory) (pinned Ollama version, tags and digests; training cutoffs as upper bounds); Exploratory Arm (model identifiers); Table 3; Multimedia Appendix 4, §1.1, §1.2, §5 (stated cutoff) and §7 (version pins).
 - **Status:** Reported.
 
 ### 6b. LLM development process (architecture, training, fine-tuning, alignment)
-- **Status:** Not applicable (no model developed or fine-tuned). The developers' model cards are cited in Methods (one citation still TODO-CITE).
+- **Status:** Not applicable (no model developed or fine-tuned). The developers' model cards are cited in Methods, Open-Weight Models (Confirmatory) and Multimedia Appendix 4, §1.1 (one citation still TODO-CITE).
 
 ### 6c. Text generation: prompts and inference settings
 - **Item:** prompt engineering, consistency of outputs, and inference settings (seed, temperature, maximum tokens).
-- **Where:** Methods, Conditions; Decoding and the Request Set (greedy decoding, token limits, context windows, seeds of the sampled A2 answers); Exploratory Arm (thinking, effort, default decoding); Supplement S3 (verbatim prompts). Consistency: Methods, Open-Weight Models (repeatability across model loads and hardware).
+- **Where:** Methods, Conditions; Decoding and the Request Set (greedy decoding, token limits, context windows, seeded A2 samples); Exploratory Arm (thinking, token limit, default decoding); Multimedia Appendix 4, §2, §3 and §5, and §6 (verbatim prompts). Consistency: Methods, Open-Weight Models (Confirmatory) (reproducibility of labels across containers) and Multimedia Appendix 4, §1.4 (reproducibility tests across containers, context windows, GPU types and machines).
 - **Status:** Reported; repeatability values after main runs.
 
 ### 6d. Initial and post-processed output
-- **Where:** Methods, Conditions (required answer line); Rule-Based Grading (parsing of the answer line or the whole output, LLM extraction for responses with several candidate values, labels L1–L6).
+- **Where:** Methods, Conditions (required answer line); Rule-Based Grading (parsing of the answer line, LLM extraction for responses with several candidate values and no answer line, labels L1–L6); Multimedia Appendix 5, §1.
 - **Status:** Reported.
 
 ### 6e. Classification details and thresholds
-- **Where:** Methods, Rule-Based Grading (label definitions, priority order, tolerance of each atom); Certified Abstention (scores, quantile thresholds on the reference split, Learn-then-Test thresholds, DR4 and DR5).
+- **Where:** Methods, Rule-Based Grading (label definitions, priority order, tolerance of each atom); Certified Abstention (RQ3) (score, group and coverage bounds, Learn-then-Test thresholds, DR4 and DR5); Multimedia Appendix 5, §1; Multimedia Appendix 6, §11 (quantile thresholds on the reference split).
 - **Status:** Reported.
 
 ### 7a. Metrics of output quality compared with the reference standard
-- **Where:** Methods, Statistical Analysis (outcome indicators, H1 to H4, attributable share, multiple-choice replication, context ladder, retrieval decomposition); Certified Abstention (consistency signal).
+- **Where:** Methods, Statistical Analysis (Outcome Indicators; H1 (Primary); Attributable Share and Sensitivity Analyses; H2, H3 and H4; Other Analyses: multiple-choice replication, context ladder, retrieval decomposition); Certified Abstention (RQ3) (consistency signal); in full in Multimedia Appendix 6, §1 to §11.
 - **Status:** Reported for the design; values after main runs.
 
 ### 7b. Relevance of the metrics to the downstream task; correlation with human evaluation
-- **Where:** Introduction and Discussion (what a non-concordant value means for a learner); Methods, Verification Protocol (student co-author labels compared with the grader and with the AI reference labels); Results, Data Quality.
+- **Where:** Introduction and Discussion (what a non-concordant value means for a learner); Methods, Verification Protocol (student co-author labels compared with the grader and with the AI reference labels; Multimedia Appendix 5, §6); Results, Data Quality and Multimedia Appendix 5, §7.
 - **Status:** Reported for the design; agreement values after co-author check.
 
 ### 7c. Outcome definition, how predictions were computed, date of inference for closed models
-- **Where:** Methods, Statistical Analysis (formulas for π_f, π_d, Δ and E; estimators); Rule-Based Grading (deterministic code); Exploratory Arm (Message Batches API, pinned model identifiers); Results, Model Runs.
-- **Status:** Reported for the design. TODO after main runs: date of the commercial-model batches.
+- **Where:** Methods, H1 (Primary) (formulas for π_f, π_d, Δ and E; estimators) and Outcome Indicators; Rule-Based Grading (deterministic code); Exploratory Arm (Message Batches API, pinned model identifiers); Results, Model Runs; Multimedia Appendix 4, §5 and §7.
+- **Status:** Reported for the design. TODO after main runs: date of the commercial-model batches (Multimedia Appendix 4, §7).
 
 ### 7d. Subjective assessment: assessors, instructions, agreement
-- **Where:** Methods, Verification Protocol (AI audits with written checklists, two passes and an AI adjudicator; student co-authors of medicine and odonto-stomatology, not physicians, with a written guide; human–human agreement on shared items); Results, Data Quality.
+- **Where:** Methods, Verification Protocol (AI audits with written checklists, two passes and an AI adjudicator; student co-authors of medicine and odonto-stomatology, not physicians, with a written guide); Results, Data Quality; in full in Multimedia Appendix 5, §4 and §6 (procedures) and §7 (results, including human–human agreement on shared items).
 - **Status:** Reported for the AI audits; human results after co-author check.
 
 ### 7e. Comparison with other LLMs, humans and benchmarks
-- **Where:** Methods, Statistical Analysis (per-model estimates; decoy baseline); Exploratory Arm (descriptive comparison with two commercial models, no test); Discussion, Comparison With Prior Work; Table 1. No comparison with human answers was made.
+- **Where:** Methods, Statistical Analysis (per-model estimates; decoy baseline); Exploratory Arm (descriptive comparison with two commercial models, no test); Discussion, Comparison With Prior Work; Table 1; Multimedia Appendix 1, §2; Multimedia Appendix 6, §13 (commercial-arm results on shared atoms). No comparison with human answers was made.
 - **Status:** Reported for the design; values after main runs.
 
 ### 8a. Annotation: how text was labeled, guidelines with examples
-- **Where:** Methods, Rule-Based Grading (label table and rules); Verification Protocol (AI audit checklists and prompts, Supplement S4; the co-authors' written guide with fictitious examples, Addendum {{=4}} Annex A).
-- **Status:** Reported.
+- **Where:** Methods, Rule-Based Grading (label table and rules); Verification Protocol; Multimedia Appendix 5, §1 (grading rules and test cases) and §4 (AI audit checklists and prompts); the co-authors' written guide with fictitious examples, Addendum {{=4}} Annex A (Multimedia Appendix 5, §6).
+- **Status:** Reported (grading rules, test cases and audit prompts to be generated into Multimedia Appendix 5).
 
 ### 8b. Number of annotators, share labeled more than once, agreement
-- **Where:** Methods, Verification Protocol (every audited item checked by two AI passes and adjudicated; {{cosample.a_both|en}} atoms and {{cosample.b_both|en}} responses checked by both student co-authors); Results, Data Quality (agreement of the AI passes before adjudication).
+- **Where:** Methods, Verification Protocol (every audited item checked by two AI passes and adjudicated); Multimedia Appendix 5, §6 ({{cosample.a_both|en}} atoms and {{cosample.b_both|en}} responses checked by both student co-authors) and §7 (agreement of the AI passes before adjudication); Results, Data Quality.
 - **Status:** Reported for the AI audits; human agreement after co-author check.
 
 ### 8c. Background of annotators; models used in labeling
-- **Where:** Methods, Verification Protocol (Claude agents of the same model family as the extraction agents, with correlated errors; student co-authors, not physicians); Rule-Based Grading (Claude extraction for responses with several candidate values; Claude reference labels); AI Use Disclosure.
+- **Where:** Methods, Verification Protocol (Claude agents of the same model family as the extraction agents, with correlated errors; student co-authors, not physicians); Rule-Based Grading (Claude extraction for responses with several candidate values; Claude reference labels); AI Use Disclosure; Multimedia Appendix 5, §1.3, §4 and §6.
 - **Status:** Reported.
 
 ### 9a. Prompt design, curation and selection
-- **Where:** Methods, Conditions (one fixed wording per condition and language; required answer line); Question Sets (templates, AI paraphrase, translation and code checks; frozen before any main-study output); Supplement S3.
+- **Where:** Methods, Conditions (one fixed wording per condition and language; required answer line); Question Sets (templates, AI paraphrase, translation and code checks; frozen before any main-study output); Multimedia Appendix 3, §5; Multimedia Appendix 4, §2 and §6.
 - **Status:** Reported.
 
 ### 9b. Data used to develop the prompts
-- **Where:** Methods, Question Sets; Preliminary Feasibility Study (Pilot); Preregistration and Deviations (pilot-informed changes C1–C12).
+- **Where:** Methods, Question Sets; Preliminary Feasibility Study (Pilot); Preregistration and Deviations (pilot-informed changes C1–C12); Multimedia Appendix 7; Multimedia Appendix 8, §2.
 - **Status:** Reported.
 
 ### 10. Pre-processing before summarization
@@ -169,7 +169,7 @@
 - **Status:** Not applicable (no tuning or alignment).
 
 ### 12. Compute
-- **Where:** Methods, Open-Weight Models (one laptop GPU and a cloud GPU for assigned cells); Decoding and the Request Set ({{frozen.n_requests|en}} planned requests; DR6 forecast); Exploratory Arm (batch API and cost cap); Results, Model Runs (GPU hours by hardware and cost of the exploratory arm).
+- **Where:** Methods, Open-Weight Models (Confirmatory) (every main request on a rented cloud GPU; the development laptop serves none); Decoding and the Request Set ({{frozen.n_requests|en}} planned requests); Exploratory Arm (batch API and paid-API cap); Results, Model Runs (cloud GPU hours and costs, cost of the exploratory arm); Multimedia Appendix 4, §1.3 (hardware and capacity fallback) and §4 (DR6 forecast and overrun plan).
 - **Status:** Reported for the design; hours and costs after main runs.
 
 ### 13. Ethical approval
@@ -183,10 +183,10 @@
 - **Where:** Conflicts of Interest. **Status:** Reported (TODO: each author confirms).
 
 ### 14c. Access to the protocol
-- **Where:** Methods, Study Design and Reporting; Preregistration and Deviations; Data Availability (registration, addenda and decision log on OSF). **Status:** Reported (item scoped to healthcare-setting evaluations; reported anyway).
+- **Where:** Methods, Study Design and Reporting; Preregistration and Deviations; Multimedia Appendix 8; Data Availability (registration, addenda and decision log on OSF). **Status:** Reported (item scoped to healthcare-setting evaluations; reported anyway).
 
 ### 14d. Registration
-- **Where:** Abstract (Preregistration); Methods, Study Design and Reporting (OSF, doi:10.17605/OSF.IO/JCWKD; date of registration); Preregistration and Deviations (four addenda). **Status:** Reported. TODO: date of the OSF upload of the second to fourth addenda.
+- **Where:** Abstract (Preregistration); Methods, Study Design and Reporting (OSF, doi:10.17605/OSF.IO/JCWKD; date of registration); Preregistration and Deviations (four addenda; every deviation in one line); Multimedia Appendix 8 (timeline, changes C1–C12 with provenance, deviations in full). **Status:** Reported. TODO: date of the OSF upload of the second to fourth addenda.
 
 ### 14e. Data availability
 - **Where:** Data Availability. **Status:** Reported (TODO: repository URL and archived DOI).
@@ -205,43 +205,43 @@
 - **Status:** Not applicable (no patient or EHR data). The flow of documents, atoms, questions and requests is reported in Results, Corpus, Atoms and Questions, and Figure 1.
 
 ### 16b. Characteristics of each data source (patient or EHR data)
-- **Status:** Not applicable. Characteristics of the guideline corpus are in Table 2 and Supplement S1.
+- **Status:** Not applicable. Characteristics of the guideline corpus are in Table 2 and Multimedia Appendix 3, §1.4.
 
 ### 16c. Distribution of variables between development and evaluation data
-- **Status:** Not applicable (no development data). The H1 set is compared with the other eligible conflict atoms by slot type, guideline and foreign system (Limitations; Supplement S5).
+- **Status:** Not applicable (no development data). The H1 set is compared with the other eligible conflict atoms by slot type, guideline and foreign system (Multimedia Appendix 1, §3; Multimedia Appendix 6, §13).
 
 ### 16d. Number of participants and outcome events per analysis (patient or EHR data)
-- **Status:** Not applicable. Numbers of atoms, families and responses per analysis set are given in Methods, Analysis Sets and Power, and Table 4.
+- **Status:** Not applicable. Numbers of atoms, families and responses per analysis set are given in Results, Corpus, Atoms and Questions; Methods, Analysis Sets and Power; Table 4; Multimedia Appendix 6, §7.
 
 ### 17. Performance on the pre-specified metrics
-- **Where:** Results, RQ1, RQ2 and RQ3; Exploratory Arm; Table 4; Table 5; Figure 2; Figure 3; Figure 4; Figure 5.
+- **Where:** Results, RQ1, RQ2 and RQ3; Exploratory Arm; Table 4; Table 5; Figure 2; Figure 3; Figure 4; Figure 5; sensitivity and exploratory results in Multimedia Appendix 6, §13; data-quality results in Multimedia Appendix 5, §7.
 - **Status:** After main runs.
 
 ### 18. LLM updating
-- **Status:** Not applicable (no model was updated). Changes of the grader, which is not an LLM (grader_version {{=1.3.0}} after the pilot, {{grader.version_frozen}} after the held-out validation), are reported in Methods and Results, Data Quality.
+- **Status:** Not applicable (no model was updated). Changes of the grader, which is not an LLM (grader_version {{=1.3.0}} after the pilot, {{grader.version_frozen}} after the held-out validation, and the termination guard of the fourth addendum), are reported in Methods, Rule-Based Grading and Preregistration and Deviations; Results, Data Quality; Multimedia Appendix 5, §1.4 and §7; Multimedia Appendix 8, §2 and §3.
 
 ---
 
 ## Discussion
 
 ### 19a. Overall interpretation, including fairness and previous studies
-- **Where:** Discussion, Principal Findings (pre-written options chosen after the confirmatory analysis); Comparison With Prior Work. Fairness is addressed as differences between languages (H2) and between national and foreign standards.
+- **Where:** Discussion, Principal Findings (pre-written options chosen after the confirmatory analysis); Comparison With Prior Work; Multimedia Appendix 1, §2. Fairness is addressed as differences between languages (H2) and between national and foreign standards.
 - **Status:** After main runs.
 
 ### 19b. Limitations: biases, statistical uncertainty, generalizability
-- **Where:** Discussion, Limitations.
+- **Where:** Discussion, Limitations (summary); Multimedia Appendix 1, §3 (full text).
 - **Status:** Reported.
 
 ### 19c. Challenges of the data for the task and domain
-- **Where:** Discussion, Limitations (incomplete same-jurisdiction reference set, OCR documents, partial population pairs, superseded or non-guideline foreign sources, templated questions, low retrieval recall for English questions).
+- **Where:** Discussion, Limitations and Multimedia Appendix 1, §3 (incomplete same-jurisdiction reference set, OCR documents, partial population pairs, superseded or non-guideline foreign sources, templated questions and vignettes, low retrieval recall for English questions).
 - **Status:** Reported.
 
 ### 19d. Intended use: input, end user, autonomy and human oversight
-- **Where:** Introduction; Discussion, Implications for Medical Education in Vietnam (learners check every value against the current MoH decision); Ethical Considerations (not for clinical decision-making).
+- **Where:** Introduction; Discussion, Implications for Medical Education in Vietnam (learners check every value against the current MoH decision); Methods, Ethical Considerations (not for clinical decision-making).
 - **Status:** Reported.
 
 ### 19e. Handling of poor-quality or unavailable input in use
-- **Where:** Methods, Certified Abstention (abstention layer, DR3); Discussion (retrieval failures).
+- **Where:** Methods, Certified Abstention (RQ3) (abstention layer, DR3) and Multimedia Appendix 6, §11; Discussion (retrieval failures).
 - **Status:** TODO after main runs: one sentence on what a deployment should do when retrieval fails or the model abstains, from the A2 decomposition and RQ3.
 
 ### 19f. User interaction and expertise required

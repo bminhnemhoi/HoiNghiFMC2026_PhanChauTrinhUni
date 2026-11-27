@@ -676,5 +676,29 @@
   "status": "ok",
   "found_title": "How much do language and context affect the accuracy of AI health advice?",
   "similarity": 1.0
+ },
+ {
+  "key": "feng2026gtfeng",
+  "status": "ok",
+  "found_title": "GT-FENG: General Theory of Factual Evaluation and Normative Grounding in Language Models",
+  "similarity": 1.0
+ },
+ {
+  "key": "turksayar2026cirse",
+  "status": "ok",
+  "found_title": "Large Language Models and a Recently Revised Radiology Classification: Modified CIRSE Grading With and Without Current Criteria",
+  "similarity": 1.0
+ },
+ {
+  "key": "qwen2025qwen3_8b_card",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
+ },
+ {
+  "key": "sail2024sailor2chatcard",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
  }
 ]
