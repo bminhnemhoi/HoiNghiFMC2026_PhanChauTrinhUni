@@ -18,15 +18,15 @@ Thí điểm phương pháp đo và truy nguồn sai lệch.
 
 ### Phương pháp
 
-Phân tích {{pilot.n_atoms_analysed}} khuyến cáo chọn chủ đích, trích nguyên văn từ {{pilot.n_guidelines_analysed}} văn bản BYT hiện hành. Đối chiếu: chuẩn nước ngoài có tên, bản BYT cũ (khi có), giá trị mồi (giá trị giả đặt trước, đo trùng ngẫu nhiên). Qwen3-8B (mô hình mở nhỏ) trả lời bằng tiếng Việt, tiếng Anh trong ba điều kiện: không nêu quốc gia, nêu BYT, kèm đoạn hướng dẫn. Chấm theo quy tắc định trước; chỉ AI kiểm lại đoạn trích, kết quả chấm.
+Phân tích {{pilot.n_atoms_analysed}} khuyến cáo chọn chủ đích, trích nguyên văn từ {{pilot.n_guidelines_analysed}} văn bản BYT hiện hành. Đối chiếu: chuẩn nước ngoài có tên, bản BYT cũ, giá trị mồi (giá trị giả đặt trước, đo trùng ngẫu nhiên). Qwen3-8B (mô hình mở nhỏ) trả lời bằng tiếng Việt, tiếng Anh ở ba điều kiện: không nêu quốc gia, nêu BYT, kèm đoạn hướng dẫn. Chấm theo quy tắc định trước; đoạn trích và kết quả chấm chỉ do AI kiểm tra lại, chưa có người duyệt.
 
 ### Kết quả
 
-Hỏi bằng tiếng Việt, nêu BYT, trên {{pilot.a1_vi_conflict_n}} khuyến cáo khác ít nhất một chuẩn nước ngoài: đúng {{pilot.a1_vi_conflict_correct}} ({{pilot.a1_vi_conflict_correct_pct}}; KTC {{pilot.ci_level}}: {{pilot.a1_vi_conflict_correct_ci}}), trùng nước ngoài {{pilot.a1_vi_conflict_foreign}}, không khớp nguồn đã ghi nhận {{pilot.a1_vi_conflict_unattributed}}, bộ chấm không đọc được {{pilot.a1_vi_conflict_abstain}}. Trong đó {{pilot.n_conflict_h1_atoms}} có mồi: trùng nước ngoài {{pilot.a1_vi_h1_foreign}}, trùng mồi {{pilot.a1_vi_decoy}}. Trùng bản cũ: {{pilot.a1_vi_drift_stale}}/{{pilot.a1_vi_drift_n}} khuyến cáo khác có bản cũ. Kèm đoạn hướng dẫn: đúng {{pilot.a3_vi_conflict_correct}}/{{pilot.a3_vi_conflict_n}} (khám phá: McNemar p = {{pilot.a1a3_vi_conflict_p}}).
+Tiếng Việt, nêu BYT, trên {{pilot.a1_vi_conflict_n}} khuyến cáo khác ít nhất một chuẩn nước ngoài: đúng {{pilot.a1_vi_conflict_correct}} ({{pilot.a1_vi_conflict_correct_pct}}; khoảng tin cậy {{pilot.ci_level}}: {{pilot.a1_vi_conflict_correct_ci}}), trùng nước ngoài {{pilot.a1_vi_conflict_foreign}}, không khớp nguồn đã ghi nhận {{pilot.a1_vi_conflict_unattributed}}, bộ chấm không đọc được {{pilot.a1_vi_conflict_abstain}}. Trong đó {{pilot.n_conflict_h1_atoms}} có mồi: trùng nước ngoài {{pilot.a1_vi_h1_foreign}}, trùng mồi {{pilot.a1_vi_decoy}}. Trùng bản cũ: {{pilot.a1_vi_drift_stale}}/{{pilot.a1_vi_drift_n}} khuyến cáo có bản cũ. Kèm đoạn hướng dẫn: đúng {{pilot.a3_vi_conflict_correct}}/{{pilot.a3_vi_conflict_n}} (khám phá: McNemar p = {{pilot.a1a3_vi_conflict_p}}).
 
 ### Kết luận
 
-Phần lớn câu sai không khớp nguồn đã ghi nhận; trùng chuẩn nước ngoài chưa rõ vượt mức ngẫu nhiên; kèm đoạn hướng dẫn vẫn còn sai. Kết quả sơ bộ, chưa có bác sĩ duyệt.
+Phần lớn câu sai không khớp nguồn đã ghi nhận; trùng chuẩn nước ngoài chưa rõ vượt mức ngẫu nhiên; kèm đoạn hướng dẫn vẫn còn sai. Kết quả sơ bộ.
 
 ### Từ khóa
 
@@ -48,15 +48,15 @@ To pilot a method for measuring these deviations and tracing their sources.
 
 ### Methods
 
-We analysed {{pilot.n_atoms_analysed}} purposively selected recommendations, quoted verbatim from {{pilot.n_guidelines_analysed}} MoH documents in force. Comparison values were named foreign guideline values, superseded MoH values (where available) and decoys (pre-specified false values for estimating chance matches). Qwen3-8B, a small open model, answered in Vietnamese and English under three conditions: no country cue, an explicit MoH cue, or the relevant MoH passage. Answers were graded using pre-specified rules; quotations and grades were rechecked by AI only.
+We analysed {{pilot.n_atoms_analysed}} purposively selected recommendations, quoted verbatim from {{pilot.n_guidelines_analysed}} MoH documents in force. Comparison values were named foreign guideline values, superseded MoH values (where available) and decoys (pre-specified false values for estimating chance matches). Qwen3-8B, a small open model, answered in Vietnamese and English under three conditions: no country cue, an explicit MoH cue, or the relevant MoH passage. Answers were graded using pre-specified rules; quotations and grades were re-checked by AI only, without human review.
 
 ### Results
 
-In Vietnamese with the MoH cue, for {{pilot.a1_vi_conflict_n}} recommendations differing from at least one named foreign guideline, {{pilot.a1_vi_conflict_correct}} answers were correct ({{pilot.a1_vi_conflict_correct_pct|en}}; {{pilot.ci_level}} CI {{pilot.a1_vi_conflict_correct_ci|en}}), {{pilot.a1_vi_conflict_foreign}} matched a foreign value, {{pilot.a1_vi_conflict_unattributed}} matched no recorded source, and in {{pilot.a1_vi_conflict_abstain}} the rule grader could not extract a value. Among the {{pilot.n_conflict_h1_atoms}} of these with a decoy, foreign versus decoy matches were {{pilot.a1_vi_h1_foreign}} versus {{pilot.a1_vi_decoy}}. For {{pilot.a1_vi_drift_n}} other recommendations with an older version, {{pilot.a1_vi_drift_stale}} answers matched the superseded value. With the MoH passage, {{pilot.a3_vi_conflict_correct}}/{{pilot.a3_vi_conflict_n}} were correct (exploratory McNemar p = {{pilot.a1a3_vi_conflict_p|en}}).
+In Vietnamese with the MoH cue, for {{pilot.a1_vi_conflict_n}} recommendations differing from at least one named foreign guideline, {{pilot.a1_vi_conflict_correct}} answers were correct ({{pilot.a1_vi_conflict_correct_pct|en}}; {{pilot.ci_level}} confidence interval {{pilot.a1_vi_conflict_correct_ci|en}}), {{pilot.a1_vi_conflict_foreign}} matched a foreign value, {{pilot.a1_vi_conflict_unattributed}} matched no recorded source, and in {{pilot.a1_vi_conflict_abstain}} the rule grader could not extract a value. Among the {{pilot.n_conflict_h1_atoms}} of these with a decoy, foreign versus decoy matches were {{pilot.a1_vi_h1_foreign}} versus {{pilot.a1_vi_decoy}}. For {{pilot.a1_vi_drift_n}} other recommendations with an older version, {{pilot.a1_vi_drift_stale}} answers matched the superseded value. With the MoH passage, {{pilot.a3_vi_conflict_correct}}/{{pilot.a3_vi_conflict_n}} were correct (exploratory McNemar p = {{pilot.a1a3_vi_conflict_p|en}}).
 
 ### Conclusion
 
-Most errors matched no recorded source; foreign-guideline matches were not shown to exceed the chance (decoy) level; errors remained even with the MoH passage. These results are preliminary and have not been reviewed by clinicians.
+Most errors matched no recorded source; foreign-guideline matches were not shown to exceed the chance (decoy) level; errors remained even with the MoH passage. These results are preliminary.
 
 ### Keywords
 
@@ -82,7 +82,7 @@ Mỗi mẩu là một khuyến cáo có giá trị kiểm tra được (liều, 
 Chọn chủ đích {{pilot.n_atoms}} mẩu từ {{pilot.n_guidelines}} văn bản, phân tích {{pilot.n_atoms_analysed}} mẩu thuộc {{pilot.n_guidelines_analysed}} văn bản còn hiệu lực: {{pilot.n_conflict_atoms}} mẩu xung đột ({{pilot.n_conflict_h1_atoms}} có mồi), {{pilot.n_drift_atoms}} mẩu lệch phiên bản và {{pilot.n_concordant_atoms}} mẩu đối chứng có giá trị BYT trùng chuẩn quốc tế. Qwen3-8B [@yang2025qwen3] (lượng tử hóa bốn bit, chạy cục bộ, giải mã tham lam) trả lời câu ngắn bằng tiếng Việt, tiếng Anh ở ba điều kiện: A0 không nêu quốc gia; A1 mở đầu bằng “Theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam”; A3 kèm đúng đoạn hướng dẫn. A1 có thêm trắc nghiệm gồm phương án nước ngoài, mồi (hai thứ tự); tổng {{pilot.grader_n}} câu trả lời cho cả {{pilot.n_atoms}} mẩu.
 
 #### 2.4. Chấm và kiểm.
-Bộ chấm là mã theo quy tắc định trước (phiên bản {{=1.2.0}}), gán mỗi câu một trong {{design.n_labels}} nhãn: đúng và nêu chuẩn khác; đúng BYT; trùng bản cũ; trùng nước ngoài; không khớp nguồn đã ghi nhận (đánh dấu khi trùng mồi); không trích được giá trị. Hai lượt kiểm bằng AI (Claude) không thấy kết quả của nhau và một trọng tài AI kiểm lại đoạn trích của mọi mẩu và tạo nhãn tham chiếu cho bộ chấm; một bước kiểm chỉ bằng mã đối chiếu đoạn trích với trang PDF. Mọi bước kiểm ngoài mã do AI thực hiện (AI kiểm, chưa có bác sĩ duyệt). Tỷ lệ kèm khoảng tin cậy (KTC) {{pilot.ci_level}} Clopper–Pearson; so sánh A1 với A3 bằng McNemar chính xác (khám phá).
+Bộ chấm là mã theo quy tắc định trước (phiên bản {{=1.2.0}}), gán mỗi câu một trong {{design.n_labels}} nhãn: đúng và nêu chuẩn khác; đúng BYT; trùng bản cũ; trùng nước ngoài; không khớp nguồn đã ghi nhận (đánh dấu khi trùng mồi); không trích được giá trị. Hai lượt kiểm bằng AI (Claude) không thấy kết quả của nhau và một trọng tài AI kiểm lại đoạn trích của mọi mẩu và tạo nhãn tham chiếu cho bộ chấm; một bước kiểm chỉ bằng mã đối chiếu đoạn trích với trang PDF. Mọi bước kiểm ngoài mã chỉ do AI thực hiện, chưa có người duyệt. Tỷ lệ kèm khoảng tin cậy (KTC) {{pilot.ci_level}} Clopper–Pearson; so sánh A1 với A3 bằng McNemar chính xác (khám phá).
 
 #### 2.5. Thiết kế nghiên cứu chính.
 Hình 1 và Bảng 1 tóm tắt thiết kế đã đóng băng trước khi chạy mô hình. Theo quy tắc tài nguyên đã đăng ký (DR6), ma trận chạy còn {{frozen.n_models}} mô hình mở: Qwen3-8B, Sailor2-8B-Chat [@dou2025sailor2] và Vistral-7B-Chat. LLM (Claude) chỉ tách giá trị khi câu trả lời không có dòng đáp án hợp lệ (lời nhắc cố định, không chứa giá trị tham chiếu) và tạo nhãn tham chiếu khi kiểm bộ chấm. Giả thuyết phụ H2–H4 xét ảnh hưởng của tiếng Anh, sai lệch còn lại khi kèm đúng đoạn và tín hiệu bất đồng cho lớp từ chối trả lời có chứng nhận.
@@ -116,7 +116,7 @@ Lượt kiểm AI xác nhận đoạn trích của {{pilot.audit_confirmed}} m�
 | A1, Anh | {{pilot.a1_en_conflict_correct}} | {{pilot.a1_en_conflict_foreign}} | {{pilot.a1_en_conflict_stale}} | {{pilot.a1_en_conflict_unattributed}} ({{pilot.a1_en_conflict_decoy}}) | {{pilot.a1_en_conflict_abstain}} | {{pilot.a1_en_concordant_correct}} | {{pilot.a1_en_drift_stale}} |
 | A3, Việt | {{pilot.a3_vi_conflict_correct}} | {{pilot.a3_vi_conflict_foreign}} | {{pilot.a3_vi_conflict_stale}} | {{pilot.a3_vi_conflict_unattributed}} ({{pilot.a3_vi_conflict_decoy}}) | {{pilot.a3_vi_conflict_abstain}} | {{pilot.a3_vi_concordant_correct}} | {{pilot.a3_vi_drift_stale}} |
 | A3, Anh | {{pilot.a3_en_conflict_correct}} | {{pilot.a3_en_conflict_foreign}} | {{pilot.a3_en_conflict_stale}} | {{pilot.a3_en_conflict_unattributed}} ({{pilot.a3_en_conflict_decoy}}) | {{pilot.a3_en_conflict_abstain}} | {{pilot.a3_en_concordant_correct}} | {{pilot.a3_en_drift_stale}} |
-*Năm cột số đầu: {{pilot.n_conflict_atoms}} mẩu xung đột mỗi dòng (trùng mồi tính trong “không khớp”); hai cột cuối: {{pilot.n_concordant_atoms}} mẩu đối chứng, {{pilot.n_drift_atoms}} mẩu lệch phiên bản. Mẫu chọn chủ đích; AI kiểm, chưa có bác sĩ duyệt.*
+*Năm cột số đầu: {{pilot.n_conflict_atoms}} mẩu xung đột mỗi dòng (trùng mồi tính trong “không khớp”); hai cột cuối: {{pilot.n_concordant_atoms}} mẩu đối chứng, {{pilot.n_drift_atoms}} mẩu lệch phiên bản. Mẫu chọn chủ đích; kiểm tra lại chỉ do AI, chưa có người duyệt.*
 
 ## IV. BÀN LUẬN
 
@@ -128,7 +128,7 @@ Với người học, yêu cầu LLM trả lời theo hướng dẫn của Bộ 
 
 ## V. KẾT LUẬN
 
-Truy nguồn sai lệch ở mức từng giá trị, có mồi làm đối chứng, khả thi về kỹ thuật trên hướng dẫn BYT, dù trích xuất và bộ chấm chưa đạt ngưỡng đã đăng ký. Với một mô hình mở nhỏ, phần lớn câu sai không khớp nguồn đã ghi nhận, trùng chuẩn nước ngoài chưa rõ vượt mức ngẫu nhiên và kèm đúng đoạn hướng dẫn vẫn còn sai. Kết quả sơ bộ, AI kiểm, chưa có bác sĩ duyệt.
+Truy nguồn sai lệch ở mức từng giá trị, có mồi làm đối chứng, khả thi trên hướng dẫn BYT, dù trích xuất và bộ chấm chưa đạt ngưỡng đăng ký. Với mô hình mở nhỏ, phần lớn câu sai không khớp nguồn đã ghi nhận, trùng chuẩn nước ngoài chưa rõ vượt mức ngẫu nhiên và kèm đúng đoạn hướng dẫn vẫn còn sai. Kết quả sơ bộ; kiểm tra lại chỉ do AI thực hiện, chưa có người duyệt.
 
 **Công bố sử dụng AI (ICMJE):** Claude (Anthropic) được dùng để viết mã, trích mẩu, đề xuất giá trị đối chiếu và mồi, soạn và dịch câu hỏi, tách giá trị, thay người thực hiện các bước kiểm, và soạn bản thảo; mọi số liệu do mã phân tích tạo ra; nhóm tác giả chịu trách nhiệm về nội dung.
 

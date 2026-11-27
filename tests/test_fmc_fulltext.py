@@ -88,7 +88,7 @@ Kết quả.
 
 ## IV. BÀN LUẬN
 
-Bàn luận liền. AI kiểm, chưa có bác sĩ duyệt.
+Bàn luận liền. Việc kiểm tra lại chỉ do AI thực hiện, chưa có người duyệt.
 
 ## V. KẾT LUẬN
 

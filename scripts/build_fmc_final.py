@@ -1,23 +1,17 @@
-"""Final FMC 2026 submission folder (poster P5): finished abstract, full-text manuscript and E-poster, sent together as a
-reply to the organisers' reminder of 11/11/2026 ("gửi lại Abstract hoàn thiện (.docx) và Full-text manuscript (.docx)
-... reply trực tiếp email này"); E-poster deadline 30/11/2026. Build the documents first:
+"""Final FMC 2026 submission folder (poster P5), arranged as the Topic 1 secretariat asked (e-mail of Phạm Quốc Cường,
+23/11/2026): four folders 1. Abstract - Tóm tắt, 2. Fulltext - Toàn văn, 3. Short Bio, 4. PPT - E-Poster; file names
+"P5_Ngo Binh Minh_<Loại>"; deadline 30/11/2026; upload to the organisers' Drive folders or reply to that e-mail with the
+files attached. Build the documents first:
 
-  $PY -m vnsoc.numbers render && $PY -m vnsoc.fmc manuscript/build/fmc/abstract_fmc_final.md --final
-  $PY scripts/build_fmc_fulltext.py      # full text DOCX + PDF (abstract checked word for word)
+  $PY -m vnsoc.numbers render && $PY -m vnsoc.fmc manuscript/build/fmc/abstract_fmc_final.md --final   (+ PDF)
+  $PY scripts/build_fmc_fulltext.py      # full text DOCX + PDF (its abstract is checked word for word)
   $PY scripts/build_fmc_poster.py        # E-poster PPTX + PDF + preview.png
+  $PY scripts/build_fmc_shortbio.py      # Short Bio DOCX + PDF on the official CV template
   $PY scripts/build_fmc_final.py         # -> manuscript/build/fmc/NOP_FMC_FINAL/
 
-Output folder (manuscript/build/fmc/NOP_FMC_FINAL/):
-  DINH_KEM/                              exactly the files to attach (ASCII names)
-    FMC2026_P5_Abstract_VI-EN.docx/.pdf  finished abstract, Vietnamese + English, FMC abstract template
-    FMC2026_P5_FullText_ToanVan.docx/.pdf  full-text manuscript, FMC full-text template
-    FMC2026_P5_EPoster.pptx/.pdf         E-poster, A0, FMC poster template
-  FMC2026_P5_NopBai.zip                  the same six files in one archive (backup if the mail client limits files)
-  01_EMAIL_TRA_LOI_BTC.txt               the reply to send
-  02_XEM_TRUOC_POSTER.png                poster preview
-  00_HUONG_DAN_NOP.md                    steps, file list with size and SHA-256, checks that were run
-Refuses to build when a document is missing or older than its sources, the poster is not one A0 page, the full text has
-more than 5 pages, or the abstract of the full text or of the abstract file differs from the submitted abstract.
+Refuses to build when a document is missing or older than its sources, a PDF is older than its DOCX/PPTX, the poster is
+not one A0 page, the full text has more than 5 pages, the Short Bio more than 1, or the abstract file and the full text's
+abstract differ.
 """
 from __future__ import annotations
 
@@ -35,21 +29,30 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 B = ROOT / "manuscript" / "build" / "fmc"
 OUT = B / "NOP_FMC_FINAL"
-ATT = OUT / "DINH_KEM"
-FILES = {"FMC2026_P5_Abstract_VI-EN.docx": B / "final" / "FMC2026_P5_Abstract_VI-EN.docx",
-         "FMC2026_P5_Abstract_VI-EN.pdf": B / "final" / "FMC2026_P5_Abstract_VI-EN.pdf",
-         "FMC2026_P5_FullText_ToanVan.docx": B / "fulltext" / "FMC2026_P5_ToanVan.docx",
-         "FMC2026_P5_FullText_ToanVan.pdf": B / "fulltext" / "FMC2026_P5_ToanVan.pdf",
-         "FMC2026_P5_EPoster.pptx": B / "poster" / "FMC2026_P5_Poster.pptx",
-         "FMC2026_P5_EPoster.pdf": B / "poster" / "FMC2026_P5_Poster.pdf"}
+STEM = "P5_Ngo Binh Minh"
+# organisers' folder -> {published name: built file}
+FOLDERS = {
+    "1. Abstract - Tóm tắt": {f"{STEM}_Abstract.docx": B / "final" / "FMC2026_P5_Abstract_VI-EN.docx",
+                              f"{STEM}_Abstract.pdf": B / "final" / "FMC2026_P5_Abstract_VI-EN.pdf"},
+    "2. Fulltext - Toàn văn": {f"{STEM}_Fulltext.docx": B / "fulltext" / "FMC2026_P5_ToanVan.docx",
+                               f"{STEM}_Fulltext.pdf": B / "fulltext" / "FMC2026_P5_ToanVan.pdf"},
+    "3. Short Bio": {f"{STEM}_ShortBio.docx": B / "shortbio" / f"{STEM}_ShortBio.docx",
+                     f"{STEM}_ShortBio.pdf": B / "shortbio" / f"{STEM}_ShortBio.pdf"},
+    "4. PPT - E-Poster": {f"{STEM}_Poster.pptx": B / "poster" / "FMC2026_P5_Poster.pptx",
+                          f"{STEM}_Poster.pdf": B / "poster" / "FMC2026_P5_Poster.pdf"},
+}
 PREVIEW = B / "poster" / "preview.png"
-SOURCES = {"FMC2026_P5_Abstract_VI-EN.docx": [ROOT / "manuscript" / "fmc" / "abstract_fmc_final.md"],
-           "FMC2026_P5_FullText_ToanVan.docx": [ROOT / "manuscript" / "fmc" / "fulltext_fmc.md",
-                                                ROOT / "scripts" / "build_fmc_fulltext.py"],
-           "FMC2026_P5_EPoster.pptx": [ROOT / "manuscript" / "fmc" / "poster_fmc.md",
-                                       ROOT / "scripts" / "build_fmc_poster.py",
-                                       ROOT / "manuscript" / "fmc" / "assets" / "logo_tdtu.png"]}
-MAX_FT_PAGES = 5
+SOURCES = {
+    B / "final" / "FMC2026_P5_Abstract_VI-EN.docx": [ROOT / "manuscript" / "fmc" / "abstract_fmc_final.md",
+                                                     ROOT / "configs" / "project.yaml"],
+    B / "fulltext" / "FMC2026_P5_ToanVan.docx": [ROOT / "manuscript" / "fmc" / "fulltext_fmc.md",
+                                                 ROOT / "scripts" / "build_fmc_fulltext.py"],
+    B / "poster" / "FMC2026_P5_Poster.pptx": [ROOT / "manuscript" / "fmc" / "poster_fmc.md",
+                                              ROOT / "scripts" / "build_fmc_poster.py",
+                                              ROOT / "manuscript" / "fmc" / "assets" / "logo_tdtu.png"],
+    B / "shortbio" / f"{STEM}_ShortBio.docx": [ROOT / "scripts" / "build_fmc_shortbio.py"],
+}
+PHOTO = [ROOT / "manuscript" / "fmc" / "assets" / f"photo_presenter.{e}" for e in ("jpg", "jpeg", "png")]
 
 
 def sha(p: Path) -> str:
@@ -64,38 +67,44 @@ def _docx_text(p: Path) -> str:
     return " ".join(" ".join(parts).split())
 
 
+def _pages(p: Path) -> int:
+    import pymupdf
+
+    with pymupdf.open(p) as d:
+        return d.page_count
+
+
 def checks() -> list[str]:
     import pymupdf
 
-    probs = [f"thiếu {src.relative_to(ROOT)}" for src in [*FILES.values(), PREVIEW] if not src.exists()]
+    files = [src for f in FOLDERS.values() for src in f.values()] + [PREVIEW]
+    probs = [f"thiếu {src.relative_to(ROOT)}" for src in files if not src.exists()]
     if probs:
         return probs
-    for name, srcs in SOURCES.items():
-        built = FILES[name]
+    for built, srcs in SOURCES.items():
         stale = [s.relative_to(ROOT).as_posix() for s in srcs if s.exists() and s.stat().st_mtime > built.stat().st_mtime]
         if stale:
-            probs.append(f"{name}: dựng lại, nguồn mới hơn bản dựng ({', '.join(stale)})")
-        pdf = FILES[name.rsplit(".", 1)[0] + ".pdf"]
+            probs.append(f"{built.name}: dựng lại, nguồn mới hơn bản dựng ({', '.join(stale)})")
+        pdf = built.with_suffix(".pdf")
         if pdf.stat().st_mtime + 1 < built.stat().st_mtime:
             probs.append(f"{pdf.name}: PDF cũ hơn bản {built.suffix} (xuất lại PDF)")
-    with pymupdf.open(FILES["FMC2026_P5_EPoster.pdf"]) as d:
+    po = B / "poster" / "FMC2026_P5_Poster.pdf"
+    with pymupdf.open(po) as d:
         r = d[0].rect
         if d.page_count != 1 or abs(r.width / 72 * 2.54 - 84.1) > 0.3 or abs(r.height / 72 * 2.54 - 118.9) > 0.3:
             probs.append("poster PDF không phải 1 trang A0")
-    with pymupdf.open(FILES["FMC2026_P5_FullText_ToanVan.pdf"]) as d:
-        if d.page_count > MAX_FT_PAGES:
-            probs.append(f"toàn văn {d.page_count} trang > {MAX_FT_PAGES}")
-    import build_fmc_fulltext as b                     # the full text's abstract = the submitted abstract (T1.12)
+    if _pages(B / "fulltext" / "FMC2026_P5_ToanVan.pdf") > 5:
+        probs.append("toàn văn > 5 trang")
+    if _pages(B / "shortbio" / f"{STEM}_ShortBio.pdf") != 1:
+        probs.append("Short Bio không phải 1 trang")
+    import build_fmc_fulltext as b                     # the full text's abstract = the abstract file's text
 
     reg = b.load_registry(None)
     doc = b.fmc.parse_fulltext(b.render(b.SRC.read_text(encoding="utf-8"), reg, b.SRC.name))
     probs += [f"tóm tắt trong toàn văn: {x}" for x in b.abstract_mismatch(doc, reg)]
-    # the abstract file carries the same five sections in each language as the full text
-    abs_txt = _docx_text(FILES["FMC2026_P5_Abstract_VI-EN.docx"])
+    abs_txt = _docx_text(B / "final" / "FMC2026_P5_Abstract_VI-EN.docx")
     for lang in ("vi", "en"):
         for k, body in doc[lang].items():
-            if k in ("title", "keywords"):
-                continue
             if " ".join(body.split())[:60] not in abs_txt:
                 probs.append(f"tệp abstract thiếu đoạn {lang}/{k} của toàn văn")
     return probs
@@ -103,73 +112,86 @@ def checks() -> list[str]:
 
 def email(cfg: dict, title: str) -> str:
     corr = next(a for a in cfg["authors"] if a.get("corresponding"))
+    a3 = cfg["authors"][2]
     return "\n".join([
         "CÁCH GỬI",
-        "1. Mở email nhắc của Ban tổ chức ngày 11/11/2026 (Conference PCTU, conference@pctu.edu.vn) → bấm Trả lời (Reply).",
-        "2. Đính kèm 6 tệp trong thư mục DINH_KEM/ (hoặc chỉ tệp FMC2026_P5_NopBai.zip nếu hộp thư giới hạn số tệp).",
-        "3. Giữ tiêu đề Reply; có thể thêm vào cuối: [FMC 2026 – P5] Abstract hoàn thiện, toàn văn và E-poster",
-        "4. Dán phần thư dưới đây, kiểm tra tệp đính kèm, rồi Gửi trước 17h00 ngày 30/11/2026.",
+        "1. Mở email của anh Phạm Quốc Cường (cuong.pq@pctu.edu.vn) ngày 23/11/2026, tiêu đề \"[FMC 2026] Xác nhận tham dự, "
+        "Short Bio, E-Poster và góp ý Abstract/Fulltext – Mã P5\" → bấm Trả lời (Reply).",
+        "2. Đính kèm 8 tệp trong 4 thư mục 1–4 (hoặc chỉ tệp P5_Ngo Binh Minh_NopBai.zip). Nếu đã tải tệp lên các thư mục "
+        "Google Drive của Ban tổ chức thì vẫn gửi thư này để xác nhận, bỏ câu \"xin gửi kèm\" thành \"đã tải lên\".",
+        "3. Dán phần thư dưới đây, kiểm tra tệp đính kèm, rồi Gửi trước 17h00 ngày 30/11/2026.",
+        "   Gửi thư này nghĩa là XÁC NHẬN THAM DỰ trực tiếp ngày 12/12/2026 — chỉ gửi khi anh/chị chắc chắn đi được.",
         "",
         "================================================================================",
         "",
-        "Kính gửi Ban Tổ chức Hội nghị Khoa học Quốc tế FMC 2026,",
+        "Kính gửi anh Phạm Quốc Cường và Ban Tổ chức Hội nghị Khoa học FMC 2026,",
         "",
-        f"Phản hồi email nhắc của Ban Tổ chức, nhóm tác giả đề tài \"{title}\" (mã đề tài P5, hình thức báo cáo Poster) "
-        "xin gửi kèm các tài liệu sau:",
+        f"Em là {corr['name_vi']}, báo cáo viên đề tài P5 \"{title}\" (hình thức Poster).",
         "",
-        "1. Abstract hoàn thiện (tiếng Việt và tiếng Anh, theo mẫu tóm tắt của Hội nghị): "
-        "FMC2026_P5_Abstract_VI-EN.docx;",
-        "2. Bản thảo toàn văn (Full-text manuscript, theo mẫu toàn văn của Hội nghị): FMC2026_P5_FullText_ToanVan.docx;",
-        "3. E-poster khổ A0 (theo mẫu poster của Hội nghị): FMC2026_P5_EPoster.pptx.",
+        "1. Xác nhận tham dự: em xác nhận sẽ trực tiếp tham dự và trình bày tại Phiên Poster – Bảng điện tử 1, Lượt 1 "
+        "(12h00 – 12h35, ngày 12/12/2026) tại Shilla Monogram Quangnam Danang.",
         "",
-        "Mỗi tài liệu có kèm bản PDF để thuận tiện xem và trình chiếu. Nội dung Abstract không thay đổi so với bản đã gửi; "
-        "phần tóm tắt trong bản toàn văn giữ nguyên như Abstract.",
+        "2. Tài liệu gửi kèm (đặt tên theo quy cách của Ban tổ chức, mỗi tệp có kèm bản PDF):",
+        f"   - Abstract - Tóm tắt (đã chỉnh sửa theo góp ý): {STEM}_Abstract.docx",
+        f"   - Fulltext - Toàn văn (theo mẫu toàn văn FMC 2026): {STEM}_Fulltext.docx",
+        f"   - Short Bio (theo mẫu FMC 2026_CV template, 01 trang): {STEM}_ShortBio.docx",
+        f"   - E-Poster (theo mẫu poster của Hội nghị, khổ A0): {STEM}_Poster.pptx",
         "",
-        "Nhóm tác giả xin lỗi vì gửi chậm so với thời hạn ban đầu và trân trọng cảm ơn Ban Tổ chức đã tạo điều kiện. "
-        "Kính mong Ban Tổ chức xác nhận đã nhận đủ tài liệu; nếu cần chỉnh sửa định dạng, nhóm tác giả sẽ gửi lại ngay.",
+        "3. Phản hồi góp ý của Ban chuyên môn và Ban Thư ký:",
+        "   a) Chữ viết tắt: em đã rà soát toàn bộ Tóm tắt, Toàn văn và Poster; bài của nhóm không có các chữ viết tắt "
+        "GLHS, THSS, GST, R4, E15–E22, C0–C4 (có thể góp ý này thuộc một bài khác). Các chữ viết tắt trong bài (LLM, BYT/MoH) "
+        "đều được giải nghĩa ở lần xuất hiện đầu tiên; \"KTC/CI\" trong Tóm tắt nay được viết đầy đủ là \"khoảng tin cậy\" / "
+        "\"confidence interval\".",
+        "   b) Cụm \"Chỉ AI kiểm lại\": đã viết rõ là việc kiểm tra lại đoạn trích và kết quả chấm chỉ do AI thực hiện, chưa "
+        "có người duyệt (Tóm tắt tiếng Việt và tiếng Anh, Toàn văn và Poster).",
+        f"   c) Tên tác giả 3 trong bản tiếng Anh: đã đổi thành \"{a3['name']}\", cùng quy ước với hai tác giả còn lại.",
+        "   Định dạng giữ đúng quy chuẩn: Tóm tắt mỗi bản ≤ 250 từ, đủ 5 mục, 5 từ khóa; Toàn văn 5 trang A4 theo mẫu, "
+        "10 tài liệu tham khảo kiểu Vancouver.",
+        "",
+        "Em xin cảm ơn anh và Ban Tổ chức đã rà soát và hướng dẫn. Nếu cần chỉnh sửa thêm, em sẽ gửi lại ngay.",
         "",
         "Trân trọng,",
-        "",
-        corr.get("name_vi") or corr["name"],
-        "Báo cáo viên, đại diện nhóm tác giả",
-        corr["affiliation"].split(", TP.")[0],
+        corr["name_vi"],
+        "Sinh viên " + corr["affiliation"].split(", TP.")[0],
         f"Email: {corr['email']}",
         ""])
 
 
-def guide(rows: list[tuple[str, int, str]], zip_row: tuple[str, int, str]) -> str:
+def guide(rows: list[tuple[str, str, int, str]], zip_row: tuple[str, int, str], photo: bool) -> str:
     lines = [
-        "# Nộp Abstract hoàn thiện, toàn văn và E-poster — FMC 2026, đề tài P5",
+        "# Nộp tài liệu FMC 2026 — đề tài P5 (hạn 17h00 ngày 30/11/2026)",
         "",
-        "Hạn: 17h00 ngày 30/11/2026 (E-poster; Abstract và toàn văn theo email nhắc của Ban tổ chức ngày 11/11/2026).",
+        "Theo email của Thư ký Chuyên đề 1 (anh Phạm Quốc Cường, 23/11/2026): xác nhận tham dự, Short Bio, E-Poster, "
+        "Abstract/Fulltext chỉnh sửa theo góp ý; quy cách tên tệp `P5_Ngo Binh Minh_<Loại>`.",
         "",
-        "## Các bước",
-        "1. Xem lại lần cuối: `02_XEM_TRUOC_POSTER.png`, `DINH_KEM/FMC2026_P5_FullText_ToanVan.pdf`, "
-        "`DINH_KEM/FMC2026_P5_Abstract_VI-EN.pdf`.",
-        "2. Gửi bản cuối cho hai đồng tác giả (Ngô Bình Thống, Trần Đoàn Mai Hương) xem trước khi nộp.",
-        "3. Trả lời email nhắc ngày 11/11/2026 của Ban tổ chức theo `01_EMAIL_TRA_LOI_BTC.txt`, đính kèm 6 tệp của "
-        "`DINH_KEM/` (hoặc `FMC2026_P5_NopBai.zip`).",
-        "4. Đăng ký tham dự và đóng phí theo hướng dẫn của Ban tổ chức trước 30/11/2026.",
-        "5. Báo lại trong chat: `XONG HG1.12 <ngày giờ gửi>`, `XONG HG1.13 <ngày giờ gửi>`, `XONG HG7.2P <ngày giờ gửi>`, "
-        "`XONG HG5.9 đã đăng ký`.",
+        "## Việc cần làm",
+        "1. Xem lại lần cuối các tệp PDF và `02_XEM_TRUOC_POSTER.png`; gửi bản cuối cho hai đồng tác giả xem.",
+        "2. Short Bio: " + ("đã có ảnh 3x4." if photo else "**chèn ảnh chân dung 3x4** vào ô Photo (hoặc đặt ảnh tại "
+                                                         "`manuscript/fmc/assets/photo_presenter.jpg` để Claude dựng lại)."),
+        "3. Tải từng tệp lên đúng thư mục Google Drive của Ban tổ chức (1. Abstract - Tóm tắt, 2. Fulltext - Toàn văn, "
+        "3. Short Bio, 4. PPT - E-Poster), **hoặc** trả lời email ngày 23/11 kèm 8 tệp (hoặc tệp zip).",
+        "4. Gửi thư `01_EMAIL_TRA_LOI_BTC.txt` (trả lời email ngày 23/11) — thư này cũng là xác nhận tham dự ngày 12/12.",
+        "5. Đăng ký và đóng phí tham dự theo hướng dẫn của Ban tổ chức.",
+        "6. Báo lại trong chat: `XONG HG1.12 …`, `XONG HG1.13 …`, `XONG HG7.2P …`, `XONG HG5.9 đã đăng ký`.",
         "",
-        "## Tệp đính kèm (DINH_KEM/)",
-        "| Tệp | KB | SHA-256 |",
-        "| --- | --- | --- |"]
-    lines += [f"| {n} | {kb} | `{h}` |" for n, kb, h in rows]
-    lines += [f"| {zip_row[0]} (thư mục gốc) | {zip_row[1]} | `{zip_row[2]}` |",
+        "## Tệp (thư mục, kích thước, SHA-256)",
+        "| Thư mục | Tệp | KB | SHA-256 |",
+        "| --- | --- | --- | --- |"]
+    lines += [f"| {f} | {n} | {kb} | `{h}` |" for f, n, kb, h in rows]
+    lines += [f"| (gốc) | {zip_row[0]} | {zip_row[1]} | `{zip_row[2]}` |",
               "",
               "## Đã kiểm khi dựng",
-              "- Abstract: nội dung trùng từng chữ với bản Abstract đã gửi ngày 31/10/2026; mỗi ngôn ngữ ≤ 250 từ; "
-              "3–5 từ khóa.",
-              "- Toàn văn: ≤ 5 trang A4 theo mẫu (lề, phông Times New Roman, cỡ chữ, giãn dòng); tóm tắt trùng từng chữ "
-              "với Abstract; 10 tài liệu tham khảo kiểu Vancouver, đều đã đối chiếu Crossref/arXiv.",
-              "- E-poster: 1 trang A0; cỡ chữ theo quy định (tiêu đề 60 pt, đề mục 44 pt, nội dung 24–36 pt, chú thích "
-              "18 pt); ≤ 5 tài liệu tham khảo; logo Hội nghị, Trường ĐH Phan Châu Trinh, Bệnh viện và Trường ĐH Tôn "
-              "Đức Thắng.",
-              "- Mọi số liệu lấy từ registry của dự án (results/numbers.json); trung thực: kết quả thí điểm, sơ bộ; AI "
-              "kiểm, chưa có bác sĩ duyệt; các tác giả là sinh viên.",
-              "- Phản biện biên tập bằng AI trước khi nộp: review/fmc_final_review.md (đã áp dụng).",
+              "- Góp ý của Ban chuyên môn: (a) các chữ viết tắt GLHS, THSS, GST, R4, E15–E22, C0–C4 không có trong bài "
+              "(đã ghi trong thư); KTC/CI viết đầy đủ; (b) \"chỉ do AI thực hiện, chưa có người duyệt\" ở Tóm tắt, Toàn văn, "
+              "Poster; (c) tên tác giả 3 bản tiếng Anh cùng quy ước.",
+              "- Tóm tắt: VI và EN mỗi bản ≤ 250 từ, đủ 5 mục, 5 từ khóa chữ thường; tiêu đề IN HOA, đậm.",
+              "- Toàn văn: 5 trang A4 theo mẫu; tóm tắt trong toàn văn trùng từng chữ với tệp Abstract; 10 tài liệu tham "
+              "khảo Vancouver, đều đã đối chiếu Crossref/arXiv; cuối bài ghi tình trạng công bố.",
+              "- Short Bio: mẫu FMC 2026_CV template chính thức, 1 trang, tiểu sử 200 từ (Việt + Anh); chỉ ghi thông tin đã "
+              "có trong dự án (vai trò, đơn vị, hướng nghiên cứu, đề tài đăng ký trước trên OSF).",
+              "- E-Poster: 1 trang A0 theo mẫu, cỡ chữ theo quy định, ≤ 5 tài liệu tham khảo, logo Hội nghị, Trường ĐH Phan "
+              "Châu Trinh, Bệnh viện và Trường ĐH Tôn Đức Thắng.",
+              "- Mọi số liệu lấy từ registry của dự án; kết quả thí điểm, sơ bộ; các tác giả là sinh viên.",
               ""]
     return "\n".join(lines)
 
@@ -186,22 +208,24 @@ def main() -> int:
     doc = b.fmc.parse_fulltext(b.render(b.SRC.read_text(encoding="utf-8"), reg, b.SRC.name))
     if OUT.exists():
         shutil.rmtree(OUT)
-    ATT.mkdir(parents=True)
     rows = []
-    for name, src in FILES.items():
-        shutil.copy2(src, ATT / name)
-        rows.append((name, (ATT / name).stat().st_size // 1024, sha(ATT / name)))
-    zp = OUT / "FMC2026_P5_NopBai.zip"
+    zp = OUT / f"{STEM}_NopBai.zip"
+    OUT.mkdir(parents=True)
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
-        for name in FILES:
-            z.write(ATT / name, name)
+        for folder, files in FOLDERS.items():
+            (OUT / folder).mkdir()
+            for name, src in files.items():
+                dst = OUT / folder / name
+                shutil.copy2(src, dst)
+                z.write(dst, f"{folder}/{name}")
+                rows.append((folder, name, dst.stat().st_size // 1024, sha(dst)))
     shutil.copy2(PREVIEW, OUT / "02_XEM_TRUOC_POSTER.png")
     (OUT / "01_EMAIL_TRA_LOI_BTC.txt").write_text(email(cfg, doc["title_vi"].upper()), encoding="utf-8")
-    (OUT / "00_HUONG_DAN_NOP.md").write_text(guide(rows, (zp.name, zp.stat().st_size // 1024, sha(zp))),
+    photo = any(p.exists() for p in PHOTO)
+    (OUT / "00_HUONG_DAN_NOP.md").write_text(guide(rows, (zp.name, zp.stat().st_size // 1024, sha(zp)), photo),
                                              encoding="utf-8")
-    total = sum(kb for _, kb, _ in rows)
-    print(f"OK: {OUT.relative_to(ROOT)} — DINH_KEM/ {len(rows)} tệp ({total} KB), zip {zp.stat().st_size // 1024} KB, "
-          "email, xem trước, hướng dẫn")
+    print(f"OK: {OUT.relative_to(ROOT)} — 4 thư mục, {len(rows)} tệp, zip {zp.stat().st_size // 1024} KB, email, "
+          f"xem trước, hướng dẫn" + ("" if photo else "; CHÚ Ý: Short Bio chưa có ảnh 3x4"))
     return 0
 
 

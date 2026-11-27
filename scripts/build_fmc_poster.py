@@ -93,7 +93,7 @@ TITLE_ID, FOOTER_ID, LOGO_BOX_ID, DUP_HEAD_ID = 109, 124, 129, 115
 FIG_FILES = {"fmc_poster_flow": "flow", "fmc_poster_pilot": "pilot"}
 MAX_REFS = 5
 FORBIDDEN = [r"\bđộc lập\b", r"\bindependent\b", r"\bA[4-6]\b", r"\bRQ4\b"]
-REQUIRED = ["AI kiểm, chưa có bác sĩ duyệt"]
+REQUIRED = ["chỉ do AI thực hiện, chưa có người duyệt"]   # góp ý BTC FMC 23/11/2026
 
 PS_COM = r"""param([string]$src, [string]$json, [string]$tmp, [string]$pdf = "")
 $ErrorActionPreference = "Stop"

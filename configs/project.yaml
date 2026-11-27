@@ -68,7 +68,7 @@ authors:                             # FMC/journal byline — do người dùng 
     affiliation: "Khoa Y, Trường Đại học Phan Châu Trinh, TP. Đà Nẵng, Việt Nam"
     affiliation_en: "Faculty of Medicine, Phan Chau Trinh University, Da Nang City, Vietnam"
     email: "thong.nb.22yk1@pctu.edu.com"   # người dùng xác nhận đúng 27/9
-  - name: "Tran Doan Mai Huong"
+  - name: "Doan Mai Huong Tran"            # thứ tự tên–họ như hai tác giả kia (góp ý BTC FMC 23/11/2026; người dùng yêu cầu sửa 27/11)
     name_vi: "Trần Đoàn Mai Hương"          # người dùng xác nhận 27/9
     affiliation: "Khoa Răng Hàm Mặt, Trường Đại học Phan Châu Trinh, TP. Đà Nẵng, Việt Nam"
     affiliation_en: "Faculty of Odonto-Stomatology, Phan Chau Trinh University, Da Nang City, Vietnam"
