@@ -8,11 +8,11 @@ fixed before the runs); Figures 2-5 read the results of scripts/analysis/results
             k_i-weighted decoy-match rate as a reference mark; (B) attribution ladder (exploratory): Δ with its interval
             under the registered L4, N1 and the symmetric strict L4 in the scopes param, slot, all.
   Figure 3  Context ladder A0-A3: shares of L3, L4, L5 on conflict atoms by condition, model and language.
-  Figure 4  Version drift (exploratory): P(L3) against months from the current guideline's issue date to the model's
-            cutoff (natural-spline logistic fit), by open model; observed answers as a rug.
-  Figure 5  Certified upper bounds U on selective risk at coverage 1.0, 0.75, 0.5, 0.25 by group and open model, with
+  Figure 4  Certified upper bounds U on selective risk at coverage 1.0, 0.75, 0.5, 0.25 by group and open model, with
             the pool (calibration ∪ test) risk at each threshold — the reference of the registered violation check
             (confirmatory.certified_rq3 returns no test-split-only risk per bound).
+  Figure 5  Version drift (exploratory): P(L3) against months from the current guideline's issue date to the model's
+            cutoff (natural-spline logistic fit), by open model; observed answers as a rug.
 A results file from a SYNTHETIC rehearsal gets a watermark on every panel.
 
   PYTHONUTF8=1 PYTHONPATH=src .venv/Scripts/python.exe scripts/analysis/figures_main.py \
@@ -127,7 +127,7 @@ def fig3(R: dict, out: Path, syn: bool) -> list[str]:
     return save(fig, out, "fig3_context_ladder", syn)
 
 
-def fig4(R: dict, out: Path, syn: bool) -> list[str]:
+def fig5(R: dict, out: Path, syn: bool) -> list[str]:
     dr = (R.get("drift") or {}).get("models") or {}
     fig, ax = plt.subplots(figsize=(4.6, 3.2))
     for m in sorted(dr):
@@ -150,7 +150,7 @@ def fig4(R: dict, out: Path, syn: bool) -> list[str]:
     ax.legend(frameon=False)
     ax.set_title("Version drift (exploratory)", loc="left")
     fig.tight_layout()
-    return save(fig, out, "fig4_version_drift", syn)
+    return save(fig, out, "fig5_version_drift", syn)
 
 
 FIG1_STEPS = (
@@ -229,7 +229,7 @@ def fig1(out: Path) -> list[str]:
     return save(fig, out, "fig1_workflow", False)
 
 
-def fig5(R: dict, out: Path, syn: bool) -> list[str]:
+def fig4(R: dict, out: Path, syn: bool) -> list[str]:
     rq = (R.get("main") or {}).get("rq3") or {}
     models = [m for m in sorted(rq) if isinstance((rq[m] or {}).get("vi"), dict) and rq[m]["vi"].get("bounds")]
     fig, axes = plt.subplots(1, max(1, len(models)), figsize=(7.2, 2.8), sharey=True, squeeze=False)
@@ -250,7 +250,7 @@ def fig5(R: dict, out: Path, syn: bool) -> list[str]:
             ax.set_ylabel("Selective risk (non-MoH value)")
     axes[0][0].legend(frameon=False, loc="upper left")
     fig.tight_layout()
-    return save(fig, out, "fig5_certified_bounds", syn)
+    return save(fig, out, "fig4_certified_bounds", syn)
 
 
 def main(argv=None) -> int:
