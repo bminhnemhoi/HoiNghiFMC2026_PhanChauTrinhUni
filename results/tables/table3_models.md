@@ -1,0 +1,9 @@
+| Model | Role | Serving and version pin | Quantization | License | Training-data cutoff used (basis) | Conditions in the request plan |
+| --- | --- | --- | --- | --- | --- | --- |
+| Qwen3-8B (non-thinking) | Confirmatory | Ollama; tag qwen3:8b; manifest 500a1f067a9f; weights a3de86cd1c13 | GGUF Q4_K_M | Apache-2.0 | 29 April 2025 (weights release date; upper bound) | A0–A3; A2 samples; A1 multiple choice; Vietnamese and English |
+| Sailor2-8B-Chat | Confirmatory | Ollama; tag sailor2:8b; manifest f08f378f040a; weights 617bf8228b8d | GGUF Q4_K_M | Apache-2.0 | 3 December 2024 (weights release date; upper bound) | A0–A3; A2 samples; A1 multiple choice; Vietnamese and English |
+| Vistral-7B-Chat | Confirmatory | Ollama; tag vistral-7b-chat-vnsoc; manifest 5709609f2894; weights d7a2da04a18e; cloud rebuild: manifest 4b59c7da1407 (same weights and template) | GGUF Q4_0 | AFL-3.0 | 23 January 2024 (weights release date; upper bound) | A0–A3; A2 samples; A1 multiple choice; Vietnamese and English |
+| Claude Haiku 5.5 | Exploratory | Anthropic Message Batches API; model claude-haiku-5-5 | Not applicable | Proprietary (commercial API) | June 2026 (stated by the developer) | A0–A3; no A2 samples; A1 multiple choice; Vietnamese and English |
+| Claude Sonnet 5.5 | Exploratory | Anthropic Message Batches API; model claude-sonnet-5-5 | Not applicable | Proprietary (commercial API) | June 2026 (stated by the developer) | A0–A3; no A2 samples; A1 multiple choice; Vietnamese and English |
+
+Digests are the first 12 hexadecimal characters of the SHA-256 of the Ollama manifest and of the weight layer; the full values and the versions recorded at run time are in Multimedia Appendix 4 (Table A4.4). The cutoff used enters the knowable-value rule (Multimedia Appendix 6); a release date is an upper bound on the training-data cutoff. GGUF: file format for quantized weights.

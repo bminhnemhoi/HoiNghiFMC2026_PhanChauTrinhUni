@@ -269,15 +269,9 @@ All checks here were done by AI (two passes and an AI adjudicator) or by code, n
 
 [Skeleton.] The models run are listed in Table 3. The main runs produced {{runs.n_records|en}} records for the {{frozen.n_requests|en}} planned requests over {{runs.cloud_hours|en}} cloud GPU hours (forecast {{fc.gpu_h_mean|en}}) at a cost of USD {{runs.cloud_usd|en}} ({{runs.engine_text}}); every cell reached at least {{runs.valid_min_pct|en}} valid responses [or: cells below the threshold are listed in Multimedia Appendix 6, §13]. Answer-line compliance ranged from {{runs.answer_line_min_pct|en}} to {{runs.answer_line_max_pct|en}} across models and languages, and truncation of short answers from {{runs.truncated_min_pct|en}} to {{runs.truncated_max_pct|en}}. Model replacements under DR10: {{runs.dr10_text}}. The exploratory arm returned {{api.n_records|en}} answers at a cost of USD {{api.cost_usd|en}}.
 
-**Table 3.** Models: name, role, serving and version pin, quantization, license, stated support for Vietnamese, training-data cutoff used and its basis, and conditions run. [Generated from configs/models.yaml (groups local_main, local_engine and api_claude) and results/model_versions.json; inserted at build.]
+**Table 3.** Models: name, role, serving and version pin, quantization, license, training-data cutoff used and its basis, and conditions in the request plan.
 
-| Model | Role | Serving and version pin | Quantization | Cutoff used (basis) | Conditions run |
-| --- | --- | --- | --- | --- | --- |
-| Qwen3-8B (thinking off) | Confirmatory | Ollama; tag and digests [generated] | GGUF Q4_K_M | [generated] (upper bound) | A0–A3, A2 samples, A1 multiple choice |
-| Sailor2-8B-Chat | Confirmatory | Ollama; tag and digests [generated] | GGUF Q4_K_M | [generated] (upper bound) | A0–A3, A2 samples, A1 multiple choice |
-| Vistral-7B-Chat | Confirmatory | Ollama; tag and digests [generated] | GGUF Q4_0 | [generated] (upper bound) | A0–A3, A2 samples, A1 multiple choice |
-| Claude Sonnet {{=5.5}} | Exploratory | Message Batches API; {{=claude-sonnet-5-5}} | Not applicable | June 2026 (stated) | A0–A3, A1 multiple choice; no A2 samples |
-| Claude Haiku {{=5.5}} | Exploratory | Message Batches API; {{=claude-haiku-5-5}} | Not applicable | June 2026 (stated) | A0–A3, A1 multiple choice; no A2 samples |
+<!-- table: results/tables/table3_models.md (built before the runs from configs/models.yaml and the request plans by scripts/analysis/table3_models.py; inserted by scripts/build_manuscript.py) -->
 
 ### RQ1: Deviation and Attribution Under an Explicit MoH Cue
 
