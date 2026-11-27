@@ -60,3 +60,4 @@ data/interim/passages.jsonl
 data/interim/runset_atoms_v1.jsonl
 # synthetic dress-rehearsal outputs (scripts/rehearsal/; never real model outputs)
 data/rehearsal/
+results/rehearsal*/

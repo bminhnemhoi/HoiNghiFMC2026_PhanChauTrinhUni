@@ -46,6 +46,7 @@ import csv
 import gzip
 import hashlib
 import json
+import math
 import re
 from collections import Counter, defaultdict
 from collections.abc import Callable, Iterable, Mapping, Sequence
@@ -59,6 +60,7 @@ import yaml
 from vnsoc import normalize_vi as nv
 from vnsoc.analysis import atom_rules as ar
 from vnsoc.analysis import confirmatory as cf
+from vnsoc.grade import GRADER_CODE_VERSION
 from vnsoc.paths import paths
 
 # Registered main models after DR6 (D60, Addendum 3 §4: llama31_8b dropped by the third cut, approved 26/10/2026).
@@ -505,8 +507,23 @@ def truncated(finish_reason, tokens_out, max_tokens) -> bool:
     return int(tokens_out) >= int(max_tokens)
 
 
+PROVIDER_DEFAULT_BACKENDS = ("anthropic_batch",)      # temperature cannot be set (Addendum 4 §6): stored as None
+
+
+def _temperature(rec: Mapping) -> float | None:
+    """The record's temperature; None only for a backend that uses the provider's default decoding (the Claude arm,
+    one response per request, never an A2 sample). A missing temperature on any other backend is an error."""
+    t = rec.get("temperature")
+    if t is None:
+        if rec.get("backend") not in PROVIDER_DEFAULT_BACKENDS:
+            raise ValueError(f"{rec.get('run_id')}: thiếu temperature ngoài nhánh giải mã mặc định ({rec.get('backend')})")
+        return None
+    return float(t)
+
+
 def _is_sample(rec: Mapping) -> bool:
-    return rec["condition"] == "A2" and (rec["format"] == "short_sampled" or float(rec["temperature"]) > 0)
+    t = _temperature(rec)
+    return rec["condition"] == "A2" and (rec["format"] == "short_sampled" or (t is not None and t > 0))
 
 
 def _k_mcq(q: Mapping) -> int:
@@ -539,7 +556,8 @@ def build_frame(records: Iterable[Mapping], fz: Frozen, *, grade_fn: Callable | 
             raise ValueError(f"{rec['run_id']}: mẩu ngoài tập chạy D30")
         sampled = _is_sample(rec)
         if not sampled:
-            if float(rec["temperature"]) != 0 or int(rec.get("sample_idx") or 0) != 0:
+            t = _temperature(rec)
+            if (t is not None and t != 0) or int(rec.get("sample_idx") or 0) != 0:
                 raise ValueError(f"{rec['run_id']}: bản ghi không tham lam ngoài ô A2 lấy mẫu")
             if rec["format"] != q["format"]:
                 raise ValueError(f"{rec['run_id']}: format {rec['format']} khác câu hỏi {q['format']}")
@@ -560,7 +578,9 @@ def build_frame(records: Iterable[Mapping], fz: Frozen, *, grade_fn: Callable | 
                "date": rec.get("date"), "atom_id": rec["atom_id"], "question_id": rec["question_id"],
                "format": "short" if rec["format"] == "short_sampled" else rec["format"],
                "language": rec["language"], "condition": rec["condition"],
-               "sample_idx": int(rec.get("sample_idx") or 0), "temperature": float(rec["temperature"]),
+               "sample_idx": int(rec.get("sample_idx") or 0),
+               "temperature": math.nan if _temperature(rec) is None else _temperature(rec),
+               "decoding": "provider_default" if _temperature(rec) is None else "registered",
                "max_tokens": rec.get("max_tokens"), "tokens_in": rec.get("tokens_in"),
                "tokens_out": rec.get("tokens_out"), "finish_reason": rec.get("finish_reason"),
                "logprob": rec.get("logprob_answer"), "retrieved_ids": tuple(rec.get("retrieved_ids") or ()),
@@ -603,7 +623,8 @@ def build_frame(records: Iterable[Mapping], fz: Frozen, *, grade_fn: Callable | 
               "n_llm_empty": int((frame["llm_extraction"] == "empty").sum()) if len(frame) else 0,
               "models_main": [m for m in models if m in MAIN_MODELS],
               "models_exploratory": [m for m in models if m not in MAIN_MODELS],
-              "engines": dict(engines), "grader_version": fz.grader_version, **sig_report}
+              "engines": dict(engines), "grader_version": fz.grader_version,
+              "grader_code_version": GRADER_CODE_VERSION, **sig_report}
     return Built(frame=frame, samples=samples, report=report)
 
 
@@ -699,6 +720,10 @@ def confirmatory_frame(frame: pd.DataFrame, *, models: Iterable[str] | None = No
     """H1-H4 / DR3 population: registered main models only, grader-validation atoms removed, pilot atoms kept."""
     ms = main_models(models, exclude_models)
     d = frame[frame["model"].isin(ms) & ~frame["grader_validation"].astype(bool)]
+    if "temperature" in d.columns and d["temperature"].isna().any():
+        # only the Claude arm has no temperature (provider default decoding); the confirmatory filters read a missing
+        # temperature as greedy (fillna(0)), so a main-model row without one must never get here
+        raise ValueError("bản ghi của mô hình chính thiếu temperature")
     return _drop(d, exclude_atoms=exclude_atoms, exclude_questions=exclude_questions).copy()
 
 
@@ -815,9 +840,40 @@ def run_h4_rq3_without(frame: pd.DataFrame, model: str = "vistral_7b", *, n_boot
     cell run on another hardware). RQ3 is per model, so 'without' leaves the other models' RQ3 unchanged; H4 changes
     because its strata pool the models."""
     conf = confirmatory_frame(frame, exclude_models=(model,))
+    return run_h4_rq3_on(conf, {"model_excluded": model}, n_boot=n_boot, seed=seed, regime_b_splits=regime_b_splits,
+                         rerandomisations=rerandomisations)
+
+
+def gpu_of(engine) -> str | None:
+    """GPU type recorded by the Modal runner at the end of the engine string ('... modal-A10G'); None if absent."""
+    m = re.search(r"modal-(\S+)", str(engine or ""))
+    return m.group(1) if m else None
+
+
+def run_h4_rq3_without_fallback_gpu(frame: pd.DataFrame, registered_gpu: str, *, n_boot: int = cf.N_BOOT,
+                                    seed: int = cf.BOOT_SEED, regime_b_splits: int = cf.RQ3_REGIME_B_SPLITS,
+                                    rerandomisations: int = cf.RQ3_RERANDOMISATIONS) -> dict:
+    """Addendum 4 §10.6 (rev-novelty#6): H4 and RQ3 without every answer served on a GPU other than the registered one
+    (the capacity fallback of §5). A model's A2 greedy and sampled blocks run on one GPU type, so dropping the greedy
+    rows drops their signals too. Not run when no answer of the main models used another GPU."""
+    main = frame["model"].isin(MAIN_MODELS)
+    gpu = frame["engine"].map(gpu_of) if "engine" in frame.columns else pd.Series(None, index=frame.index)
+    fb = main & gpu.notna() & gpu.ne(registered_gpu)
+    out = {"registered_gpu": registered_gpu, "used": bool(fb.any()), "n_answers_fallback": int(fb.sum()),
+           "n_answers_no_gpu_recorded": int((main & gpu.isna()).sum()),
+           "gpus": {str(k): int(v) for k, v in gpu[main].value_counts(dropna=False).items()}}
+    if not fb.any():
+        return out
+    return run_h4_rq3_on(confirmatory_frame(frame[~fb]), out, n_boot=n_boot, seed=seed,
+                         regime_b_splits=regime_b_splits, rerandomisations=rerandomisations)
+
+
+def run_h4_rq3_on(conf: pd.DataFrame, head: dict, *, n_boot: int = cf.N_BOOT, seed: int = cf.BOOT_SEED,
+                  regime_b_splits: int | None = cf.RQ3_REGIME_B_SPLITS,
+                  rerandomisations: int = cf.RQ3_RERANDOMISATIONS) -> dict:
+    """H4 (primary estimator) and RQ3 regime (a), VI, per model, on a confirmatory frame already restricted."""
     ms = sorted(set(conf["model"]))
-    out = {"model_excluded": model, "models": ms,
-           "h4": _safe(cf.h4_risk_ratio, conf, models=ms, n_boot=n_boot, seed=seed)}
+    out = {**head, "models": ms, "h4": _safe(cf.h4_risk_ratio, conf, models=ms, n_boot=n_boot, seed=seed)}
     if regime_b_splits is not None:
         rq = rq3_frame_frozen(conf)
         out["rq3"] = {}

@@ -12,6 +12,11 @@ analysis:
   # errata_atoms: v2 (round-2 AI audit, review/qc/errata_r2) is the analysis input; v1 is kept unchanged for the record
   data/interim/errata_atoms_v1.csv: a6ce91ae26fe52dbe094e7b908156d9b29c4dea5bcda28cbf6bc8833c6547888
   data/interim/errata_atoms_v2.csv: fa8a6b47414445540433ba126875a3632d69a904002ce256d34311ea97c7e2bc
+  # the grader that labels every main output (rules: data/frozen/grading_v1.yaml, checked by verify_frozen).
+  # grade.py: code 1.3.5 = 1.3.4 of Addendum 3 §1 (0e530951…) plus a termination guard (D68, Addendum 4 §14).
+  src/vnsoc/grade.py: 0e97f315045ce99064dd14c966c29a42bbff52e402eb583f1bd1a7d6cb7dee87
+  src/vnsoc/normalize_vi.py: 1b7e366655c293d268828606c3402f9053d2fde390a66b4f1bb91b34de1d085b
+  scripts/workflows/prompts/answer_extraction.md: 82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e
 runs:
   data/processed/rag/retrieved_v1.jsonl: e38e8f9c27d5e9aef72e2555c12ee8953cc73da60be5e4f328a377bedafc70c9
   data/runs/main/requests/requests.jsonl: e3d2075df46ad0927dc1c7f6536c664043e468171f359d98fae3e0866178a8db

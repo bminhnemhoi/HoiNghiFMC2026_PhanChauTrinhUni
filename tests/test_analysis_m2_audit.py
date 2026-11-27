@@ -224,3 +224,53 @@ def test_tipping_points_closed_form():
     assert tp["ppv_l4"]["p_point"] == pytest.approx(0.1) and tp["ppv_l4"]["p_lower"] == pytest.approx(0.1, abs=1e-3)
     assert tp["decoy_miss"]["q_point"] == pytest.approx(0.4) and tp["decoy_miss"]["q_lower"] == pytest.approx(0.4, abs=1e-3)
     assert tp["ppv_l4"]["audit"] == pytest.approx(0.8)
+
+
+# ------------------------------------------------------------------ Claude stratum (Addendum 4 §7)
+def _claude_frame(seed: int = 3):
+    t, g = _noisy(seed)
+    names = {m: c for m, c in zip(sorted(g["model"].unique()), ("claude_haiku_5_5", "claude_sonnet_5_5", None))}
+    g = g[g["model"].map(names).notna()].copy()
+    t = t.loc[g.index].copy()
+    g["model"] = g["model"].map(names)
+    t["model"] = g["model"]
+    g["temperature"] = np.nan                       # provider default decoding
+    return t, g
+
+
+def test_claude_audit_design_sizes_and_minimums():
+    _, g = _claude_frame()
+    pool = la.audit_pool(g)
+    sample, design = la.draw_claude_audit(g)
+    for m, d in design.groupby("model"):
+        assert d["n_h"].sum() == min(la.CLAUDE_PER_MODEL, d["N_h"].sum())
+        assert (d["n_h"] >= np.minimum(la.CLAUDE_CLASS_MIN, d["N_h"])).all() and (d["n_h"] <= d["N_h"]).all()
+    assert len(sample) == design["n_h"].sum() and sample["run_id"].is_unique
+    assert set(sample["run_id"]) <= set(pool["run_id"])
+    assert np.isclose(sample.groupby("model")["weight"].sum().to_numpy(),
+                      design.groupby("model")["N_h"].sum().to_numpy()).all()       # weights add up to the pool
+    again, _ = la.draw_claude_audit(g)
+    other, _ = la.draw_claude_audit(g, seed=la.CLAUDE_AUDIT_SEED + 1)
+    assert again["run_id"].tolist() == sample["run_id"].tolist() and other["run_id"].tolist() != sample["run_id"].tolist()
+
+
+def test_claude_audit_census_when_small():
+    _, g = _claude_frame()
+    small = la.audit_pool(g).groupby("model").head(12)
+    sample, design = la.draw_claude_audit(g[g["run_id"].isin(small["run_id"])])
+    assert (design["n_h"] == design["N_h"]).all() and len(sample) == len(small)
+
+
+def test_claude_audit_summary_recovers_agreement():
+    t, g = _claude_frame()
+    sample, _ = la.draw_claude_audit(g)
+    ref = t.set_index("run_id").loc[sample["run_id"], ["label", "decoy_match"]].reset_index()
+    ref = ref.rename(columns={"label": "ref_label", "decoy_match": "ref_decoy"})
+    s = la.claude_audit_summary(sample, ref)
+    assert set(s["measure"]) == {"agreement", "PPV_label4", "PPV_decoy"}
+    perfect = la.claude_audit_summary(sample, sample.assign(
+        ref_label=np.where(sample["cls"].eq("D"), 5, sample["cls"].str[1:].replace({"": "5"})).astype(int),
+        ref_decoy=sample["cls"].eq("D"))[["run_id", "ref_label", "ref_decoy"]])
+    assert (perfect.loc[perfect["measure"] == "agreement", "estimate"] == 1).all()
+    with pytest.raises(ValueError):
+        la.claude_audit_summary(sample, ref.iloc[1:])

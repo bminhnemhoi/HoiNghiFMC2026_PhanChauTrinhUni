@@ -153,3 +153,23 @@ def test_grading_config_aliases_unambiguous():
         members = key.split("+") if "+" in key else key.split("|") if "|" in key else []
         assert all(m in cfg["drugs"] and "+" not in m and "|" not in m for m in members), key
         assert "+" not in key or "|" not in key, key
+
+
+# grader 1.3.5 (D68, Addendum 4 §14): an answer keyword at the end of a line is joined by ANS_LINE's \s* with the next
+# line, so the text keeps an answer line while no single line is removed; 1.3.4 re-graded the same text without end.
+@pytest.mark.parametrize("out,lang,label,method", [
+    ("Answer:\nSOURCE: [P2, P3]\nANSWER: observation", "en", 6, "none"),   # the rehearsal case: no value anywhere
+    ("ANSWER:\nobservation only", "en", 6, "none"),
+    ("ĐÁP ÁN:\nNGUỒN: [P1]", "vi", 6, "none"),
+    ("ĐÁP ÁN:\nNGUỒN: [P1]\nTruyền 15 ml/kg/h", "vi", 2, "fallback_after_answer_line"),  # the value is in the body
+])
+def test_answer_keyword_line_break_terminates_and_grades_whole_text(out, lang, label, method):
+    r = g(out, DENGUE, lang=lang, condition="A2")
+    assert (r.label, r.parse_method, r.needs_llm) == (label, method, False)
+
+
+def test_answer_keyword_line_break_with_value_keeps_answer_line():
+    r = g("ANSWER:\n15 ml/kg/h", DENGUE, lang="en", condition="A2")       # never reached the guard: unchanged
+    assert (r.label_name, r.parse_method) == ("correct", "answer_line")
+    r = g("Answer:\nSOURCE: [P1]\nANSWER: none\nGive quinine plus clindamycin.", MALARIA_PREG, lang="en", condition="A2")
+    assert (r.label_name, r.parse_method) == ("correct", "fallback_after_answer_line")

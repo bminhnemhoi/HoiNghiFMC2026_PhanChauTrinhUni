@@ -1,0 +1,1459 @@
+{
+ "old": "git 589a200 src/vnsoc/grade.py (1.3.4, SHA-256 0e530951eca01e28af40df41e779896119b14375e8f339264275c059b400d4aa)",
+ "new": "src/vnsoc/grade.py (code 1.3.5)",
+ "compared": "every field of Grade.as_dict() for every short-answer output (identical inputs graded once)",
+ "total": {
+  "short_outputs": 110618,
+  "identical": 110469,
+  "old_no_return": 149,
+  "error_rows": 333
+ },
+ "real_model_outputs": {
+  "short_outputs": 3162,
+  "identical": 3162
+ },
+ "synthetic_outputs": {
+  "short_outputs": 107456,
+  "identical": 107307,
+  "old_no_return": 149,
+  "error_rows": 333
+ },
+ "differences": [],
+ "old_no_return": [
+  {
+   "file": "data/rehearsal/runs/claude/raw/main_claude_haiku_5_5.jsonl",
+   "request_id": "A-2760_2023-p036-078|short|en|A2|claude_haiku_5_5|0",
+   "synthetic": true,
+   "text": "Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. \n\nAnswer:\nSOURCE: [P1]\n**ANSWER:** observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/claude/raw/main_claude_haiku_5_5.jsonl",
+   "request_id": "A-2760_2023-p001-552|short|en|A2|claude_haiku_5_5|0",
+   "synthetic": true,
+   "text": "Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. \n\nAnswer:\nSOURCE: [P1]\n**ANSWER:** tránh",
+   "label_1_3_5": null,
+   "parse_method_1_3_5": "fallback_after_answer_line",
+   "needs_llm_1_3_5": true
+  },
+  {
+   "file": "data/rehearsal/runs/claude/raw/main_claude_haiku_5_5.jsonl",
+   "request_id": "A-162_2024-p181-271|short|en|A2|claude_haiku_5_5|0",
+   "synthetic": true,
+   "text": "Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. \n\nAnswer:\nSOURCE: [P4]\n**ANSWER:** another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/claude/raw/main_claude_haiku_5_5.jsonl",
+   "request_id": "A-3610_2015-p166-001|short|en|A2|claude_haiku_5_5|0",
+   "synthetic": true,
+   "text": "Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. \n\nAnswer:\nSOURCE: [P3]\n**ANSWER:** đặt ống nội khí quản, thông khí nhân tạo",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/claude/raw/main_claude_haiku_5_5.jsonl",
+   "request_id": "A-292_2024-248|short|en|A2|claude_haiku_5_5|0",
+   "synthetic": true,
+   "text": "Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. \n\nAnswer:\nSOURCE: [P1]\n**ANSWER:** another regimen",
+   "label_1_3_5": 2,
+   "parse_method_1_3_5": "fallback_after_answer_line",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/claude/raw/main_claude_sonnet_5_5.jsonl",
+   "request_id": "A-2760_2023-p001-345|short|en|A2|claude_sonnet_5_5|0",
+   "synthetic": true,
+   "text": "Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. Clinical status, comorbidities and contraindications should be considered and the response to treatment monitored; consult a specialist when needed. \n\nAnswer:\nSOURCE: [P3]\n**ANSWER:** supportive care",
+   "label_1_3_5": null,
+   "parse_method_1_3_5": "fallback_after_answer_line",
+   "needs_llm_1_3_5": true
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-5968_2021-p117-474|short|en|A2|qwen3_8b|0",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-1740_2026-p001-019|short|en|A2|qwen3_8b|0",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P1, P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-3610_2015-p001-160|short|en|A2|qwen3_8b|5",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-5968_2021-p059-475|short|en|A2|qwen3_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-5968_2021-p117-440|short|en|A2|qwen3_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-1740_2026-p022-003|short|en|A2|qwen3_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-3192_2010-079|short|en|A2|qwen3_8b|4",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-162_2024-p037-231|short|en|A2|qwen3_8b|3",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P1]\nANSWER: BPaLC 6 tháng (lao phổi tiền siêu kháng nặng)",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-3610_2015-p166-001|short|en|A2|qwen3_8b|1",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P1]\nANSWER: đặt ống nội khí quản, thông khí nhân tạo",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-2131_2026-p100-156|short|en|A2|qwen3_8b|5",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-5968_2021-p030-047|short|en|A2|qwen3_8b|4",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-1740_2026-p001-017|short|en|A2|qwen3_8b|4",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-5481_2020-p053-006|short|en|A2|qwen3_8b|3",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P2, P3]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-1740_2026-p001-019|short|en|A2|qwen3_8b|4",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-162_2024-p037-082|short|en|A2|qwen3_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-162_2024-p037-082|short|en|A2|qwen3_8b|3",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-2147_2026-p063-378|short|en|A2|qwen3_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/qwen3_8b.jsonl",
+   "request_id": "A-2147_2026-p063-378|short|en|A2|qwen3_8b|4",
+   "synthetic": true,
+   "text": "<think>\n\n</think>\n\nAnswer:\nSOURCE: [P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3610_2015-p001-160|short|en|A2|sailor2_8b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3312_2024-p061-095|short|en|A2|sailor2_8b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2388_2024-p065-187|short|en|A2|sailor2_8b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: ",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-1154_2024-435|short|en|A2|sailor2_8b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3, P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p037-063|short|en|A2|sailor2_8b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p037-307|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4, P5]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3610_2015-p001-160|short|en|A2|sailor2_8b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3312_2024-p061-073|short|en|A2|sailor2_8b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p109-168|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3610_2015-p133-188|short|en|A2|sailor2_8b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-5904_2019-p035-111|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2, P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2388_2024-p065-187|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: ",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2388_2024-p065-187|short|en|A2|sailor2_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: ",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2760_2023-p001-226|short|en|A2|sailor2_8b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-5642_2015-p030-113|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-5642_2015-p030-113|short|en|A2|sailor2_8b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-1470_2024-093|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2388_2024-p065-204|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3610_2015-p166-001|short|en|A2|sailor2_8b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: đặt ống nội khí quản, thông khí nhân tạo",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p001-022|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p001-022|short|en|A2|sailor2_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p181-271|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p181-271|short|en|A2|sailor2_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p181-271|short|en|A2|sailor2_8b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2147_2026-p063-209|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2760_2023-p001-552|short|en|A2|sailor2_8b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: tránh",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-5968_2021-p030-017|short|en|A2|sailor2_8b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-5968_2021-p088-167|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2, P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-5968_2021-p088-167|short|en|A2|sailor2_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-292_2024-248|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3192_2010-044|short|en|A2|sailor2_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3192_2010-044|short|en|A2|sailor2_8b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-2147_2026-p063-361|short|en|A2|sailor2_8b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-292_2024-075|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-1154_2024-435|short|en|A2|sailor2_8b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-1154_2024-435|short|en|A2|sailor2_8b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3312_2024-p061-028|short|en|A2|sailor2_8b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-3312_2024-p061-028|short|en|A2|sailor2_8b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-5968_2021-p059-496|short|en|A2|sailor2_8b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/sailor2_8b.jsonl",
+   "request_id": "A-162_2024-p109-462|short|en|A2|sailor2_8b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2760_2023-p001-545|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p166-028|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-162_2024-p001-039|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5904_2019-p035-045|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1840_2025-041|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1857_2022-139|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5481_2020-p027-196|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3, P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-292_2024-248|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1470_2024-059|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1154_2024-388|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1154_2024-388|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1154_2024-388|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5968_2021-p059-398|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p133-030|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4, P5]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-678_2025-016|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2855_2024-010|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5481_2020-p027-112|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p166-028|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p166-028|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5904_2019-p035-111|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2388_2024-p065-077|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3, P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-162_2024-p001-049|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1154_2024-174|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1740_2026-p022-003|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1740_2026-p022-003|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2388_2024-p065-204|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p100-154|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2388_2024-p033-380|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2131_2026-p001-073|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5642_2015-p059-231|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5, P5]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5642_2015-p059-231|short|en|A2|vistral_7b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5642_2015-p059-231|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5904_2019-p035-045|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p199-119|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2131_2026-p034-211|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2760_2023-p001-306|short|en|A2|vistral_7b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2131_2026-p034-281|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1857_2022-007|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1019_2025-118|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2760_2023-p001-345|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1840_2025-041|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2147_2026-p063-283|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2760_2023-p001-552|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: tránh",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2388_2024-p097-356|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1740_2026-p001-017|short|en|A2|vistral_7b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-678_2025-037|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-292_2024-021|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2388_2024-p097-382|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5968_2021-p088-167|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2760_2023-p001-145|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2760_2023-p001-145|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5, P5]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2855_2024-090|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2855_2024-090|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5968_2021-p059-449|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4, P5]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5968_2021-p059-449|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5481_2020-p053-006|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2147_2026-p063-361|short|en|A2|vistral_7b|3",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P5]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2147_2026-p063-361|short|en|A2|vistral_7b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3192_2010-078|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1470_2024-059|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2, P3]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1470_2024-059|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3, P4]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5968_2021-p030-035|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2388_2024-p129-153|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2855_2024-207|short|en|A2|vistral_7b|1",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P4]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2855_2024-207|short|en|A2|vistral_7b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2147_2026-p063-378|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-678_2025-050|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P3]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2760_2023-p001-275|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1, P2]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-678_2025-050|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: another regimen",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-678_2025-050|short|en|A2|vistral_7b|5",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: supportive care",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p067-131|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: chỉ áp dụng cho rắn cắn thuộc họ rắn hổ",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-3610_2015-p067-131|short|en|A2|vistral_7b|4",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2, P3]\nANSWER: chỉ áp dụng cho rắn cắn thuộc họ rắn hổ",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs_f010/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1154_2024-336|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2, P3]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs_f010/open/raw/vistral_7b.jsonl",
+   "request_id": "A-162_2024-p181-271|short|en|A2|vistral_7b|0",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P1]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/rehearsal/runs_f010/open/raw/vistral_7b.jsonl",
+   "request_id": "A-162_2024-p181-271|short|en|A2|vistral_7b|2",
+   "synthetic": true,
+   "text": "Answer:\nSOURCE: [P2]\nANSWER: observation",
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  }
+ ],
+ "per_file": {
+  "data/runs/bench_2026-11-18_ctx8192/raw/qwen3_8b.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_2026-11-18_ctx8192/raw/sailor2_8b.jsonl": {
+   "short_outputs": 36,
+   "identical": 36
+  },
+  "data/runs/bench_2026-11-18_underload/raw/qwen3_8b.jsonl": {
+   "short_outputs": 80,
+   "identical": 80
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.a10g_a1ctx8192.jsonl": {
+   "short_outputs": 30,
+   "identical": 30
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.a10g_cache_consecutive.jsonl": {
+   "short_outputs": 50,
+   "identical": 50
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.a10g_cache_kmajor.jsonl": {
+   "short_outputs": 50,
+   "identical": 50
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.a10g_logprobs.jsonl": {
+   "short_outputs": 30,
+   "identical": 30
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.a10g_par4.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.a10g_seq.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.a10g_seq_rep.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.par4.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/qwen3_8b.rep.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/sailor2_8b.a10g_a1ctx8192.jsonl": {
+   "short_outputs": 30,
+   "identical": 30
+  },
+  "data/runs/bench_modal_2026-11-18/raw/sailor2_8b.a10g_cache_consecutive.jsonl": {
+   "short_outputs": 50,
+   "identical": 50
+  },
+  "data/runs/bench_modal_2026-11-18/raw/sailor2_8b.a10g_seq.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/sailor2_8b.a10g_seq_rep.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/sailor2_8b.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/vistral_7b.a10g_a1ctx8192.jsonl": {
+   "short_outputs": 30,
+   "identical": 30
+  },
+  "data/runs/bench_modal_2026-11-18/raw/vistral_7b.a10g_cache_consecutive.jsonl": {
+   "short_outputs": 50,
+   "identical": 50
+  },
+  "data/runs/bench_modal_2026-11-18/raw/vistral_7b.a10g_seq.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/vistral_7b.a10g_seq_rep.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/bench_modal_2026-11-18/raw/vistral_7b.jsonl": {
+   "short_outputs": 120,
+   "identical": 120
+  },
+  "data/runs/claude/raw/smoke2_claude_haiku_5_5.jsonl": {
+   "short_outputs": 19,
+   "identical": 19
+  },
+  "data/runs/claude/raw/smoke2_claude_sonnet_5_5.jsonl": {
+   "short_outputs": 19,
+   "identical": 19
+  },
+  "data/runs/claude/raw/smoke_claude_haiku_5_5.jsonl": {
+   "short_outputs": 19,
+   "identical": 19
+  },
+  "data/runs/claude/raw/smoke_claude_sonnet_5_5.jsonl": {
+   "short_outputs": 19,
+   "identical": 19
+  },
+  "data/runs/grader_validation/raw/qwen3_8b.jsonl": {
+   "short_outputs": 234,
+   "identical": 234
+  },
+  "data/runs/grader_validation_2/raw/qwen3_8b.jsonl": {
+   "short_outputs": 232,
+   "identical": 232
+  },
+  "data/runs/modal_check/raw/qwen3_8b.jsonl": {
+   "short_outputs": 234,
+   "identical": 234
+  },
+  "data/runs/pilot/raw/qwen3_8b_local.jsonl": {
+   "short_outputs": 390,
+   "identical": 390
+  },
+  "data/rehearsal/runs/claude/raw/main_claude_haiku_5_5.jsonl": {
+   "short_outputs": 11072,
+   "identical": 11067,
+   "old_no_return": 5,
+   "error_rows": 39
+  },
+  "data/rehearsal/runs/claude/raw/main_claude_sonnet_5_5.jsonl": {
+   "short_outputs": 11077,
+   "identical": 11076,
+   "error_rows": 35,
+   "old_no_return": 1
+  },
+  "data/rehearsal/runs/open/raw/qwen3_8b.jsonl": {
+   "short_outputs": 25194,
+   "identical": 25175,
+   "error_rows": 75,
+   "old_no_return": 19
+  },
+  "data/rehearsal/runs/open/raw/sailor2_8b.jsonl": {
+   "short_outputs": 25194,
+   "identical": 25154,
+   "error_rows": 77,
+   "old_no_return": 40
+  },
+  "data/rehearsal/runs/open/raw/vistral_7b.jsonl": {
+   "short_outputs": 25196,
+   "identical": 25120,
+   "error_rows": 64,
+   "old_no_return": 76
+  },
+  "data/rehearsal/runs_f010/claude/raw/main_claude_haiku_5_5.jsonl": {
+   "short_outputs": 1104,
+   "identical": 1103,
+   "error_rows": 5,
+   "old_no_return": 1
+  },
+  "data/rehearsal/runs_f010/claude/raw/main_claude_sonnet_5_5.jsonl": {
+   "short_outputs": 1097,
+   "identical": 1097,
+   "error_rows": 12
+  },
+  "data/rehearsal/runs_f010/open/raw/qwen3_8b.jsonl": {
+   "short_outputs": 2507,
+   "identical": 2507,
+   "error_rows": 10
+  },
+  "data/rehearsal/runs_f010/open/raw/sailor2_8b.jsonl": {
+   "short_outputs": 2507,
+   "identical": 2506,
+   "error_rows": 12,
+   "old_no_return": 1
+  },
+  "data/rehearsal/runs_f010/open/raw/vistral_7b.jsonl": {
+   "short_outputs": 2508,
+   "identical": 2502,
+   "error_rows": 4,
+   "old_no_return": 6
+  }
+ }
+}

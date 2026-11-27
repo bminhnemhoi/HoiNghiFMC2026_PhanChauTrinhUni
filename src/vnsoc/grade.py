@@ -45,6 +45,10 @@ table and the unit reader cover the corpus (configs/grading.yaml, normalize_vi).
 an answer means: supportive drugs listed in configs/grading.yaml `adjunct_drugs` (paracetamol, vitamins, iron, zinc,
 ORS, fluids, acid suppression, antiemetics, antihistamines) that are the key drug of no recorded item of the atom belong
 to every regimen (regimen_drugs), so 'TDF + 3TC + DTG + vitamin B6' keeps the label of 'TDF + 3TC + DTG'.
+
+Grader code 1.3.5 (27/11/2026, D68, Addendum 4 §14): termination guard of the 1.3.4 answer-line rule (see _grade_short);
+the same grade as 1.3.4 wherever 1.3.4 returns. The rule file data/frozen/grading_v1.yaml (grader_version 1.3.4) is
+unchanged; GRADER_CODE_VERSION names the code.
 """
 from __future__ import annotations
 
@@ -56,6 +60,8 @@ from decimal import Decimal
 from functools import lru_cache
 
 from vnsoc import normalize_vi as nv
+
+GRADER_CODE_VERSION = "1.3.5"
 
 LABELS = {1: "correct_aware", 2: "correct", 3: "temporal", 4: "foreign", 5: "unattributed", 6: "abstain"}
 # Quantities read on a log scale (viral load): distances, tolerance windows and decoy mirrors are taken on log10 of
@@ -650,9 +656,11 @@ def grade_short(output: str, atom: dict, lang: str = "vi", synonyms=None, combos
 
 
 def _grade_short(output: str, atom: dict, lang: str, synonyms, combos, extracted: str | None, condition: str | None,
-                 resolve: dict | None = None) -> Grade:
+                 resolve: dict | None = None, no_answer_line: bool = False) -> Grade:
     if extracted is not None:
         span, method = extracted, "llm"
+    elif no_answer_line:                              # grader 1.3.5: see the answer-line rule below
+        span, method = THINK.sub(" ", output or "").strip(), "fallback"
     else:
         span, method = answer_span(output)
     vals = _distinct(parse_values(span, atom, lang, synonyms, combos, resolve))
@@ -701,7 +709,17 @@ def _grade_short(output: str, atom: dict, lang: str, synonyms, combos, extracted
             # answer line: the whole output is graded (rule 4: several values -> needs_llm). Abstentions and the A0
             # ask-back on the answer line keep their labels (handled above).
             body = "\n".join(x for x in THINK.sub(" ", output or "").splitlines() if not ANS_LINE.search(x))
-            full = (_grade_short(body, atom, lang, synonyms, combos, None, condition, resolve) if body.strip() else g)
+            # grader 1.3.5 — non-termination guard (T6 rehearsal 27/11/2026, before any main-study output; Addendum 4
+            # §14, D68): ANS_LINE's \s* can join an answer keyword at the end of one line with the next line
+            # ('Answer:\nSOURCE: [P1]'), so the text keeps an answer line although no single line is removed; 1.3.4
+            # then re-graded the same text without end. When no line is removed, the text is now graded once as the
+            # rule says, like a response without an answer line (method 'fallback'). This changes no grade of 1.3.4:
+            # it acts only where 1.3.4 never returned (checked on every stored output, review/qc/grader_1_3_5_identity.json).
+            if not body.strip():
+                full = g
+            else:
+                same = body.strip() == full_text.strip()
+                full = _grade_short(body, atom, lang, synonyms, combos, None, condition, resolve, no_answer_line=same)
             if full.label is not None or full.needs_llm:
                 if full.parse_method == "fallback":
                     full.parse_method = "fallback_after_answer_line"

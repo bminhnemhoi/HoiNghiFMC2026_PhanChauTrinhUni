@@ -660,3 +660,73 @@ def a2_signal_error_table(frame: pd.DataFrame, sample: pd.DataFrame, reference: 
 
 __all__ = ["draw_label_audit", "audit_design", "audit_pool", "audit_sheet", "corrected_estimates", "audit_only_se",
            "ppv_sensitivity", "a2_signal_error_table", "cp_weighted", "Calibration", "prepare_audit"]
+
+
+# ------------------------------------------------------------------ Claude stratum (Addendum 4 §6, §7; exploratory)
+CLAUDE_AUDIT_SEED = 20261127    # Addendum 4 §7 'Claude stratum', fixed before any main request
+CLAUDE_PER_MODEL = 40
+CLAUDE_CLASS_MIN = 5
+
+
+def claude_audit_design(pool: pd.DataFrame, *, n_per_model: int = CLAUDE_PER_MODEL,
+                        class_min: int = CLAUDE_CLASS_MIN) -> pd.DataFrame:
+    """Per Claude model, strata = grader class (cells A1vi_conflict, A3vi_conflict and A2 of audit_pool pooled):
+    every non-empty class min(class_min, N_h), the rest of n_per_model proportional to the remaining sizes (largest
+    remainder); a model with at most n_per_model eligible answers is audited in full."""
+    rows = []
+    for m in sorted(pool["model"].unique()):
+        N = {c: int(v) for c, v in pool[pool["model"] == m].groupby("cls").size().items()}
+        n = {c: min(class_min, N[c]) for c in N}
+        for c, x in _alloc(max(0, n_per_model - sum(n.values())), {c: N[c] - n[c] for c in N}).items():
+            n[c] += x
+        for c in sorted(N, key=lambda c: CLASSES.index(c)):
+            rows.append({"model": m, "cls": c, "stratum": f"{m}|claude|{c}", "N_h": N[c], "n_h": n[c]})
+    return pd.DataFrame(rows, columns=["model", "cls", "stratum", "N_h", "n_h"])
+
+
+def draw_claude_audit(frame: pd.DataFrame, *, seed: int = CLAUDE_AUDIT_SEED, **design_kw
+                      ) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(sample, design) of the Claude stratum: `frame` holds the graded Claude records (provider default decoding,
+    one answer per request). Within a stratum: simple random sample, numpy default_rng([seed, model index, class
+    index]) over the answers sorted by run_id; weight N_h / n_h. Reported separately; never used to correct."""
+    pool = audit_pool(frame)
+    design = claude_audit_design(pool, **design_kw)
+    models = sorted(pool["model"].unique())
+    parts = []
+    for r in design.itertuples(index=False):
+        if r.n_h <= 0:
+            continue
+        rows = pool[(pool["model"] == r.model) & (pool["cls"] == r.cls)].sort_values("run_id")
+        rng = np.random.default_rng([int(seed), models.index(r.model), CLASSES.index(r.cls)])
+        pick = np.sort(rng.choice(len(rows), size=r.n_h, replace=False))
+        s = rows.iloc[pick][["run_id", "atom_id", "question_id", "model", "condition", "language", "cell", "cls"]].copy()
+        s["stratum"], s["N_h"], s["n_h"], s["weight"] = r.stratum, r.N_h, r.n_h, r.N_h / r.n_h
+        parts.append(s)
+    sample = pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()
+    return sample, design
+
+
+def claude_audit_summary(sample: pd.DataFrame, reference: pd.DataFrame, level: float = cf.CI_LEVEL) -> pd.DataFrame:
+    """Per Claude model: weighted agreement of the grader class with the reference class (classes as in audit_pool:
+    D when the decoy flag is set, else L + label; so the label of a decoy-flagged answer is not compared), and the PPV
+    of label 4 and of the decoy flag (audited answers of that class; equal weights), clustered Clopper-Pearson
+    limits (clusters = atoms). Descriptive only (Addendum 4 §7)."""
+    a = sample.merge(reference[["run_id", "ref_label", "ref_decoy"]], on="run_id", how="inner")
+    if len(a) != len(sample):
+        raise ValueError(f"thiếu nhãn tham chiếu cho {len(sample) - len(a)} câu của mẫu Claude")
+    a["ref_label"] = a["ref_label"].astype(int)
+    a["ref_decoy"] = a["ref_decoy"].astype(bool)
+    ref_cls = np.where(a["ref_decoy"], "D", "L" + a["ref_label"].astype(str))
+    a["agree"] = (ref_cls == a["cls"].to_numpy()).astype(float)
+    rows = []
+    for m in sorted(a["model"].unique()):
+        d = a[a["model"] == m]
+        p = cp_weighted(d["agree"], d["weight"], d["atom_id"], level)
+        rows.append({"model": m, "measure": "agreement", "n": p["n"], "estimate": p["est"], "lo": p["lo"],
+                     "hi": p["hi"]})
+        for flag, cls, ok in (("label4", "L4", d["ref_label"].eq(4)), ("decoy", "D", d["ref_decoy"])):
+            x = d["cls"].eq(cls)
+            p = cp_weighted(ok[x].astype(float), d.loc[x, "weight"], d.loc[x, "atom_id"], level)
+            rows.append({"model": m, "measure": f"PPV_{flag}", "n": p["n"], "estimate": p["est"], "lo": p["lo"],
+                         "hi": p["hi"]})
+    return pd.DataFrame(rows)

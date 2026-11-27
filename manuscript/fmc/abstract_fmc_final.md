@@ -1,6 +1,6 @@
 # Abstract FMC 2026 — bản hoàn thiện gửi lại (mã đề tài P5, báo cáo Poster)
 
-Theo email Ban tổ chức 17/10/2026 và mẫu hướng dẫn mới (a_mau_hoi_nghi/; bản lưu manuscript/fmc/template/FMC2026_Abstract-guidelines_v2.docx): tóm tắt tiếng Việt và tiếng Anh trong một file, mỗi bản không quá 250 từ; thống nhất với bản đã nộp — cùng nội dung và số liệu thí điểm với bản rút gọn abstract_fmc_250.md (chỉ đổi tên mục OBJECTIVES theo mẫu). Số lấy từ registry qua `vnsoc.numbers render`; DOCX dựng bằng `$PY -m vnsoc.fmc manuscript/build/fmc/abstract_fmc_final.md --final`.
+<!-- Theo email Ban tổ chức 17/10/2026 và mẫu hướng dẫn mới (a_mau_hoi_nghi/; bản lưu manuscript/fmc/template/FMC2026_Abstract-guidelines_v2.docx): tóm tắt tiếng Việt và tiếng Anh trong một file, mỗi bản không quá 250 từ; thống nhất với bản đã nộp — cùng nội dung và số liệu thí điểm với bản rút gọn abstract_fmc_250.md (chỉ đổi tên mục OBJECTIVES theo mẫu). Số lấy từ registry qua `vnsoc.numbers render`; DOCX dựng bằng `$PY -m vnsoc.fmc manuscript/build/fmc/abstract_fmc_final.md --final`. -->
 
 ## VI
 

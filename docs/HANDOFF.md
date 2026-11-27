@@ -483,3 +483,33 @@ Addendum §4/§11.1, `scripts/analysis/errata_counts.py`.
 trần/tên bài vào Addendum, hết '[__]') → `/verify` → commit; (4) tác giả HG4.14 (tải Addendum 2–4 + Phụ lục A lên OSF,
 `scripts/osf_upload_addenda.py`); (5) `$PY scripts/launch_main.py check` → `claude --go` ngay sau HG4.14 + HG4.11/HG4.17; `modal --go` từ 01/12; `monitor` sau 10% mẫu A2 và mỗi khúc (chỉ đọc thời gian); ngắt thử–chạy tiếp ở khúc 1 (rev-feasibility#9); (6) HG4.13 (đồng tác
 giả, hạn 04/12) → mở khóa `$PY -m vnsoc.analysis.unlock unlock` (muộn nhất 11/12) → chấm điểm T6.1.
+
+## 19. Phiên 27/11/2026 — đường ống sau chạy (T6) diễn tập xong, bộ chấm 1.3.5 (ĐỌC MỤC NÀY TRƯỚC)
+
+**Errata 2b xong** (D67; v2 = 65 mẩu, SHA fa8a6b47…). **Đường ống sau chạy** (agent statistician, chưa commit trước phiên
+này): `scripts/analysis/results_main.py` (collect → frame → audit-draw → registered → sensitivity → label_audit → describe →
+keys; `--until grade|audit`, `--extracted`, `--audit-reference`, `--extractor-check`, `--jobs`), thư viện
+`src/vnsoc/analysis/results_main.py`, hình `scripts/analysis/figures_main.py` (Hình 1 từ registry: `--only fig1`; Hình 2–5
+từ results.json), dữ liệu tổng hợp `scripts/rehearsal/make_synthetic_runs.py` (ra `data/rehearsal/`, `results/rehearsal*/`,
+đều gitignore; driver từ chối `--write` trên dữ liệu tổng hợp). Diễn tập 10%: 203/227 khóa; frame ~310 s.
+
+**Sửa sau diễn tập (D68, Addendum 4 §14):** (1) bộ chấm code **1.3.5** — chặn đệ quy vô hạn của quy tắc dòng đáp án 1.3.4
+('Answer:' cuối dòng + dòng sau); đồng nhất 110.469/110.469 câu 1.3.4 trả về (3.162 đầu ra thật), 149 ca không dừng đều tổng hợp; sau mở khóa chạy `grader_identity.py --main --put`
+(`scripts/analysis/grader_identity.py --put`, `review/qc/grader_1_3_5_identity.json`, khóa `grader135.*`); `grade.py`,
+`normalize_vi.py`, prompt tách đáp án nay nằm trong `configs/registered_inputs.yaml [analysis]` → khung từ chối bộ chấm
+khác; (2) `prompts.py` khác băm Addendum 3 chỉ vì khối A2 — mọi prompt A0/A1/A3/MCQ dựng lại bằng bản cũ: giống hệt;
+(3) `build_frame` nhận temperature None chỉ với anthropic_batch (decoding 'provider_default'); (4) tầng Claude của kiểm nhãn
+(40/mô hình, seed 20261127, `label_audit.draw_claude_audit`, cùng phiếu mù); (5) thiên lệch 'bản mới nhất' theo định nghĩa
+đăng ký §5.2 (`results_main.latest_version_bias`, Addendum §10.9; 138 mẩu / 142 đơn vị đủ điều kiện, ngày so ở độ chính xác chung); (6) DR4 áp dụng chắc chắn ở chế độ (a) (507 mẩu
+hiệu chỉnh, mỗi mẩu tối đa một nhóm; chế độ (b) áp theo từng lần chia; Addendum §9, Methods); (7) tách đáp án chính + kiểm bộ tách 500 câu
+(`scripts/workflows/extraction_main.py` lots/merge/check-sample/agreement/final, seed 20261128, prompt
+`prompts/extractor_check.md`; DR9 tổng và theo ngôn ngữ); (8) bản thảo: chú thích Hình 5 (rủi ro toàn pool), Methods (d)
+errata khớp §10.4, Hình 1 có script.
+
+**Quy trình T6.1 sau mở khóa:** `$PY scripts/analysis/results_main.py --until grade` → `extraction_main.py lots` → agent tách
+(prompt cố định, đổi đường dẫn) → `merge` → `check-sample` → A, B → `agreement` → trọng tài → `final` → driver
+`--extracted review/extraction_main/extracted.jsonl --until audit` → kiểm nhãn AI (phiếu `review/label_audit/sheet.jsonl`)
+→ driver đầy đủ với `--audit-reference` và `--extractor-check review/extractor_check/verdicts.csv --write`.
+
+**Còn chờ tác giả** (không đổi): HG7.2P (E-poster, 17h 30/11), HG5.9 (đăng ký FMC, 30/11), HG4.13 (gói đồng tác giả, 04/12),
+HGM2, HG4.16, HG4.17, HGR2.4, HG4.15/HG4.14 (OSF), HG4.5. Sau HGM2 + HG4.16: Claude R2.12 điền trần/tên bài vào Addendum.
