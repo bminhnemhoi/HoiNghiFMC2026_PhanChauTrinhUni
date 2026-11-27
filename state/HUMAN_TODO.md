@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-11-18T20:26:54+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-11-27T21:01:51+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG3.13 — Kiểm lại lần hai 20% mẩu xung đột (độ tin cậy nội bộ) (HẠN 2026-11-22)
 
@@ -35,10 +35,6 @@ Xong khi: Đã trình bày
 ## HGR2.4 — Quyết định: đồng tác giả kiểm mẫu trước chạy chính, hay khai lệch
 
 Xem review/coauthor_check/README.md. Lựa chọn A: hai đồng tác giả kiểm mẫu (khoảng 6–8 giờ mỗi người, trước 12/11), được chuẩn tham chiếu có người và giữ đúng bản đăng ký dòng 44, đây là điểm yếu lớn nhất hội đồng nêu. Lựa chọn B: không kiểm, Addendum 4 khai lệch, bỏ vai 'validation' khỏi CRediT; nhanh hơn nhưng khó qua phản biện Q1. Báo: XONG HGR2.4 A|B <ghi chú>
-
-## HG1.12 — Gửi abstract hoàn thiện (.docx) trả lời email FMC — HẠN 17h00 01/11/2026
-
-Mở email FMC ngày 17/10 (conference@pctu.edu.vn) → Reply, đính kèm 2 file trong manuscript/build/fmc/final/, dán nội dung email Claude soạn sẵn (manuscript/build/fmc/final/email_reply.txt). Nếu chưa điền Google Form 'Presenting Author Information' thì điền luôn. Báo: XONG HG1.12 <ngày giờ gửi>
 
 ## HG7.2P — Duyệt và gửi E-Poster trả lời email FMC — HẠN 17h00 30/11/2026
 

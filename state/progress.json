@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-11-18T20:26:54+07:00",
+ "updated": "2026-11-27T21:01:51+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -4581,12 +4581,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T10:48:47+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-11-27T21:01:51+07:00",
+     "event": "human_done",
+     "note": "Người dùng xác nhận trong chat 27/11/2026: đã gửi abstract hoàn thiện (.docx) cho BTC FMC; bản gửi lại kèm thư trả lời ngày 23/11 nằm ở manuscript/build/fmc/NOP_FMC_FINAL/1. Abstract - Tóm tắt"
     }
    ],
    "note": "",
