@@ -248,6 +248,8 @@ class Build:
             contents = pd.DataFrame([{"table": t["table"], "sheet": t["sheet"], "csv_file": t["csv"],
                                       "rows": len(t["df"]), "description": t["desc"]} for t in ts])
             with pd.ExcelWriter(path, engine=eng, **kw) as xw:
+                if eng == "xlsxwriter":     # fixed creation date: same content -> same bytes (reproducible build)
+                    xw.book.set_properties({"created": BUILD_DATE})
                 head = pd.DataFrame({"contents": [APPENDIX_TITLES[a], "Built by scripts/build_supplement.py from "
                                                   "frozen pre-run data; no main-study model output was read.", ""]})
                 head.to_excel(xw, sheet_name="contents", index=False, header=False)
@@ -280,6 +282,9 @@ class Build:
 
 
 # ------------------------------------------------------------------ Appendix 3
+BUILD_DATE = __import__("datetime").datetime(2026, 11, 27)    # creation date written into the workbooks
+
+
 DRIVE_PAGE = re.compile(r"(?:đăng tại|đăng \()\s*((?:https?://)?[\w.-]+\.(?:vn|org|com)/\S+?\.html?)", re.I)
 
 

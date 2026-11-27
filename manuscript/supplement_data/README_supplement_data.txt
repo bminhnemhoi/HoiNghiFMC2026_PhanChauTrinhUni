@@ -1,6 +1,6 @@
 Supplementary data of the vn-soc-audit manuscript (Multimedia Appendices 3-7).
 Built by scripts/build_supplement.py from frozen, pre-run data only; no main-study model output was read.
-Build time (UTC): 2026-11-27T15:01:27Z.
+Build time (UTC): 2026-11-27T15:02:14Z.
 Foreign guidelines: only values, citations and locations are given (system, source, version_date, value,
 locator); no passage of a foreign guideline is reproduced. MoH atoms: value, page and the short verbatim
 span that anchors the atom; no MoH document is reproduced.
