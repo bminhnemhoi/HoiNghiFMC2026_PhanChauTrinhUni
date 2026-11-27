@@ -1,0 +1,49 @@
+table,key,members
+combos,artemether-lumefantrine,artemether + lumefantrine
+combos,pyronaridine-artesunate,pyronaridine + artesunate
+combos,quinine+clindamycin,quinine + clindamycin
+combos,BPaLM,bedaquiline + pretomanid + linezolid + moxifloxacin
+combos,BPaL,bedaquiline + pretomanid + linezolid
+combos,atovaquone-proguanil,atovaquone + proguanil
+combos,artesunate-amodiaquine,artesunate + amodiaquine
+combos,artesunate-mefloquine,artesunate + mefloquine
+combos,artesunate+sulfadoxine-pyrimethamine,artesunate + sulfadoxine-pyrimethamine
+combos,amoxicillin-clavulanate,amoxicillin + clavulanic-acid
+combos,ampicillin-sulbactam,ampicillin + sulbactam
+combos,piperacillin-tazobactam,piperacillin + tazobactam
+combos,cefoperazone-sulbactam,cefoperazone + sulbactam
+combos,ceftazidime-avibactam,ceftazidime + avibactam
+combos,ceftolozane-tazobactam,ceftolozane + tazobactam
+combos,sacubitril-valsartan,sacubitril + valsartan
+combos,co-trimoxazole,sulfamethoxazole + trimethoprim
+adjunct_drugs,paracetamol,
+adjunct_drugs,retinol,
+adjunct_drugs,pyridoxine,
+adjunct_drugs,thiamine,
+adjunct_drugs,cyanocobalamin,
+adjunct_drugs,ascorbic-acid,
+adjunct_drugs,vitamin-d,
+adjunct_drugs,folic-acid,
+adjunct_drugs,zinc,
+adjunct_drugs,oral-rehydration-salts,
+adjunct_drugs,ferrous-sulfate,
+adjunct_drugs,ferrous-fumarate,
+adjunct_drugs,ferrous-gluconate,
+adjunct_drugs,calcium-carbonate,
+adjunct_drugs,sodium-chloride,
+adjunct_drugs,ringer-lactate,
+adjunct_drugs,omeprazole,
+adjunct_drugs,esomeprazole,
+adjunct_drugs,pantoprazole,
+adjunct_drugs,ranitidine,
+adjunct_drugs,famotidine,
+adjunct_drugs,cimetidine,
+adjunct_drugs,ondansetron,
+adjunct_drugs,metoclopramide,
+adjunct_drugs,domperidone,
+adjunct_drugs,diphenhydramine,
+adjunct_drugs,chlorpheniramine,
+adjunct_drugs,cetirizine,
+adjunct_drugs,loratadine,
+adjunct_drugs,promethazine,
+adjunct_drugs,lactulose,

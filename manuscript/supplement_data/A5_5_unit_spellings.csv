@@ -1,0 +1,555 @@
+spelling_normalized,canonical_unit
+%,%
+/microlit,/uL
+/min,/min
+/mm3,/uL
+/phút,/min
+/ul,/uL
+/µl,/uL
+amp,ampoule
+ampoule,ampoule
+ampoules,ampoule
+amps,ampoule
+beats/min,/min
+bpm,/min
+breaths/min,/min
+bách phân vị,percentile
+bản sao/ml,copies/mL
+calo/kg,kcal/kg
+calo/kg/ngày,kcal/kg/day
+calo/ngày,kcal/day
+capsule,capsule
+capsules,capsule
+cell/mm3,/uL
+cells/mm3,/uL
+cells/ul,/uL
+cells/µl,/uL
+centile,percentile
+chu kì/phút,/min
+chu kỳ/phút,/min
+chỉ số,index
+ck/phút,/min
+cm,cm
+cm h20,cmH2O
+cm h2o,cmH2O
+cm nước,cmH2O
+cm2,cm2
+cmh20,cmH2O
+cmh2o,cmH2O
+copies per ml,copies/mL
+copies/ml,copies/mL
+copy/ml,copies/mL
+cp/ml,copies/mL
+cps/ml,copies/mL
+day,day
+days,day
+days per week,days/week
+days/week,days/week
+degree,°
+degree c,°C
+degrees,°
+degrees c,°C
+doses/day,times/day
+drop,drop
+drops,drop
+drops/min,drops/min
+g,g
+g%,g/dL
+g/24 giờ,g/day
+g/24 h,g/day
+g/24h,g/day
+g/day,g/day
+g/dl,g/dL
+g/g,g/g
+g/giờ,g/h
+g/h,g/h
+g/hr,g/h
+g/kg,g/kg
+g/kg/24 giờ,g/kg/day
+g/kg/24h,g/kg/day
+g/kg/day,g/kg/day
+g/kg/lần,g/kg
+g/kg/ngày,g/kg/day
+g/l,g/L
+g/l tiểu cầu,10^9/L
+g/liều,g
+g/lần,g
+g/ngay,g/day
+g/ngày,g/day
+gam,g
+gam/ngày,g/day
+gio,h
+giây,s
+giò,h
+giọt,drop
+giọt/ph,drops/min
+giọt/phút,drops/min
+giờ,h
+giờ/lần,h
+giờ/ngày,h/day
+giờ/tuần,h/week
+gram,g
+gram/ngày,g/day
+grams,g
+gtt/min,drops/min
+gói,sachet
+gói/ngày,sachet/day
+h,h
+h/day,h/day
+h/week,h/week
+hour,h
+hours,h
+hr,h
+hrs,h
+index,index
+international units,IU
+iu,IU
+iu per ml,IU/mL
+iu/day,IU/day
+iu/h,IU/h
+iu/kg,IU/kg
+iu/kg/day,IU/kg/day
+iu/kg/h,IU/kg/h
+iu/kg/ngày,IU/kg/day
+iu/l,U/L
+iu/ml,IU/mL
+iu/ngày,IU/day
+kcal,kcal
+kcal/day,kcal/day
+kcal/kg,kcal/kg
+kcal/kg/day,kcal/kg/day
+kcal/kg/ngày,kcal/kg/day
+kcal/ngày,kcal/day
+kcalo/kg,kcal/kg
+kcalo/kg/ngày,kcal/kg/day
+kcalo/ngày,kcal/day
+kg,kg
+kg/m2,kg/m2
+kg/month,kg/month
+kg/tháng,kg/month
+kg/tuần,kg/week
+kg/week,kg/week
+kpa,kPa
+l,l
+l/kg,L/kg
+l/min,L/min
+l/ph,L/min
+l/phút,L/min
+lan/ngay,times/day
+lan/tuan,times/week
+lit,l
+lit/phut,L/min
+liters/min,L/min
+litres/min,L/min
+liều/ngày,times/day
+log,log10
+log copies/ml,log10 copies/mL
+log iu/ml,log10 IU/mL
+log10,log10
+log10 copies/ml,log10 copies/mL
+log10 iu/ml,log10 IU/mL
+log10 ui/ml,log10 IU/mL
+lpm,L/min
+lân/ngày,times/day
+lít,l
+lít/min,L/min
+lít/ph,L/min
+lít/phút,L/min
+lần,times
+lần mỗi ngày,times/day
+lần thở/phút,/min
+lần xịt,puff
+lần/24 giờ,times/day
+lần/24h,times/day
+lần/ngày,times/day
+lần/năm,times/year
+lần/ph,/min
+lần/phút,/min
+lần/tháng,times/month
+lần/tuần,times/week
+lọ,ampoule
+m2,m2
+mcg,ug
+mcg/24h,ug/day
+mcg/day,ug/day
+mcg/dl,ug/dL
+mcg/giờ,ug/h
+mcg/h,ug/h
+mcg/kg,ug/kg
+mcg/kg/giờ,ug/kg/h
+mcg/kg/h,ug/kg/h
+mcg/kg/min,ug/kg/min
+mcg/kg/ph,ug/kg/min
+mcg/kg/phút,ug/kg/min
+mcg/l,ug/L
+mcg/liều,ug
+mcg/lần,ug
+mcg/min,ug/min
+mcg/ml,ug/mL
+mcg/ngày,ug/day
+mcg/phút,ug/min
+mcmol/l,umol/L
+meq,mEq
+meq/giờ,mEq/h
+meq/h,mEq/h
+meq/kg,mEq/kg
+meq/l,mEq/L
+meq/l/24 giờ,mEq/L/day
+meq/l/24h,mEq/L/day
+meq/l/day,mEq/L/day
+meq/l/giờ,mEq/L/h
+meq/l/h,mEq/L/h
+meq/l/hr,mEq/L/h
+meq/l/ngày,mEq/L/day
+meq/phút,mEq/min
+mg,mg
+mg base/kg,mg/kg
+mg base/kg/ngày,mg/kg/day
+mg base/ngày,mg/day
+mg%,mg/dL
+mg/1 lần,mg
+mg/24 giờ,mg/day
+mg/24 h,mg/day
+mg/24h,mg/day
+mg/24hr,mg/day
+mg/d,mg/day
+mg/day,mg/day
+mg/dl,mg/dL
+mg/dose,mg
+mg/g,mg/g
+mg/gio,mg/h
+mg/giờ,mg/h
+mg/h,mg/h
+mg/hour,mg/h
+mg/hr,mg/h
+mg/kg,mg/kg
+mg/kg/24 giờ,mg/kg/day
+mg/kg/24h,mg/kg/day
+mg/kg/d,mg/kg/day
+mg/kg/day,mg/kg/day
+mg/kg/dose,mg/kg
+mg/kg/gio,mg/kg/h
+mg/kg/giờ,mg/kg/h
+mg/kg/h,mg/kg/h
+mg/kg/hour,mg/kg/h
+mg/kg/hr,mg/kg/h
+mg/kg/liều,mg/kg
+mg/kg/lần,mg/kg
+mg/kg/min,mg/kg/min
+mg/kg/ngày,mg/kg/day
+mg/kg/phút,mg/kg/min
+mg/kg/tuần,mg/kg/week
+mg/kg/week,mg/kg/week
+mg/l,mg/L
+mg/liều,mg
+mg/lần,mg
+mg/m2,mg/m2
+mg/m2 da,mg/m2
+mg/m2/24 giờ,mg/m2/day
+mg/m2/24h,mg/m2/day
+mg/m2/day,mg/m2/day
+mg/m2/liều,mg/m2
+mg/m2/lần,mg/m2
+mg/m2/ngày,mg/m2/day
+mg/m2/tuần,mg/m2/week
+mg/min,mg/min
+mg/mmol,mg/mmol
+mg/ngay,mg/day
+mg/ngày,mg/day
+mg/ph,mg/min
+mg/phút,mg/min
+microgram,ug
+microgram/kg,ug/kg
+microgram/kg/min,ug/kg/min
+micrograms,ug
+micrograms/kg,ug/kg
+micrograms/kg/min,ug/kg/min
+micromol/l,umol/L
+mili giây,ms
+miligiây,ms
+milligram,mg
+milligrams,mg
+million international units,MIU
+million iu,MIU
+million units,MIU
+min,min
+min/day,min/day
+min/week,min/week
+mins,min
+minute,min
+minutes,min
+miu,MIU
+miu/day,MIU/day
+miu/l,mIU/L
+miu/ml,mIU/mL
+miu/ngày,MIU/day
+ml,ml
+ml/1 phút,ml/min
+ml/24 giờ,ml/day
+ml/24 h,ml/day
+ml/24h,ml/day
+ml/day,ml/day
+ml/gio,ml/h
+ml/giờ,ml/h
+ml/h,ml/h
+ml/hour,ml/h
+ml/hr,ml/h
+ml/kg,ml/kg
+ml/kg/gio,ml/kg/h
+ml/kg/giờ,ml/kg/h
+ml/kg/h,ml/kg/h
+ml/kg/hour,ml/kg/h
+ml/kg/hr,ml/kg/h
+ml/kg/min,ml/kg/min
+ml/kg/phút,ml/kg/min
+ml/kg/tiếng,ml/kg/h
+ml/liều,ml
+ml/lần,ml
+ml/min,ml/min
+ml/min per 1.73 m2,mL/min/1.73m2
+ml/min per 1.73m2,mL/min/1.73m2
+"ml/min/1,73 m2",mL/min/1.73m2
+"ml/min/1,73m2",mL/min/1.73m2
+ml/min/1.73 m2,mL/min/1.73m2
+ml/min/1.73m2,mL/min/1.73m2
+ml/min/1.73m2/year,mL/min/1.73m2/year
+ml/min/year,mL/min/year
+ml/ngay,ml/day
+ml/ngày,ml/day
+ml/ph,ml/min
+"ml/ph/1,73 m2",mL/min/1.73m2
+"ml/ph/1,73m2",mL/min/1.73m2
+ml/ph/1.73 m2,mL/min/1.73m2
+ml/ph/1.73m2,mL/min/1.73m2
+ml/phút,ml/min
+"ml/phút/1,73 m2",mL/min/1.73m2
+"ml/phút/1,73 m2/năm",mL/min/1.73m2/year
+"ml/phút/1,73m2",mL/min/1.73m2
+"ml/phút/1,73m2/năm",mL/min/1.73m2/year
+ml/phút/1.73 m2,mL/min/1.73m2
+ml/phút/1.73m2,mL/min/1.73m2
+ml/phút/năm,mL/min/year
+mm,mm
+mm hg,mmHg
+mmhg,mmHg
+mmol,mmol
+mmol/day,mmol/day
+mmol/giờ,mmol/h
+mmol/h,mmol/h
+mmol/kg,mmol/kg
+mmol/l,mmol/L
+mmol/l/24 giờ,mmol/L/day
+mmol/l/24h,mmol/L/day
+mmol/l/day,mmol/L/day
+mmol/l/giờ,mmol/L/h
+mmol/l/h,mmol/L/h
+mmol/l/hr,mmol/L/h
+mmol/l/ngày,mmol/L/day
+mmol/mol,mmol/mol
+mmol/ngày,mmol/day
+month,month
+months,month
+months old,month
+mos,month
+mosm/kg,mOsm/kg
+mosm/l,mOsm/L
+mosmol/kg,mOsm/kg
+mosmol/l,mOsm/L
+ms,ms
+msec,ms
+mu,MIU
+mui/l,mIU/L
+mui/ml,mIU/mL
+mét,m
+nang,capsule
+nang/ngày,capsule/day
+ng/kg/min,ng/kg/min
+ng/kg/phút,ng/kg/min
+ng/l,ng/L
+ng/ml,ng/mL
+ngay,day
+ngày,day
+ngày tuổi,day
+ngày/lần,day
+ngày/tuần,days/week
+nhát,puff
+nhát xịt,puff
+nhát/24 giờ,puff/day
+nhát/lần,puff
+nhát/ngày,puff/day
+nhịp thở/phút,/min
+nhịp/ph,/min
+nhịp/phút,/min
+năm,year
+năm tuổi,year
+năm/lần,year
+oc,°C
+percentile,percentile
+pg/kg/min,pg/kg/min
+pg/kg/phút,pg/kg/min
+pg/ml,pg/mL
+phut,min
+phút,min
+phút/lần,min
+phút/ngày,min/day
+phút/tuần,min/week
+puff,puff
+puffs,puff
+sachet,sachet
+sachets,sachet
+sec,s
+second,s
+seconds,s
+secs,s
+tablet,tablet
+tablet/day,tablet/day
+tablets,tablet
+tablets/day,tablet/day
+tb/mm3,/uL
+tb/ul,/uL
+tb/µl,/uL
+th centile,percentile
+th percentile,percentile
+thang,month
+tháng,month
+tháng tuổi,month
+tháng/lần,month
+times,times
+times daily,times/day
+times/day,times/day
+times/month,times/month
+times/week,times/week
+times/year,times/year
+tiếng,h
+tiếng đồng hồ,h
+triệu iu,MIU
+triệu u,MIU
+triệu ui,MIU
+triệu đv,MIU
+triệu đơn vị,MIU
+triệu đơn vị/ngày,MIU/day
+tuan,week
+tuoi,year
+tuôi,year
+tuần,week
+tuần tuổi,week
+tuần/lần,week
+tuổi,year
+tế bào/microlit,/uL
+tế bào/mm3,/uL
+tế bào/ul,/uL
+tế bào/µl,/uL
+u/h,IU/h
+u/kg,IU/kg
+u/kg/h,IU/kg/h
+u/l,U/L
+ug,ug
+ug/day,ug/day
+ug/dl,ug/dL
+ug/giờ,ug/h
+ug/h,ug/h
+ug/kg,ug/kg
+ug/kg/giờ,ug/kg/h
+ug/kg/h,ug/kg/h
+ug/kg/min,ug/kg/min
+ug/kg/ph,ug/kg/min
+ug/kg/phút,ug/kg/min
+ug/l,ug/L
+ug/min,ug/min
+ug/ml,ug/mL
+ug/ngày,ug/day
+ug/phút,ug/min
+ui,IU
+ui per ml,IU/mL
+ui/day,IU/day
+ui/giờ,IU/h
+ui/h,IU/h
+ui/kg,IU/kg
+ui/kg/giờ,IU/kg/h
+ui/kg/h,IU/kg/h
+ui/kg/ngày,IU/kg/day
+ui/l,U/L
+ui/lần,IU
+ui/ml,IU/mL
+ui/ngày,IU/day
+umol/l,umol/L
+units,IU
+units/day,IU/day
+units/h,IU/h
+units/kg,IU/kg
+units/kg/h,IU/kg/h
+vial,ampoule
+vién,tablet
+vién/ngay,tablet/day
+vién/ngày,tablet/day
+viên,tablet
+viên nang,capsule
+viên/24 giờ,tablet/day
+viên/lần,tablet
+viên/ngày,tablet/day
+week,week
+weeks,week
+wk,week
+wks,week
+x 10^9/l,10^9/L
+x109/l,10^9/L
+x10^9/l,10^9/L
+xịt,puff
+xịt/24 giờ,puff/day
+xịt/ngày,puff/day
+year,year
+years,year
+years old,year
+yr,year
+yrs,year
+°,°
+° c,°C
+°c,°C
+°f,°F
+µg,ug
+µg/24 giờ,ug/day
+µg/day,ug/day
+µg/dl,ug/dL
+µg/giờ,ug/h
+µg/h,ug/h
+µg/kg,ug/kg
+µg/kg/giờ,ug/kg/h
+µg/kg/h,ug/kg/h
+µg/kg/min,ug/kg/min
+µg/kg/ph,ug/kg/min
+µg/kg/phút,ug/kg/min
+µg/l,ug/L
+µg/liều,ug
+µg/lần,ug
+µg/min,ug/min
+µg/ml,ug/mL
+µg/ngày,ug/day
+µg/phút,ug/min
+µmol/l,umol/L
+º,°
+º c,°C
+ºc,°C
+ºf,°F
+× 10^9/l,10^9/L
+×10^9/l,10^9/L
+đv,IU
+đv/giờ,IU/h
+đv/kg,IU/kg
+đv/kg/giờ,IU/kg/h
+đv/kg/ngày,IU/kg/day
+đv/l,U/L
+đv/ngày,IU/day
+đơn vị,IU
+đơn vị/giờ,IU/h
+đơn vị/kg,IU/kg
+đơn vị/kg/giờ,IU/kg/h
+đơn vị/kg/ngày,IU/kg/day
+đơn vị/l,U/L
+đơn vị/lần,IU
+đơn vị/ngày,IU/day
+độ,°
+độ c,°C
+độ f,°F
+ống,ampoule
+ống/ngày,ampoule/day
+‰,‰

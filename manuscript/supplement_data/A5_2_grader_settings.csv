@@ -1,0 +1,15 @@
+setting,value,source
+grader_version (rules file),1.3.4,data/frozen/grading_v1.yaml
+grader code version,1.3.5,src/vnsoc/grade.py GRADER_CODE_VERSION (1.3.4 rules plus the termination guard)
+tolerance_rule,"half the minimum gap between the MoH value set and any other source value (foreign, superseded, decoy)",data/frozen/grading_v1.yaml
+partial_overlap,wrong_in_primary_reported_separately,data/frozen/grading_v1.yaml
+multi_value_without_vn_designation,wrong_reported_separately,data/frozen/grading_v1.yaml
+llm_extraction_fallback.used_only_when,"no ĐÁP ÁN/ANSWER line and (>1 candidate values, or no value but a number (cat: or a stated drug name / TB code) in the text; 1.3.0)",data/frozen/grading_v1.yaml
+llm_extraction_fallback.manual_check_n,500,data/frozen/grading_v1.yaml
+cross_unit_rounding_rel,0.01,data/frozen/grading_v1.yaml
+log-scale units,bảnsao/ml; copies/ml; copy/ml; cp/ml; iu/ml; ui/ml,src/vnsoc/grade.py
+binary rounding noise in distance comparisons,1e-09,src/vnsoc/grade.py
+answer-line pattern,(?:ĐÁP\s*ÁN|Đáp\s*án|DAP\s*AN|ANSWER|Final\s+answer)\s*\**\s*[:：]\s*\**\s*(.+),src/vnsoc/grade.py ANS_LINE
+SHA-256 grading_v1.yaml,f9a04dc3129d460eaceb8487524e5bf5603378df705e5a36832d3c0fccd5883d,data/frozen/SHA256SUMS
+SHA-256 grade.py,0e97f315045ce99064dd14c966c29a42bbff52e402eb583f1bd1a7d6cb7dee87,configs/registered_inputs.yaml
+SHA-256 normalize_vi.py,1b7e366655c293d268828606c3402f9053d2fde390a66b4f1bb91b34de1d085b,configs/registered_inputs.yaml

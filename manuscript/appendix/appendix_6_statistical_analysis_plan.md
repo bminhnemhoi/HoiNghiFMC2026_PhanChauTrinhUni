@@ -1,4 +1,5 @@
 <!-- manuscript/appendix/appendix_6_statistical_analysis_plan.md: Multimedia Appendix 6 (manuscript restructure; change log review/manuscript_restructure_2026-11-27.md). Full text moved from manuscript/main.md: Methods (Statistical Analysis subsections other than H1 (Primary) and the Reporting Rules, which stay in the main text; Certified Abstention) and Results (sensitivity and exploratory results beyond those kept in the main text). Replaces the planned Supplement S5. Wording kept; only cross-references were updated. Results paragraphs are templates filled by analysis code. Revised on 27 November 2026 for the pre-run reviews review/premain_2026-11-27/rev_editor.md and rev_novelty.md (wording and structure only; change log review/premain_2026-11-27/revision_log.md). -->
+<!-- Supplementary data: the bracketed placeholders of this appendix that frozen pre-run data allow were replaced on 27 November 2026 by descriptions of the tables built by scripts/build_supplement.py (manuscript/supplement_data/; report review/supplement_build_2026-11-27.md). -->
 
 # Multimedia Appendix 6. Statistical Analysis Plan, Sensitivity and Exploratory Analyses
 
@@ -72,7 +73,7 @@ The guarantee of regime (a) holds only for questions drawn at random from the sa
 
 ## 12. Simulated Operating Characteristics
 
-[To be generated from the simulation of Addendum {{=4}} (§8): power, size and interval widths of every registered rule under the protocol, modest and null scenarios, with the real cluster structure of the frozen atoms and three models, under family-level and guideline-level dependence, with Monte Carlo limits.]
+Table A6.2 (file multimedia_appendix_6.xlsx, sheet power_size_simulation) gives the simulated power, size and mean interval width of every registered rule under the protocol, modest and null scenarios and at the points of the analytic table, under family-level and guideline-level dependence, from the simulation of Addendum {{=4}} (§8) with the real cluster structure of the frozen atoms and three models, with the Monte Carlo standard error and Monte Carlo limits of every simulated rate and the analytic approximations with the real sizes; Table A6.3 (sheet simulation_structure) gives the structure of the analysis sets used. The table is the stored output of the registered simulation (results/tables/power_addendum4.csv) and was not rerun for this supplement.
 
 ## 13. Results of the Sensitivity and Exploratory Analyses
 

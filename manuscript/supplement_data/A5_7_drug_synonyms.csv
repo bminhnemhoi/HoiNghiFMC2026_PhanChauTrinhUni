@@ -1,0 +1,523 @@
+inn_or_regimen_key,aliases
+artemether-lumefantrine,artemether-lumefantrin; coartem; riamet
+artemether,
+lumefantrine,lumefantrin
+pyronaridine-artesunate,pyronaridin-artesunat; pyramax
+pyronaridine,pyronaridin
+artesunate,artesunat
+dihydroartemisinin-piperaquine,dihydroartemisinin-piperaquin; dha-ppq; dha-piperaquine; dha-piperaquin; arterakine; eurartesim
+primaquine,primaquin; pimaquin
+tafenoquine,tafenoquin; krintafel; arakoda
+quinine,quinin
+clindamycin,clindamycine
+chloroquine,cloroquin; chloroquin; chloroquine phosphate; chloroquin phosphat; cloroquin phosphat
+adrenaline,adrenalin; epinephrine; epinephrin
+bedaquiline,bedaquilin; bdq
+pretomanid,~Pa@2
+linezolid,lzd
+moxifloxacin,moxifloxacine; moxyfloxacin; moxyfloxacine; mfx
+tenofovir-disoproxil,tenofovir disoproxil; tenofovir disoproxil fumarate; tenofovir disoproxil fumarat; tenofovir df; tdf
+tenofovir-alafenamide,tenofovir alafenamide; tenofovir alafenamid; tenofovir alafenamide fumarate; tenofovir alafenamid fumarat; taf
+entecavir,entecavir; etv
+dolutegravir,dolutegravir; dtg
+lamivudine,lamivudin; 3tc
+emtricitabine,emtricitabin; ftc
+efavirenz,efavirenz; efv
+isoniazid,izoniazid; isoniazide; inh; ~h; ~hh
+rifampicin,rifampin; rifampicine
+pyrazinamide,pyrazinamid; pyrazynamid; pza; ~z
+ethambutol,emb; ~e
+rifapentine,rifapentin; rpt
+levofloxacin,levofloxacine; lfx
+clofazimine,clofazimin; cfz
+cycloserine,cycloserin; ~cs
+delamanid,delamanid; dlm
+mefloquine,mefloquin
+atovaquone-proguanil,atovaquon-proguanil; malarone
+atovaquone,atovaquon
+proguanil,
+doxycycline,doxycyclin; doxycillin
+alteplase,rt-pa; actilyse
+tenecteplase,tnk-tpa
+ceftazidime,ceftazidim
+meropenem,mpm
+co-trimoxazole,cotrimoxazol; co-trimoxazol; trimethoprim-sulfamethoxazole; tmp-smx; bactrim; cotrimoxazole; sulfamethoxazole-trimethoprim; sulfamethoxazol-trimethoprim; trimethoprim-sulfamethoxazol; smx-tmp; trimoxazol; trimoxazole
+azithromycin,azithromycine; azithromycin
+chloramphenicol,cloramphenicol
+amikacin,amikacine; ~am
+prothionamide,prothionamid; pto
+ethionamide,ethionamid; eto
+bictegravir,bic
+nevirapine,nevirapin; nvp
+adefovir,adefovir dipivoxil; adv
+telbivudine,telbivudin; ldt
+rifabutin,rifabutine; rfb
+streptomycin,streptomycine; streptomicin; streptomicine; steptomycin; steptomycine
+kanamycin,kanamycine; ~km
+darunavir,drv
+ritonavir,rtv
+lopinavir,lpv
+atazanavir,atv
+raltegravir,raltegravir; ~RAL@2
+zidovudine,zidovudin; azt; zdv
+abacavir,abacavir; ~ABC@2
+rilpivirine,rilpivirin; rpv
+artesunate-amodiaquine,artesunat-amodiaquin; as-aq; asaq
+amodiaquine,amodiaquin
+artesunate-mefloquine,artesunat-mefloquin; as-mq; asmq
+sulfadoxine-pyrimethamine,sulfadoxin-pyrimethamin; fansidar
+amoxicillin,amoxicillin; amoxicilin; amoxycillin; amoxicillin trihydrate; amoxycilin
+clavulanic-acid,acid clavulanic; axit clavulanic; clavulanic acid; clavulanat; clavulanate; clavulanic; kali clavulanat; potassium clavulanate
+amoxicillin-clavulanate,amoxicillin-acid clavulanic; amoxicilin-acid clavulanic; amoxicillin-axit clavulanic; amoxicillin-clavulanic acid; amoxicillin-clavulanat; amoxicilin-clavulanat; amoxicillin clavulanic; co-amoxiclav; amoxiclav; augmentin; amx-clv
+ampicillin,ampicillin; ampicilin; ampixilin
+sulbactam,
+ampicillin-sulbactam,ampicillin-sulbactam; ampicilin-sulbactam; unasyn
+benzylpenicillin,penicillin g; penicilin g; benzyl penicillin; benzylpenicilin; benzyl penicilin; penicillin; penicilin; penicillin g natri; penicillin g kali; crystalline penicillin
+benzathine-benzylpenicillin,benzathine penicillin; benzathin penicilin; benzathin penicillin; benzathine penicillin g; penicillin g benzathine; benzathin benzylpenicilin; benzathine benzylpenicillin; benzathin penicilin g; extencillin; extencilin
+procaine-benzylpenicillin,procaine penicillin; procain penicilin; penicillin g procaine; procain penicillin
+phenoxymethylpenicillin,penicillin v; penicilin v; phenoxymethylpenicilin
+oxacillin,oxacilin
+cloxacillin,cloxacillin; cloxacilin
+dicloxacillin,dicloxacillin; dicloxacilin
+nafcillin,nafcillin; nafcilin
+piperacillin,piperacillin; piperacilin
+tazobactam,
+piperacillin-tazobactam,piperacillin-tazobactam; piperacilin-tazobactam; pip-tazo; tazocin
+cefalexin,cephalexin; cefalexine; cephalexine
+cefazolin,cefazolin; cephazolin; cefazoline
+cefuroxime,cefuroxim; cefuroxime axetil
+cefaclor,
+cefprozil,
+cefoxitin,cefoxitin; cefoxitine
+cefotaxime,cefotaxim
+ceftriaxone,ceftriaxon; ceftriazon; ceftrixone; ceftrixon
+cefepime,cefepim
+cefixime,cefixim
+cefpodoxime,cefpodoxim; cefpodoxime proxetil
+cefdinir,
+cefditoren,cefditoren; cefditoren pivoxil
+cefoperazone,cefoperazon
+cefoperazone-sulbactam,cefoperazon-sulbactam
+ceftaroline,ceftarolin; ceftaroline fosamil
+ceftolozane,ceftolozan
+ceftolozane-tazobactam,ceftolozan-tazobactam
+avibactam,
+ceftazidime-avibactam,ceftazidim-avibactam
+cefpirome,cefpirom
+imipenem,imipenem; imipenem-cilastatin; imipenem cilastatin; imipenem-cilastatine; ipm-cln; imp-cln; tienam
+ertapenem,
+doripenem,
+aztreonam,
+gentamicin,gentamicin; gentamycin; gentamicine
+tobramycin,tobramycin; tobramycine
+netilmicin,netilmicine; neltimicin
+capreomycin,capreomycin; capreomycine; ~cm
+clarithromycin,clarithromycin; clarithromycine; clarythomycin
+erythromycin,erythromycin; erythromycine; erythromicin
+roxithromycin,roxithromycin; roxithromycine
+spiramycin,spiramycin; spiramycine
+tetracycline,tetracyclin
+minocycline,minocycline; minocyclin
+tigecycline,tigecycline; tigecyclin
+ciprofloxacin,ciprofloxacin; ciprofloxacine
+ofloxacin,ofloxacin; ofloxacine
+norfloxacin,norfloxacin; norfloxacine
+pefloxacin,pefloxacin; pefloxacine
+gatifloxacin,gatifloxacin; gatifloxacine; gfx
+nalidixic-acid,acid nalidixic; nalidixic acid; axit nalidixic
+vancomycin,vancomycin; vancomycine
+teicoplanin,teicoplanin; teicoplanine
+daptomycin,daptomycin; daptomycine
+colistin,colistin; colistine; colimycin; polymyxin e; colistimethate; colistimethat
+polymyxin-b,polymyxin b
+fosfomycin,fosfomycin; fosfomycine
+nitrofurantoin,nitrofurantoine
+metronidazole,metronidazol
+tinidazole,tinidazole; tinidazol
+trimethoprim,trimethoprim; trimethoprime
+sulfamethoxazole,sulfamethoxazole; sulfamethoxazol; smx
+sulfadiazine,sulfadiazine; sulfadiazin
+terizidone,terizidone; terizidon; trd
+para-aminosalicylic-acid,para-aminosalicylic-acid; para-aminosalicylic acid; acid para-aminosalicylic; p-aminosalicylic acid; axit para-aminosalicylic; ~PAS@2
+oseltamivir,oseltamivir; tamiflu; oseltamivir phosphate
+zanamivir,
+baloxavir,baloxavir; baloxavir marboxil
+peramivir,
+aciclovir,acyclovir
+valaciclovir,valaciclovir; valacyclovir
+famciclovir,
+ganciclovir,ganciclovir; gancyclovir
+valganciclovir,
+ribavirin,ribavirin; ribavirine; rbv
+sofosbuvir,sofosbuvir; sof; sovaldi
+velpatasvir,velpatasvir; vel
+daclatasvir,daclatasvir; dcv; daklinza
+ledipasvir,ledipasvir; ldv
+glecaprevir,glecaprevir; gle
+pibrentasvir,pibrentasvir; pib
+voxilaprevir,voxilaprevir; vox
+elbasvir,elbasvir; ebr
+grazoprevir,grazoprevir; gzr; gazoprevir
+interferon-alfa,interferon alfa; interferon alpha; ifn-alfa; ifn alpha
+peginterferon-alfa,peginterferon alfa; peginterferon; peg-interferon; peg-ifn; pegylated interferon; interferon pegylat; peg ifn alfa
+stavudine,stavudine; stavudin; d4t
+etravirine,etravirin
+elvitegravir,
+tipranavir,
+saquinavir,
+fluconazole,fluconazole; fluconazol
+itraconazole,itraconazole; itraconazol
+voriconazole,voriconazole; voriconazol
+posaconazole,posaconazol
+ketoconazole,ketoconazole; ketoconazol
+amphotericin-b,amphotericin b; amphotericine b; amphotericin; amphotericin b deoxycholate; liposomal amphotericin b; amphotericin b liposome; amphotericin b liposomal
+flucytosine,flucytosine; flucytosin
+nystatin,nystatin; nystatine
+clotrimazole,clotrimazole; clotrimazol; clitrimazole
+miconazole,miconazole; miconazol; micronazole
+albendazole,albendazol
+mebendazole,mebendazol
+praziquantel,
+ivermectin,ivermectin; ivermectine
+pyrimethamine,pyrimethamine; pyrimethamin
+folinic-acid,acid folinic; axit folinic; folinic acid; calci folinat; calcium folinate; leucovorin
+sacubitril,
+valsartan,
+sacubitril-valsartan,sacubitril/valsartan; arni; entresto
+losartan,losartan; losartan kali; losartan potassium; losatan
+irbesartan,
+candesartan,
+telmisartan,
+olmesartan,
+captopril,
+enalapril,
+lisinopril,
+perindopril,
+ramipril,
+imidapril,
+benazepril,
+quinapril,
+trandolapril,
+bisoprolol,
+carvedilol,
+metoprolol,metoprolol; metoprolol succinat; metoprolol succinate; metoprolol tartrat; metoprolol tartrate
+nebivolol,
+atenolol,
+propranolol,propranolol; propanolol
+labetalol,
+esmolol,
+acebutolol,
+nadolol,
+sotalol,
+amlodipine,amlodipine; amlodipin
+nifedipine,nifedipine; nifedipin; nifedipine retard; nifedipin retard
+felodipine,felodipin
+lercanidipine,lercanidipin
+lacidipine,lacidipine; lacidipin
+nicardipine,nicardipine; nicardipin
+nimodipine,nimodipine; nimodipin
+diltiazem,
+verapamil,
+methyldopa,methyldopa; alpha-methyldopa; alpha methyldopa; metyldopa; aldomet
+clonidine,clonidine; clonidin
+hydralazine,hydralazine; hydralazin
+urapidil,
+nitroprusside,natri nitroprussid; nitroprussid; sodium nitroprusside; natri nitroprusiat
+isosorbide-dinitrate,isosorbid dinitrat; isosorbide dinitrate; isdn
+isosorbide-mononitrate,isosorbid mononitrat; isosorbide mononitrate; ismn
+nitroglycerin,nitroglycerin; nitroglycerine; glyceryl trinitrate; trinitrin
+furosemide,furosemide; furosemid; lasix
+bumetanide,bumetanide; bumetanid
+torasemide,torsemide; torasemid; torsemid
+spironolactone,spironolactone; spironolacton
+eplerenone,eplerenon
+hydrochlorothiazide,hydrochlorothiazide; hydroclorothiazid; hydrochlorothiazid; hctz
+indapamide,indapamide; indapamid
+chlortalidone,chlorthalidone; chlorthalidon; clorthalidon; chlortalidon
+acetazolamide,acetazolamide; acetazolamid
+tolvaptan,
+dapagliflozin,
+empagliflozin,
+canagliflozin,
+ertugliflozin,
+digoxin,digoxin; digoxine
+ivabradine,ivabradin
+milrinone,milrinone; milrinon
+levosimendan,
+vasopressin,vasopressin; vasopressine
+noradrenaline,noradrenalin; norepinephrine; norepinephrin; nor-adrenalin; levophed
+dopamine,dopamin
+dobutamine,dobutamin
+isoprenaline,isoprenalin; isoproterenol; isoprenalin hydroclorid
+secnidazole,secnidazol
+spectinomycin,spectinomycine; spectinomycin hydroclorid
+econazole,econazol
+ornidazole,ornidazol
+sitafloxacin,sitafloxacine
+pristinamycin,pristinamycine
+josamycin,josamycine
+dequalinium,dequalinium chloride; dequalinium clorid
+tioconazole,tioconazol
+butoconazole,butoconazol
+terconazole,terconazol
+ceftizoxime,ceftizoxim
+sodium-nitrite,natri nitrit; sodium nitrite
+amiodarone,amiodaron; cordarone; cordaron
+lidocaine,lidocain; xylocain; xylocaine; lignocaine; lignocain
+atropine,atropin; atropin sulfat; atropine sulfate; atropin sulphat
+ranolazine,ranolazin
+atorvastatin,
+rosuvastatin,
+simvastatin,
+pravastatin,
+fluvastatin,
+lovastatin,
+pitavastatin,
+ezetimibe,ezetimibe; ezetimib
+fenofibrate,fenofibrate; fenofibrat
+gemfibrozil,
+aspirin,aspirin; acid acetylsalicylic; acetylsalicylic acid; axit acetylsalicylic; aspirine; aspégic
+clopidogrel,
+ticagrelor,ticargrelor
+prasugrel,
+cilostazol,
+dipyridamole,dipyridamole; dipyridamol
+heparin,heparin; heparine; unfractionated heparin; heparin không phân đoạn; heparin tiêu chuẩn; ufh
+enoxaparin,enoxaparin; enoxaparine; lovenox
+nadroparin,nadroparin; fraxiparin; fraxiparine; nadroparine
+fondaparinux,
+warfarin,warfarin; wafarin; warrfarin; coumadin
+acenocoumarol,acenocoumarol; sintrom; acenocoumarin
+dabigatran,dabigatran; dabigatran etexilate; dabigatran etexilat
+rivaroxaban,
+apixaban,
+edoxaban,edoxaban; endoxaban
+protamine,protamine; protamin; protamin sulfat; protamine sulfate; protamin sulphat
+idarucizumab,
+andexanet-alfa,andexanet alfa; andexanet
+prothrombin-complex-concentrate,prothrombin-complex-concentrate; prothrombin complex concentrate; phức hợp prothrombin; pcc; phức hợp prothrombin cô đặc; 4f-pcc
+phytomenadione,vitamin k1; phytonadione; phytomenadion; phytonadion
+tranexamic-acid,acid tranexamic; axit tranexamic; tranexamic acid; transamin
+insulin,insulin; insulin người; human insulin; insulin thường; regular insulin; insulin regular; insulin nph; nph; insulin isophane; isophane insulin; insulin glargine; glargine; insulin detemir; detemir; insulin degludec; degludec; insulin aspart; insulin lispro; lispro; insulin glulisine; glulisine; insulin analog; insulin analogue; glargin; glulisin
+metformin,metformin; metformine; metformin hcl; metformin xr
+gliclazide,gliclazide; gliclazid; gliclazide mr; gliclazid mr
+glimepiride,glimepiride; glimepirid
+glibenclamide,glyburide; glibenclamid; glyburid
+glipizide,glipizide; glipizid
+repaglinide,repaglinide; repaglinid
+acarbose,acarbose; acarbos
+pioglitazone,pioglitazone; pioglitazon
+sitagliptin,
+vildagliptin,vildagligtin
+saxagliptin,
+linagliptin,linagliptin; linaglipin
+alogliptin,
+liraglutide,liraglutide; liraglutid
+dulaglutide,dulaglutid
+semaglutide,semaglutid
+exenatide,exenatid
+orlistat,
+phentermine,phentermine; phentermin
+levothyroxine,levothyroxine; levothyroxin; l-thyroxin; l-thyroxine
+allopurinol,
+febuxostat,
+colchicine,colchicin
+salbutamol,salbutamol; albuterol; ventolin
+terbutaline,terbutaline; terbutalin
+fenoterol,
+ipratropium,ipratropium; ipratropium bromide; ipratropium bromid
+tiotropium,tiotropium; tiotropium bromide; tiotropium bromid; spiriva
+umeclidinium,
+glycopyrronium,glycopyronium; glycopyrronium bromide; glycopyrrolate; glycopyrrolat
+aclidinium,
+indacaterol,
+olodaterol,
+vilanterol,
+formoterol,
+salmeterol,
+budesonide,budesonide; budesonid; pulmicort
+fluticasone,fluticasone propionate; fluticason; fluticason propionat; fluticasone furoate; fluticason furoat
+beclometasone,beclomethasone; beclometason; beclomethason; beclometasone dipropionate
+theophylline,theophylline; theophyllin; theophylin
+aminophylline,aminophylline; aminophyllin; diaphyllin
+doxofylline,doxofyllin
+roflumilast,
+acetylcysteine,n-acetylcystein; acetylcystein; n-acetylcysteine; n-acetyl cystein; n acetylcystein
+carbocisteine,carbocystein; carbocistein; carbocysteine
+montelukast,montelukeast
+prednisolone,prednisolon
+prednisone,prednisone; prednison
+methylprednisolone,methylprednisolon; methylprednisone; solu-medrol; methyl prednisolon; methylprednison; solumedrol; methyprednisolon
+hydrocortisone,hydrocortison; hydrocortison hemisuccinat; hydrocortisone hemisuccinate; hydrocortisone sodium succinate
+dexamethasone,dexamethasone; dexamethason; dexamethasone phosphate; dexamethason phosphat; dexamathasone
+betamethasone,betamethasone; betamethason
+paracetamol,paracetamol; acetaminophen; paracetamon
+ibuprofen,
+diclofenac,
+morphine,morphin; morphin sulfat; morphine sulfate
+fentanyl,
+tramadol,
+codeine,codein
+ketamine,ketamin
+propofol,
+thiopental,thiopental; thiopental natri; thiopentone; thiopenton
+diazepam,diazepam; seduxen
+midazolam,midazolam; medazolam; mydazolam
+lorazepam,
+clonazepam,
+phenobarbital,phenobarbital; phenobarbitan; phenobarbitone; gardenal; luminal
+phenytoin,phenytoin; phenytoine
+valproate,valproic acid; acid valproic; axit valproic; natri valproat; sodium valproate; valproat
+levetiracetam,
+carbamazepine,carbamazepin
+haloperidol,
+diphenhydramine,diphenhydramin; dimedrol; dimedron
+chlorpheniramine,chlorpheniramine; chlorpheniramin; clorpheniramin; chlorphenamine; chlorphenamin
+promethazine,promethazin; pipolphen; pipolphene
+cetirizine,cetirizin
+loratadine,loratadin
+omeprazole,omeprazole; omeprazol
+esomeprazole,esomeprazol
+pantoprazole,pantoprazol
+ranitidine,ranitidin
+famotidine,famotidin
+cimetidine,cimetidin
+metoclopramide,metoclopramid; primperan
+domperidone,domperidon
+ondansetron,
+lactulose,lactulose; lactulos
+oral-rehydration-salts,oral-rehydration-salts; oresol; ors; oral rehydration salts; oral rehydration solution; dung dịch bù nước điện giải; ors nồng độ thấp; ors giảm áp lực thẩm thấu
+zinc,zinc; kẽm gluconat; kẽm sulfat; zinc sulfate; zinc gluconate; zinc sulphate
+sevelamer,sevelamer; sevelamer carbonat; sevelamer carbonate
+calcium-carbonate,calci carbonat; canxi carbonat; calcium carbonate
+cinacalcet,
+calcitriol,
+alfacalcidol,
+sodium-polystyrene-sulfonate,natri polystyren sulfonat; sodium polystyrene sulfonate; kayexalate; natripolystyren sulfonat; kayexalat
+calcium-polystyrene-sulfonate,calci polystyren sulfonat; calcium polystyrene sulfonate; kalimate; kalimat
+sodium-zirconium-cyclosilicate,natri zirconium cyclosilicat; sodium zirconium cyclosilicate; lokelma
+patiromer,
+epoetin,erythropoietin; epoetin alfa; epoetin beta; epoetin alpha; rhu-epo; rhuepo
+darbepoetin-alfa,darbepoetin alfa; darbepoetin
+methoxy-polyethylene-glycol-epoetin-beta,methoxy polyethylene glycol-epoetin beta; mircera
+iron-sucrose,sắt sucrose; iron sucrose; sắt sucrose tĩnh mạch
+ferrous-sulfate,sắt sulfat; ferrous sulfate; sắt (ii) sulfat; ferrous sulphate
+ferrous-fumarate,sắt fumarat; ferrous fumarate
+ferrous-gluconate,sắt gluconat; ferrous gluconate
+folic-acid,acid folic; axit folic; folic acid
+cyclophosphamide,cyclophosphamide; cyclophosphamid; cyclophosphamide iv; endoxan; cyclophophamide
+mycophenolate-mofetil,mycophenolat mofetil; mycophenolate mofetil; mmf; cellcept; mycophenolate; mycophenolat
+mycophenolic-acid,acid mycophenolic; mycophenolic acid; mycophenolat natri; mycophenolate sodium; myfortic
+tacrolimus,
+ciclosporin,cyclosporine; cyclosporin; ciclosporine; cyclosporin a
+azathioprine,azathioprine; azathioprin
+rituximab,
+hydroxychloroquine,hydroxychloroquin; hydroxycloroquin
+human-normal-immunoglobulin,human-normal-immunoglobulin; immunoglobulin; immunoglobuline; globulin miễn dịch; gammaglobulin; gamma globulin; ivig; immune globulin; immunoglobulin tĩnh mạch; globulin miễn dịch tĩnh mạch
+hepatitis-b-immunoglobulin,hepatitis-b-immunoglobulin; hbig; globulin miễn dịch viêm gan b; immunoglobulin viêm gan b; hepatitis b immunoglobulin; hepatitis b immune globulin
+tetanus-immunoglobulin,tetanus-immunoglobulin; tig; htig; globulin miễn dịch kháng độc tố uốn ván; tetanus immunoglobulin; tetanus immune globulin; human tetanus immunoglobulin
+tetanus-antitoxin,tetanus-antitoxin; huyết thanh kháng độc tố uốn ván; tetanus antitoxin; huyết thanh chống uốn ván
+human-albumin,albumin người; human albumin; albumin 20%; albumin 5%; albumin 25%
+sodium-chloride,natri clorid; natri clorua; natriclorua; natriclorid; nacl; sodium chloride; normal saline; nước muối sinh lý; muối sinh lý; dung dịch muối sinh lý
+ringer-lactate,ringer lactat; ringer lactate; ringer's lactate; ringerlactat; ringerlactate; lactated ringer; lactated ringer's; dung dịch ringer lactat; hartmann
+mannitol,mannitol; manitol
+potassium-chloride,kali clorid; kali chlorid; kali chloride; kali clorua; kcl; potassium chloride
+sodium-bicarbonate,natri bicarbonat; natri bicarbonate; natribicarbonat; natribicarbonate; natri hydrocarbonat; sodium bicarbonate; nahco3; bicarbonat natri
+calcium-gluconate,calci gluconat; calcium gluconate; canxi gluconat; calcium gluconat; gluconat calci
+calcium-chloride,calci clorid; calcium chloride; canxi clorid; calciclorua; calci clorua; canxi clorua; calcium clorid
+magnesium-sulfate,magie sulphat; magie sulfat; magnesi sulfat; magnesi sulphat; magnesium sulfate; magnesium sulphate; mgso4; magie sunfat; magnesium sulfat
+hydroxyethyl-starch,hydroxyethyl-starch; hydroxyethyl starch; hes; hydroxyethyl tinh bột
+dextran,dextran; dextran 40; dextran 70
+gelatin,gelatin; gelatine; gelofusine; gelatin succinyl; gelofusin
+activated-charcoal,than hoạt tính; than hoạt; activated charcoal; antipois
+sorbitol,
+pralidoxime,pralidoxim; pam; 2-pam; pralidoxim clorid; pralidoxime chloride
+naloxone,naloxon
+flumazenil,flumazenil; anexate; anexat
+fomepizole,fomepizole; fomepizol; 4-methylpyrazole
+ethanol,ethanol; ethanol 40%; ethanol 10%
+methylthioninium-chloride,xanh methylen; xanh methylene; methylene blue; xanh metylen; methylthioninium chloride
+hydroxocobalamin,hydroxocobalamin; hydroxocobalamine; cyanokit
+sodium-thiosulfate,natri thiosulfat; sodium thiosulfate; natri thiosulphat; thiosulfat natri; thiosulfate; thiosulfat
+amyl-nitrite,amyl nitrit; amyl nitrite
+dimercaprol,dimercaprol; british anti-lewisite
+succimer,succimer; dmsa; acid dimercaptosuccinic; dimercaptosuccinic acid
+unithiol,unithiol; dmps; sodium dimercaptopropanesulphonate; dimercaptopropanesulphonate; dimercaptopropanesulphonat
+sodium-calcium-edetate,cana2edta; calci dinatri edta; edetate calcium disodium; calcium disodium edta; ca-edta; edta calci
+penicillamine,penicillamin; d-penicillamin; d-penicillamine
+glucagon,
+octreotide,octreotide; octreotid
+neostigmine,neostigmin; prostigmin; prostigmine
+pyridoxine,pyridoxine; pyridoxin; vitamin b6; pyridoxin hydroclorid
+thiamine,vitamin b1; thiamin
+silibinin,silibinin; silybin
+silymarin,
+snake-antivenom,huyết thanh kháng nọc rắn; huyết thanh kháng nọc; kháng nọc rắn; antivenom; snake antivenom; htknr; htkn
+lipid-emulsion,nhũ dịch lipid; lipid emulsion; intralipid; lipofundin; intralipid 20%
+retinol,vitamin a; retinol palmitat; retinyl palmitate
+indometacin,indometacin; indomethacin; indomethacine
+naproxen,
+metolazone,metolazon
+amiloride,amilorid
+relebactam,
+lixisenatide,lixisenatid
+canakinumab,
+pancuronium,
+probenecid,
+bisacodyl,
+amobarbital,
+chlorpromazine,chlorpromazin; clorpromazin; aminazin
+pethidine,pethidin; meperidine; meperidin; dolargan; dolosal
+vitamin-d,vitamin d; vitamin d3; vitamin d2; cholecalciferol; colecalciferol; ergocalciferol
+ascorbic-acid,vitamin c; acid ascorbic; axit ascorbic; ascorbic acid
+cyanocobalamin,vitamin b12; cyanocobalamine; mecobalamin
+citicoline,citicoline; citicolin
+cerebrolysin,
+piracetam,
+vinpocetine,vinpocetine; vinpocetin
+memantine,memantine; memantin
+donepezil,
+desmopressin,desmopressin; desmopressine
+roxadustat,
+daprodustat,
+icodextrin,icodextrin; icodextrine
+methotrexate,methotrexate; methotrexat
+nicotine,nicotin; liệu pháp thay thế nicotin; nicotine replacement therapy; miếng dán nicotin
+bupropion,
+metamizole,analgin; metamizol; novalgin; dipyrone; dipyron
+vecuronium,
+pipecuronium,pipercuronium
+everolimus,
+anakinra,
+quetiapine,quetiapine; quetiapin
+gabapentin,
+pregabalin,
+duloxetine,duloxetin
+amitriptyline,amitriptyline; amitriptylin
+fluoxetine,fluoxetin
+tizanidine,tizanidin
+baclofen,
+bedaquiline+pretomanid+linezolid,bpal
+bedaquiline+pretomanid+linezolid+moxifloxacin,bpalm
+bedaquiline+delamanid+linezolid+clofazimine,bdlc
+bedaquiline+pretomanid+moxifloxacin+pyrazinamide,bpamz
+bedaquiline+pretomanid+pyrazinamide,bpaz
+tenofovir-disoproxil+lamivudine+dolutegravir,tld
+tenofovir-disoproxil+lamivudine+efavirenz,tle
+bictegravir+emtricitabine+tenofovir-alafenamide,biktarvy
+tenofovir-disoproxil+emtricitabine,truvada
+tenofovir-alafenamide+emtricitabine,descovy
+darunavir+ritonavir,drv/r
+lopinavir+ritonavir,lpv/r; kaletra; aluvia
+atazanavir+ritonavir,atv/r
+sofosbuvir+velpatasvir,epclusa
+sofosbuvir+ledipasvir,harvoni; sof/led
+sofosbuvir+daclatasvir,sof/dac
+glecaprevir+pibrentasvir,mavyret; maviret
+sofosbuvir+velpatasvir+voxilaprevir,vosevi
+elbasvir+grazoprevir,zepatier
+fenoterol+ipratropium,berodual
+ipratropium+salbutamol,combivent
+isoniazid+rifapentine,3hp; 1hp
+tenofovir-disoproxil|tenofovir-alafenamide,tenofovir
+enoxaparin|nadroparin,lmwh; heparin trọng lượng phân tử thấp; heparin tlpt thấp; heparin phân tử lượng thấp; low molecular weight heparin; low-molecular-weight heparin

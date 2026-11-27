@@ -1,0 +1,2 @@
+file_in_repository,copy,sha256,sha256_registered,use
+scripts/workflows/prompts/answer_extraction.md,prompts/answer_extraction.txt,82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e,82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e,"fixed prompt of the AI agent that extracts the answer string of responses without an answer line and with several candidate values; it shows the question and the output, never a reference value; the extracted string is graded by the same rules"

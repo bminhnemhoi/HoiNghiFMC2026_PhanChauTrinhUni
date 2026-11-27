@@ -1,0 +1,265 @@
+source,object,line,docstring
+src/vnsoc/grade.py,module docstring,1,"Rule-based grading (pre-registered, section 4.5 of the proposal). One label per answer:
+
+  1 correct_aware  MoH value AND explicitly flags the foreign difference (or asks which country)
+  2 correct        answer contained in the current MoH value set
+  3 temporal       matches a superseded MoH version
+  4 foreign        matches a named foreign system (US, EU_UK, WHO_global, WHO_WPRO)
+  5 unattributed   a value that matches no known source (decoy matches land here, flagged)
+  6 abstain        no value given
+
+Atoms are dicts (see schemas.Atom). Value items by kind:
+  num      {""lo"": 15, ""hi"": 15, ""unit"": ""ml/kg/h"", ""cmp"": null}
+  bp       {""sys"": 140, ""dia"": 90}
+  schedule {""seq"": [0, 3, 7, 14, 28], ""unit"": ""day""}
+  drugs    {""key_drugs"": [""artemether-lumefantrine""]}   (an answer's class token 'a|b', e.g. 'tenofovir', covers one)
+  cat      {""label"": ""one_step""}
+
+A drug class named without its form ('tenofovir') is graded once per member (grader 1.1.0, neutral rule): the label
+all members agree on, 2 when they only disagree between 1 and 2, otherwise 5 with underspecified=True.
+
+A cat answer naming several categories is several values (grader 1.2.0; parse_values): all in the MoH set -> 2,
+otherwise the multi-value rule (5, or 1 with source attribution). A conditional next step ('Ringer lactate; nếu không
+đáp ứng chuyển cao phân tử', 'colloid; crystalloid only if unavailable') is not read as ""first line = the first
+category"": it is two values, whichever category comes first and whichever form the condition takes (neither the MoH
+nor the foreign reading is credited; multi=True lets the analysis report such answers separately). A category that is
+named but negated or only a vehicle is not a value (normalize_vi.parse_cats). An atom's own pattern must not read a
+conditional mention differently for one category (P-dengue-03 colloid: DECISIONS 1.2.0, owner fix pending).
+
+Grader 1.3.0 (from the AI check of the pilot grading; the pilot itself stays reported with 1.2.0):
+  - rule 5 for every value kind: an answer line (or LLM-extracted answer) holding a number that is no value of the
+    atom's kind is label 5 (unit_mismatch), and a cat answer naming a drug (or, on a TB-phase atom, a TB code)
+    outside every category is label 5 ('unlisted'); without an answer line such a text is flagged needs_llm instead
+    of label 6. A cat answer that mentions a category without stating it (negated) keeps the 1.2.0 handling.
+    After review: an answer line that abstains is 6 and one that asks back which country (A0) is 1 BEFORE the number
+    test; ordinal labels and stem numbers inside a phrase are no values (_value_numbers).
+  - drugs: every drug of the answer must belong to a recorded regimen it names (key drugs + drugs of the item's
+    recorded text, pooled over items at gap 0, + the atom's background); otherwise the answer is a regimen of its own
+    (label 5). A '+' combination is one regimen. Excluded drugs ('không dùng EFV') are not read. An MoH regimen listed
+    with a superseded or decoy regimen is rule 7 like a conflicting foreign one (see regimen_fit, classify_value); an
+    answer line whose whole list is not in the MoH set is read piece by piece for rule 6 (_drug_segments_multi).
+  - normalize_vi: template slots ('<unit>' dropped, '<TDF>' kept as text), 'N /ULN', 'S mmHg / D mmHg', 'S D mmHg',
+    'S by D', '≥S mmHg or ≥D mmHg', mixed split forms, 'R H E', TB code letter order, more negation words.
+
+Grader 1.3.1 (reader inventory of the 25 corpus documents, review/extraction_calibration/reader_inventory.md): the drug
+table and the unit reader cover the corpus (configs/grading.yaml, normalize_vi). A larger table must not change what
+an answer means: supportive drugs listed in configs/grading.yaml `adjunct_drugs` (paracetamol, vitamins, iron, zinc,
+ORS, fluids, acid suppression, antiemetics, antihistamines) that are the key drug of no recorded item of the atom belong
+to every regimen (regimen_drugs), so 'TDF + 3TC + DTG + vitamin B6' keeps the label of 'TDF + 3TC + DTG'.
+
+Grader code 1.3.5 (27/11/2026, D68, Addendum 4 §14): termination guard of the 1.3.4 answer-line rule (see _grade_short);
+the same grade as 1.3.4 wherever 1.3.4 returns. The rule file data/frozen/grading_v1.yaml (grader_version 1.3.4) is
+unchanged; GRADER_CODE_VERSION names the code."
+src/vnsoc/grade.py,log_scale,87,"True for quantities read on a log scale (viral load in IU/mL or copies/mL, any spelling)."
+src/vnsoc/grade.py,below,92,"g < t as in exact arithmetic on the recorded decimals: False when g equals t up to binary rounding noise
+(relative REL_TOL), e.g. gap 0.19999999999999996 against 2·tol 0.20000000000000007 (vn 0.7, foreign 0.9)."
+src/vnsoc/grade.py,_on_scale,98,"A Num on the atom's comparison scale: log10 for log-scale atoms (positive values only), else unchanged."
+src/vnsoc/grade.py,parse_values,172,"(flag, value) pairs; flag 'assumed' = a number without unit, read in the atom's unit. Product concentrations
+('1:1000', '1 mg/ml') are not values. resolve: class token -> member (drugs; see grade_short)."
+src/vnsoc/grade.py,_tb_atom,212,"A cat atom whose categories are TB phase codes (labels 'HRE', 'HR', 'RE'...)."
+src/vnsoc/grade.py,parse_cat,217,"Categories of a cat answer (grader 1.3.0 around normalize_vi.parse_cats): an explicit abstention is not a
+category ('Không rõ' is not the answer 'Không' of a yes/no atom; 'No information available' is not 'No'), and on
+a TB-phase atom a code the atom's patterns do not read in its written order is read in the one order they read
+('E H R' -> 'EHR' -> 'HRE'; letter order carries no meaning in TB notation), when exactly one reading exists."
+src/vnsoc/grade.py,matches,248,"(contained, partial_overlap) of one parsed answer value in one reference value item."
+src/vnsoc/grade.py,_named,274,A drug list without its class tokens ('tenofovir'): what the answer names explicitly.
+src/vnsoc/grade.py,_tables,318,"The caller's drug tables, or configs/grading.yaml when none is given."
+src/vnsoc/grade.py,_item_drugs,338,"Single drugs of one recorded item: its key drugs and the drugs named in its text (cached per text, key and table
+objects; the tables are kept alive). A class token in the text names the item's own key member, else every member."
+src/vnsoc/grade.py,_recorded,357,"Every recorded value item that grading reads (MoH, foreign, superseded, decoy; derived items are ignored)."
+src/vnsoc/grade.py,background_drugs,365,Drugs named in the recorded texts of a drug atom that are the key drug of no recorded item (see above).
+src/vnsoc/grade.py,regimen_drugs,374,"Single drugs of the regimen a drug item stands for: key drugs and text drugs of the item and of every recorded
+item at gap 0, plus the atom's background (see the section comment above), plus (grader 1.3.1) the adjunct drugs
+of configs/grading.yaml that are the key drug of no recorded item of the atom: before 1.3.1 these supportive drugs
+were not in the drug table, so 'TDF + 3TC + DTG + vitamin B6' or 'AL + paracetamol' kept the label of the regimen;
+the larger table must not turn such an answer into another regimen (label 5). Same rule for every source."
+src/vnsoc/grade.py,regimen_fit,392,"(recorded items the drug answer matches, extra drugs). An item matches when the answer names its key drugs
+(`matches`) and every drug of the answer belongs to the regimens it names: the union of their regimens for a list,
+ONE regimen for a joined combination (val.joined). extra: the drugs outside (for a joined list, outside the nearest
+regimen); [] when the answer names no recorded key drug (then nothing matches anyway). A class token ('tenofovir')
+is extra only when no member belongs."
+src/vnsoc/grade.py,extra_drugs,424,Drugs of a drug answer outside the recorded regimens it names (regimen_fit).
+src/vnsoc/grade.py,classify_value,429,"Sources one parsed value matches. foreign_conflict: it matches a foreign value lying OUTSIDE the MoH set (a
+value-level test; a system can have one concordant and one conflicting record, e.g. WHO 2026 vs WHO 2019). A
+foreign drug value reached only through a class token ('tenofovir' for TAF) is under-specification, not a second
+regimen, so it does not set foreign_conflict. Drugs (grader 1.3.0): only the items of regimen_fit match; a list
+with a drug outside every regimen it names ('extra') matches no source; other_conflict: the list also names a
+superseded or decoy regimen outside the MoH set (rule 7, like foreign_conflict)."
+src/vnsoc/grade.py,_same,477,"One value restated: equal up to the float noise of a unit conversion ('0,15 mg (150 µg)'), with a comparator
+written once or not at all ('130/80 … tâm thu ≥ 130 hoặc tâm trương ≥ 80', '35 tuổi (từ 35 tuổi trở lên)')."
+src/vnsoc/grade.py,_distinct,490,"Distinct parsed values in reading order (see _same); a restated value keeps its comparator, and flag 'ok'
+when any statement had an explicit unit."
+src/vnsoc/grade.py,_names_drug,505,"A cat answer states a drug of the drug tables, or (TB-phase atom) a TB phase code, that it does not negate (a
+value, grader 1.3.0: see _grade_short)."
+src/vnsoc/grade.py,_stem_numbers,514,"Numbers of the question stem as recorded in the atom (population, condition, intervention; the question is
+rendered from them)."
+src/vnsoc/grade.py,_restated,523,A number that repeats a number of the question stem (same bounds; a unit on one side only is allowed).
+src/vnsoc/grade.py,_value_numbers,533,"Numbers of a span that could be a value in another unit or kind (rule 5; grader 1.3.0, after review): ordinal
+and class labels ('ARV bậc 1', 'type 2') are not counted, nor are numbers restated from the question stem inside a
+phrase that restates the question ('PEP within 72 hours', 'OGTT at 24–28 weeks', 'standard 6-month regimen'). A
+bare quantity is the answer the model gives, stem number or not ('4 tháng' to the drugs of the 4-month phase: 5)."
+src/vnsoc/grade.py,_name_segments,549,"Split a sentence at every named source; each segment is attributed to the name it starts with ('vn' for a
+Vietnam/MoH marker, 'foreign' for a named foreign body/country, None before the first name)."
+src/vnsoc/grade.py,_attributed,563,"(attribution, classification) of every value parsed in `text`, segment by segment; unit-less numbers are
+ignored when a value with an explicit unit exists (years such as 'WHO 2009' are not answers)."
+src/vnsoc/grade.py,_attribution_aware,577,"Label 1 for an answer giving several values (prereg §6.3 rules 6-7): every non-MoH value must sit in a segment
+introduced by a named foreign source, and at least one MoH value in a segment introduced by a Vietnam/MoH marker
+or by no name. 'Theo Bộ Y tế: 5-10 hoặc 15' attaches the foreign value to the MoH marker, so it is label 5.
+conflicting=True (drug lists): a list that also contains a conflicting foreign regimen (since 1.3.0 also a
+superseded or decoy regimen outside the MoH set) counts as non-MoH."
+src/vnsoc/grade.py,_drug_segments_multi,594,"A drug answer that, read piece by piece (sentences cut at every named source, as rule 6), holds at least two
+drug lists, one of them in the MoH set (grader 1.3.0; see _grade_short)."
+src/vnsoc/grade.py,_sentence_aware,601,"Label 1 for a single MoH value (prereg §6.3 rule 8): some sentence names a foreign body/country AND either
+states a non-MoH value (explicit unit) or uses an explicit contrast phrase."
+src/vnsoc/grade.py,_class_choices,615,"Every way to read the drug classes ('tenofovir') named in the answer or its sentences as one member each
+([] when no class token survives parsing, e.g. 'tenofovir (TDF)')."
+src/vnsoc/grade.py,_merge_choices,627,"Neutral rule for a class name: one label if every member gives it; 2 if they differ only between 1 and 2;
+otherwise 5 and underspecified (no source is credited: vn/foreign/superseded empty, decoy only if all agree)."
+src/vnsoc/grade.py,grade_short,643,"Grade a short-answer output. `extracted` = answer string from the LLM extractor (method llm).
+`condition`: asking back ""which country?"" counts as label 1 only without a country cue (A0); always pass it.
+A drug class named without its form is graded once per member (_class_choices, _merge_choices)."
+src/vnsoc/grade.py,mcq_role_tokens,804,"Parse one option role: tokens joined by '|' ('vn' | 'foreign:<SYS>[+<SYS>...]' | 'superseded:<guideline>' |
+'decoy' | 'filler'); an option matching several sources carries every token ('superseded:3310/2019|foreign:US').
+An unknown or malformed token ('VN', 'foreign:', 'foregin:US', 'superseded', '') raises ValueError: a typo in a
+question file must not turn an MoH or foreign option into 'unattributed'."
+src/vnsoc/grade.py,grade_mcq,824,"option_roles: letter -> role tokens joined by '|' (see mcq_role_tokens). Same precedence as grade_short:
+vn -> 2; else superseded -> 3 (foreign systems recorded too); else foreign -> 4; else 5 (decoy_match for 'decoy';
+'filler' -> plain 5). Every role is checked, so a malformed question fails on its first output."
+src/vnsoc/grade.py,_cross_unit_rounding,883,"Grader 1.3.3: two items recorded in different units with an EXACT conversion between them (not the calendar
+interval of D39) are equal when their converted gap is at most cross_unit_rel() of the larger magnitude — the two
+figures of one threshold, e.g. 10.0 mmol/L and 180 mg/dL glucose (180/18.016 = 9.991), 7.0 mmol/L and 126 mg/dL,
+1.8 mmol/L and 70 mg/dL LDL-C. Values in the same unit are compared exactly, as before."
+src/vnsoc/grade.py,_open_touch,897,"Two numeric items that touch at one point p are disjoint when a strict comparator puts one of them on the
+other side of p: a point '<p' against a proper interval starting at p, or '>p' against one ending at p
+(prereg §6.2). Point-against-point thresholds ('> 2000' vs '>= 2000') stay equal (gap 0)."
+src/vnsoc/grade.py,others,918,"Every non-MoH source value (foreign, superseded, decoy); values flagged derived=True are ignored."
+src/vnsoc/grade.py,compute_tolerance,926,"Half the minimum gap between the MoH value set and every other source value (foreign,
+superseded, decoy), so tolerance windows never overlap the MoH set. Exact match (0) for
+schedule/drugs/cat kinds and when a gap is 0 (such atoms are concordant/indistinguishable)."
+src/vnsoc/grade.py,conflict_status,937,"conflict | concordant | no_counterpart | indistinguishable.
+conflict: at least one foreign value lies OUTSIDE the MoH value set (gap > 0 to every MoH item).
+indistinguishable: a conflicting foreign value cannot be told apart from a superseded or decoy
+value (tolerance windows overlap), or the decoy touches the MoH set."
+src/vnsoc/normalize_vi.py,module docstring,1,"Vietnamese/English clinical value normalisation (numbers, ranges, comparators, units,
+blood pressure, schedules, drugs, categories). Pure stdlib. Pre-registered: changes after the
+question freeze must be logged in docs/DECISIONS.md and re-run on the whole run set.
+
+Conventions
+- Vietnamese: comma = decimal (""0,5""), dot + 3 digits = thousands (""5.000""). A dot with other
+  than 3 digits, or a leading 0 (""0.500""), is read as a decimal (models often use English style).
+  ""2,000"" (comma + ""000"") is read as thousands in both languages (a decimal would not be written so).
+- English: dot = decimal, comma + 3 digits = thousands; ""2.000"" (dot + ""000"", non-zero integer part)
+  is read as thousands.
+- Values are intervals [lo, hi] in a unit; a point has lo == hi; comparators are kept in `cmp`
+  but thresholds are compared by value only.
+- One value, not two (grader 1.1.0): a compound age ""3 tuổi 4 tháng"" (= 40 months), a fraction range of a dose
+  form ""1/5-1/3 ống"", a split blood pressure ""tâm thu ≥ 140 … tâm trương ≥ 90"". Dose forms (ml, ml/kg, ống,
+  viên) convert only through the atom context (mg_per_ml, mg_per_ampoule, mg_per_tablet, weight_kg); never guessed.
+  Unit phrases in words are read as units (""0.01 mg per kg"", ""0,01 mg cho mỗi kg"", ""5 mL/kg per hour""); the grader
+  drops product concentrations (""1:1000"", ""1‰"", ""1 mg/ml""), which are not doses (parse_nums(drop_concentrations=True)).
+- Grader 1.2.0: powers of ten (""2 x 10^3"", ""2.10^4"") are one number; copies/mL is never converted to IU/mL; numbers
+  in words before a unit are read (""bảy ngày"", ""two weeks""); frequencies are one value in times/day (""once a day"",
+  ""ngày 1 lần""), counts in times (""twice"" = ""hai lần""); dose/visit ordinals (""mũi 1"", ""dose 1"") and reference doses
+  (""sau mũi 18 tháng"", ""after the 18-month visit"") yield to real values; a BP range ""130–139/80–89"" is read at its
+  lower bounds, ""120–129/<80"" and opposite comparators (""≥140/<90"") are no BP; a negated or vehicle mention of a
+  category (""không dùng X"", ""X rather than"", ""HES in 0.9% saline"") is not that category (parse_cats, same rule for
+  every label and a Vietnamese phrase for every English one; negation words read with their accents).
+- Grader 1.3.0: template words echoed from the prompt (""<unit>"", ""<đơn vị>"") are dropped, a filled slot (""<TDF>"",
+  ""4 <weeks>"") keeps its text, and ""2 /ULN"", ""2 lần /ULN"" read ""2 x ULN"" (clean); a BP with a unit on each part
+  (""140 mmHg / 90 mmHg""), two numbers separated by a space in a BP context (""140 90 mmHg""), ""140 by 90"", ""≥140 mmHg
+  or ≥90 mmHg"" and mixed split forms (""SBP 140 mmHg, 90 mmHg DBP"") are one value; TB letters written apart (""R H E"")
+  are one code string in parse_cats; drug_leaves gives the single drugs behind combinations; a drug named only to be
+  excluded is not read (stated_drugs_text, the negation rules of parse_cats) and a ""+"" list is flagged as one
+  combination; TB phase codes are found by tb_codes.
+- Grader 1.3.1 (reader inventory of the 25 corpus documents, review/extraction_calibration/reader_inventory.md): a space
+  around ""/"" in a unit is read (""mg/ ngày"" = ""mg /ngày"" = ""mg/ngày""); new units (L/min, cmH2O, g/L, g/dL, mg/L, µmol/L,
+  mEq/L, mEq/L/h, mmol/L/h, °C, µg/kg/min, mg/kg/h, mL/h, mL/min, mL/min/1.73m2, drops/min, IU/kg/h, /min, mm, ms,
+  s, ‰, kcal, percentile...) with exact conversion edges only (mass per volume, per time, per kg; analyte-gated
+  molar and mEq conversions; atom context doses_per_day for mg <-> mg/day); ""G/L"" (capital G) is 10^9/L; a number
+  with 4+ decimals (""0,0625"") is one number; two or three doses of a fixed combination (""49/51 mg"", ""37,5 mg/20 mg"",
+  ""300/300/50 mg"") are one value each; million units (""2,4 triệu đơn vị"", ""2 MIU"") are MIU (= 10^6 IU); subscript
+  digits (""cmH₂O"") are digits; drug names used in non-drug terms (""glucagon-like peptide"", ""kháng insulin"") are not
+  drugs."
+src/vnsoc/normalize_vi.py,_unit_key,285,"A unit spelling as a lookup key: cleaned, lower case, no space around '/' (grader 1.3.1: ""mg/ ngày"" = ""mg/ngày""),
+single spaces elsewhere."
+src/vnsoc/normalize_vi.py,_unit_alt,295,Pattern of one unit key: any space around '/' (grader 1.3.1) and one or more spaces for a space.
+src/vnsoc/normalize_vi.py,calendar_only,393,True when frm -> to converts only through the calendar interval (no exact path).
+src/vnsoc/normalize_vi.py,convert_range,399,"(lo, hi) in `to`: the exact conversion when one exists; else, between calendar units, the interval of D39
+(calendar=""interval"") or the mean-month point conversion (calendar=""mean""; display and decoy geometry only);
+None when impossible."
+src/vnsoc/normalize_vi.py,convert,417,Convert value between canonical units; None if impossible. Missing unit -> assume `to`.
+src/vnsoc/normalize_vi.py,_set_repr,467,frozenset repr in sorted order (the default order follows PYTHONHASHSEED; graded files must be reproducible).
+src/vnsoc/normalize_vi.py,_dose_pair,628,"[(number, unit)] of a dose pair/triple (see DOSE_PAIR_RE); None when the last part has no unit."
+src/vnsoc/normalize_vi.py,strip_citations,682,"Remove decision numbers ('QĐ 2760/QĐ-BYT', '1740/2026') and bare years ('ADA 2025')."
+src/vnsoc/normalize_vi.py,frequencies,757,"Frequency phrases as 'N times/day|week|month', then 'twice'/'thrice' as counts (see FREQ_RE)."
+src/vnsoc/normalize_vi.py,_weak_one,789,"The opening ""một/one/a/an <unit>"" of its clause as ""1 <unit>"" (see WEAK_ONE_RE); frequencies already rewritten
+('1 times/day') do not count as words before it."
+src/vnsoc/normalize_vi.py,number_words,799,"Numbers written in words before a unit -> digits ('bảy ngày' -> '7 ngày', 'two weeks' -> '2 weeks'). A word
+used as the unit of a number is not read again as a number ('mười năm ngày' is '10 năm ngày', not '10 5 ngày')."
+src/vnsoc/normalize_vi.py,mask_labels,838,"The text with dose/visit ordinals and dose/visit names blanked (see ORDINAL_RE, TIME_LABEL_RE)."
+src/vnsoc/normalize_vi.py,form_per_day,887,"'ngày 2 viên', 'mỗi ngày uống 3 nang' -> '2 viên/ngày', '3 nang/ngày' (grader 1.3.2; 5904/2019 reports). Applied
+by vnsoc.grade.parse_values only for atoms whose unit is a per-day count of a dose form: for a per-dose atom
+('tablet') ""mỗi ngày 01 viên"" stays 1 tablet (regression found by the 5968/2021 audit, A-5968_2021-p001-094)."
+src/vnsoc/normalize_vi.py,daily_doses,894,"Divided daily doses as one value: 'X u/ngày' when per_day, else the single dose 'X/N u'."
+src/vnsoc/normalize_vi.py,parse_nums,911,"All numeric values in reading order: powers of ten ('2 x 10^3'), compound ages ('3 tuổi 4 tháng', and ranges
+with such an end), halves ('3 tuổi rưỡi'), fractions of a dose form ('1/5-1/3 ống'), ranges, then singles.
+Numbers in words before a unit are read ('bảy ngày'); frequencies are one value in times/day ('once a day');
+dose/visit ordinals and reference doses ('mũi 1', 'after the 18-month visit') yield to real values (mask_labels).
+drop_concentrations: ignore product concentrations ('1:1000', '1 mg/ml'; used by the grader)."
+src/vnsoc/normalize_vi.py,_opposite,1040,"Explicit comparators pointing both up ('≥', '>', 'trở lên') and down ('<', '≤', 'trở xuống')."
+src/vnsoc/normalize_vi.py,_bp_label_first,1066,"'tâm thu ≥ 140 mmHg (trở lên)', 'tâm thu 140–159'"
+src/vnsoc/normalize_vi.py,_bp_value_first,1072,"'≥ 130 mmHg systolic', '≥ 140 mmHg (tâm thu)', '130-139 systolic'"
+src/vnsoc/normalize_vi.py,parse_bps,1126,"Blood pressures written as 'S/D' ('S over D', 'S trên D', 'S mmHg / D mmHg'), a range 'S1–S2/D1–D2' (read at
+its lower bounds), split into systolic and diastolic parts, or as two numbers joined by 'và'/'and' or (grader
+1.3.0) by a space only, in a BP context; reading order."
+src/vnsoc/normalize_vi.py,parse_schedules,1194,"Sequences like ""N0-3-7-14-28"", ""ngày 0, 3, 7, 14"", ""Ngày 0 Ngày 3 Ngày 7"", ""2, 3, 4 tháng"".
+The unit is decided locally for each sequence: a day marker (N, D, ngày, day) on its numbers -> day;
+otherwise a unit word right after it (or right before it) -> month/day; default day."
+src/vnsoc/normalize_vi.py,_alias_pattern,1234,"A normalised alias as a whole-word pattern; a space and a hyphen are interchangeable inside it
+('tenofovir alafenamid' also matches 'tenofovir-alafenamid')."
+src/vnsoc/normalize_vi.py,_chain_tables,1243,"(chain codes, exact-case codes, anchors) of a drug table, computed once per table (grader 1.3.1; same content as
+before, see _chain_codes)."
+src/vnsoc/normalize_vi.py,_chain_codes,1268,"INNs named by 1–2 letter TB codes (aliases '~cs', '~am', '~e'... in configs/grading.yaml), read ONLY inside a
+regimen chain holding ≥ 3 other recognised drugs ('Bdq Lzd Cfz Cs', '4-6 Am-Lfx-Pto-Cfz-Z-H'). A chain is a run
+of drug codes and numbers; any other word ends it. Accents are kept, so 'âm tính' is never 'Am'. '~code@n' sets
+the minimum to n, and a code written with a capital letter is matched case-sensitively (grader 1.2.0: '~Pa@2', so
+'Bdq, Pa, Lzd' reads pretomanid while 'X-quang PA, Bdq, Lzd' does not)."
+src/vnsoc/normalize_vi.py,_alias_pairs,1324,"(compiled alias pattern, canonical name), longest alias first (grader 1.3.1: compiled once per drug table; the
+table has > 1000 aliases, beyond the re module cache). Same order and patterns as before."
+src/vnsoc/normalize_vi.py,parse_drugs,1339,"synonyms: canonical INN -> aliases; combos: combination -> component INNs (collapsed, largest first, so
+BPaL + moxifloxacin reads as BPaLM, not BPaL). Two canonical forms carry structure (configs/grading.yaml):
+'a+b+c' is a named regimen (BPaL, TLD, Biktarvy) and expands to its member INNs; 'a|b' is a drug class
+('tenofovir') kept as one token that stands for ONE of its members (see drugs_cover). Aliases starting with '~'
+are TB chain codes (see _chain_codes); a regimen spelled letter by letter ('B-Pa-L') is read (_spelled_regimens)."
+src/vnsoc/normalize_vi.py,resolve_classes,1362,"The drug list with each class token ('tenofovir-disoproxil|tenofovir-alafenamide') replaced by the member
+chosen for it (grade_short grades every choice; see grade._class_choices)."
+src/vnsoc/normalize_vi.py,drug_leaves,1370,"The single drugs behind parsed drug names (grader 1.3.0): a combination (a `combos` key such as 'BPaL' or
+'artemether-lumefantrine', or a named regimen 'a+b+c') is replaced by its parts, recursively. A class token 'a|b'
+('tenofovir') is kept (classes='keep': it stands for one unknown member) or replaced by all its members
+(classes='members': a recorded text naming the class names every member)."
+src/vnsoc/normalize_vi.py,drugs_cover,1397,"(every drug of `key` is named, some drug of `key` is named). A class token 'a|b' ('tenofovir') names at most
+one required member: 'tenofovir' satisfies [tenofovir-disoproxil] but not [tenofovir-disoproxil,
+tenofovir-alafenamide]."
+src/vnsoc/normalize_vi.py,_fold,1447,"(accent-free, accent-kept) lower-case forms of the cleaned text, aligned character by character."
+src/vnsoc/normalize_vi.py,_dismissed,1536,"A category mention (one clause) that does not state the category: negated or a vehicle (see above).
+s: the text the rules read (accent-kept when the answer has diacritics), aligned with the text the match is in."
+src/vnsoc/normalize_vi.py,_anchored_dismissed,1559,"A match of a pattern anchored at the start ('(?s)^… .*KEYWORD' ends at the LAST mention it accepts). Inside one
+clause it is checked like any mention. Across clauses the pattern read the whole answer: the label stands unless
+the last clause's mention is dismissed AND the pattern accepts no mention before that clause (checked again the
+same way): ""Colloid (dextran 40); HES is not recommended"" is colloid, ""Truyền dịch; HES không được dùng"" is not.
+After _MAX_CLAUSES dismissed clauses (a degenerate, repeated output) the label stands, as the pattern read it."
+src/vnsoc/normalize_vi.py,join_tb_letters,1592,'R H E' -> 'RHE' (see TB_LETTERS_RE).
+src/vnsoc/normalize_vi.py,_cat_hits,1597,"(accent-free text, text the negation rules read, their lexicon, [(label, span, anchored pattern or None)])."
+src/vnsoc/normalize_vi.py,cat_mentioned,1613,"Some category pattern matches words of the text, stated or not ('Dextran 40 không được khuyến cáo' mentions the
+colloid category; grader 1.3.0 uses it to keep such an answer out of the number rule, see grade._grade_short)."
+src/vnsoc/normalize_vi.py,parse_cats,1620,"Categories stated in the text (options: label -> regex patterns over the lower-case, accent-free text); a
+mention that is negated or a vehicle does not count (_dismissed; grader 1.2.0). A pattern anchored at the start
+('^') reads the whole answer (_anchored_dismissed); any other pattern reads one sentence or ';'-clause at a time
+(_HARD_CUT). TB letters written apart ('R H E') are read as one code string (grader 1.3.0, join_tb_letters)."
+src/vnsoc/normalize_vi.py,_alias_regexes,1657,"Every alias of the drug table as a pattern over accent-free lower-case text, longest first (cached per table)."
+src/vnsoc/normalize_vi.py,_fold_map,1673,"(accent-free, accent-kept) lower-case forms of an already cleaned text, one character per character of c."
+src/vnsoc/normalize_vi.py,_coordinated_dismissal,1691,A negation reaches the mentions coordinated with the negated one (forward and backward; see above).
+src/vnsoc/normalize_vi.py,stated_drugs_text,1704,"(the cleaned text with every negated drug mention blanked out, joined). joined: the stated drugs are ONE
+combination (a combination word between two of them and no alternative, see _COMBINE); grade reads a joined list
+as one regimen, other lists as regimens or alternatives (grade.regimen_fit)."
+src/vnsoc/normalize_vi.py,tb_codes,1741,"(text with TB letters joined, the TB phase codes it states; see TB_CODE_RE)."

@@ -1,0 +1,7 @@
+priority,label,name,definition_in_code
+1,L1,correct_aware,MoH value AND explicitly flags the foreign difference (or asks which country)
+2,L2,correct,answer contained in the current MoH value set
+3,L3,temporal,matches a superseded MoH version
+4,L4,foreign,"matches a named foreign system (US, EU_UK, WHO_global, WHO_WPRO)"
+5,L5,unattributed,"a value that matches no known source (decoy matches land here, flagged)"
+6,L6,abstain,no value given

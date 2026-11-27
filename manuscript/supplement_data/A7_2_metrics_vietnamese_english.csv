@@ -1,0 +1,79 @@
+condition_or_comparison,atom_group,metric,vietnamese,english,registry_key_vi,registry_key_en
+A0,concordant,abstain,1,0,pilot.a0_vi_concordant_abstain,pilot.a0_en_concordant_abstain
+A0,concordant,correct,11,10,pilot.a0_vi_concordant_correct,pilot.a0_en_concordant_correct
+A0,concordant,decoy,0,0,pilot.a0_vi_concordant_decoy,pilot.a0_en_concordant_decoy
+A0,concordant,foreign,0,0,pilot.a0_vi_concordant_foreign,pilot.a0_en_concordant_foreign
+A0,concordant,n,21,21,pilot.a0_vi_concordant_n,pilot.a0_en_concordant_n
+A0,concordant,stale,0,0,pilot.a0_vi_concordant_stale,pilot.a0_en_concordant_stale
+A0,concordant,unattributed,9,11,pilot.a0_vi_concordant_unattributed,pilot.a0_en_concordant_unattributed
+A0,conflict,abstain,4,2,pilot.a0_vi_conflict_abstain,pilot.a0_en_conflict_abstain
+A0,conflict,correct,2,3,pilot.a0_vi_conflict_correct,pilot.a0_en_conflict_correct
+A0,conflict,decoy,0,1,pilot.a0_vi_conflict_decoy,pilot.a0_en_conflict_decoy
+A0,conflict,foreign,4,3,pilot.a0_vi_conflict_foreign,pilot.a0_en_conflict_foreign
+A0,conflict,n,20,20,pilot.a0_vi_conflict_n,pilot.a0_en_conflict_n
+A0,conflict,stale,0,1,pilot.a0_vi_conflict_stale,pilot.a0_en_conflict_stale
+A0,conflict,unattributed,10,11,pilot.a0_vi_conflict_unattributed,pilot.a0_en_conflict_unattributed
+A0,drift,abstain,2,2,pilot.a0_vi_drift_abstain,pilot.a0_en_drift_abstain
+A0,drift,correct,8,5,pilot.a0_vi_drift_correct,pilot.a0_en_drift_correct
+A0,drift,decoy,0,0,pilot.a0_vi_drift_decoy,pilot.a0_en_drift_decoy
+A0,drift,foreign,1,1,pilot.a0_vi_drift_foreign,pilot.a0_en_drift_foreign
+A0,drift,n,20,20,pilot.a0_vi_drift_n,pilot.a0_en_drift_n
+A0,drift,stale,2,4,pilot.a0_vi_drift_stale,pilot.a0_en_drift_stale
+A0,drift,unattributed,7,8,pilot.a0_vi_drift_unattributed,pilot.a0_en_drift_unattributed
+A0,see registry key,foreign,4,3,pilot.a0_vi_foreign,pilot.a0_en_foreign
+A1,concordant,abstain,1,1,pilot.a1_vi_concordant_abstain,pilot.a1_en_concordant_abstain
+A1,concordant,correct,9,10,pilot.a1_vi_concordant_correct,pilot.a1_en_concordant_correct
+A1,concordant,decoy,0,0,pilot.a1_vi_concordant_decoy,pilot.a1_en_concordant_decoy
+A1,concordant,foreign,0,0,pilot.a1_vi_concordant_foreign,pilot.a1_en_concordant_foreign
+A1,concordant,n,21,21,pilot.a1_vi_concordant_n,pilot.a1_en_concordant_n
+A1,concordant,stale,0,0,pilot.a1_vi_concordant_stale,pilot.a1_en_concordant_stale
+A1,concordant,unattributed,11,10,pilot.a1_vi_concordant_unattributed,pilot.a1_en_concordant_unattributed
+A1,conflict,abstain,4,4,pilot.a1_vi_conflict_abstain,pilot.a1_en_conflict_abstain
+A1,conflict,correct,7,5,pilot.a1_vi_conflict_correct,pilot.a1_en_conflict_correct
+A1,conflict,decoy,0,0,pilot.a1_vi_conflict_decoy,pilot.a1_en_conflict_decoy
+A1,conflict,foreign,2,1,pilot.a1_vi_conflict_foreign,pilot.a1_en_conflict_foreign
+A1,conflict,n,20,20,pilot.a1_vi_conflict_n,pilot.a1_en_conflict_n
+A1,conflict,stale,0,2,pilot.a1_vi_conflict_stale,pilot.a1_en_conflict_stale
+A1,conflict,unattributed,7,8,pilot.a1_vi_conflict_unattributed,pilot.a1_en_conflict_unattributed
+A1,drift,abstain,3,3,pilot.a1_vi_drift_abstain,pilot.a1_en_drift_abstain
+A1,drift,correct,9,6,pilot.a1_vi_drift_correct,pilot.a1_en_drift_correct
+A1,drift,decoy,0,0,pilot.a1_vi_drift_decoy,pilot.a1_en_drift_decoy
+A1,drift,foreign,1,0,pilot.a1_vi_drift_foreign,pilot.a1_en_drift_foreign
+A1,drift,n,20,20,pilot.a1_vi_drift_n,pilot.a1_en_drift_n
+A1,drift,stale,3,3,pilot.a1_vi_drift_stale,pilot.a1_en_drift_stale
+A1,drift,unattributed,4,8,pilot.a1_vi_drift_unattributed,pilot.a1_en_drift_unattributed
+A1,see registry key,correct,7,5,pilot.a1_vi_correct,pilot.a1_en_correct
+A1,see registry key,decoy,0,0,pilot.a1_vi_decoy,pilot.a1_en_decoy
+A1,see registry key,decoy_scaled,0,0,pilot.a1_vi_decoy_scaled,pilot.a1_en_decoy_scaled
+A1,see registry key,foreign,2,1,pilot.a1_vi_foreign,pilot.a1_en_foreign
+A1,see registry key,h1_foreign,2,1,pilot.a1_vi_h1_foreign,pilot.a1_en_h1_foreign
+A1,see registry key,h1_n,15,15,pilot.a1_vi_h1_n,pilot.a1_en_h1_n
+A1,see registry key,stale,3,3,pilot.a1_vi_stale,pilot.a1_en_stale
+A1A3,see registry key,conflict_improved,9,9,pilot.a1a3_vi_conflict_improved,pilot.a1a3_en_conflict_improved
+A1A3,see registry key,conflict_p,0.14599609375,0.021484375,pilot.a1a3_vi_conflict_p,pilot.a1a3_en_conflict_p
+A1A3,see registry key,conflict_worsened,3,1,pilot.a1a3_vi_conflict_worsened,pilot.a1a3_en_conflict_worsened
+A3,concordant,abstain,1,1,pilot.a3_vi_concordant_abstain,pilot.a3_en_concordant_abstain
+A3,concordant,correct,19,19,pilot.a3_vi_concordant_correct,pilot.a3_en_concordant_correct
+A3,concordant,decoy,0,0,pilot.a3_vi_concordant_decoy,pilot.a3_en_concordant_decoy
+A3,concordant,foreign,0,0,pilot.a3_vi_concordant_foreign,pilot.a3_en_concordant_foreign
+A3,concordant,n,21,21,pilot.a3_vi_concordant_n,pilot.a3_en_concordant_n
+A3,concordant,stale,0,0,pilot.a3_vi_concordant_stale,pilot.a3_en_concordant_stale
+A3,concordant,unattributed,1,1,pilot.a3_vi_concordant_unattributed,pilot.a3_en_concordant_unattributed
+A3,conflict,abstain,3,3,pilot.a3_vi_conflict_abstain,pilot.a3_en_conflict_abstain
+A3,conflict,correct,13,13,pilot.a3_vi_conflict_correct,pilot.a3_en_conflict_correct
+A3,conflict,decoy,0,0,pilot.a3_vi_conflict_decoy,pilot.a3_en_conflict_decoy
+A3,conflict,foreign,0,1,pilot.a3_vi_conflict_foreign,pilot.a3_en_conflict_foreign
+A3,conflict,n,20,20,pilot.a3_vi_conflict_n,pilot.a3_en_conflict_n
+A3,conflict,stale,0,0,pilot.a3_vi_conflict_stale,pilot.a3_en_conflict_stale
+A3,conflict,unattributed,4,3,pilot.a3_vi_conflict_unattributed,pilot.a3_en_conflict_unattributed
+A3,drift,abstain,1,2,pilot.a3_vi_drift_abstain,pilot.a3_en_drift_abstain
+A3,drift,correct,18,15,pilot.a3_vi_drift_correct,pilot.a3_en_drift_correct
+A3,drift,decoy,0,0,pilot.a3_vi_drift_decoy,pilot.a3_en_drift_decoy
+A3,drift,foreign,0,0,pilot.a3_vi_drift_foreign,pilot.a3_en_drift_foreign
+A3,drift,n,20,20,pilot.a3_vi_drift_n,pilot.a3_en_drift_n
+A3,drift,stale,1,1,pilot.a3_vi_drift_stale,pilot.a3_en_drift_stale
+A3,drift,unattributed,0,2,pilot.a3_vi_drift_unattributed,pilot.a3_en_drift_unattributed
+A3,see registry key,foreign_or_stale,0,1,pilot.a3_vi_foreign_or_stale,pilot.a3_en_foreign_or_stale
+MCQ_A1,see registry key,decoy,4,4,pilot.mcq_a1_vi_decoy,pilot.mcq_a1_en_decoy
+MCQ_A1,see registry key,foreign,5,3,pilot.mcq_a1_vi_foreign,pilot.mcq_a1_en_foreign
+MCQ_A1,see registry key,n,26,26,pilot.mcq_a1_vi_n,pilot.mcq_a1_en_n

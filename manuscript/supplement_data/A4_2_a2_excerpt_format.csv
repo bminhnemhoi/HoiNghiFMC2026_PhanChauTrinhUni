@@ -1,0 +1,17 @@
+element,specification
+order and identifiers,"the top-k retrieved chunks in retrieval order, labelled [P1] ... [Pk]; the model cites the identifiers on the NGUỒN:/SOURCE: line"
+k,5
+header of each excerpt,"document label built by vnsoc.run.prompts.doc_label ('Quyết định <number>/QĐ-BYT (<year>)' or 'Thông tư <number>/<year>/TT-BYT'; English 'Decision', 'Circular') and the PDF page or page range ('tr.' in Vietnamese, 'p.'/'pp.' in English)"
+excerpt body,"the retrieved chunk text of the MoH corpus, stripped of leading and trailing white space (not reproduced in this supplement)"
+separator,one blank line between excerpts
+chunking,MoH documents split into chunks of at most 500 tokens (configs/conditions.yaml rag.chunk_max_tokens)
+retrieval,"hybrid_dense_sparse (BAAI/bge-m3 dense and sparse scores with BM25 and reciprocal rank fusion), run once before any main-study output; every A2 request uses the stored excerpts (data/processed/rag/retrieved_v1.jsonl, SHA-256 registered in configs/registered_inputs.yaml)"
+code documentation,"A2 excerpts in retrieval order, one block each: '[P1] (<document>, tr. 12–13) <chunk text>' (EN: 'pp.'/'p.').
+The IDs P1…Pk are what the model cites on the NGUỒN:/SOURCE: line (**Operationalisation**, Addendum 4)."
+rendered format (placeholders),"[P1] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>) <text of retrieved chunk 1>
+
+[P2] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 2>
+
+[P1] (Decision <number>/QĐ-BYT (<year>), p. <p>) <text of retrieved chunk 1>
+
+[P2] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 2>"

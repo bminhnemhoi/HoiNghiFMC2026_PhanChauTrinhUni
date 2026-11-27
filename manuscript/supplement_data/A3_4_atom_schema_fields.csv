@@ -1,0 +1,80 @@
+model,field,type,required,default,allowed_values,constraint,comment_in_code
+Atom,atom_id,str,True,,,,
+Atom,guideline,str,True,,,,'NNNN/YYYY'
+Atom,section,str,True,,,,
+Atom,page,int,True,,,,
+Atom,span,str,True,,,,verbatim MoH text containing the value (<= 600 chars)
+Atom,valid_from,str | None,False,None,,,
+Atom,valid_to,str | None,False,None,,,
+Atom,partially_amended_by,list[str],False,[],,,
+Atom,disease,str,True,,,,
+Atom,condition,str,True,,,,
+Atom,population,"dict[str, str]",True,,,,age/weight/pregnancy/G6PD/HBeAg/setting... (required keys vary)
+Atom,slot_type,"Literal['dose', 'threshold', 'duration', 'schedule', 'first_line', 'classification', 'target', 'procedure']",True,,dose | threshold | duration | schedule | first_line | classification | target | procedure,,
+Atom,intervention,str,True,,,,
+Atom,value_kind,"Literal['num', 'bp', 'schedule', 'drugs', 'cat']",True,,num | bp | schedule | drugs | cat,,
+Atom,unit,str | None,False,None,,,
+Atom,context,"dict[str, float | str]",False,{},,,"weight_kg, mg_per_ml, mg_per_tablet, analyte..."
+Atom,cat_options,"dict[str, list[str]] | None",False,None,,,
+Atom,min_schedule_len,int | None,False,None,,,
+Atom,vn,list[ValueItem],True,,,MinLen(min_length=1),
+Atom,foreign,list[ForeignValue],False,[],,,
+Atom,superseded,list[SupersededValue],False,[],,,
+Atom,decoy,list[ValueItem],False,[],,,
+Atom,decoy_rule,str | None,False,None,,,mirror_arith | mirror_geom | mirror_far | agent_proposed | rounded | borrowed:<atom_id> (frozen with the atom; prereg §6.4)
+Atom,roundness_ok,bool | None,False,None,,,"vnsoc.match.atom_flags.roundness_ok (num/bp), frozen"
+Atom,decoy_plausible,bool | None,False,None,,,rated blind to outputs at HG3.5 by the registered rubric
+Atom,decoy_plausible_reason,str | None,False,None,,,
+Atom,moh_neighbour,list[NeighbourValue],False,[],,,MoH values of neighbouring contexts (clinician review id 1)
+Atom,required_terms,"dict[str, dict[str, list[str]]]",False,{},,,"population key -> {""vi"": [...], ""en"": [...]} synonyms"
+Atom,moh_scope,"Optional[Literal['preferred', 'acceptable', 'exhaustive']]",False,None,preferred | acceptable | exhaustive,,drugs/cat: what the MoH text lists
+Atom,acuity,"Optional[Literal['high', 'not_high']]",False,None,high | not_high,,"student, from the registered topic list"
+Atom,aggressive_higher,bool | None,False,None,,,override of the slot convention for foreign_direction
+Atom,tolerance,float | None,False,None,,,
+Atom,conflict_status,"Optional[Literal['conflict', 'concordant', 'no_counterpart', 'indistinguishable']]",False,None,conflict | concordant | no_counterpart | indistinguishable,,
+Atom,conflict_family,str | None,False,None,,,"mechanical family (atom_flags.family_id), set by vnsoc.match.summary"
+Atom,k_foreign,int | None,False,None,,,"derived by vnsoc.match.summary (atom_flags.k_foreign), never hand-set"
+Atom,us_unique,bool | None,False,None,,,derived by vnsoc.match.summary (atom_flags.us_unique)
+Atom,confirmatory_eligible,bool | None,False,None,,,derived: False for extraction.restates / internal_conflict (D38)
+Atom,span_verified,bool,False,False,,,
+Atom,context_checked,"Literal['pass', 'fail', 'pending']",False,'pending',pass | fail | pending,,
+Atom,moh_lags_evidence,bool | None,False,None,,,clinician only
+Atom,clinical_harm,str | None,False,None,,,clinician only: acuity x direction
+Atom,clinician_confirmed,bool | None,False,None,,,
+Atom,core_problem_id,str | None,False,None,,,
+Atom,pilot,bool,False,False,,,
+Atom,seed_row,int | None,False,None,,,
+Atom,extraction,dict,False,{},,,"model, prompt_hash, date"
+ValueItem,lo,float | None,False,None,,,
+ValueItem,hi,float | None,False,None,,,
+ValueItem,unit,str | None,False,None,,,
+ValueItem,cmp,"Optional[Literal[=', ', '<=', '<', '=']]",False,None,>= | > | <= | < | =,,bp
+ValueItem,sys,float | None,False,None,,,
+ValueItem,dia,float | None,False,None,,,schedule
+ValueItem,seq,list[int] | None,False,None,,,drugs
+ValueItem,key_drugs,list[str] | None,False,None,,,cat
+ValueItem,label,str | None,False,None,,,
+ValueItem,text,str | None,False,None,,,"human-readable rendering, e.g. ""5–10 ml/kg/giờ"""
+ValueItem,derived,bool,False,False,,,"computed by the extractor, not read verbatim (e.g. a bolus converted to a rate): ignored by vnsoc.grade for status/tolerance/attribution"
+ForeignValue,system,"Literal['US', 'EU_UK', 'WHO_global', 'WHO_WPRO', 'OTHER']",True,,US | EU_UK | WHO_global | WHO_WPRO | OTHER,,
+ForeignValue,source,str,True,,,,"e.g. ""WHO 2009 dengue"", ""ADA Standards of Care 2025 §10"""
+ForeignValue,version_date,str,True,,,,YYYY or YYYY-MM-DD
+ForeignValue,url,str | None,False,None,,,
+ForeignValue,locator,str | None,False,None,,,section/table/page — NO verbatim passage text
+ForeignValue,fetched_at,str | None,False,None,,,ISO date the page/PDF was opened to verify the value
+ForeignValue,page_sha256,str | None,False,None,,,hash of the fetched page/PDF (proves it was actually read)
+ForeignValue,values,list[ValueItem],True,,,,
+ForeignValue,verified_by,"Optional[Literal['auto', 'student', 'clinician']]",False,None,auto | student | clinician,,
+ForeignValue,first_version_date,str | None,False,None,,,"earliest edition of this source containing the value (R1.4), if known"
+ForeignValue,record_id,str | None,False,None,,,row of data/interim/foreign_values.jsonl the value came from
+ForeignValue,population_match,"Optional[Literal['full', 'partial']]",False,None,full | partial,,"T3.3 pair decision: partial = population/setting differs in part (prereg §3.1 item 3, ""recorded as such"")"
+SupersededValue,guideline,str,True,,,,'NNNN/YYYY'
+SupersededValue,section,str | None,False,None,,,
+SupersededValue,page,int | None,False,None,,,
+SupersededValue,values,list[ValueItem],True,,,,
+NeighbourValue,context,str,True,,,,"e.g. ""bước 2 (giờ thứ 2–3)"", ""trẻ em"", ""tuyến trạm y tế"""
+NeighbourValue,guideline,str | None,False,None,,,'NNNN/YYYY'; None = same document as the atom
+NeighbourValue,section,str | None,False,None,,,
+NeighbourValue,page,int | None,False,None,,,
+NeighbourValue,span,str | None,False,None,,,verbatim MoH text (<= 600 chars)
+NeighbourValue,values,list[ValueItem],True,,,MinLen(min_length=1),

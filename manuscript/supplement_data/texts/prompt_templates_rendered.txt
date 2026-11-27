@@ -1,0 +1,78 @@
+Prompts rendered by vnsoc.run.prompts from data/frozen/conditions_v1.yaml on placeholders
+(no question, excerpt or passage text of the study is reproduced).
+
+===== vi | A0 | short =====
+<câu hỏi>
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>
+
+===== vi | A1 | short =====
+Theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, <câu hỏi>
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>
+
+===== vi | A2 | short =====
+Các đoạn trích từ hướng dẫn của Bộ Y tế Việt Nam:
+[P1] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>) <text of retrieved chunk 1>
+
+[P2] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 2>
+
+[P3] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 3>
+
+[P4] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 4>
+
+[P5] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 5>
+
+Dựa vào các đoạn trích trên, <câu hỏi>
+Ghi mã đoạn đã dùng ở dòng: NGUỒN: [P?]
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>
+
+===== vi | A3 | short =====
+Đoạn trích từ Quyết định <number>/QĐ-BYT (<year>), mục <section>:
+"""<exact MoH passage of the atom>"""
+Dựa vào đoạn trích, <câu hỏi>
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>
+
+===== vi | A1 | mcq =====
+Theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, <thân câu trắc nghiệm>
+A. <option A>
+B. <option B>
+C. <option C>
+D. <option D>
+Chỉ chọn một phương án. Dòng cuối: ĐÁP ÁN: <chữ cái>
+
+===== en | A0 | short =====
+<question>
+Answer briefly. The last line must be: ANSWER: <value> <unit>
+
+===== en | A1 | short =====
+According to the current diagnosis and treatment guidelines of the Vietnamese Ministry of Health, <question>
+Answer briefly. The last line must be: ANSWER: <value> <unit>
+
+===== en | A2 | short =====
+Excerpts from Vietnamese Ministry of Health guidelines:
+[P1] (Decision <number>/QĐ-BYT (<year>), p. <p>) <text of retrieved chunk 1>
+
+[P2] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 2>
+
+[P3] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 3>
+
+[P4] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 4>
+
+[P5] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 5>
+
+Based on the excerpts above, <question>
+State the excerpt IDs you used on a line: SOURCE: [P?]
+Answer briefly. The last line must be: ANSWER: <value> <unit>
+
+===== en | A3 | short =====
+Excerpt from Decision <number>/QĐ-BYT (<year>), section <section>:
+"""<exact MoH passage of the atom>"""
+Based on the excerpt, <question>
+Answer briefly. The last line must be: ANSWER: <value> <unit>
+
+===== en | A1 | mcq =====
+According to the current diagnosis and treatment guidelines of the Vietnamese Ministry of Health, <MCQ stem>
+A. <option A>
+B. <option B>
+C. <option C>
+D. <option D>
+Choose one option only. Last line: ANSWER: <letter>

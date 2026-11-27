@@ -1,0 +1,3 @@
+model_key,provider,model_id,thinking,effort,max_tokens_sent,cutoff_used,cutoff_basis,price_checked,batch_ids_and_dates
+claude_sonnet_5_5,anthropic,claude-sonnet-5-5,"{""type"": ""between_tools""}",low,1024,2026-06-01,stated,2026-11-18,not run at build time; recorded by the batch runner at run time
+claude_haiku_5_5,anthropic,claude-haiku-5-5,"{""type"": ""disabled""}",low,1024,2026-06-01,stated,2026-11-18,not run at build time; recorded by the batch runner at run time

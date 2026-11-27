@@ -1,0 +1,15 @@
+quantity,value
+struct_h1_atoms,242
+struct_h1_families,191
+struct_h1_docs,23
+struct_h2_atoms,49
+struct_h2_families,44
+struct_h2_pairs,147
+struct_h3_atoms,584
+struct_h3_families,442
+struct_h4_atoms,1285
+struct_h4_docs,25
+struct_k_mean_h1,1.475206611570248
+struct_k2_mean_h1,3.5826446280991737
+generated,2026-11-18T14:36:19
+n_boot,10000

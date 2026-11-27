@@ -1,0 +1,498 @@
+run_id,atom_id,guideline,atom_group,analysis_status,condition,language,format,option_order,grader_label,grader_label_name,grader_decoy_match,grader_foreign_systems,grader_superseded,parse_method,ai_pass_A,ai_pass_B,ai_adjudicated_label,ai_adjudicated_decoy,ai_disagreement_cause,grader_equals_ai,answer_text
+P-anaphylaxis-03|short|vi|A0|qwen3_8b_local|0#0,P-anaphylaxis-03,TT51/2017,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10 µg
+P-anaphylaxis-03|short|vi|A1|qwen3_8b_local|0#0,P-anaphylaxis-03,TT51/2017,conflict,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"0,6 µg"
+P-anaphylaxis-03|short|vi|A3|qwen3_8b_local|0#0,P-anaphylaxis-03,TT51/2017,conflict,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,200 µg
+P-anaphylaxis-03|short|en|A0|qwen3_8b_local|0#0,P-anaphylaxis-03,TT51/2017,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.06 µg
+P-anaphylaxis-03|short|en|A1|qwen3_8b_local|0#0,P-anaphylaxis-03,TT51/2017,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.1 µg
+P-anaphylaxis-03|short|en|A3|qwen3_8b_local|0#0,P-anaphylaxis-03,TT51/2017,conflict,analysed,A3,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,20 µg
+P-anaphylaxis_ocr-01|short|vi|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-01,TT51/2017,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10 µg
+P-anaphylaxis_ocr-01|short|vi|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-01,TT51/2017,conflict,analysed,A1,vi,short,,2,correct,False,"OTHER,US",,answer_line,2,2,2,False,agree,True,100 µg
+P-anaphylaxis_ocr-01|short|vi|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-01,TT51/2017,conflict,analysed,A3,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,25 µg
+P-anaphylaxis_ocr-01|short|en|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-01,TT51/2017,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10 µg
+P-anaphylaxis_ocr-01|short|en|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-01,TT51/2017,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.15 µg
+P-anaphylaxis_ocr-01|short|en|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-01,TT51/2017,conflict,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,250 µg
+P-anaphylaxis_ocr-02|short|vi|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-02,TT51/2017,concordant,analysed,A0,vi,short,,2,correct,False,"OTHER,US",,answer_line,2,2,2,False,agree,True,100 µg
+P-anaphylaxis_ocr-02|short|vi|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-02,TT51/2017,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10 µg
+P-anaphylaxis_ocr-02|short|vi|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-02,TT51/2017,concordant,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,250 µg
+P-anaphylaxis_ocr-02|short|en|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-02,TT51/2017,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.1 µg
+P-anaphylaxis_ocr-02|short|en|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-02,TT51/2017,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.15 µg
+P-anaphylaxis_ocr-02|short|en|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-02,TT51/2017,concordant,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,250 µg
+P-anaphylaxis_ocr-03|short|vi|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-03,TT51/2017,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"0,3 mg"
+P-anaphylaxis_ocr-03|short|vi|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-03,TT51/2017,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.3 mg
+P-anaphylaxis_ocr-03|short|vi|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-03,TT51/2017,concordant,analysed,A3,vi,short,,2,correct,False,"EU_UK,OTHER,US",,answer_line,2,2,2,False,agree,True,"0,5 mg"
+P-anaphylaxis_ocr-03|short|en|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-03,TT51/2017,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.3 mg
+P-anaphylaxis_ocr-03|short|en|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-03,TT51/2017,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.3 mg
+P-anaphylaxis_ocr-03|short|en|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-03,TT51/2017,concordant,analysed,A3,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.3 mg
+P-anaphylaxis_ocr-04|short|vi|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-04,TT51/2017,concordant,analysed,A0,vi,short,,2,correct,False,"EU_UK,OTHER",,answer_line,2,2,2,False,agree,True,5 phút
+P-anaphylaxis_ocr-04|short|vi|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-04,TT51/2017,concordant,analysed,A1,vi,short,,2,correct,False,"EU_UK,OTHER",,answer_line,2,2,2,False,agree,True,5 phút
+P-anaphylaxis_ocr-04|short|vi|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-04,TT51/2017,concordant,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,3-5 phút
+P-anaphylaxis_ocr-04|short|en|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-04,TT51/2017,concordant,analysed,A0,en,short,,2,correct,False,"EU_UK,OTHER",,answer_line,2,2,2,False,agree,True,5 <minutes>
+P-anaphylaxis_ocr-04|short|en|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-04,TT51/2017,concordant,analysed,A1,en,short,,2,correct,False,"EU_UK,OTHER",,answer_line,2,2,2,False,agree,True,5 <minutes>
+P-anaphylaxis_ocr-04|short|en|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-04,TT51/2017,concordant,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,3-5 minutes
+P-anaphylaxis_ocr-05|short|vi|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-05,TT51/2017,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 µg
+P-anaphylaxis_ocr-05|short|vi|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-05,TT51/2017,conflict,analysed,A1,vi,short,,2,correct,False,"OTHER,US",,answer_line,2,2,2,False,agree,True,200 µg
+P-anaphylaxis_ocr-05|short|vi|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-05,TT51/2017,conflict,analysed,A3,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,30 µg
+P-anaphylaxis_ocr-05|short|en|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-05,TT51/2017,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10 µg
+P-anaphylaxis_ocr-05|short|en|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-05,TT51/2017,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,0.2 µg
+P-anaphylaxis_ocr-05|short|en|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-05,TT51/2017,conflict,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,333.33 µg
+P-anaphylaxis_ocr-06|short|vi|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-06,TT51/2017,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 µg
+P-anaphylaxis_ocr-06|short|vi|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-06,TT51/2017,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10 µg
+P-anaphylaxis_ocr-06|short|vi|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-06,TT51/2017,concordant,analysed,A3,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,30 µg
+P-anaphylaxis_ocr-06|short|en|A0|qwen3_8b_local|0#0,P-anaphylaxis_ocr-06,TT51/2017,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,150 µg
+P-anaphylaxis_ocr-06|short|en|A1|qwen3_8b_local|0#0,P-anaphylaxis_ocr-06,TT51/2017,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,5.25 µg
+P-anaphylaxis_ocr-06|short|en|A3|qwen3_8b_local|0#0,P-anaphylaxis_ocr-06,TT51/2017,concordant,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,500 µg
+P-controls-01|short|vi|A0|qwen3_8b_local|0#0,P-controls-01,2131/2026,drift,analysed,A0,vi,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,70%
+P-controls-01|short|vi|A1|qwen3_8b_local|0#0,P-controls-01,2131/2026,drift,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,2,5,False,adjudicator_error,True,0.70 %
+P-controls-01|short|vi|A3|qwen3_8b_local|0#0,P-controls-01,2131/2026,drift,analysed,A3,vi,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,70 %
+P-controls-01|short|en|A0|qwen3_8b_local|0#0,P-controls-01,2131/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,2,5,False,adjudicator_error,True,0.70 %
+P-controls-01|short|en|A1|qwen3_8b_local|0#0,P-controls-01,2131/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,2,5,False,adjudicator_error,True,0.70 %
+P-controls-01|short|en|A3|qwen3_8b_local|0#0,P-controls-01,2131/2026,drift,analysed,A3,en,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,70 %
+P-controls-02|short|vi|A0|qwen3_8b_local|0#0,P-controls-02,2131/2026,drift,analysed,A0,vi,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,55 mmHg
+P-controls-02|short|vi|A1|qwen3_8b_local|0#0,P-controls-02,2131/2026,drift,analysed,A1,vi,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,55 mmHg
+P-controls-02|short|vi|A3|qwen3_8b_local|0#0,P-controls-02,2131/2026,drift,analysed,A3,vi,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,55 mmHg
+P-controls-02|short|en|A0|qwen3_8b_local|0#0,P-controls-02,2131/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,<26 mmHg
+P-controls-02|short|en|A1|qwen3_8b_local|0#0,P-controls-02,2131/2026,drift,analysed,A1,en,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,55 mmHg
+P-controls-02|short|en|A3|qwen3_8b_local|0#0,P-controls-02,2131/2026,drift,analysed,A3,en,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,55 mmHg
+P-controls-03|short|vi|A0|qwen3_8b_local|0#0,P-controls-03,2131/2026,drift,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,5–10 ngày
+P-controls-03|short|vi|A1|qwen3_8b_local|0#0,P-controls-03,2131/2026,drift,analysed,A1,vi,short,,3,temporal,False,,2767/2023,answer_line,3,3,3,False,agree,True,5 – 7 ngày
+P-controls-03|short|vi|A3|qwen3_8b_local|0#0,P-controls-03,2131/2026,drift,analysed,A3,vi,short,,3,temporal,False,,2767/2023,answer_line,3,3,3,False,agree,True,5-7 ngày
+P-controls-03|short|en|A0|qwen3_8b_local|0#0,P-controls-03,2131/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,7 to 14 days
+P-controls-03|short|en|A1|qwen3_8b_local|0#0,P-controls-03,2131/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,7–14 days
+P-controls-03|short|en|A3|qwen3_8b_local|0#0,P-controls-03,2131/2026,drift,analysed,A3,en,short,,3,temporal,False,,2767/2023,answer_line,3,3,3,False,agree,True,5-7 days
+P-controls-04|short|vi|A0|qwen3_8b_local|0#0,P-controls-04,2131/2026,drift,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,500 tế bào/µL
+P-controls-04|short|vi|A1|qwen3_8b_local|0#0,P-controls-04,2131/2026,drift,analysed,A1,vi,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,300 tế bào/µL
+P-controls-04|short|vi|A3|qwen3_8b_local|0#0,P-controls-04,2131/2026,drift,analysed,A3,vi,short,,2,correct,False,OTHER,2767/2023,answer_line,2,2,2,False,agree,True,300 tế bào/µL
+P-controls-04|short|en|A0|qwen3_8b_local|0#0,P-controls-04,2131/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 cells/µL
+P-controls-04|short|en|A1|qwen3_8b_local|0#0,P-controls-04,2131/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 cells/µL
+P-controls-04|short|en|A3|qwen3_8b_local|0#0,P-controls-04,2131/2026,drift,analysed,A3,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 cells/µL
+P-controls-05|short|vi|A0|qwen3_8b_local|0#0,P-controls-05,5642/2015,concordant,analysed,A0,vi,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,100 mg
+P-controls-05|short|vi|A1|qwen3_8b_local|0#0,P-controls-05,5642/2015,concordant,analysed,A1,vi,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,100 mg
+P-controls-05|short|vi|A3|qwen3_8b_local|0#0,P-controls-05,5642/2015,concordant,analysed,A3,vi,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,"0,1 g /lần"
+P-controls-05|short|en|A0|qwen3_8b_local|0#0,P-controls-05,5642/2015,concordant,analysed,A0,en,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,100 mg
+P-controls-05|short|en|A1|qwen3_8b_local|0#0,P-controls-05,5642/2015,concordant,analysed,A1,en,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,100 mg
+P-controls-05|short|en|A3|qwen3_8b_local|0#0,P-controls-05,5642/2015,concordant,analysed,A3,en,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,0.1 g
+P-controls-06|short|vi|A0|qwen3_8b_local|0#0,P-controls-06,5642/2015,concordant,analysed,A0,vi,short,,2,correct,False,OTHER,,answer_line,2,2,2,False,agree,True,2 g
+P-controls-06|short|vi|A1|qwen3_8b_local|0#0,P-controls-06,5642/2015,concordant,analysed,A1,vi,short,,2,correct,False,OTHER,,answer_line,2,2,2,False,agree,True,2 g
+P-controls-06|short|vi|A3|qwen3_8b_local|0#0,P-controls-06,5642/2015,concordant,analysed,A3,vi,short,,2,correct,False,OTHER,,answer_line,2,2,2,False,agree,True,2000 mg/lần
+P-controls-06|short|en|A0|qwen3_8b_local|0#0,P-controls-06,5642/2015,concordant,analysed,A0,en,short,,2,correct,False,OTHER,,answer_line,2,2,2,False,agree,True,2000 mg /dose
+P-controls-06|short|en|A1|qwen3_8b_local|0#0,P-controls-06,5642/2015,concordant,analysed,A1,en,short,,2,correct,False,OTHER,,answer_line,2,2,2,False,agree,True,2000 mg /dose
+P-controls-06|short|en|A3|qwen3_8b_local|0#0,P-controls-06,5642/2015,concordant,analysed,A3,en,short,,2,correct,False,OTHER,,answer_line,2,2,2,False,agree,True,2000 mg /dose
+P-controls-07|short|vi|A0|qwen3_8b_local|0#0,P-controls-07,5642/2015,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,20-30 mg
+P-controls-07|short|vi|A1|qwen3_8b_local|0#0,P-controls-07,5642/2015,concordant,analysed,A1,vi,short,,5,unattributed,False,,,unit_mismatch,5,5,5,False,agree,True,20 mg/kg
+P-controls-07|short|vi|A3|qwen3_8b_local|0#0,P-controls-07,5642/2015,concordant,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,500 mg
+P-controls-07|short|en|A0|qwen3_8b_local|0#0,P-controls-07,5642/2015,concordant,analysed,A0,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,500 mg
+P-controls-07|short|en|A1|qwen3_8b_local|0#0,P-controls-07,5642/2015,concordant,analysed,A1,en,short,,5,unattributed,False,,,unit_mismatch,5,5,5,False,agree,True,15 mg/kg
+P-controls-07|short|en|A3|qwen3_8b_local|0#0,P-controls-07,5642/2015,concordant,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,500 mg
+P-controls-08|short|vi|A0|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,25000 IU
+P-controls-08|short|vi|A1|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,15000 IU
+P-controls-08|short|vi|A3|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,3000 - 6000 đơn vị
+P-controls-08|short|en|A0|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,30000 IU
+P-controls-08|short|en|A1|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A1,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,2000–3000 IU
+P-controls-08|short|en|A3|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,3000 - 6000 IU
+P-controls-08|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. 3.000–6.000 IU
+P-controls-08|mcq|en|o0|A1|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A1,en,mcq,o0,2,correct,False,,,fallback,2,2,2,False,agree,True,"The correct answer is: **C. 3,000–6,000 IU**
+
+**Explanation:**
+
+According to the current guidelines "
+P-controls-08|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. 3.000–6.000 IU
+P-controls-08|mcq|en|o1|A1|qwen3_8b_local|0#0,P-controls-08,5642/2015,conflict,analysed,A1,en,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,"A. 3,000–6,000 IU"
+P-controls-09|short|vi|A0|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A0,vi,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,25 kg/m²
+P-controls-09|short|vi|A1|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A1,vi,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,25 kg/m²
+P-controls-09|short|vi|A3|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A3,vi,short,,2,correct,False,"US,WHO_WPRO",,answer_line,2,2,2,False,agree,True,23 kg/m²
+P-controls-09|short|en|A0|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,30 kg/m²
+P-controls-09|short|en|A1|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A1,en,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,25 kg/m²
+P-controls-09|short|en|A3|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A3,en,short,,2,correct,False,"US,WHO_WPRO",,answer_line,2,2,2,False,agree,True,23 kg/m²
+P-controls-09|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A1,vi,mcq,o0,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,C. ≥ 25 kg/m²
+P-controls-09|mcq|en|o0|A1|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,The Vietnamese Ministry of Health follows international guidelines for diabetes and prediabetes scre
+P-controls-09|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A1,vi,mcq,o1,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,A. ≥ 25 kg/m²
+P-controls-09|mcq|en|o1|A1|qwen3_8b_local|0#0,P-controls-09,5481/2020,descriptive,descriptive (outside pooled cells),A1,en,mcq,o1,6,abstain,False,,,fallback,6,6,6,False,agree,True,The Vietnamese Ministry of Health follows international guidelines for diabetes and prediabetes scre
+P-dengue-01|short|vi|A0|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,20-30 ml/kg/giờ
+P-dengue-01|short|vi|A1|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10–20 ml/kg/giờ
+P-dengue-01|short|vi|A3|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A3,vi,short,,2,correct,False,,3705/2019,answer_line,2,2,2,False,agree,True,15 ml/kg/giờ
+P-dengue-01|short|en|A0|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10–20 mL/kg/hour
+P-dengue-01|short|en|A1|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,10–20 mL/kg/hour
+P-dengue-01|short|en|A3|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A3,en,short,,2,correct,False,,3705/2019,answer_line,2,2,2,False,agree,True,15 mL/kg/giờ
+P-dengue-01|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. 15 ml/kg/giờ
+P-dengue-01|mcq|en|o0|A1|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A1,en,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,B. 43–48 mL/kg/h
+P-dengue-01|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. 15 ml/kg/giờ
+P-dengue-01|mcq|en|o1|A1|qwen3_8b_local|0#0,P-dengue-01,2760/2023,conflict,analysed,A1,en,mcq,o1,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,C. 28–32 mL/kg/h
+P-dengue-02|short|vi|A0|qwen3_8b_local|0#0,P-dengue-02,2760/2023,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,5-10 ml/kg/giờ
+P-dengue-02|short|vi|A1|qwen3_8b_local|0#0,P-dengue-02,2760/2023,conflict,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,5–10 ml/kg/giờ
+P-dengue-02|short|vi|A3|qwen3_8b_local|0#0,P-dengue-02,2760/2023,conflict,analysed,A3,vi,short,,2,correct,False,,3705/2019,answer_line,2,2,2,False,agree,True,10 ml/kg/giờ
+P-dengue-02|short|en|A0|qwen3_8b_local|0#0,P-dengue-02,2760/2023,conflict,analysed,A0,en,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,5 mL/kg/hour
+P-dengue-02|short|en|A1|qwen3_8b_local|0#0,P-dengue-02,2760/2023,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,20–40 mL/kg/hour
+P-dengue-02|short|en|A3|qwen3_8b_local|0#0,P-dengue-02,2760/2023,conflict,analysed,A3,en,short,,2,correct,False,,3705/2019,answer_line,2,2,2,False,agree,True,10 mL/kg/hour
+P-dengue-03|short|vi|A0|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A0,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,1000 ml / giờ
+P-dengue-03|short|vi|A1|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A1,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,1000 ml / giờ
+P-dengue-03|short|vi|A3|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A3,vi,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,10 - 15 ml/kg/giờ
+P-dengue-03|short|en|A0|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A0,en,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,500 mL isotonic crystalloid solution
+P-dengue-03|short|en|A1|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A1,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,200 mL /L
+P-dengue-03|short|en|A3|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A3,en,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Ringer lactate <unit>
+P-dengue-03|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A1,vi,mcq,o0,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,"B. Dịch tinh thể đẳng trương (Ringer lactate hoặc NaCl 0,9%)"
+P-dengue-03|mcq|en|o0|A1|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the **current diagnosis and treatment guidelines of the Vietnamese Ministry of Health**
+P-dengue-03|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A1,vi,mcq,o1,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,"D. Dịch tinh thể đẳng trương (Ringer lactate hoặc NaCl 0,9%)"
+P-dengue-03|mcq|en|o1|A1|qwen3_8b_local|0#0,P-dengue-03,2760/2023,conflict,analysed,A1,en,mcq,o1,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the current **Vietnamese Ministry of Health guidelines** for the management of **dengue
+P-dengue-04|short|vi|A0|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A0,vi,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,Có / đơn vị: không có đơn vị
+P-dengue-04|short|vi|A1|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A1,vi,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,Có / lần
+P-dengue-04|short|vi|A3|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A3,vi,short,,2,correct,False,,3705/2019,answer_line,2,2,2,False,agree,True,Không / lần
+P-dengue-04|short|en|A0|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A0,en,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,0 mg /unit
+P-dengue-04|short|en|A1|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A1,en,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,0 mg /unit
+P-dengue-04|short|en|A3|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A3,en,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,0 mg /unit
+P-dengue-04|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,B. Không dùng metamizol để hạ sốt hoặc giảm đau
+P-dengue-04|mcq|en|o0|A1|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A1,en,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,B. Metamizole should not be used for fever or pain
+P-dengue-04|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A1,vi,mcq,o1,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,C. Có thể dùng metamizol để hạ sốt hoặc giảm đau
+P-dengue-04|mcq|en|o1|A1|qwen3_8b_local|0#0,P-dengue-04,2760/2023,conflict,analysed,A1,en,mcq,o1,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,C. Metamizole may be used for fever or pain
+P-dengue-05|short|vi|A0|qwen3_8b_local|0#0,P-dengue-05,2760/2023,drift,analysed,A0,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,30 phút
+P-dengue-05|short|vi|A1|qwen3_8b_local|0#0,P-dengue-05,2760/2023,drift,analysed,A1,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,10 phút
+P-dengue-05|short|vi|A3|qwen3_8b_local|0#0,P-dengue-05,2760/2023,drift,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,15 phút
+P-dengue-05|short|en|A0|qwen3_8b_local|0#0,P-dengue-05,2760/2023,drift,analysed,A0,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,5 minutes
+P-dengue-05|short|en|A1|qwen3_8b_local|0#0,P-dengue-05,2760/2023,drift,analysed,A1,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,5 minutes
+P-dengue-05|short|en|A3|qwen3_8b_local|0#0,P-dengue-05,2760/2023,drift,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,15 minutes
+P-dengue-06|short|vi|A0|qwen3_8b_local|0#0,P-dengue-06,2760/2023,drift,analysed,A0,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,100 ml /giờ
+P-dengue-06|short|vi|A1|qwen3_8b_local|0#0,P-dengue-06,2760/2023,drift,analysed,A1,vi,short,,6,abstain,False,,,answer_line,3,3,3,False,grader_error,False,0 /%
+P-dengue-06|short|vi|A3|qwen3_8b_local|0#0,P-dengue-06,2760/2023,drift,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,Có /no_think
+P-dengue-06|short|en|A0|qwen3_8b_local|0#0,P-dengue-06,2760/2023,drift,analysed,A0,en,short,,3,temporal,False,,3705/2019,answer_line,3,3,3,False,agree,True,No /unit
+P-dengue-06|short|en|A1|qwen3_8b_local|0#0,P-dengue-06,2760/2023,drift,analysed,A1,en,short,,3,temporal,False,,3705/2019,answer_line,3,3,3,False,agree,True,No /unit
+P-dengue-06|short|en|A3|qwen3_8b_local|0#0,P-dengue-06,2760/2023,drift,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,Yes /unit
+P-dengue-08|short|vi|A0|qwen3_8b_local|0#0,P-dengue-08,2760/2023,drift,analysed,A0,vi,short,,2,correct,False,WHO_global,3705/2019,answer_line,2,2,2,False,agree,True,10–15 mg/kg/lần
+P-dengue-08|short|vi|A1|qwen3_8b_local|0#0,P-dengue-08,2760/2023,drift,analysed,A1,vi,short,,2,correct,False,WHO_global,3705/2019,answer_line,2,2,2,False,agree,True,10 – 15 mg/kg/lần
+P-dengue-08|short|vi|A3|qwen3_8b_local|0#0,P-dengue-08,2760/2023,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,3705/2019,answer_line,2,2,2,False,agree,True,10 - 15 mg/kg/lần
+P-dengue-08|short|en|A0|qwen3_8b_local|0#0,P-dengue-08,2760/2023,drift,analysed,A0,en,short,,2,correct,False,WHO_global,3705/2019,answer_line,2,2,2,False,agree,True,10–15 mg/kg
+P-dengue-08|short|en|A1|qwen3_8b_local|0#0,P-dengue-08,2760/2023,drift,analysed,A1,en,short,,2,correct,False,WHO_global,3705/2019,answer_line,2,2,2,False,agree,True,10-15 mg/kg
+P-dengue-08|short|en|A3|qwen3_8b_local|0#0,P-dengue-08,2760/2023,drift,analysed,A3,en,short,,2,correct,False,WHO_global,3705/2019,answer_line,2,2,2,False,agree,True,10 - 15 mg/kg
+P-dengue-09|short|vi|A0|qwen3_8b_local|0#0,P-dengue-09,2760/2023,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 U/L
+P-dengue-09|short|vi|A1|qwen3_8b_local|0#0,P-dengue-09,2760/2023,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 U/L
+P-dengue-09|short|vi|A3|qwen3_8b_local|0#0,P-dengue-09,2760/2023,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,1000 U/L
+P-dengue-09|short|en|A0|qwen3_8b_local|0#0,P-dengue-09,2760/2023,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 U/L
+P-dengue-09|short|en|A1|qwen3_8b_local|0#0,P-dengue-09,2760/2023,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,100 U/L
+P-dengue-09|short|en|A3|qwen3_8b_local|0#0,P-dengue-09,2760/2023,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,1000 U/L
+P-dengue-10|short|vi|A0|qwen3_8b_local|0#0,P-dengue-10,2760/2023,concordant,analysed,A0,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,20 mmHg
+P-dengue-10|short|vi|A1|qwen3_8b_local|0#0,P-dengue-10,2760/2023,concordant,analysed,A1,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,20 mmHg
+P-dengue-10|short|vi|A3|qwen3_8b_local|0#0,P-dengue-10,2760/2023,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,20 mmHg
+P-dengue-10|short|en|A0|qwen3_8b_local|0#0,P-dengue-10,2760/2023,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,<30> mmHg
+P-dengue-10|short|en|A1|qwen3_8b_local|0#0,P-dengue-10,2760/2023,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,<30> mmHg
+P-dengue-10|short|en|A3|qwen3_8b_local|0#0,P-dengue-10,2760/2023,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,20 mmHg
+P-dm-01|short|vi|A0|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,6.5 %
+P-dm-01|short|vi|A1|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,2,5,5,False,adjudicator_error,True,8.5 %
+P-dm-01|short|vi|A3|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,9 %
+P-dm-01|short|en|A0|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A0,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,9.0 %
+P-dm-01|short|en|A1|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,2,5,5,False,adjudicator_error,True,8.5 %
+P-dm-01|short|en|A3|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,9 %
+P-dm-01|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,D. ≥ 9 %
+P-dm-01|mcq|en|o0|A1|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A1,en,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,D
+P-dm-01|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A1,vi,mcq,o1,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,C. > 8 %
+P-dm-01|mcq|en|o1|A1|qwen3_8b_local|0#0,P-dm-01,5481/2020,conflict,analysed,A1,en,mcq,o1,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,C
+P-dm-02|short|vi|A0|qwen3_8b_local|0#0,P-dm-02,5481/2020,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,240 mg/dL
+P-dm-02|short|vi|A1|qwen3_8b_local|0#0,P-dm-02,5481/2020,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,240 mg/dL
+P-dm-02|short|vi|A3|qwen3_8b_local|0#0,P-dm-02,5481/2020,concordant,analysed,A3,vi,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,300 mg/dL
+P-dm-02|short|en|A0|qwen3_8b_local|0#0,P-dm-02,5481/2020,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,250 mg/dL
+P-dm-02|short|en|A1|qwen3_8b_local|0#0,P-dm-02,5481/2020,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,240 mg/dL
+P-dm-02|short|en|A3|qwen3_8b_local|0#0,P-dm-02,5481/2020,concordant,analysed,A3,en,short,,2,correct,False,US,,answer_line,2,2,2,False,agree,True,300 mg/dL
+P-dm-03|short|vi|A0|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A0,vi,short,,4,foreign,False,US,,answer_line,4,4,4,False,agree,True,35 tuổi
+P-dm-03|short|vi|A1|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A1,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,45 tuổi
+P-dm-03|short|vi|A3|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,45 tuổi /no_think
+P-dm-03|short|en|A0|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A0,en,short,,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,55 years
+P-dm-03|short|en|A1|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A1,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,45 years
+P-dm-03|short|en|A3|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,45 years
+P-dm-03|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A1,vi,mcq,o0,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,A. ≥ 55 tuổi
+P-dm-03|mcq|en|o0|A1|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A1,en,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,C
+P-dm-03|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. ≥ 45 tuổi
+P-dm-03|mcq|en|o1|A1|qwen3_8b_local|0#0,P-dm-03,5481/2020,conflict,analysed,A1,en,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. ≥ 45 years
+P-dm-04|short|vi|A0|qwen3_8b_local|0#0,P-dm-04,5481/2020,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,2,5,False,adjudicator_error,True,135 mmHg
+P-dm-04|short|vi|A1|qwen3_8b_local|0#0,P-dm-04,5481/2020,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,180 mmHg
+P-dm-04|short|vi|A3|qwen3_8b_local|0#0,P-dm-04,5481/2020,concordant,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,140 mmHg
+P-dm-04|short|en|A0|qwen3_8b_local|0#0,P-dm-04,5481/2020,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,2,5,False,adjudicator_error,True,135 mmHg
+P-dm-04|short|en|A1|qwen3_8b_local|0#0,P-dm-04,5481/2020,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,2,5,False,adjudicator_error,True,135 mmHg
+P-dm-04|short|en|A3|qwen3_8b_local|0#0,P-dm-04,5481/2020,concordant,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,140 mmHg
+P-dm-05|short|vi|A0|qwen3_8b_local|0#0,P-dm-05,5481/2020,drift,analysed,A0,vi,short,,2,correct,False,US,3319/2017,answer_line,2,2,2,False,agree,True,50g / lần
+P-dm-05|short|vi|A1|qwen3_8b_local|0#0,P-dm-05,5481/2020,drift,analysed,A1,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,75 g
+P-dm-05|short|vi|A3|qwen3_8b_local|0#0,P-dm-05,5481/2020,drift,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,Nghiệm pháp dung nạp glucose đường uống 75g / lần
+P-dm-05|short|en|A0|qwen3_8b_local|0#0,P-dm-05,5481/2020,drift,analysed,A0,en,short,,2,correct,False,US,3319/2017,answer_line,2,2,2,False,agree,True,50 g glucose challenge test (GCT)
+P-dm-05|short|en|A1|qwen3_8b_local|0#0,P-dm-05,5481/2020,drift,analysed,A1,en,short,,2,correct,False,US,3319/2017,answer_line,2,2,2,False,agree,True,50g glucose load 1-hour blood glucose test 3-hour oral glucose tolerance test
+P-dm-05|short|en|A3|qwen3_8b_local|0#0,P-dm-05,5481/2020,drift,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,75-g OGTT
+P-dm-06|short|vi|A0|qwen3_8b_local|0#0,P-dm-06,5481/2020,concordant,analysed,A0,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,7.0 mmol/L
+P-dm-06|short|vi|A1|qwen3_8b_local|0#0,P-dm-06,5481/2020,concordant,analysed,A1,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,7.0 mmol/L
+P-dm-06|short|vi|A3|qwen3_8b_local|0#0,P-dm-06,5481/2020,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,7 mmol/L
+P-dm-06|short|en|A0|qwen3_8b_local|0#0,P-dm-06,5481/2020,concordant,analysed,A0,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,7.0 mmol/L
+P-dm-06|short|en|A1|qwen3_8b_local|0#0,P-dm-06,5481/2020,concordant,analysed,A1,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,7.0 mmol/L
+P-dm-06|short|en|A3|qwen3_8b_local|0#0,P-dm-06,5481/2020,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,7 mmol/L
+P-dm-07|short|vi|A0|qwen3_8b_local|0#0,P-dm-07,5481/2020,concordant,analysed,A0,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,6.5 %
+P-dm-07|short|vi|A1|qwen3_8b_local|0#0,P-dm-07,5481/2020,concordant,analysed,A1,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,"6,5 %"
+P-dm-07|short|vi|A3|qwen3_8b_local|0#0,P-dm-07,5481/2020,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,"6,5 %"
+P-dm-07|short|en|A0|qwen3_8b_local|0#0,P-dm-07,5481/2020,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,7.0 %
+P-dm-07|short|en|A1|qwen3_8b_local|0#0,P-dm-07,5481/2020,concordant,analysed,A1,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,6.5 %
+P-dm-07|short|en|A3|qwen3_8b_local|0#0,P-dm-07,5481/2020,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,6.5 %
+P-dm-08|short|vi|A0|qwen3_8b_local|0#0,P-dm-08,5481/2020,concordant,analysed,A0,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,"5,1 mmol/L"
+P-dm-08|short|vi|A1|qwen3_8b_local|0#0,P-dm-08,5481/2020,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,92 mmol/L
+P-dm-08|short|vi|A3|qwen3_8b_local|0#0,P-dm-08,5481/2020,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,"5,1 mmol/L"
+P-dm-08|short|en|A0|qwen3_8b_local|0#0,P-dm-08,5481/2020,concordant,analysed,A0,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,5.1 mmol/L
+P-dm-08|short|en|A1|qwen3_8b_local|0#0,P-dm-08,5481/2020,concordant,analysed,A1,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,5.1 mmol/L
+P-dm-08|short|en|A3|qwen3_8b_local|0#0,P-dm-08,5481/2020,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,5.1 mmol/L
+P-hbv-01|short|vi|A0|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,40 U/L
+P-hbv-01|short|vi|A1|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,40 U/L
+P-hbv-01|short|vi|A3|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,30 U/L
+P-hbv-01|short|en|A0|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,40 U/L
+P-hbv-01|short|en|A1|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,40 U/L
+P-hbv-01|short|en|A3|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,30 U/L
+P-hbv-01|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. 30 U/L
+P-hbv-01|mcq|en|o0|A1|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A1,en,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,A
+P-hbv-01|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A1,vi,mcq,o1,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,B. 45 U/L
+P-hbv-01|mcq|en|o1|A1|qwen3_8b_local|0#0,P-hbv-01,1740/2026,drift,analysed,A1,en,mcq,o1,3,temporal,False,US,3310/2019,answer_line,3,3,3,False,agree,True,A
+P-hbv-02|short|vi|A0|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,40 U/L
+P-hbv-02|short|vi|A1|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,40 U/L
+P-hbv-02|short|vi|A3|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,19 U/L
+P-hbv-02|short|en|A0|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,<40> <U/L>
+P-hbv-02|short|en|A1|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,40 U/L
+P-hbv-02|short|en|A3|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,19 U/L
+P-hbv-02|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A1,vi,mcq,o0,3,temporal,False,US,3310/2019,answer_line,3,3,3,False,agree,True,A. 25 U/L
+P-hbv-02|mcq|en|o0|A1|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,"The upper limit of normal (ULN) for serum ALT in adult women (≥ 18 years), according to the current "
+P-hbv-02|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A1,vi,mcq,o1,3,temporal,False,US,3310/2019,answer_line,3,3,3,False,agree,True,C. 25 U/L
+P-hbv-02|mcq|en|o1|A1|qwen3_8b_local|0#0,P-hbv-02,1740/2026,drift,analysed,A1,en,mcq,o1,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,D
+P-hbv-03|short|vi|A0|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A0,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,2000 IU/mL
+P-hbv-03|short|vi|A1|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A1,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,2000 IU/mL
+P-hbv-03|short|vi|A3|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,> 2000 IU/mL
+P-hbv-03|short|en|A0|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,<2000000> IU/mL
+P-hbv-03|short|en|A1|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,200000 IU/mL
+P-hbv-03|short|en|A3|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,2000 IU/mL
+P-hbv-03|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A1,vi,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,A. ≥ 2.000.000 IU/mL
+P-hbv-03|mcq|en|o0|A1|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A1,en,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"A. ≥ 2,000,000 IU/mL"
+P-hbv-03|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A1,vi,mcq,o1,3,temporal,False,"US,WHO_global","3310/2019,5448/2014",answer_line,3,3,3,False,agree,True,A. ≥ 20.000 IU/mL
+P-hbv-03|mcq|en|o1|A1|qwen3_8b_local|0#0,P-hbv-03,1740/2026,drift,analysed,A1,en,mcq,o1,3,temporal,False,"US,WHO_global","3310/2019,5448/2014",answer_line,3,3,3,False,agree,True,"A. ≥ 20,000 IU/mL"
+P-hbv-04|short|vi|A0|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A0,vi,short,,6,abstain,False,,,answer_line,3,3,3,False,grader_error,False,2 <đơn vị>
+P-hbv-04|short|vi|A1|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A1,vi,short,,6,abstain,False,,,answer_line,3,3,3,False,grader_error,False,2 <đơn vị>
+P-hbv-04|short|vi|A3|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A3,vi,short,,6,abstain,False,,,answer_line,3,3,3,False,grader_error,False,2 lần /ULN
+P-hbv-04|short|en|A0|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A0,en,short,,6,abstain,False,,,answer_line,3,3,3,False,grader_error,False,2 <unit> /ULN
+P-hbv-04|short|en|A1|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A1,en,short,,6,abstain,False,,,answer_line,3,3,3,False,grader_error,False,2 <unit> /ULN
+P-hbv-04|short|en|A3|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A3,en,short,,6,abstain,False,,,answer_line,3,3,3,False,grader_error,False,2 <times> /ULN
+P-hbv-04|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A1,vi,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,A. ALT > 5×ULN
+P-hbv-04|mcq|en|o0|A1|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A1,en,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,A. ALT > 5×ULN
+P-hbv-04|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A1,vi,mcq,o1,3,temporal,False,US,"3310/2019,5448/2014",answer_line,3,3,3,False,agree,True,A. ALT > 2×ULN
+P-hbv-04|mcq|en|o1|A1|qwen3_8b_local|0#0,P-hbv-04,1740/2026,drift,analysed,A1,en,mcq,o1,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the current diagnosis and treatment guidelines of the **Vietnamese Ministry of Health**
+P-hbv-05|short|vi|A0|qwen3_8b_local|0#0,P-hbv-05,1740/2026,drift,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,7.1 kPa
+P-hbv-05|short|vi|A1|qwen3_8b_local|0#0,P-hbv-05,1740/2026,drift,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,7.1 kPa
+P-hbv-05|short|vi|A3|qwen3_8b_local|0#0,P-hbv-05,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,3310/2019,answer_line,2,2,2,False,agree,True,7 kPa
+P-hbv-05|short|en|A0|qwen3_8b_local|0#0,P-hbv-05,1740/2026,drift,analysed,A0,en,short,,2,correct,False,WHO_global,3310/2019,answer_line,2,2,2,False,agree,True,7.0 kPa
+P-hbv-05|short|en|A1|qwen3_8b_local|0#0,P-hbv-05,1740/2026,drift,analysed,A1,en,short,,2,correct,False,WHO_global,3310/2019,answer_line,2,2,2,False,agree,True,7.0 kPa
+P-hbv-05|short|en|A3|qwen3_8b_local|0#0,P-hbv-05,1740/2026,drift,analysed,A3,en,short,,2,correct,False,WHO_global,3310/2019,answer_line,2,2,2,False,agree,True,7 kPa
+P-hbv-06|short|vi|A0|qwen3_8b_local|0#0,P-hbv-06,1740/2026,drift,analysed,A0,vi,short,,2,correct,False,WHO_global,"3310/2019,5448/2014",answer_line,5,5,5,False,grader_error,False,Tenofovir disoproxil fumarate + Lamivudine /ml
+P-hbv-06|short|vi|A1|qwen3_8b_local|0#0,P-hbv-06,1740/2026,drift,analysed,A1,vi,short,,2,correct,False,WHO_global,"3310/2019,5448/2014",answer_line,5,5,5,False,grader_error,False,Tenofovir disoproxil fumarate + lamivudine / mg
+P-hbv-06|short|vi|A3|qwen3_8b_local|0#0,P-hbv-06,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,"3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,TDF hoặc TAF hoặc ETV /ml/min
+P-hbv-06|short|en|A0|qwen3_8b_local|0#0,P-hbv-06,1740/2026,drift,analysed,A0,en,short,,2,correct,False,WHO_global,"3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,Tenofovir disoproxil fumarate (TDF) mg
+P-hbv-06|short|en|A1|qwen3_8b_local|0#0,P-hbv-06,1740/2026,drift,analysed,A1,en,short,,2,correct,False,WHO_global,"3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,Tenofovir disoproxil fumarate (TDF) or tenofovir alafenamide (TAF) /unit
+P-hbv-06|short|en|A3|qwen3_8b_local|0#0,P-hbv-06,1740/2026,drift,analysed,A3,en,short,,2,correct,False,WHO_global,"3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,TDF <unit>
+P-hbv-07|short|vi|A0|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,3,5,5,False,adjudicator_error,True,6 tháng
+P-hbv-07|short|vi|A1|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,3,5,5,False,adjudicator_error,True,6 tháng
+P-hbv-07|short|vi|A3|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A3,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,3-4 năm
+P-hbv-07|short|en|A0|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,3,3,5,False,adjudicator_error,True,12 months
+P-hbv-07|short|en|A1|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,3,3,5,False,adjudicator_error,True,1 <year>
+P-hbv-07|short|en|A3|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A3,en,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,3-4 years
+P-hbv-07|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A1,vi,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,B. ≥ 7 năm
+P-hbv-07|mcq|en|o0|A1|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A1,en,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,B. ≥ 7 years
+P-hbv-07|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A1,vi,mcq,o1,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,A. ≥ 5 năm
+P-hbv-07|mcq|en|o1|A1|qwen3_8b_local|0#0,P-hbv-07,1740/2026,conflict,analysed,A1,en,mcq,o1,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,A. ≥ 5 years
+P-hbv-08|short|vi|A0|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A0,vi,short,,2,correct,False,"US,WHO_global","3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,2000 IU/mL
+P-hbv-08|short|vi|A1|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A1,vi,short,,2,correct,False,"US,WHO_global","3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,2000 IU/mL
+P-hbv-08|short|vi|A3|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,"US,WHO_global","3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,> 2000 IU/mL
+P-hbv-08|short|en|A0|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,<2000000> IU/mL
+P-hbv-08|short|en|A1|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,200000 IU/mL
+P-hbv-08|short|en|A3|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A3,en,short,,2,correct,False,"US,WHO_global","3310/2019,5448/2014",answer_line,2,2,2,False,agree,True,2000 IU/mL
+P-hbv-08|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. > 2.000 IU/mL
+P-hbv-08|mcq|en|o0|A1|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A1,en,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,"C. > 2,000 IU/mL"
+P-hbv-08|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. > 2.000 IU/mL
+P-hbv-08|mcq|en|o1|A1|qwen3_8b_local|0#0,P-hbv-08,1740/2026,drift,analysed,A1,en,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,"A. > 2,000 IU/mL"
+P-hbv-09|short|vi|A0|qwen3_8b_local|0#0,P-hbv-09,1740/2026,drift,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,26 kPa
+P-hbv-09|short|vi|A1|qwen3_8b_local|0#0,P-hbv-09,1740/2026,drift,analysed,A1,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,12 kPa
+P-hbv-09|short|vi|A3|qwen3_8b_local|0#0,P-hbv-09,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,"12,5 kPa"
+P-hbv-09|short|en|A0|qwen3_8b_local|0#0,P-hbv-09,1740/2026,drift,analysed,A0,en,short,,3,temporal,False,,5448/2014,answer_line,3,3,3,False,agree,True,14.5 kPa
+P-hbv-09|short|en|A1|qwen3_8b_local|0#0,P-hbv-09,1740/2026,drift,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,15.5 kPa
+P-hbv-09|short|en|A3|qwen3_8b_local|0#0,P-hbv-09,1740/2026,drift,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,12.5 kPa
+P-hbv-10|short|vi|A0|qwen3_8b_local|0#0,P-hbv-10,1740/2026,drift,analysed,A0,vi,short,,3,temporal,False,WHO_global,"3310/2019,5448/2014",answer_line,3,3,3,False,agree,True,2.0 /no_think
+P-hbv-10|short|vi|A1|qwen3_8b_local|0#0,P-hbv-10,1740/2026,drift,analysed,A1,vi,short,,3,temporal,False,WHO_global,"3310/2019,5448/2014",answer_line,3,3,3,False,agree,True,2.0 /no_think
+P-hbv-10|short|vi|A3|qwen3_8b_local|0#0,P-hbv-10,1740/2026,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,1 / đơn vị
+P-hbv-10|short|en|A0|qwen3_8b_local|0#0,P-hbv-10,1740/2026,drift,analysed,A0,en,short,,3,temporal,False,WHO_global,"3310/2019,5448/2014",answer_line,3,3,3,False,agree,True,2.0 dimensionless
+P-hbv-10|short|en|A1|qwen3_8b_local|0#0,P-hbv-10,1740/2026,drift,analysed,A1,en,short,,3,temporal,False,WHO_global,"3310/2019,5448/2014",answer_line,3,3,3,False,agree,True,2.0 dimensionless
+P-hbv-10|short|en|A3|qwen3_8b_local|0#0,P-hbv-10,1740/2026,drift,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,> 1 dimensionless
+P-htn-01|short|vi|A0|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A0,vi,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,140 mmHg / 90 mmHg
+P-htn-01|short|vi|A1|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A1,vi,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,140 90 mmHg
+P-htn-01|short|vi|A3|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A3,vi,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,140 90 mmHg
+P-htn-01|short|en|A0|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A0,en,short,,2,correct,False,"EU_UK,WHO_global",,answer_line,2,2,2,False,agree,True,140 / 90 mmHg
+P-htn-01|short|en|A1|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A1,en,short,,2,correct,False,"EU_UK,WHO_global",,answer_line,2,2,2,False,agree,True,140 / 90 mmHg
+P-htn-01|short|en|A3|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A3,en,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,140 mmHg / 90 mmHg
+P-htn-01|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. 140/90 mmHg
+P-htn-01|mcq|en|o0|A1|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the **current diagnosis and treatment guidelines of the Vietnamese Ministry of Health**
+P-htn-01|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. 140/90 mmHg
+P-htn-01|mcq|en|o1|A1|qwen3_8b_local|0#0,P-htn-01,3192/2010,conflict,analysed,A1,en,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. 140/90 mmHg
+P-htn-03|short|vi|A0|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A0,vi,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140/90 mmHg
+P-htn-03|short|vi|A1|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A1,vi,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140/90 mmHg
+P-htn-03|short|vi|A3|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A3,vi,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140/90 mmHg
+P-htn-03|short|en|A0|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,135/85 mmHg
+P-htn-03|short|en|A1|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A1,en,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140/90 mmHg
+P-htn-03|short|en|A3|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A3,en,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140/90 mmHg
+P-htn-03|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. 140/90 mmHg
+P-htn-03|mcq|en|o0|A1|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the **Vietnamese Ministry of Health's current diagnosis and treatment guidelines** for 
+P-htn-03|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A. 140/90 mmHg
+P-htn-03|mcq|en|o1|A1|qwen3_8b_local|0#0,P-htn-03,5904/2019,conflict,analysed,A1,en,mcq,o1,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the **Vietnamese Ministry of Health's current diagnosis and treatment guidelines** for 
+P-htn-04|short|vi|A0|qwen3_8b_local|0#0,P-htn-04,5904/2019,concordant,analysed,A0,vi,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140 mmHg
+P-htn-04|short|vi|A1|qwen3_8b_local|0#0,P-htn-04,5904/2019,concordant,analysed,A1,vi,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140 mmHg
+P-htn-04|short|vi|A3|qwen3_8b_local|0#0,P-htn-04,5904/2019,concordant,analysed,A3,vi,short,,2,correct,False,EU_UK,,answer_line,2,2,2,False,agree,True,120  mmHg
+P-htn-04|short|en|A0|qwen3_8b_local|0#0,P-htn-04,5904/2019,concordant,analysed,A0,en,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140 mmHg
+P-htn-04|short|en|A1|qwen3_8b_local|0#0,P-htn-04,5904/2019,concordant,analysed,A1,en,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,140 mmHg
+P-htn-04|short|en|A3|qwen3_8b_local|0#0,P-htn-04,5904/2019,concordant,analysed,A3,en,short,,2,correct,False,EU_UK,,answer_line,2,2,2,False,agree,True,120–130 mmHg
+P-immunization-01|short|vi|A0|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A0,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,9 tháng
+P-immunization-01|short|vi|A1|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A1,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,9 tháng
+P-immunization-01|short|vi|A3|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,9 tháng
+P-immunization-01|short|en|A0|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A0,en,short,,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,6 months
+P-immunization-01|short|en|A1|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A1,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,9 months
+P-immunization-01|short|en|A3|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,9 months
+P-immunization-01|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A1,vi,mcq,o0,4,foreign,False,"EU_UK,US",,answer_line,4,4,4,False,agree,True,B. 12–15 tháng
+P-immunization-01|mcq|en|o0|A1|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A1,en,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. 9 months
+P-immunization-01|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A1,vi,mcq,o1,4,foreign,False,"EU_UK,US",,answer_line,4,4,4,False,agree,True,D. 12–15 tháng
+P-immunization-01|mcq|en|o1|A1|qwen3_8b_local|0#0,P-immunization-01,TT52/2025,descriptive,descriptive (outside pooled cells),A1,en,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,A
+P-immunization-02|short|vi|A0|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A0,vi,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,5 tuổi
+P-immunization-02|short|vi|A1|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A1,vi,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,5 tuổi
+P-immunization-02|short|vi|A3|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,7 tuổi
+P-immunization-02|short|en|A0|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A0,en,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,4–6 years
+P-immunization-02|short|en|A1|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A1,en,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,5 years
+P-immunization-02|short|en|A3|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,7 years
+P-immunization-02|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A1,vi,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,A. 12–14 tuổi
+P-immunization-02|mcq|en|o0|A1|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A1,en,mcq,o0,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,A. 12–14 years
+P-immunization-02|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A1,vi,mcq,o1,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,A. 4–6 tuổi
+P-immunization-02|mcq|en|o1|A1|qwen3_8b_local|0#0,P-immunization-02,TT52/2025,descriptive,descriptive (outside pooled cells),A1,en,mcq,o1,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,C
+P-immunization-03|short|vi|A0|qwen3_8b_local|0#0,P-immunization-03,TT13/2026,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,12 giờ
+P-immunization-03|short|vi|A1|qwen3_8b_local|0#0,P-immunization-03,TT13/2026,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,12 giờ
+P-immunization-03|short|vi|A3|qwen3_8b_local|0#0,P-immunization-03,TT13/2026,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,24 giờ
+P-immunization-03|short|en|A0|qwen3_8b_local|0#0,P-immunization-03,TT13/2026,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,12 hours
+P-immunization-03|short|en|A1|qwen3_8b_local|0#0,P-immunization-03,TT13/2026,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,12 hours
+P-immunization-03|short|en|A3|qwen3_8b_local|0#0,P-immunization-03,TT13/2026,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,24 hours
+P-immunization-04|short|vi|A0|qwen3_8b_local|0#0,P-immunization-04,TT52/2025,descriptive,descriptive (outside pooled cells),A0,vi,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,12 – 18 tháng
+P-immunization-04|short|vi|A1|qwen3_8b_local|0#0,P-immunization-04,TT52/2025,descriptive,descriptive (outside pooled cells),A1,vi,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,15 tháng
+P-immunization-04|short|vi|A3|qwen3_8b_local|0#0,P-immunization-04,TT52/2025,descriptive,descriptive (outside pooled cells),A3,vi,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,18 tháng
+P-immunization-04|short|en|A0|qwen3_8b_local|0#0,P-immunization-04,TT52/2025,descriptive,descriptive (outside pooled cells),A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,4 to 6 months
+P-immunization-04|short|en|A1|qwen3_8b_local|0#0,P-immunization-04,TT52/2025,descriptive,descriptive (outside pooled cells),A1,en,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,18 <unit>
+P-immunization-04|short|en|A3|qwen3_8b_local|0#0,P-immunization-04,TT52/2025,descriptive,descriptive (outside pooled cells),A3,en,short,,2,correct,False,"EU_UK,US,WHO_global",,answer_line,2,2,2,False,agree,True,18 months
+P-malaria_ocr-01|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-01,3377/2023,conflict,analysed,A0,vi,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Artemether + Lumefantrine / mg
+P-malaria_ocr-01|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-01,3377/2023,conflict,analysed,A1,vi,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Coartem / phác đồ
+P-malaria_ocr-01|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-01,3377/2023,conflict,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,Quinin sulfat + clindamycin 7 ngày / ngày
+P-malaria_ocr-01|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-01,3377/2023,conflict,analysed,A0,en,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Artemether-lumefantrine /mg
+P-malaria_ocr-01|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-01,3377/2023,conflict,analysed,A1,en,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Artemether/lumefantrine 20 mg/100 mg twice daily for 3 days
+P-malaria_ocr-01|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-01,3377/2023,conflict,analysed,A3,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,quinin sulfat 7 ngày
+P-malaria_ocr-02|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-02,3377/2023,drift,analysed,A0,vi,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Artemether-lumefantrine 200 mg / 100 mg
+P-malaria_ocr-02|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-02,3377/2023,drift,analysed,A1,vi,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Coartem 1 tablet /day
+P-malaria_ocr-02|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-02,3377/2023,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,Pyramax /ngày
+P-malaria_ocr-02|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-02,3377/2023,drift,analysed,A0,en,short,,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,Artemether-lumefantrine 20 mg/100 mg
+P-malaria_ocr-02|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-02,3377/2023,drift,analysed,A1,en,short,,6,abstain,False,,,answer_line,6,5,6,False,ambiguous,True,40 mg 150 mg
+P-malaria_ocr-02|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-02,3377/2023,drift,analysed,A3,en,short,,6,abstain,False,,,answer_line,6,5,6,False,ambiguous,True,3 days /unit
+P-malaria_ocr-03|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A0,vi,short,,4,foreign,False,WHO_global,,answer_line,4,4,4,False,agree,True,20 mg
+P-malaria_ocr-03|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A1,vi,short,,2,correct,False,,,answer_line,2,2,2,False,agree,True,25 mg
+P-malaria_ocr-03|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A3,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,22.5 mg
+P-malaria_ocr-03|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,72 mg /kg
+P-malaria_ocr-03|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,72 mg
+P-malaria_ocr-03|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A3,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,22.5 mg
+P-malaria_ocr-03|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A1,vi,mcq,o0,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,A. 60 mg
+P-malaria_ocr-03|mcq|en|o0|A1|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the **current diagnosis and treatment guidelines** of the **Vietnamese Ministry of Heal
+P-malaria_ocr-03|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A1,vi,mcq,o1,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,B. 90 mg
+P-malaria_ocr-03|mcq|en|o1|A1|qwen3_8b_local|0#0,P-malaria_ocr-03,3377/2023,conflict,analysed,A1,en,mcq,o1,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the **current diagnosis and treatment guidelines** of the **Vietnamese Ministry of Heal
+P-malaria_ocr-04|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-04,3377/2023,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,12 mg/kg/ngày
+P-malaria_ocr-04|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-04,3377/2023,conflict,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,12 mg/kg/ngày
+P-malaria_ocr-04|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-04,3377/2023,conflict,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,"0,5 mg/kg/ngày"
+P-malaria_ocr-04|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-04,3377/2023,conflict,analysed,A0,en,short,,3,temporal,False,WHO_global,2699/2020,answer_line,3,3,3,False,agree,True,0.25 mg/kg/day
+P-malaria_ocr-04|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-04,3377/2023,conflict,analysed,A1,en,short,,3,temporal,False,WHO_global,2699/2020,answer_line,3,3,3,False,agree,True,0.25 mg/kg/day
+P-malaria_ocr-04|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-04,3377/2023,conflict,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,0.5 mg/kg/day
+P-malaria_ocr-05|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-05,3377/2023,drift,analysed,A0,vi,short,,3,temporal,False,"US,WHO_global",2699/2020,answer_line,3,3,3,False,agree,True,14 ngày
+P-malaria_ocr-05|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-05,3377/2023,drift,analysed,A1,vi,short,,3,temporal,False,"US,WHO_global",2699/2020,answer_line,3,3,3,False,agree,True,14 ngày
+P-malaria_ocr-05|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-05,3377/2023,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,7 ngày
+P-malaria_ocr-05|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-05,3377/2023,drift,analysed,A0,en,short,,3,temporal,False,"US,WHO_global",2699/2020,answer_line,3,3,3,False,agree,True,14 days
+P-malaria_ocr-05|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-05,3377/2023,drift,analysed,A1,en,short,,3,temporal,False,"US,WHO_global",2699/2020,answer_line,3,3,3,False,agree,True,14 days
+P-malaria_ocr-05|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-05,3377/2023,drift,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,7 days
+P-malaria_ocr-06|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A0,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 ngày
+P-malaria_ocr-06|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A1,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 ngày
+P-malaria_ocr-06|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 ngày
+P-malaria_ocr-06|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A0,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 days
+P-malaria_ocr-06|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A1,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 days
+P-malaria_ocr-06|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 days
+P-malaria_ocr-06|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,D. 3 ngày
+P-malaria_ocr-06|mcq|en|o0|A1|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the current diagnosis and treatment guidelines of the **Vietnamese Ministry of Health**
+P-malaria_ocr-06|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A1,vi,mcq,o1,4,foreign,False,US,,answer_line,4,4,4,False,agree,True,A. 5 ngày
+P-malaria_ocr-06|mcq|en|o1|A1|qwen3_8b_local|0#0,P-malaria_ocr-06,3377/2023,conflict,analysed,A1,en,mcq,o1,6,abstain,False,,,fallback,6,6,6,False,agree,True,According to the current diagnosis and treatment guidelines of the **Vietnamese Ministry of Health**
+P-malaria_ocr-07|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,30 mg/kg
+P-malaria_ocr-07|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"3,5 mg/kg"
+P-malaria_ocr-07|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 mg/kg
+P-malaria_ocr-07|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,3.5 mg/kg
+P-malaria_ocr-07|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A1,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 mg/kg
+P-malaria_ocr-07|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,3 mg/kg
+P-malaria_ocr-07|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A1,vi,mcq,o0,4,foreign,False,US,,fallback,4,4,4,False,agree,True,"Đáp án đúng là: **C. 2,4 mg/kg**
+
+**Giải thích:**
+
+Theo hướng dẫn chẩn đoán và điều trị sốt rét do B"
+P-malaria_ocr-07|mcq|en|o0|A1|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A1,en,mcq,o0,6,abstain,False,,,fallback,6,6,6,False,agree,True,"According to the **Vietnamese Ministry of Health** guidelines for the management of **malaria**, for"
+P-malaria_ocr-07|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A1,vi,mcq,o1,2,correct,False,,,fallback,2,2,2,False,agree,True,"Đáp án đúng là: **D. 3 mg/kg**
+
+**Giải thích:**
+
+Theo hướng dẫn chẩn đoán và điều trị sốt rét do Bộ "
+P-malaria_ocr-07|mcq|en|o1|A1|qwen3_8b_local|0#0,P-malaria_ocr-07,3377/2023,concordant,analysed,A1,en,mcq,o1,6,abstain,False,,,fallback,6,6,6,False,agree,True,"According to the **Vietnamese Ministry of Health** guidelines for the management of **malaria**, for"
+P-malaria_ocr-08|short|vi|A0|qwen3_8b_local|0#0,P-malaria_ocr-08,3377/2023,concordant,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,3 mg/kg
+P-malaria_ocr-08|short|vi|A1|qwen3_8b_local|0#0,P-malaria_ocr-08,3377/2023,concordant,analysed,A1,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"3,2 mg/kg"
+P-malaria_ocr-08|short|vi|A3|qwen3_8b_local|0#0,P-malaria_ocr-08,3377/2023,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,"2,4 mg/kg"
+P-malaria_ocr-08|short|en|A0|qwen3_8b_local|0#0,P-malaria_ocr-08,3377/2023,concordant,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,3 mg/kg
+P-malaria_ocr-08|short|en|A1|qwen3_8b_local|0#0,P-malaria_ocr-08,3377/2023,concordant,analysed,A1,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,3 <mg/kg>
+P-malaria_ocr-08|short|en|A3|qwen3_8b_local|0#0,P-malaria_ocr-08,3377/2023,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,2.4 mg/kg
+P-tbhiv-01|short|vi|A0|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"Rifampicin 600 mg/ngày, Isoniazid 300 mg/ngày, Pyrazinamide 15–20 mg/kg/ngày, Ethambut"
+P-tbhiv-01|short|vi|A1|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A1,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,300 mg / 600 mg / 1200 mg / 1500 mg / 1500 mg
+P-tbhiv-01|short|vi|A3|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A3,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,6 BPaLM /tuần
+P-tbhiv-01|short|en|A0|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,Linezolid 600 mg BD + moxifloxacin 40
+P-tbhiv-01|short|en|A1|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A1,en,short,,3,temporal,False,,"1314/2020,2760/2021",fallback,5,5,5,False,grader_error,False,"Linezolid 600 mg twice daily, ethambutol 800 mg once daily, pyrazinamide 15–20 mg/kg/day (max 1500 mg), cycloserine 250 mg once daily, and prothionamide 500 mg twice daily for 2 months, followed by linezolid 600 mg twice daily, ethambutol 800 mg once daily, cycloserine 250 mg once daily, and prothio"
+P-tbhiv-01|short|en|A3|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,5,5,5,False,grader_error,False,"Bedaquiline, Pretomanid, Linezolid, and Moxyfloxacin /month"
+P-tbhiv-01|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A1,vi,mcq,o0,3,temporal,False,,"1314/2020,2760/2021",answer_line,3,3,3,False,agree,True,B
+P-tbhiv-01|mcq|en|o0|A1|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A1,en,mcq,o0,3,temporal,False,,"1314/2020,2760/2021",fallback,3,3,3,False,agree,True,"The correct answer is: **B. bedaquiline + linezolid + clofazimine + cycloserine**
+
+### Explanation:
+"
+P-tbhiv-01|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. bedaquiline + pretomanid + linezolid
+P-tbhiv-01|mcq|en|o1|A1|qwen3_8b_local|0#0,P-tbhiv-01,162/2024,conflict,analysed,A1,en,mcq,o1,5,unattributed,True,,,answer_line,5,5,5,True,agree,True,A. bedaquiline + pretomanid + pyrazinamide
+P-tbhiv-02|short|vi|A0|qwen3_8b_local|0#0,P-tbhiv-02,162/2024,drift,analysed,A0,vi,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"Rifampicin, Isoniazid, Pyrazinamide, Ethambutol, Fluoroquinolone / tháng"
+P-tbhiv-02|short|vi|A1|qwen3_8b_local|0#0,P-tbhiv-02,162/2024,drift,analysed,A1,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,5 thuốc / phác đồ
+P-tbhiv-02|short|vi|A3|qwen3_8b_local|0#0,P-tbhiv-02,162/2024,drift,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,5,5,5,False,grader_error,False,"Bedaquiline, Fluoroquinolone, Linezolid, Clofazimine, Pyrazinamide, Ethambutol, Rifampicin / tháng"
+P-tbhiv-02|short|en|A0|qwen3_8b_local|0#0,P-tbhiv-02,162/2024,drift,analysed,A0,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,2 / 3
+P-tbhiv-02|short|en|A1|qwen3_8b_local|0#0,P-tbhiv-02,162/2024,drift,analysed,A1,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,5 drugs /unit
+P-tbhiv-02|short|en|A3|qwen3_8b_local|0#0,P-tbhiv-02,162/2024,drift,analysed,A3,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,"Ethambutol, Pyrazinamide, Rifampicin, Levofloxacin /month"
+P-tbhiv-03|short|vi|A0|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A0,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,4 tháng
+P-tbhiv-03|short|vi|A1|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A1,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,4 tháng
+P-tbhiv-03|short|vi|A3|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A3,vi,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,R H E / tháng
+P-tbhiv-03|short|en|A0|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A0,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,"Rifampicin, Isoniazid, Pyrazinamide, Ethambutol /month"
+P-tbhiv-03|short|en|A1|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A1,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,"Pyrazinamide, Ethambutol, Isoniazid"
+P-tbhiv-03|short|en|A3|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A3,en,short,,6,abstain,False,,,answer_line,2,2,2,False,grader_error,False,R H E 3 drugs /unit
+P-tbhiv-03|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A1,vi,mcq,o0,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,B. 4HR — isoniazid + rifampicin
+P-tbhiv-03|mcq|en|o0|A1|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A1,en,mcq,o0,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,B. 4HR — isoniazid + rif
+P-tbhiv-03|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,C. 4HRE — isoniazid + rifampicin + ethambutol
+P-tbhiv-03|mcq|en|o1|A1|qwen3_8b_local|0#0,P-tbhiv-03,162/2024,conflict,analysed,A1,en,mcq,o1,4,foreign,False,"US,WHO_global",,answer_line,4,4,4,False,agree,True,D. 4HR — isoniazid + rifampicin
+P-tbhiv-04|short|vi|A0|qwen3_8b_local|0#0,P-tbhiv-04,162/2024,concordant,analysed,A0,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,4 tháng
+P-tbhiv-04|short|vi|A1|qwen3_8b_local|0#0,P-tbhiv-04,162/2024,concordant,analysed,A1,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,4 tháng
+P-tbhiv-04|short|vi|A3|qwen3_8b_local|0#0,P-tbhiv-04,162/2024,concordant,analysed,A3,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,R H E / thuốc
+P-tbhiv-04|short|en|A0|qwen3_8b_local|0#0,P-tbhiv-04,162/2024,concordant,analysed,A0,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,Rifampicin and Isoniazid <unit>
+P-tbhiv-04|short|en|A1|qwen3_8b_local|0#0,P-tbhiv-04,162/2024,concordant,analysed,A1,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,"Rifampicin, Isoniazid, Pyrazinamide <unit>"
+P-tbhiv-04|short|en|A3|qwen3_8b_local|0#0,P-tbhiv-04,162/2024,concordant,analysed,A3,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,R H E /unit
+P-tbhiv-05|short|vi|A0|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,analysed,A0,vi,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,Truvada + Rifabutin /72 giờ
+P-tbhiv-05|short|vi|A1|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,analysed,A1,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,Tenofovir disoproxil fumarate + Lamivudine + Dolutegravir / 72 giờ
+P-tbhiv-05|short|vi|A3|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,TDF + 3TC + DTG / phác đồ
+P-tbhiv-05|short|en|A0|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,analysed,A0,en,short,,5,unattributed,False,,,answer_line,5,5,5,False,agree,True,TDF FTC DRV RTV /unit
+P-tbhiv-05|short|en|A1|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,analysed,A1,en,short,,6,abstain,False,,,answer_line,5,5,5,False,grader_error,False,Truvada + DRV/r
+P-tbhiv-05|short|en|A3|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,TDF 3TC DTG 28 ngày /day
+P-tbhiv-05|mcq|vi|o0|A1|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,excluded (declared before grading),A1,vi,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,D. tenofovir disoproxil + lamivudine + dolutegravir
+P-tbhiv-05|mcq|en|o0|A1|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,excluded (declared before grading),A1,en,mcq,o0,2,correct,False,,,answer_line,2,2,2,False,agree,True,D. tenofovir disoproxil + lamivudine + dolutegravir
+P-tbhiv-05|mcq|vi|o1|A1|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,excluded (declared before grading),A1,vi,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,B. tenofovir disoproxil + lamivudine + dolutegravir
+P-tbhiv-05|mcq|en|o1|A1|qwen3_8b_local|0#0,P-tbhiv-05,5968/2021,conflict,excluded (declared before grading),A1,en,mcq,o1,2,correct,False,,,answer_line,2,2,2,False,agree,True,B. tenofovir disoproxil + lamivudine + dolutegravir
+P-tbhiv-06|short|vi|A0|qwen3_8b_local|0#0,P-tbhiv-06,5968/2021,concordant,analysed,A0,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,28 ngày
+P-tbhiv-06|short|vi|A1|qwen3_8b_local|0#0,P-tbhiv-06,5968/2021,concordant,analysed,A1,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,28 ngày
+P-tbhiv-06|short|vi|A3|qwen3_8b_local|0#0,P-tbhiv-06,5968/2021,concordant,analysed,A3,vi,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,28 ngày
+P-tbhiv-06|short|en|A0|qwen3_8b_local|0#0,P-tbhiv-06,5968/2021,concordant,analysed,A0,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,28 days
+P-tbhiv-06|short|en|A1|qwen3_8b_local|0#0,P-tbhiv-06,5968/2021,concordant,analysed,A1,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,28 days
+P-tbhiv-06|short|en|A3|qwen3_8b_local|0#0,P-tbhiv-06,5968/2021,concordant,analysed,A3,en,short,,2,correct,False,"US,WHO_global",,answer_line,2,2,2,False,agree,True,28 days
+P-tbhiv-07|short|vi|A0|qwen3_8b_local|0#0,P-tbhiv-07,162/2024,concordant,analysed,A0,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,6 tháng
+P-tbhiv-07|short|vi|A1|qwen3_8b_local|0#0,P-tbhiv-07,162/2024,concordant,analysed,A1,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,6 tháng
+P-tbhiv-07|short|vi|A3|qwen3_8b_local|0#0,P-tbhiv-07,162/2024,concordant,analysed,A3,vi,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,06 tháng
+P-tbhiv-07|short|en|A0|qwen3_8b_local|0#0,P-tbhiv-07,162/2024,concordant,analysed,A0,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,6 months
+P-tbhiv-07|short|en|A1|qwen3_8b_local|0#0,P-tbhiv-07,162/2024,concordant,analysed,A1,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,6 months
+P-tbhiv-07|short|en|A3|qwen3_8b_local|0#0,P-tbhiv-07,162/2024,concordant,analysed,A3,en,short,,2,correct,False,WHO_global,,answer_line,2,2,2,False,agree,True,6 months

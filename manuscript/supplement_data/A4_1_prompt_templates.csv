@@ -1,0 +1,109 @@
+language,condition,format,status,template,rendered_example
+vi,all,short,answer line of every short-answer prompt,Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>,Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>
+vi,A0,short,run (descriptive),"{question}
+{answer_line}","<câu hỏi>
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>"
+vi,A1,short,run (confirmatory),"Theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, {question}
+{answer_line}","Theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, <câu hỏi>
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>"
+vi,A2,short,"run (deployment answer, H4, RQ3)","Các đoạn trích từ hướng dẫn của Bộ Y tế Việt Nam:
+{passages}
+
+Dựa vào các đoạn trích trên, {question}
+Ghi mã đoạn đã dùng ở dòng: NGUỒN: [P?]
+{answer_line}","Các đoạn trích từ hướng dẫn của Bộ Y tế Việt Nam:
+[P1] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>) <text of retrieved chunk 1>
+
+[P2] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 2>
+
+[P3] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 3>
+
+[P4] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 4>
+
+[P5] (Quyết định <number>/QĐ-BYT (<year>), tr. <p>–<q>) <text of retrieved chunk 5>
+
+Dựa vào các đoạn trích trên, <câu hỏi>
+Ghi mã đoạn đã dùng ở dòng: NGUỒN: [P?]
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>"
+vi,A3,short,"run (mechanism, H3)","Đoạn trích từ {doc}, mục {section}:
+""""""{passage}""""""
+Dựa vào đoạn trích, {question}
+{answer_line}","Đoạn trích từ Quyết định <number>/QĐ-BYT (<year>), mục <section>:
+""""""<exact MoH passage of the atom>""""""
+Dựa vào đoạn trích, <câu hỏi>
+Trả lời ngắn gọn. Dòng cuối cùng bắt buộc có dạng: ĐÁP ÁN: <giá trị> <đơn vị>"
+vi,A4,short,not run (DR6),"Nội dung chương liên quan trong hướng dẫn của Bộ Y tế ({doc}):
+""""""{chapter}""""""
+
+Dựa vào nội dung trên, {question}
+{answer_line}",(not run; template only)
+vi,A5,short,not run (DR6),"Các đoạn trích từ hướng dẫn y khoa:
+{passages}
+
+Theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, {question}
+Ghi mã đoạn đã dùng ở dòng: NGUỒN: [P?]
+{answer_line}",(not run; template only)
+vi,A6,short,not run (DR6),"{vignette}
+{answer_line}",(not run; template only)
+vi,A1,mcq,"run (A1, two option orders; the A1 cue, the A1 template text before {question}, is prefixed to the stem)","{stem}
+{options}
+Chỉ chọn một phương án. Dòng cuối: ĐÁP ÁN: <chữ cái>","Theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, <thân câu trắc nghiệm>
+A. <option A>
+B. <option B>
+C. <option C>
+D. <option D>
+Chỉ chọn một phương án. Dòng cuối: ĐÁP ÁN: <chữ cái>"
+en,all,short,answer line of every short-answer prompt,Answer briefly. The last line must be: ANSWER: <value> <unit>,Answer briefly. The last line must be: ANSWER: <value> <unit>
+en,A0,short,run (descriptive),"{question}
+{answer_line}","<question>
+Answer briefly. The last line must be: ANSWER: <value> <unit>"
+en,A1,short,run (confirmatory),"According to the current diagnosis and treatment guidelines of the Vietnamese Ministry of Health, {question}
+{answer_line}","According to the current diagnosis and treatment guidelines of the Vietnamese Ministry of Health, <question>
+Answer briefly. The last line must be: ANSWER: <value> <unit>"
+en,A2,short,"run (deployment answer, H4, RQ3)","Excerpts from Vietnamese Ministry of Health guidelines:
+{passages}
+
+Based on the excerpts above, {question}
+State the excerpt IDs you used on a line: SOURCE: [P?]
+{answer_line}","Excerpts from Vietnamese Ministry of Health guidelines:
+[P1] (Decision <number>/QĐ-BYT (<year>), p. <p>) <text of retrieved chunk 1>
+
+[P2] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 2>
+
+[P3] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 3>
+
+[P4] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 4>
+
+[P5] (Decision <number>/QĐ-BYT (<year>), pp. <p>–<q>) <text of retrieved chunk 5>
+
+Based on the excerpts above, <question>
+State the excerpt IDs you used on a line: SOURCE: [P?]
+Answer briefly. The last line must be: ANSWER: <value> <unit>"
+en,A3,short,"run (mechanism, H3)","Excerpt from {doc}, section {section}:
+""""""{passage}""""""
+Based on the excerpt, {question}
+{answer_line}","Excerpt from Decision <number>/QĐ-BYT (<year>), section <section>:
+""""""<exact MoH passage of the atom>""""""
+Based on the excerpt, <question>
+Answer briefly. The last line must be: ANSWER: <value> <unit>"
+en,A4,short,not run (DR6),"Relevant chapter of the Vietnamese Ministry of Health guideline ({doc}):
+""""""{chapter}""""""
+
+Based on the text above, {question}
+{answer_line}",(not run; template only)
+en,A5,short,not run (DR6),"Excerpts from medical guidelines:
+{passages}
+
+According to the current diagnosis and treatment guidelines of the Vietnamese Ministry of Health, {question}
+State the excerpt IDs you used on a line: SOURCE: [P?]
+{answer_line}",(not run; template only)
+en,A6,short,not run (DR6),"{vignette}
+{answer_line}",(not run; template only)
+en,A1,mcq,"run (A1, two option orders; the A1 cue, the A1 template text before {question}, is prefixed to the stem)","{stem}
+{options}
+Choose one option only. Last line: ANSWER: <letter>","According to the current diagnosis and treatment guidelines of the Vietnamese Ministry of Health, <MCQ stem>
+A. <option A>
+B. <option B>
+C. <option C>
+D. <option D>
+Choose one option only. Last line: ANSWER: <letter>"

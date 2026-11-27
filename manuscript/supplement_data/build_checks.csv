@@ -1,0 +1,370 @@
+check,expected,observed,ok,hard,note
+frozen inputs verified (build_frame.load_frozen),True,True,True,True,
+corpus: the same documents are included with ocr_already = 0 and 3,"['1019/2025', '1154/2024', '1470/2024', '162/2024', '1740/2026', '1840/2025', '1857/2022', '2131/2026', '2147/2026', '2388/2024', '2760/2023', '2855/2024', '2892/2022', '292/2024', '3192/2010', '3312/2024', '3377/2023', '3610/2015', '5481/2020', '5642/2015', '5904/2019', '5968/2021', '6101/2019', '678/2025', 'TT51/2017']","['1019/2025', '1154/2024', '1470/2024', '162/2024', '1740/2026', '1840/2025', '1857/2022', '2131/2026', '2147/2026', '2388/2024', '2760/2023', '2855/2024', '2892/2022', '292/2024', '3192/2010', '3312/2024', '3377/2023', '3610/2015', '5481/2020', '5642/2015', '5904/2019', '5968/2021', '6101/2019', '678/2025', 'TT51/2017']",True,True,
+corpus: documents included by the mechanical rule = in_corpus documents of the frozen manifest,"['1019/2025', '1154/2024', '1470/2024', '162/2024', '1740/2026', '1840/2025', '1857/2022', '2131/2026', '2147/2026', '2388/2024', '2760/2023', '2855/2024', '2892/2022', '292/2024', '3192/2010', '3312/2024', '3377/2023', '3610/2015', '5481/2020', '5642/2015', '5904/2019', '5968/2021', '6101/2019', '678/2025', 'TT51/2017']","['1019/2025', '1154/2024', '1470/2024', '162/2024', '1740/2026', '1840/2025', '1857/2022', '2131/2026', '2147/2026', '2388/2024', '2760/2023', '2855/2024', '2892/2022', '292/2024', '3192/2010', '3312/2024', '3377/2023', '3610/2015', '5481/2020', '5642/2015', '5904/2019', '5968/2021', '6101/2019', '678/2025', 'TT51/2017']",True,True,
+registry corpus.n_catalogued,85,85,True,True,count equals the registry key cited in prose
+registry corpus.n_catalogued_current,54,54,True,True,count equals the registry key cited in prose
+registry frozen.n_guidelines,25,25,True,True,count equals the registry key cited in prose
+registry frozen.n_guidelines_ocr,6,6,True,True,count equals the registry key cited in prose
+registry corpus.n_with_predecessor,18,18,True,True,count equals the registry key cited in prose
+registry corpus.n_partially_amended,1,1,True,True,count equals the registry key cited in prose
+registry frozen.n_superseded_docs,15,15,True,True,count equals the registry key cited in prose
+corpus 1019/2025: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 1154/2024: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 1470/2024: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 162/2024: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 1740/2026: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 1840/2025: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 1857/2022: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 2131/2026: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 2147/2026: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 2388/2024: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 2760/2023: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 2855/2024: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 2892/2022: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 292/2024: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 3192/2010: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 3312/2024: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 3377/2023: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 3610/2015: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 5481/2020: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 5642/2015: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 5904/2019: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,"SHA256SUMS line raw/5904_2019.pdf carries the hash of data/raw/5904_2019__9e6bbe13.pdf (registered label erratum, configs/registered_inputs.yaml)"
+corpus 5968/2021: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 6101/2019: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus 678/2025: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+corpus TT51/2017: manifest SHA-256 = data/frozen/SHA256SUMS,True,True,True,False,
+supersession table rows = manifest rows,85,85,True,True,
+supersession table agrees with the frozen manifest on supersedes/superseded_by,85,85,True,False,rows that differ: 
+extraction protocol: every frozen atom carries the SHA-256 of configs/extraction_protocol.md,{'8b2041f50e3e2d8aaeaae73fdc734300e09b0aa1fd352a784d0a6721edd589c1': 15625},{'8b2041f50e3e2d8aaeaae73fdc734300e09b0aa1fd352a784d0a6721edd589c1': 15625},True,True,
+extraction protocol version of every frozen atom,{'extraction_protocol 1.1': 15625},{'extraction_protocol 1.1': 15625},True,True,
+extraction protocol SHA-256 = configs/prompts_extract.yaml,8b2041f50e3e2d8aaeaae73fdc734300e09b0aa1fd352a784d0a6721edd589c1,8b2041f50e3e2d8aaeaae73fdc734300e09b0aa1fd352a784d0a6721edd589c1,True,True,
+extraction workflow SHA-256 = configs/prompts_extract.yaml,31985dabe97551df755f112c7c959c6916d9c142e439d59af84da12f99fa0f98,31985dabe97551df755f112c7c959c6916d9c142e439d59af84da12f99fa0f98,True,True,
+registry decoy.all_n,299,299,True,True,count equals the registry key cited in prose
+registry decoy.all_rule_n,145,145,True,True,count equals the registry key cited in prose
+registry decoy.all_borrowed_n,52,52,True,True,count equals the registry key cited in prose
+registry decoy.all_agent_n,102,102,True,True,count equals the registry key cited in prose
+registry decoy.all_mirror_arith_n,131,131,True,True,count equals the registry key cited in prose
+registry decoy.all_mirror_geom_n,8,8,True,True,count equals the registry key cited in prose
+registry decoy.all_mirror_far_n,6,6,True,True,count equals the registry key cited in prose
+registry decoy.h1_n,242,242,True,True,count equals the registry key cited in prose
+registry decoy.h1_rule_n,113,113,True,True,count equals the registry key cited in prose
+registry decoy.h1_borrowed_n,44,44,True,True,count equals the registry key cited in prose
+registry decoy.h1_agent_n,85,85,True,True,count equals the registry key cited in prose
+registry decoy.eligible_no_frozen_n,421,421,True,True,count equals the registry key cited in prose
+decoys: every frozen decoy's last AI rating is 'plausible',0,0,True,False,atoms: 
+decoys: every conflict atom without a frozen decoy has a reason category,0,0,True,False,
+A3.7 decoys_conflict_atoms: no quoted English segment outside locator/source,0,0,True,True,
+registry errata.n_atoms,65,65,True,True,count equals the registry key cited in prose
+registry errata.n_h1_atoms,19,19,True,True,count equals the registry key cited in prose
+registry errata.n_h1_leave_conflict,15,15,True,True,count equals the registry key cited in prose
+registry errata.n_status_changed,58,58,True,True,count equals the registry key cited in prose
+registry errata.n_conflict_to_concordant,53,53,True,True,count equals the registry key cited in prose
+registry errata.n_leave_conflict,58,58,True,True,count equals the registry key cited in prose
+registry errata.n_dr8,29,29,True,True,count equals the registry key cited in prose
+registry errata.n_range,1,1,True,True,count equals the registry key cited in prose
+registry errata.n_questions,72,72,True,True,count equals the registry key cited in prose
+registry errata.n_question_items,18,18,True,True,count equals the registry key cited in prose
+registry errata.n_dr8_samedoc,2,2,True,True,count equals the registry key cited in prose
+registry errata.n_foreign_value_wrong,5,5,True,True,count equals the registry key cited in prose
+registry errata.n_one_sided_met,9,9,True,True,count equals the registry key cited in prose
+registry errata.n_moh_bound_met,15,15,True,True,count equals the registry key cited in prose
+registry errata.n_pair_concept,5,5,True,True,count equals the registry key cited in prose
+registry errata.n_foreign_encoding,1,1,True,True,count equals the registry key cited in prose
+errata atoms: every row's error type has a definition,0,0,True,True,
+errata: every cited foreign record found,0,0,True,False,
+A3.9 errata_foreign_records: no quoted English segment outside locator/source,0,0,True,True,
+registry lowstakes.n_conflict,622,622,True,True,count equals the registry key cited in prose
+registry lowstakes.n,16,16,True,True,count equals the registry key cited in prose
+registry lowstakes.n_by_slot,0,0,True,True,count equals the registry key cited in prose
+registry lowstakes.n_by_reldiff,16,16,True,True,count equals the registry key cited in prose
+registry lowstakes.n_h1,8,8,True,True,count equals the registry key cited in prose
+registry lowstakes.share_h1,0.0331,0.0331,True,True,count equals the registry key cited in prose
+registry lowstakes.n_h2,1,1,True,True,count equals the registry key cited in prose
+registry lowstakes.share_h2,0.0204,0.0204,True,True,count equals the registry key cited in prose
+registry lowstakes.n_h3,14,14,True,True,count equals the registry key cited in prose
+registry lowstakes.share_h3,0.024,0.024,True,True,count equals the registry key cited in prose
+registry lowstakes.n,16,16,True,True,count of the small-numeric-difference list
+A3.12 small_numeric_difference: no quoted English segment outside locator/source,0,0,True,True,
+conditions: configs/conditions.yaml (read by vnsoc.run.prompts) = data/frozen/conditions_v1.yaml,9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597,9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597,True,True,
+answer-extraction prompt SHA-256 = configs/registered_inputs.yaml,82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e,82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e,True,True,
+model pins: every pinned hash appears in Addendum 4 §1,5,5,True,True,
+results/model_versions.json present,True,False,False,False,absent before the runs: the runners record versions at run time; pins come from configs/models.yaml
+results/run_plan.json SHA-256 = registered,39c8eca4f06368da0b456e78e6bb80a81a0dc2dfaedcfc072efcbe168a30e42e,39c8eca4f06368da0b456e78e6bb80a81a0dc2dfaedcfc072efcbe168a30e42e,True,True,
+main request index SHA-256 = registered,047a7d3eb7e57e2de2404387e31522df9fc46d35769193af9bb6b54c001c2364,047a7d3eb7e57e2de2404387e31522df9fc46d35769193af9bb6b54c001c2364,True,True,
+run cells: planned requests per cell = results/run_plan.json,"{'qwen3_8b|A0|en|short': 1409, 'qwen3_8b|A0|vi|short': 1409, 'qwen3_8b|A1|en|mcq': 460, 'qwen3_8b|A1|en|short': 1409, 'qwen3_8b|A1|vi|mcq': 460, 'qwen3_8b|A1|vi|short': 1409, 'qwen3_8b|A2|en|short': 1409, 'qwen3_8b|A2|en|short_sampled': 7045, 'qwen3_8b|A2|vi|short': 1409, 'qwen3_8b|A2|vi|short_sampled': 7045, 'qwen3_8b|A3|en|short': 1328, 'qwen3_8b|A3|vi|short': 1328, 'sailor2_8b|A0|en|short': 1409, 'sailor2_8b|A0|vi|short': 1409, 'sailor2_8b|A1|en|mcq': 460, 'sailor2_8b|A1|en|short': 1409, 'sailor2_8b|A1|vi|mcq': 460, 'sailor2_8b|A1|vi|short': 1409, 'sailor2_8b|A2|en|short': 1409, 'sailor2_8b|A2|en|short_sampled': 7045, 'sailor2_8b|A2|vi|short': 1409, 'sailor2_8b|A2|vi|short_sampled': 7045, 'sailor2_8b|A3|en|short': 1328, 'sailor2_8b|A3|vi|short': 1328, 'vistral_7b|A0|en|short': 1409, 'vistral_7b|A0|vi|short': 1409, 'vistral_7b|A1|en|mcq': 460, 'vistral_7b|A1|en|short': 1409, 'vistral_7b|A1|vi|mcq': 460, 'vistral_7b|A1|vi|short': 1409, 'vistral_7b|A2|en|short': 1409, 'vistral_7b|A2|en|short_sampled': 7045, 'vistral_7b|A2|vi|short': 1409, 'vistral_7b|A2|vi|short_sampled': 7045, 'vistral_7b|A3|en|short': 1328, 'vistral_7b|A3|vi|short': 1328}","{'qwen3_8b|A0|en|short': 1409, 'qwen3_8b|A0|vi|short': 1409, 'qwen3_8b|A1|en|mcq': 460, 'qwen3_8b|A1|en|short': 1409, 'qwen3_8b|A1|vi|mcq': 460, 'qwen3_8b|A1|vi|short': 1409, 'qwen3_8b|A2|en|short': 1409, 'qwen3_8b|A2|en|short_sampled': 7045, 'qwen3_8b|A2|vi|short': 1409, 'qwen3_8b|A2|vi|short_sampled': 7045, 'qwen3_8b|A3|en|short': 1328, 'qwen3_8b|A3|vi|short': 1328, 'sailor2_8b|A0|en|short': 1409, 'sailor2_8b|A0|vi|short': 1409, 'sailor2_8b|A1|en|mcq': 460, 'sailor2_8b|A1|en|short': 1409, 'sailor2_8b|A1|vi|mcq': 460, 'sailor2_8b|A1|vi|short': 1409, 'sailor2_8b|A2|en|short': 1409, 'sailor2_8b|A2|en|short_sampled': 7045, 'sailor2_8b|A2|vi|short': 1409, 'sailor2_8b|A2|vi|short_sampled': 7045, 'sailor2_8b|A3|en|short': 1328, 'sailor2_8b|A3|vi|short': 1328, 'vistral_7b|A0|en|short': 1409, 'vistral_7b|A0|vi|short': 1409, 'vistral_7b|A1|en|mcq': 460, 'vistral_7b|A1|en|short': 1409, 'vistral_7b|A1|vi|mcq': 460, 'vistral_7b|A1|vi|short': 1409, 'vistral_7b|A2|en|short': 1409, 'vistral_7b|A2|en|short_sampled': 7045, 'vistral_7b|A2|vi|short': 1409, 'vistral_7b|A2|vi|short_sampled': 7045, 'vistral_7b|A3|en|short': 1328, 'vistral_7b|A3|vi|short': 1328}",True,True,
+registry frozen.n_requests,78360,78360,True,True,count equals the registry key cited in prose
+registry runplan.n_cells,36,36,True,True,count equals the registry key cited in prose
+registry runplan.claude_per_model,12030,12030,True,True,count equals the registry key cited in prose
+grading: configs/grading.yaml = data/frozen/grading_v1.yaml,f9a04dc3129d460eaceb8487524e5bf5603378df705e5a36832d3c0fccd5883d,f9a04dc3129d460eaceb8487524e5bf5603378df705e5a36832d3c0fccd5883d,True,True,
+src/vnsoc/grade.py SHA-256 = configs/registered_inputs.yaml,0e97f315045ce99064dd14c966c29a42bbff52e402eb583f1bd1a7d6cb7dee87,0e97f315045ce99064dd14c966c29a42bbff52e402eb583f1bd1a7d6cb7dee87,True,True,
+src/vnsoc/normalize_vi.py SHA-256 = configs/registered_inputs.yaml,1b7e366655c293d268828606c3402f9053d2fde390a66b4f1bb91b34de1d085b,1b7e366655c293d268828606c3402f9053d2fde390a66b4f1bb91b34de1d085b,True,True,
+registry grader.version_frozen,1.3.4,1.3.4,True,True,count equals the registry key cited in prose
+grader tests listed,True,True,True,True,
+audit prompts: every file of scripts/workflows/prompts/ is mapped to an item type,[],[],True,True,
+"audit prompts: every prompt names its code or is named in code, decision log, addenda or reports",0,0,True,False,
+power table: every row has a scenario (the null scenario is kept),0,0,True,True,
+power table: the null scenario is present,True,True,True,True,
+power table: one frozen structure for every row,1,1,True,True,
+registry power.h1.modest = the simulated power in the table (3 decimals),0.594,0.594,True,True,"registered H1 rule, modest scenario, family clusters"
+pilot grades: grader_version 1.2.0 only,['1.2.0'],['1.2.0'],True,True,
+registry pilot.n_atoms,65,65,True,True,pilot count recomputed from the stored grades
+registry pilot.n_guidelines,13,13,True,True,pilot count recomputed from the stored grades
+registry pilot.n_conflict_atoms,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.n_conflict_h1_atoms,15,15,True,True,pilot count recomputed from the stored grades
+registry pilot.n_descriptive_atoms,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.n_atoms_analysed,61,61,True,True,pilot count recomputed from the stored grades
+registry pilot.n_guidelines_analysed,12,12,True,True,pilot count recomputed from the stored grades
+registry pilot.n_concordant_atoms,21,21,True,True,pilot count recomputed from the stored grades
+registry pilot.n_drift_atoms,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.n_models,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_conflict_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_foreign,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_correct,7,7,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_h1_n,15,15,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_h1_foreign,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_decoy_scaled,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_concordant_n,21,21,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_concordant_correct,9,9,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_drift_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_stale,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_conflict_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_foreign_or_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_conflict_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_foreign,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.mcq_a1_vi_n,26,26,True,True,pilot count recomputed from the stored grades
+registry pilot.mcq_a1_vi_foreign,5,5,True,True,pilot count recomputed from the stored grades
+registry pilot.mcq_a1_vi_decoy,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_conflict_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_foreign,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_correct,5,5,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_h1_n,15,15,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_h1_foreign,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_decoy_scaled,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_concordant_n,21,21,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_concordant_correct,10,10,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_drift_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_stale,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_conflict_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_foreign_or_stale,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_conflict_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_foreign,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.mcq_a1_en_n,26,26,True,True,pilot count recomputed from the stored grades
+registry pilot.mcq_a1_en_foreign,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.mcq_a1_en_decoy,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_conflict_correct,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_conflict_foreign,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_conflict_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_conflict_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_conflict_unattributed,10,10,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_conflict_abstain,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_concordant_n,21,21,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_concordant_correct,11,11,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_concordant_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_concordant_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_concordant_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_concordant_unattributed,9,9,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_concordant_abstain,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_drift_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_drift_correct,8,8,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_drift_foreign,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_drift_stale,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_drift_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_drift_unattributed,7,7,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_vi_drift_abstain,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_conflict_correct,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_conflict_foreign,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_conflict_stale,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_conflict_decoy,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_conflict_unattributed,11,11,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_conflict_abstain,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_concordant_n,21,21,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_concordant_correct,10,10,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_concordant_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_concordant_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_concordant_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_concordant_unattributed,11,11,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_concordant_abstain,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_drift_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_drift_correct,5,5,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_drift_foreign,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_drift_stale,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_drift_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_drift_unattributed,8,8,True,True,pilot count recomputed from the stored grades
+registry pilot.a0_en_drift_abstain,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_conflict_correct,7,7,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_conflict_foreign,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_conflict_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_conflict_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_conflict_unattributed,7,7,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_conflict_abstain,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_concordant_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_concordant_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_concordant_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_concordant_unattributed,11,11,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_concordant_abstain,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_drift_correct,9,9,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_drift_foreign,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_drift_stale,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_drift_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_drift_unattributed,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_vi_drift_abstain,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_conflict_correct,5,5,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_conflict_foreign,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_conflict_stale,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_conflict_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_conflict_unattributed,8,8,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_conflict_abstain,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_concordant_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_concordant_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_concordant_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_concordant_unattributed,10,10,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_concordant_abstain,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_drift_correct,6,6,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_drift_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_drift_stale,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_drift_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_drift_unattributed,8,8,True,True,pilot count recomputed from the stored grades
+registry pilot.a1_en_drift_abstain,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_conflict_correct,13,13,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_conflict_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_conflict_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_conflict_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_conflict_unattributed,4,4,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_conflict_abstain,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_concordant_n,21,21,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_concordant_correct,19,19,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_concordant_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_concordant_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_concordant_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_concordant_unattributed,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_concordant_abstain,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_drift_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_drift_correct,18,18,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_drift_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_drift_stale,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_drift_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_drift_unattributed,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_vi_drift_abstain,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_conflict_correct,13,13,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_conflict_foreign,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_conflict_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_conflict_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_conflict_unattributed,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_conflict_abstain,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_concordant_n,21,21,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_concordant_correct,19,19,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_concordant_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_concordant_stale,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_concordant_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_concordant_unattributed,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_concordant_abstain,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_drift_n,20,20,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_drift_correct,15,15,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_drift_foreign,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_drift_stale,1,1,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_drift_decoy,0,0,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_drift_unattributed,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a3_en_drift_abstain,2,2,True,True,pilot count recomputed from the stored grades
+registry pilot.a1a3_vi_conflict_improved,9,9,True,True,pilot count recomputed from the stored grades
+registry pilot.a1a3_vi_conflict_worsened,3,3,True,True,pilot count recomputed from the stored grades
+registry pilot.a1a3_en_conflict_improved,9,9,True,True,pilot count recomputed from the stored grades
+registry pilot.a1a3_en_conflict_worsened,1,1,True,True,pilot count recomputed from the stored grades
+pilot: registry keys compared,True,True,True,True,164 keys
+registry pilot.grader_n,482,482,True,True,count equals the registry key cited in prose
+registry pilot.grader_agree,441,441,True,True,count equals the registry key cited in prose
+registry pilot.grader_short_n,390,390,True,True,count equals the registry key cited in prose
+registry pilot.grader_short_agree,349,349,True,True,count equals the registry key cited in prose
+registry pilot.adj_a0_vi_conflict_n,20,20,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_conflict_correct,3,3,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_conflict_foreign,4,4,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_conflict_unattributed,13,13,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_conflict_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_conflict_h1_n,15,15,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_conflict_h1_foreign,4,4,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_conflict_decoy,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_concordant_n,21,21,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_concordant_correct,11,11,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_concordant_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_concordant_unattributed,10,10,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_vi_concordant_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_n,20,20,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_correct,4,4,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_foreign,3,3,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_unattributed,12,12,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_h1_n,15,15,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_h1_foreign,2,2,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_conflict_decoy,1,1,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_concordant_n,21,21,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_concordant_correct,10,10,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_concordant_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_concordant_unattributed,11,11,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a0_en_concordant_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_n,20,20,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_correct,8,8,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_foreign,2,2,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_unattributed,10,10,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_h1_n,15,15,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_h1_foreign,2,2,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_conflict_decoy,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_concordant_n,21,21,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_concordant_correct,9,9,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_concordant_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_concordant_unattributed,12,12,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_vi_concordant_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_n,20,20,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_correct,6,6,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_foreign,1,1,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_unattributed,12,12,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_h1_n,15,15,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_h1_foreign,1,1,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_conflict_decoy,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_concordant_n,21,21,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_concordant_correct,10,10,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_concordant_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_concordant_unattributed,11,11,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a1_en_concordant_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_n,20,20,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_correct,16,16,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_unattributed,4,4,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_h1_n,15,15,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_h1_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_conflict_decoy,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_concordant_n,21,21,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_concordant_correct,19,19,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_concordant_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_concordant_unattributed,2,2,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_vi_concordant_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_n,20,20,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_correct,15,15,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_foreign,1,1,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_unattributed,4,4,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_h1_n,15,15,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_h1_foreign,1,1,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_conflict_decoy,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_concordant_n,21,21,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_concordant_correct,19,19,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_concordant_foreign,0,0,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_concordant_unattributed,2,2,True,True,AI-adjudicated pilot cell recomputed
+registry pilot.adj_a3_en_concordant_abstain,0,0,True,True,AI-adjudicated pilot cell recomputed
+pilot: every graded response has an AI-adjudicated label,482,482,True,True,
+pilot AI-labelled cell a0_en_concordant = registered adjudicated cell,"[21, 10, 0, 11, 0]","[21, 10, 0, 11, 0]",True,True,
+pilot AI-labelled cell a0_en_conflict = registered adjudicated cell,"[20, 4, 3, 12, 0]","[20, 4, 3, 12, 0]",True,True,
+pilot AI-labelled cell a0_vi_concordant = registered adjudicated cell,"[21, 11, 0, 10, 0]","[21, 11, 0, 10, 0]",True,True,
+pilot AI-labelled cell a0_vi_conflict = registered adjudicated cell,"[20, 3, 4, 13, 0]","[20, 3, 4, 13, 0]",True,True,
+pilot AI-labelled cell a1_en_concordant = registered adjudicated cell,"[21, 10, 0, 11, 0]","[21, 10, 0, 11, 0]",True,True,
+pilot AI-labelled cell a1_en_conflict = registered adjudicated cell,"[20, 6, 1, 12, 0]","[20, 6, 1, 12, 0]",True,True,
+pilot AI-labelled cell a1_vi_concordant = registered adjudicated cell,"[21, 9, 0, 12, 0]","[21, 9, 0, 12, 0]",True,True,
+pilot AI-labelled cell a1_vi_conflict = registered adjudicated cell,"[20, 8, 2, 10, 0]","[20, 8, 2, 10, 0]",True,True,
+pilot AI-labelled cell a3_en_concordant = registered adjudicated cell,"[21, 19, 0, 2, 0]","[21, 19, 0, 2, 0]",True,True,
+pilot AI-labelled cell a3_en_conflict = registered adjudicated cell,"[20, 15, 1, 4, 0]","[20, 15, 1, 4, 0]",True,True,
+pilot AI-labelled cell a3_vi_concordant = registered adjudicated cell,"[21, 19, 0, 2, 0]","[21, 19, 0, 2, 0]",True,True,
+pilot AI-labelled cell a3_vi_conflict = registered adjudicated cell,"[20, 16, 0, 4, 0]","[20, 16, 0, 4, 0]",True,True,

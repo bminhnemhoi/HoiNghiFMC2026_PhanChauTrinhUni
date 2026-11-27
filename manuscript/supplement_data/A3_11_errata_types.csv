@@ -1,0 +1,13 @@
+list,error_type,definition,rows
+atoms,dr8_crossdoc,The conflicting foreign value equals (within the atom's tolerance) a value that another current MoH document of the corpus states for the atom's own population or subgroup (DR8 applied across documents; stricter subgroup rule of round 2).,29
+atoms,dr8_samedoc,"As dr8_crossdoc, with the MoH value stated elsewhere in the atom's own document.",2
+atoms,range_as_point,"A range in the text was encoded as a point or one-sided bound; re-encoded as the range, it changes the conflict status.",1
+atoms,moh_bound_met,"The MoH value is a one-sided limit for a dose, duration or schedule and every conflicting foreign value lies inside it, so following the foreign value also follows the MoH text.",15
+atoms,one_sided_met,"Every conflicting foreign item of a dose or duration atom is a one-sided minimum ('at least X') that the MoH value meets, and the foreign source recommends that minimum for the same question.",9
+atoms,foreign_value_wrong,"The conflicting foreign value is not the foreign source's answer to the atom's question (another concept, indication, or a licensed age instead of a recommendation).",5
+atoms,pair_concept,The conflict status changes when the partial-population pairs that the AI audit judged a different clinical concept are removed.,5
+atoms,foreign_encoding,A foreign maximum was encoded as a minimum; the conflict status is unchanged.,1
+questions,direction,"An option's comparison sign runs against the question or the MoH answer, so it answers another question.",20
+questions,logic,More than one option is correct under the MoH text for the stated population.,36
+questions,domain,An option is not a meaningful value for the population and parameter asked.,8
+questions,foreign_option,"The option labelled foreign is not what a follower of that foreign system would answer to this question (another concept, direction or population, or a label or licensing value).",52

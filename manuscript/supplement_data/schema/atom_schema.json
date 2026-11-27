@@ -1,0 +1,894 @@
+{
+ "$defs": {
+  "ForeignValue": {
+   "additionalProperties": false,
+   "properties": {
+    "system": {
+     "enum": [
+      "US",
+      "EU_UK",
+      "WHO_global",
+      "WHO_WPRO",
+      "OTHER"
+     ],
+     "title": "System",
+     "type": "string"
+    },
+    "source": {
+     "title": "Source",
+     "type": "string"
+    },
+    "version_date": {
+     "title": "Version Date",
+     "type": "string"
+    },
+    "url": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Url"
+    },
+    "locator": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Locator"
+    },
+    "fetched_at": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Fetched At"
+    },
+    "page_sha256": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Page Sha256"
+    },
+    "values": {
+     "items": {
+      "$ref": "#/$defs/ValueItem"
+     },
+     "title": "Values",
+     "type": "array"
+    },
+    "verified_by": {
+     "anyOf": [
+      {
+       "enum": [
+        "auto",
+        "student",
+        "clinician"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Verified By"
+    },
+    "first_version_date": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "First Version Date"
+    },
+    "record_id": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Record Id"
+    },
+    "population_match": {
+     "anyOf": [
+      {
+       "enum": [
+        "full",
+        "partial"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Population Match"
+    }
+   },
+   "required": [
+    "system",
+    "source",
+    "version_date",
+    "values"
+   ],
+   "title": "ForeignValue",
+   "type": "object"
+  },
+  "NeighbourValue": {
+   "additionalProperties": false,
+   "description": "An MoH value of the CURRENT corpus for a neighbouring context of the atom (another step of the same protocol,\nanother population, another level of care), recorded at the context check (prereg §5.6 B.21).",
+   "properties": {
+    "context": {
+     "title": "Context",
+     "type": "string"
+    },
+    "guideline": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Guideline"
+    },
+    "section": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Section"
+    },
+    "page": {
+     "anyOf": [
+      {
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Page"
+    },
+    "span": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Span"
+    },
+    "values": {
+     "items": {
+      "$ref": "#/$defs/ValueItem"
+     },
+     "minItems": 1,
+     "title": "Values",
+     "type": "array"
+    }
+   },
+   "required": [
+    "context",
+    "values"
+   ],
+   "title": "NeighbourValue",
+   "type": "object"
+  },
+  "SupersededValue": {
+   "additionalProperties": false,
+   "properties": {
+    "guideline": {
+     "title": "Guideline",
+     "type": "string"
+    },
+    "section": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Section"
+    },
+    "page": {
+     "anyOf": [
+      {
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Page"
+    },
+    "values": {
+     "items": {
+      "$ref": "#/$defs/ValueItem"
+     },
+     "title": "Values",
+     "type": "array"
+    }
+   },
+   "required": [
+    "guideline",
+    "values"
+   ],
+   "title": "SupersededValue",
+   "type": "object"
+  },
+  "ValueItem": {
+   "additionalProperties": false,
+   "properties": {
+    "lo": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Lo"
+    },
+    "hi": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Hi"
+    },
+    "unit": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Unit"
+    },
+    "cmp": {
+     "anyOf": [
+      {
+       "enum": [
+        ">=",
+        ">",
+        "<=",
+        "<",
+        "="
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Cmp"
+    },
+    "sys": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Sys"
+    },
+    "dia": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Dia"
+    },
+    "seq": {
+     "anyOf": [
+      {
+       "items": {
+        "type": "integer"
+       },
+       "type": "array"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Seq"
+    },
+    "key_drugs": {
+     "anyOf": [
+      {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Key Drugs"
+    },
+    "label": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Label"
+    },
+    "text": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Text"
+    },
+    "derived": {
+     "default": false,
+     "title": "Derived",
+     "type": "boolean"
+    }
+   },
+   "title": "ValueItem",
+   "type": "object"
+  }
+ },
+ "additionalProperties": false,
+ "properties": {
+  "atom_id": {
+   "title": "Atom Id",
+   "type": "string"
+  },
+  "guideline": {
+   "title": "Guideline",
+   "type": "string"
+  },
+  "section": {
+   "title": "Section",
+   "type": "string"
+  },
+  "page": {
+   "title": "Page",
+   "type": "integer"
+  },
+  "span": {
+   "title": "Span",
+   "type": "string"
+  },
+  "valid_from": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Valid From"
+  },
+  "valid_to": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Valid To"
+  },
+  "partially_amended_by": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Partially Amended By",
+   "type": "array"
+  },
+  "disease": {
+   "title": "Disease",
+   "type": "string"
+  },
+  "condition": {
+   "title": "Condition",
+   "type": "string"
+  },
+  "population": {
+   "additionalProperties": {
+    "type": "string"
+   },
+   "title": "Population",
+   "type": "object"
+  },
+  "slot_type": {
+   "enum": [
+    "dose",
+    "threshold",
+    "duration",
+    "schedule",
+    "first_line",
+    "classification",
+    "target",
+    "procedure"
+   ],
+   "title": "Slot Type",
+   "type": "string"
+  },
+  "intervention": {
+   "title": "Intervention",
+   "type": "string"
+  },
+  "value_kind": {
+   "enum": [
+    "num",
+    "bp",
+    "schedule",
+    "drugs",
+    "cat"
+   ],
+   "title": "Value Kind",
+   "type": "string"
+  },
+  "unit": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Unit"
+  },
+  "context": {
+   "additionalProperties": {
+    "anyOf": [
+     {
+      "type": "number"
+     },
+     {
+      "type": "string"
+     }
+    ]
+   },
+   "default": {},
+   "title": "Context",
+   "type": "object"
+  },
+  "cat_options": {
+   "anyOf": [
+    {
+     "additionalProperties": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "type": "object"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Cat Options"
+  },
+  "min_schedule_len": {
+   "anyOf": [
+    {
+     "type": "integer"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Min Schedule Len"
+  },
+  "vn": {
+   "items": {
+    "$ref": "#/$defs/ValueItem"
+   },
+   "minItems": 1,
+   "title": "Vn",
+   "type": "array"
+  },
+  "foreign": {
+   "default": [],
+   "items": {
+    "$ref": "#/$defs/ForeignValue"
+   },
+   "title": "Foreign",
+   "type": "array"
+  },
+  "superseded": {
+   "default": [],
+   "items": {
+    "$ref": "#/$defs/SupersededValue"
+   },
+   "title": "Superseded",
+   "type": "array"
+  },
+  "decoy": {
+   "default": [],
+   "items": {
+    "$ref": "#/$defs/ValueItem"
+   },
+   "title": "Decoy",
+   "type": "array"
+  },
+  "decoy_rule": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Decoy Rule"
+  },
+  "roundness_ok": {
+   "anyOf": [
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Roundness Ok"
+  },
+  "decoy_plausible": {
+   "anyOf": [
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Decoy Plausible"
+  },
+  "decoy_plausible_reason": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Decoy Plausible Reason"
+  },
+  "moh_neighbour": {
+   "default": [],
+   "items": {
+    "$ref": "#/$defs/NeighbourValue"
+   },
+   "title": "Moh Neighbour",
+   "type": "array"
+  },
+  "required_terms": {
+   "additionalProperties": {
+    "additionalProperties": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "type": "object"
+   },
+   "default": {},
+   "title": "Required Terms",
+   "type": "object"
+  },
+  "moh_scope": {
+   "anyOf": [
+    {
+     "enum": [
+      "preferred",
+      "acceptable",
+      "exhaustive"
+     ],
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Moh Scope"
+  },
+  "acuity": {
+   "anyOf": [
+    {
+     "enum": [
+      "high",
+      "not_high"
+     ],
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Acuity"
+  },
+  "aggressive_higher": {
+   "anyOf": [
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Aggressive Higher"
+  },
+  "tolerance": {
+   "anyOf": [
+    {
+     "type": "number"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Tolerance"
+  },
+  "conflict_status": {
+   "anyOf": [
+    {
+     "enum": [
+      "conflict",
+      "concordant",
+      "no_counterpart",
+      "indistinguishable"
+     ],
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Conflict Status"
+  },
+  "conflict_family": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Conflict Family"
+  },
+  "k_foreign": {
+   "anyOf": [
+    {
+     "type": "integer"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "K Foreign"
+  },
+  "us_unique": {
+   "anyOf": [
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Us Unique"
+  },
+  "confirmatory_eligible": {
+   "anyOf": [
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Confirmatory Eligible"
+  },
+  "span_verified": {
+   "default": false,
+   "title": "Span Verified",
+   "type": "boolean"
+  },
+  "context_checked": {
+   "default": "pending",
+   "enum": [
+    "pass",
+    "fail",
+    "pending"
+   ],
+   "title": "Context Checked",
+   "type": "string"
+  },
+  "moh_lags_evidence": {
+   "anyOf": [
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Moh Lags Evidence"
+  },
+  "clinical_harm": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Clinical Harm"
+  },
+  "clinician_confirmed": {
+   "anyOf": [
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Clinician Confirmed"
+  },
+  "core_problem_id": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Core Problem Id"
+  },
+  "pilot": {
+   "default": false,
+   "title": "Pilot",
+   "type": "boolean"
+  },
+  "seed_row": {
+   "anyOf": [
+    {
+     "type": "integer"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Seed Row"
+  },
+  "extraction": {
+   "additionalProperties": true,
+   "default": {},
+   "title": "Extraction",
+   "type": "object"
+  }
+ },
+ "required": [
+  "atom_id",
+  "guideline",
+  "section",
+  "page",
+  "span",
+  "disease",
+  "condition",
+  "population",
+  "slot_type",
+  "intervention",
+  "value_kind",
+  "vn"
+ ],
+ "title": "Atom",
+ "type": "object"
+}

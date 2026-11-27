@@ -1,0 +1,12 @@
+field,value
+model,vistral-7b-chat-vnsoc
+from,hf.co/uonlp/Vistral-7B-Chat-gguf:Q4_0
+template,"[INST] {{ if .System }}<<SYS>>
+{{ .System }}
+<</SYS>>
+
+{{ end }}{{ .Prompt }} [/INST]"
+parameters,"{""stop"": [""[INST]"", ""</s>""]}"
+stream,false
+file,configs/ollama/vistral-7b-chat-vnsoc.json
+sha256,7f6443615adb26a758dc0a0391fc8a8d33105254d0497b9a41865e3bc774507c

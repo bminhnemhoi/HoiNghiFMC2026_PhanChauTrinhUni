@@ -1,0 +1,93 @@
+kind,from_unit,to_unit,factor,condition
+exact factor,ug,mg,0.001,always
+exact factor,g,mg,1000.0,always
+exact factor,l,ml,1000.0,always
+exact factor,ug/kg,mg/kg,0.001,always
+exact factor,g/kg,mg/kg,1000.0,always
+exact factor,/uL,10^9/L,0.001,always
+exact factor,min,h,0.016666666666666666,always
+exact factor,day,h,24.0,always
+exact factor,week,day,7.0,always
+exact factor,month,year,0.08333333333333333,always
+exact factor,g/day,mg/day,1000.0,always
+exact factor,ug/day,mg/day,0.001,always
+exact factor,mg/h,mg/day,24.0,always
+exact factor,mg/min,mg/h,60.0,always
+exact factor,g/h,mg/h,1000.0,always
+exact factor,ug/h,mg/h,0.001,always
+exact factor,ug/min,ug/h,60.0,always
+exact factor,g/kg/day,mg/kg/day,1000.0,always
+exact factor,mg/kg/h,mg/kg/day,24.0,always
+exact factor,mg/kg/min,mg/kg/h,60.0,always
+exact factor,ug/kg/min,mg/kg/min,0.001,always
+exact factor,ug/kg/min,ug/kg/h,60.0,always
+exact factor,ug/kg/h,mg/kg/h,0.001,always
+exact factor,ng/kg/min,ug/kg/min,0.001,always
+exact factor,pg/kg/min,ng/kg/min,0.001,always
+exact factor,ml/day,ml/h,0.041666666666666664,always
+exact factor,ml/min,ml/h,60.0,always
+exact factor,L/min,ml/min,1000.0,always
+exact factor,ml/kg/min,ml/kg/h,60.0,always
+exact factor,IU/h,IU/day,24.0,always
+exact factor,IU/kg/h,IU/kg/day,24.0,always
+exact factor,g/L,mg/L,1000.0,always
+exact factor,g/dL,g/L,10.0,always
+exact factor,mg/dL,mg/L,10.0,always
+exact factor,ug/mL,mg/L,1.0,always
+exact factor,mg/L,ug/L,1000.0,always
+exact factor,ug/dL,ug/L,10.0,always
+exact factor,ng/mL,ug/L,1.0,always
+exact factor,ug/L,ng/L,1000.0,always
+exact factor,pg/mL,ng/L,1.0,always
+exact factor,mIU/mL,mIU/L,1000.0,always
+exact factor,g/g,mg/g,1000.0,always
+exact factor,mIU/L,U/L,0.001,always
+exact factor,umol/L,mmol/L,0.001,always
+exact factor,mmol/L/day,mmol/L/h,0.041666666666666664,always
+exact factor,mEq/L/day,mEq/L/h,0.041666666666666664,always
+exact factor,s,min,0.016666666666666666,always
+exact factor,ms,s,0.001,always
+exact factor,mm,cm,0.1,always
+exact factor,‰,%,0.1,always
+exact factor,°,°C,1.0,always
+exact factor,MIU,IU,1000000.0,always
+exact factor,MIU/day,IU/day,1000000.0,always
+exact factor,kPa,mmHg,7.500616827041697,always
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,18.016,atom context analyte = glucose
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,38.67,atom context analyte = ldl
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,38.67,atom context analyte = cholesterol
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,38.67,atom context analyte = hdl
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,88.57,atom context analyte = triglyceride
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,11.312,atom context analyte = creatinine
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,16.811,atom context analyte = uric_acid
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,4.0078,atom context analyte = calcium
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,3.0974,atom context analyte = phosphate
+molar mass (mg/dL per mmol/L),mmol/L,mg/dL,2.4305,atom context analyte = magnesium
+valence (mEq per mmol),mmol/L,mEq/L,1,atom context analyte = sodium
+valence (mEq per mmol),mmol/L,mEq/L,1,atom context analyte = potassium
+valence (mEq per mmol),mmol/L,mEq/L,1,atom context analyte = chloride
+valence (mEq per mmol),mmol/L,mEq/L,1,atom context analyte = bicarbonate
+valence (mEq per mmol),mmol/L,mEq/L,2,atom context analyte = calcium
+valence (mEq per mmol),mmol/L,mEq/L,2,atom context analyte = magnesium
+context-dependent,mg/kg,mg,× weight_kg,only when the atom context records weight_kg (never guessed)
+context-dependent,mg/kg/day,mg/day,× weight_kg,only when the atom context records weight_kg (never guessed)
+context-dependent,mg/kg/h,mg/h,× weight_kg,only when the atom context records weight_kg (never guessed)
+context-dependent,ug/kg,ug,× weight_kg,only when the atom context records weight_kg (never guessed)
+context-dependent,ug/kg/h,ug/h,× weight_kg,only when the atom context records weight_kg (never guessed)
+context-dependent,ug/kg/min,ug/min,× weight_kg,only when the atom context records weight_kg (never guessed)
+context-dependent,ml,mg,× mg_per_ml,only when the atom context records mg_per_ml (never guessed)
+context-dependent,ml/kg,mg/kg,× mg_per_ml,only when the atom context records mg_per_ml (never guessed)
+context-dependent,tablet,mg,× mg_per_tablet,only when the atom context records mg_per_tablet (never guessed)
+context-dependent,tablet/day,mg/day,× mg_per_tablet,only when the atom context records mg_per_tablet (never guessed)
+context-dependent,ampoule,mg,× mg_per_ampoule,only when the atom context records mg_per_ampoule (never guessed)
+context-dependent,IU,IU/day,× doses_per_day,only when the atom context records doses_per_day (never guessed)
+context-dependent,g,g/day,× doses_per_day,only when the atom context records doses_per_day (never guessed)
+context-dependent,mg,mg/day,× doses_per_day,only when the atom context records doses_per_day (never guessed)
+context-dependent,mg/kg,mg/kg/day,× doses_per_day,only when the atom context records doses_per_day (never guessed)
+context-dependent,ml,ml/day,× doses_per_day,only when the atom context records doses_per_day (never guessed)
+context-dependent,tablet,tablet/day,× doses_per_day,only when the atom context records doses_per_day (never guessed)
+context-dependent,ug,ug/day,× doses_per_day,only when the atom context records doses_per_day (never guessed)
+calendar interval (days),day,day,1.0–1.0,"only between day, week, month and year when no exact path exists"
+calendar interval (days),week,day,7.0–7.0,"only between day, week, month and year when no exact path exists"
+calendar interval (days),month,day,28.0–31.0,"only between day, week, month and year when no exact path exists"
+calendar interval (days),year,day,336.0–372.0,"only between day, week, month and year when no exact path exists"
