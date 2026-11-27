@@ -513,3 +513,20 @@ errata khớp §10.4, Hình 1 có script.
 
 **Còn chờ tác giả** (không đổi): HG7.2P (E-poster, 17h 30/11), HG5.9 (đăng ký FMC, 30/11), HG4.13 (gói đồng tác giả, 04/12),
 HGM2, HG4.16, HG4.17, HGR2.4, HG4.15/HG4.14 (OSF), HG4.5. Sau HGM2 + HG4.16: Claude R2.12 điền trần/tên bài vào Addendum.
+
+## 20. Phiên 27/11/2026 chiều — FMC đã nộp; bản thảo tạp chí tái cấu trúc và sửa theo phản biện (ĐỌC MỤC NÀY TRƯỚC)
+
+**FMC:** người dùng báo đã nộp (chưa gõ `XONG HG1.12/HG1.13/HG7.2P/HG5.9` — nhắc). Thư mục nộp dựng bằng
+`scripts/build_fmc_final.py` (4 thư mục theo email Thư ký Chuyên đề 1 ngày 23/11; Short Bio `scripts/build_fmc_shortbio.py`,
+ảnh ở `manuscript/fmc/assets/photo_presenter.jpg`, gitignore). Trình bày 12/12 12h00, Bảng điện tử 1.
+
+**Bản thảo (D69):** `manuscript/main.md` ~8.700 từ + `manuscript/appendix/` (Multimedia Appendix 1, 3–8; Appendix 2 =
+`tripod_llm_checklist.md`); ba bản tóm tắt viết trước kết quả `manuscript/abstract_options.md` (chọn theo Addendum 4 §16).
+Tài liệu cập nhật 27/11 (`review/lit_update_2026-11-27.md`: GT-FENG, AusClinBench, TempoMed, Türksayar). Phản biện trước
+kết quả `review/premain_2026-11-27/` (rev-editor, rev-novelty) đã áp phần chữ; `revision_log.md` ghi việc còn lại.
+Đường ống sau chạy có thêm bước GLMM R (`scripts/analysis/results_main.py`, `--skip-glmm`).
+
+**Chờ tác giả (gộp vào HGM2):** tên bài; phần D (người kiểm giá trị nước ngoài; rev-novelty #8 khuyên có); thêm phân tích
+mốc GT-FENG (khám phá, không tốn tiền) và đối chứng dương "gợi ý nước ngoài" (726 yêu cầu, ~0,3 USD; phải vào Addendum 4 và
+bộ yêu cầu đăng ký trước khi tải OSF); hòa CRediT với khai báo AI (đề xuất ở revision_log §6); duyệt câu A3 của tóm tắt;
+cho bỏ T5.5 (đã thay bằng nhánh Claude; task không skippable). Sau đó: R2.12 → HG4.15/HG4.14 (OSF) → chạy chính từ 01/12.
