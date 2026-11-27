@@ -85,6 +85,27 @@ def csl_item(r: dict) -> dict:
     return it
 
 
+TABLE_MARK = re.compile(r"^<!--\s*table:\s*(\S+?)\s*(?:\(.*?\))?\s*-->\s*$", re.M)
+
+
+def insert_tables(text: str, root: Path = ROOT) -> tuple[str, list[str]]:
+    """Replace each marker line `<!-- table: results/tables/X.md (...) -->` by the generated table file (written by
+    analysis code under results/tables/). A table not generated yet becomes a visible placeholder line."""
+    missing: list[str] = []
+
+    def sub(m: re.Match) -> str:
+        rel = m.group(1)
+        p = (root / rel).resolve()
+        if not str(p).startswith(str((root / "results" / "tables").resolve())):
+            raise SystemExit(f"table marker outside results/tables: {rel}")
+        if not p.exists():
+            missing.append(rel)
+            return f"[Table not generated yet: {rel}]"
+        return p.read_text(encoding="utf-8").rstrip("\n")
+
+    return TABLE_MARK.sub(sub, text), missing
+
+
 def main() -> int:
     r = subprocess.run([sys.executable, "-m", "vnsoc.numbers", "render"], cwd=ROOT, capture_output=True, text=True,
                        encoding="utf-8", errors="replace")
@@ -94,6 +115,11 @@ def main() -> int:
     files = [BUILD / "main.md"] + sorted((BUILD / "appendix").glob("appendix_*.md"))
     if not files[0].exists():
         raise SystemExit("render không tạo manuscript/build/main.md")
+    tables_missing: list[str] = []
+    for f in files:
+        t, miss = insert_tables(f.read_text(encoding="utf-8"))
+        tables_missing += miss
+        f.write_text(t, encoding="utf-8")
     refs = {x["key"]: x for x in yaml.safe_load((MAN / "references.yaml").read_text(encoding="utf-8"))}
     status = {x["key"]: x["status"] for x in json.loads((MAN / "citations_verified.json").read_text(encoding="utf-8"))}
     cited: set[str] = set()
@@ -117,7 +143,8 @@ def main() -> int:
     left = sum(len(re.findall(r"\{\{", f.read_text(encoding="utf-8"))) for f in files)
     unverified = sorted(k for k in cited if status.get(k) != "ok")
     report += [f"trích dẫn: {len(cited)} khóa; chưa kiểm xong (HG7.3): {', '.join(unverified) or 'không'}",
-               f"placeholder chưa có giá trị trong bản dựng: {left}"]
+               f"placeholder chưa có giá trị trong bản dựng: {left}",
+               f"bảng chưa dựng: {', '.join(tables_missing) or 'không'}"]
     (OUT / "build_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
     print("\n".join(report))
     return 0
