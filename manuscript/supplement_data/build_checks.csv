@@ -86,6 +86,11 @@ registry lowstakes.n_h3,14,14,True,True,count equals the registry key cited in p
 registry lowstakes.share_h3,0.024,0.024,True,True,count equals the registry key cited in prose
 registry lowstakes.n,16,16,True,True,count of the small-numeric-difference list
 A3.12 small_numeric_difference: no quoted English segment outside locator/source,0,0,True,True,
+A3.13 exclusions equal the run set's excluded counts,"{'internal_conflict': 337, 'restates': 147}","{'internal_conflict': 337, 'restates': 147}",True,True,
+registry runset.n_excluded,484,484,True,True,count of the run-set exclusion list
+registry runset.n_excluded_restates,147,147,True,True,count equals the registry key cited in prose
+registry runset.n_excluded_internal_conflict,337,337,True,True,count equals the registry key cited in prose
+A3.13 exclusions + run-set universe = frozen atoms,15625,15625,True,True,
 conditions: configs/conditions.yaml (read by vnsoc.run.prompts) = data/frozen/conditions_v1.yaml,9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597,9636da8651f0f0f57d99474ce4e72e3853a6d321f24d77c8f3543f3d88da0597,True,True,
 answer-extraction prompt SHA-256 = configs/registered_inputs.yaml,82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e,82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e,True,True,
 model pins: every pinned hash appears in Addendum 4 §1,5,5,True,True,

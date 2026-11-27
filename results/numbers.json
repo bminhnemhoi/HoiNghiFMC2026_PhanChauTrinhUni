@@ -5809,6 +5809,27 @@
   "source": "scripts/analysis/addendum4_numbers.py",
   "value": 699
  },
+ "runset.n_excluded": {
+  "display": "484",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "frozen atoms outside the question/run universe (vnsoc.match.runset.excluded_reason, D40)",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 484
+ },
+ "runset.n_excluded_internal_conflict": {
+  "display": "337",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "atoms whose own guideline gives two irreconcilable values (extraction.internal_conflict, protocol §5.8)",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 337
+ },
+ "runset.n_excluded_restates": {
+  "display": "147",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "atoms that only restate another atom for the same population (extraction.restates, D38)",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 147
+ },
  "runset.n_universe": {
   "display": "15.141",
   "generated": "2026-11-18T20:05:58+07:00",
@@ -6109,5 +6130,40 @@
   "note": "trước khi chạy: mẩu H1 có ít nhất một giá trị nước ngoài xung đột bị gắn cờ; phạm vi ĐĂNG KÝ CHÍNH 'cùng tham số': giá trị nước ngoài xung đột trùng (trong dung sai của mẩu) một giá trị Bộ Y tế hiện hành của CÙNG tham số ở bất kỳ quần thể, tuyến, văn bản nào của 15.625 mẩu đóng băng (giá trị mẩu + moh_neighbour); cùng tham số = cùng kiểu giá trị, đơn vị chuẩn, slot_type và chủ thể: thuốc (tập INN bộ chấm đọc từ intervention), đại lượng đo (tên intervention chuẩn hóa) hoặc lựa chọn (tên lựa chọn + bệnh, chuẩn hóa); vnsoc.analysis.atom_rules",
   "source": "scripts/analysis/addendum4_numbers.py",
   "value": 0.3223
+ },
+ "supaudit.n_confirmed": {
+  "display": "36",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "relations confirmed from the documents' own clauses",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 36
+ },
+ "supaudit.n_docs": {
+  "display": "54",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "documents re-read in the independent AI audit of the supersession chains (T2.5, 27/9/2026)",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 54
+ },
+ "supaudit.n_relations": {
+  "display": "39",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "supersession relations re-checked in that audit",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 39
+ },
+ "supaudit.n_unverifiable": {
+  "display": "3",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "relations that no document states (inferred; kept and flagged)",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 3
+ },
+ "supaudit.n_wrong": {
+  "display": "0",
+  "generated": "2026-11-27T21:52:26+07:00",
+  "note": "relations found wrong",
+  "source": "scripts/analysis/appendix3_keys.py",
+  "value": 0
  }
 }

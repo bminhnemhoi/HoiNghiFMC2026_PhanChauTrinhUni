@@ -404,8 +404,12 @@ def corpus_tables(b: Build, fz) -> None:
     b.table(3, 2, "supersession_chains", sdf,
             "Every supersession relation of results/tables/supersession.csv (one row per catalogued document): what "
             "the document replaces, what replaced it, partial amendments, the chain ending at the document (built from "
-            "the frozen manifest), the MoH clause or page given as evidence, whether the relation was verified, and the "
-            "read_by code recorded in that table (its codes are not documented there).")
+            "the frozen manifest), the MoH clause or page given as evidence, whether the relation was verified by the "
+            "agent that built the table, and the read_by code recorded in that table. The codes are not defined in the "
+            "table itself; by the names of the catalogue parts they denote the pass that read the clause: 'c6' the "
+            "corpus pass of 27 September 2026 (part c6_main_corpus, AI agent), 'prior' the earlier catalogue passes "
+            "(parts c1-c5, AI agents), and 'c6+prior' or 'prior+c6' both. The second check of the chains (an AI audit, "
+            "not a person) is described in §1.3 of this appendix.")
 
     # dates of the text items
     drow = []
@@ -816,6 +820,45 @@ def lowstakes_table(b: Build, fz) -> None:
             "conflicting foreign value below the coded threshold, acuity not high; exploratory, a code rule, not a "
             "clinical judgement), with the nearest conflicting foreign value (value, citation and locator only).",
             foreign=True)
+
+
+def runset_exclusion_table(b: Build, fz) -> None:
+    """Atoms outside the question/run universe (vnsoc.match.runset.excluded_reason, D40): restating atoms (D38) and atoms
+    with an internal MoH contradiction (protocol §5.8). The reason and the extraction agent's note are given as recorded."""
+    from vnsoc.match.runset import excluded_reason
+
+    rows = []
+    for aid in sorted(fz.atoms):
+        a = fz.atoms[aid]
+        why = excluded_reason(a)
+        if not why:
+            continue
+        ex = a.get("extraction") or {}
+        rs, ic = ex.get("restates") or {}, ex.get("internal_conflict") or {}
+        rows.append({"atom_id": aid, "guideline": a["guideline"], "page": a["page"], "slot_type": a["slot_type"],
+                     "intervention": a["intervention"], "reason": why,
+                     "restated_atom_id": rs.get("atom_id") if isinstance(rs, dict) else None,
+                     "restated_atom_page": rs.get("page") if isinstance(rs, dict) else None,
+                     "internal_conflict_pages": join(ic.get("pages") or [], ";") if isinstance(ic, dict) else "",
+                     "also_internal_conflict": bool(ic) and why == "restates",
+                     "note": (rs.get("note") if why == "restates" else ic.get("note")) if isinstance(rs, dict)
+                     and isinstance(ic, dict) else ""})
+    df = pd.DataFrame(rows)
+    rec = dict(fz.runset.get("excluded") or {})
+    b.check("A3.13 exclusions equal the run set's excluded counts", rec,
+            {k: int(v) for k, v in df["reason"].value_counts().items()})
+    b.check_reg("runset.n_excluded", len(df), note="count of the run-set exclusion list")
+    b.check_reg("runset.n_excluded_restates", int((df["reason"] == "restates").sum()))
+    b.check_reg("runset.n_excluded_internal_conflict", int((df["reason"] == "internal_conflict").sum()))
+    b.check("A3.13 exclusions + run-set universe = frozen atoms", len(fz.atoms),
+            len(df) + sum(fz.runset["groups"].values()))
+    b.table(3, 13, "runset_universe_exclusions", df,
+            "Frozen atoms outside the sampling universe of the run set (vnsoc.match.runset.excluded_reason, decided "
+            "before the atom freeze): reason 'restates' (the atom only restates the value of another atom for the same "
+            "population, which is named with its page; one recommendation is counted once) or 'internal_conflict' (the "
+            "guideline itself gives two irreconcilable values for the same population, so there is no single MoH "
+            "answer; pages of the contradiction). A restating atom that also carries an internal contradiction is "
+            "listed once, as 'restates'. The note is the extraction agent's record (Vietnamese; AI, not a person).")
 
 
 # ------------------------------------------------------------------ Appendix 4
@@ -1457,6 +1500,7 @@ def main(argv=None) -> int:
     decoy_tables(b, fz)
     errata_tables(b, fz)
     lowstakes_table(b, fz)
+    runset_exclusion_table(b, fz)
     prompt_tables(b)
     model_tables(b)
     grader_tables(b)

@@ -20,7 +20,8 @@ import build_supplement as BS  # noqa: E402
 EXPECTED_TABLES = {
     3: ["A3_1_corpus_catalogue", "A3_2_supersession_chains", "A3_3_text_dates", "A3_4_atom_schema_fields",
         "A3_5_extraction_instructions", "A3_6_decoy_rules", "A3_7_decoys_conflict_atoms", "A3_8_errata_atoms",
-        "A3_9_errata_foreign_records", "A3_10_errata_questions", "A3_11_errata_types", "A3_12_small_numeric_difference"],
+        "A3_9_errata_foreign_records", "A3_10_errata_questions", "A3_11_errata_types", "A3_12_small_numeric_difference",
+        "A3_13_runset_universe_exclusions"],
     4: ["A4_1_prompt_templates", "A4_2_a2_excerpt_format", "A4_3_answer_extraction_prompt", "A4_4_model_pins",
         "A4_5_vistral_template", "A4_6_run_cells", "A4_7_commercial_models"],
     5: ["A5_2_grader_settings", "A5_3_labels", "A5_4_grader_rules_in_code", "A5_5_unit_spellings",
@@ -134,3 +135,11 @@ def test_supplement_placeholders_replaced_in_appendices():
     # the only placeholder left is the post-run one of appendix 6 (run cells, missingness, quantization, mixed model)
     assert all(n == "appendix_6_statistical_analysis_plan.md" and "Run cells" in t for n, t in left), left
     assert len(left) == 1
+
+def test_appendix3_has_no_open_todo_or_list_placeholder():
+    """§1.3 (who checked the supersession chains) and the run-set exclusions were filled from audit records and frozen
+    data on 27 November 2026; nothing in Multimedia Appendix 3 waits for a TODO or a generated list."""
+    t = (ROOT / "manuscript" / "appendix" / "appendix_3_corpus_atoms_questions.md").read_text(encoding="utf-8")
+    body = re.sub(r"<!--.*?-->", " ", t, flags=re.S)
+    assert "[TODO" not in body and "[list to be generated" not in body and "[To be generated" not in body
+    assert "{{supaudit.n_relations|en}}" in body and "{{runset.n_excluded|en}}" in body and "Table A3.13" in body
