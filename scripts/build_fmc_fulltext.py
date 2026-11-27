@@ -183,7 +183,7 @@ def write_email(doc: dict, authors: list[dict]) -> Path:
         "Cách gửi: mở email của Ban tổ chức ngày 17/10/2026 (conference@pctu.edu.vn) → Trả lời (Reply) → đính kèm "
         f"{DOCX.name} → dán nội dung dưới đây → Gửi. Đọc lại bản thảo (và báo hai đồng tác giả) trước khi gửi.",
         "",
-        "Tiêu đề (giữ tiêu đề Reply, có thể thêm): [FMC 2026 – P5] Gửi muộn bản thảo toàn văn",
+        "Tiêu đề (giữ tiêu đề Reply, có thể thêm): [FMC 2026 – P5] Bản thảo toàn văn (gửi cùng E-poster: manuscript/build/fmc/NOP_FMC_FINAL/03_EMAIL_GUI_BTC.txt)",
         "",
         "---",
         "",
@@ -193,9 +193,7 @@ def write_email(doc: dict, authors: list[dict]) -> Path:
         f"(file {DOCX.name}), trình bày theo mẫu toàn văn của Hội nghị. Bản thảo gồm kết quả thí điểm và thiết kế "
         "nghiên cứu chính; phần tóm tắt thống nhất với bản tóm tắt đã gửi.",
         "",
-        "Nhóm tác giả thành thật xin lỗi vì đã gửi bản thảo sau hạn 17h00 ngày 10/11/2026. Kính mong Ban Tổ chức cho "
-        "biết Hội nghị còn nhận bản toàn văn này để đưa vào kỷ yếu hay không. Nếu không còn nhận, nhóm tác giả vẫn "
-        "tham gia báo cáo poster như đã xác nhận.",
+        "Kính mong Ban Tổ chức xác nhận đã nhận được tệp.",
         "",
         "Trân trọng cảm ơn Ban Tổ chức.",
         "",

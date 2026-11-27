@@ -47,6 +47,8 @@ sys.path.insert(0, str(ROOT / "src"))
 from vnsoc.numbers import EN, PH, en_format  # noqa: E402
 
 SRC = ROOT / "manuscript" / "fmc" / "poster_fmc.md"
+# logo of the first author's institution (template header rule 1: "Logo đơn vị đang công tác"); PNG with transparency
+AUTHOR_LOGO = ROOT / "manuscript" / "fmc" / "assets" / "logo_tdtu.png"
 OUT = ROOT / "manuscript" / "build" / "fmc" / "poster"
 FIG = ROOT / "results" / "figures"
 STEM = "FMC2026_P5_Poster"
@@ -660,10 +662,24 @@ def build_content(secs: dict, cfg: dict) -> Poster:
         paras.append(make_p(line + [(inst, {})], size=PT["affil"], align="ctr", space_before=4 if j else 8))
     fill_text(title, paras, inset=(0.3, 0.1, 0.3, 0.1))
     P.shapes[P.title_name] = title
-    # empty the "insert your institution's logo" box (the template has no logo of the author's unit)
+    # the template's "insert the logo of your affiliated institution here" box: the first author's institution logo
+    # (AUTHOR_LOGO) is fitted inside the box, centred, and the placeholder frame is removed; without the file the
+    # frame is left empty and the build says so
     logo = _by_id(slide, LOGO_BOX_ID)
     logo.name = "poster:logo-frame"
-    fill_text(logo, [make_p([], size=PT["body"], align="ctr")], inset=INSET_HEAD, anchor="ctr")
+    if AUTHOR_LOGO.exists():
+        from PIL import Image
+
+        with Image.open(AUTHOR_LOGO) as im:
+            iw, ih = im.size
+        bx, by, bw, bh = logo.left, logo.top, logo.width, logo.height
+        pad = int(min(bw, bh) * 0.04)
+        sc = min((bw - 2 * pad) / iw, (bh - 2 * pad) / ih)
+        w, h = int(iw * sc), int(ih * sc)
+        slide.shapes.add_picture(str(AUTHOR_LOGO), bx + (bw - w) // 2, by + (bh - h) // 2, w, h).name = "poster:author-logo"
+        logo._element.getparent().remove(logo._element)
+    else:
+        fill_text(logo, [make_p([], size=PT["body"], align="ctr")], inset=INSET_HEAD, anchor="ctr")
     # duplicate empty heading box of the template
     dup = _by_id(slide, DUP_HEAD_ID)
     dup._element.getparent().remove(dup._element)
@@ -907,7 +923,8 @@ def main(argv=None) -> int:
     for k, what in (("phone", "số điện thoại"), ("address", "địa chỉ")):
         if not corr.get(k):
             print(f"    CHÚ Ý: footer thiếu {what} của tác giả liên hệ (thêm authors[].{k} trong configs/project.yaml)")
-    print("    CHÚ Ý: khung logo đơn vị tác giả để trống (mẫu không có logo Trường ĐH Tôn Đức Thắng)")
+    if not AUTHOR_LOGO.exists():
+        print(f"    CHÚ Ý: khung logo đơn vị tác giả để trống (thiếu {AUTHOR_LOGO.relative_to(ROOT)})")
     if probs:
         print("LỖI:\n  " + "\n  ".join(probs))
         return 1

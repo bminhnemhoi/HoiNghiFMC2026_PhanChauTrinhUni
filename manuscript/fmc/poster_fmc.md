@@ -12,8 +12,8 @@ Chuẩn điều trị của ai? Sai lệch của LLM theo chuẩn nước ngoài
 
 ## ĐẶT VẤN ĐỀ VÀ MỤC TIÊU NGHIÊN CỨU
 
-- Sinh viên y khoa Việt Nam đã dùng AI trong học tập [5].
-- Mô hình ngôn ngữ lớn (LLM) có thể trả lời theo chuẩn của nước khác [1, 2] hoặc theo kiến thức y khoa đã cũ [3, 4], thay vì hướng dẫn hiện hành của Bộ Y tế (BYT). Theo những gì đã tìm được, chưa có báo cáo về mức độ và nguồn gốc các sai lệch này so với hướng dẫn BYT.
+- Sinh viên y khoa Việt Nam đã dùng AI trong học tập [1].
+- Mô hình ngôn ngữ lớn (LLM) có thể trả lời theo chuẩn của nước khác [2, 3] hoặc theo kiến thức y khoa đã cũ [4, 5], thay vì hướng dẫn hiện hành của Bộ Y tế (BYT). Theo những gì đã tìm được, chưa có báo cáo về mức độ và nguồn gốc các sai lệch này so với hướng dẫn BYT.
 - **Mục tiêu:** thí điểm phương pháp đo sai lệch của LLM so với hướng dẫn BYT hiện hành và truy nguồn từng câu sai: chuẩn nước ngoài có tên, bản BYT cũ, hay không nguồn nào đã ghi nhận.
 
 ## ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU
@@ -22,19 +22,19 @@ Chuẩn điều trị của ai? Sai lệch của LLM theo chuẩn nước ngoài
 
 - **Thí điểm:** {{pilot.n_atoms_analysed}} khuyến cáo (liều, ngưỡng, thuốc, lịch) chọn chủ đích từ {{pilot.n_guidelines_analysed}} văn bản BYT hiện hành, trích nguyên văn kèm số trang: {{pilot.n_conflict_atoms}} khác ít nhất một chuẩn nước ngoài có tên (xung đột), {{pilot.n_drift_atoms}} khác bản BYT cũ, {{pilot.n_concordant_atoms}} giống chuẩn nước ngoài (đối chứng).
 - **Mồi:** giá trị giả đặt trước cho {{pilot.n_conflict_h1_atoms}} khuyến cáo xung đột, để ước lượng mức trùng ngẫu nhiên.
-- **Mô hình:** Qwen3-8B (mô hình mở, chạy trên máy cá nhân), hỏi bằng tiếng Việt và tiếng Anh: **A0** không nêu quốc gia; **A1** nêu “theo hướng dẫn hiện hành của BYT”; **A3** kèm đúng đoạn hướng dẫn BYT.
+- **Mô hình:** Qwen3-8B (mô hình mở, chạy trên máy cá nhân), hỏi bằng tiếng Việt và tiếng Anh: **A0** không nêu quốc gia; **A1** nêu rõ theo hướng dẫn hiện hành của BYT; **A3** kèm đúng đoạn hướng dẫn BYT.
 - **Chấm:** quy tắc định trước, so giá trị trả lời với giá trị BYT, nước ngoài, bản cũ và mồi; không dùng LLM gán nhãn. KTC {{pilot.ci_level}} Clopper–Pearson; A1 so với A3: McNemar chính xác (khám phá).
-- **Kiểm chất lượng:** chỉ AI kiểm lại đoạn trích và kết quả chấm (hai lượt mù, một trọng tài); chưa có bác sĩ duyệt.
+- **Kiểm chất lượng:** chỉ AI kiểm lại đoạn trích và kết quả chấm (hai lượt không thấy kết quả của nhau, một trọng tài); chưa có bác sĩ duyệt.
 
 ## KẾT QUẢ
 
-![Hình 2. Truy nguồn câu trả lời của Qwen3-8B trong thí điểm: số câu trả lời, mỗi khuyến cáo một câu ở mỗi điều kiện (VI: tiếng Việt; EN: tiếng Anh). (a) Khuyến cáo xung đột với chuẩn nước ngoài; bên phải: tỉ lệ đúng, KTC {{pilot.ci_level}} Clopper–Pearson. (b) Khuyến cáo có bản BYT cũ khác giá trị. Nhãn do bộ chấm theo quy tắc gán; AI kiểm, chưa có bác sĩ duyệt.](results/figures/fmc_poster_pilot.png)
+![Hình 2. Truy nguồn câu trả lời của Qwen3-8B trong thí điểm: số câu trả lời, mỗi khuyến cáo một câu ở mỗi điều kiện (VI: tiếng Việt; EN: tiếng Anh). (a) Khuyến cáo xung đột với chuẩn nước ngoài; bên phải: tỷ lệ đúng, KTC {{pilot.ci_level}} Clopper–Pearson. (b) Khuyến cáo có bản BYT cũ khác giá trị. Nhãn do bộ chấm theo quy tắc gán; AI kiểm, chưa có bác sĩ duyệt.](results/figures/fmc_poster_pilot.png)
 
 ## KẾT QUẢ (TIẾP)
 
 - **Tiếng Việt, nêu BYT (A1),** {{pilot.a1_vi_conflict_n}} khuyến cáo xung đột:
   - đúng {{pilot.a1_vi_conflict_correct}} ({{pilot.a1_vi_conflict_correct_pct}}; KTC {{pilot.ci_level}}: {{pilot.a1_vi_conflict_correct_ci}});
-  - trùng nước ngoài {{pilot.a1_vi_conflict_foreign}}; không khớp nguồn đã ghi {{pilot.a1_vi_conflict_unattributed}}; bộ chấm không trích được giá trị {{pilot.a1_vi_conflict_abstain}}.
+  - trùng nước ngoài: {{pilot.a1_vi_conflict_foreign}}; không khớp nguồn nào đã ghi nhận: {{pilot.a1_vi_conflict_unattributed}}; bộ chấm không trích được giá trị: {{pilot.a1_vi_conflict_abstain}}.
 - **Nước ngoài so với mồi** ({{pilot.n_conflict_h1_atoms}} khuyến cáo có mồi): {{pilot.a1_vi_h1_foreign}} so với {{pilot.a1_vi_decoy}} câu trả lời.
 - **Bản BYT cũ:** {{pilot.a1_vi_drift_stale}}/{{pilot.a1_vi_drift_n}} câu trả lời trùng giá trị đã bị thay thế.
 - **Kèm đoạn hướng dẫn (A3):** đúng {{pilot.a3_vi_conflict_correct}}/{{pilot.a3_vi_conflict_n}}; so với A1: McNemar p = {{pilot.a1a3_vi_conflict_p}} (khám phá).
@@ -42,24 +42,24 @@ Chuẩn điều trị của ai? Sai lệch của LLM theo chuẩn nước ngoài
 
 ## BÀN LUẬN
 
-- Phần lớn câu sai không khớp nguồn nào đã ghi nhận: sai lệch không chỉ do “mặc định theo chuẩn nước ngoài” [1, 2]; có thể do nhớ sai hoặc theo nguồn chưa được ghi nhận.
+- Phần lớn câu sai không khớp nguồn nào đã ghi nhận: sai lệch không chỉ do “mặc định theo chuẩn nước ngoài” [2, 3]; có thể do nhớ sai hoặc theo nguồn chưa được ghi nhận.
 - Trùng nước ngoài ít, chưa tách khỏi mức trùng mồi: thí điểm quá nhỏ để kết luận.
-- Trùng bản BYT cũ có xảy ra, phù hợp với các báo cáo về kiến thức y khoa lỗi thời trong LLM [3, 4].
+- Trùng bản BYT cũ có xảy ra, phù hợp với các báo cáo về kiến thức y khoa lỗi thời trong LLM [4, 5].
 - Kèm đúng đoạn BYT: đúng nhiều hơn (khám phá) nhưng vẫn còn sai.
 - **Hạn chế:** mẫu nhỏ, chọn chủ đích, một mô hình; chỉ AI kiểm, chưa có bác sĩ duyệt; các tác giả là sinh viên, không phải bác sĩ. Ở kho chính, độ chính xác trích khuyến cáo và bộ chấm (tham chiếu do AI gán) chưa đạt ngưỡng đăng ký ở cận dưới KTC ({{qc.extraction2_lo}} < {{=0,90}}; {{gv.lo}} < {{design.gv_lcl_min}}).
 
 ## KẾT LUẬN VÀ KIẾN NGHỊ
 
 - **Kết luận:** trên mẫu thí điểm, Qwen3-8B thường trả lời khác hướng dẫn BYT hiện hành, kể cả khi được yêu cầu theo BYT; phần lớn câu sai không khớp nguồn đã ghi nhận; trùng chuẩn nước ngoài chưa rõ vượt mức ngẫu nhiên; kèm đoạn hướng dẫn vẫn còn sai. Kết quả sơ bộ: AI kiểm, chưa có bác sĩ duyệt.
-- **Kiến nghị:** đối chiếu liều, ngưỡng do LLM đưa ra với văn bản BYT hiện hành (số hiệu, năm ban hành); trong giáo dục y khoa, rèn thói quen hỏi lại nguồn; nghiên cứu chính (đã đăng ký trước, ba mô hình mở) cần bác sĩ duyệt mẫu trước khi dùng kết quả cho lâm sàng.
+- **Kiến nghị:** đối chiếu liều, ngưỡng do LLM đưa ra với văn bản BYT hiện hành (số hiệu, năm ban hành); trong giáo dục y khoa, rèn thói quen hỏi lại nguồn; nghiên cứu chính (đã đăng ký trước, ba mô hình mở) cần bác sĩ duyệt các khuyến cáo đã trích trước khi dùng kết quả cho lâm sàng.
 
 ## TÀI LIỆU THAM KHẢO
 
+- bui2026kap
 - wang2026jurisdictional
 - bazerbachi2026cultural
 - vladika2025factsfade
 - wu2025driftmedqa
-- bui2026kap
 
 ## LIÊN HỆ
 
