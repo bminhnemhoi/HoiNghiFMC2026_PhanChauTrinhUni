@@ -548,7 +548,7 @@ cho bỏ T5.5 (đã thay bằng nhánh Claude; task không skippable). Sau đó:
 - XLSX phụ lục có ngày tạo cố định (dựng lại không đổi byte).
 
 **DR7 (văn bản ban hành sau 27/9 thay văn bản trong kho):** chưa ai kiểm từ 27/9 → giao agent corpus-librarian kiểm
-(báo cáo `review/dr7_check_2026-11-27.md`). Kết quả: xem LOG.
+(`review/dr7_check_2026-11-27.md`, D70): không kích hoạt — không văn bản nào thay văn bản trong kho; 3592/2026 (Dị ứng–MDLS) chỉ trùng chủ đề TT51/2017, 5904/2019 (hen), 3610/2015 (ong đốt). Người dùng có thể tự xem moh.gov.vn/vbpl.vn (không quét được bằng máy).
 
 **Còn cho người dùng xác nhận (quy tắc 3, không có DOI):** holm1979sequential, korn1998survey, nguyen2023vistral,
 qwen2025blog — mở URL trong `manuscript/references.yaml`, đối chiếu tên/tác giả/năm.
