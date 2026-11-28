@@ -64,6 +64,12 @@ def test_main_text_table2_uses_the_marker():
     assert "| [generated] | | | | | | |" not in t
 
 
+def test_docx_names_include_the_checklist_as_appendix_2():
+    assert BM.docx_name("main.md") == "main.docx"
+    assert BM.docx_name("tripod_llm_checklist.md") == "multimedia_appendix_2.docx"
+    assert BM.docx_name("appendix_3_corpus_atoms_questions.md") == "multimedia_appendix_3.docx"
+
+
 def test_insert_figures_keeps_blank_line(tmp_path):
     (tmp_path / "results" / "figures").mkdir(parents=True)
     (tmp_path / "results" / "figures" / "f.png").write_bytes(b"png")

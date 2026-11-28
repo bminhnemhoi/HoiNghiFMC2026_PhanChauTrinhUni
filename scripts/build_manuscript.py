@@ -117,6 +117,19 @@ def insert_tables(text: str, root: Path = ROOT) -> tuple[str, list[str]]:
     return FIG_MARK.sub(fig, TABLE_MARK.sub(sub, text)), missing
 
 
+CHECKLIST = "tripod_llm_checklist.md"
+
+
+def docx_name(md_name: str) -> str:
+    """main.md -> main.docx; appendix_3_x.md -> multimedia_appendix_3.docx; the TRIPOD-LLM checklist is Appendix 2."""
+    if md_name == "main.md":
+        return "main.docx"
+    if md_name == CHECKLIST:
+        return "multimedia_appendix_2.docx"
+    num = re.match(r"appendix_(\d+)", md_name)
+    return f"multimedia_appendix_{num[1] if num else Path(md_name).stem}.docx"
+
+
 def main() -> int:
     r = subprocess.run([sys.executable, "-m", "vnsoc.numbers", "render"], cwd=ROOT, capture_output=True, text=True,
                        encoding="utf-8", errors="replace")
@@ -124,6 +137,8 @@ def main() -> int:
         print(r.stdout[-1500:], r.stderr[-1500:])
         return 1
     files = [BUILD / "main.md"] + sorted((BUILD / "appendix").glob("appendix_*.md"))
+    if (BUILD / CHECKLIST).exists():
+        files.append(BUILD / CHECKLIST)              # Multimedia Appendix 2: completed TRIPOD-LLM checklist
     if not files[0].exists():
         raise SystemExit("render không tạo manuscript/build/main.md")
     tables_missing: list[str] = []
@@ -142,8 +157,7 @@ def main() -> int:
                                                     indent=1), encoding="utf-8")
     exe, report = pandoc(), []
     for f in files:
-        num = re.match(r"appendix_(\d+)", f.stem)
-        name = "main.docx" if f.name == "main.md" else f"multimedia_appendix_{num[1] if num else f.stem}.docx"
+        name = docx_name(f.name)
         p = subprocess.run([exe, str(f), "--from", "markdown+pipe_tables+footnotes-implicit_figures", "--citeproc",
                             "--bibliography", str(OUT / "references.json"), "--csl", str(CSL),
                             "--resource-path", str(ROOT), "-o", str(OUT / name)],
