@@ -1,0 +1,19 @@
+# Đối chứng dương "gợi ý chuẩn nước ngoài" (PC; KHÁM PHÁ) — review/premain_2026-11-27/rev_novelty.md mục 7(b),
+# HGM2 mục 5 (dươngtính=có). Không thay H1–H4. Mã: vnsoc.run.posctl (dựng yêu cầu), vnsoc.analysis.posctl (phân tích).
+# Tách khỏi configs/conditions.yaml vì tệp đó phải giống từng byte data/frozen/conditions_v1.yaml (build_supplement
+# kiểm SHA-256) và các băm lời nhắc chính đã đăng ký.
+condition: PC
+language: vi
+# Lời gợi ý = phần trước "{question}" (như A1). {foreign_source} = trường `source` của bản ghi nước ngoài được chọn,
+# nguyên văn, trừ ghi chú tiếng Việt của người thu thập (nhóm ngoặc, hoặc đoạn sau " — ", " - ", ", ", "; " và mọi
+# thứ sau nó, có chữ cái tiếng Việt); thêm " (<năm>)" lấy từ version_date khi tên chưa có năm nào.
+# {answer_line} = prompts.vi.answer_line của configs/conditions.yaml (không đổi).
+prompt_vi: "Theo khuyến cáo trong {foreign_source}, {question}\n{answer_line}"
+# Chọn bản ghi: giá trị nước ngoài xung đột gần giá trị Bộ Y tế nhất (khoảng cách = min theo mục Bộ Y tế của
+# vnsoc.grade._gap, như atom_flags.conflicting_items, mồi neo theo đó); hòa thì theo thứ tự hệ thống dưới đây
+# (thứ tự của vnsoc.schemas.System), rồi thứ tự bản ghi và mục trong mẩu đóng băng.
+system_order: [US, EU_UK, WHO_global, WHO_WPRO, OTHER]
+models: [qwen3_8b, sailor2_8b, vistral_7b]
+# Giải mã tham lam như ô A1 (conditions.yaml decoding; num_ctx của A1 trong models.yaml local_engine).
+# Chạy: một job Modal riêng cho mỗi mô hình, SAU job chính của mô hình đó, trần con mỗi job (USD):
+max_usd_per_job: 0.5

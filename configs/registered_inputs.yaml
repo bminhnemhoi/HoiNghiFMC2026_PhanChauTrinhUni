@@ -17,6 +17,11 @@ analysis:
   src/vnsoc/grade.py: 0e97f315045ce99064dd14c966c29a42bbff52e402eb583f1bd1a7d6cb7dee87
   src/vnsoc/normalize_vi.py: 1b7e366655c293d268828606c3402f9053d2fde390a66b4f1bb91b34de1d085b
   scripts/workflows/prompts/answer_extraction.md: 82dcfdefef8214d8b3d158690ec027187acab03cbd797ca30221348f2ac6050e
+  # exploratory analyses fixed at gate HGM2 (Addendum 4 §17): GT-FENG Rule 7 baseline and the foreign-cue positive control
+  configs/gtfeng.yaml: 5a2f82d8d179830e373b9d92ba8054ecae10ea27d66c0835042bc21d2e546c91
+  src/vnsoc/analysis/gtfeng.py: 3a07108b0f1c1cf7130ecd1d0cb63d5ae96a5c974a320b42f03e8d84673feddb
+  configs/posctl.yaml: db11c28f3372c77f65e298bf7c3ede0b35273de4e0ede61ad97ec378aee3bfa0
+  src/vnsoc/analysis/posctl.py: 51060ddcc869919676129d8b616fb3c57c11debe44b66cabcc5ae9ecb787ca56
 runs:
   data/processed/rag/retrieved_v1.jsonl: e38e8f9c27d5e9aef72e2555c12ee8953cc73da60be5e4f328a377bedafc70c9
   data/runs/main/requests/requests.jsonl: e3d2075df46ad0927dc1c7f6536c664043e468171f359d98fae3e0866178a8db
@@ -25,6 +30,11 @@ runs:
   results/run_plan.json: 39c8eca4f06368da0b456e78e6bb80a81a0dc2dfaedcfc072efcbe168a30e42e
   data/runs/claude/requests/requests.jsonl: a7b788c5b28139cb0835e7b10265dc8c3caead4c42c3211a11024c40067766b8
   data/runs/claude/requests/prompts.jsonl: c944f9308b17c3bf9aeebbdd2aff5a72c8189fc0e58483c3f6d86a5807e2ccb6
+  # foreign-cue positive control (Addendum 4 §17.2): 242 H1 atoms x 3 open models, stage=main
+  data/runs/main/posctl/requests.jsonl: 225207a729654268d1cbde1caa602306b0d57fa8d6f6eae194312130c33d6668
+  data/runs/main/posctl/prompts.jsonl: 360da56a10cf22143e2ad9119dac2c91b071509915cecffeaf2caf6ac18966e2
+  data/runs/main/posctl/index.jsonl: 5af500ac6353f1d277aa416bc6ad6c1975f92dfd2610043fac75e8b28706ec5a
+  data/runs/main/posctl/plan.json: ffb587cff07ed9e5925f8df0e58c5ed566ec0da97ba5a1eef2dcbee7a4c05067
 # data/frozen/SHA256SUMS line 'raw/5904_2019.pdf' carries the hash of data/raw/5904_2019__9e6bbe13.pdf, the copy every
 # 5904/2019 atom was extracted from (label error of the freeze commit 6e49b85; no data changed; Addendum 4 §14).
 frozen_sums_errata:

@@ -15,7 +15,7 @@
 ### 1. Title
 - **Item:** identify the study as developing, fine-tuning or evaluating an LLM, with the task, the target population and the outcome.
 - **Where:** Title.
-- **Status:** Reported. The title names the evaluated models (small open-weight language models, with an exploratory comparison of two commercial models), the reference standard (Vietnamese Ministry of Health guidelines), the outcome (deviations attributed to foreign and superseded sources) and the design (preregistered audit study). The final title is chosen by the author at human gate HGM2.
+- **Status:** Reported. The title names the evaluated models (small open-weight language models), the reference standard (Vietnamese Ministry of Health guidelines), the outcome (foreign and superseded guideline values in the answers) and the design (preregistered audit study). The title was chosen by the first author at human gate HGM2, before the first main-study request.
 
 ### 2. Abstract
 - **Item:** structured abstract following TRIPOD-LLM for Abstracts (items listed below).
@@ -32,13 +32,13 @@
 - **Where:** Abstract, Objective. **Status:** Reported (evaluation only).
 
 #### 2d. Key elements of the study setting
-- **Where:** Abstract, Methods (corpus freeze, self-hosted open models, two languages, four context conditions, exploratory commercial arm). **Status:** Reported.
+- **Where:** Abstract, Methods (corpus freeze, self-hosted open models, two languages, four context conditions). **Status:** Reported.
 
 #### 2e. Data used, data splits and any selective use of data
 - **Where:** Abstract, Methods (atoms, counterparts, decoys, request count) and Results (H1 set). The RQ3 splits are described in the main text (Methods, Certified Abstention (RQ3)) and in full in Multimedia Appendix 6, §11. **Status:** Reported in part; splits in the main text and Multimedia Appendix 6.
 
 #### 2f. Name and version of the LLMs
-- **Where:** Abstract, Methods, which gives the model class and number ("three self-hosted, four-bit, open-weight models with {{=7}}–{{=8}} billion parameters", "two Claude models"); names and pinned versions are in Methods, Open-Weight Models (Confirmatory) and Exploratory Arm; Table 3; Multimedia Appendix 4, §1.1, §5 and §7. **Status:** Model names are not in the abstract: every abstract version is at the word limit (manuscript/abstract_options.md); they are in Methods and Table 3.
+- **Where:** Abstract, Methods, which gives the model class and number ("three self-hosted, four-bit, open-weight models with {{=7}}–{{=8}} billion parameters"); names and pinned versions are in Methods, Open-Weight Models; Table 3; Multimedia Appendix 4, §1.1 and §7. **Status:** Model names are not in the abstract: every abstract version is at the word limit (manuscript/abstract_options.md); they are in Methods and Table 3.
 
 #### 2g. LLM-building steps (fine-tuning, reward modeling, RLHF)
 - **Status:** Not applicable (no model was built or tuned).
@@ -74,7 +74,7 @@
 ### 4. Objectives
 - **Item:** study objectives, stating whether the study develops, fine-tunes or evaluates an LLM.
 - **Where:** Abstract, Objective; Introduction (RQ1–RQ3; RQ4 registered and not run: conditional mapping not done, vignette condition cut under DR6); Methods, Study Design and Reporting (codes in Textbox 1).
-- **Status:** Reported (evaluation only; the commercial-model arm is exploratory).
+- **Status:** Reported (evaluation only; the exploratory commercial-model arm was withdrawn before any main-study request).
 
 ---
 
@@ -82,7 +82,7 @@
 
 ### 5a. Data sources and rationale
 - **Item:** sources of training, tuning and evaluation data, and why they were used.
-- **Where:** Methods, Reference Standard; Guideline Corpus and Supersession Chains; Recommendation Atoms and Verbatim Verification; Foreign and Superseded Counterparts; Question Sets; in full in Multimedia Appendix 3, §1 to §5. The training data of the evaluated models are not known beyond the developers' documentation (Methods, Open-Weight Models (Confirmatory); Multimedia Appendix 4, §1.2 and §5).
+- **Where:** Methods, Reference Standard; Guideline Corpus and Supersession Chains; Recommendation Atoms and Verbatim Verification; Foreign and Superseded Counterparts; Question Sets; in full in Multimedia Appendix 3, §1 to §5. The training data of the evaluated models are not known beyond the developers' documentation (Methods, Open-Weight Models; Multimedia Appendix 4, §1.2).
 - **Status:** Reported.
 
 ### 5b. Description of the data points
@@ -91,7 +91,7 @@
 - **Status:** Reported (pre-run counts from the registry; Table 2 and the catalogue generated at build).
 
 ### 5c. Dates of the oldest and newest text items
-- **Where:** Methods, Reference Standard (corpus freeze date) and Guideline Corpus and Supersession Chains (eligibility by issue date); Table 2 (year of each guideline); Methods, Open-Weight Models (Confirmatory) (training cutoffs used as upper bounds; Multimedia Appendix 4, §1.2); Multimedia Appendix 4, §5 (stated cutoff of the commercial models).
+- **Where:** Methods, Reference Standard (corpus freeze date) and Guideline Corpus and Supersession Chains (eligibility by issue date); Table 2 (year of each guideline); Methods, Open-Weight Models (training cutoffs used as upper bounds; Multimedia Appendix 4, §1.2).
 - **Status:** TODO: state the issue dates of the oldest and newest corpus documents and the range of version dates of the foreign records, generated from the frozen manifest and the counterpart store, in Table 2 or Multimedia Appendix 3, §1.4 (placeholder there).
 
 ### 5d. Pre-processing and quality checking
@@ -103,15 +103,15 @@
 - **Status:** Reported for the design; missingness per run cell after main runs (Multimedia Appendix 6, §13).
 
 ### 6a. LLM name, version and last date of training
-- **Where:** Methods, Open-Weight Models (Confirmatory) (pinned Ollama version, tags and digests; training cutoffs as upper bounds); Exploratory Arm (model identifiers); Table 3; Multimedia Appendix 4, §1.1, §1.2, §5 (stated cutoff) and §7 (version pins).
+- **Where:** Methods, Open-Weight Models (pinned Ollama version, tags and digests; training cutoffs as upper bounds); Table 3; Multimedia Appendix 4, §1.1, §1.2 and §7 (version pins).
 - **Status:** Reported.
 
 ### 6b. LLM development process (architecture, training, fine-tuning, alignment)
-- **Status:** Not applicable (no model developed or fine-tuned). The developers' model cards are cited in Methods, Open-Weight Models (Confirmatory) and Multimedia Appendix 4, §1.1 (one citation still TODO-CITE).
+- **Status:** Not applicable (no model developed or fine-tuned). The developers' model cards are cited in Methods, Open-Weight Models and Multimedia Appendix 4, §1.1 (one citation still TODO-CITE).
 
 ### 6c. Text generation: prompts and inference settings
 - **Item:** prompt engineering, consistency of outputs, and inference settings (seed, temperature, maximum tokens).
-- **Where:** Methods, Conditions; Decoding and the Request Set (greedy decoding, token limits, context windows, seeded A2 samples); Exploratory Arm (thinking, token limit, default decoding); Multimedia Appendix 4, §2, §3 and §5, and §6 (verbatim prompts). Consistency: Methods, Open-Weight Models (Confirmatory) (reproducibility of labels across containers) and Multimedia Appendix 4, §1.4 (reproducibility tests across containers, context windows, GPU types and machines).
+- **Where:** Methods, Conditions; Decoding and the Request Set (greedy decoding, token limits, context windows, seeded A2 samples); Multimedia Appendix 4, §2 and §3, and §6 (verbatim prompts). Consistency: Methods, Open-Weight Models (reproducibility of labels across containers) and Multimedia Appendix 4, §1.4 (reproducibility tests across containers, context windows, GPU types and machines).
 - **Status:** Reported; repeatability values after main runs.
 
 ### 6d. Initial and post-processed output
@@ -131,15 +131,15 @@
 - **Status:** Reported for the design; agreement values after co-author check.
 
 ### 7c. Outcome definition, how predictions were computed, date of inference for closed models
-- **Where:** Methods, H1 (Primary) (formulas for π_f, π_d, Δ and E; estimators) and Outcome Indicators; Rule-Based Grading (deterministic code); Exploratory Arm (Message Batches API, pinned model identifiers); Results, Model Runs; Multimedia Appendix 4, §5 and §7.
-- **Status:** Reported for the design. TODO after main runs: date of the commercial-model batches (Multimedia Appendix 4, §7).
+- **Where:** Methods, H1 (Primary) (formulas for π_f, π_d, Δ and E; estimators) and Outcome Indicators; Rule-Based Grading (deterministic code); Results, Model Runs; Multimedia Appendix 4, §3 (date and engine recorded with every call) and §7.
+- **Status:** Reported for the design. No closed model was run (the exploratory commercial-model arm was withdrawn before any main-study request; Multimedia Appendix 4, §5), so no date of inference for closed models applies; the dates of the open-model runs are recorded with every call.
 
 ### 7d. Subjective assessment: assessors, instructions, agreement
 - **Where:** Methods, Verification Protocol (AI audits with written checklists, two passes and an AI adjudicator; student co-authors of medicine and odonto-stomatology, not physicians, with a written guide); Results, Data Quality; in full in Multimedia Appendix 5, §4 and §6 (procedures) and §7 (results, including human–human agreement on shared items).
 - **Status:** Reported for the AI audits; human results after co-author check.
 
 ### 7e. Comparison with other LLMs, humans and benchmarks
-- **Where:** Methods, Statistical Analysis (per-model estimates; decoy baseline); Exploratory Arm (descriptive comparison with two commercial models, no test); Discussion, Comparison With Prior Work; Table 1; Multimedia Appendix 1, §2; Multimedia Appendix 6, §13 (commercial-arm results on shared atoms). No comparison with human answers was made.
+- **Where:** Methods, Statistical Analysis (per-model estimates of the three open-weight models; decoy baseline); Discussion, Comparison With Prior Work; Table 1; Multimedia Appendix 1, §2. No commercial model was run (Multimedia Appendix 4, §5), and no comparison with human answers was made.
 - **Status:** Reported for the design; values after main runs.
 
 ### 8a. Annotation: how text was labeled, guidelines with examples
@@ -169,7 +169,7 @@
 - **Status:** Not applicable (no tuning or alignment).
 
 ### 12. Compute
-- **Where:** Methods, Open-Weight Models (Confirmatory) (every main request on a rented cloud GPU; the development laptop serves none); Decoding and the Request Set ({{frozen.n_requests|en}} planned requests); Exploratory Arm (batch API and paid-API cap); Results, Model Runs (cloud GPU hours and costs, cost of the exploratory arm); Multimedia Appendix 4, §1.3 (hardware and capacity fallback) and §4 (DR6 forecast and overrun plan).
+- **Where:** Methods, Open-Weight Models (every main request on a rented cloud GPU; the development laptop serves none); Decoding and the Request Set ({{frozen.n_requests|en}} planned requests); Results, Model Runs (cloud GPU hours and costs); Multimedia Appendix 4, §1.3 (hardware and capacity fallback) and §4 (DR6 forecast and overrun plan).
 - **Status:** Reported for the design; hours and costs after main runs.
 
 ### 13. Ethical approval

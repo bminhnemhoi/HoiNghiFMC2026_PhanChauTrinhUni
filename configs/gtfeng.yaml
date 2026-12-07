@@ -1,0 +1,13 @@
+# GT-FENG Rule 7 "local perturbation baseline" (Feng J, arXiv 2611.18279 v2, §4.2) on the wrong A1 Vietnamese short
+# answers of the H1 set. EXPLORATORY; fixed on 7/12/2026, before the first main-study request, from the proposals of
+# review/gtfeng_rule7_2026-11-27.md (G1-G14) and review/premain_2026-11-27/rev_novelty.md item 7(a). It changes no
+# registered analysis (H1-H4). Code: src/vnsoc/analysis/gtfeng.py; driver: scripts/analysis/gtfeng.py.
+# A change after the first main request needs a docs/DECISIONS.md entry and is reported as a deviation.
+step_multiple: 2              # G1: step s = 2 x the atom's frozen grader tolerance (matching windows of A and A+s do not overlap)
+k_steps: 5                    # G1: I = {±1·s, …, ±5·s}, i.e. 10 nearby values per wrong answer before exclusions
+perturbations: 10000          # G6: P random perturbations (one increment per item, uniform over the item's kept increments)
+perm_seed: 20261207           # G6: seed of the P perturbations (numpy default_rng; items in sorted run_id order)
+boot_seed: 20261208           # G7: seed of the family-cluster percentile bootstrap of O, N and E (B = project.yaml bootstrap_b)
+ci_level: 0.95                # G7: percentile interval of the cluster bootstrap
+families: [foreign, superseded, any]   # G11: F = {J} (primary), {T}, {J, T}
+primary_family: foreign

@@ -1,0 +1,25 @@
+{
+ "n_atoms": 242,
+ "n_models": 3,
+ "n_requests": 726,
+ "models": [
+  "qwen3_8b",
+  "sailor2_8b",
+  "vistral_7b"
+ ],
+ "cue_systems": {
+  "EU_UK": 43,
+  "OTHER": 24,
+  "US": 70,
+  "WHO_global": 105
+ },
+ "n_main_requests": 78360,
+ "share_of_main": 0.009264931087289433,
+ "n_ties_other_system": 48,
+ "sha256": {
+  "requests.jsonl": "225207a729654268d1cbde1caa602306b0d57fa8d6f6eae194312130c33d6668",
+  "prompts.jsonl": "360da56a10cf22143e2ad9119dac2c91b071509915cecffeaf2caf6ac18966e2",
+  "index.jsonl": "5af500ac6353f1d277aa416bc6ad6c1975f92dfd2610043fac75e8b28706ec5a",
+  "plan.json": "ffb587cff07ed9e5925f8df0e58c5ed566ec0da97ba5a1eef2dcbee7a4c05067"
+ }
+}

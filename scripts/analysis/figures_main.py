@@ -172,7 +172,7 @@ FIG1_STEPS = (
      "{questions.n_removed} questions removed by the question audit; {frozen.n_vignettes} vignettes not run (DR6)"),
     ("Model runs",
      "{frozen.n_models} open models x A0-A3 (A4-A6 not run, DR6): {frozen.n_requests} requests",
-     "exploratory arm: {runplan.claude_n_models} Claude models, {runplan.claude_n_requests} requests"),
+     "exploratory positive control: foreign-source cue, {posctl.design.n_requests} requests"),
     ("Grading and analysis",
      "rule-based grader, {design.n_labels} labels; post-run label audit (AI reference labels)",
      "H1-H4 (preregistered), RQ1-RQ3 (RQ4 not run), sensitivity and exploratory analyses"),

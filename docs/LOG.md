@@ -252,3 +252,4 @@
 - 2026-11-27T22:19:06+07:00 · Bản thảo: Bảng 2 (kho 25 hướng dẫn) và Bảng 3 (mô hình) dựng từ dữ liệu đóng băng/cấu hình, chèn khi dựng; Hình 1 vào DOCX; Hình 4↔5 đổi số theo thứ tự trích; RQ4 viết đúng nguyên nhân (ánh xạ có điều kiện không làm + A6 bị DR6 cắt); Türksayar khớp tóm tắt PubMed; nguồn Google Drive ghi trang bệnh viện đăng; XLSX tái lập; test đầy đủ xanh. DR7 đang kiểm (corpus-librarian).
 - 2026-11-27T22:22:00+07:00 · DR7 kiểm xong (D70): không văn bản nào sau 27/9 thay văn bản trong kho; 3592/2026 chỉ trùng chủ đề 3 văn bản; ghi Phụ lục 3 §1.3.
 - 2026-11-27T23:17:11+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-07T18:49:03+07:00 · nén ngữ cảnh (auto); đang làm: không

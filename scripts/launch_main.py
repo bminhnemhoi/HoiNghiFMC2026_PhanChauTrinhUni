@@ -1,7 +1,9 @@
 """Launch and monitor the main runs (Addendum 4 §5–§6, D65/D66). Dry run by default: prints the checks and commands.
 
   $PY scripts/launch_main.py check                 # gates, date, registered inputs, caps — no network, no cost
-  $PY scripts/launch_main.py modal [--go]          # three Modal jobs (one per model, A10G, sequential, per-job caps)
+  $PY scripts/launch_main.py modal [--go]          # three Modal jobs (one per model, A10G, sequential, per-job caps);
+                                                   # each followed by its exploratory positive-control job (PC,
+                                                   # data/runs/main/posctl, cap configs/posctl.yaml max_usd_per_job)
   $PY scripts/launch_main.py claude [--go]         # Claude arm: Haiku then Sonnet (vnsoc.run.claude_arm, chunked)
   $PY scripts/launch_main.py monitor               # overrun trigger: projected cost per model vs its cap
 
@@ -28,8 +30,12 @@ from vnsoc.run import engine  # noqa: E402
 
 MODELS = ("qwen3_8b", "sailor2_8b", "vistral_7b")
 CLAUDE = ("claude_haiku_5_5", "claude_sonnet_5_5")
+CLAUDE_WITHDRAWN = True   # Addendum 4 §6: the exploratory Claude arm was withdrawn before any main-study request
 REQUESTS = ROOT / "data" / "runs" / "main" / "requests" / "requests.jsonl"
 CLAUDE_REQUESTS = ROOT / "data" / "runs" / "claude" / "requests" / "requests.jsonl"
+# exploratory foreign-cue positive control (rev-novelty premain #7b; vnsoc.run.posctl): one job per model after its main
+# job, same registered GPU/engine/gates, own small cap
+POSCTL_REQUESTS = ROOT / "data" / "runs" / "main" / "posctl" / "requests.jsonl"
 OUT_OPEN = ROOT / "data" / "runs" / "open" / "raw"
 OUT_CLAUDE = ROOT / "data" / "runs" / "claude" / "raw"
 LOGS = ROOT / "logs" / "main_runs"
@@ -40,6 +46,10 @@ SEC_PER_REQUEST = {"qwen3_8b": 1.0, "sailor2_8b": 1.4, "vistral_7b": 0.8}
 TRIGGER_SAMPLE_SHARE = 0.10
 BENCH = ROOT / "data" / "runs" / "bench_modal_2026-11-18" / "raw"
 SAMPLE_FACTOR = {"qwen3_8b": 0.48, "sailor2_8b": 0.75, "vistral_7b": 0.59}     # Addendum 4 §5 (prompt reuse)
+
+
+def posctl_cap_usd() -> float:
+    return float(_yaml(ROOT / "configs" / "posctl.yaml")["max_usd_per_job"])
 
 
 def prior_seconds(m: str) -> dict:
@@ -76,12 +86,16 @@ def checks(modal: bool = True) -> list[str]:
         if p.exists():
             with p.open(encoding="utf-8") as f:
                 ledger = sum(float(r["est_usd"] or 0) for r in csv.DictReader(f))
-        need = ledger + sum(JOB_CAP_USD.values())
+        caps = sum(JOB_CAP_USD.values()) + len(MODELS) * posctl_cap_usd()
+        need = ledger + caps
         if float(b["cap_usd"]) + 1e-9 < need:
-            problems.append(f"trần Modal {b['cap_usd']} < sổ {ledger:.2f} + trần con {sum(JOB_CAP_USD.values()):.1f}")
+            problems.append(f"trần Modal {b['cap_usd']} < sổ {ledger:.2f} + trần con {caps:.1f} (gồm PC)")
     try:
         engine.require_registered_request_file(REQUESTS)
-        engine.require_registered_request_file(CLAUDE_REQUESTS)
+        if not CLAUDE_WITHDRAWN:
+            engine.require_registered_request_file(CLAUDE_REQUESTS)
+        if modal:
+            engine.require_registered_request_file(POSCTL_REQUESTS)
     except engine.InputChanged as e:
         problems.append(str(e))
     return problems
@@ -97,16 +111,33 @@ def modal_commands() -> list[list[str]]:
     return cmds
 
 
+def posctl_commands() -> list[list[str]]:
+    """Positive-control job of each model (job 'T5.2-PC-<model>', not counted by `monitor`)."""
+    exe = str(ROOT / ".venv" / "Scripts" / "modal.exe")
+    return [[exe, "run", str(ROOT / "scripts" / "modal_ollama.py"), "--requests", str(POSCTL_REQUESTS),
+             "--model-key", m, "--out", str(OUT_OPEN / f"posctl_{m}.jsonl"), "--job", f"T5.2-PC-{m}",
+             "--max-usd", str(posctl_cap_usd()), "--sec-per-request", str(SEC_PER_REQUEST[m])] for m in MODELS]
+
+
 def claude_commands() -> list[list[str]]:
     py = sys.executable
     return [[py, "-m", "vnsoc.run.claude_arm", "--model-key", m, "--requests", str(CLAUDE_REQUESTS),
              "--out", str(OUT_CLAUDE / f"main_{m}.jsonl")] for m in CLAUDE]
 
 
-def _launch(cmds: list[list[str]], names: list[str], sequential: bool) -> None:
+def _launch(cmds: list[list[str]], names: list[str], sequential: bool,
+            then: list[list[str]] | None = None) -> None:
+    """`then[i]` (optional) runs after cmds[i] succeeds, in the same background shell (main job, then its PC job)."""
     LOGS.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, MODAL_PROFILE="vnsoc", PYTHONUTF8="1", PYTHONPATH=str(ROOT / "src"))
     env.pop("VNSOC_MODAL_GPU", None)              # main runs: the registered GPU from configs only
+    if then:
+        for c, t, n in zip(cmds, then, names):
+            log = LOGS / f"{n}.log"
+            script = subprocess.list2cmdline(c) + " && " + subprocess.list2cmdline(t)
+            subprocess.Popen(script, shell=True, cwd=ROOT, env=env, stdout=log.open("a"), stderr=subprocess.STDOUT)
+            print(f"đã chạy nền {n} (+ PC sau đó): {log}")
+        return
     if sequential:                                # Claude: Haiku first, then Sonnet, in one background shell
         script = " && ".join(subprocess.list2cmdline(c) for c in cmds)
         log = LOGS / f"{names[0]}_then_{names[-1]}.log"
@@ -177,23 +208,29 @@ def main(argv=None) -> int:
     if a.cmd == "monitor":
         print(json.dumps(monitor(), ensure_ascii=False, indent=1))
         return 0
+    if a.cmd == "claude" and CLAUDE_WITHDRAWN:
+        print("Nhánh Claude đã rút (Addendum 4 §6): không gửi yêu cầu nào.")
+        return 2
     probs = checks(modal=a.cmd != "claude")
     if a.cmd == "check" or probs:
         print("KIỂM TRA:", "đủ điều kiện" if not probs else "CHƯA đủ điều kiện")
         for x in probs:
             print("  -", x)
         if a.cmd == "check":
-            for c in modal_commands() + claude_commands():
+            for c in modal_commands() + posctl_commands() + ([] if CLAUDE_WITHDRAWN else claude_commands()):
                 print("  $", subprocess.list2cmdline(c))
         return 0 if not probs else 2
     cmds = modal_commands() if a.cmd == "modal" else claude_commands()
     names = list(MODELS) if a.cmd == "modal" else list(CLAUDE)
+    then = posctl_commands() if a.cmd == "modal" else None
     if not a.go:
-        for c in cmds:
+        for i, c in enumerate(cmds):
             print("  $", subprocess.list2cmdline(c))
+            if then:
+                print("    rồi $", subprocess.list2cmdline(then[i]))
         print("(chạy khô — thêm --go để khởi chạy)")
         return 0
-    _launch(cmds, names, sequential=a.cmd == "claude")
+    _launch(cmds, names, sequential=a.cmd == "claude", then=then)
     return 0
 
 

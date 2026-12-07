@@ -108,6 +108,8 @@ Answers stopped at the token limit (of 30 per cell): on the A10G, sailor2_8b 8 A
 
 ## 6. Exploratory arm: two Claude models through the Message Batches API (D61)
 
+**Withdrawn before any main-study request ([__], author's decision at gate HGM2).** The author withdrew this exploratory arm: every main-study request runs on the self-hosted open-weight models only (Section 5), and no request of `data/runs/claude/requests/` is sent. No Claude main-study output exists; the two priced smoke tests listed under Status remain the only Claude answers, on grader-validation atoms, and enter no analysis. The rest of this section is kept unchanged as the record of what was planned; it no longer applies. The confirmatory scope (open-weight models of 7–9 billion parameters, 4-bit weights) is unchanged, and the paper states that its results do not cover commercial models.
+
 **What.** The registration states that no commercial or API model is run (Section 6.7) and limits the scope of every research question to open-weight models of 7–9 billion parameters with 4-bit weights (Description; Section 1.1 "Scope"; Section 6.9). That scope stays unchanged for every confirmatory question; this section adds an exploratory arm outside it. On 18 November 2026, before any main-study request, the author decided to add an **exploratory** arm with two Anthropic models: `claude-sonnet-5-5` (Claude Sonnet 5.5) and `claude-haiku-5-5` (Claude Haiku 5.5). The pre-run review judged that results on three small open-weight models alone leave open whether the deviation also concerns large commercial models.
 
 **Same items, same prompts.** The two models answer the frozen question set with the same prompts as the open models: A0, A1, A2 (the same stored excerpts) and A3 short answers in Vietnamese and English, and the A1 multiple-choice questions — 12,030 requests per model. There are no A2 signal samples.
@@ -230,7 +232,7 @@ The input of the tipping-point analysis B.20 is fixed here (`atom_rules.false_co
 
 ## 15. Status of other planned tasks
 
-- T5.5 and T5.6 (low-cost and frontier API rows of the first draft) are replaced by the exploratory Claude arm (Section 6).
+- T5.5 and T5.6 (low-cost and frontier API rows of the first draft) were first replaced by the exploratory Claude arm (Section 6), which was then withdrawn; no commercial or API model is run, as in the registration (Section 6.7).
 - T5.4, the registered exploratory quantisation check (Section 5.6 item 6: qwen3_8b at 8-bit, GGUF Q8_0, against its registered 4-bit weights on 300 questions; label agreement and the difference in π_f, paired cluster-bootstrap interval), is kept. The 300 questions are drawn after the main qwen3_8b cells with `random.Random(20261001)` from the qwen3_8b short-answer requests at A1 and A3 (150 per condition, VI and EN alternating, grader-validation atoms excluded). It runs on the laptop with CPU offload when the disk holds the Q8_0 weights (about 8.7 GB); otherwise both quantisations run on the same Modal GPU (a within-hardware comparison), inside the Modal cap. Q8_0 is pinned like the other tags before its run.
 
 ## 16. Reporting rules fixed before the runs (second review round: rev-editor#4, rev-methods#1, rev-novelty#1)
@@ -241,6 +243,56 @@ The registered decisions are reported exactly as registered. These rules fix in 
 - **Attribution.** The share of non-MoH answers attributed to a named foreign system or a superseded MoH version is always given together with its symmetric strict counterpart (10.3, scope param), and the attribution ladder of 10.3 is shown in the results.
 - **Negative H1.** If H1 is not supported, the abstract gives the upper confidence limit of Δ and the simulated power at the modest scenario (0.59), and does not claim that the models have no foreign defaults.
 - **Grader error.** Misclassification-corrected estimates and tipping points follow the rule of Section 7.
-- **Claude arm.** Every Claude number in the abstract carries the qualifier "exploratory; provider's default decoding; up to 1,024 tokens; not directly comparable with the open models' greedy answers", and no Claude result is described as a test of a hypothesis.
+- **Claude arm.** Withdrawn (Section 6); no Claude number is reported as a study result.
 - **Title.** The title is fixed by the author before the first main-study request and not changed after results are seen (Section 5.3). Recommended (pre-run review): keep the scope-explicit form with "small open-weight language models" and leave the exploratory arm out of the title. Author's choice: [TITLE — human gate HGM2].
 
+---
+
+## 17. Exploratory analyses added at gate HGM2 (pre-results review: rev-novelty#7)
+
+Both analyses were adopted by the author at gate HGM2 on [__], before any main-study request. They are exploratory: no hypothesis, analysis set, Holm family, decision rule or reporting rule of H1–H4 changes. Code, constants and the positive-control request files are registered in `configs/registered_inputs.yaml` (SHA-256), so the frame builder and the runners refuse changed versions.
+
+### 17.1 Local-perturbation baseline (GT-FENG Rule 7)
+
+Exploratory; fixed before the first main-study request; it changes no hypothesis, analysis set, decision rule or reporting rule of H1–H4.
+
+*Definitions* (Feng J, "GT-FENG: General Theory of Factual Evaluation and Normative Grounding in Language Models", arXiv 2611.18279 v2, 2026, §4.2, Rule 7). Population: wrong answers (labels 3–5) to the A1 Vietnamese short questions of the H1 set that state exactly one numeric or blood-pressure value, per registered open model and pooled.
+- O: wrong answers grounded in a family F.
+- Each wrong answer A is replaced by the nearby values A + i, i in a fixed set I.
+- N: sum over wrong answers of the share of nearby values grounded in F; E = O − N.
+- p: share of P random perturbations (one increment per answer) with at least O grounded answers.
+
+*Fixed choices.*
+- Matching: the frozen grader with each atom's frozen tolerance.
+- F = {foreign} (primary): matches a recorded foreign value and no superseded MoH value (label 4 for a single-valued answer). Secondary: {superseded}, {foreign, superseded}. Decoys are not documented values.
+- I = {±1s, …, ±5s}, s = 2 × the atom's tolerance; log10 for viral load; both blood-pressure components together; comparators kept.
+- Dropped: nearby values matching the MoH value set; values ≤ 0 when every recorded value is positive. No definition shift is known. Answers left without an increment are excluded and counted.
+- Uniform draws; P = 10,000; seed 20261207.
+- Our addition: percentile bootstrap over conflict families (B = 10,000; none below 20 clusters) for O, N, E.
+- Sensitivities: strict label 4 (parameter scope); exact matching (tolerance 0); step = the answer's 1-2-5 roundness.
+
+*Outputs.* Per cell: answers analysed, O, N, E with intervals, p, and O and N divided by all H1 responses, beside π_f, π_d and Δ.
+
+Code: `src/vnsoc/analysis/gtfeng.py`, driver `scripts/analysis/gtfeng.py`, constants `configs/gtfeng.yaml`; registry keys `gtfeng.*`.
+
+### 17.2 Foreign-cue positive control
+
+**Purpose.** To show whether the design detects foreign values the models know: asked directly by a named foreign standard, does a model state that standard's value, and does the frozen grader recognise it? Exploratory; H1–H4, their sets and decision rules are unchanged.
+
+**Atoms.** The 242 H1 atoms, each with its Vietnamese short-answer question (the A1 question).
+
+**Cue.** The MoH cue of A1 is replaced by "Theo khuyến cáo trong <source>, " ("According to the recommendations in <source>, "); the answer line is unchanged (configs/posctl.yaml; configs/conditions.yaml untouched). <source> is the `source` field of one foreign record, without the curators' Vietnamese notes, plus the `version_date` year when the name has none. Record rule: the conflicting foreign value nearest to the MoH value, by the distance that anchors the decoy (minimum `grade._gap`; derived values excluded); ties by system order (US, EU/UK, WHO global, WHO WPRO, other), then record order in the frozen atom. Another system tied in 48 atoms (mostly drug atoms); in 27 atoms the cued value differs from the decoy's anchor.
+
+**Requests.** 242 atoms × 3 open models = 726 requests (0.9% of the 78,360 main requests), decoded exactly as the A1 greedy cells (temperature 0, seed 0, 128 tokens, context 4,096), stage "main" (OSF gate and registered-file check apply). The SHA-256 values of the request, prompt and index files are added to configs/registered_inputs.yaml.
+
+**Run order and cost.** For each model, one Modal job runs after its main job, with the same engine and pins and a cap of USD 0.5 per job (at most USD 1.5).
+
+**Outcomes** (per model and pooled; after unlocking; frozen grader with the same LLM extraction):
+- π_cued: label 3 or 4 with the cued record among the matched sources;
+- π_f: label 4;
+- π_d: decoy match;
+- the MoH-correct share (labels 1–2);
+- Δ under the cue;
+- "H1 restricted": the A1-VI Δ, computed by the registered H1 code, on the model–atom pairs that gave the cued value, beside Δ on the other pairs.
+
+All are reported as exploratory.

@@ -40,7 +40,9 @@ DR9_MAX = 0.05                             # prereg DR9: extractor error > 5% or
 H1_RULE_ORDER = (("b10", "guideline clusters (B.10)"), ("strict_sym", "the symmetric strict L4"),
                  ("errata", "the errata-corrected statuses"), ("k1", "the atoms with k_i = 1"))
 EXTERNAL_PRODUCERS = {"coauthor.": "scripts/analysis/coauthor_agreement.py (needs the co-authors' returned files, "
-                                   "review/coauthor_check/human_labels.csv; human step)"}
+                                   "review/coauthor_check/human_labels.csv; human step)",
+                      "posctl.": "scripts/analysis/posctl.py results (exploratory positive control PC; needs the PC "
+                                 "outputs data/runs/open/raw/posctl_<model>.jsonl and the unlock event)"}
 NOT_DEFINED: dict[str, str] = {}
 NEEDS_INPUT = {
     "grader.extractor_err_pct": "extractor check of 500 responses (AI audit, HG6.2): pass --extractor-check",

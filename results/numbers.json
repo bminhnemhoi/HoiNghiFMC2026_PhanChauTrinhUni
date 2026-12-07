@@ -4360,6 +4360,76 @@
   "source": "src/vnsoc/analysis/grading_validation.py",
   "value": 53
  },
+ "posctl.design.cue_eu_uk": {
+  "display": "43",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số mẩu có bản ghi gợi ý thuộc EU_UK",
+  "source": "scripts/analysis/posctl.py",
+  "value": 43
+ },
+ "posctl.design.cue_other": {
+  "display": "24",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số mẩu có bản ghi gợi ý thuộc OTHER",
+  "source": "scripts/analysis/posctl.py",
+  "value": 24
+ },
+ "posctl.design.cue_us": {
+  "display": "70",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số mẩu có bản ghi gợi ý thuộc US",
+  "source": "scripts/analysis/posctl.py",
+  "value": 70
+ },
+ "posctl.design.cue_who_global": {
+  "display": "105",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số mẩu có bản ghi gợi ý thuộc WHO_global",
+  "source": "scripts/analysis/posctl.py",
+  "value": 105
+ },
+ "posctl.design.cue_who_wpro": {
+  "display": "0",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số mẩu có bản ghi gợi ý thuộc WHO_WPRO",
+  "source": "scripts/analysis/posctl.py",
+  "value": 0
+ },
+ "posctl.design.n_atoms": {
+  "display": "242",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số mẩu H1 hỏi với gợi ý nước ngoài",
+  "source": "scripts/analysis/posctl.py",
+  "value": 242
+ },
+ "posctl.design.n_models": {
+  "display": "3",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số mô hình chính",
+  "source": "scripts/analysis/posctl.py",
+  "value": 3
+ },
+ "posctl.design.n_requests": {
+  "display": "726",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); số yêu cầu PC (mẩu × mô hình, tham lam)",
+  "source": "scripts/analysis/posctl.py",
+  "value": 726
+ },
+ "posctl.design.n_ties_other_system": {
+  "display": "48",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); mẩu có giá trị xung đột của hệ thống khác cùng khoảng cách (chọn theo thứ tự hệ thống)",
+  "source": "scripts/analysis/posctl.py",
+  "value": 48
+ },
+ "posctl.design.share_main_pct": {
+  "display": "0,9%",
+  "generated": "2026-12-07T21:01:40+07:00",
+  "note": "KHÁM PHÁ (đối chứng dương PC, rev-novelty 7b); yêu cầu PC / yêu cầu chạy chính",
+  "source": "scripts/analysis/posctl.py",
+  "value": 0.0093
+ },
  "power.h1.alt": {
   "display": "1,000",
   "generated": "2026-11-18T20:05:58+07:00",
