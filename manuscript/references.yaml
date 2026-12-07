@@ -1263,14 +1263,14 @@
   title: 'GT-FENG: General Theory of Factual Evaluation and Normative Grounding in Language Models'
   authors: Feng J
   year: 2026
-  venue: arXiv preprint (v2, 16 November 2026)
+  venue: arXiv preprint (v3, 1 December 2026)
   doi: 10.48550/arXiv.2611.18279
   arxiv: '2611.18279'
   checked_by_human: false
   source: lit-scout 2026-11-27
   group: moi
   overlap: cao
-  note: 'khung tổng quát quy câu sai về quy tắc có tài liệu theo đại lượng, khu vực, thời gian, định nghĩa; thứ tự ưu tiên; giá trị chung của hai nguồn không quy được (mơ hồ nguồn); Rule 7 định nghĩa mốc ngẫu nhiên "local perturbation baseline" nhưng ví dụ Medicaid chỉ báo số quan sát; không lâm sàng; đã đọc toàn văn HTML v2 (lit-scout)'
+  note: 'khung tổng quát quy câu sai về quy tắc có tài liệu theo đại lượng, khu vực, thời gian, định nghĩa; thứ tự ưu tiên; giá trị chung của hai nguồn không quy được (mơ hồ nguồn); Rule 7 định nghĩa mốc ngẫu nhiên "local perturbation baseline" nhưng ví dụ Medicaid chỉ báo số quan sát; không lâm sàng; đã đọc toàn văn HTML v2 (lit-scout); v3 (01/12/2026): báo FENG value = (O−N)/(W−N) và phép xáo trộn theo bang cho 9 mô hình (2 thương mại, 7 open-weight), thêm trợ cấp thất nghiệp và chấm lại FiscalQA Pro (luật thuế Pháp, có truy xuất bản hiện hành); vẫn không lâm sàng; tác giả nêu mốc không tách thay thế với giá trị mặc định lặp lại (lit-scout 2026-12-08, câu chính đã đối chiếu HTML v3)'
 - key: turksayar2026cirse
   title: 'Large Language Models and a Recently Revised Radiology Classification: Modified CIRSE Grading With and Without Current Criteria'
   authors: Türksayar O, Özgül H, Dablan A, et al.
@@ -1302,3 +1302,71 @@
   source: lit-scout 2026-11-27
   group: methods
   note: 'model card: 15 ngôn ngữ, có tiếng Việt; trích dẫn chính thức là dou2025sailor2; cần HG7.3'
+- key: ahn2026referring
+  title: 'Referring uncertain answers by decision-model confidence: an exploratory in silico study of Jev, OpenAI Decisions, and Clef on Korean and United States medical licensing examination questions'
+  authors: Ahn S
+  year: 2026
+  venue: Journal of Yeungnam Medical Science 43:80 (Epub 30 November 2026); PMID 43107807
+  doi: 10.12701/jyms.2026.43.80
+  checked_by_human: false
+  source: lit-scout 2026-12-08
+  group: moi
+  overlap: thap
+  note: 'Câu phụ thuộc luật/hành chính Hàn Quốc chiếm 16% câu tiếng Hàn nhưng 33-54% câu sai; 20% câu kém tự tin nhất chứa 56-91% câu sai tiếng Hàn. Đọc tóm tắt PubMed.'
+- key: nguyenvan2026consultation
+  title: Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering
+  authors: Nguyen Van H, Kieu Thi Thu T, Mai Xuan T, Pham Tien L, Nguyen Huu D
+  year: 2026
+  venue: arXiv preprint (v1, 26 November 2026)
+  doi: 10.48550/arXiv.2611.35773
+  arxiv: '2611.35773'
+  checked_by_human: false
+  source: lit-scout 2026-12-08
+  group: moi
+  overlap: thap
+  note: 'Qwen3-32B, Llama-3.3-70B, Llama-3.1-8B; MedQA-USMLE và 2.000 câu VM14K (tiếng Việt); AUROC đồng thuận phiếu 62-69 trước hội chẩn, 54-57 sau. Thứ tự họ-tên theo arXiv, cần người dùng kiểm. Đọc toàn văn HTML (mô hình, cách làm).'
+- key: jiang2026envregulatory
+  title: "Patterns and Mitigation of Large Language Models' Hallucinations on Environmental Regulatory Facts"
+  authors: Jiang J, Tian Y, Tong T, Westerhoff P
+  year: 2026
+  venue: Environmental Science & Technology 60(46):33400-33412; PMID 43076730
+  doi: 10.1021/acs.est.6c06286
+  checked_by_human: false
+  source: lit-scout 2026-12-08
+  group: moi
+  overlap: thap
+  note: '505 sự kiện quy định Mỹ/Trung Quốc/EU/WHO, tiếng Anh và tiếng Trung; ít ảo giác hơn với sự kiện Mỹ và khi hỏi tiếng Anh; open-weight sai 50-70%, thương mại 7-15%; RAG giúp cả mô hình nhỏ. Đọc tóm tắt PubMed.'
+- key: yang2026nccnesmo
+  title: 'Large language models for detecting discrepancies between NCCN and ESMO breast cancer guidelines: performance and preference agreement'
+  authors: Yang N, Li K, Zhang Y, et al.
+  year: 2026
+  venue: Journal of Biomedical Informatics 185:105133 (online ahead of print, 28 November 2026); PMID 43110181
+  doi: 10.1016/j.jbi.2026.105133
+  checked_by_human: false
+  source: lit-scout 2026-12-08
+  group: moi
+  overlap: thap
+  note: '72 khác biệt NCCN-ESMO; recall LLM 65,3-83,3%; ảo giác 24,4-30,2%. Liên quan bước dựng cặp đối chiếu. Đọc tóm tắt PubMed.'
+- key: gualdagea2026quantized
+  title: 'Quantized Language Models for Offline Clinical Support: Evidence Portability and Local Evaluation'
+  authors: Gualda-Gea JJ, Camps A, Benito P, Ramos-Casals M, Nhacolo A, García-Basteiro AL
+  year: 2026
+  venue: Journal of Medical Systems 50(1):172 (Comment); PMID 43130811; PMC13833999
+  doi: 10.1007/s10916-026-02501-2
+  checked_by_human: false
+  source: lit-scout 2026-12-08
+  group: moi
+  overlap: thap
+  note: 'Bình luận khái niệm: tách hiệu ứng lượng tử hóa, hiệu quả hệ offline và tính chuyển giao của bằng chứng; không có số liệu gốc. Đọc toàn văn PMC.'
+- key: yue2026taughtalike
+  title: 'Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes'
+  authors: Yue L, Vance EA
+  year: 2026
+  venue: arXiv preprint (v1, 1 December 2026)
+  doi: 10.48550/arXiv.2612.02380
+  arxiv: '2612.02380'
+  checked_by_human: false
+  source: lit-scout 2026-12-08
+  group: moi
+  overlap: thap
+  note: 'Lỗi chung do đáp án chuẩn, teacher và giám khảo; giám khảo LLM ưu ái mô hình cùng hãng. Dùng cho giới hạn kiểm tra bằng AI cùng họ Claude. Đọc tóm tắt arXiv.'

@@ -41,3 +41,28 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-12-07T22:52:05,D72-smoke-newacct,vistral_7b,start,0,45.0,0.0186,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M98K7QH5NEDWXAYQP4YCXKFR)"
 2026-12-07T22:52:56,D72-smoke-newacct,vistral_7b,0,10,50.9,0.021,2.6368,requests_vistral_a1ctx8192.jsonl
 2026-12-07T22:52:56,D72-smoke-newacct,vistral_7b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
+2026-12-08T00:10:17,T5.2-qwen3_8b,qwen3_8b,start,0,7.8,0.0032,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M98QR25KEDF2DWF97HYFZFHR)"
+2026-12-08T00:10:18,T5.2-sailor2_8b,sailor2_8b,start,0,9.6,0.004,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M98QR1X082EZ53X0AYXJ0C3R)"
+2026-12-08T00:10:19,T5.2-vistral_7b,vistral_7b,start,0,10.2,0.0042,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M98QR21AVQAG8MHMKNB579SR)"
+2026-12-08T00:14:19,T5.2-vistral_7b,vistral_7b,0,500,239.8,0.0989,2.8461,requests.jsonl
+2026-12-08T00:17:07,T5.2-vistral_7b,vistral_7b,1,500,168.3,0.0694,2.9155,requests.jsonl
+2026-12-08T00:17:37,T5.2-qwen3_8b,qwen3_8b,0,500,440.0,0.1815,3.097,requests.jsonl
+2026-12-08T00:19:21,T5.2-sailor2_8b,sailor2_8b,0,500,542.7,0.2239,3.3209,requests.jsonl
+2026-12-08T00:19:51,T5.2-vistral_7b,vistral_7b,2,500,164.1,0.0677,3.3886,requests.jsonl
+2026-12-08T00:22:38,T5.2-vistral_7b,vistral_7b,3,500,166.6,0.0687,3.4573,requests.jsonl
+2026-12-08T00:23:29,T5.2-qwen3_8b,qwen3_8b,1,500,351.9,0.1452,3.6025,requests.jsonl
+2026-12-08T00:25:16,T5.2-vistral_7b,vistral_7b,4,500,158.5,0.0654,3.6679,requests.jsonl
+2026-12-08T00:26:53,T5.2-sailor2_8b,sailor2_8b,1,500,451.5,0.1863,3.8542,requests.jsonl
+2026-12-08T00:28:11,T5.2-vistral_7b,vistral_7b,5,500,174.1,0.0718,3.926,requests.jsonl
+2026-12-08T00:28:43,T5.2-qwen3_8b,qwen3_8b,2,500,313.6,0.1294,4.0554,requests.jsonl
+2026-12-08T00:30:57,T5.2-vistral_7b,vistral_7b,6,500,166.2,0.0686,4.124,requests.jsonl
+2026-12-08T00:33:51,T5.2-vistral_7b,vistral_7b,7,500,174.2,0.0719,4.1959,requests.jsonl
+2026-12-08T00:34:07,T5.2-qwen3_8b,qwen3_8b,3,500,324.4,0.1338,4.3297,requests.jsonl
+2026-12-08T00:34:10,T5.2-sailor2_8b,sailor2_8b,2,500,436.9,0.1802,4.5099,requests.jsonl
+2026-12-08T00:36:36,T5.2-vistral_7b,vistral_7b,8,500,164.3,0.0678,4.5777,requests.jsonl
+2026-12-08T00:39:16,T5.2-qwen3_8b,qwen3_8b,4,500,309.2,0.1276,4.7053,requests.jsonl
+2026-12-08T00:39:24,T5.2-vistral_7b,vistral_7b,9,500,168.9,0.0697,4.775,requests.jsonl
+2026-12-08T00:41:53,T5.2-sailor2_8b,sailor2_8b,3,500,463.1,0.191,4.966,requests.jsonl
+2026-12-08T00:42:11,T5.2-vistral_7b,vistral_7b,10,500,166.5,0.0687,5.0347,requests.jsonl
+2026-12-08T00:44:38,T5.2-qwen3_8b,qwen3_8b,5,500,321.4,0.1326,5.1673,requests.jsonl
+2026-12-08T00:44:58,T5.2-vistral_7b,vistral_7b,11,500,166.9,0.0689,5.2362,requests.jsonl

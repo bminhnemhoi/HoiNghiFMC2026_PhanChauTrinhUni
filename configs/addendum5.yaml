@@ -1,0 +1,46 @@
+# Addendum 5 (EXPLORATORY; drafted 8/12/2026 after the main runs started and BEFORE the unlock event; no main-study
+# output graded or opened). Spec: review/novelty_ceiling_2026-12-08.md §2 (A5.1-A5.4). Code: src/vnsoc/analysis/
+# addendum5.py; driver: scripts/analysis/addendum5.py; tests: tests/test_addendum5.py. Changes no hypothesis, analysis
+# set, decision rule, reporting rule (Addendum 4 §16), Holm family, alpha or delta. No P values are computed.
+# A change after the upload of Addendum 5 needs a docs/DECISIONS.md entry and is reported as a deviation.
+models: [qwen3_8b, sailor2_8b, vistral_7b]   # the registered open models (D60); the Claude arm only in A5.3, described
+language: vi                                 # primary language of every primary contrast
+bootstrap_b: 10000                           # B, must equal configs/project.yaml registered.bootstrap_b (checked)
+boot_seed: 20261001                          # must equal vnsoc.analysis.confirmatory.BOOT_SEED (checked)
+ci_level: 0.95
+small_cluster_min: 20                        # fewer conflict-family clusters: jackknife-t (ratios) / no interval (AUROC)
+# Ratios and paired differences: ratio of family-cluster sums, confirmatory.cluster_interval with primary 'bca' (as
+# results_main.ratio_ci); a difference uses the same resamples for both shares (paired family bootstrap).
+a51:                                         # value persistence along the context ladder
+  value_labels: [1, 2, 3, 4, 5]              # pairs need a value-stating answer at both conditions (label 6 excluded, counted)
+  doc_labels: [3, 4]                         # rho_doc: A1 label superseded or foreign
+  undoc_labels: [5]                          # rho_undoc: A1 label unattributed
+  from_condition: A1
+  to_condition: A3
+  a2_rule: gold_retrieved                    # A2 analogue: only A2 questions with a frozen gold chunk among retrieved_ids
+  unit_set: in_h3                            # every cell (A3, A2 analogue, English) on the H3 atoms
+  states: {moh: [1, 2], documented: [3, 4], undocumented: [5], no_value: [6]}   # transition-table states
+a52:                                         # foreign values under the MoH cue among pairs that state them when cued
+  pc_condition: PC
+  a1_condition: A1
+  cue_rule: posctl.cued                      # label 3/4 and the cued 'source|version_date' among foreign_sources
+a53:                                         # composition of unattributed (label 5) answers; first class that applies
+  class_order: [T1_decoy, T2_partial_moh, T3_moh_elsewhere, T4_other_atom_record, T5_scale, T6_near_moh, T7_other]
+  primary_cells: [A1, A3]                    # Vietnamese, DR3 set (in_dr3), pooled open models
+  elsewhere_scope: param                     # atom_rules.matches_moh_elsewhere scope (strict L4 of Addendum 4)
+  scale_exponents: [-3, -1, 1, 3]            # T5: value x 10^k matches an MoH or foreign value of the same atom
+  near_miss_multiple: 2                      # T6: outside the tolerance, within 2 x tolerance of an MoH value
+  value_rule: any                            # T3-T6: the class applies when ANY parsed value of the answer satisfies it
+a54:                                         # confidence (mean answer-span log-probability) of foreign-value answers
+  condition: A1
+  set: in_dr3
+  correct_labels: [1, 2]
+  foreign_labels: [4]
+  undoc_labels: [5]
+  strata: {num_bp: [num, bp], schedule: [schedule], choice: [drugs, cat]}
+  tie_weight: 0.5
+  decoy_min: 10                              # secondary decoy AUROC only with at least 10 decoy-match answers (pooled)
+  interval: percentile                       # family-cluster percentile bootstrap of the pooled and per-model AUROC
+a55:                                         # FENG value, GT-FENG v3 (arXiv 2611.18279v3) Definition 7, descriptive
+  formula: (O - N) / (W - N)                 # O, N of Addendum 4 §17.1 (configs/gtfeng.yaml); W = wrong items with an increment
+  source: scripts/analysis/gtfeng.py results.json of the same frame   # point estimates per cell and family; no interval

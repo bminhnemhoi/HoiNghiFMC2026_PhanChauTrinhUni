@@ -7,3 +7,20 @@ timestamp,provider,model,job_id,task,kind,est_usd,actual_usd,note
 2026-11-18T17:19:15+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-f13d0149,T5.6C,reserve,0.1555,,data/runs/claude/smoke2/batches/claude_sonnet_5_5.jsonl
 2026-11-18T17:23:03+07:00,,,claude_haiku_5_5-e0ff818b,,settle,,0.0026,msgbatch_01GAeeKrVZbsXqRaes1BAoKk in=22907 out=5960
 2026-11-18T17:23:17+07:00,,,claude_sonnet_5_5-f13d0149,,settle,,0.0606,msgbatch_015D86wx2tWVgwXZCLg9TwCH in=22907 out=7539
+2026-12-08T00:10:11+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-4b3c8305,T5.6C,reserve,0.6583,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_haiku_5_5_c000.jsonl
+2026-12-08T00:14:24+07:00,,,claude_haiku_5_5-4b3c8305,,settle,,0.2296,msgbatch_01Qoxvo1A6psQP2ppAa6Fyry in=2398376 out=438609
+2026-12-08T00:14:25+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-4483057f,T5.6C,reserve,0.6571,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_haiku_5_5_c001.jsonl
+2026-12-08T00:19:34+07:00,,,claude_haiku_5_5-4483057f,,settle,,0.2256,msgbatch_01GPUKVueiedfDogk3aRvMsN in=2381559 out=426285
+2026-12-08T00:19:35+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-04705266,T5.6C,reserve,0.6538,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_haiku_5_5_c002.jsonl
+2026-12-08T00:23:45+07:00,,,claude_haiku_5_5-04705266,,settle,,0.2210,msgbatch_01LHack7UJf2GehyCwJcady6 in=2361259 out=411859
+2026-12-08T00:23:46+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-d43e22e3,T5.6C,reserve,0.6590,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_haiku_5_5_c003.jsonl
+2026-12-08T00:27:55+07:00,,,claude_haiku_5_5-d43e22e3,,settle,,0.2271,msgbatch_01W8PWchV5stMyYNHstfB7Fz in=2423928 out=423465
+2026-12-08T00:27:56+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-196c8ebf,T5.6C,reserve,0.6530,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_haiku_5_5_c004.jsonl
+2026-12-08T00:32:05+07:00,,,claude_haiku_5_5-196c8ebf,,settle,,0.2235,msgbatch_01XBuLJfnAVrWSYjQDcKBkoU in=2327734 out=428637
+2026-12-08T00:32:06+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-66a77a89,T5.6C,reserve,0.6571,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_haiku_5_5_c005.jsonl
+2026-12-08T00:36:15+07:00,,,claude_haiku_5_5-66a77a89,,settle,,0.2287,msgbatch_01DHEycrwHjX9oTDMtoRxLZQ in=2370799 out=440674
+2026-12-08T00:36:15+07:00,anthropic,claude-haiku-5-5,claude_haiku_5_5-ec76a5ef,T5.6C,reserve,0.0197,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_haiku_5_5_c006.jsonl
+2026-12-08T00:39:21+07:00,,,claude_haiku_5_5-ec76a5ef,,settle,,0.0068,msgbatch_01UN74oCtJ99RBgTnRq8uaVM in=69966 out=13279
+2026-12-08T00:39:22+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-2ce773d0,T5.6C,reserve,13.1669,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_sonnet_5_5_c000.jsonl
+2026-12-08T00:43:37+07:00,,,claude_sonnet_5_5-2ce773d0,,settle,,5.0600,msgbatch_017S3Yuiic2SLxvpqgpyrzwt in=2398376 out=532328
+2026-12-08T00:43:37+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-8de3b69b,T5.6C,reserve,13.1305,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_sonnet_5_5_c001.jsonl

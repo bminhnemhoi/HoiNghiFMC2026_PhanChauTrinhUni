@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-12-08T00:11:14+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-12-08T00:46:34+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG3.13 — Kiểm lại lần hai 20% mẩu xung đột (độ tin cậy nội bộ) (HẠN 2026-11-22)
 
@@ -51,4 +51,10 @@ Xong khi: Người dùng gõ XONG HG4.12 <GB trống trên D:>; Claude kiểm du
 1) Mở review/coauthor_check/HUONG_DAN.md, ghi hạn gửi lại (đề xuất 17h00 04/12/2026) — hoặc ghi hạn trong tin nhắn. 2) Gửi review/coauthor_check/thong.zip cho Ngô Bình Thống (~4,8 giờ: 80 mẩu + 60 câu + 40 mồi) và review/coauthor_check/huong.zip cho Trần Đoàn Mai Hương (~4,9 giờ: 40 mẩu + 180 câu + 10 mồi) qua email/Zalo, kèm lời nhắn: giải nén, mở phieu.html bằng Chrome, làm theo HUONG_DAN.md, không dùng AI, không bàn nhau, gửi lại tệp ketqua_*.csv mới nhất. 3) Khi nhận được, lưu 2 tệp CSV vào review/coauthor_check/returned/ và gõ: XONG HG4.13 <tên 2 tệp>.
 
 Xong khi: Người dùng gõ XONG HG4.13 <đường dẫn 2 tệp ketqua_*.csv đã lưu trong review/coauthor_check/returned/>; Claude chạy scripts/coauthor_check.py import và scripts/analysis/coauthor_agreement.py
+
+## HG4.18 — Duyệt Addendum 5 (khám phá A5.1–A5.5) để tải OSF trước mở khóa — hạn 10/12/2026
+
+Đọc review/prerun_2026-12-08/addendum5_draft.md (1 trang). A5.1 giá trị nước ngoài/cũ còn giữ khi đưa đúng đoạn MoH (A1→A3) so với giá trị không rõ nguồn; A5.2 mô hình nêu được giá trị nước ngoài khi được nhắc tên hướng dẫn nước ngoài có dùng nó dưới gợi ý Bộ Y tế không (đáp phản biện 'mô hình nhỏ chỉ không biết'); A5.3 phân loại câu L5 bằng luật mã (mồi, đơn vị ×10^k, gần đúng...); A5.4 độ tin cậy log-prob của câu nước ngoài; A5.5 FENG value của GT-FENG v3 từ số đã đăng ký. Tất cả khám phá, không đổi giả thuyết/quy tắc. Phải tải trước khi mở khóa (dự kiến 10–11/12).
+
+Xong khi: Người dùng gõ XONG HG4.18 A (duyệt cả 5) hoặc XONG HG4.18 bỏ=A5.x,... ; Claude đăng ký SHA-256 vào configs/registered_inputs.yaml, viết prereg/addenda/2026-12-0X_addendum_5_exploratory.md, tải OSF bằng scripts/osf_upload_addenda.py trước unlock, ghi DECISIONS
 

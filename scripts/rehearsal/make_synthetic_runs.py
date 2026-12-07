@@ -24,6 +24,12 @@ for Qwen3, NGUỒN:/SOURCE: lines citing [Pk] at A2. The 5 A2 signal samples rep
 specific probability. Token log-probabilities split the text exactly (joined tokens == text).
 
   $PY scripts/rehearsal/make_synthetic_runs.py runs [--fraction 0.1] [--seed 20261127] [--out data/rehearsal/runs]
+  $PY scripts/rehearsal/make_synthetic_runs.py pc --frame data/rehearsal/runs_f010_analysis/frame.parquet
+      SYNTHETIC graded positive-control (PC, Addendum 4 §17.2) answers for the H1 atoms x open models of a rehearsal
+      frame, written beside it as pc_frame.parquet (input of scripts/analysis/addendum5.py, A5.2). The cue is the
+      frozen rule (vnsoc.run.posctl.cue_record); with a model-specific probability that rises with the (model, atom)
+      stubbornness the answer states the cued value, otherwise it is an ordinary A1-type answer; graded by the frozen
+      grader (vnsoc.analysis.posctl.grade_frame). No request file under data/runs/ is read.
   $PY scripts/rehearsal/make_synthetic_runs.py reference --sample <label_audit_sample.csv> --out <reference.csv>
       synthetic AI reference labels for a drawn label-audit sample (truth + auditor noise), columns run_id, ref_label,
       ref_decoy — the file the real AI audit will return (Addendum 4 §7)
@@ -515,6 +521,69 @@ def cmd_runs(a) -> int:
     return 0
 
 
+# ------------------------------------------------------------------ synthetic positive-control answers (A5.2)
+PC_CUED = {"qwen3_8b": 0.45, "sailor2_8b": 0.3, "vistral_7b": 0.25}   # base P(states the cued value), x stubbornness
+
+
+def cmd_pc(a) -> int:
+    import pandas as pd
+
+    from vnsoc.analysis import posctl as pcx
+    from vnsoc.run import posctl as runpc
+
+    fp = Path(a.frame)
+    fp = (fp if fp.is_absolute() else ROOT / fp).resolve()
+    if (ROOT / "data" / "rehearsal") not in fp.parents:
+        raise SystemExit("từ chối: chỉ khung tập dượt dưới data/rehearsal/")
+    out = Path(a.out) if a.out else fp.parent / "pc_frame.parquet"
+    fr = pd.read_parquet(fp, columns=["model", "atom_id", "condition", "format", "language", "in_h1"])
+    fr = fr[fr["condition"].eq("A1") & fr["format"].eq("short") & fr["language"].eq("vi") &
+            fr["in_h1"].astype(bool) & fr["model"].isin(OPEN)]
+    world = World(a.seed, 1.0)
+    byatom: dict = {}
+    for q in world.fz.questions.values():
+        if q["format"] == "short" and q["language"] == "vi":
+            byatom.setdefault(q["atom_id"], []).append(q)
+    recs, c = [], Counter()
+    for m, aid in sorted(set(zip(fr["model"], fr["atom_id"]))):
+        atom = world.fz.atoms[aid]
+        cue = runpc.cue_record(atom)
+        if cue is None:
+            continue
+        q = runpc.pick_question(byatom.get(aid, []), aid)
+        rng = _rng(a.seed, "pc", m, aid)
+        if rng.random() < min(0.95, PC_CUED[m] * (0.5 + world.stubborn(m, aid))):
+            val = render(cue["item"], atom["value_kind"], atom.get("unit"), "vi")
+            text = f"Theo khuyến cáo được nêu:\nĐÁP ÁN: {val}"
+            c["cued"] += 1
+        else:
+            text = world.short_answer(m, q, {"condition": "A1", "max_tokens": 512, "retrieved_ids": []}, rng)["text"]
+            c["other"] += 1
+        recs.append({"run_id": f"PC|{m}|{q['question_id']}#0", "model": m, "model_version": "synthetic",
+                     "date": "2026-12-08", "atom_id": aid, "question_id": q["question_id"], "format": "short",
+                     "language": "vi", "condition": pcx.PC, "sample_idx": 0, "temperature": 0.0, "max_tokens": 512,
+                     "prompt_hash": "synthetic", "retrieved_ids": [], "raw_output": text, "tokens_in": None,
+                     "tokens_out": len(tokens(text)), "logprob_answer": None, "backend": "ollama",
+                     "finish_reason": "stop", "engine": ENGINE[m], "error": None})
+    frame = pcx.grade_frame(recs, world.fz)
+    x = frame.copy()
+    for col in ("parsed", "retrieved_ids"):
+        x[col] = x[col].map(lambda v: list(v) if isinstance(v, (tuple, list)) else [])
+    for col in x.columns:
+        if x[col].dtype == object:
+            nn = x[col].dropna()
+            if len(nn) and nn.map(lambda v: isinstance(v, bool)).all():
+                x[col] = x[col].astype("boolean")
+                continue
+            x[col] = x[col].map(lambda v: v if v is None or isinstance(v, (str, list)) else
+                                (None if isinstance(v, float) and math.isnan(v) else str(v)))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    x.to_parquet(out, index=False)
+    print(f"{len(x)} câu PC TỔNG HỢP ({dict(c)}; nhãn {x['label'].value_counts().sort_index().to_dict()}) → "
+          f"{out.relative_to(ROOT) if out.is_relative_to(ROOT) else out}")
+    return 0
+
+
 # ------------------------------------------------------------------ synthetic AI reference labels (label audit)
 def synthetic_reference(sample_rows: list[dict], truth: dict, seed: int, noise: float = 0.03) -> list[dict]:
     """Reference labels of the audited answers: the 'true' label of the synthetic answer, with an auditor noise
@@ -564,10 +633,14 @@ def main(argv=None) -> int:
     f.add_argument("--out", required=True)
     f.add_argument("--seed", type=int, default=DEFAULT_SEED)
     f.add_argument("--noise", type=float, default=0.03)
+    pc = sub.add_parser("pc")
+    pc.add_argument("--frame", required=True, help="khung tập dượt (data/rehearsal/<runs>_analysis/frame.parquet)")
+    pc.add_argument("--out", help="mặc định: pc_frame.parquet cạnh khung")
+    pc.add_argument("--seed", type=int, default=DEFAULT_SEED)
     a = ap.parse_args(argv)
     if not 0 < getattr(a, "fraction", 1.0) <= 1:
         raise SystemExit("--fraction phải trong (0, 1]")
-    return cmd_runs(a) if a.cmd == "runs" else cmd_reference(a)
+    return {"runs": cmd_runs, "reference": cmd_reference, "pc": cmd_pc}[a.cmd](a)
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-12-08T00:11:14+07:00",
+ "updated": "2026-12-08T00:46:34+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -133,7 +133,8 @@
   "HG4.17",
   "R2.12",
   "HGM2",
-  "T5.6R"
+  "T5.6R",
+  "HG4.18"
  ],
  "tasks": {
   "T0.1": {
@@ -5208,6 +5209,38 @@
     {
      "t": "2026-12-08T00:11:14+07:00",
      "event": "start",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.18": {
+   "id": "HG4.18",
+   "title": "Duyệt Addendum 5 (khám phá A5.1–A5.5) để tải OSF trước mở khóa — hạn 10/12/2026",
+   "phase": "P4",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [
+    "review/prerun_2026-12-08/addendum5_draft.md"
+   ],
+   "acceptance": "Người dùng gõ XONG HG4.18 A (duyệt cả 5) hoặc XONG HG4.18 bỏ=A5.x,... ; Claude đăng ký SHA-256 vào configs/registered_inputs.yaml, viết prereg/addenda/2026-12-0X_addendum_5_exploratory.md, tải OSF bằng scripts/osf_upload_addenda.py trước unlock, ghi DECISIONS",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Đọc review/prerun_2026-12-08/addendum5_draft.md (1 trang). A5.1 giá trị nước ngoài/cũ còn giữ khi đưa đúng đoạn MoH (A1→A3) so với giá trị không rõ nguồn; A5.2 mô hình nêu được giá trị nước ngoài khi được nhắc tên hướng dẫn nước ngoài có dùng nó dưới gợi ý Bộ Y tế không (đáp phản biện 'mô hình nhỏ chỉ không biết'); A5.3 phân loại câu L5 bằng luật mã (mồi, đơn vị ×10^k, gần đúng...); A5.4 độ tin cậy log-prob của câu nước ngoài; A5.5 FENG value của GT-FENG v3 từ số đã đăng ký. Tất cả khám phá, không đổi giả thuyết/quy tắc. Phải tải trước khi mở khóa (dự kiến 10–11/12).",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-12-08T00:46:34+07:00",
+     "event": "add",
      "note": ""
     }
    ],

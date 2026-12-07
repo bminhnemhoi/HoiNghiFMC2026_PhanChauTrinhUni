@@ -274,3 +274,5 @@
 - 2026-12-08T00:11:14+07:00 · T5.2 bắt đầu · Mô hình mở — A0, A1 (mọi mẩu × VI/EN) + trắc nghiệm A1
 - 2026-12-08T00:11:14+07:00 · T5.6R bắt đầu · Nhánh khám phá Claude (khôi phục D74): Haiku 5.5 rồi Sonnet 5.5 qua Message Batches, 12.030 yêu cầu mỗi mô hình, trong trần 40 USD
 - 2026-12-08T00:10+07:00 · CHẠY CHÍNH bắt đầu sau HG4.14 (Addendum 2–4 + Phụ lục A trên OSF 07/12): launch_main.py modal --go — qwen3_8b, sailor2_8b, vistral_7b (Modal ngobinhminh2322006, A10G, mỗi mô hình 1 container, trần con 9,7/16,4/7,7 USD, rồi job PC 0,4 USD); launch_main.py claude --go — Haiku 5.5 rồi Sonnet 5.5 (Batch, khúc đầu đặt trước 0,66 USD). Log: logs/main_runs/.
+- 2026-12-08T00:38:09+07:00 · nén ngữ cảnh (auto); đang làm: T5.2, T5.6R
+- 2026-12-08T00:46:34+07:00 · thêm task HG4.18 · Duyệt Addendum 5 (khám phá A5.1–A5.5) để tải OSF trước mở khóa — hạn 10/12/2026
