@@ -700,5 +700,41 @@
   "status": "needs_human_check",
   "found_title": null,
   "similarity": null
+ },
+ {
+  "key": "ahn2026referring",
+  "status": "ok",
+  "found_title": "Referring uncertain answers by decision-model confidence: an exploratory in silico study of Jev, OpenAI Decisions, and Clef on Korean and United States medical licensing examination questions",
+  "similarity": 1.0
+ },
+ {
+  "key": "nguyenvan2026consultation",
+  "status": "ok",
+  "found_title": "Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering",
+  "similarity": 1.0
+ },
+ {
+  "key": "jiang2026envregulatory",
+  "status": "ok",
+  "found_title": "Patterns\nand Mitigation of Large Language Models’\nHallucinations on Environmental Regulatory Facts",
+  "similarity": 1.0
+ },
+ {
+  "key": "yang2026nccnesmo",
+  "status": "ok",
+  "found_title": "Large language models for detecting discrepancies between NCCN and ESMO breast cancer guidelines: performance and preference agreement",
+  "similarity": 1.0
+ },
+ {
+  "key": "gualdagea2026quantized",
+  "status": "ok",
+  "found_title": "Quantized Language Models for Offline Clinical Support: Evidence Portability and Local Evaluation",
+  "similarity": 1.0
+ },
+ {
+  "key": "yue2026taughtalike",
+  "status": "ok",
+  "found_title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+  "similarity": 1.0
  }
 ]
