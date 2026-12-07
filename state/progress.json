@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-12-08T00:46:34+07:00",
+ "updated": "2026-12-08T04:16:36+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -5199,7 +5199,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "in_progress",
+   "status": "done",
    "history": [
     {
      "t": "2026-12-07T23:48:08+07:00",
@@ -5210,6 +5210,11 @@
      "t": "2026-12-08T00:11:14+07:00",
      "event": "start",
      "note": ""
+    },
+    {
+     "t": "2026-12-08T04:16:36+07:00",
+     "event": "done",
+     "note": "Haiku 12.027/12.030 (3 refusal của API, nhóm bio), Sonnet 12.030/12.030; sổ API 31,29/40 USD; không áp quy tắc dừng"
     }
    ],
    "note": "",

@@ -164,3 +164,5 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-12-08T04:13:50,T5.2-vistral_7b,vistral_7b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
 2026-12-08T04:14:08,T5.2-PC-vistral_7b,vistral_7b,start,0,8.1,0.0033,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M995PHVPMC5H8RJZ10BBF21R)"
 2026-12-08T04:15:52,T5.2-sailor2_8b,sailor2_8b,23,500,728.0,0.3003,20.9635,requests.jsonl
+2026-12-08T04:16:26,T5.2-PC-vistral_7b,vistral_7b,0,242,138.0,0.0569,21.0204,requests.jsonl
+2026-12-08T04:16:26,T5.2-PC-vistral_7b,vistral_7b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
