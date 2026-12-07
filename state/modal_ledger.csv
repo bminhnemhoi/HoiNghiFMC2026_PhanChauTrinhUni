@@ -177,3 +177,10 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-12-08T04:47:42,T5.2-qwen3_8b,qwen3_8b,47,500,319.6,0.1318,22.5637,requests.jsonl
 2026-12-08T04:51:48,T5.2-sailor2_8b,sailor2_8b,26,500,723.2,0.2983,22.862,requests.jsonl
 2026-12-08T04:53:29,T5.2-qwen3_8b,qwen3_8b,48,500,347.8,0.1435,23.0055,requests.jsonl
+2026-12-08T05:01:20,T5.2-qwen3_8b,qwen3_8b,49,500,470.9,0.1942,23.1997,requests.jsonl
+2026-12-08T05:03:59,T5.2-sailor2_8b,sailor2_8b,27,500,731.4,0.3017,23.5014,requests.jsonl
+2026-12-08T05:06:28,T5.2-qwen3_8b,qwen3_8b,50,500,307.8,0.127,23.6284,requests.jsonl
+2026-12-08T05:11:39,T5.2-qwen3_8b,qwen3_8b,51,500,310.7,0.1281,23.7565,requests.jsonl
+2026-12-08T05:12:58,T5.2-qwen3_8b,qwen3_8b,52,120,79.2,0.0327,23.7892,requests.jsonl
+2026-12-08T05:12:58,T5.2-qwen3_8b,qwen3_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
+2026-12-08T05:13:17,T5.2-PC-qwen3_8b,qwen3_8b,start,0,9.5,0.0039,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M9992T7NHMSK7177JNK20AHR)"
