@@ -28,3 +28,10 @@ timestamp,provider,model,job_id,task,kind,est_usd,actual_usd,note
 2026-12-08T00:47:46+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-872838e4,T5.6C,reserve,13.1400,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_sonnet_5_5_c002.jsonl
 2026-12-08T00:51:54+07:00,,,claude_sonnet_5_5-872838e4,,settle,,4.8702,msgbatch_01AVAD9Vp7j229ZsB2psAgTU in=2371492 out=499747
 2026-12-08T00:51:55+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-789126a7,T5.6C,reserve,13.2040,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_sonnet_5_5_c003.jsonl
+2026-12-08T00:55:02+07:00,,,claude_sonnet_5_5-789126a7,,settle,,4.9826,msgbatch_01SmGJFu2xUnap95BebUCotq in=2433769 out=509759
+2026-12-08T00:55:02+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-17b235e4,T5.6C,reserve,13.1110,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_sonnet_5_5_c004.jsonl
+2026-12-08T01:00:12+07:00,,,claude_sonnet_5_5-17b235e4,,settle,,4.9204,msgbatch_018N9QDRLnUvCYx1GzWBNzdJ in=2339436 out=516202
+2026-12-08T01:00:13+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-2fe3e9b4,T5.6C,reserve,11.7559,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_sonnet_5_5_c005.jsonl
+2026-12-08T01:04:22+07:00,,,claude_sonnet_5_5-2fe3e9b4,,settle,,4.4582,msgbatch_01RvGJh9gJxFB8UuJYFShfyL in=2116434 out=468352
+2026-12-08T01:04:23+07:00,anthropic,claude-sonnet-5-5,claude_sonnet_5_5-0efcb1d4,T5.6C,reserve,1.6177,,D:\phan chau trinh _ y khoa\data\runs\claude\chunks\batches\claude_sonnet_5_5_c006.jsonl
+2026-12-08T01:06:29+07:00,,,claude_sonnet_5_5-0efcb1d4,,settle,,0.6106,msgbatch_018YFLHn8w5J25EWSpjAoc3u in=291897 out=63731
