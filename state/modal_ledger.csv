@@ -32,3 +32,6 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-11-18T19:16:08,R2-r2-logprobs,qwen3_8b,start,0,12.2,0.005,,"container start (A10G; NVIDIA A10, 610.57.04, 23028 MiB, 94.02.91.00.03; ta-01M7Q9BQR0N5Y7YJQHSQKGTECR)"
 2026-11-18T19:17:36,R2-r2-logprobs,qwen3_8b,0,30,88.1,0.0363,2.1699,requests_qwen_a1.jsonl
 2026-11-18T19:17:36,R2-r2-logprobs,qwen3_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
+2026-12-07T21:40:27,D72-smoke-newacct,qwen3_8b,start,0,79.3,0.0327,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.5C.00.04; ta-01M98F3GF08BXQ38KQGF2P5M8R)"
+2026-12-07T21:41:47,D72-smoke-newacct,qwen3_8b,0,10,80.1,0.033,2.3346,requests_qwen_a1.jsonl
+2026-12-07T21:41:47,D72-smoke-newacct,qwen3_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)

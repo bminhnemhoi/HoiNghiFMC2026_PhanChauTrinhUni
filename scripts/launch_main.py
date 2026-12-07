@@ -48,6 +48,12 @@ BENCH = ROOT / "data" / "runs" / "bench_modal_2026-11-18" / "raw"
 SAMPLE_FACTOR = {"qwen3_8b": 0.48, "sailor2_8b": 0.75, "vistral_7b": 0.59}     # Addendum 4 §5 (prompt reuse)
 
 
+
+def modal_profile() -> str:
+    """Modal profile of the project (configs/budget.yaml modal.profile)."""
+    import yaml
+    return yaml.safe_load((ROOT / "configs" / "budget.yaml").read_text(encoding="utf-8"))["modal"]["profile"]
+
 def posctl_cap_usd() -> float:
     return float(_yaml(ROOT / "configs" / "posctl.yaml")["max_usd_per_job"])
 
@@ -129,7 +135,7 @@ def _launch(cmds: list[list[str]], names: list[str], sequential: bool,
             then: list[list[str]] | None = None) -> None:
     """`then[i]` (optional) runs after cmds[i] succeeds, in the same background shell (main job, then its PC job)."""
     LOGS.mkdir(parents=True, exist_ok=True)
-    env = dict(os.environ, MODAL_PROFILE="vnsoc", PYTHONUTF8="1", PYTHONPATH=str(ROOT / "src"))
+    env = dict(os.environ, MODAL_PROFILE=modal_profile(), PYTHONUTF8="1", PYTHONPATH=str(ROOT / "src"))
     env.pop("VNSOC_MODAL_GPU", None)              # main runs: the registered GPU from configs only
     if then:
         for c, t, n in zip(cmds, then, names):

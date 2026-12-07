@@ -253,3 +253,4 @@
 - 2026-11-27T22:22:00+07:00 · DR7 kiểm xong (D70): không văn bản nào sau 27/9 thay văn bản trong kho; 3592/2026 chỉ trùng chủ đề 3 văn bản; ghi Phụ lục 3 §1.3.
 - 2026-11-27T23:17:11+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-07T18:49:03+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-07T21:41:47+07:00 · Modal D72-smoke-newacct (workspace ngobinhminh2322006, A10G): qwen3_8b 10 yêu cầu, 80 s + khởi động 79 s + chờ 240 s ≈ 0,11 giờ GPU, 0,165 USD; đầu ra trùng 10/10 với lượt tuần tự 18/11.

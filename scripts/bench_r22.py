@@ -27,6 +27,12 @@ from vnsoc.run.prompts import parse_request_id  # noqa: E402
 CELLS = ("A1|short|0", "A2|short|0", "A2|short|1", "A3|short|0", "A1|mcq|0")
 
 
+
+def modal_profile() -> str:
+    """Modal profile of the project (configs/budget.yaml modal.profile)."""
+    import yaml
+    return yaml.safe_load((ROOT / "configs" / "budget.yaml").read_text(encoding="utf-8"))["modal"]["profile"]
+
 def _gv_atoms() -> set[str]:
     out = set()
     for f in sorted((ROOT / "data" / "interim").glob("grader_validation_atoms*.json")):
@@ -83,7 +89,7 @@ def run_modal(a, sel: list[dict], day: str) -> int:
     reqf.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in sel), encoding="utf-8")
     cell_of = {r["request_id"]: r["bench_cell"] for r in sel}
     modal_exe = str(ROOT / ".venv" / "Scripts" / "modal.exe")
-    env = dict(os.environ, MODAL_PROFILE="vnsoc", PYTHONUTF8="1", PYTHONPATH=str(ROOT / "src"))
+    env = dict(os.environ, MODAL_PROFILE=modal_profile(), PYTHONUTF8="1", PYTHONPATH=str(ROOT / "src"))
     result = {"date": day, "n_per_cell": a.n, "seed": a.seed, "hardware": "modal-L4",
               "source": "grader-validation atoms", "runner": "scripts/modal_ollama.py", "models": {}, "wall_s": {}}
     for m in a.models:
