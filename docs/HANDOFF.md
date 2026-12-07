@@ -552,3 +552,24 @@ cho bỏ T5.5 (đã thay bằng nhánh Claude; task không skippable). Sau đó:
 
 **Còn cho người dùng xác nhận (quy tắc 3, không có DOI):** holm1979sequential, korn1998survey, nguyen2023vistral,
 qwen2025blog — mở URL trong `manuscript/references.yaml`, đối chiếu tên/tác giả/năm.
+
+## 22. Phiên 08/12/2026 — CHẠY CHÍNH đang dở; cách chạy tiếp sau khi tắt máy (ĐỌC MỤC NÀY TRƯỚC)
+
+**Trạng thái 04:57 08/12:** vistral_7b XONG (26.120 + PC 242); qwen3_8b 24.500/26.120; sailor2_8b 13.500/26.120; nhánh Claude
+XONG (T5.6R done; Haiku 3 API refusals nhóm bio). Sổ Modal 22,6/38 USD; sổ API 31,29/40. Đầu ra nằm TRÊN LAPTOP
+(`data/runs/open/raw/`, gitignore) — Modal chỉ có GPU + volume trọng số; tắt máy làm `modal run` dừng, mất tối đa khúc đang chạy.
+
+**Chạy tiếp (bộ chạy tự gửi phần thiếu, an toàn khi lặp lại):** kiểm `wc -l data/runs/open/raw/*.jsonl` (đủ = 26.120; PC = 242),
+rồi chỉ chạy mô hình còn thiếu, mỗi mô hình một lệnh nền, PC sau main của cùng mô hình (`&&`), với biến môi trường
+`MODAL_PROFILE=ngobinhminh2322006 PYTHONUTF8=1 PYTHONPATH=src`:
+`.venv/Scripts/modal.exe run scripts/modal_ollama.py --requests data/runs/main/requests/requests.jsonl --model-key <m> --out data/runs/open/raw/<m>.jsonl --job T5.2-<m> --max-usd <9.7|16.4> --sec-per-request <1.0|1.4>`
+rồi `... --requests data/runs/main/posctl/requests.jsonl --out data/runs/open/raw/posctl_<m>.jsonl --job T5.2-PC-<m> --max-usd 0.4 ...`
+(in đúng lệnh: `python -c "import sys;sys.path.insert(0,'scripts');import launch_main as L;[print(' '.join(c)) for c in L.modal_commands()+L.posctl_commands()]"`).
+Không dùng `launch_main.py modal --go` khi vistral đã xong (nó khởi động lại cả ba). Ghi giờ GPU vào docs/LOG.md khi mỗi mô hình xong.
+
+**T5.2 done:** lệnh kiểm chính thức `vnsoc.check runs data/runs/open` đọc RunRecord, mà RunRecord chỉ được gom (`results_main.py collect`)
+SAU sự kiện mở khóa → trước mở khóa chỉ kiểm độ đủ bằng `<m>.jsonl.stats.json` (requests_sent, error_rows, gave_up) và số dòng.
+
+**Chờ người dùng:** HG4.18 (duyệt Addendum 5 — bản nộp `prereg/addenda/2026-12-08_addendum_5_exploratory.md`, tải bằng
+`scripts/osf_upload_addenda.py --set 5` SAU khi đăng ký 4 băm vào configs/registered_inputs.yaml [analysis]; phải trước mở khóa);
+HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 → T6.1. D75 (GT-FENG v3, 6 trích dẫn), D76 (Hình 1B, đoạn audit kit).

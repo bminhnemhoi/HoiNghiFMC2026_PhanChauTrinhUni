@@ -166,3 +166,14 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-12-08T04:15:52,T5.2-sailor2_8b,sailor2_8b,23,500,728.0,0.3003,20.9635,requests.jsonl
 2026-12-08T04:16:26,T5.2-PC-vistral_7b,vistral_7b,0,242,138.0,0.0569,21.0204,requests.jsonl
 2026-12-08T04:16:26,T5.2-PC-vistral_7b,vistral_7b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
+2026-12-08T04:18:24,T5.2-qwen3_8b,qwen3_8b,41,500,312.7,0.129,21.2484,requests.jsonl
+2026-12-08T04:23:06,T5.2-qwen3_8b,qwen3_8b,42,500,281.9,0.1163,21.3647,requests.jsonl
+2026-12-08T04:27:58,T5.2-qwen3_8b,qwen3_8b,43,500,292.1,0.1205,21.4852,requests.jsonl
+2026-12-08T04:28:05,T5.2-sailor2_8b,sailor2_8b,24,500,732.7,0.3022,21.7874,requests.jsonl
+2026-12-08T04:33:02,T5.2-qwen3_8b,qwen3_8b,44,500,303.2,0.1251,21.9125,requests.jsonl
+2026-12-08T04:37:41,T5.2-qwen3_8b,qwen3_8b,45,500,279.3,0.1152,22.0277,requests.jsonl
+2026-12-08T04:39:45,T5.2-sailor2_8b,sailor2_8b,25,500,699.2,0.2884,22.3161,requests.jsonl
+2026-12-08T04:42:22,T5.2-qwen3_8b,qwen3_8b,46,500,280.8,0.1158,22.4319,requests.jsonl
+2026-12-08T04:47:42,T5.2-qwen3_8b,qwen3_8b,47,500,319.6,0.1318,22.5637,requests.jsonl
+2026-12-08T04:51:48,T5.2-sailor2_8b,sailor2_8b,26,500,723.2,0.2983,22.862,requests.jsonl
+2026-12-08T04:53:29,T5.2-qwen3_8b,qwen3_8b,48,500,347.8,0.1435,23.0055,requests.jsonl
