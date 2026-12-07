@@ -66,3 +66,8 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-12-08T00:42:11,T5.2-vistral_7b,vistral_7b,10,500,166.5,0.0687,5.0347,requests.jsonl
 2026-12-08T00:44:38,T5.2-qwen3_8b,qwen3_8b,5,500,321.4,0.1326,5.1673,requests.jsonl
 2026-12-08T00:44:58,T5.2-vistral_7b,vistral_7b,11,500,166.9,0.0689,5.2362,requests.jsonl
+2026-12-08T00:47:44,T5.2-vistral_7b,vistral_7b,12,500,166.3,0.0686,5.3048,requests.jsonl
+2026-12-08T00:49:34,T5.2-sailor2_8b,sailor2_8b,4,500,461.5,0.1903,5.4951,requests.jsonl
+2026-12-08T00:50:25,T5.2-qwen3_8b,qwen3_8b,6,500,346.8,0.1431,5.6382,requests.jsonl
+2026-12-08T00:50:36,T5.2-vistral_7b,vistral_7b,13,500,171.9,0.0709,5.7091,requests.jsonl
+2026-12-08T00:53:18,T5.2-vistral_7b,vistral_7b,14,500,161.7,0.0667,5.7758,requests.jsonl

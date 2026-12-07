@@ -1,4 +1,46 @@
 {
+ "anatomy.decoy": {
+  "display": "4",
+  "generated": "2026-12-08T00:53:13+07:00",
+  "note": "Figure 1B atom A-162_2024-p109-063 (rule D76; frozen atoms_v1)",
+  "source": "scripts/analysis/figure_atom_anatomy.py",
+  "value": 4
+ },
+ "anatomy.foreign_conflict": {
+  "display": "0",
+  "generated": "2026-12-08T00:53:13+07:00",
+  "note": "Figure 1B atom A-162_2024-p109-063 (rule D76; frozen atoms_v1)",
+  "source": "scripts/analysis/figure_atom_anatomy.py",
+  "value": 0
+ },
+ "anatomy.page": {
+  "display": "116",
+  "generated": "2026-12-08T00:53:12+07:00",
+  "note": "Figure 1B atom A-162_2024-p109-063 (rule D76; frozen atoms_v1)",
+  "source": "scripts/analysis/figure_atom_anatomy.py",
+  "value": 116
+ },
+ "anatomy.superseded": {
+  "display": "12",
+  "generated": "2026-12-08T00:53:13+07:00",
+  "note": "Figure 1B atom A-162_2024-p109-063 (rule D76; frozen atoms_v1)",
+  "source": "scripts/analysis/figure_atom_anatomy.py",
+  "value": 12
+ },
+ "anatomy.tol": {
+  "display": "1",
+  "generated": "2026-12-08T00:53:13+07:00",
+  "note": "Figure 1B atom A-162_2024-p109-063 (rule D76; frozen atoms_v1)",
+  "source": "scripts/analysis/figure_atom_anatomy.py",
+  "value": 1
+ },
+ "anatomy.vn": {
+  "display": "2",
+  "generated": "2026-12-08T00:53:12+07:00",
+  "note": "Figure 1B atom A-162_2024-p109-063 (rule D76; frozen atoms_v1)",
+  "source": "scripts/analysis/figure_atom_anatomy.py",
+  "value": 2
+ },
  "atoms.n_concordant": {
   "display": "2.885",
   "generated": "2026-12-07T23:26:22+07:00",
