@@ -336,3 +336,14 @@ def test_driver_write_refuses_non_real_frames(tmp_path):
     drv = _driver()
     with pytest.raises(SystemExit, match="--write"):
         drv.main(["--frame", str(tmp_path / "frame.parquet"), "--write"])
+
+
+def test_driver_write_checks_registered_hashes():
+    import inspect
+
+    drv = _driver()
+    assert set(drv.A5_FILES) == {"src/vnsoc/analysis/addendum5.py", "scripts/analysis/addendum5.py",
+                                 "tests/test_addendum5.py", "configs/addendum5.yaml"}
+    src = inspect.getsource(drv.main)
+    assert 'verify_registered("analysis", ROOT, only=A5_FILES)' in src
+    assert src.index("verify_registered") < src.index("numbers.put")

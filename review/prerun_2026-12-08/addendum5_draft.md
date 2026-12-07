@@ -45,8 +45,8 @@ To be added to `configs/registered_inputs.yaml` (section `analysis`) by the main
 | File | SHA-256 |
 |---|---|
 | `src/vnsoc/analysis/addendum5.py` | `b0e2f411a50f5eacbb1dd1cf03dbc097d963ed4aefa93902212d4ffb3ba04eec` |
-| `scripts/analysis/addendum5.py` | `cc1361eff85d963bf8196806c845f82e7ee4f6d63edb15e853c8a459b3562a1b` |
-| `tests/test_addendum5.py` | `6c25b3b28c516fe54cae110daa7e76120adac36cfdc0739477d3873638a452dc` |
+| `scripts/analysis/addendum5.py` | `9b5cc067718ec62d2700efbaf09e8c6a5301807e81b5b0b7e1d538fee50cbf17` |
+| `tests/test_addendum5.py` | `a9f44ae90c7580d0b1da95d2b470be2c6fa3b7b671974d6ec3fc2e93ee3165f5` |
 | `configs/addendum5.yaml` | `ae2f114d52684215a730384aa36afd6e49d4e5d8923022f27096fd1436776325` |
 
 Dependencies already registered or frozen (unchanged): `src/vnsoc/grade.py`, `src/vnsoc/normalize_vi.py`, `src/vnsoc/analysis/posctl.py`, `configs/posctl.yaml`, the frozen atoms and questions. Also used, unchanged: `src/vnsoc/analysis/confirmatory.py` (registered, prereg §5.0), `build_frame.py`, `atom_rules.py`, `results_main.py`, `src/vnsoc/run/posctl.py`, and the drivers `scripts/analysis/posctl.py`, `gtfeng.py`, `results_main.py` (frame reading, positive-control collection).

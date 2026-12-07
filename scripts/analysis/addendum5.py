@@ -116,6 +116,10 @@ def cue_keys(fz, real: bool) -> dict:
 
 
 # ------------------------------------------------------------------ run
+A5_FILES = ["src/vnsoc/analysis/addendum5.py", "scripts/analysis/addendum5.py", "tests/test_addendum5.py",
+            "configs/addendum5.yaml"]
+
+
 def gtfeng_results(path: Path, frame_rel: str) -> dict | None:
     """results.json of scripts/analysis/gtfeng.py for A5.5; must come from the same analysis frame."""
     if not path.exists():
@@ -276,6 +280,9 @@ def main(argv=None) -> int:
                              "tổng hợp")
         if B != int(cfg["bootstrap_b"]):
             raise SystemExit("--write cần đúng B của configs/addendum5.yaml")
+        from vnsoc.run.engine import verify_registered
+
+        verify_registered("analysis", ROOT, only=A5_FILES)   # Addendum 5 code and constants as registered
     pcp = Path(a.pc_frame) if a.pc_frame else None
     pcp = (pcp if pcp is None or pcp.is_absolute() else ROOT / pcp)
     guard(fp, *([pcp] if pcp else []))          # before any read of main-study outputs
