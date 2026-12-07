@@ -254,3 +254,4 @@
 - 2026-11-27T23:17:11+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-07T18:49:03+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-07T21:41:47+07:00 · Modal D72-smoke-newacct (workspace ngobinhminh2322006, A10G): qwen3_8b 10 yêu cầu, 80 s + khởi động 79 s + chờ 240 s ≈ 0,11 giờ GPU, 0,165 USD; đầu ra trùng 10/10 với lượt tuần tự 18/11.
+- 2026-12-07T22:52:56+07:00 · Modal D72-smoke-newacct (ngobinhminh2322006, A10G): sailor2_8b và vistral_7b mỗi mô hình 10 yêu cầu; khớp pin; đầu ra trùng 10/10 với lượt a1ctx8192 ngày 18/11; ≈ 0,2 giờ GPU, sổ chi 2,64 USD. Ba mô hình đã có trọng số trong volume vnsoc-ollama-models của workspace mới.
