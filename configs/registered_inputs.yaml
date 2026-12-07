@@ -20,7 +20,7 @@ analysis:
   # exploratory analyses fixed at gate HGM2 (Addendum 4 §17): GT-FENG Rule 7 baseline and the foreign-cue positive control
   configs/gtfeng.yaml: 5a2f82d8d179830e373b9d92ba8054ecae10ea27d66c0835042bc21d2e546c91
   src/vnsoc/analysis/gtfeng.py: 3a07108b0f1c1cf7130ecd1d0cb63d5ae96a5c974a320b42f03e8d84673feddb
-  configs/posctl.yaml: db11c28f3372c77f65e298bf7c3ede0b35273de4e0ede61ad97ec378aee3bfa0
+  configs/posctl.yaml: 9be5e06c9ece3ebaadbaa17b80717a1c50e2e32e1618ed03445d116363d89e64
   src/vnsoc/analysis/posctl.py: 51060ddcc869919676129d8b616fb3c57c11debe44b66cabcc5ae9ecb787ca56
 runs:
   data/processed/rag/retrieved_v1.jsonl: e38e8f9c27d5e9aef72e2555c12ee8953cc73da60be5e4f328a377bedafc70c9

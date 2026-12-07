@@ -2,7 +2,7 @@
 
 Dành cho **Ngô Bình Thống** (Khoa Y) và **Trần Đoàn Mai Hương** (Khoa Răng Hàm Mặt), Trường Đại học Phan Châu Trinh, hai đồng tác giả của đề tài "Chuẩn điều trị của ai?".
 
-**Hạn gửi lại kết quả phần D: 04/12/2026** (cùng hạn với phần A–C).
+**Hạn gửi lại kết quả phần D: 10/12/2026** (cùng hạn với phần A–C).
 
 Phần D là phần **thêm**, tách riêng khỏi phiếu A–C: phiếu riêng, file kết quả riêng. Nếu bạn chưa xong phần A–C, làm phần A–C trước.
 

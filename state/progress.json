@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-11-27T21:01:51+07:00",
+ "updated": "2026-12-07T23:28:01+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -2021,7 +2021,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:53+07:00",
@@ -2087,6 +2087,16 @@
      "t": "2026-11-18T20:26:54+07:00",
      "event": "wait_for",
      "note": "HGM2"
+    },
+    {
+     "t": "2026-12-07T23:27:45+07:00",
+     "event": "done",
+     "note": ""
+    },
+    {
+     "t": "2026-12-07T23:27:49+07:00",
+     "event": "done",
+     "note": ""
     }
    ],
    "note": "",
@@ -2397,15 +2407,20 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "blocked",
    "history": [
     {
      "t": "2026-11-18T17:58:14+07:00",
      "event": "wait_for",
      "note": "HG4.16"
+    },
+    {
+     "t": "2026-12-07T23:28:01+07:00",
+     "event": "block",
+     "note": "Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14."
     }
    ],
-   "note": "",
+   "note": "Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14.",
    "source": "plan",
    "extra_depends": [
     "HG4.16"
@@ -2500,8 +2515,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "skipped",
+   "history": [
+    {
+     "t": "2026-12-07T23:24:18+07:00",
+     "event": "waive",
+     "note": "theo quyết định người dùng (HGM2: «2026-12-07T23:24:00+07:00\nANTHROPIC_API_KEY=[REDACTED-SECRET]\nXONG HGM2 A tên=2′ phầnD=có gtfeng=có dươngtính=có credit=đồngý a3=đồngý t55=bỏ claude=bỏ\nXONG HG4.16 38\nXONG HGR2.4 A») — Tác giả 07/12/2026 (HGM2 t55=bỏ): không chạy API giá rẻ; nhánh Claude thay thế cũng đã rút (claude=bỏ); Addendum 4 §15"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -4147,12 +4168,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T08:53:56+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-07T23:24:12+07:00",
+     "event": "human_done",
+     "note": "07/12/2026: A — hai đồng tác giả kiểm mẫu (Phần A–C, thêm Phần D)"
     }
    ],
    "note": "",
@@ -4778,12 +4804,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "skipped",
    "history": [
     {
      "t": "2026-11-18T13:21:27+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-07T23:24:19+07:00",
+     "event": "waive",
+     "note": "theo quyết định người dùng (HGM2: «2026-12-07T23:24:00+07:00\nANTHROPIC_API_KEY=[REDACTED-SECRET]\nXONG HGM2 A tên=2′ phầnD=có gtfeng=có dươngtính=có credit=đồngý a3=đồngý t55=bỏ claude=bỏ\nXONG HG4.16 38\nXONG HGR2.4 A») — Không còn cần: nhánh Claude đã rút (HGM2 claude=bỏ, 07/12/2026)"
     }
    ],
    "note": "",
@@ -4844,7 +4875,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "skipped",
    "history": [
     {
      "t": "2026-11-18T13:21:29+07:00",
@@ -4855,6 +4886,11 @@
      "t": "2026-11-18T19:24:47+07:00",
      "event": "wait_for",
      "note": "HG4.17"
+    },
+    {
+     "t": "2026-12-07T23:24:19+07:00",
+     "event": "waive",
+     "note": "theo quyết định người dùng (HGM2: «2026-12-07T23:24:00+07:00\nANTHROPIC_API_KEY=[REDACTED-SECRET]\nXONG HGM2 A tên=2′ phầnD=có gtfeng=có dươngtính=có credit=đồngý a3=đồngý t55=bỏ claude=bỏ\nXONG HG4.16 38\nXONG HGR2.4 A») — Tác giả 07/12/2026 (HGM2 claude=bỏ): rút nhánh khám phá Claude trước mọi yêu cầu chính; Addendum 4 §6"
     }
    ],
    "note": "",
@@ -4984,12 +5020,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-11-18T17:58:14+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-07T23:24:12+07:00",
+     "event": "human_done",
+     "note": "07/12/2026: trần Modal 38 USD; workspace ngobinhminh2322006 (D72)"
     }
    ],
    "note": "",
@@ -5014,12 +5055,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "skipped",
    "history": [
     {
      "t": "2026-11-18T19:24:47+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-07T23:24:19+07:00",
+     "event": "waive",
+     "note": "theo quyết định người dùng (HGM2: «2026-12-07T23:24:00+07:00\nANTHROPIC_API_KEY=[REDACTED-SECRET]\nXONG HGM2 A tên=2′ phầnD=có gtfeng=có dươngtính=có credit=đồngý a3=đồngý t55=bỏ claude=bỏ\nXONG HG4.16 38\nXONG HGR2.4 A») — Không còn cần: nhánh Claude đã rút (HGM2 claude=bỏ, 07/12/2026)"
     }
    ],
    "note": "",
@@ -5047,7 +5093,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-11-18T19:51:31+07:00",
@@ -5058,6 +5104,16 @@
      "t": "2026-11-18T20:26:54+07:00",
      "event": "wait_for",
      "note": "HGM2"
+    },
+    {
+     "t": "2026-12-07T23:24:28+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-12-07T23:27:45+07:00",
+     "event": "done",
+     "note": ""
     }
    ],
    "note": "",
@@ -5084,12 +5140,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-11-18T20:26:54+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-07T23:24:12+07:00",
+     "event": "human_done",
+     "note": "07/12/2026: A (chấp nhận bản sửa, đi tiếp); tên=2′; phầnD=có; gtfeng=có; dươngtính=có; credit=đồngý; a3=đồngý; t55=bỏ; claude=bỏ (rút nhánh Claude)"
     }
    ],
    "note": "",

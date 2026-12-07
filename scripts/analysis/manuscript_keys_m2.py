@@ -346,6 +346,15 @@ def cosample_keys(root: Path) -> list[tuple]:
             ("cosample.c_n", len(C), "phần C: mồi chấm độ hợp lý"),
             ("cosample.c_h1", c_strata.get("ai_plausible", 0), "phần C: mồi tập H1 (AI chấm hợp lý)"),
             ("cosample.c_implausible", len(C) - c_strata.get("ai_plausible", 0), "phần C: mồi AI chấm không hợp lý")]
+    dmeta = d / "sample_D_meta.json"
+    if dmeta.exists():                      # Part D (added at gate HGM2, 7 December 2026; Annex A §10)
+        md = json.loads(dmeta.read_text(encoding="utf-8"))["part"]
+        D = _csv(d / "sample_D.csv")
+        if len(D) != md["n"]:
+            raise SystemExit("cỡ mẫu phần D khác sample_D_meta.json")
+        vals += [("cosample.d_n", len(D), "phần D: bản ghi nước ngoài của tập H1 đối chiếu tài liệu gốc"),
+                 ("cosample.d_pool", md["pool_records"], "phần D: số bản ghi nước ngoài trong khung (tập H1)"),
+                 ("cosample.d_both", md["both"], "phần D: mục giao cho cả hai người")]
     return [(k, int(v), vi_int(v), note + "; " + n) for k, v, n in vals]
 
 

@@ -255,3 +255,15 @@
 - 2026-12-07T18:49:03+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-07T21:41:47+07:00 · Modal D72-smoke-newacct (workspace ngobinhminh2322006, A10G): qwen3_8b 10 yêu cầu, 80 s + khởi động 79 s + chờ 240 s ≈ 0,11 giờ GPU, 0,165 USD; đầu ra trùng 10/10 với lượt tuần tự 18/11.
 - 2026-12-07T22:52:56+07:00 · Modal D72-smoke-newacct (ngobinhminh2322006, A10G): sailor2_8b và vistral_7b mỗi mô hình 10 yêu cầu; khớp pin; đầu ra trùng 10/10 với lượt a1ctx8192 ngày 18/11; ≈ 0,2 giờ GPU, sổ chi 2,64 USD. Ba mô hình đã có trọng số trong volume vnsoc-ollama-models của workspace mới.
+- 2026-12-07T23:24:12+07:00 · HGM2 (người dùng) XONG · 07/12/2026: A (chấp nhận bản sửa, đi tiếp); tên=2′; phầnD=có; gtfeng=có; dươngtính=có; credit=đồngý; a3=đồngý; t55=bỏ; claude=bỏ (rút nhánh Claude)
+- 2026-12-07T23:24:12+07:00 · HG4.16 (người dùng) XONG · 07/12/2026: trần Modal 38 USD; workspace ngobinhminh2322006 (D72)
+- 2026-12-07T23:24:12+07:00 · HGR2.4 (người dùng) XONG · 07/12/2026: A — hai đồng tác giả kiểm mẫu (Phần A–C, thêm Phần D)
+- 2026-12-07T23:24:18+07:00 · T5.5 bỏ theo quyết định người dùng (HGM2) · Tác giả 07/12/2026 (HGM2 t55=bỏ): không chạy API giá rẻ; nhánh Claude thay thế cũng đã rút (claude=bỏ); Addendum 4 §15
+- 2026-12-07T23:24:19+07:00 · T5.6C bỏ theo quyết định người dùng (HGM2) · Tác giả 07/12/2026 (HGM2 claude=bỏ): rút nhánh khám phá Claude trước mọi yêu cầu chính; Addendum 4 §6
+- 2026-12-07T23:24:19+07:00 · HG4.11 bỏ theo quyết định người dùng (HGM2) · Không còn cần: nhánh Claude đã rút (HGM2 claude=bỏ, 07/12/2026)
+- 2026-12-07T23:24:19+07:00 · HG4.17 bỏ theo quyết định người dùng (HGM2) · Không còn cần: nhánh Claude đã rút (HGM2 claude=bỏ, 07/12/2026)
+- 2026-12-07T23:24:28+07:00 · R2.12 bắt đầu · Chốt Addendum 4 trước khi tải OSF: điền trần Modal (HG4.16), tên bài (HGM2), băm errata v2; không còn ô [__]
+- 2026-12-07T23:27:45+07:00 · R2.12 XONG · Chốt Addendum 4 trước khi tải OSF: điền trần Modal (HG4.16), tên bài (HGM2), băm errata v2; không còn ô [__]
+- 2026-12-07T23:27:45+07:00 · T4.7 XONG · Chốt mốc M2 (sửa xong yêu cầu, vòng 2 nếu cần)
+- 2026-12-07T23:27:49+07:00 · T4.7 XONG · Chốt mốc M2 (sửa xong yêu cầu, vòng 2 nếu cần)
+- 2026-12-07T23:28:01+07:00 · T5.2 BỊ CHẶN · Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14.

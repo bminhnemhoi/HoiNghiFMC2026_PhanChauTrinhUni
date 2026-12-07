@@ -1,0 +1,35 @@
+{
+ "gate": "HG4.15",
+ "node": "s9exr",
+ "uploaded_at_local": "2026-12-07T23:42:20",
+ "files": [
+  {
+   "file": "prereg/addenda/2026-10-25_addendum_2_atom_freeze.md",
+   "osf_name": "2026-10-25_addendum_2_atom_freeze.md",
+   "sha256": "012a8853abf8d2de78d1ff4b7dbf6bfbd258e062c119d4a33de20b5e8f9db2c7",
+   "osf_sha256": "012a8853abf8d2de78d1ff4b7dbf6bfbd258e062c119d4a33de20b5e8f9db2c7",
+   "osf_path": "/6b16e1dd96787b6eb4ddac05",
+   "osf_modified_utc": "2026-12-07T16:42:05+00:00",
+   "links": {
+    "move": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1dd96787b6eb4ddac05",
+    "upload": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1dd96787b6eb4ddac05?kind=file",
+    "delete": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1dd96787b6eb4ddac05",
+    "download": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1dd96787b6eb4ddac05"
+   }
+  },
+  {
+   "file": "prereg/addenda/2026-10-26_addendum_3_question_freeze.md",
+   "osf_name": "2026-10-26_addendum_3_question_freeze.md",
+   "sha256": "2a82ba8da1d85d1320a5f7db2f69aa308808557623453ee2411b670408fd0463",
+   "osf_sha256": "2a82ba8da1d85d1320a5f7db2f69aa308808557623453ee2411b670408fd0463",
+   "osf_path": "/6b16e1ec98a791c7eaddabd4",
+   "osf_modified_utc": "2026-12-07T16:42:20+00:00",
+   "links": {
+    "move": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1ec98a791c7eaddabd4",
+    "upload": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1ec98a791c7eaddabd4?kind=file",
+    "delete": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1ec98a791c7eaddabd4",
+    "download": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e1ec98a791c7eaddabd4"
+   }
+  }
+ ]
+}

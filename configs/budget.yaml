@@ -14,6 +14,6 @@ plan_usd:
 # Trần riêng, không thuộc cap_usd ở trên. Chỉ dùng để chạy Ollama với đúng tag/digest GGUF đã đăng ký
 # (configs/models.yaml local_main); thử nhỏ trước, báo người dùng trước khi chạy lớn; ghi mỗi job vào docs/LOG.md.
 modal:
-  cap_usd: 10                          # trần thử nghiệm; trần chạy chính do tác giả đặt ở cổng HG4.16 (Addendum 4 §5)
+  cap_usd: 38                          # trần chạy chính, tác giả đặt 07/12/2026 ở cổng HG4.16 (Addendum 4 §5); trước đó 10 (thử nghiệm)
   not_before: "2026-12-01"              # D65: yêu cầu stage=main chỉ chạy từ ngày này (credit tháng 12 của workspace)
   profile: ngobinhminh2322006

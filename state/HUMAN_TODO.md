@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-11-27T21:01:51+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-12-07T23:28:01+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG3.13 — Kiểm lại lần hai 20% mẩu xung đột (độ tin cậy nội bộ) (HẠN 2026-11-22)
 
@@ -32,10 +32,6 @@ Gõ: XONG HG7.3 <góp ý chính>. Nếu abstract không được nhận hoặc b
 
 Xong khi: Đã trình bày
 
-## HGR2.4 — Quyết định: đồng tác giả kiểm mẫu trước chạy chính, hay khai lệch
-
-Xem review/coauthor_check/README.md. Lựa chọn A: hai đồng tác giả kiểm mẫu (khoảng 6–8 giờ mỗi người, trước 12/11), được chuẩn tham chiếu có người và giữ đúng bản đăng ký dòng 44, đây là điểm yếu lớn nhất hội đồng nêu. Lựa chọn B: không kiểm, Addendum 4 khai lệch, bỏ vai 'validation' khỏi CRediT; nhanh hơn nhưng khó qua phản biện Q1. Báo: XONG HGR2.4 A|B <ghi chú>
-
 ## HG7.2P — Duyệt và gửi E-Poster trả lời email FMC — HẠN 17h00 30/11/2026
 
 Xem manuscript/build/fmc/poster/ (PPTX + PDF), góp ý nếu cần; gửi file trả lời email FMC 17/10. Báo: XONG HG7.2P <ngày giờ gửi>
@@ -43,12 +39,6 @@ Xem manuscript/build/fmc/poster/ (PPTX + PDF), góp ý nếu cần; gửi file t
 ## HG1.13 — Duyệt và gửi toàn văn (.docx) trả lời email FMC — HẠN 17h00 10/11/2026
 
 Đọc manuscript/build/fmc/fulltext/*.docx (và PDF), góp ý trước 8/11 nếu cần sửa; gửi bằng cách trả lời email FMC 17/10 (nội dung email trong manuscript/build/fmc/fulltext/email_reply.txt). Báo: XONG HG1.13 <ngày giờ gửi>
-
-## HG4.11 — Khóa API Claude cho nhánh khám phá: thêm ANTHROPIC_API_KEY vào .env và đặt giới hạn chi tiêu trên Claude Console
-
-1) https://platform.claude.com → API keys → Create key (tên vnsoc-audit). 2) Mở tệp .env ở thư mục dự án bằng Notepad (tạo mới nếu chưa có), thêm MỘT dòng ANTHROPIC_API_KEY=<khóa>, lưu. KHÔNG dán khóa vào chat. 3) Console → Limits: giới hạn chi tiêu tháng tối đa 25 USD (cận trên nhánh Claude 20,97 USD). 4) Gõ: XONG HG4.11 <giới hạn đã đặt>.
-
-Xong khi: Người dùng gõ XONG HG4.11 <giới hạn chi tiêu đã đặt>; Claude kiểm bằng api_batch ping (miễn phí, không in khóa)
 
 ## HG4.12 — Chuẩn bị máy trước chạy chính: ổ D: trống >= 15 GB, tắt tự cập nhật Ollama, hoãn Windows Update
 
@@ -62,27 +52,18 @@ Xong khi: Người dùng gõ XONG HG4.12 <GB trống trên D:>; Claude kiểm du
 
 Xong khi: Người dùng gõ XONG HG4.13 <đường dẫn 2 tệp ketqua_*.csv đã lưu trong review/coauthor_check/returned/>; Claude chạy scripts/coauthor_check.py import và scripts/analysis/coauthor_agreement.py
 
+## HG4.14 — Tải Addendum 2, 3, 4 (kèm Phụ lục A) lên OSF TRƯỚC yêu cầu chạy chính đầu tiên — chỉ làm khi Claude báo Addendum 4 đã chốt
+
+Khi Claude báo đã chốt: mở https://osf.io/jcwkd → Files, tải lên 4 tệp: prereg/addenda/2026-10-25_addendum_2_atom_freeze.md, prereg/addenda/2026-10-26_addendum_3_question_freeze.md, prereg/addenda/2026-11-18_addendum_4_pre_run.md, review/coauthor_check/addendum4_procedure.md (Phụ lục A). Ghi lại link từng tệp (OSF lưu ngày giờ tải làm dấu thời gian). Gõ: XONG HG4.14 <4 link>.
+
+Xong khi: Người dùng gõ XONG HG4.14 <link OSF của từng tệp>; Claude ghi link + dấu thời gian OSF vào state/gates/HG4.14.txt; runner chính chỉ chạy sau cổng này
+
 ## HG4.15 — Tải NGAY Addendum 2 và 3 (đã chốt từ 25–26/10) lên OSF — lấy dấu thời gian sớm
 
 Mở https://osf.io/jcwkd → Files → Upload: prereg/addenda/2026-10-25_addendum_2_atom_freeze.md và prereg/addenda/2026-10-26_addendum_3_question_freeze.md (đã chốt; đính chính của Addendum 3 nằm trong Addendum 4, tải sau ở HG4.14). Ghi link từng tệp. Gõ: XONG HG4.15 <link addendum_2> <link addendum_3>.
 
 Xong khi: Người dùng gõ XONG HG4.15 <link OSF addendum_2> <link addendum_3>
 
-## HG4.16 — Duyệt Modal cho chạy chính: A10G tuần tự, trần USD, chạy từ 01/12/2026
+## Việc Claude bị chặn, cần bạn gỡ
 
-Tài khoản: Modal workspace thong2206hiuu (profile vnsoc). Tháng 11/2026 đã dùng ~29,2/30 USD credit (28,73 cho dự án zaic-dm-*, phần còn lại là dự án này; đo 18/11 hết 1,10 USD). Credit tháng 12 nạp lại 01/12. Dự báo chạy chính (3 mô hình mở, 78.360 yêu cầu, A10G, 1 yêu cầu/lần để tái lập tuyệt đối): ~24 USD (P90 ~25); xấu nhất nếu không dùng lại được đệm prompt: ~39 USD. Đề xuất trần 30 USD (= credit tháng 12; runner tự dừng trước trần; kiểm vượt sau 10% mẫu). Việc cần làm: (1) chọn trần; (2) không chạy dự án zaic-dm-* trên workspace này trong 01–03/12 (để credit đủ); (3) nếu muốn cho phép vượt credit: kiểm thẻ thanh toán trên modal.com/settings (không bắt buộc với trần 30). Gõ: XONG HG4.16 30
-
-Xong khi: Người dùng gõ XONG HG4.16 <trần USD> (ví dụ: XONG HG4.16 30); Claude ghi trần vào configs/budget.yaml modal.cap_usd, điền Addendum 4 §5 (trần + ngày) trước khi tải OSF (HG4.14), ghi DECISIONS
-
-## HG4.17 — Đặt giới hạn chi tiêu Claude Console ≥ 36 USD (thay mức 25 USD đã cũ trong hướng dẫn HG4.11)
-
-Dự báo nhánh Claude đã sửa sau chạy thử 18/11 (giới hạn 1.024 token): Haiku 1,44 + Sonnet 31,19 = 32,63 USD (P90 ~34), cộng 0,11 USD đã chi; trần API của dự án 40 USD. Nếu giới hạn Console thấp hơn (ví dụ 25 USD như hướng dẫn HG4.11 cũ), lô Sonnet sẽ bị nhà cung cấp chặn giữa khúc. Việc cần làm: platform.claude.com → Settings → Limits → đặt giới hạn chi tiêu tháng 36–40 USD. Không dán khóa vào chat. Gõ: XONG HG4.17 36
-
-Xong khi: Người dùng gõ XONG HG4.17 <mức đã đặt, ≥ 36>; Claude kiểm bằng api_batch ping (miễn phí) và ghi vào state/gates
-
-## HGM2 — Quyết định sau hội đồng M2 (vòng 2 CẦN SỬA 6,44/7,0; không lỗi chết người) — chấp nhận bản sửa, chọn tên bài, có thêm phần D hay không
-
-Hội đồng AI vòng 2: CẦN SỬA (6,44/7,0; 0 lỗi chết người; 0 bác bỏ). Sau vòng 2 Claude đã sửa MỌI mục major (review/M2_r2/response.md): pin manifest vistral + chặn GPU/song song/tệp chưa đăng ký; băm mọi đầu vào chạy; thứ tự hàng đợi ngẫu nhiên có seed; dự báo sửa (28,7 USD, P90 29,9); errata kiểm lại lần 2 (51 mẩu, A/B κ 0,69); quy tắc 'chênh số nhỏ' sửa; điểm đảo chiều thay cận xấu nhất; nhãn 4 chặt đối xứng; quy tắc diễn đạt kết quả §16; mở khóa có ngày (04/12, muộn nhất 11/12); bật log-prob (bản đăng ký yêu cầu, trước đây bị thiếu); tái lập: chỉ qwen tuyệt đối, sailor2/vistral trùng nhãn 97–98%. LỰA CHỌN A (khuyến nghị): chấp nhận và đi tiếp → Claude chốt Addendum (R2.12) → bạn tải OSF (HG4.15, HG4.14) → chạy từ 01/12. Được: kịp lịch nộp 01/2027; mất: không có vòng phản biện thứ 3 của AI (quy trình không cho). LỰA CHỌN B: dừng để nhờ người thật (giảng viên hướng dẫn hoặc bác sĩ) đọc Addendum 4 trước khi tải OSF. Được: thêm một lớp kiểm của người; mất: lùi lịch, có thể không kịp chạy trong credit tháng 12. TÊN BÀI: 1 = tên đăng ký 'Whose Standard of Care? Jurisdictional Defaults, Guideline Staleness and Certified Abstention of LLMs on Vietnamese Ministry of Health Guidelines'; 2 (khuyến nghị) = 'Whose Standard of Care? Attributing Deviations of Small Open-Weight Language Models From Vietnamese Ministry of Health Guidelines to Foreign and Superseded Sources: Preregistered Audit Study'. PHẦN D (tùy chọn): thêm vào gói đồng tác giả ~30 bản ghi nước ngoài của tập H1 để người kiểm giá trị/đơn vị/quần thể theo URL đã lưu — được: phía nước ngoài có người kiểm (nguồn lỗi lớn nhất); mất: đồng tác giả thêm khoảng 1–1,5 giờ, Claude phải dựng lại gói zip trước khi bạn gửi (HG4.13). Không chọn D thì bài ghi rõ phía nước ngoài chỉ AI kiểm. Ví dụ: XONG HGM2 A tên=2 phầnD=không
-
-Xong khi: Người dùng gõ một dòng: XONG HGM2 <A hoặc B> tên=<1 hoặc 2> phầnD=<có hoặc không>; Claude ghi quyết định vào review/M2_r2/response.md và DECISIONS, điền tên bài vào Addendum 4 §16 (R2.12)
-
+- **T5.2** Mô hình mở — A0, A1 (mọi mẩu × VI/EN) + trắc nghiệm A1: Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14.

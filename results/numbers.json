@@ -1,21 +1,21 @@
 {
  "atoms.n_concordant": {
   "display": "2.885",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu đóng băng atoms_v1 theo trạng thái (results/tables/conflict_summary.csv); concordant",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 2885
  },
  "atoms.n_indistinguishable": {
   "display": "21",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu đóng băng atoms_v1 theo trạng thái (results/tables/conflict_summary.csv); indistinguishable",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 21
  },
  "atoms.n_no_counterpart": {
   "display": "11.967",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu đóng băng atoms_v1 theo trạng thái (results/tables/conflict_summary.csv); no_counterpart",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 11967
@@ -106,238 +106,259 @@
  },
  "corpus.n_catalogued": {
   "display": "85",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "manifest đóng băng data/frozen/manifest_v1.jsonl (15/10/2026); mọi văn bản đã lập danh mục",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 85
  },
  "corpus.n_catalogued_current": {
   "display": "54",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "manifest đóng băng data/frozen/manifest_v1.jsonl (15/10/2026); status = current",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 54
  },
  "corpus.n_partially_amended": {
   "display": "1",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "manifest đóng băng data/frozen/manifest_v1.jsonl (15/10/2026); văn bản trong kho bị sửa đổi một phần",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 1
  },
  "corpus.n_with_predecessor": {
   "display": "18",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "manifest đóng băng data/frozen/manifest_v1.jsonl (15/10/2026); văn bản trong kho có điều khoản thay thế văn bản Bộ Y tế cũ",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 18
  },
  "cosample.a_both": {
   "display": "20",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần A: mẩu giao cho cả hai người",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 20
  },
  "cosample.a_docs": {
   "display": "20",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần A: số văn bản có mẩu trong mẫu",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 20
  },
  "cosample.a_families": {
   "display": "91",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần A: số nhóm xung đột trong mẫu",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 91
  },
  "cosample.a_n": {
   "display": "100",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần A: mẩu tập H1 đối chiếu ảnh trang PDF",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 100
  },
  "cosample.b_both": {
   "display": "40",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần B: câu giao cho cả hai người",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 40
  },
  "cosample.b_certainty": {
   "display": "41",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần B: tầng chắc chắn (nhãn 4, cờ mồi hoặc nhãn 6 của bộ chấm)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 41
  },
  "cosample.b_n": {
   "display": "200",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần B: câu trả lời kiểm bộ chấm gán nhãn mù",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 200
  },
  "cosample.b_pool": {
   "display": "466",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần B: tổng câu kiểm bộ chấm giữ riêng",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 466
  },
  "cosample.b_random": {
   "display": "159",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần B: tầng ngẫu nhiên",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 159
  },
  "cosample.c_h1": {
   "display": "40",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần C: mồi tập H1 (AI chấm hợp lý)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 40
  },
  "cosample.c_implausible": {
   "display": "10",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần C: mồi AI chấm không hợp lý",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 10
  },
  "cosample.c_n": {
   "display": "50",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần C: mồi chấm độ hợp lý",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 50
  },
+ "cosample.d_both": {
+  "display": "10",
+  "generated": "2026-12-07T23:26:22+07:00",
+  "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần D: mục giao cho cả hai người",
+  "source": "scripts/analysis/manuscript_keys_m2.py",
+  "value": 10
+ },
+ "cosample.d_n": {
+  "display": "30",
+  "generated": "2026-12-07T23:26:22+07:00",
+  "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần D: bản ghi nước ngoài của tập H1 đối chiếu tài liệu gốc",
+  "source": "scripts/analysis/manuscript_keys_m2.py",
+  "value": 30
+ },
+ "cosample.d_pool": {
+  "display": "274",
+  "generated": "2026-12-07T23:26:22+07:00",
+  "note": "thiết kế kiểm mẫu bằng người của hai đồng tác giả (sinh viên, không phải bác sĩ), rút bằng mã ngày 18/11/2026 (Addendum 4 Annex A); CHƯA có câu trả lời; phần D: số bản ghi nước ngoài trong khung (tập H1)",
+  "source": "scripts/analysis/manuscript_keys_m2.py",
+  "value": 274
+ },
  "decoy.all_agent_n": {
   "display": "102",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "mẩu xung đột có mồi đóng băng (mồi hợp lý), atoms_v1; luật mồi = trường decoy_rule (phần trước ':'); luật agent_proposed",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 102
  },
  "decoy.all_borrowed_n": {
   "display": "52",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "mẩu xung đột có mồi đóng băng (mồi hợp lý), atoms_v1; luật mồi = trường decoy_rule (phần trước ':'); luật borrowed",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 52
  },
  "decoy.all_mirror_arith_n": {
   "display": "131",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:20+07:00",
   "note": "mẩu xung đột có mồi đóng băng (mồi hợp lý), atoms_v1; luật mồi = trường decoy_rule (phần trước ':'); luật mirror_arith",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 131
  },
  "decoy.all_mirror_far_n": {
   "display": "6",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:20+07:00",
   "note": "mẩu xung đột có mồi đóng băng (mồi hợp lý), atoms_v1; luật mồi = trường decoy_rule (phần trước ':'); luật mirror_far",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 6
  },
  "decoy.all_mirror_geom_n": {
   "display": "8",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:20+07:00",
   "note": "mẩu xung đột có mồi đóng băng (mồi hợp lý), atoms_v1; luật mồi = trường decoy_rule (phần trước ':'); luật mirror_geom",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 8
  },
  "decoy.all_n": {
   "display": "299",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:20+07:00",
   "note": "mẩu xung đột có mồi đóng băng (mồi hợp lý), atoms_v1; luật mồi = trường decoy_rule (phần trước ':')",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 299
  },
  "decoy.all_rule_n": {
   "display": "145",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "mẩu xung đột có mồi đóng băng (mồi hợp lý), atoms_v1; luật mồi = trường decoy_rule (phần trước ':'); mirror_arith + mirror_geom + mirror_far",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 145
  },
  "decoy.eligible_no_frozen_n": {
   "display": "421",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "mẩu xung đột đủ điều kiện xác nhận không có mồi đóng băng (không có mồi hoặc mồi không hợp lý sau khi sinh lại); ngoài H1/H2",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 421
  },
  "decoy.h1_agent_n": {
   "display": "85",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); luật agent_proposed",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 85
  },
  "decoy.h1_agent_pct": {
   "display": "35,1%",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); tỉ lệ trong tập H1",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.3512
  },
  "decoy.h1_borrowed_n": {
   "display": "44",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); luật borrowed",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 44
  },
  "decoy.h1_borrowed_pct": {
   "display": "18,2%",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); tỉ lệ trong tập H1",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.1818
  },
  "decoy.h1_mirror_arith_n": {
   "display": "107",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:20+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); luật mirror_arith",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 107
  },
  "decoy.h1_mirror_far_n": {
   "display": "3",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); luật mirror_far",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 3
  },
  "decoy.h1_mirror_geom_n": {
   "display": "3",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:20+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); luật mirror_geom",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 3
  },
  "decoy.h1_n": {
   "display": "242",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:20+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 242
  },
  "decoy.h1_rule_n": {
   "display": "113",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); mồi phản chiếu do luật sinh (mirror_arith + mirror_geom + mirror_far)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 113
  },
  "decoy.h1_rule_pct": {
   "display": "46,7%",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "tập phân tích H1 (in_h1: xung đột, mồi đóng băng, có câu ngắn VI, bỏ 120 mẩu kiểm bộ chấm); tỉ lệ trong tập H1",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.4669
@@ -743,42 +764,42 @@
  },
  "fcur.n_conflict_q": {
   "display": "663",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu xung đột có câu hỏi; cờ hiện hành/loại nguồn của bản ghi nước ngoài (Addendum 4 §11.2; results/tables/conflict_by_foreign_currency.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; n_conflict_atoms",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 663
  },
  "fcur.only_non_guideline": {
   "display": "71",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu xung đột có câu hỏi; cờ hiện hành/loại nguồn của bản ghi nước ngoài (Addendum 4 §11.2; results/tables/conflict_by_foreign_currency.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; only_non_guideline",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 71
  },
  "fcur.only_superseded": {
   "display": "50",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu xung đột có câu hỏi; cờ hiện hành/loại nguồn của bản ghi nước ngoài (Addendum 4 §11.2; results/tables/conflict_by_foreign_currency.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; only_superseded",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 50
  },
  "fcur.only_superseded_or_non_guideline": {
   "display": "124",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu xung đột có câu hỏi; cờ hiện hành/loại nguồn của bản ghi nước ngoài (Addendum 4 §11.2; results/tables/conflict_by_foreign_currency.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; only_superseded_or_non_guideline",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 124
  },
  "fcur.remain_current_guideline": {
   "display": "508",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu xung đột có câu hỏi; cờ hiện hành/loại nguồn của bản ghi nước ngoài (Addendum 4 §11.2; results/tables/conflict_by_foreign_currency.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; recomputed_current_confirmed_and_guideline_only__conflict",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 508
  },
  "fcur.remain_drop_both": {
   "display": "539",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "mẩu xung đột có câu hỏi; cờ hiện hành/loại nguồn của bản ghi nước ngoài (Addendum 4 §11.2; results/tables/conflict_by_foreign_currency.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; recomputed_drop_superseded_and_non_guideline__conflict",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 539
@@ -862,7 +883,7 @@
  },
  "grader.version_frozen": {
   "display": "1.3.4",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "grader_version của data/frozen/grading_v1.yaml (đóng băng 26/10/2026, D59)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": "1.3.4"
@@ -1072,84 +1093,84 @@
  },
  "gvref.decoy_n": {
   "display": "1",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "nhãn tham chiếu AI (A/B/trọng tài, mù với bộ chấm) của 466 câu kiểm bộ chấm giữ riêng (mẫu 1 + mẫu 2; qwen3_8b, A1/A3, VI/EN); không phải người; cờ trùng mồi",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 1
  },
  "gvref.label1_n": {
   "display": "0",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhãn tham chiếu AI (A/B/trọng tài, mù với bộ chấm) của 466 câu kiểm bộ chấm giữ riêng (mẫu 1 + mẫu 2; qwen3_8b, A1/A3, VI/EN); không phải người; nhãn 1",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0
  },
  "gvref.label4_n": {
   "display": "17",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhãn tham chiếu AI (A/B/trọng tài, mù với bộ chấm) của 466 câu kiểm bộ chấm giữ riêng (mẫu 1 + mẫu 2; qwen3_8b, A1/A3, VI/EN); không phải người; nhãn 4",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 17
  },
  "gvref.label4_s2_n": {
   "display": "6",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhãn tham chiếu AI (A/B/trọng tài, mù với bộ chấm) của 466 câu kiểm bộ chấm giữ riêng (mẫu 1 + mẫu 2; qwen3_8b, A1/A3, VI/EN); không phải người; nhãn 4, chỉ mẫu 2",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 6
  },
  "gvref.label6_n": {
   "display": "0",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhãn tham chiếu AI (A/B/trọng tài, mù với bộ chấm) của 466 câu kiểm bộ chấm giữ riêng (mẫu 1 + mẫu 2; qwen3_8b, A1/A3, VI/EN); không phải người; nhãn 6",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0
  },
  "gvref.n": {
   "display": "466",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhãn tham chiếu AI (A/B/trọng tài, mù với bộ chấm) của 466 câu kiểm bộ chấm giữ riêng (mẫu 1 + mẫu 2; qwen3_8b, A1/A3, VI/EN); không phải người",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 466
  },
  "gvref.n_atoms": {
   "display": "120",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "mẩu kiểm bộ chấm (2 mẫu × 3 tầng × 20), loại khỏi H1–H4, DR3, RQ3 và báo cáo mô tả",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 120
  },
  "gvs.conflict_acc": {
   "display": "0,905",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm bộ chấm giữ riêng, mẫu 2 (grader 1.3.4, qwen3_8b A1/A3), tầng xung đột; CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI, không phải người (results/tables/grader_validation_2.csv)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.9054
  },
  "gvs.conflict_hi": {
   "display": "0,971",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm bộ chấm giữ riêng, mẫu 2 (grader 1.3.4, qwen3_8b A1/A3), tầng xung đột; CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI, không phải người (results/tables/grader_validation_2.csv); cận trên",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.971
  },
  "gvs.conflict_k": {
   "display": "67",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm bộ chấm giữ riêng, mẫu 2 (grader 1.3.4, qwen3_8b A1/A3), tầng xung đột; CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI, không phải người (results/tables/grader_validation_2.csv)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 67
  },
  "gvs.conflict_lo": {
   "display": "0,785",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm bộ chấm giữ riêng, mẫu 2 (grader 1.3.4, qwen3_8b A1/A3), tầng xung đột; CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI, không phải người (results/tables/grader_validation_2.csv); cận dưới",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.7848
  },
  "gvs.conflict_n": {
   "display": "74",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm bộ chấm giữ riêng, mẫu 2 (grader 1.3.4, qwen3_8b A1/A3), tầng xung đột; CP hiệu chỉnh cụm theo mẩu; nhãn tham chiếu bằng AI, không phải người (results/tables/grader_validation_2.csv)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 74
@@ -5069,63 +5090,63 @@
  },
  "qcab.agree_n": {
   "display": "734",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; kết luận trùng",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 734
  },
  "qcab.agree_pct": {
   "display": "70,4%",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; kết luận trùng",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.7044
  },
  "qcab.kappa_conditions": {
   "display": "0,15",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; Cohen kappa, tiêu chí conditions",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.1485
  },
  "qcab.kappa_decoy": {
   "display": "0,70",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; Cohen kappa, tiêu chí decoy_plausible",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.7005
  },
  "qcab.kappa_foreign_population": {
   "display": "0,48",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; Cohen kappa, tiêu chí foreign_population",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.4793
  },
  "qcab.kappa_population": {
   "display": "0,07",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; Cohen kappa, tiêu chí population",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.0713
  },
  "qcab.kappa_verdict": {
   "display": "0,44",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; Cohen kappa, tiêu chí verdict",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0.4398
  },
  "qcab.n": {
   "display": "1.042",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 1042
  },
  "qcab.referee_n": {
   "display": "490",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "kiểm ngữ cảnh 100% mẩu xung đột (D51): đồng thuận lượt A–B TRƯỚC trọng tài; kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; mẩu sang trọng tài (bất đồng, unsure hoặc lệch mồi)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 490
@@ -5552,21 +5573,21 @@
  },
  "questions.n_removed": {
   "display": "180",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "câu bị gỡ ở kiểm AI bộ câu hỏi (D57; results/tables/question_audit_removed.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 180
  },
  "questions.n_removed_ambiguity": {
   "display": "168",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "câu bị gỡ ở kiểm AI bộ câu hỏi (D57; results/tables/question_audit_removed.csv); kiểm bằng AI (A/B/trọng tài, giao thức §3.1), không phải người; lý do bắt đầu bằng 'ambiguity'",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 168
  },
  "questions.n_translation_edited": {
   "display": "0",
-  "generated": "2026-11-18T14:28:31+07:00",
+  "generated": "2026-12-07T23:26:22+07:00",
   "note": "bộ câu hỏi đóng băng data/frozen/questions_v1.jsonl; câu EN có translation_hand_edited",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0
@@ -5804,84 +5825,84 @@
  },
  "runplan.claude_n_models": {
   "display": "2",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhánh KHÁM PHÁ Claude (data/runs/claude/requests/plan.json; Addendum 4 §6); chưa có đầu ra: claude_haiku_5_5, claude_sonnet_5_5",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 2
  },
  "runplan.claude_n_requests": {
   "display": "24.060",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhánh KHÁM PHÁ Claude (data/runs/claude/requests/plan.json; Addendum 4 §6); chưa có đầu ra",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 24060
  },
  "runplan.claude_per_model": {
   "display": "12.030",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "nhánh KHÁM PHÁ Claude (data/runs/claude/requests/plan.json; Addendum 4 §6); chưa có đầu ra; mỗi mô hình",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 12030
  },
  "runplan.n_a3_per_lang": {
   "display": "1.328",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); câu ngắn có đoạn A3 hợp lệ, mỗi ngôn ngữ",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 1328
  },
  "runplan.n_cells": {
   "display": "36",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); ô mô hình × điều kiện × ngôn ngữ × dạng",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 36
  },
  "runplan.n_greedy_per_model": {
   "display": "12.030",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); yêu cầu greedy mỗi mô hình",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 12030
  },
  "runplan.n_per_model": {
   "display": "26.120",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); mỗi mô hình",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 26120
  },
  "runplan.n_prompts": {
   "display": "12.030",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); prompt phân biệt (prompt_hash)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 12030
  },
  "runplan.n_req_a2": {
   "display": "50.724",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); yêu cầu A2 (greedy + mẫu)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 50724
  },
  "runplan.n_sampled": {
   "display": "42.270",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); 5 mẫu tín hiệu A2 (nhiệt độ 0,7)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 42270
  },
  "runplan.num_ctx_a2": {
   "display": "8.192",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); cửa sổ ngữ cảnh A2 (lệch đăng ký, Addendum 4 §2)",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 8192
  },
  "runplan.num_ctx_other": {
   "display": "4.096",
-  "generated": "2026-11-18T14:28:30+07:00",
+  "generated": "2026-12-07T23:26:21+07:00",
   "note": "bộ yêu cầu chính dựng bằng vnsoc.run.plan main từ tệp đóng băng (data/runs/main/requests; chưa có đầu ra); cửa sổ ngữ cảnh A0, A1, A3, trắc nghiệm",
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 4096
