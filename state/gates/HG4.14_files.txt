@@ -1,6 +1,7 @@
-# Tệp tải lên OSF: cổng HG4.15 (Addendum 2–3) và HG4.14 (Addendum 4 + Phụ lục A). SHA-256 lúc chốt 07/12/2026 (R2.12).
-# Bản tải lên phải có đúng băm này (scripts/osf_upload_addenda.py so băm OSF trả về).
+# Tệp tải lên OSF: cổng HG4.15 (Addendum 2–3) và HG4.14 (Addendum 4 + Phụ lục A). SHA-256 lúc chốt.
+# Addendum 2–3: chốt tháng 10, tải 07/12/2026 (state/gates/HG4.15_osf_upload.json).
+# Addendum 4: chốt 07/12/2026 (R2.12), cập nhật 08/12/2026 sau khi tác giả khôi phục nhánh Claude (D74), trước khi tải.
 012a8853abf8d2de78d1ff4b7dbf6bfbd258e062c119d4a33de20b5e8f9db2c7  prereg/addenda/2026-10-25_addendum_2_atom_freeze.md
 2a82ba8da1d85d1320a5f7db2f69aa308808557623453ee2411b670408fd0463  prereg/addenda/2026-10-26_addendum_3_question_freeze.md
-953d7d6de811de91ba8393555f557a0d432dff7b2728fdf94b85392c251f4c3a  prereg/addenda/2026-11-18_addendum_4_pre_run.md
+a45d4e4c2f1dcc49837638daff1ad875343a426bad76b3fc37adf0e09b11efc5  prereg/addenda/2026-11-18_addendum_4_pre_run.md
 f44f11e05aeffb7766cba97e55de38bd126fe44c4774c145ff1e5a2f226da249  review/coauthor_check/addendum4_procedure.md

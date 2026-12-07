@@ -30,7 +30,7 @@ from vnsoc.run import engine  # noqa: E402
 
 MODELS = ("qwen3_8b", "sailor2_8b", "vistral_7b")
 CLAUDE = ("claude_haiku_5_5", "claude_sonnet_5_5")
-CLAUDE_WITHDRAWN = True   # Addendum 4 §6: the exploratory Claude arm was withdrawn before any main-study request
+CLAUDE_WITHDRAWN = False  # Addendum 4 §6: the exploratory Claude arm was briefly withdrawn and reinstated on 7 December 2026, before filing (D74)
 REQUESTS = ROOT / "data" / "runs" / "main" / "requests" / "requests.jsonl"
 CLAUDE_REQUESTS = ROOT / "data" / "runs" / "claude" / "requests" / "requests.jsonl"
 # exploratory foreign-cue positive control (rev-novelty premain #7b; vnsoc.run.posctl): one job per model after its main

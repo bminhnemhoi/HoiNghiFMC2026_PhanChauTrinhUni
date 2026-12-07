@@ -1,0 +1,35 @@
+{
+ "gate": "HG4.14",
+ "node": "s9exr",
+ "uploaded_at_local": "2026-12-07T23:52:11",
+ "files": [
+  {
+   "file": "prereg/addenda/2026-11-18_addendum_4_pre_run.md",
+   "osf_name": "2026-11-18_addendum_4_pre_run.md",
+   "sha256": "a45d4e4c2f1dcc49837638daff1ad875343a426bad76b3fc37adf0e09b11efc5",
+   "osf_sha256": "a45d4e4c2f1dcc49837638daff1ad875343a426bad76b3fc37adf0e09b11efc5",
+   "osf_path": "/6b16e43852aa98673fddad66",
+   "osf_modified_utc": "2026-12-07T16:52:08+00:00",
+   "links": {
+    "move": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43852aa98673fddad66",
+    "upload": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43852aa98673fddad66?kind=file",
+    "delete": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43852aa98673fddad66",
+    "download": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43852aa98673fddad66"
+   }
+  },
+  {
+   "file": "review/coauthor_check/addendum4_procedure.md",
+   "osf_name": "2026-11-18_addendum_4_annex_A_coauthor_check.md",
+   "sha256": "f44f11e05aeffb7766cba97e55de38bd126fe44c4774c145ff1e5a2f226da249",
+   "osf_sha256": "f44f11e05aeffb7766cba97e55de38bd126fe44c4774c145ff1e5a2f226da249",
+   "osf_path": "/6b16e43b152502106a151904",
+   "osf_modified_utc": "2026-12-07T16:52:11+00:00",
+   "links": {
+    "move": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43b152502106a151904",
+    "upload": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43b152502106a151904?kind=file",
+    "delete": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43b152502106a151904",
+    "download": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b16e43b152502106a151904"
+   }
+  }
+ ]
+}

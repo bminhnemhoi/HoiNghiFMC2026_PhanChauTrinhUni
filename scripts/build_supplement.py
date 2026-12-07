@@ -4,7 +4,7 @@
 No main-study model output is read: none exists before the runs, and data/runs/open/ is never opened. Inputs (read
 only): data/frozen/ (manifest, atoms, questions, conditions, grading, SHA256SUMS, checked by build_frame.load_frozen);
 the AI-audit files under review/; data/interim/ (errata lists, decoy regeneration, pilot atoms and exclusions, foreign
-store); configs/; results/tables/; results/run_plan.json; the request INDEXES data/runs/main/requests/ (the
+store); configs/; results/tables/; results/run_plan.json; the request INDEXES data/runs/{main,claude}/requests/ (the
 request sets, not answers; a config fallback is used when they are absent, e.g. in CI); the pilot outputs in
 results/pilot/ and review/pilot_grading/ (sealed, opened and reported before this build).
 
@@ -1073,10 +1073,36 @@ def model_tables(b: Build) -> None:
              for r in cells})
     b.check_reg("frozen.n_requests", int(cdf["planned_requests"].sum()))
     b.check_reg("runplan.n_cells", len(cdf))
+    cplan_p = ROOT / "data" / "runs" / "claude" / "requests" / "plan.json"
+    claude = {m["key"]: m for m in my.get("api_claude") or []}
+    if cplan_p.exists():
+        cplan = json.loads(cplan_p.read_text(encoding="utf-8"))
+        crow = []
+        for k, n in sorted(cplan.items()):
+            mk, c, lang, fmt = k.split("|")
+            m = claude.get(mk, {})
+            crow.append({"model_key": mk, "condition": c, "language": lang, "format": fmt, "planned_requests": n,
+                         "decoding": "provider default (temperature and top-p cannot be set); one sample",
+                         "temperature": "", "top_p": "", "seed": "",
+                         "max_new_tokens": str(m.get("max_tokens_override") or m.get("max_tokens")), "num_ctx": "",
+                         "engine": f"Anthropic Message Batches API, model {m.get('model')}", "gpu": "",
+                         "basis": "data/runs/claude/requests/plan.json + configs/models.yaml api_claude"})
+        cdf = pd.concat([cdf, pd.DataFrame(crow)], ignore_index=True)
+        b.check_reg("runplan.claude_per_model", int(sum(r["planned_requests"] for r in crow) / max(1, len(claude))))
     b.table(4, 6, "run_cells", cdf,
-            "Every run cell of the registered main request set: planned requests, decoding, temperature, top-p, seed "
-            "rule, maximum new tokens, context window, engine and hardware. The exploratory Claude arm of Addendum 4 "
-            "§6 was withdrawn before any main-study request and has no run cells.")
+            "Every run cell of the registered request sets (open models: main request set; exploratory arm: Claude "
+            "request set): planned requests, decoding, temperature, top-p, seed rule, maximum new tokens, context "
+            "window, engine and hardware. For the Claude models the runner sends the stated maximum and the provider's "
+            "default decoding (configs/models.yaml api_claude).")
+    crow = [{"model_key": k, "provider": m.get("provider"), "model_id": m.get("model"),
+             "thinking": json.dumps(m.get("thinking"), ensure_ascii=False), "effort": m.get("effort"),
+             "max_tokens_sent": m.get("max_tokens_override"), "cutoff_used": m.get("cutoff_used"),
+             "cutoff_basis": m.get("cutoff_basis"), "price_checked": m.get("price_checked"),
+             "batch_ids_and_dates": "not run at build time; recorded by the batch runner at run time"}
+            for k, m in claude.items()]
+    b.table(4, 7, "commercial_models", pd.DataFrame(crow),
+            "Exploratory arm: model identifiers and settings of the two Claude models (configs/models.yaml api_claude). "
+            "Batch identifiers and dates do not exist before the runs.")
 
 
 # ------------------------------------------------------------------ Appendix 5

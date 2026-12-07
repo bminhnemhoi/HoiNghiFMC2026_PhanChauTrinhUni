@@ -267,3 +267,4 @@
 - 2026-12-07T23:27:45+07:00 · T4.7 XONG · Chốt mốc M2 (sửa xong yêu cầu, vòng 2 nếu cần)
 - 2026-12-07T23:27:49+07:00 · T4.7 XONG · Chốt mốc M2 (sửa xong yêu cầu, vòng 2 nếu cần)
 - 2026-12-07T23:28:01+07:00 · T5.2 BỊ CHẶN · Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14.
+- 2026-12-07T23:48:08+07:00 · thêm task T5.6R · Nhánh khám phá Claude (khôi phục D74): Haiku 5.5 rồi Sonnet 5.5 qua Message Batches, 12.030 yêu cầu mỗi mô hình, trong trần 40 USD

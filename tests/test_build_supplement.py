@@ -23,7 +23,7 @@ EXPECTED_TABLES = {
         "A3_9_errata_foreign_records", "A3_10_errata_questions", "A3_11_errata_types", "A3_12_small_numeric_difference",
         "A3_13_runset_universe_exclusions"],
     4: ["A4_1_prompt_templates", "A4_2_a2_excerpt_format", "A4_3_answer_extraction_prompt", "A4_4_model_pins",
-        "A4_5_vistral_template", "A4_6_run_cells"],
+        "A4_5_vistral_template", "A4_6_run_cells", "A4_7_commercial_models"],
     5: ["A5_2_grader_settings", "A5_3_labels", "A5_4_grader_rules_in_code", "A5_5_unit_spellings",
         "A5_6_unit_conversions", "A5_7_drug_synonyms", "A5_8_drug_combos_adjuncts", "A5_9_grader_tests",
         "A5_10_audit_prompts"],
