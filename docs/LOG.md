@@ -268,3 +268,9 @@
 - 2026-12-07T23:27:49+07:00 · T4.7 XONG · Chốt mốc M2 (sửa xong yêu cầu, vòng 2 nếu cần)
 - 2026-12-07T23:28:01+07:00 · T5.2 BỊ CHẶN · Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14.
 - 2026-12-07T23:48:08+07:00 · thêm task T5.6R · Nhánh khám phá Claude (khôi phục D74): Haiku 5.5 rồi Sonnet 5.5 qua Message Batches, 12.030 yêu cầu mỗi mô hình, trong trần 40 USD
+- 2026-12-08T00:09:41+07:00 · HG4.15 (người dùng) XONG · Addendum 2, 3 tải lên https://osf.io/s9exr/files ngày 07/12/2026 (SHA-256 khớp; state/gates/HG4.15_osf_upload.json)
+- 2026-12-08T00:09:41+07:00 · HG4.14 (người dùng) XONG · Addendum 4 + Phụ lục A tải lên https://osf.io/s9exr/files ngày 07/12/2026 23:52 (SHA-256 khớp; state/gates/HG4.14_osf_upload.json)
+- 2026-12-08T00:11:13+07:00 · T5.2 gỡ chặn
+- 2026-12-08T00:11:14+07:00 · T5.2 bắt đầu · Mô hình mở — A0, A1 (mọi mẩu × VI/EN) + trắc nghiệm A1
+- 2026-12-08T00:11:14+07:00 · T5.6R bắt đầu · Nhánh khám phá Claude (khôi phục D74): Haiku 5.5 rồi Sonnet 5.5 qua Message Batches, 12.030 yêu cầu mỗi mô hình, trong trần 40 USD
+- 2026-12-08T00:10+07:00 · CHẠY CHÍNH bắt đầu sau HG4.14 (Addendum 2–4 + Phụ lục A trên OSF 07/12): launch_main.py modal --go — qwen3_8b, sailor2_8b, vistral_7b (Modal ngobinhminh2322006, A10G, mỗi mô hình 1 container, trần con 9,7/16,4/7,7 USD, rồi job PC 0,4 USD); launch_main.py claude --go — Haiku 5.5 rồi Sonnet 5.5 (Batch, khúc đầu đặt trước 0,66 USD). Log: logs/main_runs/.

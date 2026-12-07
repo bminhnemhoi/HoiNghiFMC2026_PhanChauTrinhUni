@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-12-07T23:48:08+07:00",
+ "updated": "2026-12-08T00:11:14+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -2408,7 +2408,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "blocked",
+   "status": "in_progress",
    "history": [
     {
      "t": "2026-11-18T17:58:14+07:00",
@@ -2419,6 +2419,16 @@
      "t": "2026-12-07T23:28:01+07:00",
      "event": "block",
      "note": "Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14."
+    },
+    {
+     "t": "2026-12-08T00:11:13+07:00",
+     "event": "unblock",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T00:11:14+07:00",
+     "event": "start",
+     "note": ""
     }
    ],
    "note": "Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14.",
@@ -4952,7 +4962,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-11-18T14:30:56+07:00",
@@ -4963,6 +4973,11 @@
      "t": "2026-11-18T19:51:31+07:00",
      "event": "wait_for",
      "note": "R2.12"
+    },
+    {
+     "t": "2026-12-08T00:09:41+07:00",
+     "event": "human_done",
+     "note": "Addendum 4 + Phụ lục A tải lên https://osf.io/s9exr/files ngày 07/12/2026 23:52 (SHA-256 khớp; state/gates/HG4.14_osf_upload.json)"
     }
    ],
    "note": "",
@@ -4989,12 +5004,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-11-18T14:31:22+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-08T00:09:41+07:00",
+     "event": "human_done",
+     "note": "Addendum 2, 3 tải lên https://osf.io/s9exr/files ngày 07/12/2026 (SHA-256 khớp; state/gates/HG4.15_osf_upload.json)"
     }
    ],
    "note": "",
@@ -5178,11 +5198,16 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "in_progress",
    "history": [
     {
      "t": "2026-12-07T23:48:08+07:00",
      "event": "add",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T00:11:14+07:00",
+     "event": "start",
      "note": ""
     }
    ],
