@@ -699,6 +699,27 @@
   "source": "scripts/analysis/errata_counts.py",
   "value": 58
  },
+ "example.bmi_page": {
+  "display": "11",
+  "generated": "2026-12-07T17:35:53+07:00",
+  "note": "pilot atom P-controls-09 (Decision 5481/QĐ-BYT 2020; WHO fact sheet, obesity and overweight); FMC talk example",
+  "source": "scripts/analysis/fmc_talk_keys.py",
+  "value": 11
+ },
+ "example.bmi_vn": {
+  "display": "23",
+  "generated": "2026-12-07T17:35:53+07:00",
+  "note": "pilot atom P-controls-09 (Decision 5481/QĐ-BYT 2020; WHO fact sheet, obesity and overweight); FMC talk example",
+  "source": "scripts/analysis/fmc_talk_keys.py",
+  "value": 23
+ },
+ "example.bmi_who": {
+  "display": "25",
+  "generated": "2026-12-07T17:35:53+07:00",
+  "note": "pilot atom P-controls-09 (Decision 5481/QĐ-BYT 2020; WHO fact sheet, obesity and overweight); FMC talk example",
+  "source": "scripts/analysis/fmc_talk_keys.py",
+  "value": 25
+ },
  "fc.gpu_h_mean": {
   "display": "19,3",
   "generated": "2026-11-18T19:02:39+07:00",
