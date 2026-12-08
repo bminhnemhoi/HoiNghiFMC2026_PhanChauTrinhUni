@@ -573,3 +573,9 @@ SAU sự kiện mở khóa → trước mở khóa chỉ kiểm độ đủ bằ
 **Chờ người dùng:** HG4.18 (duyệt Addendum 5 — bản nộp `prereg/addenda/2026-12-08_addendum_5_exploratory.md`, tải bằng
 `scripts/osf_upload_addenda.py --set 5` SAU khi đăng ký 4 băm vào configs/registered_inputs.yaml [analysis]; phải trước mở khóa);
 HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 → T6.1. D75 (GT-FENG v3, 6 trích dẫn), D76 (Hình 1B, đoạn audit kit).
+
+### §22.1 Phiếu kiểm đồng tác giả trực tuyến (D77)
+
+- Trang: Thống https://claude.ai/artifact/4kzPduMx2XRnYx2nv7oCK8 (slug 1e6fc41f-9388-4f24-a4b7-6321596f4517); Hương https://claude.ai/artifact/VstLCbxYYvri65HFmeHhvW (slug e9dab471-527a-4950-a277-7f8295f1788f). Riêng tư; người dùng chia sẻ mỗi trang cho đúng một người, quyền Contributor.
+- Thu về: `db_get <slug> submissions/<thong|huong>` → ghi `csv_abc` thành `review/coauthor_check/inbox/ketqua_<rv>.csv` và `csv_d` thành `inbox/ketqua_D_<rv>.csv` (UTF-8 BOM, CRLF), rồi `coauthor_check.py import <tệp>` (tự chuyển tệp phần D sang import_d; ghi vào returned/). Nếu chưa nộp: `db_list <slug> answers` để xem tiến độ (không dùng làm kết quả). Tệp người kiểm gửi qua email/Zalo cũng nhập như cũ.
+- Dựng lại (nếu sửa): `PYTHONUTF8=1 PYTHONPATH=src .venv/Scripts/python.exe scripts/coauthor_artifact.py build --reviewer all` rồi publish_files (patch) với slug trên; giữ khóa localStorage và id mục.
