@@ -32,4 +32,4 @@
 > 3. `nguyen2023vistral`: **khớp** với BibTeX trên model card (9 tác giả, tiêu đề đúng, năm 2023). Repo tạo 14/01/2024; không có bài báo/arXiv. Đề xuất cập nhật ngày truy cập khi nộp.
 > 4. `qwen2025blog`: **khớp** (Qwen Team, 29/04/2025; "119 languages and dialects"; tiếng Việt thuộc nhóm Austroasiatic). Trang đang chuyển hướng sang qwen.ai/blog?id=qwen3; nên thêm URL mới.
 >
-> Ghi chú: phần tra cứu có AI (Claude Code) hỗ trợ; Hiếu đã/sẽ tự mở các link chính để xác nhận.
+> Ghi chú: phần tra cứu do AI (Claude Code) thực hiện trên máy của Hiếu; Hiếu chưa tự mở lại từng link, nên đây là lượt kiểm có AI hỗ trợ, chưa phải kiểm của người.
