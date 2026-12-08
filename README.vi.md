@@ -121,7 +121,7 @@ Nop_Final_PhanChauTrinh_HT2026/   gói nộp hội nghị
 Cần: Python ≥ 3.10, Git; tùy chọn: R ≥ 4.3 (phân tích), [Ollama](https://ollama.com) (mô hình cục bộ), Microsoft Word (xuất PDF gói nộp FMC), Tesseract (OCR).
 
 ```bash
-git clone https://github.com/bminhnemhoi/HoiNghiFMC2026_PhanChauTrinhUni.git
+git clone -c core.autocrlf=false https://github.com/bminhnemhoi/HoiNghiFMC2026_PhanChauTrinhUni.git
 cd HoiNghiFMC2026_PhanChauTrinhUni
 python -m venv .venv && .venv/bin/python -m pip install -e ".[dev]"   # Windows: .venv\Scripts\python
 export PYTHONUTF8=1
@@ -130,6 +130,18 @@ export PYTHONUTF8=1
 .venv/bin/python -m vnsoc.numbers verify          # mọi con số báo cáo đều lấy từ kho số liệu
 scripts/vs list                                   # theo dõi việc
 ```
+
+**Windows.** Giữ `-c core.autocrlf=false` trong lệnh clone. Git for Windows mặc định đổi kiểu xuống dòng, làm SHA-256 của các tệp đã ghim mã băm (`configs/registered_inputs.yaml`) thay đổi; khi đó mã dừng với lỗi `InputChanged` dù không tệp nào bị sửa. Nếu đã clone mà không có tùy chọn này, hãy clone lại kèm tùy chọn đó. Trong PowerShell, các lệnh trên thành:
+
+```powershell
+python -m venv .venv; .venv\Scripts\python -m pip install -e ".[dev]"
+$env:PYTHONUTF8 = "1"
+.venv\Scripts\python -m pytest -m "not raw_data"
+.venv\Scripts\python -m vnsoc.numbers verify
+.venv\Scripts\python -m vnsoc.state list           # tương đương scripts/vs list (wrapper này cần .venv/bin/python)
+```
+
+Khi phân tích chính chưa chạy, `vnsoc.numbers verify` kết thúc với lỗi liệt kê các ô chưa có số; đây là điều bình thường.
 
 PDF chính thức của Bộ Y tế **không được phát hành lại** trong repo. `data/interim/manifest.jsonl` ghi URL chính thức và mã SHA-256 của từng văn bản; tải về `data/raw/` bằng `python -m vnsoc.extract.fetch_pdf --key <văn bản> --url <URL chính thức>` (ghi nguyên tử, kiểm mã băm) để chạy đủ bộ test và kiểm nguyên văn.
 
