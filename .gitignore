@@ -63,3 +63,6 @@ data/rehearsal/
 results/rehearsal*/
 # personal portrait for the FMC Short Bio (not versioned)
 manuscript/fmc/assets/photo_presenter.*
+
+# Trang trực tuyến của phiếu kiểm đồng tác giả (scripts/coauthor_artifact.py; chứa ảnh trang PDF Bộ Y tế) — không commit
+/build/
