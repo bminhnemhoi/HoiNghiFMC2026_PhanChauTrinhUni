@@ -184,3 +184,7 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-12-08T05:12:58,T5.2-qwen3_8b,qwen3_8b,52,120,79.2,0.0327,23.7892,requests.jsonl
 2026-12-08T05:12:58,T5.2-qwen3_8b,qwen3_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
 2026-12-08T05:13:17,T5.2-PC-qwen3_8b,qwen3_8b,start,0,9.5,0.0039,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M9992T7NHMSK7177JNK20AHR)"
+2026-12-08T05:16:19,T5.2-sailor2_8b,sailor2_8b,28,500,739.2,0.3049,24.197,requests.jsonl
+2026-12-08T05:16:39,T5.2-PC-qwen3_8b,qwen3_8b,0,242,201.7,0.0832,24.2802,requests.jsonl
+2026-12-08T05:16:39,T5.2-PC-qwen3_8b,qwen3_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
+2026-12-08T22:39:36,T5.2-sailor2_8b,sailor2_8b,start,0,9.5,0.0039,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M9B4YPGZT2M6MA6DYX66B8GR)"
