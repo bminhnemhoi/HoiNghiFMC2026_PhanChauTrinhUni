@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-12-08T04:16:36+07:00",
+ "updated": "2026-12-08T22:58:23+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -2409,7 +2409,7 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "in_progress",
+   "status": "blocked",
    "history": [
     {
      "t": "2026-11-18T17:58:14+07:00",
@@ -2430,9 +2430,14 @@
      "t": "2026-12-08T00:11:14+07:00",
      "event": "start",
      "note": ""
+    },
+    {
+     "t": "2026-12-08T22:58:23+07:00",
+     "event": "block",
+     "note": "Chờ: (1) sailor2_8b chạy chính đang chạy nền trên Modal (15.000/26.120 lúc 22:52, còn ~4–5 giờ, rồi PC 242); (2) lệnh kiểm 'vnsoc.check runs data/runs/open' cần RunRecord do results_main collect tạo, chỉ chạy được SAU sự kiện mở khóa (cần CSV đồng tác giả HG4.13, hạn 10/12, hoặc từ 11/12). Người dùng: giữ laptop mở tới khi sailor2 xong (HG4.12), nhắc Thống/Hương gửi kết quả. Claude: khi sailor2 xong ghi LOG + stats.json; sau mở khóa chạy collect rồi 'vs unblock T5.2' và 'vs done T5.2'."
     }
    ],
-   "note": "Chờ HG4.14: Addendum 2–4 + Phụ lục A phải lên OSF trước yêu cầu chính đầu tiên (runner chặn). Cần một trong hai: (a) người dùng bật Claude in Chrome (/chrome) để Claude tải lên; (b) thêm OSF_TOKEN (osf.full_write) vào .env để chạy scripts/osf_upload_addenda.py; hoặc người dùng tự tải 4 tệp ở state/gates/HG4.14_files.txt lên https://osf.io/s9exr rồi gõ XONG HG4.14 <link>. Mọi thứ khác đã sẵn: launch_main.py check chỉ còn thiếu HG4.14.",
+   "note": "Chờ: (1) sailor2_8b chạy chính đang chạy nền trên Modal (15.000/26.120 lúc 22:52, còn ~4–5 giờ, rồi PC 242); (2) lệnh kiểm 'vnsoc.check runs data/runs/open' cần RunRecord do results_main collect tạo, chỉ chạy được SAU sự kiện mở khóa (cần CSV đồng tác giả HG4.13, hạn 10/12, hoặc từ 11/12). Người dùng: giữ laptop mở tới khi sailor2 xong (HG4.12), nhắc Thống/Hương gửi kết quả. Claude: khi sailor2 xong ghi LOG + stats.json; sau mở khóa chạy collect rồi 'vs unblock T5.2' và 'vs done T5.2'.",
    "source": "plan",
    "extra_depends": [
     "HG4.16"
