@@ -17,7 +17,7 @@
   note: 74,5% chỉ thuộc điều kiện system prompt buộc trả lời một đáp án (gộp 7 mô hình)
 - key: bazerbachi2026cultural
   title: Cultural bias in large language models’ ability to follow neuroradiology guidelines
-  authors: Bazerbachi N, Bentegeac R, Pistilli G, et al.
+  authors: Bazerbachi N, Bentegeac R, Pistilli G, Kim SH, Amouyel P, Pruvo JP, Hacein-Bey L, Hamroun A, Kuchcinski G, Le Guellec B
   year: 2026
   venue: European Radiology 36(10):7444-7453
   doi: 10.1007/s00330-026-12634-0
@@ -26,9 +26,11 @@
   group: de_cuong
   overlap: cao
   note: Open access CC-BY, PMC13574872; số liệu đề cương khớp toàn văn
+  journal_abbrev: Eur Radiol
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 10 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0; journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: tan2026cpgbench
   title: A Decade-Scale Benchmark Evaluating LLMs' Clinical Practice Guidelines Detection and Adherence in Multi-turn Conversations
-  authors: Tan A, Dai S, Wang J, et al.
+  authors: Tan A, Dai S, Wang J, Zhou F, Lu Y, Wang X, Chen Y, Yang C, Liu S, Chen H
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2603.25196
@@ -38,9 +40,10 @@
   group: de_cuong
   overlap: cao
   note: CPGBench
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 10 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: guan2026temporal
   title: Large Language Models Lack Temporal Awareness of Medical Knowledge
-  authors: Guan Z, Jin Q, Xiong G, et al.
+  authors: Guan Z, Jin Q, Xiong G, Chen F, Hu M, Chen Q, Peng Y, Lu Z, Vullikanti A
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2605.13045
@@ -50,9 +53,10 @@
   group: de_cuong
   overlap: trung bình
   note: TempoMed-Bench; 25,37-53,89% là tỉ lệ so với độ chính xác kiến thức cập nhật
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 9 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: wu2025driftmedqa
   title: Assessing and Mitigating Medical Knowledge Drift and Conflicts in Large Language Models
-  authors: Wu W, Xu X, Gao C, et al.
+  authors: Wu W, Xu X, Gao C, Diao X, Li S, Salas LA, Gui J
   year: 2025
   venue: 'Findings of the Association for Computational Linguistics: EMNLP 2025:707-730'
   doi: 10.18653/v1/2025.findings-emnlp.38
@@ -62,6 +66,7 @@
   group: de_cuong
   overlap: trung bình
   note: DriftMedQA; bản đã xuất bản Findings EMNLP 2025
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 7 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: vladika2025factsfade
   title: 'Facts Fade Fast: Evaluating Memorization of Outdated Medical Knowledge in Large Language Models'
   authors: Vladika J, Dhaini M, Matthes F
@@ -88,7 +93,7 @@
   note: luật Đức; staleness + recency bias
 - key: mutisya2025alama
   title: 'Retrieval-Augmented Clinical Benchmarking for Contextual Model Testing in Kenyan Primary Care: A Methodology Paper'
-  authors: Mutisya F, Gitau S, Syovata C, et al.
+  authors: Mutisya F, Gitau S, Syovata C, Oigara D, Matende I, Aden M, Ali M, Nyotu R, Marion D, Nyangena J, Ongoma N, Mbae K, Wamicha E, Mibuari E, Nsengemana JP, Chidede T
   year: 2025
   venue: arXiv preprint
   doi: 10.48550/arXiv.2507.14615
@@ -98,6 +103,7 @@
   group: de_cuong
   overlap: trung bình
   note: Alama Health QA (trích theo tên bài, không theo tên bộ dữ liệu)
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 16 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: mutisya2025mindgap
   title: 'Mind the Gap: Evaluating the Representativeness of Quantitative Medical Language Reasoning LLM Benchmarks for African Disease Burdens'
   authors: Mutisya F, Gitau S, Syovata C, et al.
@@ -124,7 +130,7 @@
   note: cập nhật DOI ACL khi có
 - key: gabriel2026safety
   title: 'Safety That Does Not Transfer: Cross-Lingual Clinical Correctness Drift in Deployable Medical Language Models'
-  authors: Gabriel AO, Olawuyi D, Ajayi T, et al.
+  authors: Gabriel AO, Olawuyi D, Ajayi T, Aderemi T
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2607.17270
@@ -134,6 +140,7 @@
   group: de_cuong
   overlap: thấp
   note: khác IyàwóBench 2605.23465 cùng nhóm
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: hisada2025healthbench
   title: 'Filling in the Clinical Gaps in Benchmark: Case for HealthBench for the Japanese medical system'
   authors: Hisada S, et al.
@@ -172,7 +179,7 @@
   note: CLEAR (Cross-Source Evidence Adjudication)
 - key: nguyen2025vm14k
   title: 'VM14K: First Vietnamese Medical Benchmark'
-  authors: Nguyen T, Nguyen D, Dang M, et al.
+  authors: Nguyen T, Nguyen D, Dang M, Dao T, Nguyen L, Nguyen QH, Nguyen D, Tran K, Tran M
   year: 2025
   venue: arXiv preprint
   doi: 10.48550/arXiv.2506.01305
@@ -182,9 +189,10 @@
   group: de_cuong
   overlap: thấp
   note: VM14K
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 9 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: tran2024vimedaqa
   title: 'ViMedAQA: A Vietnamese Medical Abstractive Question-Answering Dataset and Findings of Large Language Model'
-  authors: Tran MN, Nguyen PV, Nguyen L, et al.
+  authors: Tran MN, Nguyen PV, Nguyen L, Dinh D
   year: 2024
   venue: 'Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop):356-364'
   doi: 10.18653/v1/2024.acl-srw.31
@@ -193,9 +201,10 @@
   group: de_cuong
   overlap: thấp
   note: ViMedAQA
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: nguyen2026vihermes
   title: 'ViHERMES: A Graph-Grounded Multihop Question Answering Benchmark and System for Vietnamese Healthcare Regulations'
-  authors: Nguyen LST, Bui QM, Ngo TT, et al.
+  authors: Nguyen LST, Bui QM, Ngo TT, Vo QTN, Le DNH, Quan TT
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2602.07361
@@ -205,6 +214,7 @@
   group: de_cuong
   overlap: thấp
   note: ViHERMES
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 6 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: wu2024clasheval
   title: 'ClashEval: Quantifying the tug-of-war between an LLM''s internal prior and external evidence'
   authors: Wu K, Wu E, Zou J
@@ -219,7 +229,7 @@
   note: nơi đăng chính thức chưa kiểm qua registry
 - key: xie2023chameleon
   title: 'Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts'
-  authors: Xie J, Zhang K, Chen J, et al.
+  authors: Xie J, Zhang K, Chen J, Lou R, Su Y
   year: 2023
   venue: 'arXiv preprint (arXiv comment: ICLR 2024 Spotlight)'
   doi: 10.48550/arXiv.2305.13300
@@ -228,9 +238,10 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   overlap: trung bình
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 5 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: xu2024knowledgeconflicts
   title: 'Knowledge Conflicts for LLMs: A Survey'
-  authors: Xu R, Qi Z, Guo Z, et al.
+  authors: Xu R, Qi Z, Guo Z, Wang C, Wang H, Zhang Y, Xu W
   year: 2024
   venue: Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing:8541-8565
   doi: 10.18653/v1/2024.emnlp-main.486
@@ -240,6 +251,7 @@
   group: de_cuong
   overlap: thấp
   note: bản đã xuất bản EMNLP 2024
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 7 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: yeginbergen2026crosslingual
   title: Effects of Cross-lingual Evidence in Multilingual Medical Question Answering
   authors: Yeginbergen A, Oronoz M, Agerri R
@@ -265,9 +277,9 @@
   note: bản đã xuất bản ACL 2026 long
 - key: angelopoulos2025learnthentest
   title: 'Learn then test: Calibrating predictive algorithms to achieve risk control'
-  authors: Angelopoulos AN, Bates S, Candès EJ, et al.
+  authors: Angelopoulos AN, Bates S, Candès EJ, Jordan MI, Lei L
   year: 2025
-  venue: The Annals of Applied Statistics 19(2)
+  venue: The Annals of Applied Statistics 19(2):1641-1662
   doi: 10.1214/24-aoas1998
   arxiv: '2110.01052'
   checked_by_human: false
@@ -275,9 +287,11 @@
   group: de_cuong
   overlap: thấp
   note: bản đã xuất bản Ann Appl Stat 2025
+  journal_abbrev: Ann. Appl. Stat.
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 5 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0; journal_abbrev: short-container-title của Crossref (2026-12-10); venue: thêm trang 1641-1662 theo Crossref works API (2026-12-10)'
 - key: angelopoulos2022crc
   title: Conformal Risk Control
-  authors: Angelopoulos AN, Bates S, Fisch A, et al.
+  authors: Angelopoulos AN, Bates S, Fisch A, Lei L, Schuster T
   year: 2022
   venue: arXiv preprint
   doi: 10.48550/arXiv.2208.02814
@@ -287,6 +301,7 @@
   group: de_cuong
   overlap: thấp
   note: Conformal Risk Control; nơi đăng chính thức chưa kiểm qua registry
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 5 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: gurram2026selective
   title: 'Valid Per-Field Selective Risk Control for Document Extraction: Three Failure Modes, a Validity Ladder, and When Conditioning Pays'
   authors: Gurram B
@@ -301,7 +316,7 @@
   note: miền trích xuất tài liệu (hóa đơn CORD), không phải LLM y khoa
 - key: salem2026hgcrc
   title: Hierarchical Group-Conditional Conformal Risk Control for Selective Prediction in Language Models
-  authors: Salem M, Böhm L, Pontes D, et al.
+  authors: Salem M, Böhm L, Pontes D, Ferrugem A
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2607.24562
@@ -311,6 +326,7 @@
   group: de_cuong
   overlap: trung bình
   note: HG-CRC
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: yadkori2024conformal
   title: Mitigating LLM Hallucinations via Conformal Abstention
   authors: Yadkori YA, Kuzborskij I, Stutz D, et al.
@@ -358,7 +374,7 @@
   note: MedAbstain; bản đã xuất bản EACL 2026
 - key: feng2024abstain
   title: Teaching LLMs to Abstain across Languages via Multilingual Feedback
-  authors: Feng S, Shi W, Wang Y, et al.
+  authors: Feng S, Shi W, Wang Y, Ding W, Ahia O, Li SS, Balachandran V, Sitaram S, Tsvetkov Y
   year: 2024
   venue: Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing:4125-4150
   doi: 10.18653/v1/2024.emnlp-main.239
@@ -368,6 +384,7 @@
   group: de_cuong
   overlap: trung bình
   note: bản đã xuất bản EMNLP 2024
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 9 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: duwal2025mka
   title: 'MKA: Leveraging Cross-Lingual Consensus for Model Abstention'
   authors: Duwal S
@@ -404,7 +421,7 @@
   overlap: thấp
 - key: gallifant2025tripodllm
   title: The TRIPOD-LLM reporting guideline for studies using large language models
-  authors: Gallifant J, Afshar M, Ameen S, et al.
+  authors: Gallifant J, Afshar M, Ameen S, Aphinyanaphongs Y, Chen S, Cacciamani G, Demner-Fushman D, Dligach D, Daneshjou R, Fernandes C, Hansen LH, Landman A, Lehmann L, McCoy LG, Miller T, Moreno A, Munch N, Restrepo D, Savova G, Umeton R, Gichoya JW, Collins GS, Moons KGM, Celi LA, Bitterman DS
   year: 2025
   venue: Nature Medicine 31(1):60-69
   doi: 10.1038/s41591-024-03425-5
@@ -413,9 +430,11 @@
   group: de_cuong
   overlap: thấp
   note: chuẩn báo cáo
+  journal_abbrev: Nat Med
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 25 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0; journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: bui2026kap
   title: 'Knowledge, Attitudes, and Practices Related to AI in Learning and Research Among Medical Students in Vietnam: Cross-Sectional Study'
-  authors: Bui MT, Le HM, Luong TKH, et al.
+  authors: Bui MT, Le HM, Luong TKH, Vu HA, Tran TA, Ngo TPL, Bui DL, Bui TH, Nguyen DC, Ngo TB, Nguyen TK, Dao TL
   year: 2026
   venue: JMIR Formative Research 10:e95867-e95867
   doi: 10.2196/95867
@@ -424,6 +443,8 @@
   group: de_cuong
   overlap: thấp
   note: nguồn số liệu §1.1 (n=1.002; 79,6%); tên công cụ cần đọc toàn văn
+  journal_abbrev: JMIR Form Res
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 12 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0; journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: ada2025glycemic
   title: '9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2025'
   authors: American Diabetes Association Professional Practice Committee, ElSayed NA, McCoy RG, et al.
@@ -436,7 +457,7 @@
   note: hướng dẫn nước ngoài (ADA 2025 mục 9); online 2024-12-09
 - key: ada2025cvd
   title: '10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes—2025'
-  authors: American Diabetes Association Professional Practice Committee, ElSayed NA, McCoy RG, et al.
+  authors: American Diabetes Association Professional Practice Committee, ElSayed NA, McCoy RG, Aleppo G, Balapattabi K, Beverly EA, Briggs Early K, Bruemmer D, Das SR, Echouffo-Tcheugui JB, Ekhlaspour L, Garg R, Khunti K, Kosiborod MN, Lal R, Lingvay I, Matfin G, Pandya N, Pekas EJ, Pilla SJ, Polsky S, Segal AR, Seley JJ, Stanton RC, Bannuru RR
   year: 2025
   venue: Diabetes Care 48(Supplement_1):S207-S238
   doi: 10.2337/dc25-s010
@@ -444,9 +465,10 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   note: hướng dẫn nước ngoài (ADA 2025 mục 10); online 2024-12-09
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 25 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: abonizio2026brazilian
   title: 'Teaching LLMs Brazilian Healthcare: Injecting Knowledge from Official Clinical Guidelines'
-  authors: Abonizio H, Lopes FR, Lotufo R, et al.
+  authors: Abonizio H, Lopes FR, Lotufo R, Nogueira R
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2605.01077
@@ -456,9 +478,10 @@
   group: moi
   overlap: cao
   note: HealthBench-BR, PCDT-QA; hướng dẫn SUS Brazil
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: siepmann2025hepatitisb
   title: The Impact of Access to Clinical Guidelines on LLM‐Based Treatment Recommendations for Chronic Hepatitis B
-  authors: Siepmann R, Schneider CV, von der Stueck MS, et al.
+  authors: Siepmann R, Schneider CV, von der Stueck MS, Amygdalos I, Große K, Schneider KM, Pollmanns MR, Murad M, Joy J, Kabak E, May MR, Clusmann J, Kuhl C, Nebelung S, Kather JN, Truhn D
   year: 2025
   venue: Liver International 45(10):e70324
   doi: 10.1111/liv.70324
@@ -467,9 +490,10 @@
   group: moi
   overlap: cao
   note: WHO 2015 vs 2024, viêm gan B, có/không ngữ cảnh
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 16 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: nguyen2025gpchatgpt
   title: GP or ChatGPT? Ability of large language models (LLMs) to support general practitioners when prescribing antibiotics
-  authors: Ngoc Nguyen O, Amin D, Bennett J, et al.
+  authors: Ngoc Nguyen O, Amin D, Bennett J, Hetlevik Ø, Malik S, Tout A, Vornhagen H, Vellinga A
   year: 2025
   venue: Journal of Antimicrobial Chemotherapy 80(5):1324-1330
   doi: 10.1093/jac/dkaf077
@@ -478,9 +502,10 @@
   group: moi
   overlap: cao
   note: hướng dẫn kháng sinh quốc gia 4 nước, có nêu quốc gia
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 8 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: zeng2025geographic
   title: 'Dr. LLM Will See You Now: The Ability of ChatGPT to Provide Geographically Tailored Colorectal Cancer Screening and Surveillance Recommendations'
-  authors: Zeng A, Steinke J, Bocse HF, et al.
+  authors: Zeng A, Steinke J, Bocse HF, De Pastena M
   year: 2025
   venue: Journal of Clinical Medicine 14(14):5101
   doi: 10.3390/jcm14145101
@@ -489,9 +514,10 @@
   group: moi
   overlap: cao
   note: khuyến cáo theo địa lý, 4 nước
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: zhou2026localization
   title: Knowledge localization is associated with higher performance of domestic large language models in a Chinese radiation oncology examination
-  authors: Zhou Y, Lin S, Wang X, et al.
+  authors: Zhou Y, Lin S, Wang X, Hu K
   year: 2026
   venue: Frontiers in Oncology 16:1808714
   doi: 10.3389/fonc.2026.1808714
@@ -500,6 +526,8 @@
   group: moi
   overlap: cao
   note: 'phân tích lỗi GPT-5: 43,4% do lệch NCCN vs CSCO'
+  journal_abbrev: Front. Oncol.
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0; journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: wong2026implicit
   title: 'Implicit Geographic Inference in LLM Medical Triage: Language-Driven Disparities in Emergency Recommendations'
   authors: Wong QH
@@ -514,7 +542,7 @@
   note: ngôn ngữ -> suy luận địa lý ngầm trong triage
 - key: harris2025pubhealthbench
   title: Healthy LLMs? Benchmarking LLM Knowledge of UK Government Public Health Information
-  authors: Harris J, Grayson F, Feldman F, et al.
+  authors: Harris J, Grayson F, Feldman F, Laurence T, Nonnenmacher T, Higgins O, Loman L, Patel S, Finnie T, Collins S, Borowitz M
   year: 2025
   venue: arXiv preprint
   doi: 10.48550/arXiv.2505.06046
@@ -524,6 +552,7 @@
   group: moi
   overlap: trung bình
   note: PubHealthBench
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 11 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: feldman2026healthier
   title: 'Healthier LLMs: Retrieval-Augmented Generation for Public Health Question Answering'
   authors: Feldman F, Harris J, Laurence T, et al.
@@ -550,7 +579,7 @@
   note: LNCS (NLDB), MultiWikiHealthCare
 - key: hasan2026english
   title: 'When English Rewrites Local Knowledge: Global Narrative Dominance in Large Language Models'
-  authors: Hasan MA, Naswan R, Samir F, et al.
+  authors: Hasan MA, Naswan R, Samir F, Sultana S, Ahmed SI
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2605.30481
@@ -560,6 +589,7 @@
   group: moi
   overlap: trung bình
   note: CulturalNB; không y khoa
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 5 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: chen2026megacdp
   title: Benchmarking Clinical Decision Pathway Adherence in Large Language Models
   authors: Chen N, Jiang X, Wang Z, et al.
@@ -574,7 +604,7 @@
   note: MEGA-CDP
 - key: liu2026certified
   title: Certified Against Which Oracle? Execution Labels Set the Reported Risk of Conformal Abstention for Text-to-SQL
-  authors: Liu J, Qiao D, Zhang Y, et al.
+  authors: Liu J, Qiao D, Zhang Y, Chen X
   year: 2026
   venue: arXiv preprint
   doi: 10.48550/arXiv.2609.25938
@@ -584,6 +614,7 @@
   group: moi
   overlap: trung bình
   note: chứng nhận phụ thuộc oracle
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: noonan2026exceedance
   title: 'The Exceedance Design Effect: Effective Sample Size for Thresholds under Clustering'
   authors: Noonan A
@@ -610,7 +641,7 @@
   note: Clopper-Pearson; vi phạm khi chia theo nhóm
 - key: liu2026guidelineconflicts
   title: Impact of Clinical Guideline Knowledge Conflicts on Large Language Models Performance in Medical Question-Answering:Original paper (Preprint)
-  authors: Liu Y, Pan Y, Liu Y, et al.
+  authors: Liu Y, Pan Y, Liu Y, Chen L, Lv Y, Yang X
   year: 2026
   venue: JMIR Preprints (bản thảo chưa bình duyệt)
   doi: 10.2196/preprints.110584
@@ -618,6 +649,7 @@
   source: lit-scout 2026-09-26
   group: moi
   overlap: trung bình
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 6 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: fu2026sinousdrugqa
   title: 'Sino-US-DrugQA: A benchmark for evaluating large language models in cross-jurisdictional pharmaceutical regulation'
   authors: Fu X, Chen Z, Lu W
@@ -651,6 +683,8 @@
   group: moi
   overlap: trung bình
   note: cpgQA-DE
+  journal_abbrev: BMJ Health Care Inform
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: ke2025ragfitness
   title: Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness
   authors: Ke YH, Jin L, Elangovan K, et al.
@@ -664,7 +698,7 @@
   note: Singapore, hướng dẫn địa phương + quốc tế
 - key: vach2026neurovascular
   title: Evaluating Retrieval Augmented Generation-enhanced Large Language Models for Question Answering On German Neurovascular Guidelines
-  authors: Vach M, Gliem M, Weiss D, et al.
+  authors: Vach M, Gliem M, Weiss D, Ivan VL, Hauke F, Boschenriedter C, Rubbert C, Caspers J
   year: 2026
   venue: Clinical Neuroradiology 36(1):119-127
   doi: 10.1007/s00062-025-01562-z
@@ -673,6 +707,8 @@
   group: moi
   overlap: trung bình
   note: 80% câu sai do truy xuất
+  journal_abbrev: Clin Neuroradiol
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 8 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0; journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: presacan2026silence
   title: 'When silence is safer: a review and decision-theoretic framework for LLM abstention in healthcare'
   authors: Presacan O, Nik A, Ojha J, et al.
@@ -686,7 +722,7 @@
   note: tổng quan từ chối trong y tế
 - key: mo2026faithfulness
   title: 'Faithfulness vs. Safety: Evaluating LLM Behavior Under Counterfactual Medical Evidence'
-  authors: Mo K, Venkatayogi S, Shaib C, et al.
+  authors: Mo K, Venkatayogi S, Shaib C, Kouzy R, Xu W, Wallace BC, Li JJ
   year: 2026
   venue: 'Findings of the Association for Computational Linguistics: ACL 2026:37053-37081'
   doi: 10.18653/v1/2026.findings-acl.1847
@@ -695,9 +731,10 @@
   group: moi
   overlap: trung bình
   note: MedCounterFact
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 7 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: zhao2025chinesemedicine
   title: 'Assessing the adherence of large language models to clinical practice guidelines in Chinese medicine: a content analysis'
-  authors: Zhao W, Lai H, Pan B, et al.
+  authors: Zhao W, Lai H, Pan B, Huang J, Xia D, Bai C, Liu J, Liu J, Jin Y, Shang H, Liu J, Shi N, Liu J, Chen Y, Estill J, Ge L
   year: 2025
   venue: Frontiers in Pharmacology 16:1649041
   doi: 10.3389/fphar.2025.1649041
@@ -706,6 +743,8 @@
   group: moi
   overlap: trung bình
   note: tiếng Trung > tiếng Anh về tuân thủ hướng dẫn YHCT
+  journal_abbrev: Front. Pharmacol.
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 16 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0; journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: yu2026outdated
   title: 'Diagnostic Accuracy Masks Outdated Reasoning: Evaluating LLMs on Evolving Clinical Guidelines'
   authors: Yu Y
@@ -719,7 +758,7 @@
   note: Sepsis-3 vs SIRS; kho trộn bản hiện hành + bản bị thay
 - key: kalai2026hallucinations
   title: Evaluating large language models for accuracy incentivizes hallucinations
-  authors: Kalai AT, Nachum O, Vempala SS, et al.
+  authors: Kalai AT, Nachum O, Vempala SS, Zhang E
   year: 2026
   venue: Nature 653(8116):1047-1051
   doi: 10.1038/s41586-026-10549-w
@@ -728,9 +767,10 @@
   group: moi
   overlap: thấp
   note: 'cần trích: chấm chỉ theo độ đúng thưởng cho đoán mò'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: cocchieri2026abstain
   title: LLMs (Almost) Never Abstain Under Medical Uncertainty
-  authors: Cocchieri A, Ragazzi L, Tagliavini G, et al.
+  authors: Cocchieri A, Ragazzi L, Tagliavini G, Moro G
   year: 2026
   venue: 'Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers):29573-29613'
   doi: 10.18653/v1/2026.acl-long.1365
@@ -739,6 +779,7 @@
   group: moi
   overlap: thấp
   note: MedQAbstain
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 4 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: macedo2026globalmedqa
   title: 'GlobalMedQA: A Standardized Multilingual Dataset for Assessing Medical Knowledge in LLMs'
   authors: Macedo M, Hecht M, Saalfeld S, et al.
@@ -783,6 +824,8 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   note: hướng dẫn nước ngoài; trang mở được 2026-09-26
+  accessed: '2026-09-26'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ note: trang mở được 2026-09-26 của chính mục này'
 - key: who2025obesity
   title: Obesity and overweight
   authors: World Health Organization
@@ -793,6 +836,8 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   note: trang mở được 2026-09-26
+  accessed: '2026-09-26'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ note: trang mở được 2026-09-26 của chính mục này'
 - key: rcuk2021anaphylaxis
   title: Anaphylaxis algorithm
   authors: Resuscitation Council UK
@@ -803,6 +848,8 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   note: 'PDF 1 trang, mở được 2026-09-26 (bản cache: data/cache/foreign)'
+  accessed: '2026-09-26'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ note: PDF mở được 2026-09-26 của chính mục này'
 - key: aasld2025hbvslides
   title: Practical Application of HBV Guidelines
   authors: American Association for the Study of Liver Diseases
@@ -813,6 +860,8 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   note: bộ slide giáo dục, không phải văn bản hướng dẫn gốc; nên thay bằng bài hướng dẫn AASLD 2025 nếu có
+  accessed: '[access date needed]'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: repo không ghi ngày truy cập; cần người dùng mở lại và ghi ngày (HG7.3)'
 - key: cdc2026rabiespep
   title: Rabies Post-exposure Prophylaxis Guidance
   authors: Centers for Disease Control and Prevention
@@ -823,6 +872,8 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   note: mở qua WebFetch 2026-09-26 (curl bị 403)
+  accessed: '2026-09-26'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ note: mở qua WebFetch 2026-09-26 của chính mục này'
 - key: cdc2026malariatables
   title: 'Malaria in the United States: Treatment Tables'
   authors: Centers for Disease Control and Prevention
@@ -833,6 +884,8 @@
   source: lit-scout 2026-09-26
   group: de_cuong
   note: mở qua WebFetch 2026-09-26
+  accessed: '2026-09-26'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ note: mở qua WebFetch 2026-09-26 của chính mục này'
 - key: cdc2025childschedule
   title: Child and Adolescent Immunization Schedule by Age (Addendum updated July 2, 2025)
   authors: Centers for Disease Control and Prevention
@@ -846,6 +899,8 @@
 # --- Phương pháp, phần mềm, mô hình (lit-scout 2026-09-27, giải TODO-CITE của main.md) ---
 # DOI tra Crossref /works/<doi>; arXiv tra export.arxiv.org + DataCite 10.48550; PubMed esummary cho tác giả/trang khi Crossref thiếu.
 # Mục chỉ có url (Holm 1979, Korn & Graubard 1998, model card, blog, phần mềm) là needs_human_check cho tới HG7.3.
+  accessed: '2026-09-26'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ note: mở qua WebFetch 2026-09-26 của chính mục này'
 - key: clopper1934binomial
   title: The use of confidence or fiducial limits illustrated in the case of the binomial
   authors: Clopper CJ, Pearson ES
@@ -935,12 +990,13 @@
   title: A Simple Sequentially Rejective Multiple Test Procedure
   authors: Holm S
   year: 1979
-  venue: Scandinavian Journal of Statistics 6:65-70
+  venue: Scandinavian Journal of Statistics 6(2):65-70
   url: https://www.jstor.org/stable/4615733
   checked_by_human: false
   source: lit-scout 2026-09-27
   group: methods
   note: 'KHÔNG có DOI đăng ký (doi.org/10.2307/4615733 trả 404; Crossref và DataCite 404; OpenAlex tự ghi DOI này nhưng handle không tồn tại). Siêu dữ liệu từ OpenAlex W2121044470 (tập 6, tr. 65-70, JSTOR 4615733) và danh mục tham khảo Crossref của Bretz et al 2009 (doi:10.1002/sim.3495; tập 6, trang đầu 65). Trang JSTOR chặn bot. Tác giả đối chiếu bản gốc (prereg D11, HG7.3).'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): venue: thêm số (2) theo trang bìa JSTOR đã đối chiếu trong review/hieu/citation_check.md (08/12/2026)'
 - key: korn1998survey
   title: Confidence Intervals for Proportions With Small Expected Number of Positive Counts Estimated From Survey Data
   authors: Korn EL, Graubard BI
@@ -960,9 +1016,11 @@
   checked_by_human: false
   source: lit-scout 2026-09-27
   group: methods
+  journal_abbrev: J. Stat. Soft.
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: brooks2017glmmtmb
   title: glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling
-  authors: Brooks ME, Kristensen K, van Benthem KJ, et al.
+  authors: Brooks ME, Kristensen K, van Benthem KJ, Magnusson A, Berg C, Nielsen A, Skaug H, Mächler M, Bolker B
   year: 2017
   venue: The R Journal 9(2):378
   doi: 10.32614/RJ-2017-066
@@ -970,6 +1028,7 @@
   source: lit-scout 2026-09-27
   group: methods
   note: Crossref chỉ ghi trang đầu 378; 9 tác giả
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 9 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: zeileis2020sandwich
   title: 'Various Versatile Variances: An Object-Oriented Implementation of Clustered Covariances in R'
   authors: Zeileis A, Köll S, Graham N
@@ -980,6 +1039,8 @@
   source: lit-scout 2026-09-27
   group: methods
   note: bài mô tả gói R sandwich (ma trận phương sai theo cụm)
+  journal_abbrev: J. Stat. Soft.
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: pustejovsky2018smallsample
   title: Small-Sample Methods for Cluster-Robust Variance Estimation and Hypothesis Testing in Fixed Effects Models
   authors: Pustejovsky JE, Tipton E
@@ -1003,7 +1064,7 @@
   note: bài của mô hình BAAI/bge-m3 (model card HF dẫn arXiv 2402.03216; tên arXiv cũ "BGE M3-Embedding ...")
 - key: yang2025qwen3
   title: Qwen3 Technical Report
-  authors: Yang A, Li A, Yang B, et al.
+  authors: Yang A, Li A, Yang B, Zhang B, Hui B, Zheng B, Yu B, Gao C, Huang C, Lv C, Zheng C, Liu D, Zhou F, Huang F, Hu F, Ge H, Wei H, Lin H, Tang J, Yang J, Tu J, Zhang J, Yang J, Yang J, Zhou J, Zhou J, Lin J, Dang K, Bao K, Yang K, Yu L, Deng L, Li M, Xue M, Li M, Zhang P, Wang P, Zhu Q, Men R, Gao R, Liu S, Luo S, Li T, Tang T, Yin W, Ren X, Wang X, Zhang X, Ren X, Fan Y, Su Y, Zhang Y, Zhang Y, Wan Y, Liu Y, Wang Z, Cui Z, Zhang Z, Zhou Z, Qiu Z
   year: 2025
   venue: arXiv preprint
   doi: 10.48550/arXiv.2505.09388
@@ -1012,6 +1073,7 @@
   source: lit-scout 2026-09-27
   group: methods
   note: 60 tác giả; báo cáo nêu dữ liệu tiền huấn luyện 119 ngôn ngữ và phương ngữ
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 60 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: qwen2025blog
   title: 'Qwen3: Think Deeper, Act Faster'
   authors: Qwen Team
@@ -1022,9 +1084,11 @@
   source: lit-scout 2026-09-27
   group: methods
   note: 'mở được 2026-09-27; bảng ngôn ngữ ghi "Austroasiatic: Vietnamese, Khmer"; "119 languages and dialects"'
+  accessed: '2026-09-27'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ note: mở được 2026-09-27 của chính mục này'
 - key: dou2025sailor2
   title: 'Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs'
-  authors: Dou L, Liu Q, Zhou F, et al.
+  authors: Dou L, Liu Q, Zhou F, Chen C, Wang Z, Jin Z, Liu Z, Zhu T, Du C, Yang P, Wang H, Liu J, Zhao Y, Feng X, Mao X, Yeung MT, Pipatanakul K, Koto F, Thu MS, Kydlíček H, Liu Z, Lin Q, Sripaisarnmongkol S, Sae-Khow K, Thongchim N, Konkaew T, Borijindargoon N, Dao A, Maneegard M, Artkaew P, Yong ZX, Nguyen Q, Phatthiyaphaibun W, Tran HH, Zhang M, Chen S, Pang T, Du C, Wan X, Lu W, Lin M
   year: 2025
   venue: arXiv preprint
   doi: 10.48550/arXiv.2502.12982
@@ -1033,6 +1097,7 @@
   source: lit-scout 2026-09-27
   group: methods
   note: 41 tác giả; báo cáo kỹ thuật Sailor2 (xây trên Qwen2.5, tiền huấn luyện tiếp 500B token, 13 ngôn ngữ Đông Nam Á)
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 41 tác giả từ DataCite DOIs API (2026-12-10); tiêu đề khớp 1.0'
 - key: grattafiori2024llama3
   title: The Llama 3 Herd of Models
   authors: Grattafiori A, Dubey A, Jauhri A, et al.
@@ -1053,6 +1118,8 @@
   source: lit-scout 2026-09-27
   group: methods
   note: 'mở được 2026-09-27; "Supported languages: English, German, French, Italian, Portuguese, Hindi, Spanish, and Thai"; phát hành 23/7/2024; dữ liệu cắt 12/2023'
+  accessed: '2026-09-27'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ venue: accessed 27 September 2026 của chính mục này'
 - key: nguyen2023vistral
   title: Vistral-7B-Chat - Towards a State-of-the-Art Large Language Model for Vietnamese
   authors: Nguyen CV, Nguyen T, Nguyen Q, et al.
@@ -1063,6 +1130,8 @@
   source: lit-scout 2026-09-27
   group: methods
   note: 'không có bài báo hay arXiv; tiêu đề, 9 tác giả, năm 2023 theo khối BibTeX trên model card (repo tạo 2024-01-14). Model card: mở rộng tokenizer Mistral 7B, tiền huấn luyện tiếp trên văn bản tiếng Việt, tinh chỉnh chỉ dẫn'
+  accessed: '2026-09-27'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ venue: accessed 27 September 2026 của chính mục này'
 - key: gemma2025gemma3
   title: Gemma 3 Technical Report
   authors: Gemma Team, Kamath A, Ferret J, et al.
@@ -1095,6 +1164,8 @@
   source: lit-scout 2026-09-27
   group: methods
   note: phần mềm, không có DOI hay CITATION.cff; ghi phiên bản đã dùng (runs.ollama_version) khi trích; main.md chưa có chỗ đánh dấu để trích
+  accessed: '2026-09-27'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ venue: accessed 27 September 2026 của chính mục này'
 - key: llamacpp2026
   title: 'llama.cpp: LLM inference in C/C++'
   authors: ggml-org
@@ -1108,6 +1179,8 @@
 # --- R2.9 (lit-scout 2026-11-18): hội đồng M2 rev-novelty#5 / mục 10 M1 ---
 # Metadata lấy từ DataCite (arXiv 10.48550), Crossref /works/<doi> và PubMed efetch ngày 2026-11-18; không từ trí nhớ.
 # Feng 2026 và ProbeGuard đã đọc toàn văn bản HTML arXiv (v2 và v1); phân tích ở review/lit/2026-10b.md.
+  accessed: '2026-09-27'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ venue: accessed 27 September 2026 của chính mục này'
 - key: feng2026rightnumber
   title: 'Right Number, Wrong State? Measuring Cross-Jurisdiction Substitution in LLM Recall of State Policy'
   authors: Feng J
@@ -1154,6 +1227,8 @@
   group: moi
   overlap: thấp
   note: 'online 13/11/2025 (Crossref); PubMed 41231298 ghi số in 2026;56(9); tóm tắt từ PubMed: ped-Llama = Llama-3.1-8B chạy tại chỗ + RAG trên ACR Appropriateness Criteria, 50 tình huống; 80% "usually appropriate" so với 46-54% của Llama-3.1-8B, GPT-4o, Claude Opus'
+  journal_abbrev: Pediatr Radiol
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: bhattarai2026biopulse
   title: 'BioPulse-QA: A Dynamic Biomedical Question-Answering Benchmark for Evaluating Factuality, Robustness, and Bias in Large Language Models'
   authors: Bhattarai K, Keloth VK, Wright D, et al.
@@ -1193,7 +1268,7 @@
   note: 'ChronoEvo, arXiv v2; đã đọc toàn văn HTML; 1.709 thay đổi khuyến cáo, 275 chuỗi hướng dẫn (dựng từ quan hệ của TempoMed); 3 điều kiện closed-book/prior-only/full-evidence; 14 mô hình; GPT-5 chấm + 2 bác sĩ 300 câu'
 - key: alkhanishvili2026georgian
   title: 'Guideline Concordance of Antibiotic Recommendations From Large Language Models in Dentistry: A Vignette-Based Evaluation in Georgian and English'
-  authors: Alkhanishvili Z, Gogilashvili K, Gvasalia N, et al.
+  authors: Alkhanishvili Z, Gogilashvili K, Gvasalia N, Samkharadze S, Lursmanashvili L, Nachkebia L, Chkhikvishvili A, Tahir AQ, Tsitskishvili N
   year: 2026
   venue: Cureus 18(9):e117183
   doi: 10.7759/cureus.117183
@@ -1202,9 +1277,10 @@
   group: moi
   overlap: trung bình
   note: '9 tác giả (Crossref); tập/số theo PubMed 42964451; đăng ký trước; Claude, ChatGPT, Gemini bản miễn phí; Georgia không có hướng dẫn quốc gia nên khóa theo SDCEP/ADA/AHA; đồng thuận đủ 95,0% (tiếng Anh) so với 76,7% (tiếng Gruzia)'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 9 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: nahid2026bangladiahallu
   title: 'BanglaDiaHallu: Hallucinations of large language models and the effect of guideline-grounded retrieval-augmented generation in Bangla diabetes question answering'
-  authors: Nahid KH, Anam M, Saon MTH, et al.
+  authors: Nahid KH, Anam M, Saon MTH, Any OH, Hassan KMR, Anwar MM
   year: 2026
   venue: medRxiv preprint (chưa bình duyệt)
   doi: 10.64898/2026.10.14.26365587
@@ -1213,6 +1289,7 @@
   group: moi
   overlap: trung bình
   note: 'thứ tự họ-tên theo trường family/given của Crossref (Nahid / Kamrul Hasan...), cần người kiểm; 40 câu hỏi tiếng Bangla, mô hình mở chạy tại chỗ, RAG trên hướng dẫn đái tháo đường quốc gia Bangladesh; 2 bác sĩ chấm'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 6 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: park2026koreancheckup
   title: 'Effect of Rule Grounding on Large Language Model Determination Accuracy for Korean National Health-Checkup Criteria: Benchmark Development and Evaluation Study (Preprint)'
   authors: Park H, Hwangbo Y, Lee J
@@ -1273,7 +1350,7 @@
   note: 'khung tổng quát quy câu sai về quy tắc có tài liệu theo đại lượng, khu vực, thời gian, định nghĩa; thứ tự ưu tiên; giá trị chung của hai nguồn không quy được (mơ hồ nguồn); Rule 7 định nghĩa mốc ngẫu nhiên "local perturbation baseline" nhưng ví dụ Medicaid chỉ báo số quan sát; không lâm sàng; đã đọc toàn văn HTML v2 (lit-scout); v3 (01/12/2026): báo FENG value = (O−N)/(W−N) và phép xáo trộn theo bang cho 9 mô hình (2 thương mại, 7 open-weight), thêm trợ cấp thất nghiệp và chấm lại FiscalQA Pro (luật thuế Pháp, có truy xuất bản hiện hành); vẫn không lâm sàng; tác giả nêu mốc không tách thay thế với giá trị mặc định lặp lại (lit-scout 2026-12-08, câu chính đã đối chiếu HTML v3)'
 - key: turksayar2026cirse
   title: 'Large Language Models and a Recently Revised Radiology Classification: Modified CIRSE Grading With and Without Current Criteria'
-  authors: Türksayar O, Özgül H, Dablan A, et al.
+  authors: Türksayar O, Özgül H, Dablan A, Arslan MF, Erdim Ç, Cingöz M, Güzelbey T, Kılıçkesmez Ö
   year: 2026
   venue: Academic Radiology (online ahead of print, 20 November 2026); PMID 43064601
   doi: 10.1016/j.acra.2026.11.014
@@ -1282,6 +1359,7 @@
   group: moi
   overlap: trung_binh
   note: '64 vignette, 4 mô hình thương mại; closed-book 36,5% câu trả lời theo bậc đã bị thay; có tiêu chí hiện hành thì 64/64; đọc tóm tắt PubMed'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 8 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: qwen2025qwen3_8b_card
   title: Qwen3-8B (model card)
   authors: Qwen Team
@@ -1292,6 +1370,8 @@
   source: lit-scout 2026-11-27
   group: methods
   note: 'model card không liệt kê tiếng Việt; tiếng Việt có trong qwen2025blog; cần HG7.3'
+  accessed: '2026-11-27'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ venue: accessed 27 November 2026 của chính mục này'
 - key: sail2024sailor2chatcard
   title: Sailor2-8B-Chat (model card)
   authors: Sea AI Lab (Sailor2 Team)
@@ -1302,6 +1382,8 @@
   source: lit-scout 2026-11-27
   group: methods
   note: 'model card: 15 ngôn ngữ, có tiếng Việt; trích dẫn chính thức là dou2025sailor2; cần HG7.3'
+  accessed: '2026-11-27'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): accessed: lấy từ venue: accessed 27 November 2026 của chính mục này'
 - key: ahn2026referring
   title: 'Referring uncertain answers by decision-model confidence: an exploratory in silico study of Jev, OpenAI Decisions, and Clef on Korean and United States medical licensing examination questions'
   authors: Ahn S
@@ -1338,7 +1420,7 @@
   note: '505 sự kiện quy định Mỹ/Trung Quốc/EU/WHO, tiếng Anh và tiếng Trung; ít ảo giác hơn với sự kiện Mỹ và khi hỏi tiếng Anh; open-weight sai 50-70%, thương mại 7-15%; RAG giúp cả mô hình nhỏ. Đọc tóm tắt PubMed.'
 - key: yang2026nccnesmo
   title: 'Large language models for detecting discrepancies between NCCN and ESMO breast cancer guidelines: performance and preference agreement'
-  authors: Yang N, Li K, Zhang Y, et al.
+  authors: Yang N, Li K, Zhang Y, Jiang A, Qi C, Gan W, Zhu L, Mou W, Zeng D, Tang B, Chu G, Wong HZH, Zhang L, Cheng Q, Chen W, Lin A, Zhou J, Luo P
   year: 2026
   venue: Journal of Biomedical Informatics 185:105133 (online ahead of print, 28 November 2026); PMID 43110181
   doi: 10.1016/j.jbi.2026.105133
@@ -1347,6 +1429,7 @@
   group: moi
   overlap: thap
   note: '72 khác biệt NCCN-ESMO; recall LLM 65,3-83,3%; ảo giác 24,4-30,2%. Liên quan bước dựng cặp đối chiếu. Đọc tóm tắt PubMed.'
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): authors: đủ 18 tác giả từ Crossref works API (2026-12-10); tiêu đề khớp 1.0'
 - key: gualdagea2026quantized
   title: 'Quantized Language Models for Offline Clinical Support: Evidence Portability and Local Evaluation'
   authors: Gualda-Gea JJ, Camps A, Benito P, Ramos-Casals M, Nhacolo A, García-Basteiro AL
@@ -1358,6 +1441,8 @@
   group: moi
   overlap: thap
   note: 'Bình luận khái niệm: tách hiệu ứng lượng tử hóa, hiệu quả hệ offline và tính chuyển giao của bằng chứng; không có số liệu gốc. Đọc toàn văn PMC.'
+  journal_abbrev: J Med Syst
+  refcheck: '2026-12-10 (sửa danh mục theo AMA): journal_abbrev: short-container-title của Crossref (2026-12-10)'
 - key: yue2026taughtalike
   title: 'Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes'
   authors: Yue L, Vance EA

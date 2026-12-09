@@ -12,6 +12,7 @@ that pandoc could not resolve, references not yet verified (citations_verified.j
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import shutil
@@ -29,7 +30,8 @@ BUILD = MAN / "build"
 OUT = BUILD / "journal"
 CSL = MAN / "csl" / "journal-of-medical-internet-research.csl"
 CITE = re.compile(r"@([A-Za-z][A-Za-z0-9_]+)")
-VENUE = re.compile(r"^(?P<j>.*?)\s+(?P<v>\d+)(?:\((?P<i>[^)]+)\))?:(?P<p>[A-Za-z]?\d[\w\-–]*)\s*$")
+# "<journal> <volume>[(<issue>)][:<pages>]"; pages may be "7444-7453", "e70324", "S207-S238".
+VENUE = re.compile(r"^(?P<j>.*?\D)\s+(?P<v>\d+)\s*(?:\((?P<i>[^)]+)\))?\s*(?::\s*(?P<p>[A-Za-z]?\d[\w\-–]*))?\s*$")
 
 
 def pandoc() -> str:
@@ -57,31 +59,142 @@ def authors(s) -> list[dict]:
     return out
 
 
+def ama_authors(s) -> list[dict]:
+    """AMA 11: list all authors when there are 6 or fewer; with 7 or more, the first 3 followed by "et al"."""
+    names = authors(s)
+    if any("literal" in n and n["literal"] == "et al" for n in names):
+        return names                                   # list already truncated in references.yaml
+    return names if len(names) <= 6 else names[:3] + [{"literal": "et al"}]
+
+
+MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                      "september", "october", "november", "december"], 1)}
+DMY = re.compile(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})")
+# Proceedings and Findings volumes; "Proceedings of the National Academy of Sciences" is a journal, so require an
+# event word for "Proceedings of ...".
+CONF = re.compile(r"^(?:Findings of the\b|Proceedings of\b.*\b(?:Conference|Meeting|Workshop|Symposium)\b)")
+CONF_PAGE = re.compile(r"^(?P<c>.+?)(?::\s*(?P<p>[A-Za-z]?\d+(?:\s*[-–]\s*[A-Za-z]?\d+)?))?\s*$")
+TRAILING_NOTE = re.compile(r"\s+\(([^()]*)\)\s*$")      # " (Comment)", " (accessed 27 September 2026)", ...
+
+
+def _dmy(s: str) -> list[int] | None:
+    m = DMY.search(s or "")
+    if m and m[2].lower() in MONTHS:
+        return [int(m[3]), MONTHS[m[2].lower()], int(m[1])]
+    return None
+
+
+def _page(p: str | None) -> str | None:
+    if not p:
+        return None
+    p = re.sub(r"\s*[-–]\s*", "-", p)
+    a, _, b = p.partition("-")
+    return a if b == a else p                          # "e95867-e95867" -> "e95867"
+
+
+def parse_venue(venue) -> dict:
+    """Split a references.yaml `venue` string into CSL parts.
+
+    "European Radiology 36(10):7444-7453"                      -> container, volume 36, issue 10, page 7444-7453
+    "Journal of Medical Systems 50(1):172 (Comment); PMID 1"   -> container, volume, issue, page; pmid; note "Comment"
+    "Academic Radiology (online ahead of print, 20 November 2026); PMID 2" -> container only; epub date; pmid
+    "Findings of the Association for Computational Linguistics: EMNLP 2025:707-730" -> conference, page 707-730
+    "Qwen blog (29 April 2025)"                                -> container "Qwen blog"; date 2025-04-29
+    Keys: container, volume, issue, page, conference (bool), journal_like (bool: a volume was found), pmid, pmcid,
+    accessed / epub / date (date-parts), notes (other parenthetical or ;-separated remarks)."""
+    v = html.unescape(" ".join(str(venue or "").split()))
+    segs = [s.strip() for s in v.split(";")]
+    main, out = segs[0], {"notes": [], "conference": False, "journal_like": False}
+    for s in segs[1:]:
+        if m := re.fullmatch(r"PMID:?\s*(\d+)", s):
+            out["pmid"] = m[1]
+        elif m := re.fullmatch(r"(PMC\d+)", s):
+            out["pmcid"] = m[1]
+        elif s:
+            out["notes"].append(s)
+    while m := TRAILING_NOTE.search(main):             # trailing remarks; an issue "67(1)" has no space before "("
+        note, main = m[1].strip(), main[:m.start()].rstrip()
+        d = _dmy(note)
+        if note.lower().startswith("accessed") and d:
+            out["accessed"] = d
+        elif re.match(r"(?i)(epub|online ahead of print)", note) and d:
+            out["epub"] = d
+        elif d and DMY.fullmatch(note):
+            out["date"] = d
+        else:
+            out["notes"].insert(0, note)
+    if CONF.match(main):
+        m = CONF_PAGE.match(main)
+        out.update(conference=True, container=m["c"].strip(), page=_page(m["p"]))
+    elif m := VENUE.match(main):
+        out.update(journal_like=True, container=m["j"].strip(), volume=m["v"], issue=m["i"], page=_page(m["p"]))
+    else:
+        out["container"] = main
+    return out
+
+
+def _date(x) -> list[int] | None:
+    """`accessed:` value in references.yaml (ISO date, YAML date or '27 September 2026') -> date-parts."""
+    if x is None:
+        return None
+    if hasattr(x, "year") and hasattr(x, "month"):
+        return [x.year, x.month, x.day]
+    if m := re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", str(x).strip()):
+        return [int(m[1]), int(m[2]), int(m[3])]
+    return _dmy(str(x))
+
+
 def csl_item(r: dict) -> dict:
-    it = {"id": r["key"], "title": r["title"], "author": authors(r.get("authors", "")),
+    """One references.yaml entry -> CSL-JSON for the JMIR style (AMA).
+
+    Order: preprints (venue says preprint, or an OSF registration) -> conference papers -> journal articles (a volume
+    was parsed, or a DOI is recorded) -> webpages (url only). An entry with an `arxiv` id whose venue is a journal or
+    proceedings is rendered as the published version, not as the arXiv preprint."""
+    it = {"id": r["key"], "title": r["title"], "author": ama_authors(r.get("authors", "")),
           "issued": {"date-parts": [[int(r["year"])]]}}
     venue = str(r.get("venue") or "")
+    pv = parse_venue(venue)
+    vl = venue.lower()
     if r.get("doi"):
         it["DOI"] = r["doi"]
-    if r.get("url"):
-        it["URL"] = r["url"]
-    if r.get("arxiv") or "preprint" in venue.lower():
+    if "preprint" in vl or vl.startswith(("arxiv", "medrxiv", "biorxiv", "osf registries")):
         it["type"] = "article"
-        it["publisher"] = "medRxiv" if "medrxiv" in venue.lower() else ("arXiv" if r.get("arxiv") else venue)
+        if "medrxiv" in vl:
+            it["publisher"] = "medRxiv"
+        elif vl.startswith("arxiv"):
+            it["publisher"] = "arXiv"
+        else:                                          # "JMIR Preprints (...)" -> "JMIR Preprints"
+            it["publisher"] = re.sub(r"(?i)\s+preprint$", "", pv["container"]).strip() or venue
         if r.get("arxiv"):
             it["number"] = f"arXiv:{r['arxiv']}"
-    elif r.get("url") and not r.get("doi"):
-        it["type"] = "webpage"
-        it["container-title"] = venue
-    else:
+        if r.get("url") and not r.get("doi"):
+            it["URL"] = r["url"]
+    elif pv["conference"]:
+        it["type"] = "paper-conference"
+        it["container-title"] = pv["container"]
+        if pv.get("page"):
+            it["page"] = pv["page"]
+    elif pv["journal_like"] or r.get("doi"):
         it["type"] = "article-journal"
-        m = VENUE.match(venue)
-        if m:
-            it["container-title"], it["volume"], it["page"] = m["j"], m["v"], m["p"]
-            if m["i"]:
-                it["issue"] = m["i"]
+        it["container-title"] = pv["container"]
+        for k in ("volume", "issue", "page"):
+            if pv.get(k):
+                it[k] = pv[k]
+        if r.get("journal_abbrev"):
+            it["container-title-short"] = str(r["journal_abbrev"])
+        # a print journal article without a DOI (Holm 1979, Korn 1998): no URL, so AMA needs no access date
+    else:
+        it["type"] = "webpage"
+        it["container-title"] = pv["container"]
+        if r.get("url"):
+            it["URL"] = r["url"]
+        if pv.get("date") and pv["date"][0] == int(r["year"]):
+            it["issued"] = {"date-parts": [pv["date"]]}
+        acc = _date(r.get("accessed")) or pv.get("accessed")
+        if acc:
+            it["accessed"] = {"date-parts": [acc]}
         else:
-            it["container-title"] = venue
+            it["container-title"] = f"{pv['container']} [access date needed]"
     return it
 
 
