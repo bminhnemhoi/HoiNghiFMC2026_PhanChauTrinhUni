@@ -268,3 +268,5 @@ Kiểm khi nộp:
 - Mẫu số lệch phiên bản (nhóm drift) gồm ít nhất 5 mẩu có giá trị cũ = giá trị hiện hành (P-controls-01/02/04, P-dengue-08, P-hbv-06): không phân biệt được trùng bản cũ; tính lại theo định nghĩa đăng ký trước (giá trị cũ ngoài tập Bộ Y tế).
 - Nêu cả trắc nghiệm (bỏ khỏi abstract FMC vì giới hạn 250 từ) và cấu hình mô hình (Q4_K_M, Ollama, tắt thinking).
 ```
+
+- [ ] (D82) JMIR AI policy: read support.jmir.org article 13387268671771 in a browser at submission; paste the AI Use Disclosure into the form; fill model identifiers and dates of use; decide how to supply prompts and transcripts of the Claude Code agent sessions (Multimedia Appendix or on request).
