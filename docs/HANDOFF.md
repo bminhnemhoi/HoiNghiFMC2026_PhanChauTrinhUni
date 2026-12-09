@@ -585,7 +585,7 @@ HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 
 `$PY` = `PYTHONUTF8=1 PYTHONPATH=src .venv/Scripts/python.exe`. Mọi bước ghi số chạy `--dry-run` trước, xem log, rồi mới `--write`.
 
 0. **Trước mở khóa:**
-   - HG4.18 xong: đăng ký 6 băm (bảng SHA trong `prereg/addenda/2026-12-08_addendum_5_exploratory.md`) vào `configs/registered_inputs.yaml [analysis]`, điền ngày, rồi chạy `$PY scripts/osf_upload_addenda.py --set 5` và ghi bằng chứng vào state/gates.
+   - ~~HG4.18~~ XONG 10/12: 6 băm đã đăng ký, Addendum 5 đã tải lên OSF trước mở khóa (D85, `state/gates/HG4.18_osf_upload.json`). Không sửa 6 tệp có băm.
    - Thu kết quả đồng tác giả: §22.1, hoặc CSV gửi qua email/Zalo, nhập bằng `scripts/coauthor_check.py import <tệp>`.
    - Chạy `$PY -m vnsoc.analysis.unlock status`.
 1. **Mở khóa:** `$PY -m vnsoc.analysis.unlock unlock`. Sự kiện được ghi một lần và không dời được.
@@ -607,6 +607,28 @@ HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 
 8. **Viết:**
    - Nạp skill paper-research, chốt claim theo quy tắc §16.
    - Chọn câu kết quả trong abstract_options.md (A, A′, B theo kết quả H1, không theo ý thích).
+   - Câu cho A5.1–A5.8 viết đúng theo `manuscript/interpretation_rules_addendum5.md` (chốt trước mở khóa, D86).
    - Điền các ô `[Result-dependent …]` trong main.md.
    - Chạy `$PY -m vnsoc.numbers verify` cho tới khi 0 lỗi.
    - Chạy paper-write W6, paper-review, rồi `/review-panel M3`.
+
+### §23.1 Diễn tập ngày mở khóa trên dữ liệu tổng hợp 10% (10/12/2026, 03:00–03:45)
+
+Dữ liệu: `scripts/rehearsal/make_synthetic_runs.py` (runs / pc / reference) vào `data/rehearsal/runs_f010*`; kết quả ở `results/rehearsal_2026-12-10*/` (gitignored), log `logs/rehearsal_2026-12-10_step*.log`. Hình mang dấu "SYNTHETIC REHEARSAL — NOT A RESULT"; driver từ chối `--write` trên dữ liệu tổng hợp.
+
+| Bước | Lệnh | Thời gian |
+|---|---|---|
+| 1 | `results_main.py --until audit` | 39 s |
+| 2 | `results_main.py` đầy đủ, B mặc định | 4 phút 39 s (221 khóa) |
+| 3 | `gtfeng.py --frame <khung> --dry-run --out …` | 36 s (100 khóa) |
+| 4 | `addendum5.py --frame <cùng khung> --gtfeng-results <kết quả bước 3>` | 19–36 s (211 khóa) |
+| 5 | `posctl.py results --arm open` và `--arm claude` | 6 s mỗi nhánh |
+| 6 | `figures_main.py`, `figure_two_baselines.py`, `figure1_composite.py` | dưới 5 s |
+
+Kết quả và việc đã sửa:
+- Sau ba driver, chỉ còn 28 ô chưa có số: 20 `coauthor.*` (cần CSV HG4.13), 2 `grader.extractor_err_*` (cần `--extractor-check`), 6 `posctl.*` và `a5.claude_pc.*.pi_cued` (dữ liệu tổng hợp không có tệp PC thô; tên khóa đã đối chiếu và khớp với main.md).
+- Báo cáo `coverage.md` của results_main trước đây ghi "unmapped" cho `a5.*` và `gtfeng.*`. Nay ghi đúng script cần chạy.
+- Hình 2A: nhãn trục x chồng lên nhau. Nay mỗi cột ghi EN/VI, tên mô hình ghi một lần dưới mỗi cặp.
+- Hình 4: chú giải che đường dữ liệu. Nay chuyển xuống dưới hình.
+- Bẫy: `gtfeng.py` và `addendum5.py` phải dùng cùng `--frame`. Kết quả gtfeng của khung khác cho A5.5 sai mà không báo lỗi.
+- Chưa diễn tập được: nhánh posctl đọc tệp PC thô thật (`posctl_<model>.jsonl` → chấm). Nhánh này chỉ có test đơn vị (`tests/test_posctl_claude_arm.py`). Ngày mở khóa, chạy `--dry-run` trước và xem số câu có nhãn khác 0.

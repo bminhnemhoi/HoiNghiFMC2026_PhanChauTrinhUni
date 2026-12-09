@@ -72,7 +72,8 @@ def fig2(R: dict, out: Path, syn: bool) -> list[str]:
     rows = sorted(R.get("fig2a") or [], key=lambda r: (r["model"], r["language"]))
     lad = R.get("ladder") or []
     fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3.2), gridspec_kw={"width_ratios": [1.15, 1]})
-    x = np.arange(len(rows))
+    groups = list(dict.fromkeys(r["model"] for r in rows))   # one bar per language, grouped by model
+    x = np.array([i + 0.8 * groups.index(r["model"]) for i, r in enumerate(rows)], dtype=float)
     bottom = np.zeros(len(rows))
     for lab in ("L1", "L2", "L3", "L4", "L5", "L6"):
         v = np.array([r.get(lab) or 0.0 for r in rows])
@@ -80,11 +81,16 @@ def fig2(R: dict, out: Path, syn: bool) -> list[str]:
         bottom += v
     kd = np.array([r.get("kdecoy") or 0.0 for r in rows])
     a.scatter(x, kd, marker="_", s=260, color=OKABE_ITO["black"], zorder=5, label="k_i-weighted decoy matches")
-    a.set_xticks(x, [f"{NAMES.get(r['model'], r['model'])}\n{r['language'].upper()}" for r in rows], rotation=0)
+    a.set_xticks(x, [r["language"].upper() for r in rows], rotation=0)
+    centers = [x[[r["model"] == g for r in rows]].mean() for g in groups]
+    names = a.secondary_xaxis("bottom")   # model name once under each EN/VI pair
+    names.set_xticks(centers, [NAMES.get(g, g) for g in groups])
+    names.tick_params(length=0, pad=16)
+    names.spines["bottom"].set_visible(False)
     a.set_ylabel("Share of graded answers")
     a.set_ylim(0, 1)
     a.set_title("A. Labels at A1, conflict atoms", loc="left")
-    a.legend(frameon=False, bbox_to_anchor=(0.0, -0.22), loc="upper left", ncol=2)
+    a.legend(frameon=False, bbox_to_anchor=(0.0, -0.30), loc="upper left", ncol=2)
     order = [r for k in ("registered", "N1", "param", "slot", "all") for r in lad if r["rung"] == k]
     y = np.arange(len(order))[::-1]
     for yi, r in zip(y, order):
@@ -248,7 +254,8 @@ def fig4(R: dict, out: Path, syn: bool) -> list[str]:
         ax.set_title(NAMES.get(m, m), loc="left")
         if j == 0:
             ax.set_ylabel("Selective risk (non-MoH value)")
-    axes[0][0].legend(frameon=False, loc="upper left")
+    h, lab = axes[0][0].get_legend_handles_labels()   # below the panels, so it never covers a line
+    fig.legend(h, lab, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=4)
     fig.tight_layout()
     return save(fig, out, "fig4_certified_bounds", syn)
 

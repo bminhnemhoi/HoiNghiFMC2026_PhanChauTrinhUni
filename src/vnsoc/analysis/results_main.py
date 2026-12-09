@@ -42,7 +42,12 @@ H1_RULE_ORDER = (("b10", "guideline clusters (B.10)"), ("strict_sym", "the symme
 EXTERNAL_PRODUCERS = {"coauthor.": "scripts/analysis/coauthor_agreement.py (needs the co-authors' returned files, "
                                    "review/coauthor_check/human_labels.csv; human step)",
                       "posctl.": "scripts/analysis/posctl.py results (exploratory positive control PC; needs the PC "
-                                 "outputs data/runs/open/raw/posctl_<model>.jsonl and the unlock event)"}
+                                 "outputs data/runs/open/raw/posctl_<model>.jsonl and the unlock event)",
+                      "a5.claude_pc.": "scripts/analysis/posctl.py results --arm claude (Addendum 5 A5.6; needs "
+                                       "data/runs/claude/raw/posctl_<model>.jsonl and the unlock event)",
+                      "gtfeng.": "scripts/analysis/gtfeng.py (GT-FENG baseline; run on the same --frame)",
+                      "a5.": "scripts/analysis/addendum5.py (Addendum 5 A5.1-A5.8; run after gtfeng.py and "
+                             "posctl.py, on the same --frame)"}
 NOT_DEFINED: dict[str, str] = {}
 NEEDS_INPUT = {
     "grader.extractor_err_pct": "extractor check of 500 responses (AI audit, HG6.2): pass --extractor-check",
