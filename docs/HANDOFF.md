@@ -571,7 +571,7 @@ Không dùng `launch_main.py modal --go` khi vistral đã xong (nó khởi độ
 SAU sự kiện mở khóa → trước mở khóa chỉ kiểm độ đủ bằng `<m>.jsonl.stats.json` (requests_sent, error_rows, gave_up) và số dòng.
 
 **Chờ người dùng:** HG4.18 (duyệt Addendum 5 — bản nộp `prereg/addenda/2026-12-08_addendum_5_exploratory.md`, tải bằng
-`scripts/osf_upload_addenda.py --set 5` SAU khi đăng ký 4 băm vào configs/registered_inputs.yaml [analysis]; phải trước mở khóa);
+`scripts/osf_upload_addenda.py --set 5` SAU khi đăng ký 6 băm (bảng SHA của bản nộp, gồm A5.6 đối chứng dương nhánh Claude) vào configs/registered_inputs.yaml [analysis]; phải trước mở khóa);
 HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 → T6.1. D75 (GT-FENG v3, 6 trích dẫn), D76 (Hình 1B, đoạn audit kit).
 
 ### §22.1 Phiếu kiểm đồng tác giả trực tuyến (D77)
@@ -579,3 +579,34 @@ HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 
 - Trang: Thống https://claude.ai/artifact/4kzPduMx2XRnYx2nv7oCK8 (slug 1e6fc41f-9388-4f24-a4b7-6321596f4517); Hương https://claude.ai/artifact/VstLCbxYYvri65HFmeHhvW (slug e9dab471-527a-4950-a277-7f8295f1788f). Riêng tư; người dùng chia sẻ mỗi trang cho đúng một người, quyền Contributor.
 - Thu về: `db_get <slug> submissions/<thong|huong>` → ghi `csv_abc` thành `review/coauthor_check/inbox/ketqua_<rv>.csv` và `csv_d` thành `inbox/ketqua_D_<rv>.csv` (UTF-8 BOM, CRLF), rồi `coauthor_check.py import <tệp>` (tự chuyển tệp phần D sang import_d; ghi vào returned/). Nếu chưa nộp: `db_list <slug> answers` để xem tiến độ (không dùng làm kết quả). Tệp người kiểm gửi qua email/Zalo cũng nhập như cũ.
 - Dựng lại (nếu sửa): `PYTHONUTF8=1 PYTHONPATH=src .venv/Scripts/python.exe scripts/coauthor_artifact.py build --reviewer all` rồi publish_files (patch) với slug trên; giữ khóa localStorage và id mục.
+
+## 23. NGÀY MỞ KHÓA (11/12/2026, hoặc sớm hơn khi đủ CSV của Thống và Hương) — thứ tự lệnh
+
+`$PY` = `PYTHONUTF8=1 PYTHONPATH=src .venv/Scripts/python.exe`. Mọi bước ghi số chạy `--dry-run` trước, xem log, rồi mới `--write`.
+
+0. **Trước mở khóa:**
+   - HG4.18 xong: đăng ký 6 băm (bảng SHA trong `prereg/addenda/2026-12-08_addendum_5_exploratory.md`) vào `configs/registered_inputs.yaml [analysis]`, điền ngày, rồi chạy `$PY scripts/osf_upload_addenda.py --set 5` và ghi bằng chứng vào state/gates.
+   - Thu kết quả đồng tác giả: §22.1, hoặc CSV gửi qua email/Zalo, nhập bằng `scripts/coauthor_check.py import <tệp>`.
+   - Chạy `$PY -m vnsoc.analysis.unlock status`.
+1. **Mở khóa:** `$PY -m vnsoc.analysis.unlock unlock`. Sự kiện được ghi một lần và không dời được.
+2. **T6.1:**
+   - Chạy `$PY scripts/analysis/results_main.py --until grade`.
+   - Tách đáp án LLM: `scripts/workflows/extraction_main.py lots` → agent tách → `merge` → `check-sample` → A, B → `agreement` → trọng tài → `final`.
+   - Chạy `results_main.py --extracted review/extraction_main/extracted.jsonl --until audit`.
+   - Kiểm nhãn AI.
+   - Chạy driver đầy đủ: `--audit-reference … --extractor-check review/extractor_check/verdicts.csv --write`.
+   - Ghi giờ GPU (`runs.cloud_hours`), chi phí và số câu Haiku bị từ chối ("3 API refusals", để thiếu, không gán nhãn).
+   - Rồi `vs unblock T5.2` → `vs done T5.2`.
+3. **Kiểm danh tính bộ chấm:** `$PY scripts/analysis/grader_identity.py --main --put`.
+4. **Đối chứng dương:**
+   - Mô hình mở: `$PY scripts/analysis/posctl.py results --extracted …`.
+   - Nhánh Claude (A5.6): `… posctl.py results --arm claude --extracted …`. Câu PC cần tách LLM nằm trong `data/processed/analysis_main/posctl*_needs_llm_worklist.jsonl`; tách bằng cùng prompt cố định.
+5. **GT-FENG (Addendum 4 §17.1):** `$PY scripts/analysis/gtfeng.py --dry-run`, rồi `--write`.
+6. **Addendum 5 (A5.1–A5.5):** `$PY scripts/analysis/addendum5.py --pc-frame … --gtfeng-results … --dry-run`, rồi `--write`. Nếu HG4.18 chưa nộp thì mọi kết quả A5 ghi là post hoc.
+7. **Hình:** `$PY scripts/analysis/figures_main.py --results results/main/results.json` (Hình 2–5), rồi `--only fig1`. Hình 1B đã có. Gộp 1A và 1B thành một tệp Figure 1 khi nộp.
+8. **Viết:**
+   - Nạp skill paper-research, chốt claim theo quy tắc §16.
+   - Chọn câu kết quả trong abstract_options.md (A, A′, B theo kết quả H1, không theo ý thích).
+   - Điền các ô `[Result-dependent …]` trong main.md.
+   - Chạy `$PY -m vnsoc.numbers verify` cho tới khi 0 lỗi.
+   - Chạy paper-write W6, paper-review, rồi `/review-panel M3`.

@@ -35,6 +35,12 @@ runs:
   data/runs/main/posctl/prompts.jsonl: 360da56a10cf22143e2ad9119dac2c91b071509915cecffeaf2caf6ac18966e2
   data/runs/main/posctl/index.jsonl: 5af500ac6353f1d277aa416bc6ad6c1975f92dfd2610043fac75e8b28706ec5a
   data/runs/main/posctl/plan.json: ffb587cff07ed9e5925f8df0e58c5ed566ec0da97ba5a1eef2dcbee7a4c05067
+  # positive control for the exploratory Claude arm (Addendum 5, A5.6): the same 242 PC prompts (prompts.jsonl
+  # identical to data/runs/main/posctl/prompts.jsonl) x 2 Claude models, stage=main, paid API under the 40 USD cap
+  data/runs/claude/posctl/requests.jsonl: d148c42aa2cdb9a9ae154347e417dbf3aaed26232de35ac858579b6a0f435b16
+  data/runs/claude/posctl/prompts.jsonl: 360da56a10cf22143e2ad9119dac2c91b071509915cecffeaf2caf6ac18966e2
+  data/runs/claude/posctl/index.jsonl: 75bc0c97c368e97062719dfb65ed24fe0fca78a099eb4742f45ef5a39f880391
+  data/runs/claude/posctl/plan.json: a2abfea23530c4881a7255cc7ce169f6c254929926446f29c93ffe0c2ddcd474
 # data/frozen/SHA256SUMS line 'raw/5904_2019.pdf' carries the hash of data/raw/5904_2019__9e6bbe13.pdf, the copy every
 # 5904/2019 atom was extracted from (label error of the freeze commit 6e49b85; no data changed; Addendum 4 §14).
 frozen_sums_errata:

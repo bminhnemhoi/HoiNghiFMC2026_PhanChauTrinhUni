@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-12-08T22:58:23+07:00",
+ "updated": "2026-12-09T23:32:28+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -134,7 +134,8 @@
   "R2.12",
   "HGM2",
   "T5.6R",
-  "HG4.18"
+  "HG4.18",
+  "T5.6P"
  ],
  "tasks": {
   "T0.1": {
@@ -1745,8 +1746,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "skipped",
+   "history": [
+    {
+     "t": "2026-12-09T23:25:58+07:00",
+     "event": "waive",
+     "note": "theo quyết định người dùng (HG3.13: «2026-12-09T23:25:46+07:00\n<pasted_content id=\"787d\">\nXONG HG3.13 bỏ — mọi bước kiểm mẩu do AI/mã làm, bài không báo độ tin cậy của một người kiểm\nXONG HG4.12 máy đã sẵn sàng, các lượt chạy chính đã xong\nXONG HG1.13 đã gửi toàn văn FMC\nXONG HG7.2P đã gửi E-Poster FMC\nXONG HG5.9 đã đăng ký tham dự FMC») — Từ chế độ làm một mình, mọi bước kiểm mẩu xung đột do AI (hai lượt mù + AI phân xử) hoặc mã làm; bài báo ghi 'not by a person'; không báo độ tin cậy nội bộ của một người kiểm."
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -2667,8 +2674,14 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
-   "history": [],
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-12-09T23:26:04+07:00",
+     "event": "human_done",
+     "note": "Người dùng xác nhận 09/12/2026: đã đăng ký tham dự FMC"
+    }
+   ],
    "note": "",
    "source": "plan",
    "extra_depends": []
@@ -4705,12 +4718,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T10:48:47+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-09T23:25:59+07:00",
+     "event": "human_done",
+     "note": "Người dùng xác nhận 09/12/2026 trong chat"
     }
    ],
    "note": "",
@@ -4791,12 +4809,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-10-26T11:00:31+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-09T23:25:58+07:00",
+     "event": "human_done",
+     "note": "Người dùng xác nhận 09/12/2026 trong chat"
     }
    ],
    "note": "",
@@ -4856,12 +4879,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-11-18T13:21:28+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-09T23:25:58+07:00",
+     "event": "human_done",
+     "note": "Người dùng xác nhận 09/12/2026 trong chat"
     }
    ],
    "note": "",
@@ -5251,6 +5279,49 @@
     {
      "t": "2026-12-08T00:46:34+07:00",
      "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T5.6P": {
+   "id": "T5.6P",
+   "title": "Đối chứng dương cho nhánh Claude (Addendum 5 A5.8): 242 prompt PC × Haiku 5.5, Sonnet 5.5 qua Message Batches",
+   "phase": "P5",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [],
+   "outputs": [
+    "data/runs/claude/raw/posctl_claude_haiku_5_5.jsonl",
+    "data/runs/claude/raw/posctl_claude_sonnet_5_5.jsonl"
+   ],
+   "acceptance": "Mỗi mô hình 242/242 dòng (hoặc lỗi/từ chối API ghi rõ); sổ API ≤ 40 USD",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Tệp yêu cầu data/runs/claude/posctl (prompts trùng băm 360da56a với PC của mô hình mở), đã ghim trong configs/registered_inputs.yaml [runs]. Chạy: python -m vnsoc.run.claude_arm --model-key <m> --requests data/runs/claude/posctl/requests.jsonl --out data/runs/claude/raw/posctl_<m>.jsonl --task T5.6P. Không đọc nội dung trước mở khóa.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "done",
+   "history": [
+    {
+     "t": "2026-12-09T23:27:28+07:00",
+     "event": "add",
+     "note": ""
+    },
+    {
+     "t": "2026-12-09T23:27:28+07:00",
+     "event": "start",
+     "note": ""
+    },
+    {
+     "t": "2026-12-09T23:32:28+07:00",
+     "event": "done",
      "note": ""
     }
    ],
