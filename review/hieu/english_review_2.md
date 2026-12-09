@@ -21,6 +21,8 @@ Sau lượt đầu (09/12), tác giả chính đưa vào `main` các commit `a28
 | Methods dòng 238 viết lại câu đối chứng dương và câu GT-FENG (`3e1362e`) | Cập nhật phần trích dẫn trong lý do của G2, R2, R5 và L3. |
 | Không đổi: câu Gốc của G1, G3–G4, F3–F5, R1–R7, L2–L11, L13–L14 và X2 | Chỉ đổi số dòng. **L3 và L9 vẫn còn mâu thuẫn** (đã kiểm lại trên `228fe4f`). |
 
+Hai mâu thuẫn L3 và L9 và bốn mục G1, R3, L5, L7 được rà lại trên bản `c9e3554`, còn nguyên ở `main` tại `6501b3b`.
+
 ## Tóm tắt
 
 | Phần | Số mục | Nổi bật |
@@ -42,7 +44,7 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 ### G1 · Dòng 47 · Hỏi tác giả (dời trích dẫn)
 - **Gốc:** `A general framework for such attribution adds that a wrong value shared by two documented rules cannot be attributed to either from the answer alone`
 - **Đề xuất:** `A general framework for such attribution [@feng2026gtfeng] adds that a wrong value shared by two documented rules cannot be attributed to either from the answer alone`
-- **Lý do:** khung GT-FENG được giới thiệu và nêu hai ý mà chưa có trích dẫn; `[@feng2026gtfeng]` chỉ xuất hiện ở cuối câu sau ("In its Medicaid instance…"). Người đọc không biết câu này nói về bài nào, nhất là khi câu trước vừa trích `feng2026rightnumber` (cùng tác giả). Có thể giữ trích dẫn ở cuối câu sau, hoặc bỏ nó ở đó nếu thêm vào đây.
+- **Lý do:** khung GT-FENG được giới thiệu và nêu hai ý mà chưa có trích dẫn; `[@feng2026gtfeng]` chỉ xuất hiện ở cuối câu sau ("In its Medicaid instance…"). Người đọc không biết câu này nói về bài nào, nhất là khi câu trước vừa trích `feng2026rightnumber` (cùng tác giả). Đặt trích dẫn ở chỗ giới thiệu khung. Nếu dời trích dẫn, có thể bỏ lần lặp ở cuối câu ví dụ liền sau.
 
 ### G2 · Dòng 47 · Tùy chọn
 - **Gốc:** `and it corrects rule matches against nearby-value perturbations.`
@@ -105,7 +107,7 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 
 ### R3 · Dòng 401 · Nên sửa
 - **Gốc:** `What does not transfer is the corpus work: locating official documents, reconstructing supersession chains and checking extracted values, which is the labor-intensive part.`
-- **Đề xuất:** `What does not transfer is the corpus work, which is the labor-intensive part: locating official documents, reconstructing supersession chains and checking extracted values.`
+- **Đề xuất:** `Each new setting requires the labor-intensive work of locating official documents, reconstructing supersession chains, and checking extracted values.`
 - **Lý do:** "which" đứng sau "checking extracted values" nên đọc như chỉ việc kiểm giá trị là tốn công, trong khi ý là cả phần dựng kho.
 
 ### R4 · Dòng 401 · Tùy chọn (nhất quán)
@@ -143,8 +145,8 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 
 ### L3 · Dòng 411 · Hỏi tác giả (mâu thuẫn với Discussion và Methods)
 - **Gốc:** `only H2 and H1 with borrowed decoys (sensitivity analysis g), whose decoys are documented values, bear on whether the excess is specific to foreign systems.`
-- **Đề xuất:** `only H2, H1 with borrowed decoys (sensitivity analysis g; borrowed decoys are documented values) and, in part, the positive control bear on whether the excess is specific to foreign systems.`
-- **Lý do:** (1) Discussion (dòng 391) vẫn viết rằng chính hạn chế này (mồi không tách được nguồn nước ngoài với giá trị quen thuộc) được "the positive control addresses in part"; Methods (dòng 238) cũng nêu mục đích đó. Đã kiểm lại ở `228fe4f`: cả hai câu còn nguyên. Limitations nói "only H2 and H1 with borrowed decoys" nên mâu thuẫn. (2) "whose decoys" bám cả vào H2, mà H2 không có mồi vay. Nếu tác giả cho rằng đối chứng dương không trả lời câu hỏi này thì nên sửa câu ở Discussion thay vì ở đây.
+- **Đề xuất:** `H2 and the borrowed-decoy analysis (sensitivity analysis g) probe specificity to foreign systems. The positive control tests whether explicitly naming a foreign guideline elicits its recorded value.`
+- **Lý do:** Methods dòng 238 dùng đối chứng dương để xét mô hình có nêu được giá trị khi gọi tên chuẩn. Discussion dòng 391 nói đối chứng chỉ giải quyết một phần giới hạn. Tách hai câu làm rõ vai trò của từng phép kiểm; khi thay đoạn này, đổi dấu chấm phẩy đứng trước đoạn Gốc thành dấu chấm.
 
 ### L4 · Dòng 411 · Tùy chọn
 - **Gốc:** `H1 therefore shows an excess of guideline-documented over matched undocumented values.`
@@ -153,8 +155,8 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 
 ### L5 · Dòng 409 · Nên sửa
 - **Gốc:** `No physician took part: no physician checked the atoms, counterparts, decoys, questions or grades, the clinical variables planned in the protocol were not collected, and statements about clinical context come from the AI audit or from code surrogates, so some recorded conflicts may be clinically immaterial.`
-- **Đề xuất:** `No physician took part: no physician checked the atoms, counterparts, decoys, questions or grades; the clinical variables planned in the protocol were not collected; and statements about clinical context come from the AI audit or from code surrogates, so some recorded conflicts may be clinically immaterial.`
-- **Lý do:** sau dấu hai chấm có ba mệnh đề nối bằng dấu phẩy, mà mệnh đề đầu đã chứa danh sách có dấu phẩy, nên "questions or grades, the clinical variables …" đọc như danh sách còn tiếp. Dấu chấm phẩy tách đúng ba ý.
+- **Đề xuất:** `No physician reviewed the atoms, counterparts, decoys, questions, or grades. The study did not collect the clinical variables specified in the protocol. Statements about clinical context rely on the AI audit or code surrogates, so some recorded conflicts may be clinically immaterial.`
+- **Lý do:** Tách ba ý về phạm vi bác sĩ tham gia, biến lâm sàng và nguồn đánh giá ngữ cảnh. Giữ nguyên hệ quả về các xung đột có thể ít ý nghĩa lâm sàng.
 
 ### L6 · Dòng 409 · Hỏi tác giả (kiểm mẫu số ở bài gốc)
 - **Gốc:** `LLMs asked to find discrepancies between two guideline systems have hallucinated about a quarter to nearly a third of them [@yang2026nccnesmo].`
@@ -163,7 +165,7 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 
 ### L7 · Dòng 413 · Nên sửa
 - **Gốc:** `biasing Δ toward H1 [@feng2026rightnumber], one of the two biases for which the symmetric strict-L4 and errata analyses enter the reporting rule.`
-- **Đề xuất:** `biasing Δ toward H1 [@feng2026rightnumber]. This is one of the two biases for which the symmetric strict L4 and errata analyses enter the reporting rule.`
+- **Đề xuất:** `biasing Δ toward support for H1 [@feng2026rightnumber]. This bias is one of two covered by the reporting rule that incorporates the symmetric strict L4 and errata analyses.`
 - **Lý do:** cụm đồng vị "one of the two biases…" treo sau trích dẫn, ở cuối một câu đã dài. Ngoài ra "strict-L4" có gạch nối, còn Textbox 3, Table 4 và dòng 216 đều viết "symmetric strict L4".
 
 ### L8 · Dòng 413 · Tùy chọn
@@ -173,7 +175,7 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 
 ### L9 · Dòng 405 · Hỏi tác giả (mâu thuẫn nhẹ với Methods)
 - **Gốc:** `A1 is a controlled probe with one prompt wording per language, and A6 and RQ4 were not run.`
-- **Đề xuất:** `A1 is a controlled probe with one prompt wording per language, and A4–A6 and RQ4 were not run.`
+- **Đề xuất:** `A1 is a controlled probe with one fixed prompt wording per language. Conditions A4–A6 were not run, and exploratory RQ4 was not evaluated.`
 - **Lý do:** Methods (dòng 163), chú thích Figure 1 (dòng 83), Textbox 1 (dòng 88), danh sách điểm sai khác so với đăng ký (dòng 250) và danh mục viết tắt (dòng 455) đều nói A4, A5 và A6 bị DR6 cắt. Đã kiểm lại ở `228fe4f`: mâu thuẫn còn nguyên. Chỉ nêu A6 khiến người đọc tưởng A4–A5 có chạy. Nếu tác giả cố ý chỉ nêu A6 (vì tình huống bệnh viện gần thực tế nhất) thì nên nói lý do đó.
 
 ### L10 · Dòng 407 · Tùy chọn

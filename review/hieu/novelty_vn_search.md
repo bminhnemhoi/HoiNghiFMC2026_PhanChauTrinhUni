@@ -139,17 +139,15 @@ Phạm vi tìm gồm các truy vấn, trang kết quả và tài liệu công kh
 
 ---
 
-## 4. Đóng vai “Reviewer 2”: ba phản bác mạnh nhất
+## 4. Reviewer 2
 
-Bản nháp để Hiếu duyệt. Các điểm dưới đây đối chiếu Introduction, Methods và Discussion ở `c9e3554`.
+Đối chiếu theo `manuscript/main.md` ở `c9e3554`, bản nội dung vẫn dùng trên `main` tại `6501b3b`.
 
-**R2-1. Chênh lệch H1 có chứng minh được sai lệch riêng về chuẩn nước ngoài?** Giá trị trong hướng dẫn nước ngoài có thể quen thuộc hơn mồi chưa được ghi nhận cho khuyến cáo đó; một giá trị của hướng dẫn Việt Nam ngoài kho cũng có thể bị xếp vào nhóm khớp nước ngoài. Đối chứng dương cho thấy mô hình có thể nêu giá trị khi được gọi tên nguồn, còn H2 và mồi vay giúp đánh giá tính đặc hiệu. Hãy trình bày các kết quả này cạnh H1 và giới hạn cách diễn giải ở mức trùng giá trị với nguồn được ghi nhận, như Limitations đã nêu (dòng 411–413).
+**R2-1. H1 có phân biệt được sai lệch về chuẩn nước ngoài với ưu tiên giá trị quen thuộc?** Các mồi được ghép theo loại, đơn vị và khoảng cách, nhưng những tiêu chí này chưa đo mức độ quen thuộc; giá trị trùng chuẩn nước ngoài cũng có thể xuất hiện trong hướng dẫn Việt Nam ngoài kho. Đề nghị báo H1 cạnh H2, mồi vay và đối chứng dương, đồng thời nêu rõ đối chứng dương cho biết mô hình có nêu được giá trị khi gọi tên nguồn (Methods dòng 143–147 và 238, Limitations dòng 411–413).
 
-**R2-2. H1 nhạy đến đâu với lỗi của chuẩn tham chiếu và bộ chấm?** Bộ chấm quyết định nhãn bằng mã, nhưng ngữ cảnh dân số và nhãn tham chiếu dựa nhiều vào các lượt kiểm cùng họ mô hình; kiểm định bộ chấm đã trượt hai lần và có rất ít trường hợp L4 hoặc khớp mồi (Methods, dòng 186–194). Cần đặt ước lượng gốc cạnh phân tích hiệu chỉnh của kiểm nhãn, nêu rõ ngưỡng sai nhãn có thể đảo diễn giải, và tách kiểm mẫu của đồng tác giả khỏi thẩm định lâm sàng.
+**R2-2. Chênh lệch H1 có bền vững trước sai nhãn không cân xứng giữa L4 và mồi?** Kiểm định bộ chấm trượt hai lần và có rất ít trường hợp khớp mồi hoặc L4. Vì nhãn kiểm định do cùng họ mô hình tạo ra, các lượt kiểm có thể bỏ sót hai loại sai nhãn với tỷ lệ khác nhau. Đề nghị báo riêng PPV và độ nhạy của hai tín hiệu, kèm ước lượng H1 đã hiệu chỉnh và ngưỡng sai nhãn có thể làm đổi kết luận, cạnh kết quả đối chiếu của đồng tác giả (Methods dòng 186–194).
 
-**R2-3. Phạm vi kết luận còn hẹp; phần nào thực sự mở rộng bằng chứng đã có?** Phân tích xác nhận dùng ba mô hình nhỏ lượng tử 4-bit trên mẫu giàu xung đột; nhánh Claude là khám phá và câu hỏi có thể thiên về cách diễn đạt của họ mô hình đã hỗ trợ soạn chúng. Nên đặt đóng góp vào phép so sánh ở cấp giá trị, mồi đăng ký trước và câu hỏi về giá trị còn tồn tại khi cung cấp đúng đoạn hướng dẫn ở A3. Khi báo A3, cần ghi rõ mẫu số và nhóm mô hình để người đọc biết kết luận áp dụng ở đâu (Introduction dòng 69–71; Limitations dòng 405–407).
-
-Hai mâu thuẫn từ bản soát tiếng Anh vẫn còn ở `c9e3554`: Limitations chưa nhắc vai trò một phần của đối chứng dương (L3) và chỉ nêu A6 trong các điều kiện A4–A6 đã bỏ (L9). L1 về mẫu bản ghi nước ngoài đã được sửa. Chi tiết trong `english_review_2.md`.
+**R2-3. Chứng nhận RQ3 còn bao phủ bao nhiêu câu hỏi khi tính cả các lần mô hình tự từ chối?** Cận rủi ro áp dụng cho kho câu hỏi đóng băng, với phần bao phủ được chọn trên các câu mà mô hình đã nêu giá trị; một mô hình có thể có cận tốt nhưng trả lời ít câu khi tính trên toàn bộ yêu cầu. Đề nghị báo độ bao phủ toàn bộ cạnh cận rủi ro, kèm tỷ lệ câu sai lặp lại trong nhóm đồng thuận và kết quả riêng trên hướng dẫn chưa thấy, vì đó là ba yếu tố người dùng cần để đánh giá phạm vi áp dụng (Methods dòng 242 và Multimedia Appendix 6 §11).
 
 ---
 
