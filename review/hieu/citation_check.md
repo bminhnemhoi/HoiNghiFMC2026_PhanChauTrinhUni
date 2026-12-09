@@ -70,7 +70,7 @@ Không có thay đổi nào so với kết luận ngày 08/12.
 - Cả bốn mục vẫn `checked_by_human: false`, đúng với tình trạng dòng xác nhận bên dưới còn trống.
 - Số dòng: câu trích Holm và Korn nay ở `main.md:220` (ở bản đọc đầu là `main.md:210`).
 
-### Xác nhận kết quả đối chiếu nguồn
+### Kết quả đối chiếu nguồn (có hỗ trợ AI)
 
 > Đối chiếu ngày 10/12/2026: **4/4 trích dẫn khớp thông tin thư mục**. Holm được kiểm qua bản sao USP. Korn khớp hồ sơ chính thức của Statistics Canada. Qwen hiển thị đúng nội dung sau khi chuyển sang địa chỉ mới.
 

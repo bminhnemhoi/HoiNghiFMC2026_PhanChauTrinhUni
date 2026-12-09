@@ -77,7 +77,7 @@ Nhập truy vấn trực tiếp vào các ô tìm kiếm trong trình duyệt Or
 **Đối chiếu bổ sung với các truy vấn về phác đồ và Bộ Y tế:**
 
 - **Vistral-7B Medical Vietnamese.** Model card công khai nói dữ liệu huấn luyện được dựng từ 13 phác đồ điều trị của Bộ Y tế. Tác giả báo cáo perplexity và ROUGE trên tập kiểm tra nội bộ (181 mẫu, ROUGE trên 50 mẫu), cũng như chấm bằng mô hình; chưa thấy phép đo độ khớp từng giá trị với văn bản hiện hành hay truy giá trị sai theo nguồn. Đây là kết quả tự báo cáo của dự án. [Model card](https://huggingface.co/Ethan2004/vistral-7b-medical-vi).
-- **Nguyen Thi Dieu và Le Ngoc (Frontiers in Digital Health, 2026), IMKE.** Dùng hướng dẫn Bộ Y tế làm nguồn xây dựng kiến trúc đồ thị tri thức y học tích hợp. Toàn văn minh họa luồng dữ liệu qua ba tình huống mô phỏng và xác định chưa đánh giá hệ thống đã huấn luyện. [Bài báo](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1928965/full).
+- **Nguyen Thi Dieu A và Le Ngoc H (Frontiers in Digital Health, 2026), IMKE.** Dùng hướng dẫn Bộ Y tế làm nguồn xây dựng kiến trúc đồ thị tri thức y học tích hợp. Bài minh họa luồng dữ liệu qua ba tình huống mô phỏng. Việc đánh giá hệ thống đã huấn luyện vẫn là hướng nghiên cứu tiếp theo. [Bài báo](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1928965/full).
 
 ### 1.4 Ý nghĩa cho câu “lần đầu tiên” của bài
 
@@ -141,7 +141,7 @@ Phạm vi tìm gồm các truy vấn, trang kết quả và tài liệu công kh
 
 ## 4. Reviewer 2
 
-Đối chiếu theo `manuscript/main.md` ở `c9e3554`, bản nội dung vẫn dùng trên `main` tại `6501b3b`.
+Ba phản bác dưới đây là bản nháp có hỗ trợ AI, dựa trên `manuscript/main.md` ở `c9e3554` (nội dung không đổi tại `6501b3b`). Nhận định cá nhân của Hiếu sẽ được bổ sung sau khi Hiếu đọc lại bản thảo.
 
 **R2-1. H1 có phân biệt được sai lệch về chuẩn nước ngoài với ưu tiên giá trị quen thuộc?** Các mồi được ghép theo loại, đơn vị và khoảng cách, nhưng những tiêu chí này chưa đo mức độ quen thuộc; giá trị trùng chuẩn nước ngoài cũng có thể xuất hiện trong hướng dẫn Việt Nam ngoài kho. Đề nghị báo H1 cạnh H2, mồi vay và đối chứng dương, đồng thời nêu rõ đối chứng dương cho biết mô hình có nêu được giá trị khi gọi tên nguồn (Methods dòng 143–147 và 238, Limitations dòng 411–413).
 

@@ -107,7 +107,7 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 
 ### R3 · Dòng 401 · Nên sửa
 - **Gốc:** `What does not transfer is the corpus work: locating official documents, reconstructing supersession chains and checking extracted values, which is the labor-intensive part.`
-- **Đề xuất:** `Each new setting requires the labor-intensive work of locating official documents, reconstructing supersession chains, and checking extracted values.`
+- **Đề xuất:** `Each new setting requires the labor-intensive work of locating official documents, reconstructing supersession chains and checking extracted values.`
 - **Lý do:** "which" đứng sau "checking extracted values" nên đọc như chỉ việc kiểm giá trị là tốn công, trong khi ý là cả phần dựng kho.
 
 ### R4 · Dòng 401 · Tùy chọn (nhất quán)
@@ -155,7 +155,7 @@ Hai mục mâu thuẫn còn lại (L3, L9) không chỉ là câu chữ: một ph
 
 ### L5 · Dòng 409 · Nên sửa
 - **Gốc:** `No physician took part: no physician checked the atoms, counterparts, decoys, questions or grades, the clinical variables planned in the protocol were not collected, and statements about clinical context come from the AI audit or from code surrogates, so some recorded conflicts may be clinically immaterial.`
-- **Đề xuất:** `No physician reviewed the atoms, counterparts, decoys, questions, or grades. The study did not collect the clinical variables specified in the protocol. Statements about clinical context rely on the AI audit or code surrogates, so some recorded conflicts may be clinically immaterial.`
+- **Đề xuất:** `No physician reviewed the atoms, counterparts, decoys, questions or grades. The study did not collect the clinical variables specified in the protocol. Statements about clinical context rely on the AI audit or code surrogates, so some recorded conflicts may be clinically immaterial.`
 - **Lý do:** Tách ba ý về phạm vi bác sĩ tham gia, biến lâm sàng và nguồn đánh giá ngữ cảnh. Giữ nguyên hệ quả về các xung đột có thể ít ý nghĩa lâm sàng.
 
 ### L6 · Dòng 409 · Hỏi tác giả (kiểm mẫu số ở bài gốc)

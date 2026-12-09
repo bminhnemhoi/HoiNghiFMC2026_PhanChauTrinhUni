@@ -113,7 +113,7 @@ Hai cột cuối ghi lượt đối chiếu nguồn ngày 10/12/2026 có hỗ tr
 
 Cả 20 định danh và tiêu đề khớp với nguồn đối chiếu. Năm hàng có cập nhật về nội dung hoặc thông tin tác giả: Zhang (chấm chéo định lượng), Wang–Chen (chữ đầu tên), Nguyen & Nguyen (vai trò hướng dẫn Bộ Y tế), HealMed (số tác giả và thành phần nhóm duyệt) và bài MIR (phạm vi thứ hạng của ba mô hình lớn hơn).
 
-### 6.3 Xác nhận kết quả đối chiếu nguồn
+### 6.3 Kết quả đối chiếu nguồn (có hỗ trợ AI)
 
 > Đối chiếu ngày 10/12/2026: **20/20 định danh và tiêu đề khớp**. Bảng §6 có năm mục bổ sung hoặc sửa chi tiết (5, 6, 13, 16 và 19). Bài 20 được đối chiếu trên trang JMIR sau khi đường dẫn DOI tải quá thời gian.
 
