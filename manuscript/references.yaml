@@ -1370,3 +1370,14 @@
   group: moi
   overlap: thap
   note: 'Lỗi chung do đáp án chuẩn, teacher và giám khảo; giám khảo LLM ưu ái mô hình cùng hãng. Dùng cho giới hạn kiểm tra bằng AI cùng họ Claude. Đọc tóm tắt arXiv.'
+- key: okay2026cchd
+  title: 'Clinical Safety and Guideline Adherence of Large Language Models in Neonatal Critical Congenital Heart Disease Screening: A Bilingual Scenario-Based Evaluation'
+  authors: Okay ZÜ, Okay B, Aslan MT
+  year: 2026
+  venue: OSF Registries (preregistration, created 12 November 2026)
+  doi: 10.17605/osf.io/5ak4r
+  checked_by_human: false
+  source: Hiếu (PR #6, review/hieu/lit_survey.md) 2026-12-08; DataCite kiểm lại 2026-12-09
+  group: moi
+  overlap: vua
+  note: 'Đăng ký trước, chưa có kết quả: ChatGPT, Claude, Gemini; 200 tình huống tổng hợp tiếng Thổ Nhĩ Kỳ và tiếng Anh; chuẩn tham chiếu từ thuật toán AAP 2025, đối chiếu hướng dẫn sàng lọc quốc gia Thổ Nhĩ Kỳ; xét lỗi theo thuật toán cũ. Không mồi, không truy nguồn từng giá trị. Mô tả lấy từ bản ghi DataCite.'

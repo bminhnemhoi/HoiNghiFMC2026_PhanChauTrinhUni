@@ -87,7 +87,7 @@
 
 ### 5b. Description of the data points
 - **Item:** quantitative and qualitative description of the data (source, languages, countries of origin).
-- **Where:** Results, Corpus, Atoms and Questions; Table 2; Figure 1; Multimedia Appendix 3 (§1.4 document catalogue, §2.1 atom content, §3.1 foreign value store).
+- **Where:** Results, Corpus, Atoms and Questions; Table 2; Figure 1A; Multimedia Appendix 3 (§1.4 document catalogue, §2.1 atom content, §3.1 foreign value store).
 - **Status:** Reported (pre-run counts from the registry; Table 2 and the catalogue generated at build).
 
 ### 5c. Dates of the oldest and newest text items
