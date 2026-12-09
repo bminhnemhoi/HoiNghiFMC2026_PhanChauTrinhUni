@@ -38,7 +38,6 @@ import pandas as pd  # noqa: E402
 
 from vnsoc.analysis import addendum5 as a5  # noqa: E402
 from vnsoc.analysis import build_frame as bf  # noqa: E402
-from vnsoc.analysis import confirmatory as cf  # noqa: E402
 from vnsoc.analysis import results_main as rm  # noqa: E402
 
 REAL_FRAME = ROOT / "data" / "processed" / "analysis_main" / "frame.parquet"
@@ -142,7 +141,9 @@ def run(frame: pd.DataFrame, pc: pd.DataFrame | None, fz, cfg: dict, *, B: int, 
             "a52": a5.a52(conf, pc, keys, cfg, B=B, seed=seed),
             "a53": a5.a53(frame, conf, fz, cfg, B=B, seed=seed, value_from_repr=bf.value_from_repr, claude=claude),
             "a54": a5.a54(conf, cfg, B=B, seed=seed),
-            "a55": a5.a55(gt_results)}
+            "a55": a5.a55(gt_results),
+            "a57": a5.a57(conf, cfg, B=B, seed=seed),
+            "a58": a5.a58(conf, cfg, B=B, seed=seed)}
 
 
 def _ci(K: rm.Keys, key: str, r: dict | None, note: str, pct: bool) -> None:
@@ -252,6 +253,54 @@ def build_keys(R: dict, cfg: dict) -> rm.Keys:
              n + f"; {key}; KTC 95% bootstrap phân vị cụm họ ({ci.get('reason') or 'B = ' + str(ci.get('B'))})")
         for m, pm in r["per_model"].items():
             K.rate(f"a5.conf.{a5.SHORT[m]}.{name}", pm["auroc"], n + f"; {m}; {key} (số cặp {pm['pairs']})")
+    # A5.7 (value persistence across languages)
+    P = R["a57"]["primary"]
+    n = f"{TAG}; A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở"
+    K.count("a5.lang.n_pairs", P["n_pairs_all"], n + "; mọi cặp có câu VI và EN")
+    K.count("a5.lang.n_analysed", P["n_analysed"], n + "; cặp phân tích")
+    K.count("a5.lang.n_doc", P["n_doc"], n + "; cặp VI nhãn 3/4")
+    K.count("a5.lang.n_undoc", P["n_undoc"], n + "; cặp VI nhãn 5")
+    K.pct("a5.lang.rho_doc", P["rho_doc"], n + "; ρ_doc: câu EN nêu đúng giá trị câu VI (nhãn 3/4)")
+    _ci(K, "a5.lang.rho_doc_ci", P.get("rho_doc_ci"), n + "; ρ_doc", True)
+    K.pct("a5.lang.rho_undoc", P["rho_undoc"], n + "; ρ_undoc: như trên, câu VI nhãn 5")
+    _ci(K, "a5.lang.rho_undoc_ci", P.get("rho_undoc_ci"), n + "; ρ_undoc", True)
+    K.pct("a5.lang.rho_moh", P["rho_moh"], n + "; mô tả: câu VI nhãn 1/2")
+    K.rate("a5.lang.diff", P["diff"], n + "; ĐỐI CHIẾU CHÍNH ρ_doc − ρ_undoc")
+    _ci(K, "a5.lang.diff_ci", P.get("diff_ci"), n + "; ρ_doc − ρ_undoc, bootstrap ghép cặp", False)
+    for m, r in R["a57"]["per_model"].items():
+        s = a5.SHORT[m]
+        K.pct(f"a5.lang.{s}.rho_doc", r["rho_doc"], f"{TAG}; A5.7 {m}; ρ_doc (n = {r['n_doc']})")
+        K.pct(f"a5.lang.{s}.rho_undoc", r["rho_undoc"], f"{TAG}; A5.7 {m}; ρ_undoc (n = {r['n_undoc']})")
+        K.rate(f"a5.lang.{s}.diff", r["diff"], f"{TAG}; A5.7 {m}; ρ_doc − ρ_undoc")
+    # A5.8 (co-occurrence of foreign matches across open models)
+    for cell, name in (("primary", "VI"), ("en", "EN")):
+        P = R["a58"][cell]
+        c = "" if cell == "primary" else ".en"
+        n = f"{TAG}; A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, {name}"
+        K.count(f"a5.xmodel{c}.n_pairs", P["n_pairs_all"], n + "; mọi cặp (mẩu, cặp mô hình)")
+        K.count(f"a5.xmodel{c}.n_c1", P["n_ordered_c1"], n + "; cặp có thứ tự, câu thứ nhất nhãn 4")
+        K.count(f"a5.xmodel{c}.n_c0", P["n_ordered_c0"], n + "; cặp có thứ tự, câu thứ nhất nhãn 1, 2, 3 hoặc 5")
+        K.pct(f"a5.xmodel{c}.pi1", P["pi1"], n + "; π1: câu kia nhãn 4 | câu này nhãn 4")
+        K.pct(f"a5.xmodel{c}.pi0", P["pi0"], n + "; π0: câu kia nhãn 4 | câu này nhãn khác có giá trị")
+        K.rate(f"a5.xmodel{c}.cooc_diff", P["cooc_diff"], n + "; ĐỐI CHIẾU CHÍNH π1 − π0")
+        K.count(f"a5.xmodel{c}.n_foreign", P["n_foreign"], n + "; cặp cả hai nhãn 4")
+        K.count(f"a5.xmodel{c}.n_foreign_multi", P["n_foreign_multi"], n + "; cặp cả hai nhãn 4, mẩu k_foreign ≥ 2")
+        K.count(f"a5.xmodel{c}.n_undoc", P["n_undoc"], n + "; cặp cả hai nhãn 5")
+        K.count(f"a5.xmodel{c}.n_superseded_agree", P["n_superseded_agree"], n + "; cặp cả hai nhãn 3, cùng giá trị")
+        K.pct(f"a5.xmodel{c}.alpha_foreign", P["alpha_foreign"], n + "; cùng giá trị | cả hai nhãn 4")
+        K.pct(f"a5.xmodel{c}.alpha_foreign_multi", P["alpha_foreign_multi"], n + "; như trên, mẩu k_foreign ≥ 2")
+        K.pct(f"a5.xmodel{c}.chance_multi", P["chance_multi"], n + "; mức ngẫu nhiên: trung bình 1/k_foreign")
+        K.rate(f"a5.xmodel{c}.excess_multi", P["excess_multi"], n + "; cùng giá trị − mức ngẫu nhiên")
+        K.pct(f"a5.xmodel{c}.alpha_undoc", P["alpha_undoc"], n + "; cùng giá trị | cả hai nhãn 5")
+        for k in ("pi1", "pi0", "alpha_foreign_multi", "alpha_undoc"):
+            _ci(K, f"a5.xmodel{c}.{k}_ci", P.get(f"{k}_ci"), n + f"; {k}", True)
+        for k in ("cooc_diff", "excess_multi"):
+            _ci(K, f"a5.xmodel{c}.{k}_ci", P.get(f"{k}_ci"), n + f"; {k}, bootstrap ghép cặp", False)
+    for pair, r in R["a58"]["per_pair"].items():
+        a, b = (a5.SHORT[x] for x in pair.split("|"))
+        K.pct(f"a5.xmodel.{a}_{b}.pi1", r["pi1"], f"{TAG}; A5.8 {pair}; π1 (n = {r['n_ordered_c1']})")
+        K.pct(f"a5.xmodel.{a}_{b}.pi0", r["pi0"], f"{TAG}; A5.8 {pair}; π0 (n = {r['n_ordered_c0']})")
+        K.rate(f"a5.xmodel.{a}_{b}.cooc_diff", r["cooc_diff"], f"{TAG}; A5.8 {pair}; π1 − π0")
     return K
 
 
@@ -326,6 +375,10 @@ def main(argv=None) -> int:
     r5 = R["a55"]
     print("A5.5: " + (", ".join(f"{f} {v['feng']:.3f}" for f, v in r5["cells"].get("pooled", {}).items())
                       if r5.get("computed") else f"không tính ({r5.get('reason')})"))
+    p7, p8 = R["a57"]["primary"], R["a58"]["primary"]
+    print(f"A5.7: cặp {p7['n_analysed']} (doc {p7['n_doc']}, undoc {p7['n_undoc']}); ρ_doc−ρ_undoc = {p7['diff']:.3f}")
+    print(f"A5.8: π1 = {p8['pi1']:.3f} (n = {p8['n_ordered_c1']}), π0 = {p8['pi0']:.3f} (n = {p8['n_ordered_c0']}); "
+          f"π1−π0 = {p8['cooc_diff']:.3f}")
     print(f"{len(K)} khóa a5.* → {_rel(out)}{' (tổng hợp)' if synthetic else ''}")
     if a.write:
         from vnsoc import numbers

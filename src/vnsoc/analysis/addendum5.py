@@ -1,4 +1,4 @@
-"""Addendum 5 (EXPLORATORY): A5.1-A5.4 of review/novelty_ceiling_2026-12-08.md §2, fixed on 8/12/2026 after the main
+"""Addendum 5 (EXPLORATORY): A5.1-A5.4 (and A5.7-A5.8, added 10/12/2026) of review/novelty_ceiling_2026-12-08.md §2, fixed on 8/12/2026 after the main
 runs started and before the unlock event (no main-study output graded or opened). Pure functions on the analysis frame
 of vnsoc.analysis.build_frame; constants in configs/addendum5.yaml; the driver is scripts/analysis/addendum5.py (it
 alone calls vnsoc.numbers.put). Nothing here changes H1-H4, RQ3, an analysis set, a decision or reporting rule. Every
@@ -43,11 +43,20 @@ A5.4  confidence of foreign-value answers. Greedy Vietnamese A1 short answers of
       models with at least one pair. PRIMARY: pooled AUROC_F, read against 0.5. Secondary: the same against label 5
       (AUROC_U) and against decoy matches (labels 3-5, decoy_match; only with at least decoy_min such answers pooled).
       Missing log-probabilities are reported by label and model.
+A5.7  value persistence across languages (added 10/12/2026, before the unlock event). A5.1 with language as the step:
+      (model, atom) pairs of the H1 set with greedy A1 short answers in Vietnamese and English; rho_doc, rho_undoc
+      and the paired difference as in A5.1 (Vietnamese label decides the group). PRIMARY: rho_doc - rho_undoc.
+A5.8  co-occurrence of foreign matches across open models (added 10/12/2026, before the unlock event). Per H1 atom,
+      every pair of open models with greedy Vietnamese A1 short answers, read both ways, value-stating labels 1-5 only:
+      PRIMARY pi1 - pi0, where pi1 = P(the other model's answer is label 4 | this one is label 4) and pi0 = the same
+      given another value-stating label (paired family bootstrap). Descriptive: identical values among pairs where both
+      are label 4 (on atoms with k_foreign >= 2, against the chance level mean 1/k_foreign) and where both are label 5;
+      per model pair and English.
 """
 from __future__ import annotations
 
 import math
-from collections import Counter, defaultdict
+from collections import Counter
 from collections.abc import Callable, Iterable, Mapping, Sequence
 from dataclasses import replace
 
@@ -165,6 +174,7 @@ def paired_diff_ci(cl: Sequence, num1, den1, num0, den0, *, B: int, seed: int, l
 # ------------------------------------------------------------------ A5.1 value persistence
 def persistence_pairs(conf: pd.DataFrame, *, to_condition: str = "A3", from_condition: str = "A1",
                       language: str = "vi", models: Iterable[str], unit_set: str = "in_h3",
+                      to_language: str | None = None,
                       questions: Mapping[str, dict] | None = None, gold_only: bool = False) -> pd.DataFrame:
     """One row per (model, atom) with a greedy short answer at both conditions in `unit_set`: labels, parsed values,
     family, passage flag; gold_only (A2 analogue) keeps 'to' answers whose question has a frozen gold chunk among the
@@ -173,7 +183,7 @@ def persistence_pairs(conf: pd.DataFrame, *, to_condition: str = "A3", from_cond
     keep = ["model", "atom_id", "label", "parsed", "conflict_family", "guideline", "passage_has_alt_value",
             "question_id", "retrieved_ids"]
     a = greedy(conf, from_condition, language, ms)
-    b = greedy(conf, to_condition, language, ms)
+    b = greedy(conf, to_condition, to_language or language, ms)
     a = a[cf._as_bool(a[unit_set])]
     b = b[cf._as_bool(b[unit_set])]
     a = a[[c for c in keep if c in a.columns]]
@@ -268,6 +278,136 @@ def a51(conf: pd.DataFrame, cfg: Mapping, *, questions: Mapping[str, dict], B: i
     out["a2_gold"] = persistence_cell(a2g, ccfg, **kw) | {
         "n_pairs_without_gold_removed": int((~a2["gold_hit"]).sum()) if len(a2) else 0,
         "transitions": transition_table(a2g)}
+    return out
+
+
+# ------------------------------------------------------------------ A5.7 value persistence across languages
+def a57(conf: pd.DataFrame, cfg: Mapping, *, B: int, seed: int) -> dict:
+    """A5.1 machinery with language as the step: the greedy A1 short answer in Vietnamese ('from') against the greedy
+    A1 short answer in English ('to') of the same model and atom, H1 atoms with both questions."""
+    c = cfg["a57"]
+    ms = list(cfg["models"])
+    kw = dict(B=B, seed=seed, min_clusters=int(cfg["small_cluster_min"]))
+    ccfg = dict(c, ci_level=cfg["ci_level"])
+    base = persistence_status(persistence_pairs(conf, to_condition=c["condition"], from_condition=c["condition"],
+                                                language=c["from_language"], to_language=c["to_language"],
+                                                models=ms, unit_set=c["unit_set"]), c)
+    return {"exploratory": True, "models": ms, "primary": persistence_cell(base, ccfg, **kw),
+            "transitions": transition_table(base),
+            "per_model": {m: persistence_cell(base[base["model"].eq(m)], ccfg, ci=False, **kw) for m in ms}}
+
+
+# ------------------------------------------------------------------ A5.8 agreement between open models
+PAIR_KINDS = ("foreign", "undoc", "superseded", "mixed", "other", "no_parsed", "missing")
+
+
+def model_pairs(conf: pd.DataFrame, *, condition: str, language: str, models: Iterable[str], unit_set: str,
+                foreign_label: int = 4, undoc_label: int = 5, superseded_label: int = 3) -> pd.DataFrame:
+    """One row per (atom, unordered pair of models) with a greedy short answer from both: kind (both label 4 =
+    'foreign', both 5 = 'undoc', both 3 = 'superseded', other mixes of 3-5 = 'mixed', any label 1, 2 or 6 = 'other',
+    'no_parsed' when a label 3-5 answer has no parsed value, 'missing' when one is not graded), agree (identical value
+    sets, build_frame.same_values, no tolerance), k_foreign and the family."""
+    ms = sorted(models)
+    g = greedy(conf, condition, language, ms)
+    g = g[cf._as_bool(g[unit_set])].drop_duplicates(["model", "atom_id"])
+    cols = ["atom_id", "model_1", "model_2", "label_1", "label_2", "kind", "agree", "k_foreign", "conflict_family",
+            "guideline"]
+    rows = []
+    for aid, d in g.groupby("atom_id", sort=True):
+        by = {r["model"]: r for r in d.to_dict("records")}
+        present = [m for m in ms if m in by]
+        for i, m1 in enumerate(present):
+            for m2 in present[i + 1:]:
+                r1, r2 = by[m1], by[m2]
+                v1 = answer_values(r1["label"], _parsed(r1["parsed"]))
+                v2 = answer_values(r2["label"], _parsed(r2["parsed"]))
+                agree = False
+                if v1 is MISSING or v2 is MISSING:
+                    kind = "missing"
+                else:
+                    l1, l2 = int(r1["label"]), int(r2["label"])
+                    if not {l1, l2} <= {superseded_label, foreign_label, undoc_label}:
+                        kind = "other"
+                    elif not v1 or not v2:
+                        kind = "no_parsed"
+                    else:
+                        kind = ("foreign" if l1 == l2 == foreign_label else "undoc" if l1 == l2 == undoc_label
+                                else "superseded" if l1 == l2 == superseded_label else "mixed")
+                        agree = bool(same_values(v1, v2))
+                rows.append({"atom_id": aid, "model_1": m1, "model_2": m2, "label_1": r1["label"],
+                             "label_2": r2["label"], "kind": kind, "agree": agree,
+                             "k_foreign": r1.get("k_foreign"), "conflict_family": r1.get("conflict_family"),
+                             "guideline": r1.get("guideline")})
+    return pd.DataFrame(rows, columns=cols)
+
+
+def agreement_cell(p: pd.DataFrame, *, B: int, seed: int, ci: bool = True, level: float = 0.95,
+                   min_clusters: int = cf.MIN_CLUSTERS_BCA, foreign_label: int = 4,
+                   value_labels: Sequence[int] = (1, 2, 3, 4, 5), multi_k_min: int = 2) -> dict:
+    """PRIMARY co-occurrence over ordered model pairs (each unordered pair read both ways), value-stating answers only
+    (labels in value_labels): pi1 = P(second answer label 4 | first label 4), pi0 = P(second label 4 | first another
+    value-stating label), cooc_diff = pi1 - pi0 (paired family bootstrap). Descriptive agreement: alpha_foreign = share
+    with identical value sets among pairs where both are label 4; restricted to atoms with k_foreign >= 2 (where two
+    foreign matches can differ) with the chance level mean(1/k_foreign) and the excess over it; alpha_undoc among pairs
+    where both are label 5."""
+    cnt = Counter(p["kind"])
+    out: dict = {"n_pairs_all": int(len(p)), **{f"n_{k}": int(cnt.get(k, 0)) for k in PAIR_KINDS}}
+    vl = set(int(v) for v in value_labels)
+    l1 = pd.to_numeric(p["label_1"], errors="coerce").to_numpy(float)
+    l2 = pd.to_numeric(p["label_2"], errors="coerce").to_numpy(float)
+    ok = np.isin(l1, list(vl)) & np.isin(l2, list(vl))
+    # ordered pairs: (first, second) = (1, 2) and (2, 1)
+    cl_all = np.concatenate([clusters(p), clusters(p)]) if len(p) else np.array([], dtype=object)
+    first = np.concatenate([l1, l2])
+    second = np.concatenate([l2, l1])
+    ok2 = np.concatenate([ok, ok]).astype(float)
+    c1 = ok2 * (first == foreign_label)
+    c0 = ok2 * (first != foreign_label)
+    y = (second == foreign_label).astype(float)
+    rate = lambda a, b: a / b if b else float("nan")  # noqa: E731
+    out.update({"n_ordered_c1": int(c1.sum()), "n_ordered_c0": int(c0.sum()),
+                "pi1": rate((y * c1).sum(), c1.sum()), "pi0": rate((y * c0).sum(), c0.sum())})
+    out["cooc_diff"] = out["pi1"] - out["pi0"]
+    f = p["kind"].eq("foreign").to_numpy(float)
+    u = p["kind"].eq("undoc").to_numpy(float)
+    ag = p["agree"].astype(float).to_numpy()
+    k = pd.to_numeric(p["k_foreign"], errors="coerce").fillna(1).clip(lower=1).to_numpy(float)
+    fm = f * (k >= multi_k_min)
+    out.update({"k_foreign_agree": int((ag * f).sum()), "k_undoc_agree": int((ag * u).sum()),
+                "n_foreign_multi": int(fm.sum()), "k_foreign_multi_agree": int((ag * fm).sum()),
+                "n_superseded_agree": int((ag * p["kind"].eq("superseded").to_numpy(float)).sum())})
+    out["alpha_foreign"] = rate((ag * f).sum(), f.sum())
+    out["alpha_undoc"] = rate((ag * u).sum(), u.sum())
+    out["alpha_foreign_multi"] = rate((ag * fm).sum(), fm.sum())
+    out["chance_multi"] = rate((fm / k).sum(), fm.sum())
+    out["excess_multi"] = out["alpha_foreign_multi"] - out["chance_multi"]
+    if ci:
+        cl = clusters(p) if len(p) else np.array([], dtype=object)
+        kw = dict(B=B, seed=seed, min_clusters=min_clusters, level=level)
+        out["pi1_ci"] = share_ci(cl_all, y * c1, c1, **kw)
+        out["pi0_ci"] = share_ci(cl_all, y * c0, c0, **kw)
+        out["cooc_diff_ci"] = paired_diff_ci(cl_all, y * c1, c1, y * c0, c0, **kw)
+        out["alpha_foreign_multi_ci"] = share_ci(cl, ag * fm, fm, **kw)
+        out["excess_multi_ci"] = paired_diff_ci(cl, ag * fm, fm, fm / k, fm, **kw)
+        out["alpha_undoc_ci"] = share_ci(cl, ag * u, u, **kw)
+    return out
+
+
+def a58(conf: pd.DataFrame, cfg: Mapping, *, B: int, seed: int) -> dict:
+    c = cfg["a58"]
+    ms = list(cfg["models"])
+    kw = dict(B=B, seed=seed, min_clusters=int(cfg["small_cluster_min"]), level=float(cfg["ci_level"]))
+    lab = dict(foreign_label=int(c["foreign_label"]), undoc_label=int(c["undoc_label"]),
+               superseded_label=int(c["superseded_label"]))
+    base = model_pairs(conf, condition=c["condition"], language=cfg["language"], models=ms, unit_set=c["unit_set"],
+                       **lab)
+    kw |= dict(foreign_label=lab["foreign_label"], value_labels=tuple(c["value_labels"]),
+               multi_k_min=int(c["multi_k_min"]))
+    out: dict = {"exploratory": True, "models": ms, "primary": agreement_cell(base, **kw)}
+    out["per_pair"] = {f"{a}|{b}": agreement_cell(base[base["model_1"].eq(a) & base["model_2"].eq(b)], ci=False, **kw)
+                       for a, b in sorted(set(zip(base["model_1"], base["model_2"])))}
+    en = model_pairs(conf, condition=c["condition"], language="en", models=ms, unit_set=c["unit_set"], **lab)
+    out["en"] = agreement_cell(en, **kw)
     return out
 
 

@@ -602,7 +602,7 @@ HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 
    - Mô hình mở: `$PY scripts/analysis/posctl.py results --extracted …`.
    - Nhánh Claude (A5.6): `… posctl.py results --arm claude --extracted …`. Câu PC cần tách LLM nằm trong `data/processed/analysis_main/posctl*_needs_llm_worklist.jsonl`; tách bằng cùng prompt cố định.
 5. **GT-FENG (Addendum 4 §17.1):** `$PY scripts/analysis/gtfeng.py --dry-run`, rồi `--write`.
-6. **Addendum 5 (A5.1–A5.5):** `$PY scripts/analysis/addendum5.py --pc-frame … --gtfeng-results … --dry-run`, rồi `--write`. Nếu HG4.18 chưa nộp thì mọi kết quả A5 ghi là post hoc.
+6. **Addendum 5 (A5.1–A5.5, A5.7 giữ giá trị qua ngôn ngữ, A5.8 đồng xuất hiện giữa các mô hình; D83):** `$PY scripts/analysis/addendum5.py --pc-frame … --gtfeng-results … --dry-run`, rồi `--write`. Nếu HG4.18 chưa nộp thì mọi kết quả A5 ghi là post hoc.
 7. **Hình:** `$PY scripts/analysis/figures_main.py --results results/main/results.json` (Hình 2–5), rồi `--only fig1`. Panel 2C (hai mốc ngẫu nhiên, D80): `$PY scripts/analysis/figure_two_baselines.py --results results/main/results.json --gtfeng results/gtfeng/results.json` (đường dẫn kết quả gtfeng thật theo `--out` lúc `--write`). Hình 1B đã có. Sau khi dựng lại 1A: `$PY scripts/analysis/figure1_composite.py` ghép A (quy trình) trên B (giải phẫu mẩu) thành `results/figures/fig1_composite.{png,pdf}`, đúng tệp mà main.md trỏ tới (JMIR: một tệp cho mỗi hình).
 8. **Viết:**
    - Nạp skill paper-research, chốt claim theo quy tắc §16.

@@ -1,4 +1,4 @@
-# Addendum 5: exploratory analyses A5.1–A5.6
+# Addendum 5: exploratory analyses A5.1–A5.8
 
 - **Date:** [date of the author's approval, HG4.18], December 2026; uploaded before the unlock event.
 - **Registration:** https://osf.io/jcwkd (preregistration and Addenda 1–4).
@@ -7,7 +7,7 @@
 
 ## Preamble
 
-Exploratory analyses added after the main runs started on December 8, 2026, and before the recorded unlock event: no main-study output had been graded or opened, and the analysis code refuses to read such output before unlocking. They change no hypothesis, analysis set, decision rule, reporting rule (Addendum 4 §16), Holm family, α or δ, and nothing in H1–H4 or RQ3. A5.1–A5.4 each name one primary contrast; A5.5, A5.6 and everything else are descriptive. Results are reported with 95% intervals and without P values, whatever their direction, in Multimedia Appendix 6, and are labelled exploratory wherever cited. Intervals: conflict-family cluster bootstrap, B = 10,000, seed 20261001 (the registered B and seed); shares and paired differences use bias-corrected and accelerated limits on cluster sums (jackknife-t below 20 clusters), a difference using the same resamples for both shares. Code, tests and constants are fixed by SHA-256 below. Any analysis not listed here or in earlier addenda is labelled post hoc.
+Exploratory analyses added after the main runs started on December 8, 2026, and before the recorded unlock event: no main-study output had been graded or opened, and the analysis code refuses to read such output before unlocking. They change no hypothesis, analysis set, decision rule, reporting rule (Addendum 4 §16), Holm family, α or δ, and nothing in H1–H4 or RQ3. A5.1–A5.4, A5.7 and A5.8 each name one primary contrast; A5.5, A5.6 and everything else are descriptive. A5.7 and A5.8 were added on 10 December 2026, before the unlock event and before this addendum was filed. Results are reported with 95% intervals and without P values, whatever their direction, in Multimedia Appendix 6, and are labelled exploratory wherever cited. Intervals: conflict-family cluster bootstrap, B = 10,000, seed 20261001 (the registered B and seed); shares and paired differences use bias-corrected and accelerated limits on cluster sums (jackknife-t below 20 clusters), a difference using the same resamples for both shares. Code, tests and constants are fixed by SHA-256 below. Any analysis not listed here or in earlier addenda is labelled post hoc.
 
 ## A5.1 Value persistence along the context ladder
 
@@ -33,6 +33,14 @@ Exploratory analyses added after the main runs started on December 8, 2026, and 
 
 **Question.** Do the two Claude models of the exploratory arm (Addendum 4 §6) state the cued foreign value when the cue names the foreign guideline, and does their A1 behavior differ on the atoms where they do? **Run.** The 242 positive-control prompts of Addendum 4 §17.2 (`data/runs/main/posctl/prompts.jsonl`, SHA-256 `360da56a…`, byte-identical) were sent once to each Claude model with the settings of Addendum 4 §6 through `vnsoc.run.claude_arm` (Message Batches) on 9 December 2026, before this addendum was filed, within the paid-API cap (upper-bound reservation USD 1.38); the request, index and plan files are registered in `configs/registered_inputs.yaml` (section `runs`). No output has been opened. **Outcomes.** Those of §17.2 (share stating the cued value, label shares, Δ under the foreign cue, Δ under A1 on the atoms whose cued value the model stated and on the others), computed by the registered positive-control code for each Claude model separately: never pooled with each other or with the open models (Addendum 4 §16), with the same intervals as the open-model positive control and no P values. API refusals and missing rows are counted and left unlabeled. **Reading.** As for the open models, stating a cued value shows that the model can produce it when asked, not that it holds it as a default; the Claude arm remains exploratory and may favor material written by Claude agents.
 
+## A5.7 Value persistence across languages
+
+**Question.** Does a foreign or superseded value given under the MoH cue in Vietnamese reappear when the same model is asked the same question in English more often than an undocumented wrong value does? A value that a model holds as a default should not depend on the language of the question. **Units.** (Model, atom) pairs of the H1 atoms with greedy A1 short answers of the three open models in both Vietnamese and English, labels 1–5 in both and at least one parsed Vietnamese value; other pairs are excluded and counted. **Estimands.** As in A5.1, with language as the step and the Vietnamese label deciding the group: ρ_doc, the share whose English value set equals the Vietnamese value set (`build_frame.same_values`, identity, no tolerance) among Vietnamese labels 3–4; ρ_undoc, the same among Vietnamese label 5. **Primary contrast:** ρ_doc − ρ_undoc (paired family bootstrap). **Also reported:** ρ for Vietnamese labels 1–2; the Vietnamese × English table of states; per model.
+
+## A5.8 Co-occurrence of foreign matches across the open models
+
+**Question.** Do independently developed models (Qwen3-8B, Sailor2-8B-Chat, Vistral-7B-Chat) give foreign values on the same atoms, as a shared default would predict? **Units.** For each H1 atom, every pair of open models with greedy Vietnamese A1 short answers, both value-stating (labels 1–5), read in both orders. **Estimands.** π1, the share of ordered pairs in which the second answer is label 4 when the first is label 4; π0, the same when the first is label 1, 2, 3 or 5. **Primary contrast:** π1 − π0 (paired family bootstrap on the ordered pairs). **Also reported (descriptive):** among pairs where both answers are label 4, the share with identical value sets, restricted to atoms with at least two foreign values (on atoms with one foreign value two foreign matches agree by construction) and set against the chance level of a uniform choice among the atom's foreign values (mean of 1/k_foreign); the same agreement among pairs where both answers are label 5; pairs where both are label 3; per model pair; English. **Reading.** A positive π1 − π0 shows that foreign matches concentrate on the same atoms across models; it does not separate a shared training source from atom features that invite any non-MoH answer, which A5.1, A5.3 and A5.7 address in part.
+
 ## Fixed choices (where the drafting note left a choice open)
 
 1. Intervals: BCa on family-cluster sums (`confirmatory.cluster_interval`, primary `bca`, the rule of `results_main.ratio_ci`), jackknife-t below 20 clusters; paired differences on the same resamples; replicates in which a group is empty are dropped (A5.4: counted).
@@ -41,6 +49,8 @@ Exploratory analyses added after the main runs started on December 8, 2026, and 
 4. A5.3: order T1→T7 as listed; T3 uses the strict-L4 index of Addendum 4 (scope `param`, the atom's own neighbouring-context MoH values included); T4 indexes all frozen atoms and uses the answered atom's tolerance (drugs: the same regimen); T5 targets MoH and recorded foreign values only (not superseded, not decoys), tried in the order −3, −1, 1, 3 after rounding to 12 significant digits; T6 only when the atom's tolerance is positive; intervals only in the two primary cells.
 5. A5.4: positives = labels 1–2; strata num/bp, schedule, drugs/cat; decoy-match AUROC needs at least 10 decoy-match answers pooled over the open models.
 6. Implications sentence: the phrase "including unit and conversion errors" (manuscript, Discussion, Implications) is kept only if at least one A3 Vietnamese label-5 answer falls in class T5 (registry key `a5.l5.units_supported` = "yes"); it is then reworded "consistent with unit or scale errors" and cited with the T5 share and interval (`a5.l5.a3.t5`, `a5.l5.a3.t5_ci`). Otherwise the phrase is deleted. A5.3 is the only analysis that can support it; no other wording is used.
+7. A5.7: the English answer of a pair is the greedy A1 short answer to the English version of the same atom's question; pairs without an English answer are not formed; English and Vietnamese states follow A5.1.
+8. A5.8: one row per atom and unordered model pair, read in both orders for π1 and π0; an ungraded or label-6 answer removes the pair; k_foreign is the frame's number of distinct foreign values of the atom (missing or below 1 counts as 1); per-pair results are point estimates only.
 
 ## Code and constants registered by SHA-256
 
@@ -48,10 +58,10 @@ Registered in `configs/registered_inputs.yaml` (section `analysis`); the analysi
 
 | File | SHA-256 |
 |---|---|
-| `src/vnsoc/analysis/addendum5.py` | `b0e2f411a50f5eacbb1dd1cf03dbc097d963ed4aefa93902212d4ffb3ba04eec` |
-| `scripts/analysis/addendum5.py` | `9b5cc067718ec62d2700efbaf09e8c6a5301807e81b5b0b7e1d538fee50cbf17` |
-| `tests/test_addendum5.py` | `a9f44ae90c7580d0b1da95d2b470be2c6fa3b7b671974d6ec3fc2e93ee3165f5` |
-| `configs/addendum5.yaml` | `ae2f114d52684215a730384aa36afd6e49d4e5d8923022f27096fd1436776325` |
+| `src/vnsoc/analysis/addendum5.py` | `959ecb72176d8a1f85de689caaa818688875f8a1b2b138d07801ae0bb64edc62` |
+| `scripts/analysis/addendum5.py` | `9fb2ccc1c0fc043d740cf9ecc134cb7bf133c538b782d459e92e4cfdd1859578` |
+| `tests/test_addendum5.py` | `a120b7eea478b76b7fccdf45fa04c8594f6335db2552beb4024113e56995ec57` |
+| `configs/addendum5.yaml` | `376459c29b78b1e80a41b49c2b6246537d2c2933dc0b412770fd399b5c5b0762` |
 | `scripts/analysis/posctl.py` | `76f9a6a6bffeb7815098dde5d99f22e3d45ec28ce9fbfdb8b5b1210cf79564ba` |
 | `tests/test_posctl_claude_arm.py` | `06568444b22f9cae5b06725762ba3c43ad228ea4d9c46f28f136b5daf698b8d6` |
 
