@@ -53,22 +53,30 @@ Tóm tắt viết từ phần tóm tắt trên Crossref (tác giả nộp), **ch
 
 ### 1.3 Chưa làm được bằng máy (Hiếu tự làm, khoảng 30–45 phút)
 
-| Nguồn | Vì sao máy không làm được | Hiếu làm |
+| Nguồn | Địa chỉ (đã kiểm 10/12/2026: mở được) | Ghi chú |
 | --- | --- | --- |
-| **Google Scholar** | Không có API; tự động thu thập vi phạm điều khoản. | Tìm tay: `"ChatGPT" "Bộ Y tế" "hướng dẫn chẩn đoán"`; `"mô hình ngôn ngữ lớn" "phác đồ"`; `"trí tuệ nhân tạo" "hướng dẫn chẩn đoán và điều trị" chatbot`; `LLM Vietnamese "Ministry of Health" guideline`. Lọc từ 2023. |
-| **Ô tìm kiếm tapchiyhocvietnam.vn** | Trang trả "Không có kết quả phù hợp" cho cả "ChatGPT", trong khi chính trang đó có bài ChatGPT-4o (V5). Tức ô tìm kiếm không xử lý truy vấn khi máy gọi. | Tìm trên trình duyệt: "ChatGPT", "chatbot", "mô hình ngôn ngữ lớn", "Gemini". |
-| **Tạp chí Nghiên cứu Y học (tcncyh.vn)** | Trang không phản hồi máy (lỗi kết nối). | Tìm trên trình duyệt như trên. |
-| **Y học TP.HCM** | Máy đoán sai đường dẫn tìm kiếm (404). Bản ghi Crossref đã tra ở §1.1. | Tìm trên trang của tạp chí. |
-| **Kỷ yếu FMC các năm trước / Tạp chí Gặp gỡ Y khoa** | Không có DOI, ISSN hay chỉ mục trực tuyến tìm được (bản thảo cũng ghi vậy ở mục Prior presentation). Tìm web không ra kết quả nào. | Xem kỷ yếu FMC 2023–2025 (bản giấy hoặc PDF nếu Hiếu/Trường ĐH Phan Châu Trinh có), tìm bài có ChatGPT/AI/LLM. |
+| **Google Scholar** | https://scholar.google.com | Không có API; tự động thu thập vi phạm điều khoản, nên phải tìm tay. Lọc từ 2023. Truy vấn: `"ChatGPT" "Bộ Y tế" "hướng dẫn chẩn đoán"`; `"mô hình ngôn ngữ lớn" "phác đồ"`; `"trí tuệ nhân tạo" "hướng dẫn chẩn đoán và điều trị" chatbot`; `LLM Vietnamese "Ministry of Health" guideline`. |
+| **Tạp chí Y học Việt Nam** | https://tapchiyhocvietnam.vn/index.php/vmj/search/search | Ô tìm kiếm trả "Không có kết quả phù hợp" cho "ChatGPT" khi máy gọi, trong khi trang có bài ChatGPT-4o (V5); thử lại trên trình duyệt. |
+| **Tạp chí Nghiên cứu Y học** | https://tapchinghiencuuyhoc.vn/index.php/tcncyh/search/search | Địa chỉ đúng lấy từ Crossref; địa chỉ cũ `tcncyh.vn` không phản hồi. |
+| **Tạp chí Y Dược học (ĐH Y Dược Huế)** | https://huejmp.vn/index.php/journal/search/search | |
+| **Y học TP. Hồ Chí Minh** | https://tapchiyhoctphcm.vn | Không phải trang OJS; dùng ô tìm kiếm trên trang chủ. |
+| **Tạp chí Y học Cộng đồng** | https://tapchiyhcd.vn/index.php/yhcd/search/search | Đã có V1, V3, V4 từ Crossref; tìm thêm cho chắc. |
+| **Tạp chí Y Dược học Cần Thơ** | https://tapchi.ctump.edu.vn | |
+| **Tạp chí Y Dược học Quân sự** | https://jmpm.vn/index.php/jmpm/search/search | Đã có V2. |
+| **Kỷ yếu FMC các năm trước / Tạp chí Gặp gỡ Y khoa** | (không có trang trực tuyến tìm được) | Không có DOI, ISSN hay chỉ mục trực tuyến (bản thảo cũng ghi vậy ở mục Prior presentation). Xem bản PDF hoặc bản giấy nếu Trường ĐH Phan Châu Trinh hoặc Bình Minh có. |
 
 **Kết quả tìm tay của Hiếu** (Hiếu tự điền; chưa điền nghĩa là chưa tìm):
 
 | Nguồn | Ngày | Từ khóa | Số kết quả xem | Bài liên quan (tên, tác giả, năm, nơi đăng, link, 1–2 câu) |
 | --- | --- | --- | --- | --- |
 | Google Scholar | | | | |
-| tapchiyhocvietnam.vn | | | | |
-| tcncyh.vn | | | | |
+| Tạp chí Y học Việt Nam | | | | |
+| Tạp chí Nghiên cứu Y học | | | | |
+| Tạp chí Y Dược học (Huế) | | | | |
 | Y học TP.HCM | | | | |
+| Tạp chí Y học Cộng đồng | | | | |
+| Tạp chí Y Dược học Cần Thơ | | | | |
+| Tạp chí Y Dược học Quân sự | | | | |
 | Kỷ yếu FMC / Gặp gỡ Y khoa | | | | |
 
 ### 1.4 Ý nghĩa cho câu "lần đầu tiên" của bài
