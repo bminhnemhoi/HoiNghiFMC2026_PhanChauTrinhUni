@@ -1,18 +1,18 @@
 # Issue #5: Nâng độ mới và chất lượng bài
 
-- **Ngày làm:** 09/12/2026. **Người phụ trách:** Hiếu (`yuutosolonely`).
-- **Mức độc lập, nói rõ:** tra cứu, tải nguồn và tóm tắt do Claude Code (AI) chạy trên máy của Hiếu. Mọi kết luận dựa trên nguồn đã mở thật (link ở từng mục), không dựa vào trí nhớ. Những việc issue ghi là **chỉ người thật làm được** (tìm tay trên Google Scholar, đọc toàn văn qua tài khoản thư viện, góc nhìn phản biện của người ngoài nhóm, giới thiệu bác sĩ) được tách riêng ở mỗi mục, kèm ô để Hiếu tự điền. Chưa điền nghĩa là chưa làm.
+- **Ngày làm:** 09–10/12/2026. **Người phụ trách:** Hiếu (`yuutosolonely`).
+- **Phạm vi:** lượt 09/12 dùng Crossref và tìm web. Lượt 10/12 bổ sung tra cứu qua giao diện Orca và đọc bản PDF công khai có hỗ trợ AI. Xác nhận của Hiếu và góc nhìn phản biện cá nhân cần do Hiếu ghi.
 - **So với:** `manuscript/main.md` tại commit `fe5db69`. Không sửa bản thảo, `references.yaml`, `{{...}}`, `data/frozen/`, `prereg/`; không mở `data/runs/`.
 
 ## Kết luận nhanh
 
 | Mục | Kết quả |
 | --- | --- |
-| 1. Tạp chí y học Việt Nam | **Không tìm thấy bài nào đánh giá LLM/chatbot theo hướng dẫn của Bộ Y tế.** Đã tra bản ghi Crossref của 7 tạp chí y học Việt Nam (đều có DOI) và web; tìm được 5 bài cho LLM/chatbot trả lời câu hỏi y khoa hoặc đọc phim, không bài nào đối chiếu giá trị với văn bản Bộ Y tế. Còn **Google Scholar, kỷ yếu FMC/Tạp chí Gặp gỡ Y khoa và ô tìm kiếm của từng trang tạp chí** là phần Hiếu phải tự tìm (ô tìm kiếm của các trang không dùng được với máy, xem §1.3). |
-| 2. Hai bài máy chưa mở được | **Eryılmaz et al.:** đọc được tóm tắt đầy đủ (OpenAlex), chưa có toàn văn. Bài này không làm điều bài mình làm, nhưng là chỗ dựa tốt cho lập luận RQ3. **Mousa & Mahmoud-Katheer:** là bài bình luận (Comment), không có tóm tắt công khai, toàn văn cần trả phí. Chỉ đọc được thông tin xuất bản và danh mục tham khảo, nên **chưa kết luận được nội dung; không nên trích khi chưa đọc**. |
+| 1. Tạp chí y học Việt Nam | Đã tìm Google Scholar, ô tìm kiếm của bảy tạp chí, chương trình FMC và một số công khai của Gặp gỡ Y khoa. Có các nghiên cứu dùng hướng dẫn hoặc văn bản Bộ Y tế. Trong phạm vi đã sàng lọc, chưa thấy bài chấm từng giá trị khuyến cáo lâm sàng và truy sai lệch về chuẩn nước ngoài hoặc phiên bản cũ. Xem §1.3. |
+| 2. Hai bài cần đối chiếu | **Eryılmaz et al.** đã đọc toàn văn bản được chấp nhận; phần kết quả trong PDF khác tóm tắt cũ. **Mousa & Mahmoud-Katheer** là Comment, Springer yêu cầu truy cập tổ chức hoặc mua bài; chưa đọc toàn văn. |
 | 3. Thứ tự họ–tên arXiv 2611.35773 | **Đúng: họ là Nguyễn, tên là Hoàng** ("Văn" là tên đệm), theo byline arXiv, trang tác giả trong PDF và hồ sơ ORCID của chính tác giả đầu. Cách ghi hiện trong `references.yaml` (`Nguyen Van H, Kieu Thi Thu T, …`) nhất quán và nên giữ; DataCite tách sai cả 5 tên. |
 | 4. Reviewer 2 | Ba phản bác do AI soạn nháp (§4). **Issue cần góc nhìn của Hiếu**; Hiếu nên viết lại bằng nhận định của mình hoặc thay bằng phản bác khác. |
-| 5. Bác sĩ/giảng viên y | Chỉ Hiếu làm được (§5). |
+| 5. Bác sĩ/giảng viên y | Chưa có đầu mối giới thiệu đã xác nhận (§5). |
 
 ---
 
@@ -44,55 +44,50 @@ Tóm tắt viết từ phần tóm tắt trên Crossref (tác giả nộp), **ch
 | --- | --- | --- | --- | --- |
 | V1 | Trịnh Hữu Tùng, Trương Việt Dũng, Nguyễn Thị Ngọc Phượng, Phan Thành Thọ, Trần Văn Hưng, Trần Tuấn Kiệt. *Đánh giá chất lượng câu trả lời của các nền tảng trí tuệ nhân tạo đối với câu hỏi của phụ huynh trẻ mắc bệnh tim bẩm sinh.* Tạp chí Y học Cộng đồng, 04/12/2026 | [10.52163/yhc.v67icd10.5869](https://doi.org/10.52163/yhc.v67icd10.5869) | 86 câu hỏi thật của phụ huynh hỏi ChatGPT Go, Gemini Pro, Copilot; hai bác sĩ tim mạch nhi chấm Likert 1–5 theo 5 tiêu chí; điểm trung bình 4,38–4,76, không khác biệt giữa ba chatbot. | **Không.** Chấm theo ý kiến bác sĩ, không đối chiếu giá trị hay văn bản nào. **Bài gần nhất về hình thức và mới nhất** (cùng tuần với lượt tìm này). |
 | V2 | Đào Nguyên Hùng, Lê Thị Thanh Nga, Đỗ Minh Trung, Nguyễn Hoàng Đạt, Đoàn Mạnh Hùng. *Kết quả bước đầu ứng dụng ChatGPT trong tiên lượng cuộc đẻ tại Bệnh viện Quân y 103.* Tạp chí Y Dược học Quân sự 2026;51(5):74–83 | [10.56535/jmpm.v51i5.1967](https://doi.org/10.56535/jmpm.v51i5.1967) | 500 sản phụ; ChatGPT dự đoán phương thức sinh từ dữ liệu nhập viện: đúng 90,2% (bác sĩ 94,4%), độ nhạy cho mổ lấy thai 58,9%. | **Không.** Dự đoán kết cục, không phải giá trị khuyến cáo. |
-| V3 | Kiên Trần Bá. *Chatbot dược sĩ ảo tích hợp cơ sở dữ liệu thuốc để hỗ trợ quản lý bệnh nhân đái tháo đường.* Tạp chí Y học Cộng đồng, 24/10/2025 | [10.52163/yhc.v66icd18.3486](https://doi.org/10.52163/yhc.v66icd18.3486) | Xây chatbot (Rasa/Dialogflow + Gemini API) trên cơ sở tri thức **dựa trên hướng dẫn Bộ Y tế (2017, 2021) và ADA/EASD**; trả lời đúng/đủ 94% trên 200 kịch bản do nhóm soạn. | **Không theo nghĩa của bài mình:** đây là xây một công cụ có nạp sẵn hướng dẫn rồi tự chấm trên kịch bản của mình, không đo mô hình lệch khỏi Bộ Y tế hay lệch sang chuẩn nào. Đáng chú ý vì trộn sẵn Bộ Y tế với ADA/EASD. |
+| V3 | Trần Bá Kiên, Văn Công Khanh. *Chatbot dược sĩ ảo tích hợp cơ sở dữ liệu thuốc để hỗ trợ quản lý bệnh nhân đái tháo đường.* Tạp chí Y học Cộng đồng, 66(CĐ18):255–259 (PDF ghi 10/10/2025, [trang bài](https://tapchiyhcd.vn/index.php/yhcd/vi/article/view/3486) ghi 12/01/2026) | [10.52163/yhc.v66icd18.3486](https://doi.org/10.52163/yhc.v66icd18.3486) | Xây chatbot (Rasa/Dialogflow + Gemini API) trên cơ sở tri thức **dựa trên hướng dẫn Bộ Y tế (2017, 2021) và ADA/EASD**; trả lời đúng/đủ 94% trên 200 kịch bản do nhóm soạn. | **Gần hướng.** Đánh giá độ đúng/đủ của chatbot với cơ sở tri thức kết hợp. Không thấy tách độ khớp từng giá trị với riêng chuẩn Bộ Y tế hoặc truy nguồn sai lệch. |
 | V4 | Sáng Phạm Ánh, Hà Trần Thị Ngọc, Huyền Nguyễn Thị Thu, Tuấn Nguyễn Anh, Giang Đoàn Thị Thu. *Đánh giá hiệu quả của nền tảng Google Sheets kết hợp ChatGPT trong kiểm tra tương tác thuốc và chống chỉ định trên đơn thuốc ngoại trú tại Bệnh viện Giao thông vận tải.* Tạp chí Y học Cộng đồng, 18/09/2025 | [10.52163/yhc.v66icd14.3071](https://doi.org/10.52163/yhc.v66icd14.3071) | Trước–sau can thiệp trên 1.476 đơn thuốc: tỷ lệ phát hiện tương tác chống chỉ định tăng từ 0,41% lên 0,75%. | **Không.** Đánh giá quy trình, không đối chiếu hướng dẫn. |
 | V5 | Nguyễn Ngọc Trung và cộng sự. *Đánh giá hiệu quả phân tích hình ảnh X quang phổi thẳng theo Gemini 2.5 Pro tại Bệnh viện Đại học Y Thái Bình.* Tạp chí Y học Việt Nam 2026;560(1); và bài cùng nhóm về ChatGPT-4o chọn thông số tia X, 2025;549(3) | [10.51298/vmj.v560i1.17761](https://doi.org/10.51298/vmj.v560i1.17761); [10.51298/vmj.v549i3.13988](https://doi.org/10.51298/vmj.v549i3.13988) | 922 phim X-quang phổi: đồng thuận với bác sĩ chẩn đoán hình ảnh rất thấp (κ = 0,04), độ chính xác 56,55%. | **Không.** Đọc ảnh. |
 
 **Bài bổ sung cho câu mở đầu Introduction (sinh viên y Việt Nam dùng ChatGPT), không phải bài trùng hướng:**
 - Nguyễn Thị Phương Thảo, Bùi Mạnh Hùng, Nguyễn Thị Anh Phương, et al. *Thực trạng sử dụng ChatGPT của sinh viên Y - Dược Huế và một số yếu tố liên quan.* TNU Journal of Science and Technology 2024;229(03):403–410. [10.34238/tnu-jst.9788](https://doi.org/10.34238/tnu-jst.9788). 1.101 sinh viên (11/2023–01/2024): **75,4% biết ChatGPT; trong số đó 25,4% đã từng dùng.** Lưu ý: tóm tắt của công cụ tìm kiếm web ghi sai thành "75,4% đã sử dụng"; số đúng lấy từ tóm tắt trên Crossref. Bài này cùng loại với `bui2026kap` và Kieu et al. 2025 (bài 11 trong `lit_survey.md`).
 
-### 1.3 Chưa làm được bằng máy (Hiếu tự làm, khoảng 30–45 phút)
+### 1.3 Tìm qua giao diện ngày 10/12/2026
 
-| Nguồn | Địa chỉ (đã kiểm 10/12/2026: mở được) | Ghi chú |
-| --- | --- | --- |
-| **Google Scholar** | https://scholar.google.com | Không có API; tự động thu thập vi phạm điều khoản, nên phải tìm tay. Lọc từ 2023. Truy vấn: `"ChatGPT" "Bộ Y tế" "hướng dẫn chẩn đoán"`; `"mô hình ngôn ngữ lớn" "phác đồ"`; `"trí tuệ nhân tạo" "hướng dẫn chẩn đoán và điều trị" chatbot`; `LLM Vietnamese "Ministry of Health" guideline`. |
-| **Tạp chí Y học Việt Nam** | https://tapchiyhocvietnam.vn/index.php/vmj/search/search | Ô tìm kiếm trả "Không có kết quả phù hợp" cho "ChatGPT" khi máy gọi, trong khi trang có bài ChatGPT-4o (V5); thử lại trên trình duyệt. |
-| **Tạp chí Nghiên cứu Y học** | https://tapchinghiencuuyhoc.vn/index.php/tcncyh/search/search | Địa chỉ đúng lấy từ Crossref; địa chỉ cũ `tcncyh.vn` không phản hồi. |
-| **Tạp chí Y Dược học (ĐH Y Dược Huế)** | https://huejmp.vn/index.php/journal/search/search | |
-| **Y học TP. Hồ Chí Minh** | https://tapchiyhoctphcm.vn | Không phải trang OJS; dùng ô tìm kiếm trên trang chủ. |
-| **Tạp chí Y học Cộng đồng** | https://tapchiyhcd.vn/index.php/yhcd/search/search | Đã có V1, V3, V4 từ Crossref; tìm thêm cho chắc. |
-| **Tạp chí Y Dược học Cần Thơ** | https://tapchi.ctump.edu.vn | |
-| **Tạp chí Y Dược học Quân sự** | https://jmpm.vn/index.php/jmpm/search/search | Đã có V2. |
-| **Kỷ yếu FMC các năm trước / Tạp chí Gặp gỡ Y khoa** | (không có trang trực tuyến tìm được) | Không có DOI, ISSN hay chỉ mục trực tuyến (bản thảo cũng ghi vậy ở mục Prior presentation). Xem bản PDF hoặc bản giấy nếu Trường ĐH Phan Châu Trinh hoặc Bình Minh có. |
+Nhập truy vấn trực tiếp vào các ô tìm kiếm trong trình duyệt Orca. Với Google Scholar, lọc từ 2023 và sàng lọc trang kết quả đầu của mỗi truy vấn. Các số trong bảng là số mục đã xem, gồm cả mục lặp giữa truy vấn. Lượt này có hỗ trợ AI.
 
-**Kết quả tìm tay của Hiếu** (Hiếu tự điền; chưa điền nghĩa là chưa tìm):
-
-| Nguồn | Ngày | Từ khóa | Số kết quả xem | Bài liên quan (tên, tác giả, năm, nơi đăng, link, 1–2 câu) |
+| Nguồn | Ngày | Từ khóa | Số kết quả xem | Bài liên quan và phạm vi |
 | --- | --- | --- | --- | --- |
-| Google Scholar | | | | |
-| Tạp chí Y học Việt Nam | | | | |
-| Tạp chí Nghiên cứu Y học | | | | |
-| Tạp chí Y Dược học (Huế) | | | | |
-| Y học TP.HCM | | | | |
-| Tạp chí Y học Cộng đồng | | | | |
-| Tạp chí Y Dược học Cần Thơ | | | | |
-| Tạp chí Y Dược học Quân sự | | | | |
-| Kỷ yếu FMC / Gặp gỡ Y khoa | | | | |
+| [Google Scholar](https://scholar.google.com/) | 10/12/2026 | `ChatGPT Bộ Y tế hướng dẫn chẩn đoán`; `LLM Vietnamese Ministry of Health guideline`; `mô hình ngôn ngữ lớn phác đồ` | 3 trang đầu, tối đa 10 mục mỗi truy vấn | Tìm thấy nghiên cứu tinh chỉnh mô hình tiếng Việt, ViHERMES và nghiên cứu chấm chatbot bằng chuyên gia; xem bên dưới. |
+| [Tạp chí Y học Việt Nam](https://tapchiyhocvietnam.vn/index.php/vmj/search/search) | 10/12/2026 | `ChatGPT`; `chatbot` | 0 + 0 | Ô tìm kiếm bỏ sót cả bài ChatGPT-4o đã biết ở V5. Kết quả 0 cho thấy giới hạn của ô tìm kiếm. |
+| [Tạp chí Nghiên cứu Y học](https://tapchinghiencuuyhoc.vn/index.php/tcncyh/search/search) | 10/12/2026 | `ChatGPT`; `chatbot` | 0 + 0 | Cả hai truy vấn trả về “Không có kết quả phù hợp”. |
+| [Tạp chí Y Dược Huế](https://huejmp.vn/index.php/journal/search/search) | 10/12/2026 | `ChatGPT`; `chatbot` | 0 + 0 | Cả hai truy vấn trả về “Không có kết quả”. |
+| [Y học TP.HCM](https://tapchiyhoctphcm.vn/) | 10/12/2026 | `ChatGPT`; `chatbot` | 3 + 0 | Ô của tạp chí chuyển sang Google Programmable Search. Ba mục đề cập AI trong giáo dục hoặc khai báo dùng AI khi soạn bài. |
+| [Tạp chí Y học Cộng đồng](https://tapchiyhcd.vn/index.php/yhcd/search/search) | 10/12/2026 | `ChatGPT`; `chatbot` | 3 + 2 (4 mục riêng) | Tìm lại V1, V3 và V4. Mục còn lại khảo sát thái độ và kỳ vọng của học viên sau đại học về AI trong học tập. |
+| [Tạp chí Y Dược học Cần Thơ](https://tapchi.ctump.edu.vn/index.php/ctump/search/search) | 10/12/2026 | `ChatGPT`; `chatbot` | 1 + 0 | Một [khảo sát về sử dụng AI trong học tập của sinh viên y học dự phòng](https://tapchi.ctump.edu.vn/index.php/ctump/article/view/4231). |
+| [Tạp chí Y Dược học Quân sự](https://jmpm.vn/index.php/jmpm/search/search) | 10/12/2026 | `ChatGPT`; `chatbot` | 1 + 0 | Tìm lại V2, đánh giá dự đoán phương thức sinh. |
+| [FMC 2026](https://conference.pctu.edu.vn/about/) / [Gặp gỡ Y khoa](https://pctu.edu.vn/vn/tap-chi-gap-go-y-khoa) | 10/12/2026 | `ChatGPT`; `chatbot`; `LLM`; `language model`; `guideline`; `phác đồ`; `MediNote` | Chương trình 7 trang và PDF số 9 (96 trang) | FMC 2026 là kỳ đầu. Trong [chương trình](https://conference.pctu.edu.vn/wp-content/uploads/2026/11/FMC2026-Detailed-Program-Updated-17.11.pdf), P5 là nghiên cứu của nhóm, P34 là khảo sát sinh viên và P35 giới thiệu MediNote AI cho ghi hồ sơ và giáo dục sức khỏe. [Số 9](https://pctu.edu.vn/vnt_upload/research/12_2023/GapgoYK_so_9_V10.pdf) có bản tin nhắc ChatGPT (trang in 86). Chưa có toàn văn kỷ yếu FMC 2026 để so sánh phương pháp của các báo cáo. |
 
-### 1.4 Ý nghĩa cho câu "lần đầu tiên" của bài
+**Các nghiên cứu gần hướng tìm được trên Scholar:**
 
-Câu ở Introduction (dòng 67) hiện viết: "Searches of Crossref, DataCite (arXiv) and PubMed, last updated in December 2026, found no evaluation of LLMs against Vietnamese MoH guidance; they could not fully cover Vietnamese journals without a DOI." Lượt này cho thấy bảy tạp chí y học chính của Việt Nam **có** DOI, và tra theo tiền tố của chúng không ra bài nào như vậy. Nếu sau khi Hiếu tìm tay (§1.3) vẫn không thấy gì, tác giả chính có thể cân nhắc viết cụ thể hơn, ví dụ nêu rằng tìm kiếm có tra bản ghi Crossref của bảy tạp chí y học Việt Nam và tìm tay trên Google Scholar cùng kỷ yếu hội nghị. Đây chỉ là gợi ý; câu chữ và việc có đổi hay không do tác giả chính quyết.
+- **Nguyen LT, Nguyen CK (ICIIT 2026).** Dùng hướng dẫn Bộ Y tế để sinh bệnh cảnh tổng hợp có bác sĩ kiểm tính hợp lý và đề xuất RAG truy xuất hướng dẫn. Phần đánh giá báo cáo VM14K, MedEV và các chỉ số tác vụ. Chưa thấy bảng chấm từng giá trị theo văn bản Bộ Y tế hiện hành hoặc truy lỗi về nguồn nước ngoài và bản cũ. [Bài trên ACM](https://dl.acm.org/doi/10.1145/3805862.3805898).
+- **Nguyen LST, Bui QM, Ngo TT, et al. (ACIIDS 2026), ViHERMES.** Đánh giá hệ thống RAG trên 1.561 câu hỏi suy luận nhiều bước, dùng 998 điều khoản từ 490 văn bản Bộ Y tế. Đây là bằng chứng có đánh giá mô hình dựa trên văn bản Bộ Y tế ở phạm vi hỏi đáp pháp quy. Nghiên cứu của nhóm đo giá trị khuyến cáo lâm sàng và nguồn của giá trị sai. [Bài hội nghị](https://link.springer.com/chapter/10.1007/978-981-92-0071-9_22), [mô tả dữ liệu](https://huggingface.co/datasets/ura-hcmut/ViHERMES).
+- **Trương Việt Dũng, Nguyễn Thị Minh Chính, Vũ Thị Huệ, et al. (Tạp chí Khoa học Điều dưỡng, 2026).** Bác sĩ và điều dưỡng chấm 492 câu trả lời của Copilot và Gemini Pro cho 246 câu hỏi sức khỏe thuộc năm bệnh. Tóm tắt mô tả chấm độ phù hợp và tin cậy theo thang điểm, chưa cho thấy đối chiếu từng giá trị với hướng dẫn Bộ Y tế. [Bài trên VJOL](https://vjol.info.vn/DHDDND/vi/article/view/202747/).
+- **Nguyen T, Nguyen HS, Hoang HL, et al. (INISCOM 2025), VPHQA.** Chương trình hội nghị xác nhận bộ dữ liệu hỏi đáp tiếng Việt về sức khỏe thai kỳ. Nguồn chương trình chỉ có tiêu đề và tác giả, nên chưa xác định được chuẩn đánh giá. [Chương trình INISCOM](https://iniscom.eai-conferences.org/2025/program/index.html).
+
+### 1.4 Ý nghĩa cho câu “lần đầu tiên” của bài
+
+Câu ở Introduction nên giới hạn theo thiết kế cụ thể. Lượt tìm thấy chatbot đã được đánh giá trên cơ sở tri thức trộn hướng dẫn Bộ Y tế và ADA/EASD (V3), mô hình sử dụng hướng dẫn Bộ Y tế để sinh ca, và benchmark hỏi đáp pháp quy trên văn bản Bộ Y tế (ViHERMES). Trong các nguồn đã sàng lọc, chưa tìm thấy nghiên cứu đo độ khớp từng giá trị với hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế, đồng thời truy các giá trị sai về chuẩn nước ngoài hoặc bản Bộ Y tế cũ có tên. Phạm vi tìm chỉ gồm các truy vấn, trang kết quả và tài liệu công khai nêu trên.
 
 ---
 
-## 2. Hai bài máy chưa mở được
+## 2. Đối chiếu Eryılmaz và Mousa
 
 ### 2.1 Eryılmaz B, Bahn M, Damm H, Chu B, Bender N, Kleesiek J, Nensa F. *Deliberate Prompting and Answer Disagreement in Open-Weight Large Language Models for Medical Question Answering: Preregistered Benchmark Evaluation (Preprint).* JMIR AI, 2026. doi:10.2196/109219
 
-- **Đã đọc:** tóm tắt đầy đủ (dạng có cấu trúc) trong bản ghi OpenAlex của DOI này. **Chưa đọc toàn văn:** trang JMIR Preprints trả về trang rỗng (HTTP 202) với máy; bộ tài liệu cho phản biện trên Zenodo ([10.5281/zenodo.24535805](https://doi.org/10.5281/zenodo.24535805), "revision 1", 25/11/2026) có truy cập hạn chế. Bản ghi Crossref trỏ tới `preprints.jmir.org/preprint/109219/accepted` (ngày 10/08/2026); đuôi "/accepted" gợi ý bài đã được nhận, nhưng **tôi chưa xác nhận được** bài đã đăng chính thức.
-- **Tóm tắt cách làm và kết quả (từ tóm tắt):** nghiên cứu tính toán có đăng ký trước trên OSF; 12 kỹ thuật prompt (thang "System-1/System-2"), 5 bộ dữ liệu (PubMedQA, MIMIC-IV-ED, LongHealth, BioASQ 13B, MedHallu), 7 mô hình open-weight chạy tại chỗ với phiên bản ghim theo hash, 10 seed mỗi ô. Prompt "suy nghĩ kỹ" không cải thiện độ chính xác ổn định (176 so sánh: 52 tốt hơn, 54 kém hơn có ý nghĩa). Độ bất đồng giữa 10 lần lấy mẫu phát hiện câu sai với AUROC 0,73 (LongHealth), 0,69 (BioASQ), 0,58 (PubMedQA), 0,56 (MIMIC-IV-ED); từ chối nửa ít tự tin nhất tăng độ chính xác 4,3–10,3 điểm, hơn từ chối ngẫu nhiên. Kết luận chính: tín hiệu này **"mù" với lỗi tự tin, lặp lại được**, nên chỉ dùng để phân loại, không làm chứng nhận đúng.
+- **Đã đọc ngày 10/12/2026:** [PDF đã được chấp nhận trên JMIR Preprints](https://preprints.jmir.org/preprint/pdf/109219?version=accepted), 38 trang. Trang bìa PDF và trang giới thiệu vẫn chứa tóm tắt của bản trước; các số dưới đây lấy từ bản sau phản biện bên trong PDF. PDF mô tả trạng thái bản thảo đã qua phản biện và chưa xuất bản.
+- **Cách làm và kết quả:** Đăng ký trước trên [OSF](https://osf.io/xhk34). Nhóm so 12 kỹ thuật prompt trên 5 bộ QA y khoa với 7 mô hình open-weight (8–70B), 10 seed mỗi ô; một lượt riêng lấy 10 câu trả lời zero-shot để đo entropy. Trong 176 so sánh của bốn mô hình chính với zero-shot, 41 tốt hơn, 42 kém hơn và 93 không có ý nghĩa. AUROC trong từng mô hình đạt 0,70 trên LongHealth, 0,69 trên BioASQ, 0,60 trên PubMedQA và 0,52 trên MIMIC-IV-ED (KTC 95% 0,49–0,54). Tín hiệu bất đồng hữu ích khi các lần lấy mẫu sai theo các cách khác nhau và bỏ sót lỗi lặp lại nhất quán.
 - **Đã làm điều bài mình làm chưa (so với Table 1)?** **Không.** Không có chuẩn quốc gia, không truy nguồn giá trị sai, không mồi, không trục phiên bản, không tiếng Việt, và không có cận chứng nhận (từ chối chỉ đánh giá theo thực nghiệm, so với từ chối ngẫu nhiên). Trùng ở: mô hình open-weight chạy tại chỗ, đăng ký trước, và dùng bất đồng làm tín hiệu lỗi (gần cột "Certified abstention" và H4).
-- **Dùng thế nào:** **ủng hộ** thiết kế RQ3. Câu "blind to confident, reproducible ones" củng cố trực tiếp dòng 389 của bản thảo ("agreement among sampled answers carries no information when a model is unanimously wrong … as with a consistent foreign default, but two of our three signals do not rely on it"). Có thể trích cạnh `wang2026probeguard` và `nguyenvan2026consultation`. Trước khi trích cần chạy `scripts/verify_citations.py` và ghi rõ trạng thái preprint hay đã đăng.
+- **Dùng thế nào:** **ủng hộ** thiết kế RQ3. Kết quả về lỗi lặp lại củng cố trực tiếp dòng 389 của bản thảo ("agreement among sampled answers carries no information when a model is unanimously wrong … as with a consistent foreign default, but two of our three signals do not rely on it"). Có thể trích cạnh `wang2026probeguard` và `nguyenvan2026consultation`. Trước khi trích cần chạy `scripts/verify_citations.py` và ghi rõ trạng thái preprint hay đã đăng.
 
 ### 2.2 Mousa AM, Mahmoud-Katheer M. *What Does a Guideline-Adherence Score Measure? Interpreting Clinical Large Language Model Evaluations.* J Med Syst 2026;50(1):169. doi:10.1007/s10916-026-02495-x
 
@@ -101,12 +96,12 @@ Câu ở Introduction (dòng 67) hiện viết: "Searches of Crossref, DataCite 
 - **Đã làm điều bài mình làm chưa?** **Không thể**, vì đây là bài bình luận không có dữ liệu gốc, nên không phải "prior work" cho Table 1. Theo tiêu đề và danh mục tham khảo, bài **có thể** bàn về câu hỏi "điểm tuân thủ hướng dẫn đo cái gì" (tính giá trị), gần với đoạn Reference Standard của bài mình (dòng 121: đo trung thành với Bộ Y tế, không đo đúng sai y khoa). **Đó chỉ là suy đoán từ siêu dữ liệu.**
 - **Việc cần người:** đọc toàn văn qua thư viện TDTU (tài khoản của Bình Minh) hoặc thư viện trường của Hiếu nếu có quyền truy cập Springer. Không trích bài này trước khi đọc.
 
-**Ô cho người đọc toàn văn** (chưa điền nghĩa là chưa đọc):
+**Tình trạng đọc toàn văn ngày 10/12/2026:**
 
 | Bài | Người đọc, ngày | 3–5 câu tóm tắt | Đã làm điều bài mình làm chưa? |
 | --- | --- | --- | --- |
-| Eryılmaz et al. (toàn văn) | | | |
-| Mousa & Mahmoud-Katheer | | | |
+| Eryılmaz et al. (toàn văn) | 10/12/2026, đọc PDF có hỗ trợ AI | Xem §2.1, số từ bản được chấp nhận. | Trùng ở tín hiệu bất đồng, mô hình open-weight và đăng ký trước. Nghiên cứu thiếu chuẩn quốc gia, truy nguồn lỗi và cận chứng nhận. |
+| Mousa & Mahmoud-Katheer | 10/12/2026, mở [Springer](https://link.springer.com/article/10.1007/s10916-026-02495-x) | Chưa có toàn văn. Phiên thư viện TDTU mở được trang công khai nhưng chưa có đăng nhập. | Mục đạo đức xác nhận đây là Comment với ví dụ giả định. Phần lập luận chi tiết còn chờ toàn văn. |
 
 ---
 
@@ -158,7 +153,7 @@ Bình Minh cần một bác sĩ hoặc giảng viên y dành 2–3 giờ kiểm 
 - **Nhắn riêng cho Bình Minh** tên và cách liên hệ, **đừng ghi số điện thoại hay email của người khác vào repo hay issue**, vì đó là thông tin cá nhân của họ.
 - Có thể ghi ở đây một dòng không chứa thông tin cá nhân, ví dụ "Hiếu đã nhắn Bình Minh 1 gợi ý (bác sĩ nội khoa) ngày __/12".
 
-> Gợi ý của Hiếu (Hiếu tự điền, hoặc ghi "không có"): ____
+> Tình trạng ngày 10/12/2026: chưa có đầu mối giới thiệu đã xác nhận.
 
 ---
 

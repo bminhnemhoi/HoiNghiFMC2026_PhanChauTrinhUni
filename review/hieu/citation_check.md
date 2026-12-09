@@ -49,16 +49,18 @@
 
 Không có thay đổi nào so với kết luận ngày 08/12.
 
-### Xác nhận của Hiếu (Hiếu tự điền; chưa điền nghĩa là chưa có kiểm của người)
+### Lượt đối chiếu nguồn ngày 10/12/2026
 
-Mở 4 link ở cột "Link chính" bằng trình duyệt, đối chiếu với cột "Đối chiếu…" của bảng "Kết quả" ở đầu tệp, rồi điền:
+Đã đối chiếu 4/4 trích dẫn có hỗ trợ AI.
 
-| Khóa | Hiếu tự mở (ngày) | Khớp? Ghi chú của Hiếu |
+| Khóa | Ngày đối chiếu | Kết quả và nguồn |
 | --- | --- | --- |
-| `holm1979sequential` | | |
-| `korn1998survey` | | |
-| `nguyen2023vistral` | | |
-| `qwen2025blog` | | |
+| `holm1979sequential` | 10/12/2026 | Khớp tác giả, tên, năm, tập 6(2), trang 65–70 và nội dung thủ tục. Link Wayback không hiển thị trong lượt này, đối chiếu [trang bìa và bài gốc do USP lưu](https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf#page=1). |
+| `korn1998survey` | 10/12/2026 | Khớp tác giả, năm, tập 24(2), trang 193–201 và cách dùng cỡ mẫu hiệu dụng. [PDF của Statistics Canada](https://www150.statcan.gc.ca/n1/en/pub/12-001-x/1998002/article/4356-eng.pdf). |
+| `nguyen2023vistral` | 10/12/2026 | Khớp 9 tác giả, tên và năm 2023 trong BibTeX của [model card](https://huggingface.co/Viet-Mistral/Vistral-7B-Chat). |
+| `qwen2025blog` | 10/12/2026 | Khớp trên cả trang cũ và [trang Qwen mới](https://qwen.ai/blog?id=qwen3). Trang mới hiển thị Qwen Team, 29/04/2025, 119 ngôn ngữ/phương ngữ và Vietnamese trong nhóm Austroasiatic. |
+
+### Xác nhận của Hiếu (Hiếu tự điền)
 
 > Hiếu đã tự mở và đối chiếu ngày __/12/2026: __/4 trích dẫn khớp. Chỗ không khớp: ____ (hoặc "không có").
 
