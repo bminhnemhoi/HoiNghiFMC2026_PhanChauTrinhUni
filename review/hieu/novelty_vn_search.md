@@ -1,7 +1,7 @@
 # Issue #5: Nâng độ mới và chất lượng bài
 
 - **Ngày làm:** 09–10/12/2026. **Người phụ trách:** Hiếu (`yuutosolonely`).
-- **Phạm vi:** lượt 09/12 dùng Crossref và tìm web. Lượt 10/12 bổ sung tra cứu qua giao diện Orca và đọc bản PDF công khai có hỗ trợ AI. Xác nhận của Hiếu và góc nhìn phản biện cá nhân cần do Hiếu ghi.
+- **Phạm vi:** lượt 09/12 dùng Crossref và tìm web. Lượt 10/12 bổ sung tra cứu qua giao diện Orca và đọc bản PDF công khai có hỗ trợ AI. Hiếu đã duyệt ba phản bác ở §4. Xác nhận kiểm nguồn trực tiếp của Hiếu vẫn chờ.
 - **So với:** `manuscript/main.md` tại commit `c9e3554` của `main` cho §1.4 và §4 (lượt đầu đọc ở `fe5db69`). Không sửa bản thảo, `references.yaml`, `{{...}}`, `data/frozen/`, `prereg/`; không mở `data/runs/`.
 
 ## Kết luận nhanh
@@ -11,7 +11,7 @@
 | 1. Tạp chí y học Việt Nam | Đã tìm Google Scholar, ô tìm kiếm của bảy tạp chí, chương trình FMC và một số công khai của Gặp gỡ Y khoa. Có các nghiên cứu dùng hướng dẫn hoặc văn bản Bộ Y tế. Trong phạm vi đã sàng lọc, chưa thấy bài chấm từng giá trị khuyến cáo lâm sàng và truy sai lệch về chuẩn nước ngoài hoặc phiên bản cũ. Xem §1.3. |
 | 2. Hai bài cần đối chiếu | **Eryılmaz et al.** đã đọc toàn văn bản được chấp nhận; phần kết quả trong PDF khác tóm tắt cũ. **Mousa & Mahmoud-Katheer** là Comment, Springer yêu cầu truy cập tổ chức hoặc mua bài; chưa đọc toàn văn. |
 | 3. Thứ tự họ–tên arXiv 2611.35773 | **Đúng: họ là Nguyễn, tên là Hoàng** ("Văn" là tên đệm), theo byline arXiv, trang tác giả trong PDF và hồ sơ ORCID của chính tác giả đầu. Cách ghi hiện trong `references.yaml` (`Nguyen Van H, Kieu Thi Thu T, …`) nhất quán và nên giữ; DataCite tách sai cả 5 tên. |
-| 4. Reviewer 2 | Ba phản bác do AI soạn nháp (§4). **Issue cần góc nhìn của Hiếu**; Hiếu nên viết lại bằng nhận định của mình hoặc thay bằng phản bác khác. |
+| 4. Reviewer 2 | Hiếu đã xem và đồng ý với cả ba phản bác ở §4, dựa trên bản nháp có hỗ trợ AI. |
 | 5. Bác sĩ/giảng viên y | Chưa có đầu mối giới thiệu đã xác nhận (§5). |
 
 ---
@@ -141,7 +141,7 @@ Phạm vi tìm gồm các truy vấn, trang kết quả và tài liệu công kh
 
 ## 4. Reviewer 2
 
-Ba phản bác dưới đây là bản nháp có hỗ trợ AI, dựa trên `manuscript/main.md` ở `c9e3554` (nội dung không đổi tại `6501b3b`). Nhận định cá nhân của Hiếu sẽ được bổ sung sau khi Hiếu đọc lại bản thảo.
+Hiếu đã xem và đồng ý với cả ba nhận định dưới đây, dựa trên bản nháp có hỗ trợ AI. Bản nháp đối chiếu với `manuscript/main.md` ở `c9e3554` (nội dung không đổi tại `6501b3b`).
 
 **R2-1. H1 có phân biệt được sai lệch về chuẩn nước ngoài với ưu tiên giá trị quen thuộc?** Các mồi được ghép theo loại, đơn vị và khoảng cách, nhưng những tiêu chí này chưa đo mức độ quen thuộc; giá trị trùng chuẩn nước ngoài cũng có thể xuất hiện trong hướng dẫn Việt Nam ngoài kho. Đề nghị báo H1 cạnh H2, mồi vay và đối chứng dương, đồng thời nêu rõ đối chứng dương cho biết mô hình có nêu được giá trị khi gọi tên nguồn (Methods dòng 143–147 và 238, Limitations dòng 411–413).
 
