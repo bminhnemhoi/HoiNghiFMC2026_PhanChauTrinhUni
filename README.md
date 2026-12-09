@@ -124,7 +124,7 @@ Nop_Final_PhanChauTrinh_HT2026/   conference submission package
 Requirements: Python ≥ 3.10, Git; optional: R ≥ 4.3 (analysis), [Ollama](https://ollama.com) (local models), Microsoft Word (PDF export of the FMC package), Tesseract (OCR).
 
 ```bash
-git clone https://github.com/bminhnemhoi/HoiNghiFMC2026_PhanChauTrinhUni.git
+git clone -c core.autocrlf=false https://github.com/bminhnemhoi/HoiNghiFMC2026_PhanChauTrinhUni.git
 cd HoiNghiFMC2026_PhanChauTrinhUni
 python -m venv .venv && .venv/bin/python -m pip install -e ".[dev]"   # Windows: .venv\Scripts\python
 export PYTHONUTF8=1
@@ -133,6 +133,18 @@ export PYTHONUTF8=1
 .venv/bin/python -m vnsoc.numbers verify          # every reported number comes from the registry
 scripts/vs list                                   # task tracker
 ```
+
+**Windows.** Keep `-c core.autocrlf=false` in the clone command. Git for Windows converts line endings by default, which changes the SHA-256 of hash-pinned inputs (`configs/registered_inputs.yaml`); the code then stops with `InputChanged` although no file was edited. If you already cloned without it, clone again with it. In PowerShell the commands above become:
+
+```powershell
+python -m venv .venv; .venv\Scripts\python -m pip install -e ".[dev]"
+$env:PYTHONUTF8 = "1"
+.venv\Scripts\python -m pytest -m "not raw_data"
+.venv\Scripts\python -m vnsoc.numbers verify
+.venv\Scripts\python -m vnsoc.state list           # same as scripts/vs list, which needs .venv/bin/python
+```
+
+Until the main analysis has run, `vnsoc.numbers verify` exits with an error that lists the placeholders still without a number; this is expected.
 
 The official MoH PDFs are **not redistributed**. `data/interim/manifest.jsonl` lists each document with its official URL and SHA-256; download them into `data/raw/` with `python -m vnsoc.extract.fetch_pdf --key <doc> --url <official URL>` (atomic, hash-checked) to run the full test suite and span verification.
 

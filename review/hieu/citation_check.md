@@ -1,0 +1,35 @@
+# Issue #2: Kiểm 4 trích dẫn không có DOI
+
+- **Ngày kiểm:** 08/12/2026. **Người phụ trách:** Hiếu (`yuutosolonely`).
+- **Cách làm và giới hạn:** việc tra cứu, tải nguồn và đối chiếu do Claude Code (AI) chạy trên máy của Hiếu. Mọi kết luận dưới đây dựa trên nguồn đã mở thật (link ở cột "Bằng chứng"), không dựa vào trí nhớ. **Để tính là người kiểm (HG7.3), Hiếu cần tự mở 4 link chính ở bảng dưới bằng trình duyệt và xác nhận.** Không sửa `manuscript/references.yaml`; mọi đề xuất chỉ nằm trong tệp này.
+- **Không mở** `data/runs/`.
+
+## Kết quả (4 dòng)
+
+| Khóa | Kết luận | Đối chiếu tên, tác giả, năm, nơi đăng, tập/trang | Đề xuất sửa `references.yaml` |
+| --- | --- | --- | --- |
+| `holm1979sequential` | **Khớp** | Trang bìa JSTOR: "A Simple Sequentially Rejective Multiple Test Procedure. Author(s): Sture Holm. Source: Scandinavian Journal of Statistics, Vol. 6, No. 2 (1979), pp. 65-70. Stable URL: http://www.jstor.org/stable/4615733". | Tùy chọn: thêm số (issue) cho đầy đủ, `venue: Scandinavian Journal of Statistics 6(2):65-70`. **Không thêm DOI** (xem ghi chú 1). |
+| `korn1998survey` | **Khớp hoàn toàn** | Trang 193 của PDF chính thức Statistics Canada: "Survey Methodology, December 1998, Vol. 24, No.2, pp. 193-201, Statistics Canada", tiêu đề đúng từng chữ, tác giả "Edward L. Korn and Barry I. Graubard" (Korn đứng đầu). | Không cần sửa. |
+| `nguyen2023vistral` | **Khớp với model card** | Model card trên Hugging Face có khối BibTeX `@article{chien2023vistral, author = {Chien Van Nguyen, Thuat Nguyen, Quan Nguyen, Huy Nguyen, Björn Plüster, Nam Pham, Huu Nguyen, Patrick Schramowski, Thien Nguyen}, title = {Vistral-7B-Chat - Towards a State-of-the-Art Large Language Model for Vietnamese}, year = 2023}`: đủ 9 tác giả, tiêu đề khớp từng chữ, năm 2023. | Khi nộp: cập nhật ngày truy cập trong `venue` (hiện là 27/09/2026). Giữ dạng "model card" (xem ghi chú 3). |
+| `qwen2025blog` | **Khớp** | Trang blog: tiêu đề "Qwen3: Think Deeper, Act Faster", dòng tác giả "April 29, 2025 · 10 min · 2036 words · Qwen Team", thẻ meta `article:published_time 2025-04-29`; nội dung có "Qwen3 models are supporting 119 languages and dialects" và bảng ngôn ngữ "Austroasiatic: Vietnamese, Khmer". | Trang cũ đang tự chuyển hướng sang `https://qwen.ai/blog?id=qwen3` (tôi chưa mở trang đích): nên thêm URL mới hoặc bản lưu Wayback để tránh link chết. |
+
+## Bằng chứng và ghi chú
+
+1. **holm1979sequential.** Bản sao trang bìa JSTOR (bản lưu Wayback ngày 19/10/2026 của tệp do OpenAlex trỏ tới): http://web.archive.org/web/20261019192004/https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf. Đối chiếu thêm: OpenAlex `W2121044470` (tập 6, tr. 65–70, tác giả Sture Holm, `doi: null`) và trích dẫn trên Wikipedia (tập 6, số 2, tr. 65–70, MR 538597, JSTOR 4615733). Trang JSTOR gốc chặn truy cập tự động.
+   **Không có DOI đăng ký:** `https://doi.org/10.2307/4615733` trả HTTP 404, API handle trả `responseCode 100` (không tồn tại), Crossref `works/10.2307/4615733` trả 404. Lưu ý: bản tóm tắt của công cụ tìm kiếm web khẳng định sai rằng DOI này tồn tại, nên đừng thêm DOI theo các nguồn như vậy. Ghi chú hiện có trong `references.yaml` là đúng.
+   **Câu trích trong bài** (`main.md:210`, "H2–H4 form one Holm family [@holm1979sequential]"): phù hợp với nội dung bài gốc (thủ tục Bonferroni loại bỏ tuần tự, kiểm soát sai số loại I theo họ).
+2. **korn1998survey.** URL trong `references.yaml` (`https://www150.statcan.gc.ca/n1/pub/12-001-x/1998002/article/4356-eng.pdf`) trả 403 "Security Check" với truy cập tự động; Hiếu mở bằng trình duyệt sẽ xem được. Tôi đọc bản lưu Wayback ngày 10/04/2026 của đúng URL đó: http://web.archive.org/web/20260410202405/https://www150.statcan.gc.ca/n1/pub/12-001-x/1998002/article/4356-eng.pdf (9 trang, bản quét).
+   Ba danh mục tham khảo độc lập trên Crossref (của các bài có DOI trích bài này) đều ghi tác giả đầu Korn, năm 1998, *Survey Methodology*, **tập 24**, trang đầu 193: JSSAM `10.1093/jssam/smy019`, Stata Journal `10.1177/1536867x19874221`, Statistics in Medicine `10.1002/sim.9701`. Tài liệu hàm `svyciprop` của gói R `survey` ghi "Survey Methodology 23:193-201": đó là lỗi của tài liệu R, đừng theo.
+   **Câu trích trong bài** (`main.md:210`, "per-model P values from a design-effect Clopper–Pearson construction [@korn1998survey]"): được nguồn ủng hộ. Ở §2, công thức (2.1)–(2.2), bài định nghĩa cỡ mẫu hiệu dụng n\* = p̂(1−p̂)/var(p̂) ("n divided by an estimator of the design effect") và bậc tự do hiệu chỉnh n\*_df, rồi thay vào giới hạn Clopper–Pearson (1.2).
+3. **nguyen2023vistral.** Trang đã mở: https://huggingface.co/Viet-Mistral/Vistral-7B-Chat (08/12/2026). Repo có kiểm soát truy cập (`gated: manual`): tệp README thô trả 401 khi chưa đăng nhập, nhưng trang model card hiển thị công khai cả mục Citation. Theo API Hugging Face, repo tạo ngày 14/01/2024 và sửa lần cuối ngày 27/02/2024; năm 2023 trong trích dẫn lấy theo BibTeX do chính nhóm tác giả ghi, không phải ngày phát hành. Không tìm thấy bài báo hay bản arXiv (tìm theo tên trên arXiv API và OpenAlex). Lưu ý: arXiv có một bài khác trùng tên "Vistral: Streaming Egocentric Video Generation…" nhưng không liên quan. BibTeX của nhóm tác giả dùng `@article` mà không có tên tạp chí, nên giữ dạng "Hugging Face model card" như `references.yaml` hiện nay là đúng.
+4. **qwen2025blog.** Trang đã mở: https://qwenlm.github.io/blog/qwen3/ (08/12/2026, HTTP 200). Đầu trang hiện thông báo "We have a new blog! View this page at qwen.ai" và tự chuyển hướng sau 5 giây. Khóa này chỉ được trích ở Appendix 4 §1.1 (câu về tiếng Việt của Qwen3), không có trong thân `main.md`.
+
+## Bình luận đề xuất cho issue #2 (dán nguyên văn nếu Hiếu đồng ý)
+
+> Kết quả kiểm 4 trích dẫn (08/12/2026; chi tiết và link trong `review/hieu/citation_check.md`):
+> 1. `holm1979sequential`: **khớp** (Sture Holm, Scand J Stat 6(2):65–70, 1979, JSTOR 4615733). Không có DOI đăng ký (doi.org và Crossref đều trả 404). Đề xuất thêm số "(2)".
+> 2. `korn1998survey`: **khớp hoàn toàn** (Korn EL, Graubard BI, Survey Methodology 24(2):193–201, 12/1998, theo trang 193 của PDF Statistics Canada). Câu "design-effect Clopper–Pearson" được §2 ủng hộ.
+> 3. `nguyen2023vistral`: **khớp** với BibTeX trên model card (9 tác giả, tiêu đề đúng, năm 2023). Repo tạo 14/01/2024; không có bài báo/arXiv. Đề xuất cập nhật ngày truy cập khi nộp.
+> 4. `qwen2025blog`: **khớp** (Qwen Team, 29/04/2025; "119 languages and dialects"; tiếng Việt thuộc nhóm Austroasiatic). Trang đang chuyển hướng sang qwen.ai/blog?id=qwen3; nên thêm URL mới.
+>
+> Ghi chú: phần tra cứu do AI (Claude Code) thực hiện trên máy của Hiếu; Hiếu chưa tự mở lại từng link, nên đây là lượt kiểm có AI hỗ trợ, chưa phải kiểm của người.
