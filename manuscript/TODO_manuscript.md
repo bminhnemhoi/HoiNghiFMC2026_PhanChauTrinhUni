@@ -269,4 +269,4 @@ Kiểm khi nộp:
 - Nêu cả trắc nghiệm (bỏ khỏi abstract FMC vì giới hạn 250 từ) và cấu hình mô hình (Q4_K_M, Ollama, tắt thinking).
 ```
 
-- [ ] (D82) JMIR AI policy: read support.jmir.org article 13387268671771 in a browser at submission; paste the AI Use Disclosure into the form; fill model identifiers and dates of use; decide how to supply prompts and transcripts of the Claude Code agent sessions (Multimedia Appendix or on request).
+- [ ] (D82) JMIR AI policy: read the JMIR support article on generative AI (link in docs/DECISIONS.md, D82) in a browser at submission; paste the AI Use Disclosure into the form; fill model identifiers and dates of use; decide how to supply prompts and transcripts of the Claude Code agent sessions (Multimedia Appendix or on request).

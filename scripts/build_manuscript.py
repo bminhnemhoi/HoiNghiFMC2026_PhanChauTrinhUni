@@ -147,7 +147,7 @@ def _date(x) -> list[int] | None:
 def csl_item(r: dict) -> dict:
     """One references.yaml entry -> CSL-JSON for the JMIR style (AMA).
 
-    Order: preprints (venue says preprint, or an OSF registration) -> conference papers -> journal articles (a volume
+    MoH decisions (kind: moh_decision) are webpages with the venue verbatim. Order otherwise: preprints (venue says preprint, or an OSF registration) -> conference papers -> journal articles (a volume
     was parsed, or a DOI is recorded) -> webpages (url only). An entry with an `arxiv` id whose venue is a journal or
     proceedings is rendered as the published version, not as the arXiv preprint."""
     it = {"id": r["key"], "title": r["title"], "author": ama_authors(r.get("authors", "")),
@@ -157,6 +157,17 @@ def csl_item(r: dict) -> dict:
     vl = venue.lower()
     if r.get("doi"):
         it["DOI"] = r["doi"]
+    if r.get("kind") == "moh_decision":               # MoH decision: venue kept verbatim ("Decision n/QĐ-BYT, ...")
+        it["type"] = "webpage"
+        it["container-title"] = venue
+        if r.get("url"):
+            it["URL"] = r["url"]
+        acc = _date(r.get("accessed"))
+        if acc:
+            it["accessed"] = {"date-parts": [acc]}
+        else:
+            it["container-title"] = f"{venue} [access date needed]"
+        return it
     if "preprint" in vl or vl.startswith(("arxiv", "medrxiv", "biorxiv", "osf registries")):
         it["type"] = "article"
         if "medrxiv" in vl:

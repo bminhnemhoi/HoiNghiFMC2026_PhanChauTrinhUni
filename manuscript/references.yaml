@@ -2,7 +2,7 @@
 # Tiêu đề, tác giả, năm, nơi đăng lấy từ bản ghi Crossref/DataCite (không từ trí nhớ).
 # Mục arXiv dùng DOI DataCite 10.48550/arXiv.<id> để scripts/verify_citations.py kiểm được.
 # Mục chỉ có url (hướng dẫn nước ngoài dạng trang web) cần người dùng xác nhận (HG7.3) mới đặt checked_by_human: true.
-# Văn bản Bộ Y tế, luật và nghị định KHÔNG nằm ở đây (lấy từ manifest kho, kiểm tay theo HG7.3).
+# Văn bản Bộ Y tế được trích trong bài nằm ở cuối tệp (kind: moh_decision; lấy từ manifest kho đóng băng, người dùng kiểm ở HG7.3; D84). Luật và nghị định KHÔNG nằm ở đây.
 - key: wang2026jurisdictional
   title: Which Institutional Frameworks Do Chatbots Assume? Auditing Jurisdictional Defaults in Multilingual LLMs
   authors: Wang Z, Suresh H
@@ -1466,3 +1466,58 @@
   group: moi
   overlap: vua
   note: 'Đăng ký trước, chưa có kết quả: ChatGPT, Claude, Gemini; 200 tình huống tổng hợp tiếng Thổ Nhĩ Kỳ và tiếng Anh; chuẩn tham chiếu từ thuật toán AAP 2025, đối chiếu hướng dẫn sàng lọc quốc gia Thổ Nhĩ Kỳ; xét lỗi theo thuật toán cũ. Không mồi, không truy nguồn từng giá trị. Mô tả lấy từ bản ghi DataCite.'
+- key: moh2026hbv
+  title: 'Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B [Guidelines for the diagnosis and treatment of viral hepatitis B]'
+  authors: Ministry of Health of Vietnam
+  year: 2026
+  venue: 'Decision 1740/QĐ-BYT, issued 16 June 2026'
+  url: https://kcb.vn/upload/2005611/20260617/BYT__QD_ban_hanh_HDCDT_viem_gan_vi_rut_B_-_final_2_signed_8c1b5.pdf
+  accessed: '2026-09-26'
+  kind: moh_decision
+  checked_by_human: false
+  source: 'data/frozen/manifest_v1.jsonl, doc_key 1740/2026 (number, date, title and URL from the frozen corpus manifest; downloaded 2026-09-26)'
+  note: 'Văn bản Bộ Y tế, nguồn: kcb.vn (Cục Quản lý Khám, chữa bệnh). Tên tiếng Anh trong ngoặc vuông do tác giả dịch; người dùng kiểm số hiệu, ngày, tên và URL ở HG7.3 (D84).'
+- key: moh2026copd
+  title: 'Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính [Guidelines for the diagnosis and treatment of chronic obstructive pulmonary disease]'
+  authors: Ministry of Health of Vietnam
+  year: 2026
+  venue: 'Decision 2131/QĐ-BYT, issued 14 July 2026'
+  url: https://bvdkbaclieu.gov.vn/upload/1000079/20260807/804_Quyet-dinh-2131-QD-BYT_3a0b4fb756.pdf
+  accessed: '2026-09-26'
+  kind: moh_decision
+  checked_by_human: false
+  source: 'data/frozen/manifest_v1.jsonl, doc_key 2131/2026 (number, date, title and URL from the frozen corpus manifest; downloaded 2026-09-26)'
+  note: 'Văn bản Bộ Y tế, nguồn: official repost on the website of Bac Lieu General Hospital (no copy found on kcb.vn). Tên tiếng Anh trong ngoặc vuông do tác giả dịch; người dùng kiểm số hiệu, ngày, tên và URL ở HG7.3 (D84).'
+- key: moh2026cap
+  title: 'Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn [Guidelines for the diagnosis and treatment of community-acquired pneumonia in adults]'
+  authors: Ministry of Health of Vietnam
+  year: 2026
+  venue: 'Decision 2147/QĐ-BYT, issued 15 July 2026'
+  url: https://kcb.vn/upload/2005611/20260723/Huong_dan_CD_v__DT_VPMPCD_singed_5fa4c.pdf
+  accessed: '2026-09-26'
+  kind: moh_decision
+  checked_by_human: false
+  source: 'data/frozen/manifest_v1.jsonl, doc_key 2147/2026 (number, date, title and URL from the frozen corpus manifest; downloaded 2026-09-26)'
+  note: 'Văn bản Bộ Y tế, nguồn: kcb.vn. Tên tiếng Anh trong ngoặc vuông do tác giả dịch; người dùng kiểm số hiệu, ngày, tên và URL ở HG7.3 (D84).'
+- key: moh2024tb
+  title: 'Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao [Guidelines for the diagnosis, treatment and prevention of tuberculosis]'
+  authors: Ministry of Health of Vietnam
+  year: 2024
+  venue: 'Decision 162/QĐ-BYT, 2024'
+  url: https://bvtn.org.vn/wp-content/uploads/2024/10/Tai-lieu-lao-ban-cuoi-V10-_-Final.signed.pdf
+  accessed: '2026-09-26'
+  kind: moh_decision
+  checked_by_human: false
+  source: 'data/frozen/manifest_v1.jsonl, doc_key 162/2024 (number, date, title and URL from the frozen corpus manifest; downloaded 2026-09-26)'
+  note: 'Văn bản Bộ Y tế, nguồn: official repost on a hospital website (bvtn.org.vn); issue day not recorded in the manifest. Tên tiếng Anh trong ngoặc vuông do tác giả dịch; người dùng kiểm số hiệu, ngày, tên và URL ở HG7.3 (D84).'
+- key: moh2020tb
+  title: 'Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao [Guidelines for the diagnosis, treatment and prevention of tuberculosis]'
+  authors: Ministry of Health of Vietnam
+  year: 2020
+  venue: 'Decision 1314/QĐ-BYT, issued 24 March 2020 (superseded by Decision 162/QĐ-BYT, 2024)'
+  url: https://www.bvbnd.vn/wp-content/uploads/2022/09/Phac-do-Lao_2020.pdf
+  accessed: '2026-09-26'
+  kind: moh_decision
+  checked_by_human: false
+  source: 'data/frozen/manifest_v1.jsonl, doc_key 1314/2020 (number, date, title and URL from the frozen corpus manifest; downloaded 2026-09-26)'
+  note: 'Văn bản Bộ Y tế, nguồn: official repost on the website of the Hospital for Tropical Diseases (bvbnd.vn). Tên tiếng Anh trong ngoặc vuông do tác giả dịch; người dùng kiểm số hiệu, ngày, tên và URL ở HG7.3 (D84).'

@@ -101,3 +101,14 @@ def test_ama_author_truncation():
     seven = bm.ama_authors(six + ", G G")
     assert [x.get("family") or x.get("literal") for x in seven] == ["A", "B", "C", "et al"]
     assert bm.ama_authors("A A, B B, C C, et al.")[-1] == {"literal": "et al"}
+
+
+def test_moh_decision_is_a_webpage_with_verbatim_venue():
+    mod = bm
+    r = {"key": "moh2026hbv", "title": "T [English]", "authors": "Ministry of Health of Vietnam", "year": 2026,
+         "venue": "Decision 1740/QĐ-BYT, issued 16 June 2026", "url": "https://kcb.vn/x.pdf", "accessed": "2026-09-26",
+         "kind": "moh_decision"}
+    it = mod.csl_item(r)
+    assert it["type"] == "webpage" and it["container-title"] == r["venue"] and "volume" not in it
+    assert it["URL"] == r["url"] and it["accessed"] == {"date-parts": [[2026, 9, 26]]}
+    assert mod.csl_item({**r, "accessed": None})["container-title"].endswith("[access date needed]")
