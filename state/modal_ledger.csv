@@ -188,3 +188,32 @@ time,job,model_key,chunk,n_requests,wall_s,est_usd,cum_usd,note
 2026-12-08T05:16:39,T5.2-PC-qwen3_8b,qwen3_8b,0,242,201.7,0.0832,24.2802,requests.jsonl
 2026-12-08T05:16:39,T5.2-PC-qwen3_8b,qwen3_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
 2026-12-08T22:39:36,T5.2-sailor2_8b,sailor2_8b,start,0,9.5,0.0039,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M9B4YPGZT2M6MA6DYX66B8GR)"
+2026-12-08T22:52:55,T5.2-sailor2_8b,sailor2_8b,0,500,799.1,0.3296,24.7127,requests.jsonl
+2026-12-08T23:05:24,T5.2-sailor2_8b,sailor2_8b,1,500,748.9,0.3089,25.0216,requests.jsonl
+2026-12-08T23:17:55,T5.2-sailor2_8b,sailor2_8b,2,500,750.7,0.3097,25.3313,requests.jsonl
+2026-12-08T23:30:41,T5.2-sailor2_8b,sailor2_8b,3,500,765.4,0.3157,25.647,requests.jsonl
+2026-12-08T23:43:01,T5.2-sailor2_8b,sailor2_8b,4,500,740.3,0.3054,25.9524,requests.jsonl
+2026-12-08T23:55:46,T5.2-sailor2_8b,sailor2_8b,5,500,764.6,0.3154,26.2678,requests.jsonl
+2026-12-09T00:07:32,T5.2-sailor2_8b,sailor2_8b,6,500,706.0,0.2912,26.559,requests.jsonl
+2026-12-09T00:19:30,T5.2-sailor2_8b,sailor2_8b,7,500,717.8,0.2961,26.8551,requests.jsonl
+2026-12-09T00:31:52,T5.2-sailor2_8b,sailor2_8b,8,500,742.6,0.3063,27.1614,requests.jsonl
+2026-12-09T00:44:33,T5.2-sailor2_8b,sailor2_8b,9,500,760.8,0.3138,27.4752,requests.jsonl
+2026-12-09T00:57:21,T5.2-sailor2_8b,sailor2_8b,10,500,768.1,0.3168,27.792,requests.jsonl
+2026-12-09T01:09:29,T5.2-sailor2_8b,sailor2_8b,11,500,727.5,0.3001,28.0921,requests.jsonl
+2026-12-09T01:24:49,T5.2-sailor2_8b,sailor2_8b,12,500,919.4,0.3793,28.4714,requests.jsonl
+2026-12-09T01:39:12,T5.2-sailor2_8b,sailor2_8b,13,500,863.8,0.3563,28.8277,requests.jsonl
+2026-12-09T01:53:15,T5.2-sailor2_8b,sailor2_8b,14,500,842.5,0.3475,29.1752,requests.jsonl
+2026-12-09T19:28:27,T5.2-sailor2_8b,sailor2_8b,start,0,8.2,0.0034,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M9DCDE08P6DY9V08CCA029ZR)"
+2026-12-09T19:41:48,T5.2-sailor2_8b,sailor2_8b,0,500,800.6,0.3302,29.5088,requests.jsonl
+2026-12-09T19:53:40,T5.2-sailor2_8b,sailor2_8b,1,500,711.9,0.2937,29.8025,requests.jsonl
+2026-12-09T20:06:12,T5.2-sailor2_8b,sailor2_8b,2,500,751.3,0.3099,30.1124,requests.jsonl
+2026-12-09T20:17:28,T5.2-sailor2_8b,sailor2_8b,3,500,675.6,0.2787,30.3911,requests.jsonl
+2026-12-09T20:24:50,T5.2-sailor2_8b,sailor2_8b,4,500,441.9,0.1823,30.5734,requests.jsonl
+2026-12-09T20:37:42,T5.2-sailor2_8b,sailor2_8b,5,500,772.1,0.3185,30.8919,requests.jsonl
+2026-12-09T20:49:48,T5.2-sailor2_8b,sailor2_8b,6,500,725.5,0.2993,31.1912,requests.jsonl
+2026-12-09T21:02:08,T5.2-sailor2_8b,sailor2_8b,7,500,739.6,0.3051,31.4963,requests.jsonl
+2026-12-09T21:05:14,T5.2-sailor2_8b,sailor2_8b,8,120,185.9,0.0767,31.573,requests.jsonl
+2026-12-09T21:05:14,T5.2-sailor2_8b,sailor2_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
+2026-12-09T21:05:37,T5.2-PC-sailor2_8b,sailor2_8b,start,0,9.1,0.0038,,"container start (A10G; NVIDIA A10, 620.70.06, 23028 MiB, 94.02.91.00.03; ta-01M9DHZASR8F03HEXCBS41HHSR)"
+2026-12-09T21:10:32,T5.2-PC-sailor2_8b,sailor2_8b,0,242,294.3,0.1214,31.7972,requests.jsonl
+2026-12-09T21:10:32,T5.2-PC-sailor2_8b,sailor2_8b,idle,0,240,0.099,,scaledown window after the last chunk (billed)
