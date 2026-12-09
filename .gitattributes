@@ -1,0 +1,4 @@
+# Store and check out every file byte for byte: registered inputs are pinned by SHA-256
+# (configs/registered_inputs.yaml, data/frozen/SHA256SUMS), and Git for Windows would otherwise
+# convert line endings on checkout (core.autocrlf=true) and change those hashes. Do not renormalize.
+* -text
