@@ -11,7 +11,13 @@ Checks done by Claude before upload (10 December 2026):
 - Registered in configs/registered_inputs.yaml [analysis]; vnsoc.run.engine.verify_registered("analysis") passes.
 - Full test suite (not raw_data) passes.
 
-OSF upload: NOT DONE YET. scripts/osf_upload_addenda.py --set 5 --dry-run returned "Token không hợp lệ (HTTP 401)":
+OSF upload: DONE on 10 December 2026 at 02:39 (Vietnam time; OSF modified 2026-12-09T19:39:23Z), before the unlock event.
+File 2026-12-08_addendum_5_exploratory.md in OSF Storage of https://osf.io/s9exr (osf_path /6b19ae6b41a98c68f88725c0);
+SHA-256 768e9fccced9e36db2caacb47d1134025c55ecfc44116599b603666ff36d7c6e equal to the copy OSF reports.
+Evidence: state/gates/HG4.18_osf_upload.json. The user supplied a new OSF token in chat; it was appended to .env (not read), and
+the user was advised to revoke it after the upload because it appeared in the chat.
+
+Earlier attempt (kept for the record): NOT DONE at first. scripts/osf_upload_addenda.py --set 5 --dry-run returned "Token không hợp lệ (HTTP 401)":
 the OSF_TOKEN in .env is no longer valid. Needs a new token from the user (see docs/DECISIONS.md D85).
 Interim public timestamp: the approved file and the registry are committed and pushed to GitHub (commit recorded in D85).
 The unlock (vnsoc.analysis.unlock) must not be run before the OSF upload succeeds or the user decides otherwise.

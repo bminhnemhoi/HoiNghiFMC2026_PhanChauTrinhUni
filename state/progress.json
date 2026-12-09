@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-12-09T23:32:28+07:00",
+ "updated": "2026-12-10T01:55:29+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -5274,12 +5274,17 @@
    "skippable": null,
    "timeout_s": null,
    "gate": null,
-   "status": "pending",
+   "status": "done",
    "history": [
     {
      "t": "2026-12-08T00:46:34+07:00",
      "event": "add",
      "note": ""
+    },
+    {
+     "t": "2026-12-10T01:55:29+07:00",
+     "event": "human_done",
+     "note": "Người dùng duyệt Addendum 5 A5.1–A5.8 (10/12/2026); 6 băm đăng ký trong registered_inputs [analysis]; commit công khai 5f381e5; tải OSF chờ token mới (HTTP 401), xem D85 và state/gates/HG4.18.txt"
     }
    ],
    "note": "",
