@@ -111,7 +111,7 @@ Hai cột cuối ghi lượt đối chiếu nguồn ngày 10/12/2026 có hỗ tr
 
 ### 6.2 Kết quả ngày 10/12/2026
 
-Đã đối chiếu 20 bản ghi với các nguồn công khai. Bổ sung hoặc sửa chi tiết ở bài 5, 6, 13, 16 và 19. Bài 5 đã đối chiếu toàn văn, gồm Methods và Bảng 1–2.
+Cả 20 định danh và tiêu đề khớp với nguồn đối chiếu. Năm hàng có cập nhật về nội dung hoặc thông tin tác giả: Zhang (chấm chéo định lượng), Wang–Chen (chữ đầu tên), Nguyen & Nguyen (vai trò hướng dẫn Bộ Y tế), HealMed (số tác giả và thành phần nhóm duyệt) và bài MIR (phạm vi thứ hạng của ba mô hình lớn hơn).
 
 ### 6.3 Xác nhận của Hiếu (Hiếu tự điền; chưa điền nghĩa là chưa có kiểm của người)
 

@@ -2,7 +2,7 @@
 
 - **Ngày làm:** 09–10/12/2026. **Người phụ trách:** Hiếu (`yuutosolonely`).
 - **Phạm vi:** lượt 09/12 dùng Crossref và tìm web. Lượt 10/12 bổ sung tra cứu qua giao diện Orca và đọc bản PDF công khai có hỗ trợ AI. Xác nhận của Hiếu và góc nhìn phản biện cá nhân cần do Hiếu ghi.
-- **So với:** `manuscript/main.md` tại commit `228fe4f` (số dòng cập nhật ngày 10/12/2026; lượt đầu đọc ở `fe5db69`). Không sửa bản thảo, `references.yaml`, `{{...}}`, `data/frozen/`, `prereg/`; không mở `data/runs/`.
+- **So với:** `manuscript/main.md` tại commit `c9e3554` của `main` cho §1.4 và §4 (lượt đầu đọc ở `fe5db69`). Không sửa bản thảo, `references.yaml`, `{{...}}`, `data/frozen/`, `prereg/`; không mở `data/runs/`.
 
 ## Kết luận nhanh
 
@@ -36,16 +36,16 @@ Số trong bảng là `total-results` Crossref báo cho từng truy vấn. Truy 
 
 **(b) Tìm web** (công cụ tìm kiếm của Claude Code), 6 truy vấn tiếng Việt và tiếng Anh: "ChatGPT đánh giá độ chính xác theo hướng dẫn chẩn đoán và điều trị của Bộ Y tế"; "mô hình ngôn ngữ lớn phác đồ Bộ Y tế đánh giá chatbot tạp chí y học"; "ChatGPT trí tuệ nhân tạo hướng dẫn điều trị" (giới hạn tapchiyhocvietnam.vn); "ChatGPT hướng dẫn chẩn đoán điều trị Bộ Y tế" (giới hạn vjol.info.vn); "large language model Vietnamese Ministry of Health guideline adherence evaluation ChatGPT Vietnam"; "\"Gặp gỡ Y khoa\" ChatGPT OR \"trí tuệ nhân tạo\" OR \"mô hình ngôn ngữ\"". Thêm một lượt trên VJOL (Vietnam Journals Online, ô tìm kiếm chung, "ChatGPT": 25 kết quả trang đầu, chủ yếu giáo dục và ngôn ngữ).
 
-### 1.2 Bài tìm được có LLM/chatbot trả lời câu hỏi y khoa (không bài nào theo hướng dẫn Bộ Y tế)
+### 1.2 Các bài gần hướng tìm được ở tạp chí trong nước
 
-Tóm tắt viết từ phần tóm tắt trên Crossref (tác giả nộp), **chưa đọc toàn văn**.
+Bảng dùng tóm tắt trên trang bài hoặc Crossref; ở V4, mô tả cách dùng Quyết định 5948/QĐ-BYT lấy từ Methods của PDF.
 
 | # | Bài | DOI | Làm gì (1–2 câu) | Có đánh giá theo hướng dẫn Bộ Y tế? |
 | --- | --- | --- | --- | --- |
 | V1 | Trịnh Hữu Tùng, Trương Việt Dũng, Nguyễn Thị Ngọc Phượng, Phan Thành Thọ, Trần Văn Hưng, Trần Tuấn Kiệt. *Đánh giá chất lượng câu trả lời của các nền tảng trí tuệ nhân tạo đối với câu hỏi của phụ huynh trẻ mắc bệnh tim bẩm sinh.* Tạp chí Y học Cộng đồng, 04/12/2026 | [10.52163/yhc.v67icd10.5869](https://doi.org/10.52163/yhc.v67icd10.5869) | 86 câu hỏi thật của phụ huynh hỏi ChatGPT Go, Gemini Pro, Copilot; hai bác sĩ tim mạch nhi chấm Likert 1–5 theo 5 tiêu chí; điểm trung bình 4,38–4,76, không khác biệt giữa ba chatbot. | **Không.** Chấm theo ý kiến bác sĩ, không đối chiếu giá trị hay văn bản nào. **Bài gần nhất về hình thức và mới nhất** (cùng tuần với lượt tìm này). |
 | V2 | Đào Nguyên Hùng, Lê Thị Thanh Nga, Đỗ Minh Trung, Nguyễn Hoàng Đạt, Đoàn Mạnh Hùng. *Kết quả bước đầu ứng dụng ChatGPT trong tiên lượng cuộc đẻ tại Bệnh viện Quân y 103.* Tạp chí Y Dược học Quân sự 2026;51(5):74–83 | [10.56535/jmpm.v51i5.1967](https://doi.org/10.56535/jmpm.v51i5.1967) | 500 sản phụ; ChatGPT dự đoán phương thức sinh từ dữ liệu nhập viện: đúng 90,2% (bác sĩ 94,4%), độ nhạy cho mổ lấy thai 58,9%. | **Không.** Dự đoán kết cục, không phải giá trị khuyến cáo. |
 | V3 | Trần Bá Kiên, Văn Công Khanh. *Chatbot dược sĩ ảo tích hợp cơ sở dữ liệu thuốc để hỗ trợ quản lý bệnh nhân đái tháo đường.* Tạp chí Y học Cộng đồng, 66(CĐ18):255–259 (PDF ghi 10/10/2025, [trang bài](https://tapchiyhcd.vn/index.php/yhcd/vi/article/view/3486) ghi 12/01/2026) | [10.52163/yhc.v66icd18.3486](https://doi.org/10.52163/yhc.v66icd18.3486) | Xây chatbot (Rasa/Dialogflow + Gemini API) trên cơ sở tri thức **dựa trên hướng dẫn Bộ Y tế (2017, 2021) và ADA/EASD**; trả lời đúng/đủ 94% trên 200 kịch bản do nhóm soạn. | **Gần hướng.** Đánh giá độ đúng/đủ của chatbot với cơ sở tri thức kết hợp. Không thấy tách độ khớp từng giá trị với riêng chuẩn Bộ Y tế hoặc truy nguồn sai lệch. |
-| V4 | Sáng Phạm Ánh, Hà Trần Thị Ngọc, Huyền Nguyễn Thị Thu, Tuấn Nguyễn Anh, Giang Đoàn Thị Thu. *Đánh giá hiệu quả của nền tảng Google Sheets kết hợp ChatGPT trong kiểm tra tương tác thuốc và chống chỉ định trên đơn thuốc ngoại trú tại Bệnh viện Giao thông vận tải.* Tạp chí Y học Cộng đồng, 18/09/2025 | [10.52163/yhc.v66icd14.3071](https://doi.org/10.52163/yhc.v66icd14.3071) | Trước–sau can thiệp trên 1.476 đơn thuốc: tỷ lệ phát hiện tương tác chống chỉ định tăng từ 0,41% lên 0,75%. | **Không.** Đánh giá quy trình, không đối chiếu hướng dẫn. |
+| V4 | Phạm Ánh Sáng, Trần Thị Ngọc Hà, Nguyễn Thị Thu Huyền, Nguyễn Anh Tuấn, Đoàn Thị Thu Giang. *Đánh giá hiệu quả của nền tảng Google Sheets kết hợp ChatGPT trong kiểm tra tương tác thuốc và chống chỉ định trên đơn thuốc ngoại trú tại Bệnh viện Giao thông vận tải.* Tạp chí Y học Cộng đồng, 66(CĐ14):101–106. [Trang bài](https://tapchiyhcd.vn/index.php/yhcd/vi/article/view/3071), [PDF, tr. 102–104](https://tapchiyhcd.vn/index.php/yhcd/vi/article/download/3071/2652/2979#page=2). | [10.52163/yhc.v66icd14.3071](https://doi.org/10.52163/yhc.v66icd14.3071) | So sánh sàng lọc thủ công và sàng lọc bằng Google Sheets–ChatGPT trên 1.476 đơn thuốc. Cả hai giai đoạn cùng dùng danh mục tương tác chống chỉ định trong Quyết định 5948/QĐ-BYT. Tỷ lệ phát hiện tăng từ 0,41% lên 0,75%. | **Gần hướng.** Có chuẩn Bộ Y tế cho quy trình kiểm thuốc và có số đo phát hiện trước–sau. Đầu ra nghiên cứu là cảnh báo tương tác trong đơn, chưa thấy chấm độ khớp từng khuyến cáo do LLM trả lời hoặc truy nguồn sai lệch. |
 | V5 | Nguyễn Ngọc Trung và cộng sự. *Đánh giá hiệu quả phân tích hình ảnh X quang phổi thẳng theo Gemini 2.5 Pro tại Bệnh viện Đại học Y Thái Bình.* Tạp chí Y học Việt Nam 2026;560(1); và bài cùng nhóm về ChatGPT-4o chọn thông số tia X, 2025;549(3) | [10.51298/vmj.v560i1.17761](https://doi.org/10.51298/vmj.v560i1.17761); [10.51298/vmj.v549i3.13988](https://doi.org/10.51298/vmj.v549i3.13988) | 922 phim X-quang phổi: đồng thuận với bác sĩ chẩn đoán hình ảnh rất thấp (κ = 0,04), độ chính xác 56,55%. | **Không.** Đọc ảnh. |
 
 **Bài bổ sung cho câu mở đầu Introduction (sinh viên y Việt Nam dùng ChatGPT), không phải bài trùng hướng:**
@@ -74,9 +74,20 @@ Nhập truy vấn trực tiếp vào các ô tìm kiếm trong trình duyệt Or
 - **Trương Việt Dũng, Nguyễn Thị Minh Chính, Vũ Thị Huệ, et al. (Tạp chí Khoa học Điều dưỡng, 2026).** Bác sĩ và điều dưỡng chấm 492 câu trả lời của Copilot và Gemini Pro cho 246 câu hỏi sức khỏe thuộc năm bệnh. Tóm tắt mô tả chấm độ phù hợp và tin cậy theo thang điểm, chưa cho thấy đối chiếu từng giá trị với hướng dẫn Bộ Y tế. [Bài trên VJOL](https://vjol.info.vn/DHDDND/vi/article/view/202747/).
 - **Nguyen T, Nguyen HS, Hoang HL, et al. (INISCOM 2025), VPHQA.** Tóm tắt của nhà xuất bản xác nhận đây là bộ hỏi đáp sinh câu trả lời trong miền sức khỏe thai kỳ bằng tiếng Việt. Trang bài có ghi chú dẫn một hướng dẫn Bộ Y tế trên cổng Cục Quản lý Khám, chữa bệnh; tóm tắt chưa đủ để xác định tài liệu này được dùng làm nguồn xây dữ liệu, chuẩn chấm, hay chỉ là ví dụ. Toàn văn cần quyền thư viện. [Springer](https://link.springer.com/chapter/10.1007/978-3-032-02362-9_13).
 
+**Đối chiếu bổ sung với các truy vấn về phác đồ và Bộ Y tế:**
+
+- **Vistral-7B Medical Vietnamese.** Model card công khai nói dữ liệu huấn luyện được dựng từ 13 phác đồ điều trị của Bộ Y tế. Tác giả báo cáo perplexity và ROUGE trên tập kiểm tra nội bộ (181 mẫu, ROUGE trên 50 mẫu), cũng như chấm bằng mô hình; chưa thấy phép đo độ khớp từng giá trị với văn bản hiện hành hay truy giá trị sai theo nguồn. Đây là kết quả tự báo cáo của dự án. [Model card](https://huggingface.co/Ethan2004/vistral-7b-medical-vi).
+- **Nguyen Thi Dieu và Le Ngoc (Frontiers in Digital Health, 2026), IMKE.** Dùng hướng dẫn Bộ Y tế làm nguồn xây dựng kiến trúc đồ thị tri thức y học tích hợp. Toàn văn minh họa luồng dữ liệu qua ba tình huống mô phỏng và xác định chưa đánh giá hệ thống đã huấn luyện. [Bài báo](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1928965/full).
+
 ### 1.4 Ý nghĩa cho câu “lần đầu tiên” của bài
 
-Câu ở Introduction nên giới hạn theo thiết kế cụ thể. Lượt tìm thấy chatbot đã được đánh giá trên cơ sở tri thức trộn hướng dẫn Bộ Y tế và ADA/EASD (V3), mô hình sử dụng hướng dẫn Bộ Y tế để sinh ca, và benchmark hỏi đáp pháp quy trên văn bản pháp quy y tế Việt Nam (ViHERMES). Trong các nguồn đã sàng lọc, chưa tìm thấy nghiên cứu đo độ khớp từng giá trị với hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế, đồng thời truy các giá trị sai về chuẩn nước ngoài hoặc bản Bộ Y tế cũ có tên. Phạm vi tìm chỉ gồm các truy vấn, trang kết quả và tài liệu công khai nêu trên.
+Introduction, dòng 71 ở `c9e3554`, đang dùng câu phủ định rộng về mọi đánh giá LLM theo hướng dẫn Bộ Y tế. V3 dùng nguồn Bộ Y tế cùng ADA/EASD để xây cơ sở tri thức; V4 dựa vào văn bản Bộ Y tế để so quy trình sàng lọc đơn; Nguyen & Nguyen dùng hướng dẫn để sinh ca; ViHERMES đánh giá hỏi đáp trên văn bản pháp quy y tế. Những kết quả đó cần được nêu khi giới hạn tuyên bố về độ mới.
+
+**Câu thay thế đề xuất:**
+
+> In the sources we screened, we found no prior audit that scored individual LLM-generated clinical recommendation values against current Vietnamese Ministry of Health guidance and examined whether non-concordant values matched named foreign guidelines or superseded Vietnamese versions.
+
+Phạm vi tìm gồm các truy vấn, trang kết quả và tài liệu công khai nêu trên. Với VPHQA và kỷ yếu FMC, phần phương pháp chi tiết còn chờ toàn văn.
 
 ---
 
@@ -128,23 +139,17 @@ Câu ở Introduction nên giới hạn theo thiết kế cụ thể. Lượt t�
 
 ---
 
-## 4. Đóng vai "Reviewer 2": ba phản bác mạnh nhất
+## 4. Đóng vai “Reviewer 2”: ba phản bác mạnh nhất
 
-> **Lưu ý:** issue nói rõ góc nhìn của người ngoài nhóm có giá trị hơn của AI. Ba phản bác dưới đây do Claude Code soạn nháp sau khi đọc Introduction, Methods và Discussion (bỏ qua `{{...}}` và `[Result-dependent…]`). **Hiếu nên đọc bản thảo, rồi sửa, viết lại hoặc thay bằng phản bác của chính mình trước khi gửi**, và ghi rõ phần nào là của Hiếu.
+Bản nháp để Hiếu duyệt. Các điểm dưới đây đối chiếu Introduction, Methods và Discussion ở `c9e3554`.
 
-**R2-1. H1 không kiểm được "mặc định theo chuẩn nước ngoài".** Mồi là giá trị không hướng dẫn nào ghi cho khuyến cáo đó, còn giá trị nước ngoài là giá trị có thật, thường tròn hơn và lặp lại trong văn bản y khoa. Vì vậy mô hình nào hay nhắc lại con số quen thuộc cũng sẽ "thắng" mồi; S1–S3 kiểm hướng và độ tròn, không kiểm độ quen. Chính Limitations (dòng 411) thừa nhận H1 chỉ cho thấy giá trị có trong hướng dẫn được khớp nhiều hơn giá trị không có trong hướng dẫn. Như vậy một H1 "supported" không đủ để nói như tiêu đề rằng mô hình đưa ra "Foreign … Guideline Values".
-- *Bài hiện trả lời:* Limitations dòng 411; phân tích (g) với mồi vay; đối chứng dương (một phần); H2.
-- *Có thể làm mạnh hơn:* trong Results, đặt (g) và đối chứng dương ngay cạnh H1 thay vì ở phụ lục; giữ tiêu đề và câu kết luận ở mức "documented values".
+**R2-1. Chênh lệch H1 có chứng minh được sai lệch riêng về chuẩn nước ngoài?** Giá trị trong hướng dẫn nước ngoài có thể quen thuộc hơn mồi chưa được ghi nhận cho khuyến cáo đó; một giá trị của hướng dẫn Việt Nam ngoài kho cũng có thể bị xếp vào nhóm khớp nước ngoài. Đối chứng dương cho thấy mô hình có thể nêu giá trị khi được gọi tên nguồn, còn H2 và mồi vay giúp đánh giá tính đặc hiệu. Hãy trình bày các kết quả này cạnh H1 và giới hạn cách diễn giải ở mức trùng giá trị với nguồn được ghi nhận, như Limitations đã nêu (dòng 411–413).
 
-**R2-2. Chuẩn tham chiếu do chính một họ mô hình AI dựng, kiểm và gán nhãn, lại trượt các ngưỡng chất lượng đã đăng ký.** Không bác sĩ nào tham gia. Độ chính xác trích xuất trượt hai lần, bộ chấm trượt kiểm định hai lần, và độ đồng thuận giữa các lượt AI về quần thể bệnh nhân thấp, nên một phần "mẩu xung đột" có thể là xung đột giả. Khi đó sai số đo có thể cùng cỡ với Δ cần phát hiện. Hai sinh viên không phải bác sĩ kiểm mẫu (100 mẩu, 200 câu trả lời, 50 mồi, 30 bản ghi nước ngoài, theo `cosample.*` trong `results/numbers.json`); việc này không thay được thẩm định lâm sàng.
-- *Bài hiện trả lời:* B.20 (điểm đảo chiều), kiểm nhãn sau chạy, kiểm mẫu của đồng tác giả, Limitations dòng 409–411.
-- *Có thể làm mạnh hơn:* một bác sĩ thật kiểm khoảng 50 mẩu xung đột của tập H1 (xem §5); báo Δ cạnh cận sai số do xung đột giả.
+**R2-2. H1 nhạy đến đâu với lỗi của chuẩn tham chiếu và bộ chấm?** Bộ chấm quyết định nhãn bằng mã, nhưng ngữ cảnh dân số và nhãn tham chiếu dựa nhiều vào các lượt kiểm cùng họ mô hình; kiểm định bộ chấm đã trượt hai lần và có rất ít trường hợp L4 hoặc khớp mồi (Methods, dòng 186–194). Cần đặt ước lượng gốc cạnh phân tích hiệu chỉnh của kiểm nhãn, nêu rõ ngưỡng sai nhãn có thể đảo diễn giải, và tách kiểm mẫu của đồng tác giả khỏi thẩm định lâm sàng.
 
-**R2-3. Mức liên quan và đóng góp thêm bị giới hạn.** Phần xác nhận chỉ gồm ba mô hình 7–8B lượng tử 4-bit mà ít sinh viên hay bác sĩ dùng để tra cứu. Ở thí điểm, phần lớn câu sai của Qwen3-8B không khớp nguồn nào (README, mục Pilot results), và Limitations (dòng 407) thừa nhận mô hình nhỏ có thể lệch đơn giản vì không biết giá trị; nhánh Claude, phần có thể nói về công cụ người ta thật sự dùng, lại chỉ là khám phá và bị nhiễu vì Claude viết câu hỏi. Khi mặc định theo Mỹ (Bazerbachi), trôi phiên bản (TempoMed-Bench, ChronoEvo) và truy nguồn giá trị có đường cơ sở ngẫu nhiên (Feng; GT-FENG) đều đã công bố, bài dễ bị đọc là một ứng dụng cẩn thận nhưng chỉ tăng thêm chút ít cho Việt Nam.
-- *Bài hiện trả lời:* đoạn độ mới (dòng 71), Table 1, Limitations dòng 407.
-- *Có thể làm mạnh hơn:* nhấn kết quả A3 (giữ giá trị nước ngoài hoặc cũ dù có đoạn Bộ Y tế đúng) và bộ dữ liệu, mã có thể dùng lại; viết kết luận vừa phải.
+**R2-3. Phạm vi kết luận còn hẹp; phần nào thực sự mở rộng bằng chứng đã có?** Phân tích xác nhận dùng ba mô hình nhỏ lượng tử 4-bit trên mẫu giàu xung đột; nhánh Claude là khám phá và câu hỏi có thể thiên về cách diễn đạt của họ mô hình đã hỗ trợ soạn chúng. Nên đặt đóng góp vào phép so sánh ở cấp giá trị, mồi đăng ký trước và câu hỏi về giá trị còn tồn tại khi cung cấp đúng đoạn hướng dẫn ở A3. Khi báo A3, cần ghi rõ mẫu số và nhóm mô hình để người đọc biết kết luận áp dụng ở đâu (Introduction dòng 69–71; Limitations dòng 405–407).
 
-**Điểm phụ một phản biện kỹ sẽ bắt:** hai chỗ Limitations vẫn nói khác phần còn lại của bài (đã kiểm lại ở `228fe4f`), xem `review/hieu/english_review_2.md` mục L3 (đối chứng dương) và L9 (A4–A6 đều không chạy). Chỗ thứ ba, L1 (đồng tác giả có kiểm bản ghi nước ngoài), đã được tác giả sửa ở `3e1362e`.
+Hai mâu thuẫn từ bản soát tiếng Anh vẫn còn ở `c9e3554`: Limitations chưa nhắc vai trò một phần của đối chứng dương (L3) và chỉ nêu A6 trong các điều kiện A4–A6 đã bỏ (L9). L1 về mẫu bản ghi nước ngoài đã được sửa. Chi tiết trong `english_review_2.md`.
 
 ---
 

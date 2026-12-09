@@ -51,7 +51,7 @@ Không có thay đổi nào so với kết luận ngày 08/12.
 
 ### Lượt đối chiếu nguồn ngày 10/12/2026
 
-Đã đối chiếu 4/4 trích dẫn có hỗ trợ AI.
+Đã đối chiếu 4/4 trích dẫn có hỗ trợ AI. Bốn bản ghi khớp thông tin thư mục; nguồn Qwen mới hiển thị đúng nội dung dùng trong bài. Holm được đối chiếu từ bản PDF của USP khi bản Wayback không hiển thị.
 
 | Khóa | Ngày đối chiếu | Kết quả và nguồn |
 | --- | --- | --- |
