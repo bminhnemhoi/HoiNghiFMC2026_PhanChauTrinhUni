@@ -314,7 +314,10 @@ Poster có hai cột. Trình bày theo thứ tự sau, tay chỉ đi theo đúng
     Nhóm không kết luận như vậy. Thí điểm nhỏ, một mô hình nhỏ. Thông điệp là: dùng AI thì đối chiếu con số với văn bản Bộ Y tế hiện hành.
 
 21. **Khi nào có kết quả nghiên cứu chính?**
-    Nghiên cứu chính đang triển khai theo đúng đăng ký; nhóm dự kiến gửi tạp chí vào đầu năm 2027. Không hứa ngày cụ thể.
+    Các lượt hỏi mô hình của nghiên cứu chính đã chạy xong. Theo đăng ký trước, nhóm chỉ mở và phân tích kết quả sau khi khóa toàn bộ cách phân tích, và kết quả sẽ công bố qua bài báo có phản biện, dự kiến gửi tạp chí đầu năm 2027. Vì vậy hôm nay em chỉ trình bày thí điểm và thiết kế. Không hứa ngày cụ thể, không nêu con số nào của nghiên cứu chính.
+
+22. **Mô hình "thuộc lòng" chuẩn nước ngoài hay chỉ đoán bừa?**
+    Đó chính là một câu hỏi nhóm đã đăng ký trước để kiểm trong nghiên cứu chính: nếu là "thuộc lòng" thì con số nước ngoài phải lặp lại khi đã đưa đúng đoạn Bộ Y tế, khi đổi sang hỏi tiếng Anh, và ở các mô hình của các nhóm phát triển khác nhau; còn đoán bừa thì không. Kết quả sẽ có trong bài báo. Thí điểm quá nhỏ để trả lời.
 
 ---
 
@@ -322,6 +325,7 @@ Poster có hai cột. Trình bày theo thứ tự sau, tay chỉ đi theo đúng
 
 | Không nói | Nói thay bằng |
 |---|---|
+| Bất kỳ con số nào của nghiên cứu chính (kể cả nếu đã mở khóa trước ngày trình bày) | "Kết quả nghiên cứu chính sẽ công bố qua bài báo có phản biện; hôm nay em trình bày thí điểm và thiết kế." (Giữ đúng lời khai trong bài báo rằng FMC chỉ có thí điểm và thiết kế, tránh trùng lặp công bố.) |
 | "Bác sĩ đã duyệt", "đã được bác sĩ kiểm tra" | "Chưa có bác sĩ duyệt; việc kiểm tra lại do AI thực hiện." |
 | "Nghiên cứu chứng minh AI theo chuẩn Mỹ" | "Ở thí điểm, trùng chuẩn nước ngoài ít và chưa tách được khỏi mức đoán trúng." |
 | "AI sai nhiều nên rất nguy hiểm" | "Con số AI đưa ra cần đối chiếu với văn bản Bộ Y tế hiện hành." |
