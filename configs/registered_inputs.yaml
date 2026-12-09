@@ -22,6 +22,13 @@ analysis:
   src/vnsoc/analysis/gtfeng.py: 3a07108b0f1c1cf7130ecd1d0cb63d5ae96a5c974a320b42f03e8d84673feddb
   configs/posctl.yaml: 9be5e06c9ece3ebaadbaa17b80717a1c50e2e32e1618ed03445d116363d89e64
   src/vnsoc/analysis/posctl.py: 51060ddcc869919676129d8b616fb3c57c11debe44b66cabcc5ae9ecb787ca56
+  # Addendum 5 (exploratory A5.1-A5.8; approved at HG4.18 on 10 December 2026, filed on OSF before the unlock event; D85)
+  src/vnsoc/analysis/addendum5.py: 959ecb72176d8a1f85de689caaa818688875f8a1b2b138d07801ae0bb64edc62
+  scripts/analysis/addendum5.py: 9fb2ccc1c0fc043d740cf9ecc134cb7bf133c538b782d459e92e4cfdd1859578
+  tests/test_addendum5.py: a120b7eea478b76b7fccdf45fa04c8594f6335db2552beb4024113e56995ec57
+  configs/addendum5.yaml: 376459c29b78b1e80a41b49c2b6246537d2c2933dc0b412770fd399b5c5b0762
+  scripts/analysis/posctl.py: 76f9a6a6bffeb7815098dde5d99f22e3d45ec28ce9fbfdb8b5b1210cf79564ba
+  tests/test_posctl_claude_arm.py: 06568444b22f9cae5b06725762ba3c43ad228ea4d9c46f28f136b5daf698b8d6
 runs:
   data/processed/rag/retrieved_v1.jsonl: e38e8f9c27d5e9aef72e2555c12ee8953cc73da60be5e4f328a377bedafc70c9
   data/runs/main/requests/requests.jsonl: e3d2075df46ad0927dc1c7f6536c664043e468171f359d98fae3e0866178a8db

@@ -1,6 +1,6 @@
 # Addendum 5: exploratory analyses A5.1–A5.8
 
-- **Date:** [date of the author's approval, HG4.18], December 2026; uploaded before the unlock event.
+- **Date:** 10 December 2026 (approved by the author at gate HG4.18, A5.1–A5.8); uploaded before the unlock event.
 - **Registration:** https://osf.io/jcwkd (preregistration and Addenda 1–4).
 - **Status at drafting:** the main runs ran from 8 to 9 December 2026. No main-study output has been graded, read or opened; the unlock event (Addendum 4 Annex A §6, `state/gates/unlock.json`) has not been recorded. The analysis code below refuses to read the analysis frame, the positive-control outputs or anything under `data/runs/` before that record exists. The code was developed and checked only on hand-made test rows and on synthetic rehearsal outputs.
 - **Prepared by:** an AI assistant (Claude) under the author's direction; approved for filing by the author.

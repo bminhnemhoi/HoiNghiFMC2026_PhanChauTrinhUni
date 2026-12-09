@@ -1,0 +1,17 @@
+HG4.18 — Addendum 5 (exploratory A5.1–A5.8)
+
+Approval: the user typed "XONG HG4.18" in chat on 10 December 2026, with no item excluded, and asked Claude to check and upload ("hãy kiểm tra qua rồi up cho toi").
+Approved file: prereg/addenda/2026-12-08_addendum_5_exploratory.md (Date line set to 10 December 2026).
+
+Checks done by Claude before upload (10 December 2026):
+- Unlock event not recorded (no state/gates/unlock file); no main-study output opened.
+- SHA-256 of the 6 files in the addendum's table recomputed and equal to the table:
+  src/vnsoc/analysis/addendum5.py 959ecb72…, scripts/analysis/addendum5.py 9fb2ccc1…, tests/test_addendum5.py a120b7ee…,
+  configs/addendum5.yaml 376459c2…, scripts/analysis/posctl.py 76f9a6a6…, tests/test_posctl_claude_arm.py 06568444…
+- Registered in configs/registered_inputs.yaml [analysis]; vnsoc.run.engine.verify_registered("analysis") passes.
+- Full test suite (not raw_data) passes.
+
+OSF upload: NOT DONE YET. scripts/osf_upload_addenda.py --set 5 --dry-run returned "Token không hợp lệ (HTTP 401)":
+the OSF_TOKEN in .env is no longer valid. Needs a new token from the user (see docs/DECISIONS.md D85).
+Interim public timestamp: the approved file and the registry are committed and pushed to GitHub (commit recorded in D85).
+The unlock (vnsoc.analysis.unlock) must not be run before the OSF upload succeeds or the user decides otherwise.
