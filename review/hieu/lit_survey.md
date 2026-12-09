@@ -72,3 +72,45 @@ Lọc tay theo tiêu đề và tóm tắt thành 35 bài, đọc tóm tắt đ�
 - Đánh giá "ủng hộ hay đe dọa" dựa trên tóm tắt; bài #1 mới là kế hoạch đăng ký, kết quả thật có thể khác.
 - Truy vấn tiếng Anh có thể sót bài dùng thuật ngữ khác (ví dụ "regional standards", "local protocols").
 - Số liệu trong cột tóm tắt chép từ tóm tắt của bài gốc. Nếu đưa vào bản thảo, phải trích kèm nguồn và đưa qua `scripts/verify_citations.py` như quy định của dự án.
+
+
+---
+
+## 6. Đối chiếu lại link (issue #7, mục 2)
+
+### 6.1 Lượt kiểm lại bằng máy, 09/12/2026 (Claude Code trên máy của Hiếu, **chưa phải kiểm của người**)
+
+Với mỗi bài: tra lại định danh trên registry (Crossref, DataCite hoặc arXiv API), so tiêu đề với tiêu đề ghi ở bảng §2 (độ giống sau khi bỏ dấu câu và chữ hoa, 1,00 là trùng hoàn toàn), và thử mở `https://doi.org/<DOI>` để xem link có dẫn tới trang bài không. Đây là kiểm lại cùng loại với lượt ngày 08/12, chỉ chứng minh link và tiêu đề còn đúng, **không thay cho việc Hiếu tự đọc**.
+
+Kết quả: **20/20 định danh còn tồn tại, 20/20 tiêu đề trùng hoàn toàn (1,00), năm khớp với bảng §2.** 10 DOI mở thẳng được trang bài (HTTP 200); 2 DOI của JMIR trả 202 rỗng và 3 DOI (LWW, ACM, medRxiv) trả 403 vì trang chặn truy cập tự động, nên Hiếu mở bằng trình duyệt sẽ thấy; 1 DOI (MDPI) bị lỗi mạng phía máy. Máy không mở 4 bài arXiv qua trình duyệt vì arXiv chặn truy cập tự động; bản ghi lấy qua arXiv API.
+
+Hai cột cuối để **Hiếu tự điền** sau khi tự mở link bằng trình duyệt và đọc tóm tắt: ghi ngày, "khớp" hoặc chỗ không khớp (tên, tác giả, năm, nơi đăng, tóm tắt trong cột §2, hoặc đánh giá "ủng hộ hay đe dọa" mà Hiếu thấy khác).
+
+| # | Link | Registry | Độ giống tiêu đề | Năm/ngày trên registry | Máy mở `doi.org` | Hiếu tự mở (ngày) | Khớp? Ghi chú của Hiếu |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [10.17605/osf.io/5ak4r](https://doi.org/10.17605/osf.io/5ak4r) | DataCite | 1.00 | 2026 | 200 → https://osf.io/5ak4r/ | | |
+| 2 | [10.21037/tlcr-2026-0698](https://doi.org/10.21037/tlcr-2026-0698) | Crossref | 1.00 | 2026-10 | 200 → https://tlcr.amegroups.org/article/view/125914/html | | |
+| 3 | [10.3233/SHTI260313](https://doi.org/10.3233/SHTI260313) | Crossref | 1.00 | 2026-5-21 | 200 → https://ebooks.iospress.nl/doi/10.3233/SHTI260313 | | |
+| 4 | [10.3390/healthcare13151843](https://doi.org/10.3390/healthcare13151843) | Crossref | 1.00 | 2025-7-29 | lỗi mạng khi máy mở doi.org (bản ghi Crossref vẫn đúng) | | |
+| 5 | [10.1097/JS9.0000000000002951](https://doi.org/10.1097/JS9.0000000000002951) | Crossref | 1.00 | 2025-7-2 | 403 (nhà xuất bản chặn máy) → https://journals.lww.com/10.1097/JS9.0000000000002951 | | |
+| 6 | [10.1016/j.patter.2026.101519](https://doi.org/10.1016/j.patter.2026.101519) | Crossref | 1.00 | 2026-5 | 200 → https://linkinghub.elsevier.com/retrieve/pii/S2666389926000280 | | |
+| 7 | [arXiv:2603.06910](https://arxiv.org/abs/2603.06910) | arXiv API | 1.00 | 2026-03-06 | không thử (arXiv chặn truy cập tự động; bản ghi lấy qua arXiv API) | | |
+| 8 | [arXiv:2608.01292](https://arxiv.org/abs/2608.01292) | arXiv API | 1.00 | 2026-08-02 | không thử (arXiv chặn truy cập tự động; bản ghi lấy qua arXiv API) | | |
+| 9 | [10.5281/zenodo.20754446](https://doi.org/10.5281/zenodo.20754446) | DataCite | 1.00 | 2026 | 200 → https://zenodo.org/records/20754447 | | |
+| 10 | [10.3233/shti260168](https://doi.org/10.3233/shti260168) | Crossref | 1.00 | 2026-5-21 | 200 → https://ebooks.iospress.nl/doi/10.3233/SHTI260168 | | |
+| 11 | [10.33846/hd20502](https://doi.org/10.33846/hd20502) | Crossref | 1.00 | 2025-5-20 | 200 → https://knowdyn.org/index.php/hd/article/view/hd20502 | | |
+| 12 | [10.1186/s12909-026-09368-4](https://doi.org/10.1186/s12909-026-09368-4) | Crossref | 1.00 | 2026-5-23 | 200 → https://link.springer.com/10.1186/s12909-026-09368-4 | | |
+| 13 | [10.1145/3805862.3805898](https://doi.org/10.1145/3805862.3805898) | Crossref | 1.00 | 2026-3-5 | 403 (nhà xuất bản chặn máy) → https://dl.acm.org/doi/10.1145/3805862.3805898 | | |
+| 14 | [10.64898/2026.07.05.26356776](https://doi.org/10.64898/2026.07.05.26356776) | Crossref | 1.00 | 2026-7-10 | 403 (nhà xuất bản chặn máy) → http://medrxiv.org/lookup/doi/10.64898/2026.07.05.26356776 | | |
+| 15 | [10.1038/s44360-025-00038-1](https://doi.org/10.1038/s44360-025-00038-1) | Crossref | 1.00 | 2026-2-6 | 200 → https://www.nature.com/articles/s44360-025-00038-1 | | |
+| 16 | [arXiv:2608.19981](https://arxiv.org/abs/2608.19981) | arXiv API | 1.00 | 2026-08-20 | không thử (arXiv chặn truy cập tự động; bản ghi lấy qua arXiv API) | | |
+| 17 | [10.18653/v1/2025.uncertainlp-main.4](https://doi.org/10.18653/v1/2025.uncertainlp-main.4) | Crossref | 1.00 | 2025 | 200 → https://aclanthology.org/2025.uncertainlp-main.4/ | | |
+| 18 | [10.2196/64348](https://doi.org/10.2196/64348) | Crossref | 1.00 | 2025-8-29 | 202 (JMIR trả trang rỗng cho máy) → https://www.jmir.org/2025/1/e64348 | | |
+| 19 | [arXiv:2610.31586](https://arxiv.org/abs/2610.31586) | arXiv API | 1.00 | 2026-10-22 | không thử (arXiv chặn truy cập tự động; bản ghi lấy qua arXiv API) | | |
+| 20 | [10.2196/64452](https://doi.org/10.2196/64452) | Crossref | 1.00 | 2025-7-14 | 202 (JMIR trả trang rỗng cho máy) → https://www.jmir.org/2025/1/e64452 | | |
+
+### 6.2 Xác nhận của Hiếu (Hiếu tự điền; chưa điền nghĩa là chưa có kiểm của người)
+
+> Hiếu đã tự mở và đối chiếu ngày __/12/2026: __/20 bài khớp. Chỗ không khớp: ____ (hoặc "không có").
+
+Bài báo chỉ được gọi lượt này là "kiểm của người" sau khi dòng trên được điền (yêu cầu trong issue #7).

@@ -33,3 +33,33 @@
 > 4. `qwen2025blog`: **khớp** (Qwen Team, 29/04/2025; "119 languages and dialects"; tiếng Việt thuộc nhóm Austroasiatic). Trang đang chuyển hướng sang qwen.ai/blog?id=qwen3; nên thêm URL mới.
 >
 > Ghi chú: phần tra cứu do AI (Claude Code) thực hiện trên máy của Hiếu; Hiếu chưa tự mở lại từng link, nên đây là lượt kiểm có AI hỗ trợ, chưa phải kiểm của người.
+
+---
+
+## Đối chiếu lại link (issue #7, mục 2)
+
+### Lượt kiểm lại bằng máy, 09/12/2026 (Claude Code trên máy của Hiếu, **chưa phải kiểm của người**)
+
+| Khóa | Link chính (Hiếu cần tự mở) | Máy mở lại 09/12 | Nội dung máy tìm lại được trên trang |
+| --- | --- | --- | --- |
+| `holm1979sequential` | Bản Wayback trang bìa JSTOR: http://web.archive.org/web/20261019192004/https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf | HTTP 200 (PDF 1,06 MB) | Không trích lại chữ (PDF quét); `https://doi.org/10.2307/4615733` vẫn trả **404**, tức vẫn không có DOI. |
+| `korn1998survey` | URL gốc Statistics Canada: https://www150.statcan.gc.ca/n1/pub/12-001-x/1998002/article/4356-eng.pdf | Gốc: **403** với máy (trang kiểm tra bảo mật); bản Wayback: HTTP 200 (PDF 724 KB) | Như ngày 08/12. Hiếu mở URL gốc bằng trình duyệt để xem trang 193. |
+| `nguyen2023vistral` | https://huggingface.co/Viet-Mistral/Vistral-7B-Chat | HTTP 200 | Khối BibTeX `chien2023vistral` vẫn có trên trang. API Hugging Face: tạo 14/01/2024, sửa lần cuối 27/02/2024, `gated: manual` (như ngày 08/12). |
+| `qwen2025blog` | https://qwenlm.github.io/blog/qwen3/ (và URL mới https://qwen.ai/blog?id=qwen3) | Cả hai HTTP 200 | Trang cũ vẫn có "April 29, 2025", "119 languages and dialects" và dòng "Austroasiatic: Vietnamese, Khmer". Trang mới mở được nhưng máy chưa đối chiếu nội dung (trang dựng bằng JavaScript). |
+
+Không có thay đổi nào so với kết luận ngày 08/12.
+
+### Xác nhận của Hiếu (Hiếu tự điền; chưa điền nghĩa là chưa có kiểm của người)
+
+Mở 4 link ở cột "Link chính" bằng trình duyệt, đối chiếu với cột "Đối chiếu…" của bảng "Kết quả" ở đầu tệp, rồi điền:
+
+| Khóa | Hiếu tự mở (ngày) | Khớp? Ghi chú của Hiếu |
+| --- | --- | --- |
+| `holm1979sequential` | | |
+| `korn1998survey` | | |
+| `nguyen2023vistral` | | |
+| `qwen2025blog` | | |
+
+> Hiếu đã tự mở và đối chiếu ngày __/12/2026: __/4 trích dẫn khớp. Chỗ không khớp: ____ (hoặc "không có").
+
+Chỉ sau khi dòng trên được điền, tác giả chính mới tính đây là kiểm của người và quyết định có đổi `checked_by_human` trong `references.yaml`.
