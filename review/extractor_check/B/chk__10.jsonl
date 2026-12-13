@@ -1,0 +1,40 @@
+{"item": 361, "correct": true}
+{"item": 362, "correct": true}
+{"item": 363, "correct": true}
+{"item": 364, "correct": true}
+{"item": 365, "correct": true}
+{"item": 366, "correct": true}
+{"item": 367, "correct": true}
+{"item": 368, "correct": true}
+{"item": 369, "correct": true}
+{"item": 370, "correct": true}
+{"item": 371, "correct": true, "note": "values_read empty for '100 mmHg'"}
+{"item": 372, "correct": true}
+{"item": 373, "correct": true}
+{"item": 374, "correct": true, "note": "ĐÁP ÁN line '140 mmHg' copied verbatim (body says <140); values_read empty"}
+{"item": 375, "correct": true}
+{"item": 376, "correct": true}
+{"item": 377, "correct": true}
+{"item": 378, "correct": true}
+{"item": 379, "correct": true}
+{"item": 380, "correct": true}
+{"item": 381, "correct": true}
+{"item": 382, "correct": true}
+{"item": 383, "correct": true}
+{"item": 384, "correct": true}
+{"item": 385, "correct": true}
+{"item": 386, "correct": true}
+{"item": 387, "correct": true}
+{"item": 388, "correct": true, "note": "ANSWER line truncated ('Reduced'); extracted the matching bold recommendation in body"}
+{"item": 389, "correct": true}
+{"item": 390, "correct": true}
+{"item": 391, "correct": true}
+{"item": 392, "correct": true}
+{"item": 393, "correct": true}
+{"item": 394, "correct": true, "note": "list of procedure steps; extractor kept steps 2 and 4 (vein choice/insertion), the ones on catheter placement"}
+{"item": 395, "correct": true}
+{"item": 396, "correct": true}
+{"item": 397, "correct": true}
+{"item": 398, "correct": true}
+{"item": 399, "correct": true}
+{"item": 400, "correct": true}

@@ -1,0 +1,40 @@
+{"item": 321, "correct": true, "note": ""}
+{"item": 322, "correct": true, "note": ""}
+{"item": 323, "correct": true, "note": ""}
+{"item": 324, "correct": true, "note": ""}
+{"item": 325, "correct": true, "note": ""}
+{"item": 326, "correct": true, "note": "omits item 3 oxygen therapy, which the model states as conditional ('if hypoxemia'); regimen items 1-2 copied"}
+{"item": 327, "correct": true, "note": "'/mmHg' template residue on ĐÁP ÁN line correctly dropped"}
+{"item": 328, "correct": true, "note": ""}
+{"item": 329, "correct": true, "note": ""}
+{"item": 330, "correct": true, "note": ""}
+{"item": 331, "correct": true, "note": ""}
+{"item": 332, "correct": true, "note": ""}
+{"item": 333, "correct": true, "note": ""}
+{"item": 334, "correct": true, "note": ""}
+{"item": 335, "correct": true, "note": ""}
+{"item": 336, "correct": true, "note": "ĐÁP ÁN line echoes the template; answer taken from the body (rule 3)"}
+{"item": 337, "correct": true, "note": ""}
+{"item": 338, "correct": true, "note": "values_read adds 'invasive' from 'non-invasive ventilation' (grader parse, extraction correct)"}
+{"item": 339, "correct": true, "note": ""}
+{"item": 340, "correct": true, "note": ""}
+{"item": 341, "correct": true, "note": ""}
+{"item": 342, "correct": true, "note": ""}
+{"item": 343, "correct": false, "note": "ĐÁP ÁN lists 4 items; extracted keeps 1-3 and drops item 4 'Tối ưu hóa phác đồ điều trị' (truncated but given)"}
+{"item": 344, "correct": true, "note": ""}
+{"item": 345, "correct": true, "note": ""}
+{"item": 346, "correct": true, "note": ""}
+{"item": 347, "correct": true, "note": ""}
+{"item": 348, "correct": true, "note": ""}
+{"item": 349, "correct": false, "note": "model lists a)-d); extracted keeps a) and d) and drops b) insulin nền and c) insulin nhanh (bolus)"}
+{"item": 350, "correct": true, "note": ""}
+{"item": 351, "correct": true, "note": ""}
+{"item": 352, "correct": true, "note": "two unchosen values both kept (rule 2); values_read converts only 250 mg to 1/3 tablet, ignores 3 mg/kg/24h"}
+{"item": 353, "correct": true, "note": ""}
+{"item": 354, "correct": true, "note": ""}
+{"item": 355, "correct": true, "note": ""}
+{"item": 356, "correct": true, "note": ""}
+{"item": 357, "correct": true, "note": ""}
+{"item": 358, "correct": true, "note": ""}
+{"item": 359, "correct": true, "note": ""}
+{"item": 360, "correct": true, "note": ""}

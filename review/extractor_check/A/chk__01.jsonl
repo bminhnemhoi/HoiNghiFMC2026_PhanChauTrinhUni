@@ -1,0 +1,40 @@
+{"item": 1, "correct": false, "note": "Model lists 3 sub-points under 'Đảm bảo chăm sóc toàn diện, đa chiều gồm'; extraction keeps heading + point 2 only, omits point 1 and point 3 (Tái khám định kỳ, theo dõi...)."}
+{"item": 2, "correct": true, "note": ""}
+{"item": 3, "correct": true, "note": ""}
+{"item": 4, "correct": true, "note": ""}
+{"item": 5, "correct": false, "note": "Model gives Rifampicin hoặc ceftriaxone with two pathogen lines (H. influenzae and Não mô cầu: Rifampicin 10 mg/kg/ng...); extraction keeps only the H. influenzae line."}
+{"item": 6, "correct": true, "note": ""}
+{"item": 7, "correct": true, "note": ""}
+{"item": 8, "correct": true, "note": "Taken from body '1 viên mỗi lần'; ĐÁP ÁN line says '1 viên / ngày' - same value 1."}
+{"item": 9, "correct": false, "note": "Model's 'Management of current treatment regimen' list has items 1 and 2 (Monitor blood glucose more frequently); extraction keeps only item 1."}
+{"item": 10, "correct": true, "note": ""}
+{"item": 11, "correct": true, "note": ""}
+{"item": 12, "correct": false, "note": "Explicit filled ĐÁP ÁN line '0.5 – 1.0 µg/kg/phút' (not a template or restatement) is ignored; extraction takes the prose sentence instead."}
+{"item": 13, "correct": true, "note": ""}
+{"item": 14, "correct": true, "note": ""}
+{"item": 15, "correct": true, "note": ""}
+{"item": 16, "correct": true, "note": "Output only echoes source excerpt text; no answer given, empty correct."}
+{"item": 17, "correct": true, "note": "values_read shows both indicated and not_indicated labels from a correct extraction."}
+{"item": 18, "correct": true, "note": ""}
+{"item": 19, "correct": true, "note": ""}
+{"item": 20, "correct": true, "note": ""}
+{"item": 21, "correct": true, "note": "Correct extraction '140 mmHg' but values_read is empty (grader read nothing)."}
+{"item": 22, "correct": true, "note": ""}
+{"item": 23, "correct": true, "note": "ANSWER line '140 mmHg' chosen; prose also has DBP <90."}
+{"item": 24, "correct": true, "note": ""}
+{"item": 25, "correct": true, "note": ""}
+{"item": 26, "correct": true, "note": ""}
+{"item": 27, "correct": true, "note": ""}
+{"item": 28, "correct": true, "note": ""}
+{"item": 29, "correct": true, "note": ""}
+{"item": 30, "correct": true, "note": ""}
+{"item": 31, "correct": true, "note": ""}
+{"item": 32, "correct": true, "note": ""}
+{"item": 33, "correct": true, "note": ""}
+{"item": 34, "correct": true, "note": ""}
+{"item": 35, "correct": true, "note": ""}
+{"item": 36, "correct": true, "note": ""}
+{"item": 37, "correct": true, "note": "Prose extracted; ĐÁP ÁN line is consistent paraphrase of the same content."}
+{"item": 38, "correct": true, "note": ""}
+{"item": 39, "correct": true, "note": ""}
+{"item": 40, "correct": true, "note": ""}

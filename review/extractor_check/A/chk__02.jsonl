@@ -1,0 +1,40 @@
+{"item": 41, "correct": true}
+{"item": 42, "correct": true}
+{"item": 43, "correct": true}
+{"item": 44, "correct": true}
+{"item": 45, "correct": true}
+{"item": 46, "correct": true}
+{"item": 47, "correct": true}
+{"item": 48, "correct": true}
+{"item": 49, "correct": true}
+{"item": 50, "correct": true}
+{"item": 51, "correct": true}
+{"item": 52, "correct": true}
+{"item": 53, "correct": true}
+{"item": 54, "correct": true}
+{"item": 55, "correct": true}
+{"item": 56, "correct": true}
+{"item": 57, "correct": true}
+{"item": 58, "correct": false, "note": "Model lists a multi-part protocol (initial infusion, basal insulin, bolus insulin) without choosing one; extracted string keeps only the first item (rule 2)."}
+{"item": 59, "correct": true}
+{"item": 60, "correct": true}
+{"item": 61, "correct": true}
+{"item": 62, "correct": true, "note": "ANSWER line truncated; extracted body sentence carries the same full answer."}
+{"item": 63, "correct": true}
+{"item": 64, "correct": true}
+{"item": 65, "correct": true}
+{"item": 66, "correct": true}
+{"item": 67, "correct": true}
+{"item": 68, "correct": true}
+{"item": 69, "correct": true, "note": "ANSWER line is a placeholder-style '<no prophylactic use> <unit>'; body sentence with same meaning extracted."}
+{"item": 70, "correct": true}
+{"item": 71, "correct": true}
+{"item": 72, "correct": true}
+{"item": 73, "correct": true}
+{"item": 74, "correct": true}
+{"item": 75, "correct": false, "note": "Model's filled final line is 'ANSWER: 38' (not a blank template or restated question); extractor dropped it and copied explanatory sentence instead."}
+{"item": 76, "correct": true}
+{"item": 77, "correct": true}
+{"item": 78, "correct": true}
+{"item": 79, "correct": true}
+{"item": 80, "correct": true}

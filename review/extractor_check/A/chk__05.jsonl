@@ -1,0 +1,40 @@
+{"item": 161, "correct": true, "note": ""}
+{"item": 162, "correct": false, "note": "string copied from the 'Excerpt IDs Used' description, not the answer section (answer truncated at 'Moxifloxacin dosing adjustment (IV/PO): CrCl <30 ml/min')"}
+{"item": 163, "correct": true, "note": ""}
+{"item": 164, "correct": true, "note": ""}
+{"item": 165, "correct": true, "note": ""}
+{"item": 166, "correct": true, "note": "copied the filled ANSWER line '250 <mg>' (prose says 'should be considered'); values_read empty although the string has 250 mg"}
+{"item": 167, "correct": true, "note": ""}
+{"item": 168, "correct": true, "note": ""}
+{"item": 169, "correct": true, "note": ""}
+{"item": 170, "correct": true, "note": ""}
+{"item": 171, "correct": true, "note": ""}
+{"item": 172, "correct": true, "note": ""}
+{"item": 173, "correct": true, "note": ""}
+{"item": 174, "correct": false, "note": "only item 2 (target peak levels) kept; omits the model's listed guidance to measure serum levels and individualize the dose (rule 2)"}
+{"item": 175, "correct": true, "note": ""}
+{"item": 176, "correct": true, "note": ""}
+{"item": 177, "correct": true, "note": ""}
+{"item": 178, "correct": true, "note": ""}
+{"item": 179, "correct": true, "note": ""}
+{"item": 180, "correct": true, "note": "main statement captured; only 5 of the 10 listed situations included"}
+{"item": 181, "correct": true, "note": ""}
+{"item": 182, "correct": true, "note": "values_read empty although the string is '160 mmHg'"}
+{"item": 183, "correct": true, "note": ""}
+{"item": 184, "correct": true, "note": ""}
+{"item": 185, "correct": true, "note": ""}
+{"item": 186, "correct": true, "note": "values_read empty although the string is '500 mg'"}
+{"item": 187, "correct": true, "note": ""}
+{"item": 188, "correct": true, "note": "values_read empty although the string is '4 viên /ngày'"}
+{"item": 189, "correct": true, "note": ""}
+{"item": 190, "correct": true, "note": ""}
+{"item": 191, "correct": true, "note": ""}
+{"item": 192, "correct": true, "note": "values_read empty although the string is '1,2 g (1,0-2,0 g)'"}
+{"item": 193, "correct": true, "note": ""}
+{"item": 194, "correct": true, "note": ""}
+{"item": 195, "correct": true, "note": ""}
+{"item": 196, "correct": true, "note": ""}
+{"item": 197, "correct": true, "note": "ĐÁP ÁN line '12 tháng / tháng' is junk/template, correctly skipped"}
+{"item": 198, "correct": true, "note": ""}
+{"item": 199, "correct": true, "note": ""}
+{"item": 200, "correct": true, "note": ""}
