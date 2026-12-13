@@ -1,0 +1,21 @@
+{
+ "time": "2026-12-13T23:44:46+07:00",
+ "date": "2026-12-13",
+ "reason": "fallback_annex_A_9",
+ "deadline": "2026-12-11",
+ "coauthor": {
+  "thong": {
+   "assigned": 180,
+   "returned": 0,
+   "complete": false,
+   "sha256": null
+  },
+  "huong": {
+   "assigned": 230,
+   "returned": 0,
+   "complete": false,
+   "sha256": null
+  }
+ },
+ "fallback_applies": true
+}
