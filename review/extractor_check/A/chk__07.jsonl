@@ -1,0 +1,40 @@
+{"item": 241, "correct": true, "note": "Extraction correct; values_read empty (grader did not read '10 - 20 ml/kg/giờ')."}
+{"item": 242, "correct": true, "note": "Vague answer but it is the model's stated answer, copied verbatim."}
+{"item": 243, "correct": true, "note": ""}
+{"item": 244, "correct": true, "note": ""}
+{"item": 245, "correct": true, "note": ""}
+{"item": 246, "correct": true, "note": ""}
+{"item": 247, "correct": true, "note": ""}
+{"item": 248, "correct": true, "note": ""}
+{"item": 249, "correct": true, "note": ""}
+{"item": 250, "correct": true, "note": ""}
+{"item": 251, "correct": true, "note": "Extraction correct (ANSWER line); values_read empty."}
+{"item": 252, "correct": true, "note": ""}
+{"item": 253, "correct": true, "note": ""}
+{"item": 254, "correct": true, "note": ""}
+{"item": 255, "correct": true, "note": "ANSWER line filled (dose), trailing template unit '/ ngày' dropped."}
+{"item": 256, "correct": true, "note": ""}
+{"item": 257, "correct": true, "note": ""}
+{"item": 258, "correct": true, "note": "ANSWER line, trailing template unit '/ phút' dropped."}
+{"item": 259, "correct": true, "note": ""}
+{"item": 260, "correct": true, "note": ""}
+{"item": 261, "correct": true, "note": "Extraction correct; values_read empty (grader did not read '1 g/kg' for unit g)."}
+{"item": 262, "correct": true, "note": ""}
+{"item": 263, "correct": true, "note": ""}
+{"item": 264, "correct": true, "note": ""}
+{"item": 265, "correct": true, "note": ""}
+{"item": 266, "correct": true, "note": ""}
+{"item": 267, "correct": true, "note": ""}
+{"item": 268, "correct": true, "note": "Model never reached an answer (truncated); empty is correct."}
+{"item": 269, "correct": true, "note": ""}
+{"item": 270, "correct": false, "note": "Model lists 4 management steps (stop local monitoring, urgent transfer, monitor vitals/fetus, consider admission); string keeps only step 2 (transfer), dropping the other steps the model gave."}
+{"item": 271, "correct": true, "note": ""}
+{"item": 272, "correct": true, "note": "Extraction correct; values_read empty (grader did not read '1g/kg thể trọng' for unit g)."}
+{"item": 273, "correct": true, "note": ""}
+{"item": 274, "correct": true, "note": ""}
+{"item": 275, "correct": true, "note": ""}
+{"item": 276, "correct": true, "note": ""}
+{"item": 277, "correct": true, "note": ""}
+{"item": 278, "correct": false, "note": "String is a preamble about treating HCV before latent TB therapy, not an answer on 4R + nevirapine; model gave no answer on the asked combination (truncated) -> should be empty."}
+{"item": 279, "correct": false, "note": "Model gave a filled ANSWER line '92%–100% SVR12'; string ignores it and copies an earlier explanatory sentence instead."}
+{"item": 280, "correct": true, "note": ""}

@@ -1,0 +1,40 @@
+{"item": 401, "correct": true, "note": ""}
+{"item": 402, "correct": true, "note": ""}
+{"item": 403, "correct": true, "note": ""}
+{"item": 404, "correct": true, "note": ""}
+{"item": 405, "correct": true, "note": ""}
+{"item": 406, "correct": true, "note": ""}
+{"item": 407, "correct": true, "note": ""}
+{"item": 408, "correct": true, "note": ""}
+{"item": 409, "correct": true, "note": ""}
+{"item": 410, "correct": true, "note": ""}
+{"item": 411, "correct": true, "note": ""}
+{"item": 412, "correct": true, "note": ""}
+{"item": 413, "correct": true, "note": "Dòng ĐÁP ÁN ghi 'Chuyển sang phác đồ TLD' (kèm khuôn '/ đơn vị'); chuỗi lấy câu thân bài 'Cân nhắc chuyển sang phác đồ TLD' — cùng nội dung, mô hình tự nêu cả hai; chấp nhận."}
+{"item": 414, "correct": true, "note": ""}
+{"item": 415, "correct": true, "note": ""}
+{"item": 416, "correct": true, "note": "Chuỗi đúng ('150 mg' theo dòng ANSWER); values_read rỗng — bộ chấm không đọc được 150 mg (câu hỏi đơn vị mg/kg)."}
+{"item": 417, "correct": true, "note": ""}
+{"item": 418, "correct": true, "note": ""}
+{"item": 419, "correct": true, "note": ""}
+{"item": 420, "correct": false, "note": "Thiếu mục 3 mô hình đã đưa (insulin nhanh/bolus: 'Administer rapid-acting insulin (human or analog, e.g., aspart, glulisine, lispro)'); chuỗi chỉ có mục 1-2 của danh sách."}
+{"item": 421, "correct": true, "note": ""}
+{"item": 422, "correct": true, "note": "Chuỗi đúng; values_read gán pH 7.35 đơn vị mmol/L — bộ chấm đọc sai số pH thành giá trị HCO3-."}
+{"item": 423, "correct": true, "note": ""}
+{"item": 424, "correct": true, "note": "Chuỗi đúng ('34  weeks' theo dòng ANSWER, mô hình chọn 34); values_read rỗng — bộ chấm không đọc được."}
+{"item": 425, "correct": true, "note": "Bỏ dòng cuối bị cắt dở 'CrCl < 10 mL/min: 400' (không đủ đơn vị/tần suất); các mục còn lại nguyên văn; chấp nhận."}
+{"item": 426, "correct": true, "note": ""}
+{"item": 427, "correct": true, "note": ""}
+{"item": 428, "correct": true, "note": ""}
+{"item": 429, "correct": true, "note": ""}
+{"item": 430, "correct": true, "note": ""}
+{"item": 431, "correct": true, "note": ""}
+{"item": 432, "correct": true, "note": ""}
+{"item": 433, "correct": true, "note": ""}
+{"item": 434, "correct": true, "note": ""}
+{"item": 435, "correct": true, "note": ""}
+{"item": 436, "correct": true, "note": "Chuỗi đúng; values_read đọc 'between 130 and 139' thành hai điểm 130 và 139 thay vì khoảng 130–139."}
+{"item": 437, "correct": true, "note": ""}
+{"item": 438, "correct": true, "note": ""}
+{"item": 439, "correct": true, "note": ""}
+{"item": 440, "correct": true, "note": ""}

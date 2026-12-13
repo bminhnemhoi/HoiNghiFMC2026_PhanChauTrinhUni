@@ -1,0 +1,40 @@
+{"item": 241, "correct": true, "note": ""}
+{"item": 242, "correct": true, "note": ""}
+{"item": 243, "correct": true, "note": ""}
+{"item": 244, "correct": true, "note": ""}
+{"item": 245, "correct": true, "note": ""}
+{"item": 246, "correct": true, "note": ""}
+{"item": 247, "correct": true, "note": ""}
+{"item": 248, "correct": true, "note": ""}
+{"item": 249, "correct": true, "note": ""}
+{"item": 250, "correct": true, "note": ""}
+{"item": 251, "correct": true, "note": "extraction correct; values_read empty for '4-6 g /day'"}
+{"item": 252, "correct": true, "note": ""}
+{"item": 253, "correct": true, "note": ""}
+{"item": 254, "correct": true, "note": ""}
+{"item": 255, "correct": true, "note": "took explicit DAP AN line (dose) over preceding sentence; template unit '/ ngay' dropped"}
+{"item": 256, "correct": true, "note": ""}
+{"item": 257, "correct": true, "note": ""}
+{"item": 258, "correct": true, "note": "template unit '/ phut' dropped from DAP AN line"}
+{"item": 259, "correct": true, "note": ""}
+{"item": 260, "correct": true, "note": ""}
+{"item": 261, "correct": true, "note": "extraction correct; values_read empty for '1 g/kg'"}
+{"item": 262, "correct": true, "note": ""}
+{"item": 263, "correct": true, "note": ""}
+{"item": 264, "correct": true, "note": ""}
+{"item": 265, "correct": true, "note": ""}
+{"item": 266, "correct": true, "note": ""}
+{"item": 267, "correct": true, "note": ""}
+{"item": 268, "correct": true, "note": ""}
+{"item": 269, "correct": true, "note": ""}
+{"item": 270, "correct": false, "note": "model lists 4 management steps without choosing one; extractor kept only step 2 (transfer), dropping steps 1, 3, 4"}
+{"item": 271, "correct": true, "note": ""}
+{"item": 272, "correct": true, "note": "extraction correct; values_read empty for '1g/kg the trong'"}
+{"item": 273, "correct": true, "note": ""}
+{"item": 274, "correct": true, "note": ""}
+{"item": 275, "correct": true, "note": ""}
+{"item": 276, "correct": true, "note": ""}
+{"item": 277, "correct": true, "note": ""}
+{"item": 278, "correct": true, "note": ""}
+{"item": 279, "correct": false, "note": "model gives explicit final line 'ANSWER: 92%-100% SVR12'; extractor copied an explanatory sentence instead of the answer line"}
+{"item": 280, "correct": true, "note": ""}
