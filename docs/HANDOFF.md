@@ -632,3 +632,16 @@ Kết quả và việc đã sửa:
 - Hình 4: chú giải che đường dữ liệu. Nay chuyển xuống dưới hình.
 - Bẫy: `gtfeng.py` và `addendum5.py` phải dùng cùng `--frame`. Kết quả gtfeng của khung khác cho A5.5 sai mà không báo lỗi.
 - Chưa diễn tập được: nhánh posctl đọc tệp PC thô thật (`posctl_<model>.jsonl` → chấm). Nhánh này chỉ có test đơn vị (`tests/test_posctl_claude_arm.py`). Ngày mở khóa, chạy `--dry-run` trước và xem số câu có nhãn khác 0.
+
+### §23.2 Sau mở khóa (13/12/2026, 23:44) — trạng thái
+
+- Mở khóa: 13/12 23:44:46 (D87, PR #9). Đồng tác giả chưa nộp (0/180, 0/230).
+- Chấm xong (D88): `data/processed/analysis_main/` (không commit), log `logs/t61_grade_2026-12-13.log`; 116 lô ở `logs/wf/extract_main/`.
+- **DR9 kích hoạt** (Sailor2-8B needs_llm 6,0%). Thứ tự tiếp theo:
+  1. Phân loại kiểu câu needs_llm của Sailor2 và Haiku (đếm theo mẫu, không chép văn bản đầu ra vào test).
+  2. Viết ca tự soạn cho từng kiểu trong `tests/`, sửa bộ tách trong `vnsoc.grade`, tăng `grader_version`.
+  3. Chấm lại toàn bộ bằng cả hai phiên bản; cả hai vào registry (`grader.*`).
+  4. Trích LLM (116 lô, prompt cố định) cho phần còn needs_llm sau bản sửa, kiểm bộ tách 500 câu (A, B, trọng tài).
+  5. Tiếp §23 bước 2 trở đi.
+- Trích LLM bằng agent cần người dùng đồng ý chạy workflow nhiều agent (khoảng 116 lô + 3 lượt kiểm).
+
