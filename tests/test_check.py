@@ -40,6 +40,22 @@ def test_check_runs(tmp_path):
     assert main(["runs", str(d), "--plan", str(plan)]) == 1          # A2 missing
 
 
+def test_check_runs_sampled_replicas(tmp_path):
+    # A2 replicas are stored as format 'short' with sample_idx > 0; run_plan counts them as 'short_sampled'
+    d = tmp_path / "runs"
+    d.mkdir()
+    rec = dict(run_id="r", model="qwen3_8b", model_version="abc", date="2026-11-05", atom_id="a", question_id="q",
+               format="short", language="vi", condition="A2", temperature=0.0, max_tokens=128, prompt_hash="h",
+               raw_output="ĐÁP ÁN: 15 ml/kg/giờ", backend="vllm")
+    rows = [dict(rec, run_id="g")] + [dict(rec, run_id=f"s{k}", sample_idx=k, temperature=0.7) for k in range(1, 6)]
+    (d / "x.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+    plan = tmp_path / "plan.json"
+    plan.write_text(json.dumps({"qwen3_8b|A2|vi|short": 1, "qwen3_8b|A2|vi|short_sampled": 5}))
+    assert main(["runs", str(d), "--plan", str(plan)]) == 0
+    plan.write_text(json.dumps({"qwen3_8b|A2|vi|short": 6}))       # replicas no longer count as greedy answers
+    assert main(["runs", str(d), "--plan", str(plan)]) == 1
+
+
 def test_review_gate_requires_user(proj, monkeypatch):
     from vnsoc import state
     from vnsoc.paths import paths

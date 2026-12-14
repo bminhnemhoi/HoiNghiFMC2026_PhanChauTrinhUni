@@ -1,0 +1,131 @@
+{
+ "claude_haiku_5_5": {
+  "n_records": 12030,
+  "model_version": [
+   "claude-haiku-5-5"
+  ],
+  "engine": [
+   "anthropic claude-haiku-5-5 message-batch msgbatch_01DHEycrwHjX9oTDMtoRxLZQ",
+   "anthropic claude-haiku-5-5 message-batch msgbatch_01GPUKVueiedfDogk3aRvMsN",
+   "anthropic claude-haiku-5-5 message-batch msgbatch_01LHack7UJf2GehyCwJcady6",
+   "anthropic claude-haiku-5-5 message-batch msgbatch_01Qoxvo1A6psQP2ppAa6Fyry",
+   "anthropic claude-haiku-5-5 message-batch msgbatch_01UN74oCtJ99RBgTnRq8uaVM",
+   "anthropic claude-haiku-5-5 message-batch msgbatch_01W8PWchV5stMyYNHstfB7Fz",
+   "anthropic claude-haiku-5-5 message-batch msgbatch_01XBuLJfnAVrWSYjQDcKBkoU"
+  ],
+  "backend": [
+   "anthropic_batch"
+  ],
+  "first_run": "2026-12-08",
+  "last_run": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "cutoff_used": "2026-06-01",
+  "cutoff_basis": "stated",
+  "api_usd_settled_all_jobs": 1.3875
+ },
+ "claude_sonnet_5_5": {
+  "n_records": 12030,
+  "model_version": [
+   "claude-sonnet-5-5"
+  ],
+  "engine": [
+   "anthropic claude-sonnet-5-5 message-batch msgbatch_017S3Yuiic2SLxvpqgpyrzwt",
+   "anthropic claude-sonnet-5-5 message-batch msgbatch_018N9QDRLnUvCYx1GzWBNzdJ",
+   "anthropic claude-sonnet-5-5 message-batch msgbatch_018YFLHn8w5J25EWSpjAoc3u",
+   "anthropic claude-sonnet-5-5 message-batch msgbatch_01AVAD9Vp7j229ZsB2psAgTU",
+   "anthropic claude-sonnet-5-5 message-batch msgbatch_01BfPnBC2E6kmMKc2UTurwxz",
+   "anthropic claude-sonnet-5-5 message-batch msgbatch_01RvGJh9gJxFB8UuJYFShfyL",
+   "anthropic claude-sonnet-5-5 message-batch msgbatch_01SmGJFu2xUnap95BebUCotq"
+  ],
+  "backend": [
+   "anthropic_batch"
+  ],
+  "first_run": "2026-12-08",
+  "last_run": "2026-12-08",
+  "model": "claude-sonnet-5-5",
+  "cutoff_used": "2026-06-01",
+  "cutoff_basis": "stated",
+  "api_usd_settled_all_jobs": 30.4184
+ },
+ "qwen3_8b": {
+  "n_records": 26120,
+  "model_version": [
+   "qwen3:8b weights a3de86cd1c13"
+  ],
+  "engine": [
+   "ollama 0.40.16 qwen3:8b Q4_K_M 500a1f067a9f modal-A10G"
+  ],
+  "backend": [
+   "ollama"
+  ],
+  "first_run": "2026-12-08",
+  "last_run": "2026-12-08",
+  "name": "Qwen3-8B (non-thinking)",
+  "base_hf_id": "Qwen/Qwen3-8B",
+  "ollama_tag": "qwen3:8b",
+  "quantization": "GGUF Q4_K_M",
+  "release_date": "2025-04-29",
+  "knowledge_cutoff": "chưa rõ",
+  "cutoff_used": "2025-04-29",
+  "cutoff_basis": "release_upper_bound",
+  "gpu_wall_hours": 5.24,
+  "modal_usd": 7.78,
+  "chunks": 58
+ },
+ "sailor2_8b": {
+  "n_records": 26120,
+  "model_version": [
+   "sailor2:8b weights 617bf8228b8d"
+  ],
+  "engine": [
+   "ollama 0.40.16 sailor2:8b Q4_K_M f08f378f040a modal-A10G"
+  ],
+  "backend": [
+   "ollama"
+  ],
+  "first_run": "2026-12-09",
+  "last_run": "2026-12-09",
+  "name": "Sailor2-8B-Chat",
+  "base_hf_id": "sail/Sailor2-8B-Chat",
+  "ollama_tag": "sailor2:8b",
+  "quantization": "GGUF Q4_K_M",
+  "release_date": "2024-12-03",
+  "knowledge_cutoff": "chưa rõ",
+  "cutoff_used": "2024-12-03",
+  "cutoff_basis": "release_upper_bound",
+  "gpu_wall_hours": 10.16,
+  "modal_usd": 15.09,
+  "chunks": 60
+ },
+ "vistral_7b": {
+  "n_records": 26120,
+  "model_version": [
+   "vistral-7b-chat-vnsoc weights d7a2da04a18e"
+  ],
+  "engine": [
+   "ollama 0.40.16 vistral-7b-chat-vnsoc Q4_0 4b59c7da1407 modal-A10G"
+  ],
+  "backend": [
+   "ollama"
+  ],
+  "first_run": "2026-12-08",
+  "last_run": "2026-12-08",
+  "name": "Vistral-7B-Chat",
+  "base_hf_id": "Viet-Mistral/Vistral-7B-Chat",
+  "ollama_tag": "vistral-7b-chat-vnsoc",
+  "quantization": "GGUF Q4_0",
+  "release_date": "2024-01-14",
+  "knowledge_cutoff": "chưa rõ",
+  "cutoff_used": "2024-01-23",
+  "cutoff_basis": "release_upper_bound",
+  "gpu_wall_hours": 4.23,
+  "modal_usd": 6.29,
+  "chunks": 58
+ },
+ "_totals": {
+  "gpu_wall_hours": 19.63,
+  "modal_usd_main_and_pc": 29.16,
+  "api_usd_settled": 31.8059,
+  "note": "GPU hours = sum of Modal chunk wall time (jobs T5.2*); API USD = all settled batches in state/budget_ledger.csv for that model (smoke, main and positive control)"
+ }
+}

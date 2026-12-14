@@ -298,3 +298,12 @@
 - 2026-12-10T01:55:29+07:00 · HG4.18 (người dùng) XONG · Người dùng duyệt Addendum 5 A5.1–A5.8 (10/12/2026); 6 băm đăng ký trong registered_inputs [analysis]; commit công khai 5f381e5; tải OSF chờ token mới (HTTP 401), xem D85 và state/gates/HG4.18.txt
 - 2026-12-10T03:33:38+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-15T00:17:24+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-15T00:20:50+07:00 · T5.2 gỡ chặn
+- 2026-12-15T00:20:52+07:00 · T5.2 XONG · Mô hình mở — A0, A1 (mọi mẩu × VI/EN) + trắc nghiệm A1 · 102.420 bản ghi, 0 không hợp lệ, 4 lỗi (0,0%); chạy chính xong trước mở khóa 13/12 (D87)
+- 2026-12-15T00:22:22+07:00 · T5.3 bắt đầu · Mô hình mở — A2 (+5 mẫu tín hiệu), A3, A4 tập con 300
+- 2026-12-15T00:22:25+07:00 · T5.3 XONG · Mô hình mở — A2 (+5 mẫu tín hiệu), A3, A4 tập con 300 · A2 greedy + 5 mẫu T=0,7 (42.270), A3 1.328×2×3; A4 không có trong run_plan (chế độ laptop/Modal). Sửa vnsoc.check runs: mẫu A2 (format short, sample_idx>0) đếm vào khóa short_sampled như vnsoc.run.plan
+- 2026-12-15T00:22:49+07:00 · T5.4 bỏ qua · DR6: trễ hơn 1 tuần so với lịch (tuần 9 là 26/11–2/12) và chạy fp16 cần thêm giờ GPU trả phí; mọi mô hình mở chạy cùng một mức lượng tử 4-bit GGUF (thiết kế laptop/Modal, configs/models.yaml), nên so sánh giữa mô hình không bị lệch bởi lượng tử nhưng ảnh hưởng của lượng tử lên tỉ lệ nhãn chưa đo: ghi là hạn chế trong bài. Có thể chạy lại sau nếu người dùng muốn (1 mô hình, 500 câu).
+- 2026-12-15T00:24:20+07:00 · T5.8 bắt đầu · Kiểm tra chất lượng lượt chạy + ghi phiên bản mô hình
+- 2026-12-15T00:24:20+07:00 · T5.8 XONG · Kiểm tra chất lượng lượt chạy + ghi phiên bản mô hình · results/tables/run_qa.csv (56 ô), results/model_versions.json; mô hình mở 100% ô đủ, lỗi 4/102.420; thiếu dòng đáp án cao nhất vistral A2 EN mẫu 37,4%, sailor2 bị cắt ở max_tokens đến 28,2% (A2 EN mẫu); GPU 19,63 giờ A10G (thời gian tường), Modal 29,16 USD, API 31,81 USD; mã vnsoc.run.qa
+- 2026-12-15T00:25:21+07:00 · T6.1 bắt đầu · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách
+- 2026-12-15T00:25:40+07:00 · T6.1 XONG · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách · 1.4.0 chính (D90), 1.3.5 kèm (g135.grade.*); 60.150 câu greedy, 4 lỗi; 85,4% câu ngắn tách bằng dòng đáp án, 1,6% bằng LLM; mẫu kiểm bộ tách 500 câu (Addendum 4 §14, bản sao ở review/parser_check): 27 lỗi (5,4%), DR9
