@@ -42,6 +42,7 @@ import datetime as dt
 import gzip
 import json
 import math
+import os
 import sys
 import time
 from collections import Counter
@@ -175,7 +176,7 @@ def crash_safe_grader(fz, extracted: dict, policy: str, crashes: list):
     1.3.5 fixed it (D68, Addendum 4 §14), so the guard should never fire. policy 'fail' (default for real runs)
     re-raises; 'pending' (rehearsals) routes the answer to the LLM extractor like a needs_llm answer, counted and
     reported."""
-    from vnsoc.grade import grade_short
+    grade_short = bf.grader_module().grade_short
 
     base = bf.make_grader(fz, extracted)
 
@@ -746,6 +747,9 @@ def main(argv=None) -> int:
                     help="bộ chấm 1.3.4 đệ quy vô hạn (xem crash_safe_grader): 'fail' (mặc định với dữ liệu thật) "
                          "hoặc 'pending' (chuyển sang trích LLM; mặc định khi tập dượt); quyết định của người dùng")
     ap.add_argument("--out")
+    ap.add_argument("--grader", choices=("frozen", "dr9"), default="frozen",
+                    help="frozen = code 1.3.5 (registered); dr9 = code 1.4.0, the DR9 correction (D90): separate work "
+                         "and output folders; the label-audit sample drawn on 1.3.5 is reused, never redrawn")
     ap.add_argument("--jobs", type=int, default=1, help="số tiến trình chấm song song (cùng kết quả)")
     ap.add_argument("--skip-glmm", action="store_true", help="bỏ qua GLMM mô tả trong R (prereg §5.1.8)")
     ap.add_argument("--n-boot", type=int, default=cf.N_BOOT)
@@ -766,10 +770,15 @@ def main(argv=None) -> int:
             raise SystemExit("--write cần đúng hằng số đăng ký (B = 10.000, 500 lần chia, 500 lần chia lại)")
         if a.until != "all":
             raise SystemExit("--write chỉ với --until all")
-    out = Path(a.out) if a.out else (ROOT / "results" / ("rehearsal" if not real else
-                                                         ("main_dry_run" if a.dry_run else "main")))
+    os.environ["VNSOC_GRADER"] = a.grader          # read by build_frame.grader_module (also in the worker processes)
+    sfx = "_dr9" if a.grader == "dr9" else ""
+    out = Path(a.out) if a.out else (ROOT / "results" / (("rehearsal" if not real else
+                                                          ("main_dry_run" if a.dry_run else "main")) + sfx))
     out = (out if out.is_absolute() else ROOT / out)
-    work = (ROOT / "data" / "processed" / "analysis_main") if real else (root_runs.parent / f"{root_runs.name}_analysis")
+    work = (ROOT / "data" / "processed" / f"analysis_main{sfx}") if real else (root_runs.parent /
+                                                                                f"{root_runs.name}_analysis{sfx}")
+    frozen_work = (ROOT / "data" / "processed" / "analysis_main") if real else (root_runs.parent /
+                                                                               f"{root_runs.name}_analysis")
     audit_dir = (ROOT / "review" / "label_audit") if real else (root_runs.parent / f"{root_runs.name}_label_audit")
     out.mkdir(parents=True, exist_ok=True)
     proj = yaml.safe_load((ROOT / "configs" / "project.yaml").read_text(encoding="utf-8"))
@@ -814,7 +823,15 @@ def main(argv=None) -> int:
         return 0
     claude = b.frame[b.frame["model"].isin(CLAUDE) & ~b.frame["grader_validation"].astype(bool)]
     with T.stage("audit_draw"):
-        sample, design, csample = audit_draw(conf, fz, audit_dir, claude)
+        if a.grader == "dr9":
+            # D90: the audit sample is the one drawn on the frozen grader's labels (Addendum 4 §7); it is redrawn from
+            # the frozen frame, so audit_draw checks it is the same sample and never writes a different one
+            ff = pd.read_parquet(frozen_work / "frame.parquet")
+            fconf = bf.confirmatory_frame(ff)
+            fcl = ff[ff["model"].isin(CLAUDE) & ~ff["grader_validation"].astype(bool)]
+            sample, design, csample = audit_draw(fconf, fz, audit_dir, fcl)
+        else:
+            sample, design, csample = audit_draw(conf, fz, audit_dir, claude)
     R["audit_draw"] = {"n_sample": int(len(sample)), "dir": audit_dir.relative_to(ROOT).as_posix(),
                        "by_cell": sample.groupby("cell").size().to_dict(), "n_claude": int(len(csample))}
     print(f"  mẫu kiểm nhãn: {len(sample)} câu → {audit_dir.relative_to(ROOT)}")
@@ -868,9 +885,12 @@ def main(argv=None) -> int:
             raise SystemExit(f"từ chối ghi: khóa trùng khóa trước chạy {cov['collisions']}")
         from vnsoc.numbers import put
 
+        # D90 (DR9): grader 1.4.0 is primary and writes the plain keys; the frozen grader 1.3.5, reported alongside,
+        # writes the same keys under the prefix 'g135.'
+        pre = "g135." if a.grader == "frozen" else ""
         for k, (v, d, n) in K.rows.items():          # every value computed above; the puts run back to back
-            put(k, v, d, n)
-        print(f"đã ghi {len(K)} khóa vào results/numbers.json")
+            put(pre + k, v, d, n)
+        print(f"đã ghi {len(K)} khóa{(' (tiền tố ' + pre + ')') if pre else ''} vào results/numbers.json")
     return 0
 
 

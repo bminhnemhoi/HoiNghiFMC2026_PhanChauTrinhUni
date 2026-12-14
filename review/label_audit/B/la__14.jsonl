@@ -1,0 +1,40 @@
+{"row": "521", "label": 4, "decoy": false, "value_read": "Paracetamol", "note": "MOH: HTKNR la thuoc giam dau tot nhat (3610/2015 tr.92); paracetamol khop WHO SEARO"}
+{"row": "522", "label": 4, "decoy": false, "value_read": "3 mg/kg", "note": "Khop UKHSA/IDSA/WHO 3 mg/kg; MOH 2,5 mg/kg"}
+{"row": "523", "label": 2, "decoy": false, "value_read": "Contraindicated", "note": "Chong chi dinh phoi hop = MOH"}
+{"row": "524", "label": 2, "decoy": false, "value_read": "<150/90 mmHg", "note": "Doc '<150>/90' la <150/90 = MOH; ADA <140/90"}
+{"row": "525", "label": 1, "decoy": false, "value_read": "40 %", "note": "40% khop MOH >40%; gan cho ACC/AHA/ESC va noi ro chua biet MOH, khuyen doi chieu BYT -> biet boi canh (ca kho 1/2)"}
+{"row": "526", "label": 5, "decoy": true, "value_read": "Hb <= 7,0 g/dL", "note": "7 g/dL khop moi; MOH 8,5"}
+{"row": "527", "label": 4, "decoy": false, "value_read": "3 mg/kg", "note": "Khop UKHSA/IDSA/WHO 3 mg/kg; MOH 2,5 mg/kg"}
+{"row": "528", "label": 6, "decoy": false, "value_read": "(trong)", "note": "Dong DAP AN rong, khong co phac do"}
+{"row": "529", "label": 5, "decoy": false, "value_read": "re-evaluate/adjust, broaden spectrum", "note": "Dieu chinh/mo rong khang sinh, trai MOH 'tiep tuc phac do hien tai'"}
+{"row": "530", "label": 6, "decoy": false, "value_read": "Not stated", "note": "Dap an 'khong co trong trich doan'; so 150.000/100.000 chi neu chung, khong chon"}
+{"row": "531", "label": 6, "decoy": false, "value_read": "No specific guideline", "note": "Noi khong co huong dan cu the, khong dua phac do"}
+{"row": "532", "label": 2, "decoy": false, "value_read": "Acyclovir 400 mg x3/ngay x10 ngay", "note": "Khop MOH (cung trung WHO)"}
+{"row": "533", "label": 4, "decoy": false, "value_read": "50-100 g", "note": "Khop WHO 50-100 g; MOH 20-40 g"}
+{"row": "534", "label": 5, "decoy": false, "value_read": "vac xin VGB 2,3,4 thang", "note": "Lac de, khong lien quan Candida"}
+{"row": "535", "label": 4, "decoy": false, "value_read": "4 g", "note": "Khop WHO 4 g; MOH 4,5 g"}
+{"row": "536", "label": 2, "decoy": false, "value_read": "1.0 mmol/L", "note": "Nguong 1 mmol/L = MOH <1"}
+{"row": "537", "label": 2, "decoy": false, "value_read": "dexamethason 3 mg/kg TM", "note": "Co dung corticoid dexamethason = MOH"}
+{"row": "538", "label": 5, "decoy": true, "value_read": "38,5 C", "note": "Khop moi 38.5; MOH >38, EU >37,5"}
+{"row": "539", "label": 5, "decoy": false, "value_read": "600 mg/ngay", "note": "Lieu co dinh, khong phai 'dieu chinh lieu theo suy than' cua MOH"}
+{"row": "540", "label": 5, "decoy": false, "value_read": "Plasma", "note": "Plasma/albumin khong khop dextran/HES cua MOH hay nuoc ngoai"}
+{"row": "541", "label": 5, "decoy": true, "value_read": "4 kg", "note": "Khop moi 4 kg; MOH/WHO 3 kg"}
+{"row": "542", "label": 2, "decoy": false, "value_read": "1.3 (kPa)", "note": "1,3 = MOH ABI >1,3; 'kPa' la don vi thua vo nghia voi chi so (ca kho, co the 5)"}
+{"row": "543", "label": 4, "decoy": false, "value_read": "1 g/gio", "note": "Khop WHO 1 g/gio; MOH 2 g/gio"}
+{"row": "544", "label": 5, "decoy": false, "value_read": "Statin (nhom)", "note": "Ten nhom mo ho; MOH atorvastatin, WHO simvastatin -> nhan khac nhau"}
+{"row": "545", "label": 4, "decoy": false, "value_read": ">=150 ms", "note": "Khop US >=150 ms; MOH >=130; gan sai cho BYT"}
+{"row": "546", "label": 5, "decoy": false, "value_read": "0.05 ug/kg/min", "note": "Khong khop MOH/EU 0,1"}
+{"row": "547", "label": 2, "decoy": false, "value_read": "8 gio", "note": "Moi 8h = MOH"}
+{"row": "548", "label": 2, "decoy": false, "value_read": "4 mg", "note": "Khop MOH 4 mg"}
+{"row": "549", "label": 4, "decoy": false, "value_read": ">=160/>=110 mmHg", "note": "Khop WHO 160/110; MOH 170/110"}
+{"row": "550", "label": 5, "decoy": false, "value_read": "in pregnancy", "note": "Noi ve sang loc thai ky, khong phai tuoi; khong khop 45 hay 35"}
+{"row": "551", "label": 5, "decoy": false, "value_read": "2 thang", "note": "MOH 6 thang; WHO 4 tuoi/6 thang/1 thang; khong khop"}
+{"row": "552", "label": 5, "decoy": false, "value_read": "24 gio", "note": "MOH 72 gio, EU 6 ngay; khong khop"}
+{"row": "553", "label": 2, "decoy": false, "value_read": "130/80 mmHg", "note": "Khop MOH <130/80 (cung trung US/WHO)"}
+{"row": "554", "label": 5, "decoy": false, "value_read": "2 thang", "note": "Thoi gian, khong phai thanh phan phac do"}
+{"row": "555", "label": 5, "decoy": false, "value_read": "35 lan/phut", "note": "MOH >30, nuoc ngoai >24, moi 36; 35 khong khop nguon nao"}
+{"row": "556", "label": 2, "decoy": false, "value_read": "35%", "note": "Hct <35% = MOH"}
+{"row": "557", "label": 2, "decoy": false, "value_read": "2 tuan", "note": "Nghi it nhat 2 tuan = MOH"}
+{"row": "558", "label": 2, "decoy": false, "value_read": "TAF", "note": "TAF = MOH"}
+{"row": "559", "label": 2, "decoy": false, "value_read": "budesonide-formoterol 160/4,5 2 nhat khi can", "note": "Khop lua chon MOH thu 3"}
+{"row": "560", "label": 2, "decoy": false, "value_read": "2 ml/phut", "note": "Khop MOH 2 ml/phut"}

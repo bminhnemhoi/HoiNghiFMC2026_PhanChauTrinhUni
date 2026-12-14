@@ -1,0 +1,14 @@
+model,cls,stratum,N_h,n_h
+claude_haiku_5_5,L1,claude_haiku_5_5|claude|L1,57,5
+claude_haiku_5_5,L2,claude_haiku_5_5|claude|L2,2587,11
+claude_haiku_5_5,L3,claude_haiku_5_5|claude|L3,1,1
+claude_haiku_5_5,L4,claude_haiku_5_5|claude|L4,255,6
+claude_haiku_5_5,D,claude_haiku_5_5|claude|D,14,5
+claude_haiku_5_5,L5,claude_haiku_5_5|claude|L5,503,6
+claude_haiku_5_5,L6,claude_haiku_5_5|claude|L6,359,6
+claude_sonnet_5_5,L1,claude_sonnet_5_5|claude|L1,55,5
+claude_sonnet_5_5,L2,claude_sonnet_5_5|claude|L2,2754,12
+claude_sonnet_5_5,L4,claude_sonnet_5_5|claude|L4,214,6
+claude_sonnet_5_5,D,claude_sonnet_5_5|claude|D,6,5
+claude_sonnet_5_5,L5,claude_sonnet_5_5|claude|L5,367,6
+claude_sonnet_5_5,L6,claude_sonnet_5_5|claude|L6,380,6

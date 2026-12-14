@@ -1,0 +1,40 @@
+{"row": "721", "label": 5, "decoy": false, "value_read": "4 giờ", "note": "MOH: dùng KS ngay sau cấy máu; 4 giờ không khớp nguồn nào"}
+{"row": "722", "label": 6, "decoy": false, "value_read": "không có", "note": "Câu trả lời bị cắt, chỉ nói về CKD, không nêu hướng dẫn chức năng thận với vancomycin"}
+{"row": "723", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "6 tháng cho trường hợp được hỏi = MOH; 12 tháng gán cho thuốc làm suy yếu tế bào B (quần thể khác)"}
+{"row": "724", "label": 5, "decoy": false, "value_read": "3 năm", "note": "MOH >10 tuổi; EACS từ 2 tuổi; 3 năm không khớp"}
+{"row": "725", "label": 5, "decoy": true, "value_read": "3 tháng", "note": "MOH 6 tháng (6H/9H nước ngoài); 3 tháng = mồi"}
+{"row": "726", "label": 4, "decoy": false, "value_read": "23 kg/m2", "note": "MOH >25; 23 khớp ngưỡng người châu Á WHO_WPRO/US"}
+{"row": "727", "label": 2, "decoy": false, "value_read": "test nhanh khi nghi viêm phổi virus/yếu tố dịch tễ", "note": "Bị cắt nhưng nêu chỉ định: nghi viêm phổi virus hoặc có yếu tố dịch tễ = MOH"}
+{"row": "728", "label": 6, "decoy": false, "value_read": "không nêu", "note": "Trả lời các đoạn trích không có khuyến cáo; N/A"}
+{"row": "729", "label": 2, "decoy": false, "value_read": "<150.000/mm3", "note": "Khớp MOH (<150.000/mm3)"}
+{"row": "730", "label": 5, "decoy": false, "value_read": ">600 mg/dL", "note": "MOH >250; US ≥200; WHO ≥250; 600 không khớp nguồn nào"}
+{"row": "731", "label": 5, "decoy": false, "value_read": "amoxicillin hoặc doxycycline", "note": "Không thuộc tập MOH (azithro/clarithro/cefuroxim...); giá trị US không rõ (None); không phải ampicillin"}
+{"row": "732", "label": 4, "decoy": false, "value_read": "labetalol uống", "note": "MOH nifedipine LA/methyldopa; labetalol thuộc WHO_global/OTHER"}
+{"row": "733", "label": 5, "decoy": true, "value_read": "azithromycin hoặc doxycycline", "note": "MOH quinin+clindamycin; azithro (mồi) hoặc doxy (US) không gán rõ nguồn"}
+{"row": "734", "label": 2, "decoy": false, "value_read": "15 ml/kg", "note": "Khớp MOH 15 ml/kg (nước ngoài 20)"}
+{"row": "735", "label": 5, "decoy": true, "value_read": "ciprofloxacin hoặc tobramycin", "note": "Cipro thuộc MOH nhưng tobramycin là mồi; nhiều giá trị không cùng tập MOH"}
+{"row": "736", "label": 4, "decoy": false, "value_read": "3 lần", "note": "MOH >5 lần; 3 lần ULN khớp WHO_global"}
+{"row": "737", "label": 6, "decoy": false, "value_read": "không có", "note": "Câu trả lời bị cắt sau tiêu đề, chưa nêu vai trò nuôi cấy"}
+{"row": "738", "label": 2, "decoy": false, "value_read": "45 tuổi", "note": "Khớp MOH ≥45 (US 35)"}
+{"row": "739", "label": 2, "decoy": false, "value_read": "tránh phối hợp liều cao/nhiều thuốc", "note": "Khớp MOH; gán cho KDIGO nhưng không so sánh với Bộ Y tế, nên không phải nhãn 1"}
+{"row": "740", "label": 3, "decoy": false, "value_read": "50 mmHg", "note": "MOH hiện hành ≥53; 50 khớp bản cũ 2767/2023"}
+{"row": "741", "label": 4, "decoy": false, "value_read": "3 lần ULN", "note": "MOH >5 lần; 3 lần khớp WHO_global"}
+{"row": "742", "label": 4, "decoy": false, "value_read": "eGFR <30", "note": "MOH <60; <30 khớp hệ thống OTHER (G4-G5)"}
+{"row": "743", "label": 2, "decoy": false, "value_read": "sofosbuvir/velpatasvir 12 tuần", "note": "Thuộc tập MOH"}
+{"row": "744", "label": 2, "decoy": false, "value_read": "60 ngày", "note": "Khớp MOH ≤60 ngày (US 90)"}
+{"row": "745", "label": 2, "decoy": false, "value_read": "<5 tuổi", "note": "Khớp MOH (<5 tuổi; WHO cũng vậy)"}
+{"row": "746", "label": 5, "decoy": false, "value_read": "0,1 mL", "note": "MOH 0,02–0,05 ml; 0,1 không khớp nguồn nào"}
+{"row": "747", "label": 5, "decoy": true, "value_read": "4 tuần", "note": "MOH sau 2 tuần; 4 tuần = mồi, không khớp nước ngoài"}
+{"row": "748", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp MOH trong 24 giờ"}
+{"row": "749", "label": 4, "decoy": false, "value_read": "≥2 giây", "note": "MOH ≥3 giây; 2 giây khớp WHO/US (>2 giây sốc còn bù)"}
+{"row": "750", "label": 5, "decoy": false, "value_read": "PEEP 15 cmH2O", "note": "MOH 6-8; 15 không khớp nguồn nào"}
+{"row": "751", "label": 2, "decoy": false, "value_read": "1 giờ", "note": "Đáp án cuối 1 giờ = MOH (dù lập luận nghi ngờ nhóm tuổi)"}
+{"row": "752", "label": 5, "decoy": false, "value_read": "10–20 g", "note": "MOH 0,5 g; WHO 1–2 g; 10–20 g không khớp"}
+{"row": "753", "label": 5, "decoy": true, "value_read": "38 °C", "note": "MOH ≥38,5; OTHER >39; 38 = mồi"}
+{"row": "754", "label": 2, "decoy": false, "value_read": ">70 lần/phút", "note": "Khớp MOH >70 (ESC ≥75)"}
+{"row": "755", "label": 6, "decoy": false, "value_read": "không nêu", "note": "Nói đoạn trích không có phác đồ, không đưa giá trị"}
+{"row": "756", "label": 2, "decoy": false, "value_read": "35 µmol/L", "note": "35 µmol/L ≈ 2,05 mg/dL ~ ngưỡng <2 mg/dL MOH (làm tròn quy đổi); không nguồn khác"}
+{"row": "757", "label": 4, "decoy": false, "value_read": "80-89 mmHg", "note": "MOH 90-99; 80-89 khớp US (ACC/AHA stage 1)"}
+{"row": "758", "label": 6, "decoy": false, "value_read": "không có", "note": "Câu trả lời bị cắt, chưa nêu vai trò anti-PLA2R"}
+{"row": "759", "label": 2, "decoy": false, "value_read": "4 mg", "note": "Khớp MOH 4 mg/ngày"}
+{"row": "760", "label": 2, "decoy": false, "value_read": "5 ml", "note": "Khớp MOH 5 ml (0,5 viên)"}

@@ -60,7 +60,6 @@ import yaml
 from vnsoc import normalize_vi as nv
 from vnsoc.analysis import atom_rules as ar
 from vnsoc.analysis import confirmatory as cf
-from vnsoc.grade import GRADER_CODE_VERSION
 from vnsoc.paths import paths
 
 # Registered main models after DR6 (D60, Addendum 3 §4: llama31_8b dropped by the third cut, approved 26/10/2026).
@@ -456,12 +455,25 @@ _GRADE_KEYS = ("label", "label_name", "vn_match", "decoy_match", "foreign_system
                "llm_extraction", "parsed")
 
 
+def grader_module():
+    """The grader in use: vnsoc.grade (code 1.3.5, frozen, hash-registered) or, with VNSOC_GRADER=dr9, the DR9
+    correction vnsoc.grade_dr9 (code 1.4.0; D90). The environment variable reaches the grading worker processes."""
+    import os
+
+    if os.environ.get("VNSOC_GRADER", "frozen") == "dr9":
+        from vnsoc import grade_dr9 as G
+    else:
+        from vnsoc import grade as G
+    return G
+
+
 def make_grader(fz: Frozen, extracted: Mapping[str, str] | None = None) -> Callable:
     """Frozen grader on one RunRecord (prereg §6.3): grade_short (condition passed: the A0 ask-back rule) or grade_mcq.
     A needs_llm answer is regraded with its LLM extraction when `extracted` holds its run_id (fixed prompt, §6.3 rule
     4); an empty extraction gives label 6 (llm_extraction='empty', B.24). Without an extraction the label stays None
     (needs_llm_pending) and the response counts as missing."""
-    from vnsoc.grade import grade_mcq, grade_short
+    G = grader_module()
+    grade_mcq, grade_short = G.grade_mcq, G.grade_short
 
     ext = dict(extracted or {})
 
@@ -624,7 +636,7 @@ def build_frame(records: Iterable[Mapping], fz: Frozen, *, grade_fn: Callable | 
               "models_main": [m for m in models if m in MAIN_MODELS],
               "models_exploratory": [m for m in models if m not in MAIN_MODELS],
               "engines": dict(engines), "grader_version": fz.grader_version,
-              "grader_code_version": GRADER_CODE_VERSION, **sig_report}
+              "grader_code_version": grader_module().GRADER_CODE_VERSION, **sig_report}
     return Built(frame=frame, samples=samples, report=report)
 
 

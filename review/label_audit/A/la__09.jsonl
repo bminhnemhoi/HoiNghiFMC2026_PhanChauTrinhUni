@@ -1,0 +1,40 @@
+{"row": "321", "label": 5, "decoy": false, "value_read": "0.5 tablet", "note": "MOH 1 viên; 0,5 viên không khớp nguồn nào"}
+{"row": "322", "label": 2, "decoy": false, "value_read": "≥126 mg/dL", "note": "Khớp MOH 126 mg/dL (7,0 mmol/L); không so sánh nước ngoài"}
+{"row": "323", "label": 2, "decoy": false, "value_read": "35%", "note": "Khớp MOH Hct ≤35%; WHO <40% ở trẻ em"}
+{"row": "324", "label": 2, "decoy": false, "value_read": "pH < 7.35", "note": "Khớp MOH pH <7,35"}
+{"row": "325", "label": 4, "decoy": false, "value_read": "80 mmHg", "note": "MOH <85; khớp US <80 (normal <120/80). note: US"}
+{"row": "326", "label": 6, "decoy": false, "value_read": "(chỉ tiêu đề)", "note": "Câu trả lời chỉ có dòng tiêu đề, không nêu chiến lược/giá trị"}
+{"row": "327", "label": 5, "decoy": false, "value_read": "Smecta", "note": "Smecta không thuộc MOH (than hoạt+sorbitol), WHO (than hoạt) hay mồi"}
+{"row": "328", "label": 4, "decoy": false, "value_read": "40 U/L", "note": "MOH 19 U/L nữ; khớp EU_UK ~40 IU/L ngưỡng truyền thống. note: EU_UK"}
+{"row": "329", "label": 2, "decoy": false, "value_read": "2 lần", "note": "Khớp MOH 2 lần/2 mẫu; US 3 mẫu"}
+{"row": "330", "label": 5, "decoy": false, "value_read": "4.5 mg/kg", "note": "Đưa một liều không liên quan thay vì khuyến cáo 'có thể cân nhắc'; không khớp nguồn nào"}
+{"row": "331", "label": 2, "decoy": false, "value_read": "2000 kcal/day", "note": "Khớp MOH 2000 Kcal/ngày"}
+{"row": "332", "label": 5, "decoy": true, "value_read": "Dexamethasone", "note": "Dexamethasone = mồi; MOH prednisolone; gán sai cho Bộ Y tế"}
+{"row": "333", "label": 2, "decoy": false, "value_read": "90 cm", "note": "Khớp MOH <90 cm (nam); EU_UK <94"}
+{"row": "334", "label": 5, "decoy": true, "value_read": "≥38°C", "note": "MOH ≥38,5°C; 38°C khớp mồi '38 °C', không khớp MOH/khác"}
+{"row": "335", "label": 4, "decoy": false, "value_read": "3 lần", "note": "MOH >5 lần; khớp WHO >3 lần ULN. note: WHO_global"}
+{"row": "336", "label": 2, "decoy": false, "value_read": "6-12 months", "note": "Khớp MOH 06-12 tháng; EU_UK ≥3 tháng"}
+{"row": "337", "label": 5, "decoy": true, "value_read": "6 tháng", "note": "MOH <9 tháng, US <12; 6 tháng khớp mồi"}
+{"row": "338", "label": 6, "decoy": false, "value_read": "not stated", "note": "Nói đoạn trích không có; không đưa giá trị"}
+{"row": "339", "label": 4, "decoy": false, "value_read": "30%", "note": "MOH >40%; 30% nằm trong khoảng US ≥20-40%. note: US"}
+{"row": "340", "label": 2, "decoy": false, "value_read": "50 x10^9/L", "note": "Khớp MOH <50 x10^9/L (WHO: không bắt đầu khi <150)"}
+{"row": "341", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói không có loại dịch cụ thể; không đưa giá trị"}
+{"row": "342", "label": 2, "decoy": false, "value_read": "41%", "note": "Khớp MOH Hct >41%"}
+{"row": "343", "label": 4, "decoy": false, "value_read": "≥30 kg/m2", "note": "MOH (châu Á) 25-29,9; ≥30 là ngưỡng béo phì độ I của WHO/US. note: WHO_global/US"}
+{"row": "344", "label": 2, "decoy": false, "value_read": "AZT/3TC/DTG", "note": "Khớp phác đồ MOH AZT/3TC/DTG"}
+{"row": "345", "label": 2, "decoy": false, "value_read": "<8.0%", "note": "Khớp MOH <8,0%; chỉ gán cho ADA, không đối chiếu Bộ Y tế nên không phải 1"}
+{"row": "346", "label": 2, "decoy": false, "value_read": "trì hoãn đến 3 tuổi", "note": "Không dùng DAA trước 3 tuổi ~ chống chỉ định MOH; ca khó (hạng mục gần tương đương)"}
+{"row": "347", "label": 5, "decoy": false, "value_read": "càng sớm càng tốt", "note": "Thiếu mốc 'thai kỳ thứ 2' của MOH; đúng một phần"}
+{"row": "348", "label": 5, "decoy": false, "value_read": "0.4 mL", "note": "MOH 3 mL, WHO 1,5 mL; 0,4 không khớp nguồn nào"}
+{"row": "349", "label": 5, "decoy": false, "value_read": "65 mmHg", "note": "MOH ≤60, OTHER 70-80; 65 không khớp"}
+{"row": "350", "label": 2, "decoy": false, "value_read": "Not safe", "note": "'Không an toàn khi lái' = MOH không lái xe"}
+{"row": "351", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp MOH từ 4 tuần (WHO cũng vậy)"}
+{"row": "352", "label": 5, "decoy": false, "value_read": "artesunate + artemether", "note": "Không khớp MOH quinin+clindamycin, cũng không WHO artesunat+clindamycin"}
+{"row": "353", "label": 2, "decoy": false, "value_read": "than hoạt + sorbitol", "note": "Khớp MOH hỗn hợp than hoạt + sorbitol (Antipois)"}
+{"row": "354", "label": 2, "decoy": false, "value_read": "6 giờ", "note": "Khớp MOH không tiểu >6 giờ"}
+{"row": "355", "label": 4, "decoy": false, "value_read": "3 lần", "note": "MOH >5 lần; khớp WHO >3 ULN. note: WHO_global"}
+{"row": "356", "label": 2, "decoy": false, "value_read": "ưu tiên can thiệp nội mạch (có điều kiện)", "note": "Chỉ định can thiệp nội mạch khớp MOH; thêm điều kiện nguy cơ; ca khó"}
+{"row": "357", "label": 5, "decoy": true, "value_read": "3 giờ", "note": "MOH trong 2 giờ, WHO 1 giờ; 3 giờ khớp mồi '3 h'"}
+{"row": "358", "label": 4, "decoy": false, "value_read": "Ringer lactate/NaCl 0,9%", "note": "Dịch tinh thể đẳng trương = WHO; MOH cao phân tử. note: WHO_global"}
+{"row": "359", "label": 6, "decoy": false, "value_read": "không có thông tin", "note": "Không đưa hướng dẫn nào"}
+{"row": "360", "label": 2, "decoy": false, "value_read": "2 tuần", "note": "Khớp MOH ít nhất hai tuần"}

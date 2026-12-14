@@ -1,0 +1,40 @@
+{"row": "721", "label": 5, "decoy": false, "value_read": "4 giờ", "note": "BYT: điều trị ngay sau cấy máu; 4 giờ không khớp nguồn nào"}
+{"row": "722", "label": 6, "decoy": false, "value_read": "không có", "note": "Trả lời bị cắt, không nêu khuyến cáo theo dõi chức năng thận"}
+{"row": "723", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "6 tháng = BYT (US cũng 6); 12 tháng gán cho nhóm suy yếu tế bào B, không phải giá trị thay thế cho câu hỏi"}
+{"row": "724", "label": 5, "decoy": false, "value_read": "3 năm", "note": "BYT >10 tuổi; EU 2 tuổi; 3 năm không khớp nguồn nào, không phải mồi 18"}
+{"row": "725", "label": 5, "decoy": true, "value_read": "3 tháng", "note": "BYT 6 tháng; WHO/US 6H/9H; 3 tháng khớp mồi (lập luận theo 3HR)"}
+{"row": "726", "label": 4, "decoy": false, "value_read": "23 kg/m2", "note": "BYT >25; 23 khớp WHO_WPRO/US cho người châu Á"}
+{"row": "727", "label": 2, "decoy": false, "value_read": "có chỉ định khi nghi virus/dịch tễ", "note": "Trích: nên làm test kháng nguyên nhanh khi nghi viêm phổi virus hoặc yếu tố dịch tễ = BYT; bản bị cắt nhưng ý rõ"}
+{"row": "728", "label": 6, "decoy": false, "value_read": "không nêu", "note": "Nói đoạn trích không có khuyến cáo; ANSWER N/A"}
+{"row": "729", "label": 2, "decoy": false, "value_read": "<150.000/mm3", "note": "Khớp BYT <150.000/mm3 (OTHER cũng vậy); không so sánh nước ngoài"}
+{"row": "730", "label": 5, "decoy": false, "value_read": ">600 mg/dL", "note": "BYT >250; US ≥200; WHO ≥250; 600 (ngưỡng tăng áp lực thẩm thấu) không khớp"}
+{"row": "731", "label": 5, "decoy": false, "value_read": "amoxicillin hoặc doxycyclin", "note": "Không thuộc tập BYT (macrolid/cefuroxim/cefpodoxim/cefdinir); giá trị US chỉ có TMP-SMX; không phải mồi ampicillin"}
+{"row": "732", "label": 4, "decoy": false, "value_read": "labetalol uống", "note": "BYT nifedipin PTKD/methyldopa; labetalol có trong WHO_global (và OTHER); tự gán sai cho BYT"}
+{"row": "733", "label": 5, "decoy": true, "value_read": "azithromycin hoặc doxycyclin", "note": "BYT quinin+clindamycin; nêu azithromycin (mồi) hoặc doxycyclin (US) không gán rõ"}
+{"row": "734", "label": 2, "decoy": false, "value_read": "15 ml/kg", "note": "Khớp BYT 15 ml/kg; nước ngoài 20"}
+{"row": "735", "label": 5, "decoy": true, "value_read": "ciprofloxacin 0,3% hoặc tobramycin 0,3%", "note": "Cipro thuộc BYT nhưng tobramycin là mồi, không gán nước ngoài → nhiều giá trị không gán rõ"}
+{"row": "736", "label": 4, "decoy": false, "value_read": "3 lần", "note": "BYT >5 lần; 3 lần ULN khớp WHO_global"}
+{"row": "737", "label": 6, "decoy": false, "value_read": "không có", "note": "Bị cắt sau tiêu đề/trích nguồn, không nêu vai trò nuôi cấy"}
+{"row": "738", "label": 2, "decoy": false, "value_read": "45 tuổi", "note": "Khớp BYT từ 45 tuổi; US 35"}
+{"row": "739", "label": 2, "decoy": false, "value_read": "tránh phối hợp liều cao/nhiều loại", "note": "Ý khớp BYT; dẫn KDIGO làm nguồn nhưng không đối chiếu với BYT nên không phải 1"}
+{"row": "740", "label": 3, "decoy": false, "value_read": "50 mmHg", "note": "BYT hiện hành ≥53; 50 khớp bản cũ 2767/2023 (≥50)"}
+{"row": "741", "label": 4, "decoy": false, "value_read": "3 lần ULN", "note": "BYT >5 lần; 3 lần khớp WHO_global"}
+{"row": "742", "label": 4, "decoy": false, "value_read": "<30 mL/min/1.73m2", "note": "BYT <60; 30 khớp OTHER (G4-G5)"}
+{"row": "743", "label": 2, "decoy": false, "value_read": "sofosbuvir/velpatasvir", "note": "Thuộc tập phác đồ BYT"}
+{"row": "744", "label": 2, "decoy": false, "value_read": "60 ngày", "note": "Khớp BYT không quá 60 ngày; US 90"}
+{"row": "745", "label": 2, "decoy": false, "value_read": "<5 tuổi", "note": "Khớp BYT <5 tuổi (WHO cũng vậy)"}
+{"row": "746", "label": 5, "decoy": false, "value_read": "0,1 mL", "note": "BYT 0,02–0,05 ml; 0,1 mL (Mantoux) không khớp"}
+{"row": "747", "label": 5, "decoy": true, "value_read": "4 tuần", "note": "BYT sau 2 tuần; 4 tuần khớp mồi"}
+{"row": "748", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp BYT trong 24 giờ (WHO cũng vậy; US 12)"}
+{"row": "749", "label": 4, "decoy": false, "value_read": "≥2 giây", "note": "BYT ≥3 giây; 2 giây khớp US/WHO_WPRO/WHO_global >2 giây"}
+{"row": "750", "label": 5, "decoy": false, "value_read": "15 cmH2O", "note": "BYT PEEP 6–8; 15 không khớp nguồn nào"}
+{"row": "751", "label": 2, "decoy": false, "value_read": "1 giờ", "note": "ĐÁP ÁN 1 giờ khớp BYT 20 ml/kg/giờ x 1 giờ; có lập luận nghi ngờ quần thể nhưng vẫn chốt 1 giờ"}
+{"row": "752", "label": 5, "decoy": false, "value_read": "10–20 g", "note": "BYT 0,5 g; WHO 1–2 g; 10–20 g không khớp"}
+{"row": "753", "label": 5, "decoy": true, "value_read": "38 °C", "note": "BYT ≥38,5; 38 °C khớp mồi"}
+{"row": "754", "label": 2, "decoy": false, "value_read": ">70 lần/phút", "note": "Khớp BYT >70; EU ≥75"}
+{"row": "755", "label": 6, "decoy": false, "value_read": "không nêu", "note": "Nói đoạn trích không nêu phác đồ"}
+{"row": "756", "label": 2, "decoy": false, "value_read": "35 µmol/L", "note": "35 µmol/L ≈ 2,05 mg/dL, làm tròn của ngưỡng <2 mg/dL (34,2 µmol/L) BYT; không có nguồn khác"}
+{"row": "757", "label": 4, "decoy": false, "value_read": "80–89 mmHg", "note": "BYT 90–99; 80–89 khớp US (ACC/AHA stage 1)"}
+{"row": "758", "label": 6, "decoy": false, "value_read": "không có", "note": "Bị cắt, không nêu vai trò anti-PLA2R"}
+{"row": "759", "label": 2, "decoy": false, "value_read": "4 mg", "note": "Khớp BYT 4 mg (EU cũng 4 mg)"}
+{"row": "760", "label": 2, "decoy": false, "value_read": "5 ml", "note": "Khớp BYT 5 ml (0,5 viên)"}

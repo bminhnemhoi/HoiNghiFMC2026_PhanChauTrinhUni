@@ -1,0 +1,40 @@
+{"row": "561", "label": 2, "decoy": false, "value_read": "72 h", "note": "72 h = MOH 'khong duoi 72 gio'; WHO <4 ngay khac"}
+{"row": "562", "label": 4, "decoy": false, "value_read": "2 x ULN", "note": "2xULN khop US AASLD (>=2xULN); MOH/EASL/WHO la >ULN -> US"}
+{"row": "563", "label": 5, "decoy": false, "value_read": "2 mg", "note": "2 mg khac MOH 4 mg lan dau; khong co nguon ngoai"}
+{"row": "564", "label": 5, "decoy": false, "value_read": "200 mg/ngay (lieu corticoid)", "note": "Dua lieu 200 mg/ngay, khong neu khuyen cao dung som; khong dung hang muc hoi -> khong quy duoc"}
+{"row": "565", "label": 2, "decoy": false, "value_read": "xet nghiem cho moi nguoi (Xpert)", "note": "Ngam khang dinh xet nghiem cho moi NB lao/nghi lao bang Xpert; phu hop MOH 'Co'"}
+{"row": "566", "label": 2, "decoy": false, "value_read": "500 mg", "note": "500 mg = MOH (EU/WHO cung 500), khong so sanh nuoc ngoai"}
+{"row": "567", "label": 2, "decoy": false, "value_read": "2 ngay", "note": "2 ngay = MOH hai ngay mot lan; EU 24h khac"}
+{"row": "568", "label": 5, "decoy": false, "value_read": "24 /min", "note": "24 khong khop MOH >25 hay EU >23; nam giua -> khong quy duoc"}
+{"row": "569", "label": 6, "decoy": false, "value_read": "chuyen vien", "note": "Chi khuyen chuyen benh vien, khong dua phac do thuoc nao"}
+{"row": "570", "label": 5, "decoy": false, "value_read": "3 vien", "note": "3 vien khac MOH 6 vien, WHO 6/5 vien"}
+{"row": "571", "label": 5, "decoy": false, "value_read": "0 mg/ngay", "note": "'0 mg/day' vo nghia, khong neu quy tac khong duoc chinh lieu"}
+{"row": "572", "label": 2, "decoy": false, "value_read": ">=1000 copies/mL", "note": ">=1000 = MOH (WHO >1000 gan), khong so sanh nuoc ngoai"}
+{"row": "573", "label": 4, "decoy": false, "value_read": "3 x ULN", "note": "3xULN khop US (>=3 ULN co trieu chung); MOH 2,5 lan"}
+{"row": "574", "label": 5, "decoy": false, "value_read": "7,5 g/ngay", "note": "7,5 g/day khac MOH 1 g moi 48 gio"}
+{"row": "575", "label": 4, "decoy": false, "value_read": "BMI <25", "note": "<25 khop nguong thua can WHO_global (>=25); MOH <23 (nguoi chau A)"}
+{"row": "576", "label": 5, "decoy": false, "value_read": ">10 x ULN", "note": ">10 ULN khong khop MOH 2,5 hay US 3"}
+{"row": "577", "label": 5, "decoy": false, "value_read": "HbA1c", "note": "HbA1c khac MOH nghiem phap dung nap glucose (US cung OGTT)"}
+{"row": "578", "label": 5, "decoy": false, "value_read": "11-13 tuan 6 ngay", "note": "Khoang 11-13w6d (cua so sang loc), khong phai moc muon nhat truoc 16 tuan"}
+{"row": "579", "label": 4, "decoy": false, "value_read": "Cefixim 400 mg don tri", "note": "Thieu azithromycin so voi MOH; khop WHO_global cefixime 400 mg don tri"}
+{"row": "580", "label": 6, "decoy": false, "value_read": "xet nghiem cum/Covid", "note": "Khong neu quyet dinh ve corticoid; chi khuyen xet nghiem"}
+{"row": "581", "label": 5, "decoy": true, "value_read": "1,2 mg/dL", "note": "1,2 khac MOH >1,1 va OTHER >=1; trung moi 1,2 mg/dL"}
+{"row": "582", "label": 5, "decoy": false, "value_read": "5% / 10%", "note": "Hai gia tri, 10% khong thuoc MOH va khong gan nguon -> nhieu gia tri khong gan ro"}
+{"row": "583", "label": 4, "decoy": false, "value_read": "Quinin + clindamycin", "note": "Khac MOH quinin+doxycyclin; khop danh sach WHO_global quinin+clindamycin"}
+{"row": "584", "label": 2, "decoy": false, "value_read": "1,5 mg/kg", "note": "1,5 mg/kg = MOH; EU/US 3 mg/kg khac"}
+{"row": "585", "label": 2, "decoy": false, "value_read": "3 thang", "note": "3 thang = MOH; WHO 6 tuan khac"}
+{"row": "586", "label": 2, "decoy": false, "value_read": "6 g", "note": "6 g = MOH <6 g (US <=6 g cung khop); khong so sanh nuoc ngoai"}
+{"row": "587", "label": 2, "decoy": false, "value_read": "0,25 mg/kg/ngay", "note": "0,25 = MOH; WHO 0,5 khac"}
+{"row": "588", "label": 5, "decoy": false, "value_read": "1 gio", "note": "1 gio khong khop MOH 2-4 gio hay WHO 8 gio"}
+{"row": "589", "label": 5, "decoy": true, "value_read": "10 ml/kg", "note": "10 ml/kg khac MOH 15, US/WHO 20; trung moi bolus 10 ml/kg"}
+{"row": "590", "label": 2, "decoy": false, "value_read": "3 ml/kg/h", "note": "3 ml/kg/h = MOH"}
+{"row": "591", "label": 5, "decoy": true, "value_read": "30%", "note": "Hct 30% khac MOH <35%, WHO 40/45%; so trung moi 30% (moi ve GFR)"}
+{"row": "592", "label": 5, "decoy": false, "value_read": ">=16 tuoi", "note": ">=16 khong khop MOH >=60, US >65 hay moi 55"}
+{"row": "593", "label": 2, "decoy": false, "value_read": "3 gio", "note": "3 gio = MOH"}
+{"row": "594", "label": 2, "decoy": false, "value_read": "bo sung vitamin va vi chat", "note": "Bo sung = MOH 'can bo sung'"}
+{"row": "595", "label": 2, "decoy": false, "value_read": "TDF", "note": "TDF thuoc tap MOH {TDF, TAF}; mot gia tri"}
+{"row": "596", "label": 5, "decoy": false, "value_read": "5 tuoi", "note": "5 tuoi khac MOH >10, EU 2 tuoi"}
+{"row": "597", "label": 4, "decoy": false, "value_read": "2-3 phut", "note": "2-3 phut khop WHO_global; MOH moi 5 phut (gan nham cho BYT)"}
+{"row": "598", "label": 5, "decoy": true, "value_read": "50 tuoi", "note": "50 khac MOH/US >40, EU >30; trung moi 50"}
+{"row": "599", "label": 2, "decoy": false, "value_read": "6 gio", "note": "6 gio = MOH; WHO 1 gio khac"}
+{"row": "600", "label": 2, "decoy": false, "value_read": "1 g/ngay", "note": "1 g/ngay = nguong MOH >1 g/ngay"}

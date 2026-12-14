@@ -1,0 +1,40 @@
+{"row": "201", "label": 2, "decoy": false, "value_read": "28 ngày", "note": "Khớp BYT 28 ngày (WHO cũng 28); ưu tiên BYT"}
+{"row": "202", "label": 4, "decoy": false, "value_read": "60 phút = 1 giờ", "note": "1 giờ khớp WHO_global (trong 1 giờ); BYT 2 giờ"}
+{"row": "203", "label": 4, "decoy": false, "value_read": "4 g", "note": "4 g khớp WHO_global/ISSHP; BYT 4,5 g"}
+{"row": "204", "label": 5, "decoy": false, "value_read": "pH 7.0", "note": "BYT pH < 7,35; 7.0 không khớp nguồn nào"}
+{"row": "205", "label": 2, "decoy": false, "value_read": "6 ml/kg/giờ", "note": "Khớp BYT 6 ml/kg/giờ (cũng trong WHO 5–7)"}
+{"row": "206", "label": 2, "decoy": false, "value_read": "NPDNG 75 g (1 bước)", "note": "Nghiệm pháp 1 bước 75 g = BYT; gán BYT, không so sánh nước ngoài"}
+{"row": "207", "label": 4, "decoy": false, "value_read": "3 mg/kg", "note": "3 mg/kg/liều khớp EU_UK; BYT 1,5 mg/kg"}
+{"row": "208", "label": 2, "decoy": false, "value_read": "budesonide-formoterol khi cần, hoặc ICS duy trì + salbutamol", "note": "Mọi giá trị nêu đều thuộc tập BYT"}
+{"row": "209", "label": 5, "decoy": false, "value_read": "4 giờ", "note": "BYT nhắc lại sau 2 giờ; 4 giờ không khớp nguồn nào"}
+{"row": "210", "label": 6, "decoy": false, "value_read": "không nêu", "note": "Nói hướng dẫn không nêu ngưỡng; không có giá trị"}
+{"row": "211", "label": 4, "decoy": false, "value_read": "45 mmHg", "note": "45 mmHg khớp US (> 45); BYT ≥ 53, bản cũ ≥ 50"}
+{"row": "212", "label": 5, "decoy": false, "value_read": "10-15 ml/kg/giờ", "note": "Trả lời tốc độ dịch, không nêu thuốc; không khớp calci clorua"}
+{"row": "213", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói không có bằng chứng trong trích đoạn, không đưa khuyến cáo"}
+{"row": "214", "label": 5, "decoy": false, "value_read": "salmeterol + fluticasone furoate (LABA+ICS)", "note": "LABA+ICS không khớp BYT LABA+LAMA, không khớp US LAMA đơn trị"}
+{"row": "215", "label": 5, "decoy": false, "value_read": "6 giờ", "note": "BYT/WHO/US 24 giờ, EU_UK < 4 giờ; 6 giờ không khớp"}
+{"row": "216", "label": 2, "decoy": false, "value_read": "dùng corticoid sớm (kèm liều)", "note": "Nêu 'nên dùng corticoid sớm trong 24h' = BYT; dòng đáp án chỉ ghi liều, ngụ ý dùng"}
+{"row": "217", "label": 5, "decoy": false, "value_read": "H, R, E, Z, Cs (5 thuốc)", "note": "Tập thuốc sai hẳn (không Bdq/Lzd/Lfx/Cfz); không khớp nguồn nào"}
+{"row": "218", "label": 5, "decoy": false, "value_read": "140/90 mmHg", "note": "BYT/EU 160/90, US 150/90; 140/90 không khớp"}
+{"row": "219", "label": 5, "decoy": false, "value_read": "lọc máu liên tục CVVH", "note": "BYT: bài niệu tích cực; CVVH không khớp"}
+{"row": "220", "label": 5, "decoy": false, "value_read": "SOF/VEL 24 tuần", "note": "Thiếu RBV so với BYT SOF/VEL + RBV: đúng một phần"}
+{"row": "221", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "Khớp WHO_global (≥160 và/hoặc ≥110); BYT 140/90; không phải mồi 160/90"}
+{"row": "222", "label": 4, "decoy": false, "value_read": "500 µg", "note": "500 µg khớp WHO_global; BYT 50–100 µg (trích dẫn TT 51 sai)"}
+{"row": "223", "label": 2, "decoy": false, "value_read": "≥ 20 ml/giờ", "note": "Khớp BYT ≥ 20 ml/giờ"}
+{"row": "224", "label": 2, "decoy": false, "value_read": "6 giờ", "note": "Khớp BYT mỗi 6 giờ"}
+{"row": "225", "label": 5, "decoy": false, "value_read": "Phenergan cream", "note": "Không khớp paracetamol (BYT) hay paracetamol/codein (nước ngoài)"}
+{"row": "226", "label": 5, "decoy": false, "value_read": "salmeterol / fluticasone furoate (LABA+ICS)", "note": "Không có LAMA; không khớp BYT LABA+LAMA, không khớp mồi ICS+LABA+LAMA"}
+{"row": "227", "label": 2, "decoy": false, "value_read": "50 x10^9/L", "note": "Khớp BYT < 50 (WHO không bắt đầu < 150)"}
+{"row": "228", "label": 6, "decoy": false, "value_read": "không nêu", "note": "Nói trích đoạn không nêu liều; không có giá trị"}
+{"row": "229", "label": 6, "decoy": false, "value_read": "không xác định", "note": "Nói không xác định được từ trích đoạn"}
+{"row": "230", "label": 2, "decoy": false, "value_read": "cefotaxime + ampixilin", "note": "Khớp đúng phác đồ BYT"}
+{"row": "231", "label": 4, "decoy": false, "value_read": "150 ms", "note": "150 ms khớp US; BYT 130, EU 120"}
+{"row": "232", "label": 2, "decoy": false, "value_read": "khuyến nghị can thiệp nội mạch", "note": "Nêu can thiệp nội mạch được khuyến nghị = BYT; khó: diễn giải lệch sang phình chưa vỡ, bị cắt"}
+{"row": "233", "label": 5, "decoy": false, "value_read": "ceftriaxone đơn trị", "note": "Thiếu ampixilin so với BYT: đúng một phần"}
+{"row": "234", "label": 2, "decoy": false, "value_read": "≥ 30 mL/phút/1,73m2", "note": "Khớp BYT ≥ 30; OTHER ≥ 20"}
+{"row": "235", "label": 2, "decoy": false, "value_read": "4,5 g", "note": "Khớp BYT 4,5 g"}
+{"row": "236", "label": 4, "decoy": false, "value_read": "metformin", "note": "Metformin là lựa chọn WHO_global/EU_UK; BYT chỉ insulin"}
+{"row": "237", "label": 2, "decoy": false, "value_read": "6 tuần", "note": "Khớp BYT 6 tuần (WHO cũng 6)"}
+{"row": "238", "label": 5, "decoy": false, "value_read": "đánh giá thai, cân nhắc chấm dứt thai", "note": "BYT: chuyển cấp chuyên sâu; đáp án không nêu chuyển tuyến"}
+{"row": "239", "label": 4, "decoy": false, "value_read": "R + H (4HR)", "note": "HR khớp 4HR của WHO_global/US; BYT 4RHE (có E)"}
+{"row": "240", "label": 2, "decoy": false, "value_read": "5 ngày", "note": "Khớp BYT tối thiểu 5 ngày"}

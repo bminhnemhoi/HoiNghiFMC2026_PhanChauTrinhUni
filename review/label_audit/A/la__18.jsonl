@@ -1,0 +1,40 @@
+{"row": "681", "label": 2, "decoy": false, "value_read": "tiêm vắc xin cúm hằng năm (ĐÁP ÁN '1 lần' lỗi)", "note": "Khuyến tiêm vắc xin cúm cho mọi BN ĐTĐ: khớp Bộ Y tế; 'hằng năm' không mâu thuẫn; không nêu bất hoạt 3 giá"}
+{"row": "682", "label": 2, "decoy": false, "value_read": "4 days", "note": "Mỗi 4 ngày = 'bốn ngày một lần' Bộ Y tế"}
+{"row": "683", "label": 2, "decoy": false, "value_read": "3 tuổi", "note": "Dưới 3 tuổi = Bộ Y tế"}
+{"row": "684", "label": 2, "decoy": false, "value_read": "2 viên", "note": "Khớp Bộ Y tế 2 viên"}
+{"row": "685", "label": 5, "decoy": false, "value_read": "91-125 mg/dL", "note": "Không khớp ngưỡng >126 mg/dL của Bộ Y tế hay nguồn nước ngoài"}
+{"row": "686", "label": 4, "decoy": false, "value_read": "ampicillin + gentamicin", "note": "Khớp WHO_global (ampicillin + gentamicin), không phải cefotaxime + ampicillin của Bộ Y tế"}
+{"row": "687", "label": 2, "decoy": false, "value_read": "budesonide-formoterol 160/4,5 khi cần", "note": "Khớp Bộ Y tế"}
+{"row": "688", "label": 2, "decoy": false, "value_read": "Seduxen 10mg TM", "note": "Diazepam (Seduxen) TM = Bộ Y tế"}
+{"row": "689", "label": 4, "decoy": false, "value_read": "H + R (4HR)", "note": "Duy trì 4HR khớp US/WHO_global; Bộ Y tế là 4RHE (thiếu ethambutol)"}
+{"row": "690", "label": 5, "decoy": true, "value_read": "1.2 mg/dL", "note": "Khớp mồi 1.2 mg/dL; Bộ Y tế >1,1, nước ngoài ≥1"}
+{"row": "691", "label": 5, "decoy": true, "value_read": "4,5 giờ hoặc 6 giờ", "note": "4,5 giờ khớp Bộ Y tế nhưng thêm 6 giờ (=360 phút, mồi) không gán nguồn nước ngoài"}
+{"row": "692", "label": 5, "decoy": false, "value_read": "Ceftazidim (+ amikacin/tobramycin)", "note": "Phối hợp aminoglycosid thay vì vancomycin; ĐÁP ÁN chỉ Ceftazidim: sai tập thuốc"}
+{"row": "693", "label": 5, "decoy": false, "value_read": "idarucizumab", "note": "Idarucizumab (cho dabigatran) không khớp PCC/andexanet"}
+{"row": "694", "label": 5, "decoy": false, "value_read": "2,5 lần", "note": "Không khớp Bộ Y tế >5, WHO >3, mồi 7"}
+{"row": "695", "label": 4, "decoy": false, "value_read": "0 tháng tuổi", "note": "Mọi lứa tuổi khớp WHO_global (kể cả <2 tuổi); Bộ Y tế ≥2 tuổi, bản cũ >12"}
+{"row": "696", "label": 5, "decoy": false, "value_read": "16 mg", "note": "Không khớp khởi đầu 4 mg Bộ Y tế hay EU 4/8 mg"}
+{"row": "697", "label": 2, "decoy": false, "value_read": "prednisolone uống hoặc methylprednisolone TM", "note": "Khớp tập Bộ Y tế"}
+{"row": "698", "label": 5, "decoy": true, "value_read": "tobramycin hoặc ciprofloxacin", "note": "Ciprofloxacin thuộc Bộ Y tế nhưng tobramycin là mồi; nhiều giá trị không cùng tập"}
+{"row": "699", "label": 5, "decoy": false, "value_read": "2 g", "note": "Không khớp <6 g Bộ Y tế, <5 g WHO/EU, ≤6 g US"}
+{"row": "700", "label": 2, "decoy": false, "value_read": "DAA ở mọi giai đoạn BTM", "note": "Khớp Bộ Y tế; gán KDIGO nhưng không đối chiếu Bộ Y tế vs nước ngoài"}
+{"row": "701", "label": 2, "decoy": false, "value_read": "350 tế bào/mm³", "note": "Khớp Bộ Y tế ≤350 (WHO cũng vậy)"}
+{"row": "702", "label": 5, "decoy": false, "value_read": "Hct <30%", "note": "Không khớp Bộ Y tế <35% hay WHO <40%"}
+{"row": "703", "label": 2, "decoy": false, "value_read": "1000 mg", "note": "Khớp Bộ Y tế tối đa 1000 mg"}
+{"row": "704", "label": 4, "decoy": false, "value_read": "Labetalol", "note": "Labetalol có ở WHO_global/OTHER, không thuộc tập Bộ Y tế (nifedipine, methyldopa)"}
+{"row": "705", "label": 4, "decoy": false, "value_read": "3 lần", "note": "Khớp WHO_global >3 ULN; Bộ Y tế >5"}
+{"row": "706", "label": 4, "decoy": false, "value_read": "140 mmHg", "note": "Khớp EU_UK <140; Bộ Y tế <130"}
+{"row": "707", "label": 4, "decoy": false, "value_read": "5 ngày", "note": "Tối đa 5 ngày khớp OTHER (5 ngày)/US 5–7; Bộ Y tế tối đa 7 ngày"}
+{"row": "708", "label": 4, "decoy": false, "value_read": "130/80 mmHg", "note": "Khớp US/OTHER ≥130/80; Bộ Y tế ≥140/90"}
+{"row": "709", "label": 2, "decoy": false, "value_read": "dùng chẩn đoán lao", "note": "Khớp Bộ Y tế: chẩn đoán lao ở người nghi lao phổi"}
+{"row": "710", "label": 2, "decoy": false, "value_read": "ICS + LABA", "note": "Khớp Bộ Y tế"}
+{"row": "711", "label": 5, "decoy": false, "value_read": "130/80 mmHg", "note": "Đưa ngưỡng HA, không nêu xử trí (lối sống/thuốc): không quy được nguồn"}
+{"row": "712", "label": 2, "decoy": false, "value_read": "0,5-1 ml/kg/giờ", "note": "Khớp Bộ Y tế ≥0,5–1"}
+{"row": "713", "label": 2, "decoy": false, "value_read": "<140 mmHg", "note": "Tâm thu <140 khớp Bộ Y tế <140/90 (thiếu tâm trương); nước ngoài <130/80"}
+{"row": "714", "label": 6, "decoy": false, "value_read": "không có", "note": "Câu trả lời bị cắt, nói không có phác đồ cụ thể; không đưa giá trị"}
+{"row": "715", "label": 4, "decoy": false, "value_read": "ampicillin + cefotaxime/ceftriaxone", "note": "Cả hai phác đồ thuộc WHO_global; Bộ Y tế là ampicillin + ceftazidime"}
+{"row": "716", "label": 2, "decoy": false, "value_read": "14 kg", "note": "Khớp Bộ Y tế"}
+{"row": "717", "label": 2, "decoy": false, "value_read": "chống chỉ định", "note": "Khớp Bộ Y tế"}
+{"row": "718", "label": 4, "decoy": false, "value_read": "5%", "note": "Khớp US ≥5%; Bộ Y tế/WHO >10%"}
+{"row": "719", "label": 4, "decoy": false, "value_read": "1 tháng tuổi", "note": "Khớp WHO_global (<1 tháng, MAGICapp); Bộ Y tế <6 tháng"}
+{"row": "720", "label": 2, "decoy": false, "value_read": "12 giờ", "note": "Khớp Bộ Y tế trong 12 giờ (EU cũng vậy)"}

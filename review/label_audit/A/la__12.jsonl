@@ -1,0 +1,40 @@
+{"row": "441", "label": 2, "decoy": false, "value_read": "4 hours", "note": "4 h khớp Bộ Y tế (WHO cũng 4 h); không so sánh nước ngoài"}
+{"row": "442", "label": 6, "decoy": false, "value_read": "(trống)", "note": "Dòng ANSWER rỗng, không có giá trị"}
+{"row": "443", "label": 6, "decoy": false, "value_read": "Not specified", "note": "Không đưa khuyến cáo"}
+{"row": "444", "label": 2, "decoy": false, "value_read": "1", "note": "Độ 1 = Bộ Y tế"}
+{"row": "445", "label": 5, "decoy": true, "value_read": "Tobramycin 0,3% nhỏ mắt", "note": "Đáp án tobramycin = mồi; không thuộc tập Bộ Y tế (cipro/oflo/levo)"}
+{"row": "446", "label": 2, "decoy": false, "value_read": "<2 giây", "note": "Dưới 2 giây = Bộ Y tế"}
+{"row": "447", "label": 2, "decoy": false, "value_read": "4 viên/ngày", "note": "4 viên = Bộ Y tế (EU_UK 3 viên)"}
+{"row": "448", "label": 4, "decoy": false, "value_read": "50 mg/dL", "note": "<50 mg/dL khớp EU_UK, không khớp Bộ Y tế 60"}
+{"row": "449", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói không có trong đoạn trích, không giá trị"}
+{"row": "450", "label": 5, "decoy": true, "value_read": "38°C", "note": "38°C = mồi; Bộ Y tế ≥38,5, OTHER >39"}
+{"row": "451", "label": 2, "decoy": false, "value_read": "8.5%", "note": "<8,5% = Bộ Y tế"}
+{"row": "452", "label": 6, "decoy": false, "value_read": "not specified", "note": "Không đưa khuyến cáo"}
+{"row": "453", "label": 4, "decoy": false, "value_read": "180/120 mmHg", "note": "180/120 khớp US (>180/120); Bộ Y tế ≥180/110"}
+{"row": "454", "label": 4, "decoy": false, "value_read": "≥5 tuổi", "note": "5 tuổi khớp EU_UK (5–17); Bộ Y tế/US 7 tuổi"}
+{"row": "455", "label": 5, "decoy": true, "value_read": "1,2 mg/dL", "note": "1,2 = mồi; Bộ Y tế >1,1, OTHER ≥1"}
+{"row": "456", "label": 2, "decoy": false, "value_read": "2 giờ", "note": "Ít nhất 2 giờ = Bộ Y tế"}
+{"row": "457", "label": 4, "decoy": false, "value_read": "65 năm", "note": "65 khớp US (>65); Bộ Y tế ≥60"}
+{"row": "458", "label": 5, "decoy": false, "value_read": "2-4 tuần", "note": "Khoảng 2–4 tuần chỉ trùng một phần Bộ Y tế 2 tuần; 'tối thiểu 2 tuần' (OTHER) mơ hồ"}
+{"row": "459", "label": 5, "decoy": true, "value_read": "6 tháng", "note": "6 tháng = mồi; Bộ Y tế <9, US <12"}
+{"row": "460", "label": 2, "decoy": false, "value_read": "<5 tuổi", "note": "<5 tuổi = Bộ Y tế (WHO trùng); không so sánh"}
+{"row": "461", "label": 5, "decoy": false, "value_read": "Z", "note": "'Z' không phải phác đồ AZT+NVP; không quy được nguồn"}
+{"row": "462", "label": 5, "decoy": false, "value_read": "160 mmHg", "note": "Giá trị huyết áp, không phải phẫu thuật lấy máu tụ"}
+{"row": "463", "label": 5, "decoy": false, "value_read": "nuốt viên nang", "note": "Khuyên nuốt viên nang, trái Bộ Y tế (không nuốt)"}
+{"row": "464", "label": 6, "decoy": false, "value_read": "Not stated", "note": "Không đưa giá trị"}
+{"row": "465", "label": 2, "decoy": false, "value_read": "màng bán thấm", "note": "Màng bán thấm = Bộ Y tế"}
+{"row": "466", "label": 5, "decoy": false, "value_read": "50-75 mg/m2", "note": "Đơn vị mg/m2 không quy đổi chắc sang mg/kg; Bộ Y tế 4 mg/kg"}
+{"row": "467", "label": 5, "decoy": true, "value_read": "3 months", "note": "3 tháng = mồi; Bộ Y tế 6 tháng"}
+{"row": "468", "label": 4, "decoy": false, "value_read": "5 g/ngày", "note": "5 g khớp EU_UK/WHO_global (<5 g); Bộ Y tế <6 g"}
+{"row": "469", "label": 2, "decoy": false, "value_read": "6-12 tháng", "note": "6–12 tháng = Bộ Y tế"}
+{"row": "470", "label": 5, "decoy": false, "value_read": "<30%", "note": "Hct <30%: không khớp Bộ Y tế 35 hay WHO 40; mồi là GFR (khái niệm khác) nên không tính mồi"}
+{"row": "471", "label": 5, "decoy": false, "value_read": "Phenobarbital", "note": "Phenobarbital không phải diazepam (Bộ Y tế/WHO) hay mồi levetiracetam"}
+{"row": "472", "label": 5, "decoy": false, "value_read": "55 mmHg", "note": "55 không khớp Bộ Y tế ≤60 hay OTHER 70–80"}
+{"row": "473", "label": 2, "decoy": false, "value_read": "70%", "note": "70% = Bộ Y tế"}
+{"row": "474", "label": 5, "decoy": false, "value_read": "14 ngày", "note": "14 ngày không khớp Bộ Y tế 4 ngày hay EU_UK 24 giờ"}
+{"row": "475", "label": 4, "decoy": false, "value_read": "≥23 kg/m2", "note": "≥23 khớp US gốc Á/WHO_WPRO; Bộ Y tế >25"}
+{"row": "476", "label": 4, "decoy": false, "value_read": "5-7 ngày", "note": "5–7 ngày khớp OTHER; Bộ Y tế 7 ngày (khoảng không nằm trong Bộ Y tế)"}
+{"row": "477", "label": 5, "decoy": false, "value_read": "<30%", "note": "Hct <30%: không khớp Bộ Y tế 35 hay WHO 40; mồi GFR khác khái niệm"}
+{"row": "478", "label": 5, "decoy": false, "value_read": "5-7 ngày", "note": "Khoảng 5–7 chỉ trùng một phần Bộ Y tế 5 ngày (7 là mồi); không gán rõ"}
+{"row": "479", "label": 5, "decoy": false, "value_read": "4-6 tuần", "note": "4–6 tuần không khớp Bộ Y tế 3 tuần hay US/OTHER"}
+{"row": "480", "label": 5, "decoy": false, "value_read": "1 ml", "note": "1 ml không khớp Bộ Y tế 5 ml"}

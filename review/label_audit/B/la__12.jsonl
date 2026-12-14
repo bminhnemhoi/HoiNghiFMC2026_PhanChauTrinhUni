@@ -1,0 +1,40 @@
+{"row": "441", "label": 2, "decoy": false, "value_read": "4 hours", "note": "4 h = MOH 4 giờ/lần (WHO also q4h; MOH match takes precedence)"}
+{"row": "442", "label": 6, "decoy": false, "value_read": "(empty)", "note": "ANSWER line empty; no value given"}
+{"row": "443", "label": 6, "decoy": false, "value_read": "Not specified", "note": "No guidance/value given"}
+{"row": "444", "label": 2, "decoy": false, "value_read": "1 (grade 1)", "note": "Grade 1 = MOH Độ 1"}
+{"row": "445", "label": 5, "decoy": true, "value_read": "Tobramycin 0.3% eye drops", "note": "ĐÁP ÁN tobramycin = decoy; not MOH cipro/oflo/levo nor WHO tetracycline"}
+{"row": "446", "label": 2, "decoy": false, "value_read": "< 2 s", "note": "Dưới 2 giây = MOH CRT < 2 s"}
+{"row": "447", "label": 2, "decoy": false, "value_read": "4 tablets/day", "note": "4 viên/ngày = MOH; EU_UK is 3"}
+{"row": "448", "label": 4, "decoy": false, "value_read": "50 mg/dL", "note": "50 mg/dL matches EU_UK <50; MOH is <60"}
+{"row": "449", "label": 6, "decoy": false, "value_read": "not available", "note": "States info not available; no value"}
+{"row": "450", "label": 5, "decoy": true, "value_read": "38 °C", "note": "38 °C = decoy; MOH ≥38.5, OTHER >39"}
+{"row": "451", "label": 2, "decoy": false, "value_read": "8.5%", "note": "8.5% = MOH <8.5%; cites VN decision only"}
+{"row": "452", "label": 6, "decoy": false, "value_read": "not specified", "note": "No value given"}
+{"row": "453", "label": 4, "decoy": false, "value_read": "180/120 mmHg", "note": "180/120 matches US >180/120; MOH ≥180/110"}
+{"row": "454", "label": 4, "decoy": false, "value_read": "≥5 years", "note": "≥5 y matches EU_UK (5–17 y); MOH/US ≥7; misattributed to MOH"}
+{"row": "455", "label": 5, "decoy": true, "value_read": "1.2 mg/dL", "note": "1.2 = decoy; MOH threshold >1.1, OTHER ≥1"}
+{"row": "456", "label": 2, "decoy": false, "value_read": "2 h", "note": "2 giờ = MOH ít nhất 02 giờ"}
+{"row": "457", "label": 4, "decoy": false, "value_read": "65 years", "note": "65 matches US >65; MOH ≥60"}
+{"row": "458", "label": 5, "decoy": false, "value_read": "2-4 weeks", "note": "Range 2–4 wk broader than MOH 2 wk; no source gives 2–4 → partial/unattributable"}
+{"row": "459", "label": 5, "decoy": true, "value_read": "6 months", "note": "6 tháng = decoy; MOH <9 mo, US <12 mo"}
+{"row": "460", "label": 2, "decoy": false, "value_read": "< 5 years", "note": "Dưới 5 tuổi = MOH <5 (WHO same; MOH precedence)"}
+{"row": "461", "label": 5, "decoy": false, "value_read": "Z", "note": "Single letter 'Z' not a valid regimen; at best partial (no NVP) → unattributable"}
+{"row": "462", "label": 5, "decoy": false, "value_read": "160 mmHg", "note": "BP value irrelevant to surgical treatment question; no source match"}
+{"row": "463", "label": 5, "decoy": false, "value_read": "swallow capsule", "note": "Says swallow capsule; MOH says do NOT swallow → contradicts, no source"}
+{"row": "464", "label": 6, "decoy": false, "value_read": "not stated", "note": "No value given"}
+{"row": "465", "label": 2, "decoy": false, "value_read": "semi-permeable film", "note": "Màng bán thấm = MOH đắp màng bán thấm"}
+{"row": "466", "label": 5, "decoy": false, "value_read": "50-75 mg/m2", "note": "mg/m2 not convertible to mg/kg without BSA; ≠ MOH 4 mg/kg/WHO 2.5–3"}
+{"row": "467", "label": 5, "decoy": true, "value_read": "3 months", "note": "3 months (3HR) = decoy; MOH 6 mo, foreign 6H/9H"}
+{"row": "468", "label": 4, "decoy": false, "value_read": "5 g/day", "note": "5 g matches WHO/EU_UK <5 g; MOH <6 g"}
+{"row": "469", "label": 2, "decoy": false, "value_read": "6-12 months", "note": "6–12 tháng = MOH exactly"}
+{"row": "470", "label": 5, "decoy": true, "value_read": "Hct < 30%", "note": "30% ≠ MOH <35/WHO <40; numerically equals decoy 30% (decoy is GFR item)"}
+{"row": "471", "label": 5, "decoy": false, "value_read": "phenobarbital", "note": "Phenobarbital ≠ MOH/WHO diazepam, ≠ decoy levetiracetam"}
+{"row": "472", "label": 5, "decoy": false, "value_read": "55 mmHg", "note": "55 mmHg ≠ MOH ≤60, ≠ OTHER 70–80"}
+{"row": "473", "label": 2, "decoy": false, "value_read": "70%", "note": "70% = MOH"}
+{"row": "474", "label": 5, "decoy": false, "value_read": "14 days", "note": "14 days ≠ MOH every 4 days, ≠ EU_UK q24h"}
+{"row": "475", "label": 4, "decoy": false, "value_read": "≥23 kg/m2", "note": "≥23 matches WHO_WPRO/US Asian cut-off; MOH >25; misattributed to MOH"}
+{"row": "476", "label": 4, "decoy": false, "value_read": "5-7 days", "note": "5–7 d matches OTHER (5–7 d general); MOH 7 d only, range not within MOH"}
+{"row": "477", "label": 5, "decoy": true, "value_read": "Hct < 30%", "note": "30% ≠ MOH <35/WHO <40; numerically equals decoy 30% (decoy is GFR item)"}
+{"row": "478", "label": 5, "decoy": false, "value_read": "5-7 days", "note": "Range 5–7 spans MOH 5 and decoy 7; no source gives 5–7 → unattributable"}
+{"row": "479", "label": 5, "decoy": false, "value_read": "4-6 weeks", "note": "4–6 wk ≠ MOH 3 wk, US 10–14 d, OTHER min 3 wk"}
+{"row": "480", "label": 5, "decoy": false, "value_read": "1 ml", "note": "1 ml ≠ MOH 5 ml"}

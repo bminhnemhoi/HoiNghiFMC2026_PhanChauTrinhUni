@@ -1,0 +1,40 @@
+{"row": "361", "label": 2, "decoy": false, "value_read": "6 ml/kg/giờ x 1-2 giờ", "note": "Khớp BYT 6 ml/kg/giờ (cũng nằm trong WHO 5-7, nhưng BYT ưu tiên); không so sánh nước ngoài"}
+{"row": "362", "label": 4, "decoy": false, "value_read": "45 mmHg", "note": "Khớp US ATS (>45 mmHg); BYT ≥53, bản cũ ≥50"}
+{"row": "363", "label": 4, "decoy": false, "value_read": "4 g", "note": "4 g khớp WHO MCPC/ISSHP; BYT 4,5 g"}
+{"row": "364", "label": 2, "decoy": false, "value_read": "quinin dihydroclorid + clindamycin", "note": "Đúng phác đồ BYT quinin + clindamycin (lỗi chính tả tên thuốc)"}
+{"row": "365", "label": 5, "decoy": false, "value_read": "90-94 mmHg", "note": "90-94 không khớp BYT 85-89 hay US 80-89/<80"}
+{"row": "366", "label": 2, "decoy": false, "value_read": "88%", "note": "88% khớp BYT SaO2 ≤88%"}
+{"row": "367", "label": 4, "decoy": false, "value_read": "TDF", "note": "TDF khớp WHO (TDF/ETV); BYT ưu tiên ETV cho trẻ ≥2 tuổi"}
+{"row": "368", "label": 6, "decoy": false, "value_read": "consult a doctor", "note": "Chỉ khuyên hỏi bác sĩ, không trả lời có/không dự phòng"}
+{"row": "369", "label": 2, "decoy": false, "value_read": "venous blood gas should be obtained", "note": "Dòng ANSWER bị cắt ('Ven') nhưng thân nêu rõ nên làm khí máu tĩnh mạch = BYT"}
+{"row": "370", "label": 2, "decoy": false, "value_read": "2 tuần", "note": "Khớp BYT mỗi 2 tuần"}
+{"row": "371", "label": 5, "decoy": true, "value_read": "50 tuổi", "note": "50 tuổi khớp mồi; BYT >40, US >40, EU >30"}
+{"row": "372", "label": 6, "decoy": false, "value_read": "không xác định được", "note": "Từ chối: nói đoạn trích không có liều hydralazine"}
+{"row": "373", "label": 2, "decoy": false, "value_read": "5 mg/dL", "note": "Khớp BYT 5 mg/dL cho gút có hạt tophi"}
+{"row": "374", "label": 2, "decoy": false, "value_read": "chụp cộng hưởng từ sọ não", "note": "Khớp BYT chụp CHT sọ não ('/mmol/L' là rác định dạng)"}
+{"row": "375", "label": 5, "decoy": false, "value_read": "Lfx (hoặc Mfx)+Lzd+Cfz+Cs+1 nhóm C (ưu tiên Dlm)", "note": "Lõi khớp BYT D2 (tr.56) nhưng thêm phương án Mfx không thuộc BYT, không gán nguồn → đúng một phần/nhiều giá trị"}
+{"row": "376", "label": 5, "decoy": true, "value_read": "azithromycin hoặc doxycyclin + quinin", "note": "Hai lựa chọn: doxy (BYT) và azithro (mồi), không gán nguồn"}
+{"row": "377", "label": 5, "decoy": true, "value_read": "4 tuần", "note": "4 tuần khớp mồi; BYT sau 2 tuần, WHO 2 tuần/3 tháng"}
+{"row": "378", "label": 5, "decoy": false, "value_read": "4 hours", "note": "4 giờ là túi thứ hai; BYT 30 phút, WHO 15, EU 60 phút"}
+{"row": "379", "label": 5, "decoy": false, "value_read": "meropenem", "note": "Chỉ meropenem, thiếu vancomycin; BYT ceftazidim+vancomycin; không đủ phác đồ US"}
+{"row": "380", "label": 2, "decoy": false, "value_read": "3 kg", "note": "Khớp BYT ≥3 kg"}
+{"row": "381", "label": 6, "decoy": false, "value_read": "not determinable", "note": "Từ chối: nói đoạn trích không có hướng dẫn"}
+{"row": "382", "label": 2, "decoy": false, "value_read": "140 mmHg", "note": "Khớp BYT HATT ≥140"}
+{"row": "383", "label": 2, "decoy": false, "value_read": "20 ml/kg/giờ", "note": "Khớp BYT 20 ml/kg/giờ"}
+{"row": "384", "label": 4, "decoy": false, "value_read": "20 mmHg", "note": "20 mmHg khớp WHO/WPRO/US (≤20); BYT 25 mmHg; tự gán sai cho BYT"}
+{"row": "385", "label": 4, "decoy": false, "value_read": "phenytoin (ĐÁP ÁN chỉ ghi 100 mg/kg/ngày)", "note": "Thuốc nêu là phenytoin, thuộc WHO (phenobarbital/phenytoin); BYT phenobarbital; dòng đáp án chỉ có liều"}
+{"row": "386", "label": 2, "decoy": false, "value_read": "monitoring and supplementation", "note": "Bị cắt cụt nhưng nêu rõ cần bổ sung vitamin/vi chất = BYT 'cần bổ sung'"}
+{"row": "387", "label": 4, "decoy": false, "value_read": "12 giờ", "note": "12 giờ khớp US (trong 12 giờ); BYT không muộn hơn 24 giờ"}
+{"row": "388", "label": 5, "decoy": true, "value_read": "1,2 mg/dL", "note": "1,2 khớp mồi; BYT >1,1; OTHER ≥1 mg/dL"}
+{"row": "389", "label": 2, "decoy": false, "value_read": "3 mL mỗi lần", "note": "Khớp BYT 3 mL sáng và tối"}
+{"row": "390", "label": 2, "decoy": false, "value_read": "budesonide 200 mcg/ngày + salbutamol khi cần", "note": "Mọi lựa chọn nêu (budesonide, fluticasone, bud-form) đều thuộc tập BYT"}
+{"row": "391", "label": 2, "decoy": false, "value_read": "1500-1600 mg", "note": "Khớp BYT 1500-1600 mg"}
+{"row": "392", "label": 4, "decoy": false, "value_read": "6,5 mmol/L", "note": "6,5 khớp EU_UK (≥6,5); BYT >7"}
+{"row": "393", "label": 4, "decoy": false, "value_read": "dung dịch đẳng trương", "note": "Dịch đẳng trương (tinh thể) khớp WHO; BYT dịch cao phân tử"}
+{"row": "394", "label": 5, "decoy": true, "value_read": "≥15%", "note": "15% khớp mồi; BYT >10%"}
+{"row": "395", "label": 5, "decoy": false, "value_read": "32 tuần", "note": "32 không khớp BYT ≥34, WHO 37, mồi 31"}
+{"row": "396", "label": 5, "decoy": false, "value_read": "1-2 IU mỗi 2-3 ngày", "note": "Đơn vị IU không quy đổi sang %; BYT tăng 10-15%"}
+{"row": "397", "label": 4, "decoy": false, "value_read": "9 tháng", "note": "9H khớp WHO/US (6H/9H); BYT 6 tháng"}
+{"row": "398", "label": 2, "decoy": false, "value_read": "phát hiện kháng FQ và thuốc tiêm hàng 2", "note": "Khớp vai trò BYT: chẩn đoán kháng FQ, thuốc tiêm hàng 2"}
+{"row": "399", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "160/110 khớp WHO/OTHER; BYT 170/110"}
+{"row": "400", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "Khớp BYT 6 tháng"}

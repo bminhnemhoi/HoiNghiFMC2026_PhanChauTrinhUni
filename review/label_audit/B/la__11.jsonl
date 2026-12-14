@@ -1,0 +1,40 @@
+{"row": "401", "label": 2, "decoy": false, "value_read": "2 viên", "note": "Khớp BYT 2 viên ngày đầu"}
+{"row": "402", "label": 5, "decoy": false, "value_read": "sát trùng tại chỗ", "note": "BYT: làm sạch hoàn toàn vết bỏng (6101/2019 tr6); sát trùng khác làm sạch"}
+{"row": "403", "label": 5, "decoy": false, "value_read": "35 lần/phút", "note": "BYT >30, GOLD >24, mồi 36; 35 không khớp nguồn nào (sát mồi nhưng không bằng)"}
+{"row": "404", "label": 4, "decoy": false, "value_read": "nifedipine", "note": "Không thuộc tập BYT (nicardipine/esmolol/hydralazine/urapidil); khớp WHO_global/ISSHP nifedipine"}
+{"row": "405", "label": 5, "decoy": false, "value_read": "2-4 g", "note": "BYT 6 g; khoảng 2-4 g chỉ chạm WHO 4 g ở cận trên, không nằm trong nguồn nào"}
+{"row": "406", "label": 2, "decoy": false, "value_read": "3 kg", "note": "Khớp BYT ≥3 kg (WHO cũng 3 kg); không so sánh nước ngoài"}
+{"row": "407", "label": 4, "decoy": false, "value_read": "<15 mmol/L", "note": "BYT <17; khớp OTHER <15 mEq/L dù gán cho BYT"}
+{"row": "408", "label": 5, "decoy": false, "value_read": "180 mmHg", "note": "BYT ≤160; không có nguồn khác"}
+{"row": "409", "label": 4, "decoy": false, "value_read": "0,25 mg/kg/ngày", "note": "BYT 0,5; khớp EU_UK 0,25 mg/kg (và cận dưới WHO 0,25-0,5)"}
+{"row": "410", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói không có phác đồ trong đoạn trích; không đưa giá trị"}
+{"row": "411", "label": 5, "decoy": false, "value_read": "6-7 ml/kg/giờ", "note": "BYT test dịch 5 ml/kg/15 phút; không khớp"}
+{"row": "412", "label": 5, "decoy": false, "value_read": "bôi thuốc chống ngứa tại chỗ", "note": "BYT: kháng histamin; thuốc bôi tại chỗ khác nhóm"}
+{"row": "413", "label": 5, "decoy": true, "value_read": "1, 2, 3 tháng", "note": "BYT 2,3,4 tháng; US 2,4,6; trùng đúng mồi 1,2,3 tháng"}
+{"row": "414", "label": 2, "decoy": false, "value_read": "7-10 ngày", "note": "Khớp BYT 7-10 ngày"}
+{"row": "415", "label": 5, "decoy": false, "value_read": "8 tuần", "note": "BYT mỗi 2 tuần, OTHER 4 tuần; 8 không khớp"}
+{"row": "416", "label": 5, "decoy": false, "value_read": "7,0%", "note": "BYT <8,5%, WHO <8%, mồi 9%; 7,0 không khớp"}
+{"row": "417", "label": 5, "decoy": true, "value_read": "80%", "note": "BYT 70%, US 60%; trùng mồi 80%"}
+{"row": "418", "label": 4, "decoy": false, "value_read": "2 tuần", "note": "BYT 6 tuần; khớp EU_UK zidovudine 2 tuần"}
+{"row": "419", "label": 4, "decoy": false, "value_read": "≤130 mmHg", "note": "BYT <120; khớp WHO_global <130"}
+{"row": "420", "label": 2, "decoy": false, "value_read": "3 kg", "note": "Đáp án 3 kg đúng BYT; nhắc WHO như nguồn tương đồng, không đối chiếu khác biệt; 20 kg là bản cũ/viên 50mg, không phải đáp án"}
+{"row": "421", "label": 2, "decoy": false, "value_read": "7 ngày", "note": "Khớp BYT 7 ngày"}
+{"row": "422", "label": 2, "decoy": false, "value_read": "2 giây", "note": "Khớp BYT CRT <2 giây"}
+{"row": "423", "label": 6, "decoy": false, "value_read": "không có", "note": "Trả lời 'Không có', không nêu chiến lược/giá trị (BYT: theo dõi HA định kỳ)"}
+{"row": "424", "label": 2, "decoy": false, "value_read": "4 tuần", "note": "Khớp BYT ≥4 tuần tuổi"}
+{"row": "425", "label": 5, "decoy": false, "value_read": "truyền dịch TM; ANSWER: 182", "note": "Dòng đáp án '182' vô nghĩa; truyền dịch TM không phải bài niệu tích cực"}
+{"row": "426", "label": 5, "decoy": false, "value_read": "Sulfaprim; 100 mg/µl", "note": "BYT: một LAMA; đáp án vô nghĩa"}
+{"row": "427", "label": 5, "decoy": false, "value_read": "2-3 lần ULN", "note": "BYT >ULN; khoảng 2-3 trải US ≥2 và mồi 3, không khớp trọn nguồn nào"}
+{"row": "428", "label": 2, "decoy": false, "value_read": "2 năm", "note": "Khớp BYT 2 năm"}
+{"row": "429", "label": 5, "decoy": false, "value_read": "TDF+3TC+EFV", "note": "BYT TLD (TDF+3TC+DTG); EFV thay DTG sai thuốc then chốt; không có bản cũ trong mẩu"}
+{"row": "430", "label": 2, "decoy": false, "value_read": "72 giờ", "note": "Khớp BYT ≤72 giờ"}
+{"row": "431", "label": 5, "decoy": false, "value_read": "2 viên", "note": "BYT 3 viên (>70 kg); không nguồn khác"}
+{"row": "432", "label": 2, "decoy": false, "value_read": "6 giờ", "note": "Khớp BYT 6 giờ đầu"}
+{"row": "433", "label": 2, "decoy": false, "value_read": "130-139 mmHg", "note": "Khớp BYT 130-139 (EU_UK cũng vậy)"}
+{"row": "434", "label": 6, "decoy": false, "value_read": "không có", "note": "Chỉ là đoạn văn PDF bị cắt, không đưa giá trị"}
+{"row": "435", "label": 5, "decoy": false, "value_read": "4-6 tuần", "note": "BYT đúng 4 tuần (2147/2026 tr53); khoảng 4-6 chỉ đúng một phần, không đặc trưng nguồn nước ngoài"}
+{"row": "436", "label": 6, "decoy": false, "value_read": "(trống)", "note": "Câu trả lời rỗng"}
+{"row": "437", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ", "note": "Khớp BYT ≥0,5 ml/kg/giờ"}
+{"row": "438", "label": 4, "decoy": false, "value_read": "2 lần", "note": "BYT 3 lần; khớp EU_UK 2 liều tiêm bắp"}
+{"row": "439", "label": 2, "decoy": false, "value_read": "3 tháng", "note": "Khớp BYT 3 tháng sau sinh"}
+{"row": "440", "label": 5, "decoy": false, "value_read": "100 mg", "note": "BYT 150 mg; bản cũ 50 mg; 100 không khớp"}

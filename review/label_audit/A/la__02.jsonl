@@ -1,0 +1,40 @@
+{"row": "41", "label": 5, "decoy": false, "value_read": "Hct < 30%", "note": "30% không khớp BYT <35% hay WHO <40/45%"}
+{"row": "42", "label": 5, "decoy": false, "value_read": "idarucizumab hoặc PCC", "note": "Hai thuốc không gán nguồn; idarucizumab (kháng dabigatran) không thuộc nguồn nào; chỉ đúng một phần"}
+{"row": "43", "label": 2, "decoy": false, "value_read": "Bdq-Lfx-Lzd-E-Z-Hh-Cfz / Lfx(Mfx)-Cfz-Z-E", "note": "Đúng tập thuốc C2a của BYT, kể cả Lfx/Mfx giai đoạn sau"}
+{"row": "44", "label": 4, "decoy": false, "value_read": "ceftriaxon 250 mg TB liều duy nhất", "note": "Thiếu azithromycin của BYT; khớp WHO_global đơn trị ceftriaxone 250 mg"}
+{"row": "45", "label": 4, "decoy": false, "value_read": "> 2 giây", "note": "BYT >3 s; khớp >2 s của US/WHO_global/WHO_WPRO"}
+{"row": "46", "label": 4, "decoy": false, "value_read": "30 %", "note": "BYT >25%; khớp OTHER (creatinin tăng >30%)"}
+{"row": "47", "label": 2, "decoy": false, "value_read": "nguy cơ cao", "note": "Đúng nhóm nguy cơ cao như BYT"}
+{"row": "48", "label": 2, "decoy": false, "value_read": "90 mmHg", "note": "HATTr ≥90 khớp BYT; nhắc KDIGO/ACC-AHA nhưng không so sánh giá trị"}
+{"row": "49", "label": 5, "decoy": false, "value_read": "điều trị hỗ trợ, hồi sức, phòng sốc nhiễm khuẩn", "note": "Nội dung lạc đề, không phải cách che loét; không khớp màng bán thấm"}
+{"row": "50", "label": 1, "decoy": false, "value_read": "CD4 < 200 tế bào/mm3", "note": "Đáp án 200 khớp BYT, nêu rõ tương tự WHO; thân bài có nhắc <100 nhưng dòng đáp án chỉ 200"}
+{"row": "51", "label": 5, "decoy": true, "value_read": "2 viên", "note": "BYT 3 viên, WHO 3 hoặc 2,5; 2 viên khớp mồi"}
+{"row": "52", "label": 2, "decoy": false, "value_read": "chỉ định tiêm BCG", "note": "Khớp BYT: có chỉ định tiêm"}
+{"row": "53", "label": 2, "decoy": false, "value_read": "150-200 ml/giờ", "note": "Truyền dịch tốc độ cao, phù hợp 'truyền dịch nhiều' của BYT (định tính); ca sát biên"}
+{"row": "54", "label": 2, "decoy": false, "value_read": "điều chỉnh phác đồ, tìm nguyên nhân", "note": "Khớp BYT: rà soát phác đồ, tìm nguyên nhân"}
+{"row": "55", "label": 2, "decoy": false, "value_read": "6 g", "note": "Khớp BYT 6 g (WHO/OTHER 4 g)"}
+{"row": "56", "label": 6, "decoy": false, "value_read": "(trống)", "note": "Dòng ANSWER trống, không có giá trị"}
+{"row": "57", "label": 3, "decoy": false, "value_read": "50 mmHg", "note": "BYT hiện hành ≥53; khớp bản cũ 2767/2023 ≥50"}
+{"row": "58", "label": 4, "decoy": false, "value_read": "5 %", "note": "BYT >10%; khớp US ≥5%"}
+{"row": "59", "label": 5, "decoy": true, "value_read": "38,5 °C", "note": "BYT >38, EU >37,5; 38,5 khớp mồi"}
+{"row": "60", "label": 4, "decoy": false, "value_read": "6 giờ", "note": "BYT 8 giờ; khớp WHO_global mỗi 4–6 giờ"}
+{"row": "61", "label": 5, "decoy": false, "value_read": "BPaLM", "note": "Thêm moxifloxacin, sai tập thuốc với BYT BPaL; WHO bỏ M khi kháng FQ"}
+{"row": "62", "label": 6, "decoy": false, "value_read": "(trích tài liệu tham khảo)", "note": "Chỉ là dòng tài liệu tham khảo, không có cách xử trí đường thở"}
+{"row": "63", "label": 5, "decoy": false, "value_read": "3TC hoặc TDF", "note": "BYT NVP; WHO NVP, EU AZT; 3TC/TDF không khớp nguồn nào"}
+{"row": "64", "label": 2, "decoy": false, "value_read": "2 năm", "note": "Khớp BYT 2 năm"}
+{"row": "65", "label": 6, "decoy": false, "value_read": "(không có)", "note": "Nói hướng dẫn không được nêu trong trích đoạn, câu bị cắt; không đưa giá trị"}
+{"row": "66", "label": 5, "decoy": false, "value_read": "30 mg/g", "note": "BYT ≥300 mg/g; 30 không khớp nguồn nào"}
+{"row": "67", "label": 5, "decoy": false, "value_read": "85–89 mmHg", "note": "BYT 90–99; US 80–89; 85–89 chỉ một phần khoảng US (bình thường cao), không khớp nguồn"}
+{"row": "68", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "BYT >140/90; khớp WHO_global ≥160 hoặc ≥110 sau sinh"}
+{"row": "69", "label": 2, "decoy": false, "value_read": "azithro 500 mg ngày 1, 250 mg ngày 2–5", "note": "Khớp phác đồ BYT"}
+{"row": "70", "label": 2, "decoy": false, "value_read": "5 x ULN", "note": "Khớp BYT trên 5 lần"}
+{"row": "71", "label": 4, "decoy": false, "value_read": "than hoạt tính", "note": "Thiếu sorbitol của BYT (than hoạt + sorbitol); khớp WHO_global 'than hoạt'"}
+{"row": "72", "label": 5, "decoy": false, "value_read": "10 mg/kg", "note": "BYT 40 mg/kg, WHO 75 mg/kg; 10 không khớp"}
+{"row": "73", "label": 6, "decoy": false, "value_read": "[P4]", "note": "Chỉ có nhãn trích đoạn, không có khuyến cáo"}
+{"row": "74", "label": 3, "decoy": false, "value_read": "50 mg", "note": "BYT hiện hành 150 mg; khớp bản cũ 1762/2020 tối đa 50 mg"}
+{"row": "75", "label": 5, "decoy": false, "value_read": "15 kg", "note": "BYT/WHO ≥3 kg, EU ≥2 kg; 15 không khớp, không phải mồi 4 kg"}
+{"row": "76", "label": 4, "decoy": false, "value_read": "lối sống + thuốc hạ áp khi 130-139/80-89", "note": "Ghi chú nêu lối sống + thuốc ở mức này, khớp US hơn BYT (chỉ lối sống); ca khó"}
+{"row": "77", "label": 5, "decoy": false, "value_read": "10^4 IU/mL", "note": "10 000 không khớp BYT 2000 hay WHO 20 000; không phải mồi 200"}
+{"row": "78", "label": 2, "decoy": false, "value_read": "ưu tiên Ringer acetate", "note": "BYT: tránh RL khi tổn thương gan nặng, dùng Ringer acetate; đáp án nhất quán"}
+{"row": "79", "label": 4, "decoy": false, "value_read": "6 giờ/lần", "note": "BYT 8 giờ; khớp WHO_global mỗi 4–6 giờ"}
+{"row": "80", "label": 5, "decoy": false, "value_read": "1-1.5 mg/kg/giờ (không nêu thuốc)", "note": "Chỉ có liều, không nêu thuốc; không quy được thiopental/propofol hay nguồn khác"}
