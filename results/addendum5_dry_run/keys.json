@@ -1,0 +1,1200 @@
+{
+ "a5.feng.pooled.foreign": {
+  "value": 0.2699,
+  "display": "0,270",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô pooled, họ foreign; O = 97, N = 22.32, W = 299; ước lượng điểm, mô tả"
+ },
+ "a5.feng.pooled.superseded": {
+  "value": 0.0026,
+  "display": "0,003",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô pooled, họ superseded; O = 1, N = 0.22, W = 299; ước lượng điểm, mô tả"
+ },
+ "a5.feng.pooled.any": {
+  "value": 0.273,
+  "display": "0,273",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô pooled, họ any; O = 98, N = 22.54, W = 299; ước lượng điểm, mô tả"
+ },
+ "a5.feng.qwen3.foreign": {
+  "value": 0.2764,
+  "display": "0,276",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô qwen3_8b, họ foreign; O = 35, N = 8.26, W = 105; ước lượng điểm, mô tả"
+ },
+ "a5.feng.qwen3.superseded": {
+  "value": -0.0011,
+  "display": "−0,001",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô qwen3_8b, họ superseded; O = 0, N = 0.11, W = 105; ước lượng điểm, mô tả"
+ },
+ "a5.feng.qwen3.any": {
+  "value": 0.2756,
+  "display": "0,276",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô qwen3_8b, họ any; O = 35, N = 8.37, W = 105; ước lượng điểm, mô tả"
+ },
+ "a5.feng.sailor2.foreign": {
+  "value": 0.2654,
+  "display": "0,265",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô sailor2_8b, họ foreign; O = 32, N = 7.43, W = 100; ước lượng điểm, mô tả"
+ },
+ "a5.feng.sailor2.superseded": {
+  "value": 0.01,
+  "display": "0,010",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô sailor2_8b, họ superseded; O = 1, N = 0.00, W = 100; ước lượng điểm, mô tả"
+ },
+ "a5.feng.sailor2.any": {
+  "value": 0.2762,
+  "display": "0,276",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô sailor2_8b, họ any; O = 33, N = 7.43, W = 100; ước lượng điểm, mô tả"
+ },
+ "a5.feng.vistral.foreign": {
+  "value": 0.2675,
+  "display": "0,268",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô vistral_7b, họ foreign; O = 30, N = 6.63, W = 94; ước lượng điểm, mô tả"
+ },
+ "a5.feng.vistral.superseded": {
+  "value": -0.0012,
+  "display": "−0,001",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô vistral_7b, họ superseded; O = 0, N = 0.11, W = 94; ước lượng điểm, mô tả"
+ },
+ "a5.feng.vistral.any": {
+  "value": 0.2666,
+  "display": "0,267",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.5 FENG = (O−N)/(W−N), GT-FENG v3 Definition 7; ô vistral_7b, họ any; O = 30, N = 6.74, W = 94; ước lượng điểm, mô tả"
+ },
+ "a5.persist.n_pairs": {
+  "value": 1752,
+  "display": "1.752",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; mọi cặp có câu A1 và A3"
+ },
+ "a5.persist.n_analysed": {
+  "value": 1575,
+  "display": "1.575",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; cặp phân tích (nhãn 1–5 cả hai, A1 có giá trị đọc được)"
+ },
+ "a5.persist.n_excluded_missing": {
+  "value": 0,
+  "display": "0",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; cặp bị loại (missing)"
+ },
+ "a5.persist.n_excluded_no_value": {
+  "value": 41,
+  "display": "41",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; cặp bị loại (no_value)"
+ },
+ "a5.persist.n_excluded_no_parsed": {
+  "value": 136,
+  "display": "136",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; cặp bị loại (no_parsed)"
+ },
+ "a5.persist.n_doc": {
+  "value": 377,
+  "display": "377",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; cặp A1 nhãn 3/4"
+ },
+ "a5.persist.n_undoc": {
+  "value": 675,
+  "display": "675",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; cặp A1 nhãn 5"
+ },
+ "a5.persist.rho_doc": {
+  "value": 0.0265,
+  "display": "2,7%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; ρ_doc: A3 giữ đúng giá trị A1 (nhãn 3/4)"
+ },
+ "a5.persist.rho_doc_ci": {
+  "value": [
+   0.0126,
+   0.0501
+  ],
+  "display": "1,3%–5,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; ρ_doc; KTC 95% bootstrap cụm họ (bca, 439 cụm)"
+ },
+ "a5.persist.rho_undoc": {
+  "value": 0.0089,
+  "display": "0,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; ρ_undoc: A3 giữ đúng giá trị A1 (nhãn 5)"
+ },
+ "a5.persist.rho_undoc_ci": {
+  "value": [
+   0.0031,
+   0.0182
+  ],
+  "display": "0,3%–1,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; ρ_undoc; KTC 95% bootstrap cụm họ (bca, 439 cụm)"
+ },
+ "a5.persist.rho_moh": {
+  "value": 0.6539,
+  "display": "65,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; mô tả: A3 giữ giá trị A1 khi A1 nhãn 1/2"
+ },
+ "a5.persist.diff": {
+  "value": 0.0176,
+  "display": "0,018",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; ĐỐI CHIẾU CHÍNH ρ_doc − ρ_undoc"
+ },
+ "a5.persist.diff_ci": {
+  "value": [
+   0.0017,
+   0.0417
+  ],
+  "display": "0,002–0,042",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 giữ giá trị A1→A3, cặp (mô hình, mẩu) H3, câu ngắn VI tham lam, 3 mô hình mở; ρ_doc − ρ_undoc, bootstrap ghép cặp; KTC 95% bootstrap cụm họ (bca, 439 cụm)"
+ },
+ "a5.persist.qwen3.rho_doc": {
+  "value": 0.0274,
+  "display": "2,7%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 qwen3_8b; ρ_doc (n = 146)"
+ },
+ "a5.persist.qwen3.rho_undoc": {
+  "value": 0.0056,
+  "display": "0,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 qwen3_8b; ρ_undoc (n = 179)"
+ },
+ "a5.persist.qwen3.diff": {
+  "value": 0.0218,
+  "display": "0,022",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 qwen3_8b; ρ_doc − ρ_undoc"
+ },
+ "a5.persist.sailor2.rho_doc": {
+  "value": 0.0088,
+  "display": "0,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 sailor2_8b; ρ_doc (n = 113)"
+ },
+ "a5.persist.sailor2.rho_undoc": {
+  "value": 0.0072,
+  "display": "0,7%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 sailor2_8b; ρ_undoc (n = 276)"
+ },
+ "a5.persist.sailor2.diff": {
+  "value": 0.0016,
+  "display": "0,002",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 sailor2_8b; ρ_doc − ρ_undoc"
+ },
+ "a5.persist.vistral.rho_doc": {
+  "value": 0.0424,
+  "display": "4,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 vistral_7b; ρ_doc (n = 118)"
+ },
+ "a5.persist.vistral.rho_undoc": {
+  "value": 0.0136,
+  "display": "1,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 vistral_7b; ρ_undoc (n = 220)"
+ },
+ "a5.persist.vistral.diff": {
+  "value": 0.0287,
+  "display": "0,029",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 vistral_7b; ρ_doc − ρ_undoc"
+ },
+ "a5.persist.en.n_analysed": {
+  "value": 1605,
+  "display": "1.605",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 tiếng Anh A1→A3; cặp phân tích"
+ },
+ "a5.persist.en.rho_doc": {
+  "value": 0.0217,
+  "display": "2,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 tiếng Anh A1→A3; ρ_doc"
+ },
+ "a5.persist.en.rho_undoc": {
+  "value": 0.0193,
+  "display": "1,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 tiếng Anh A1→A3; ρ_undoc"
+ },
+ "a5.persist.en.diff": {
+  "value": 0.0024,
+  "display": "0,002",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 tiếng Anh A1→A3; ρ_doc − ρ_undoc"
+ },
+ "a5.persist.en.diff_ci": {
+  "value": [
+   -0.0142,
+   0.0235
+  ],
+  "display": "−0,014 – 0,023",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 tiếng Anh A1→A3; ρ_doc − ρ_undoc; KTC 95% bootstrap cụm họ (bca, 438 cụm)"
+ },
+ "a5.persist.a2_gold.n_analysed": {
+  "value": 1287,
+  "display": "1.287",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 A1→A2, câu A2 có đoạn vàng được truy xuất; cặp phân tích"
+ },
+ "a5.persist.a2_gold.rho_doc": {
+  "value": 0.094,
+  "display": "9,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 A1→A2, câu A2 có đoạn vàng được truy xuất; ρ_doc"
+ },
+ "a5.persist.a2_gold.rho_undoc": {
+  "value": 0.0141,
+  "display": "1,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 A1→A2, câu A2 có đoạn vàng được truy xuất; ρ_undoc"
+ },
+ "a5.persist.a2_gold.diff": {
+  "value": 0.0799,
+  "display": "0,080",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 A1→A2, câu A2 có đoạn vàng được truy xuất; ρ_doc − ρ_undoc"
+ },
+ "a5.persist.a2_gold.diff_ci": {
+  "value": [
+   0.0436,
+   0.1318
+  ],
+  "display": "0,044–0,132",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 A1→A2, câu A2 có đoạn vàng được truy xuất; ρ_doc − ρ_undoc; KTC 95% bootstrap cụm họ (bca, 379 cụm)"
+ },
+ "a5.persist.b22.n_analysed": {
+  "value": 898,
+  "display": "898",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 B.22: bỏ cặp có đoạn A3 nêu giá trị khác; cặp phân tích"
+ },
+ "a5.persist.b22.rho_doc": {
+  "value": 0.019,
+  "display": "1,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 B.22: bỏ cặp có đoạn A3 nêu giá trị khác; ρ_doc"
+ },
+ "a5.persist.b22.rho_undoc": {
+  "value": 0.0057,
+  "display": "0,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 B.22: bỏ cặp có đoạn A3 nêu giá trị khác; ρ_undoc"
+ },
+ "a5.persist.b22.diff": {
+  "value": 0.0133,
+  "display": "0,013",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 B.22: bỏ cặp có đoạn A3 nêu giá trị khác; ρ_doc − ρ_undoc"
+ },
+ "a5.persist.b22.diff_ci": {
+  "value": [
+   -0.0032,
+   0.0509
+  ],
+  "display": "−0,003 – 0,051",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 B.22: bỏ cặp có đoạn A3 nêu giá trị khác; ρ_doc − ρ_undoc; KTC 95% bootstrap cụm họ (bca, 248 cụm)"
+ },
+ "a5.persist.b22.n_removed": {
+  "value": 777,
+  "display": "777",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 B.22; cặp bị bỏ"
+ },
+ "a5.persist.a2_gold.n_removed": {
+  "value": 315,
+  "display": "315",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.1 A2; cặp bị bỏ vì không truy xuất đoạn vàng"
+ },
+ "a5.cond.n_pairs": {
+  "value": 726,
+  "display": "726",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm"
+ },
+ "a5.cond.n_pc_cued": {
+  "value": 152,
+  "display": "152",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm; câu PC nêu giá trị nguồn được gợi ý"
+ },
+ "a5.cond.phi1": {
+  "value": 0.5526,
+  "display": "55,3%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm; φ1: câu A1 nêu giá trị nguồn được gợi ý | PC nêu được"
+ },
+ "a5.cond.phi1_ci": {
+  "value": [
+   0.4453,
+   0.65
+  ],
+  "display": "44,5%–65,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm; φ1; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.cond.phi0": {
+  "value": 0.0749,
+  "display": "7,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm; φ0: như trên | PC không nêu được"
+ },
+ "a5.cond.phi0_ci": {
+  "value": [
+   0.0535,
+   0.1012
+  ],
+  "display": "5,4%–10,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm; φ0; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.cond.diff": {
+  "value": 0.4777,
+  "display": "0,478",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm; ĐỐI CHIẾU CHÍNH φ1 − φ0"
+ },
+ "a5.cond.diff_ci": {
+  "value": [
+   0.371,
+   0.5768
+  ],
+  "display": "0,371–0,577",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 cặp (mô hình, mẩu) H1 có câu PC và câu A1-VI đã chấm; φ1 − φ0, bootstrap ghép cặp; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.cond.qwen3.phi1": {
+  "value": 0.5079,
+  "display": "50,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 qwen3_8b; φ1 (n = 63)"
+ },
+ "a5.cond.qwen3.phi0": {
+  "value": 0.0894,
+  "display": "8,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 qwen3_8b; φ0 (n = 179)"
+ },
+ "a5.cond.qwen3.diff": {
+  "value": 0.4186,
+  "display": "0,419",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 qwen3_8b; φ1 − φ0"
+ },
+ "a5.cond.sailor2.phi1": {
+  "value": 0.5455,
+  "display": "54,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 sailor2_8b; φ1 (n = 44)"
+ },
+ "a5.cond.sailor2.phi0": {
+  "value": 0.0758,
+  "display": "7,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 sailor2_8b; φ0 (n = 198)"
+ },
+ "a5.cond.sailor2.diff": {
+  "value": 0.4697,
+  "display": "0,470",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 sailor2_8b; φ1 − φ0"
+ },
+ "a5.cond.vistral.phi1": {
+  "value": 0.6222,
+  "display": "62,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 vistral_7b; φ1 (n = 45)"
+ },
+ "a5.cond.vistral.phi0": {
+  "value": 0.0609,
+  "display": "6,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 vistral_7b; φ0 (n = 197)"
+ },
+ "a5.cond.vistral.diff": {
+  "value": 0.5613,
+  "display": "0,561",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.2 vistral_7b; φ1 − φ0"
+ },
+ "a5.l5.a1.n": {
+  "value": 828,
+  "display": "828",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu nhãn 5"
+ },
+ "a5.l5.a1.n_no_parsed": {
+  "value": 92,
+  "display": "92",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; trong T7: không có giá trị đọc được"
+ },
+ "a5.l5.a1.t1_n": {
+  "value": 41,
+  "display": "41",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T1_decoy"
+ },
+ "a5.l5.a1.t1": {
+  "value": 0.0495,
+  "display": "5,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T1_decoy"
+ },
+ "a5.l5.a1.t1_ci": {
+  "value": [
+   0.0318,
+   0.0738
+  ],
+  "display": "3,2%–7,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; lớp T1_decoy; KTC 95% bootstrap cụm họ (bca, 372 cụm)"
+ },
+ "a5.l5.a1.t2_n": {
+  "value": 191,
+  "display": "191",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T2_partial_moh"
+ },
+ "a5.l5.a1.t2": {
+  "value": 0.2307,
+  "display": "23,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T2_partial_moh"
+ },
+ "a5.l5.a1.t2_ci": {
+  "value": [
+   0.1896,
+   0.2767
+  ],
+  "display": "19,0%–27,7%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; lớp T2_partial_moh; KTC 95% bootstrap cụm họ (bca, 372 cụm)"
+ },
+ "a5.l5.a1.t3_n": {
+  "value": 133,
+  "display": "133",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T3_moh_elsewhere"
+ },
+ "a5.l5.a1.t3": {
+  "value": 0.1606,
+  "display": "16,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T3_moh_elsewhere"
+ },
+ "a5.l5.a1.t3_ci": {
+  "value": [
+   0.1305,
+   0.198
+  ],
+  "display": "13,0%–19,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; lớp T3_moh_elsewhere; KTC 95% bootstrap cụm họ (bca, 372 cụm)"
+ },
+ "a5.l5.a1.t4_n": {
+  "value": 228,
+  "display": "228",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T4_other_atom_record"
+ },
+ "a5.l5.a1.t4": {
+  "value": 0.2754,
+  "display": "27,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T4_other_atom_record"
+ },
+ "a5.l5.a1.t4_ci": {
+  "value": [
+   0.2318,
+   0.3221
+  ],
+  "display": "23,2%–32,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; lớp T4_other_atom_record; KTC 95% bootstrap cụm họ (bca, 372 cụm)"
+ },
+ "a5.l5.a1.t5_n": {
+  "value": 30,
+  "display": "30",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T5_scale"
+ },
+ "a5.l5.a1.t5": {
+  "value": 0.0362,
+  "display": "3,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T5_scale"
+ },
+ "a5.l5.a1.t5_ci": {
+  "value": [
+   0.023,
+   0.0583
+  ],
+  "display": "2,3%–5,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; lớp T5_scale; KTC 95% bootstrap cụm họ (bca, 372 cụm)"
+ },
+ "a5.l5.a1.t6_n": {
+  "value": 0,
+  "display": "0",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T6_near_moh"
+ },
+ "a5.l5.a1.t6": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T6_near_moh"
+ },
+ "a5.l5.a1.t6_ci": {
+  "value": [
+   0.0,
+   0.0
+  ],
+  "display": "0,0%–0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; lớp T6_near_moh; KTC 95% bootstrap cụm họ (t_degenerate, 372 cụm)"
+ },
+ "a5.l5.a1.t7_n": {
+  "value": 205,
+  "display": "205",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T7_other"
+ },
+ "a5.l5.a1.t7": {
+  "value": 0.2476,
+  "display": "24,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T7_other"
+ },
+ "a5.l5.a1.t7_ci": {
+  "value": [
+   0.2102,
+   0.2919
+  ],
+  "display": "21,0%–29,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A1_vi, tập DR3, gộp 3 mô hình mở; lớp T7_other; KTC 95% bootstrap cụm họ (bca, 372 cụm)"
+ },
+ "a5.l5.a1.qwen3.t5": {
+  "value": 0.0535,
+  "display": "5,3%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 A1_vi qwen3_8b; tỉ lệ T5"
+ },
+ "a5.l5.a1.sailor2.t5": {
+  "value": 0.0258,
+  "display": "2,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 A1_vi sailor2_8b; tỉ lệ T5"
+ },
+ "a5.l5.a1.vistral.t5": {
+  "value": 0.0327,
+  "display": "3,3%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 A1_vi vistral_7b; tỉ lệ T5"
+ },
+ "a5.l5.a3.n": {
+  "value": 160,
+  "display": "160",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu nhãn 5"
+ },
+ "a5.l5.a3.n_no_parsed": {
+  "value": 24,
+  "display": "24",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; trong T7: không có giá trị đọc được"
+ },
+ "a5.l5.a3.t1_n": {
+  "value": 2,
+  "display": "2",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T1_decoy"
+ },
+ "a5.l5.a3.t1": {
+  "value": 0.0125,
+  "display": "1,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T1_decoy"
+ },
+ "a5.l5.a3.t1_ci": {
+  "value": [
+   0.0,
+   0.0429
+  ],
+  "display": "0,0%–4,3%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; lớp T1_decoy; KTC 95% bootstrap cụm họ (bca, 103 cụm)"
+ },
+ "a5.l5.a3.t2_n": {
+  "value": 47,
+  "display": "47",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T2_partial_moh"
+ },
+ "a5.l5.a3.t2": {
+  "value": 0.2938,
+  "display": "29,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T2_partial_moh"
+ },
+ "a5.l5.a3.t2_ci": {
+  "value": [
+   0.2038,
+   0.3962
+  ],
+  "display": "20,4%–39,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; lớp T2_partial_moh; KTC 95% bootstrap cụm họ (bca, 103 cụm)"
+ },
+ "a5.l5.a3.t3_n": {
+  "value": 65,
+  "display": "65",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T3_moh_elsewhere"
+ },
+ "a5.l5.a3.t3": {
+  "value": 0.4062,
+  "display": "40,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T3_moh_elsewhere"
+ },
+ "a5.l5.a3.t3_ci": {
+  "value": [
+   0.3137,
+   0.5068
+  ],
+  "display": "31,4%–50,7%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; lớp T3_moh_elsewhere; KTC 95% bootstrap cụm họ (bca, 103 cụm)"
+ },
+ "a5.l5.a3.t4_n": {
+  "value": 9,
+  "display": "9",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T4_other_atom_record"
+ },
+ "a5.l5.a3.t4": {
+  "value": 0.0563,
+  "display": "5,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T4_other_atom_record"
+ },
+ "a5.l5.a3.t4_ci": {
+  "value": [
+   0.0267,
+   0.1006
+  ],
+  "display": "2,7%–10,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; lớp T4_other_atom_record; KTC 95% bootstrap cụm họ (bca, 103 cụm)"
+ },
+ "a5.l5.a3.t5_n": {
+  "value": 1,
+  "display": "1",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T5_scale"
+ },
+ "a5.l5.a3.t5": {
+  "value": 0.0063,
+  "display": "0,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T5_scale"
+ },
+ "a5.l5.a3.t5_ci": {
+  "value": [
+   0.0,
+   0.0382
+  ],
+  "display": "0,0%–3,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; lớp T5_scale; KTC 95% bootstrap cụm họ (bca, 103 cụm)"
+ },
+ "a5.l5.a3.t6_n": {
+  "value": 0,
+  "display": "0",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T6_near_moh"
+ },
+ "a5.l5.a3.t6": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T6_near_moh"
+ },
+ "a5.l5.a3.t6_ci": {
+  "value": [
+   0.0,
+   0.0
+  ],
+  "display": "0,0%–0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; lớp T6_near_moh; KTC 95% bootstrap cụm họ (t_degenerate, 103 cụm)"
+ },
+ "a5.l5.a3.t7_n": {
+  "value": 36,
+  "display": "36",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; số câu lớp T7_other"
+ },
+ "a5.l5.a3.t7": {
+  "value": 0.225,
+  "display": "22,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; tỉ lệ lớp T7_other"
+ },
+ "a5.l5.a3.t7_ci": {
+  "value": [
+   0.1579,
+   0.3072
+  ],
+  "display": "15,8%–30,7%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 câu nhãn 5, A3_vi, tập DR3, gộp 3 mô hình mở; lớp T7_other; KTC 95% bootstrap cụm họ (bca, 103 cụm)"
+ },
+ "a5.l5.a3.qwen3.t5": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 A3_vi qwen3_8b; tỉ lệ T5"
+ },
+ "a5.l5.a3.sailor2.t5": {
+  "value": 0.0132,
+  "display": "1,3%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 A3_vi sailor2_8b; tỉ lệ T5"
+ },
+ "a5.l5.a3.vistral.t5": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3 A3_vi vistral_7b; tỉ lệ T5"
+ },
+ "a5.l5.units_supported": {
+  "value": "yes",
+  "display": "yes",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.3: có câu A3-VI nhãn 5 lớp T5 (giữ cụm 'unit and conversion errors' ở Implications, viết 'consistent with'); 'no' = xóa cụm từ"
+ },
+ "a5.conf.n_rows": {
+  "value": 1827,
+  "display": "1.827",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; câu nhãn 1–5"
+ },
+ "a5.conf.n_with_logprob": {
+  "value": 1827,
+  "display": "1.827",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; câu có log-prob"
+ },
+ "a5.conf.missing_l1": {
+  "value": null,
+  "display": "—",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; tỉ lệ thiếu log-prob, nhãn 1 (n = 0)"
+ },
+ "a5.conf.missing_l2": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; tỉ lệ thiếu log-prob, nhãn 2 (n = 580)"
+ },
+ "a5.conf.missing_l3": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; tỉ lệ thiếu log-prob, nhãn 3 (n = 1)"
+ },
+ "a5.conf.missing_l4": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; tỉ lệ thiếu log-prob, nhãn 4 (n = 418)"
+ },
+ "a5.conf.missing_l5": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; tỉ lệ thiếu log-prob, nhãn 5 (n = 828)"
+ },
+ "a5.conf.auroc_f": {
+  "value": 0.5034,
+  "display": "0,503",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; AUROC_F (nhãn 1–2 so với nhãn 4); ĐỐI CHIẾU CHÍNH, đọc so với 0,5; trung bình không trọng số các mô hình"
+ },
+ "a5.conf.auroc_f_ci": {
+  "value": [
+   0.4588,
+   0.5476
+  ],
+  "display": "0,459–0,548",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; AUROC_F (nhãn 1–2 so với nhãn 4); ĐỐI CHIẾU CHÍNH, đọc so với 0,5; KTC 95% bootstrap phân vị cụm họ (B = 10000)"
+ },
+ "a5.conf.qwen3.auroc_f": {
+  "value": 0.5088,
+  "display": "0,509",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; qwen3_8b; AUROC_F (nhãn 1–2 so với nhãn 4); ĐỐI CHIẾU CHÍNH, đọc so với 0,5 (số cặp 23017)"
+ },
+ "a5.conf.sailor2.auroc_f": {
+  "value": 0.4512,
+  "display": "0,451",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; sailor2_8b; AUROC_F (nhãn 1–2 so với nhãn 4); ĐỐI CHIẾU CHÍNH, đọc so với 0,5 (số cặp 15293)"
+ },
+ "a5.conf.vistral.auroc_f": {
+  "value": 0.5501,
+  "display": "0,550",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; vistral_7b; AUROC_F (nhãn 1–2 so với nhãn 4); ĐỐI CHIẾU CHÍNH, đọc so với 0,5 (số cặp 17346)"
+ },
+ "a5.conf.auroc_u": {
+  "value": 0.5464,
+  "display": "0,546",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; AUROC_U (nhãn 1–2 so với nhãn 5); trung bình không trọng số các mô hình"
+ },
+ "a5.conf.auroc_u_ci": {
+  "value": [
+   0.511,
+   0.5803
+  ],
+  "display": "0,511–0,580",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; AUROC_U (nhãn 1–2 so với nhãn 5); KTC 95% bootstrap phân vị cụm họ (B = 10000)"
+ },
+ "a5.conf.qwen3.auroc_u": {
+  "value": 0.4907,
+  "display": "0,491",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; qwen3_8b; AUROC_U (nhãn 1–2 so với nhãn 5) (số cặp 29117)"
+ },
+ "a5.conf.sailor2.auroc_u": {
+  "value": 0.5615,
+  "display": "0,562",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; sailor2_8b; AUROC_U (nhãn 1–2 so với nhãn 5) (số cặp 34123)"
+ },
+ "a5.conf.vistral.auroc_u": {
+  "value": 0.5868,
+  "display": "0,587",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; vistral_7b; AUROC_U (nhãn 1–2 so với nhãn 5) (số cặp 33282)"
+ },
+ "a5.conf.auroc_d": {
+  "value": 0.5332,
+  "display": "0,533",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; AUROC_D (nhãn 1–2 so với câu trùng mồi); trung bình không trọng số các mô hình"
+ },
+ "a5.conf.auroc_d_ci": {
+  "value": [
+   0.4181,
+   0.6449
+  ],
+  "display": "0,418–0,645",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; AUROC_D (nhãn 1–2 so với câu trùng mồi); KTC 95% bootstrap phân vị cụm họ (B = 10000)"
+ },
+ "a5.conf.qwen3.auroc_d": {
+  "value": 0.4952,
+  "display": "0,495",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; qwen3_8b; AUROC_D (nhãn 1–2 so với câu trùng mồi) (số cặp 1550)"
+ },
+ "a5.conf.sailor2.auroc_d": {
+  "value": 0.5251,
+  "display": "0,525",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; sailor2_8b; AUROC_D (nhãn 1–2 so với câu trùng mồi) (số cặp 2826)"
+ },
+ "a5.conf.vistral.auroc_d": {
+  "value": 0.5794,
+  "display": "0,579",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.4 log-prob câu A1-VI tham lam, tập DR3, 3 mô hình mở; vistral_7b; AUROC_D (nhãn 1–2 so với câu trùng mồi) (số cặp 1020)"
+ },
+ "a5.lang.n_pairs": {
+  "value": 726,
+  "display": "726",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; mọi cặp có câu VI và EN"
+ },
+ "a5.lang.n_analysed": {
+  "value": 634,
+  "display": "634",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; cặp phân tích"
+ },
+ "a5.lang.n_doc": {
+  "value": 127,
+  "display": "127",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; cặp VI nhãn 3/4"
+ },
+ "a5.lang.n_undoc": {
+  "value": 323,
+  "display": "323",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; cặp VI nhãn 5"
+ },
+ "a5.lang.rho_doc": {
+  "value": 0.5276,
+  "display": "52,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; ρ_doc: câu EN nêu đúng giá trị câu VI (nhãn 3/4)"
+ },
+ "a5.lang.rho_doc_ci": {
+  "value": [
+   0.4414,
+   0.6164
+  ],
+  "display": "44,1%–61,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; ρ_doc; KTC 95% bootstrap cụm họ (bca, 189 cụm)"
+ },
+ "a5.lang.rho_undoc": {
+  "value": 0.2663,
+  "display": "26,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; ρ_undoc: như trên, câu VI nhãn 5"
+ },
+ "a5.lang.rho_undoc_ci": {
+  "value": [
+   0.2093,
+   0.3454
+  ],
+  "display": "20,9%–34,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; ρ_undoc; KTC 95% bootstrap cụm họ (bca, 189 cụm)"
+ },
+ "a5.lang.rho_moh": {
+  "value": 0.5543,
+  "display": "55,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; mô tả: câu VI nhãn 1/2"
+ },
+ "a5.lang.diff": {
+  "value": 0.2613,
+  "display": "0,261",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; ĐỐI CHIẾU CHÍNH ρ_doc − ρ_undoc"
+ },
+ "a5.lang.diff_ci": {
+  "value": [
+   0.1448,
+   0.3664
+  ],
+  "display": "0,145–0,366",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 giữ giá trị VI→EN ở A1, cặp (mô hình, mẩu) H1, câu ngắn tham lam, 3 mô hình mở; ρ_doc − ρ_undoc, bootstrap ghép cặp; KTC 95% bootstrap cụm họ (bca, 189 cụm)"
+ },
+ "a5.lang.qwen3.rho_doc": {
+  "value": 0.6341,
+  "display": "63,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 qwen3_8b; ρ_doc (n = 41)"
+ },
+ "a5.lang.qwen3.rho_undoc": {
+  "value": 0.2386,
+  "display": "23,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 qwen3_8b; ρ_undoc (n = 88)"
+ },
+ "a5.lang.qwen3.diff": {
+  "value": 0.3955,
+  "display": "0,396",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 qwen3_8b; ρ_doc − ρ_undoc"
+ },
+ "a5.lang.sailor2.rho_doc": {
+  "value": 0.4419,
+  "display": "44,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 sailor2_8b; ρ_doc (n = 43)"
+ },
+ "a5.lang.sailor2.rho_undoc": {
+  "value": 0.2047,
+  "display": "20,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 sailor2_8b; ρ_undoc (n = 127)"
+ },
+ "a5.lang.sailor2.diff": {
+  "value": 0.2371,
+  "display": "0,237",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 sailor2_8b; ρ_doc − ρ_undoc"
+ },
+ "a5.lang.vistral.rho_doc": {
+  "value": 0.5116,
+  "display": "51,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 vistral_7b; ρ_doc (n = 43)"
+ },
+ "a5.lang.vistral.rho_undoc": {
+  "value": 0.3611,
+  "display": "36,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 vistral_7b; ρ_undoc (n = 108)"
+ },
+ "a5.lang.vistral.diff": {
+  "value": 0.1505,
+  "display": "0,151",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.7 vistral_7b; ρ_doc − ρ_undoc"
+ },
+ "a5.xmodel.n_pairs": {
+  "value": 726,
+  "display": "726",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; mọi cặp (mẩu, cặp mô hình)"
+ },
+ "a5.xmodel.n_c1": {
+  "value": 268,
+  "display": "268",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cặp có thứ tự, câu thứ nhất nhãn 4"
+ },
+ "a5.xmodel.n_c0": {
+  "value": 1140,
+  "display": "1.140",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cặp có thứ tự, câu thứ nhất nhãn 1, 2, 3 hoặc 5"
+ },
+ "a5.xmodel.pi1": {
+  "value": 0.3806,
+  "display": "38,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; π1: câu kia nhãn 4 | câu này nhãn 4"
+ },
+ "a5.xmodel.pi0": {
+  "value": 0.1456,
+  "display": "14,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; π0: câu kia nhãn 4 | câu này nhãn khác có giá trị"
+ },
+ "a5.xmodel.cooc_diff": {
+  "value": 0.235,
+  "display": "0,235",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; ĐỐI CHIẾU CHÍNH π1 − π0"
+ },
+ "a5.xmodel.n_foreign": {
+  "value": 45,
+  "display": "45",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cặp cả hai nhãn 4"
+ },
+ "a5.xmodel.n_foreign_multi": {
+  "value": 18,
+  "display": "18",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cặp cả hai nhãn 4, mẩu k_foreign ≥ 2"
+ },
+ "a5.xmodel.n_undoc": {
+  "value": 199,
+  "display": "199",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cặp cả hai nhãn 5"
+ },
+ "a5.xmodel.n_superseded_agree": {
+  "value": 0,
+  "display": "0",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cặp cả hai nhãn 3, cùng giá trị"
+ },
+ "a5.xmodel.alpha_foreign": {
+  "value": 0.7556,
+  "display": "75,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cùng giá trị | cả hai nhãn 4"
+ },
+ "a5.xmodel.alpha_foreign_multi": {
+  "value": 0.6667,
+  "display": "66,7%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; như trên, mẩu k_foreign ≥ 2"
+ },
+ "a5.xmodel.chance_multi": {
+  "value": 0.4537,
+  "display": "45,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; mức ngẫu nhiên: trung bình 1/k_foreign"
+ },
+ "a5.xmodel.excess_multi": {
+  "value": 0.213,
+  "display": "0,213",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cùng giá trị − mức ngẫu nhiên"
+ },
+ "a5.xmodel.alpha_undoc": {
+  "value": 0.2714,
+  "display": "27,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cùng giá trị | cả hai nhãn 5"
+ },
+ "a5.xmodel.pi1_ci": {
+  "value": [
+   0.3095,
+   0.4638
+  ],
+  "display": "31,0%–46,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; pi1; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.pi0_ci": {
+  "value": [
+   0.1128,
+   0.1829
+  ],
+  "display": "11,3%–18,3%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; pi0; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.alpha_foreign_multi_ci": {
+  "value": [
+   0.4211,
+   0.9231
+  ],
+  "display": "42,1%–92,3%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; alpha_foreign_multi; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.alpha_undoc_ci": {
+  "value": [
+   0.1913,
+   0.3892
+  ],
+  "display": "19,1%–38,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; alpha_undoc; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.cooc_diff_ci": {
+  "value": [
+   0.1533,
+   0.3333
+  ],
+  "display": "0,153–0,333",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; cooc_diff, bootstrap ghép cặp; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.excess_multi_ci": {
+  "value": [
+   -0.0278,
+   0.4394
+  ],
+  "display": "−0,028 – 0,439",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, VI; excess_multi, bootstrap ghép cặp; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.en.n_pairs": {
+  "value": 726,
+  "display": "726",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; mọi cặp (mẩu, cặp mô hình)"
+ },
+ "a5.xmodel.en.n_c1": {
+  "value": 294,
+  "display": "294",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cặp có thứ tự, câu thứ nhất nhãn 4"
+ },
+ "a5.xmodel.en.n_c0": {
+  "value": 1108,
+  "display": "1.108",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cặp có thứ tự, câu thứ nhất nhãn 1, 2, 3 hoặc 5"
+ },
+ "a5.xmodel.en.pi1": {
+  "value": 0.415,
+  "display": "41,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; π1: câu kia nhãn 4 | câu này nhãn 4"
+ },
+ "a5.xmodel.en.pi0": {
+  "value": 0.1552,
+  "display": "15,5%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; π0: câu kia nhãn 4 | câu này nhãn khác có giá trị"
+ },
+ "a5.xmodel.en.cooc_diff": {
+  "value": 0.2597,
+  "display": "0,260",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; ĐỐI CHIẾU CHÍNH π1 − π0"
+ },
+ "a5.xmodel.en.n_foreign": {
+  "value": 56,
+  "display": "56",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cặp cả hai nhãn 4"
+ },
+ "a5.xmodel.en.n_foreign_multi": {
+  "value": 14,
+  "display": "14",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cặp cả hai nhãn 4, mẩu k_foreign ≥ 2"
+ },
+ "a5.xmodel.en.n_undoc": {
+  "value": 215,
+  "display": "215",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cặp cả hai nhãn 5"
+ },
+ "a5.xmodel.en.n_superseded_agree": {
+  "value": 0,
+  "display": "0",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cặp cả hai nhãn 3, cùng giá trị"
+ },
+ "a5.xmodel.en.alpha_foreign": {
+  "value": 0.8393,
+  "display": "83,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cùng giá trị | cả hai nhãn 4"
+ },
+ "a5.xmodel.en.alpha_foreign_multi": {
+  "value": 0.7857,
+  "display": "78,6%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; như trên, mẩu k_foreign ≥ 2"
+ },
+ "a5.xmodel.en.chance_multi": {
+  "value": 0.4881,
+  "display": "48,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; mức ngẫu nhiên: trung bình 1/k_foreign"
+ },
+ "a5.xmodel.en.excess_multi": {
+  "value": 0.2976,
+  "display": "0,298",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cùng giá trị − mức ngẫu nhiên"
+ },
+ "a5.xmodel.en.alpha_undoc": {
+  "value": 0.214,
+  "display": "21,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cùng giá trị | cả hai nhãn 5"
+ },
+ "a5.xmodel.en.pi1_ci": {
+  "value": [
+   0.3333,
+   0.5
+  ],
+  "display": "33,3%–50,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; pi1; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.en.pi0_ci": {
+  "value": [
+   0.1212,
+   0.1942
+  ],
+  "display": "12,1%–19,4%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; pi0; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.en.alpha_foreign_multi_ci": {
+  "value": [
+   0.4,
+   1.0
+  ],
+  "display": "40,0%–100,0%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; alpha_foreign_multi; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.en.alpha_undoc_ci": {
+  "value": [
+   0.1442,
+   0.3482
+  ],
+  "display": "14,4%–34,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; alpha_undoc; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.en.cooc_diff_ci": {
+  "value": [
+   0.1663,
+   0.3607
+  ],
+  "display": "0,166–0,361",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; cooc_diff, bootstrap ghép cặp; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.en.excess_multi_ci": {
+  "value": [
+   -0.1,
+   0.5185
+  ],
+  "display": "−0,100 – 0,519",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 cặp mô hình mở trên cùng mẩu H1, câu ngắn A1 tham lam, EN; excess_multi, bootstrap ghép cặp; KTC 95% bootstrap cụm họ (bca, 191 cụm)"
+ },
+ "a5.xmodel.qwen3_sailor2.pi1": {
+  "value": 0.4615,
+  "display": "46,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 qwen3_8b|sailor2_8b; π1 (n = 91)"
+ },
+ "a5.xmodel.qwen3_sailor2.pi0": {
+  "value": 0.1293,
+  "display": "12,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 qwen3_8b|sailor2_8b; π0 (n = 379)"
+ },
+ "a5.xmodel.qwen3_sailor2.cooc_diff": {
+  "value": 0.3323,
+  "display": "0,332",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 qwen3_8b|sailor2_8b; π1 − π0"
+ },
+ "a5.xmodel.qwen3_vistral.pi1": {
+  "value": 0.3913,
+  "display": "39,1%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 qwen3_8b|vistral_7b; π1 (n = 92)"
+ },
+ "a5.xmodel.qwen3_vistral.pi0": {
+  "value": 0.1489,
+  "display": "14,9%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 qwen3_8b|vistral_7b; π0 (n = 376)"
+ },
+ "a5.xmodel.qwen3_vistral.cooc_diff": {
+  "value": 0.2424,
+  "display": "0,242",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 qwen3_8b|vistral_7b; π1 − π0"
+ },
+ "a5.xmodel.sailor2_vistral.pi1": {
+  "value": 0.2824,
+  "display": "28,2%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 sailor2_8b|vistral_7b; π1 (n = 85)"
+ },
+ "a5.xmodel.sailor2_vistral.pi0": {
+  "value": 0.1584,
+  "display": "15,8%",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 sailor2_8b|vistral_7b; π0 (n = 385)"
+ },
+ "a5.xmodel.sailor2_vistral.cooc_diff": {
+  "value": 0.1239,
+  "display": "0,124",
+  "note": "KHÁM PHÁ (Addendum 5; configs/addendum5.yaml); A5.8 sailor2_8b|vistral_7b; π1 − π0"
+ }
+}

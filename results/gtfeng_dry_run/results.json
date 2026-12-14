@@ -1,0 +1,1058 @@
+{
+ "meta": {
+  "frame": "data/processed/analysis_main/frame.parquet",
+  "synthetic": false,
+  "mode": "write",
+  "P": 10000,
+  "B": 10000,
+  "config": {
+   "step_multiple": 2,
+   "k_steps": 5,
+   "perturbations": 10000,
+   "perm_seed": 20261207,
+   "boot_seed": 20261208,
+   "ci_level": 0.95,
+   "families": [
+    "foreign",
+    "superseded",
+    "any"
+   ],
+   "primary_family": "foreign",
+   "bootstrap_b": 10000,
+   "small_cluster_min": 20
+  },
+  "generated": "2026-12-15T00:15:16"
+ },
+ "cells": {
+  "pooled": {
+   "models": [
+    "qwen3_8b",
+    "sailor2_8b",
+    "vistral_7b"
+   ],
+   "n_conflict_atoms_without_decoy_excluded": 380,
+   "main": {
+    "n_responses": 726,
+    "n_wrong": 511,
+    "n_label4": 135,
+    "n_eligible": 300,
+    "excluded": {
+     "value_kind_drugs": 176,
+     "multi_or_no_single_value": 27,
+     "value_kind_schedule": 3,
+     "value_kind_cat": 5
+    },
+    "pi_f": 0.1859504132231405,
+    "pi_d": 0.07575757575757576,
+    "delta": 0.11019283746556473,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 215,
+    "n_dropped_nonpositive": 506,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 299,
+      "n_no_increment": 1,
+      "O": 97,
+      "N": 22.316666666666666,
+      "E": 74.68333333333334,
+      "p": 0.0,
+      "perm_mean": 22.4149,
+      "O_share": 0.13360881542699724,
+      "N_share": 0.03073921028466483,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        72.0,
+        124.0
+       ],
+       "N": [
+        15.697896825396827,
+        30.04768849206348
+       ],
+       "E": [
+        48.89573412698413,
+        101.9618353174603
+       ],
+       "O_share": [
+        0.09931900419742366,
+        0.17043826663085324
+       ],
+       "N_share": [
+        0.021753122556693982,
+        0.04074775960548306
+       ]
+      }
+     },
+     "superseded": {
+      "n_items": 299,
+      "n_no_increment": 1,
+      "O": 1,
+      "N": 0.2222222222222222,
+      "E": 0.7777777777777778,
+      "p": 0.2126,
+      "perm_mean": 0.2256,
+      "O_share": 0.0013774104683195593,
+      "N_share": 0.00030609121518212427,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        0.0,
+        3.0
+       ],
+       "N": [
+        0.0,
+        0.6666666666666666
+       ],
+       "E": [
+        0.0,
+        2.3333333333333335
+       ],
+       "O_share": [
+        0.0,
+        0.004405286343612335
+       ],
+       "N_share": [
+        0.0,
+        0.000978952520802741
+       ]
+      }
+     },
+     "any": {
+      "n_items": 299,
+      "n_no_increment": 1,
+      "O": 98,
+      "N": 22.538888888888888,
+      "E": 75.46111111111111,
+      "p": 0.0,
+      "perm_mean": 22.6405,
+      "O_share": 0.1349862258953168,
+      "N_share": 0.031045301499846953,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        73.0,
+        125.0
+       ],
+       "N": [
+        15.874087301587304,
+        30.297003968253964
+       ],
+       "E": [
+        49.36768849206349,
+        102.95285714285714
+       ],
+       "O_share": [
+        0.10040160642570281,
+        0.1722689075630252
+       ],
+       "N_share": [
+        0.02201643178681222,
+        0.04107784277504104
+       ]
+      }
+     }
+    }
+   },
+   "strict": {
+    "n_responses": 726,
+    "n_wrong": 511,
+    "n_label4": 135,
+    "n_eligible": 300,
+    "excluded": {
+     "value_kind_drugs": 176,
+     "multi_or_no_single_value": 27,
+     "value_kind_schedule": 3,
+     "value_kind_cat": 5
+    },
+    "pi_f": 0.1859504132231405,
+    "pi_d": 0.07575757575757576,
+    "delta": 0.11019283746556473,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 215,
+    "n_dropped_nonpositive": 506,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": true,
+    "families": {
+     "foreign": {
+      "n_items": 299,
+      "n_no_increment": 1,
+      "O": 50,
+      "N": 16.240079365079364,
+      "E": 33.75992063492063,
+      "p": 0.0,
+      "perm_mean": 16.2932,
+      "O_share": 0.06887052341597796,
+      "N_share": 0.022369255323800775
+     }
+    }
+   },
+   "exact": {
+    "n_responses": 726,
+    "n_wrong": 511,
+    "n_label4": 135,
+    "n_eligible": 300,
+    "excluded": {
+     "value_kind_drugs": 176,
+     "multi_or_no_single_value": 27,
+     "value_kind_schedule": 3,
+     "value_kind_cat": 5
+    },
+    "pi_f": 0.1859504132231405,
+    "pi_d": 0.07575757575757576,
+    "delta": 0.11019283746556473,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 182,
+    "n_dropped_nonpositive": 506,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": true,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 299,
+      "n_no_increment": 1,
+      "O": 89,
+      "N": 18.82936507936508,
+      "E": 70.17063492063492,
+      "p": 0.0,
+      "perm_mean": 18.8955,
+      "O_share": 0.12258953168044077,
+      "N_share": 0.02593576457212821
+     }
+    }
+   },
+   "round": {
+    "n_responses": 726,
+    "n_wrong": 511,
+    "n_label4": 135,
+    "n_eligible": 300,
+    "excluded": {
+     "value_kind_drugs": 176,
+     "multi_or_no_single_value": 27,
+     "value_kind_schedule": 3,
+     "value_kind_cat": 5
+    },
+    "pi_f": 0.1859504132231405,
+    "pi_d": 0.07575757575757576,
+    "delta": 0.11019283746556473,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 181,
+    "n_dropped_nonpositive": 744,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "round",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 299,
+      "n_no_increment": 1,
+      "O": 97,
+      "N": 29.630555555555556,
+      "E": 67.36944444444444,
+      "p": 0.0,
+      "perm_mean": 29.6777,
+      "O_share": 0.13360881542699724,
+      "N_share": 0.040813437404346495
+     }
+    }
+   }
+  },
+  "qwen3_8b": {
+   "models": [
+    "qwen3_8b"
+   ],
+   "n_conflict_atoms_without_decoy_excluded": 380,
+   "main": {
+    "n_responses": 242,
+    "n_wrong": 162,
+    "n_label4": 50,
+    "n_eligible": 105,
+    "excluded": {
+     "value_kind_drugs": 53,
+     "multi_or_no_single_value": 1,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.2066115702479339,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.15702479338842976,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 74,
+    "n_dropped_nonpositive": 171,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 105,
+      "n_no_increment": 0,
+      "O": 35,
+      "N": 8.259126984126985,
+      "E": 26.740873015873014,
+      "p": 0.0,
+      "perm_mean": 8.2761,
+      "O_share": 0.1446280991735537,
+      "N_share": 0.03412862390135118,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        23.0,
+        48.0
+       ],
+       "N": [
+        5.3101785714285725,
+        11.721041666666665
+       ],
+       "E": [
+        14.352559523809525,
+        40.48417658730159
+       ],
+       "O_share": [
+        0.0952335687126562,
+        0.2
+       ],
+       "N_share": [
+        0.022174270941882207,
+        0.04798228578154425
+       ]
+      }
+     },
+     "superseded": {
+      "n_items": 105,
+      "n_no_increment": 0,
+      "O": 0,
+      "N": 0.1111111111111111,
+      "E": -0.1111111111111111,
+      "p": 1.0,
+      "perm_mean": 0.1107,
+      "O_share": 0.0,
+      "N_share": 0.0004591368227731864,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        0.0,
+        0.0
+       ],
+       "N": [
+        0.0,
+        0.3333333333333333
+       ],
+       "E": [
+        -0.3333333333333333,
+        0.0
+       ],
+       "O_share": [
+        0.0,
+        0.0
+       ],
+       "N_share": [
+        0.0,
+        0.0014684287812041115
+       ]
+      }
+     },
+     "any": {
+      "n_items": 105,
+      "n_no_increment": 0,
+      "O": 35,
+      "N": 8.370238095238095,
+      "E": 26.629761904761907,
+      "p": 0.0,
+      "perm_mean": 8.3868,
+      "O_share": 0.1446280991735537,
+      "N_share": 0.03458776072412436,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        23.0,
+        48.0
+       ],
+       "N": [
+        5.432539682539683,
+        11.81923611111111
+       ],
+       "E": [
+        14.273700396825397,
+        40.32821428571428
+       ],
+       "O_share": [
+        0.0952335687126562,
+        0.2
+       ],
+       "N_share": [
+        0.02261057264851229,
+        0.04845307093224977
+       ]
+      }
+     }
+    }
+   },
+   "strict": {
+    "n_responses": 242,
+    "n_wrong": 162,
+    "n_label4": 50,
+    "n_eligible": 105,
+    "excluded": {
+     "value_kind_drugs": 53,
+     "multi_or_no_single_value": 1,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.2066115702479339,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.15702479338842976,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 74,
+    "n_dropped_nonpositive": 171,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": true,
+    "families": {
+     "foreign": {
+      "n_items": 105,
+      "n_no_increment": 0,
+      "O": 21,
+      "N": 6.190079365079365,
+      "E": 14.809920634920635,
+      "p": 0.0,
+      "perm_mean": 6.2079,
+      "O_share": 0.08677685950413223,
+      "N_share": 0.025578840351567624
+     }
+    }
+   },
+   "exact": {
+    "n_responses": 242,
+    "n_wrong": 162,
+    "n_label4": 50,
+    "n_eligible": 105,
+    "excluded": {
+     "value_kind_drugs": 53,
+     "multi_or_no_single_value": 1,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.2066115702479339,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.15702479338842976,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 66,
+    "n_dropped_nonpositive": 171,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": true,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 105,
+      "n_no_increment": 0,
+      "O": 33,
+      "N": 7.56468253968254,
+      "E": 25.43531746031746,
+      "p": 0.0,
+      "perm_mean": 7.5731,
+      "O_share": 0.13636363636363635,
+      "N_share": 0.03125901875901876
+     }
+    }
+   },
+   "round": {
+    "n_responses": 242,
+    "n_wrong": 162,
+    "n_label4": 50,
+    "n_eligible": 105,
+    "excluded": {
+     "value_kind_drugs": 53,
+     "multi_or_no_single_value": 1,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.2066115702479339,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.15702479338842976,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 55,
+    "n_dropped_nonpositive": 260,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "round",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 105,
+      "n_no_increment": 0,
+      "O": 35,
+      "N": 9.82857142857143,
+      "E": 25.17142857142857,
+      "p": 0.0,
+      "perm_mean": 9.7809,
+      "O_share": 0.1446280991735537,
+      "N_share": 0.04061393152302244
+     }
+    }
+   }
+  },
+  "sailor2_8b": {
+   "models": [
+    "sailor2_8b"
+   ],
+   "n_conflict_atoms_without_decoy_excluded": 380,
+   "main": {
+    "n_responses": 242,
+    "n_wrong": 176,
+    "n_label4": 42,
+    "n_eligible": 100,
+    "excluded": {
+     "value_kind_drugs": 63,
+     "multi_or_no_single_value": 11,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 1
+    },
+    "pi_f": 0.17355371900826447,
+    "pi_d": 0.128099173553719,
+    "delta": 0.04545454545454547,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 71,
+    "n_dropped_nonpositive": 173,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 100,
+      "n_no_increment": 0,
+      "O": 32,
+      "N": 7.43095238095238,
+      "E": 24.56904761904762,
+      "p": 0.0,
+      "perm_mean": 7.4354,
+      "O_share": 0.1322314049586777,
+      "N_share": 0.030706414797323885,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        21.0,
+        44.0
+       ],
+       "N": [
+        4.983323412698413,
+        10.184990079365077
+       ],
+       "E": [
+        13.240000000000002,
+        37.08575396825397
+       ],
+       "O_share": [
+        0.08641975308641975,
+        0.18292682926829268
+       ],
+       "N_share": [
+        0.020618089857411894,
+        0.04171564076336694
+       ]
+      }
+     },
+     "superseded": {
+      "n_items": 100,
+      "n_no_increment": 0,
+      "O": 1,
+      "N": 0.0,
+      "E": 1.0,
+      "p": 0.0,
+      "perm_mean": 0.0,
+      "O_share": 0.004132231404958678,
+      "N_share": 0.0,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        0.0,
+        3.0
+       ],
+       "N": [
+        0.0,
+        0.0
+       ],
+       "E": [
+        0.0,
+        3.0
+       ],
+       "O_share": [
+        0.0,
+        0.013215859030837005
+       ],
+       "N_share": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "any": {
+      "n_items": 100,
+      "n_no_increment": 0,
+      "O": 33,
+      "N": 7.43095238095238,
+      "E": 25.56904761904762,
+      "p": 0.0,
+      "perm_mean": 7.4354,
+      "O_share": 0.13636363636363635,
+      "N_share": 0.030706414797323885,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        22.0,
+        45.0
+       ],
+       "N": [
+        4.983323412698413,
+        10.184990079365077
+       ],
+       "E": [
+        14.262291666666668,
+        38.206696428571426
+       ],
+       "O_share": [
+        0.08974358974358974,
+        0.18773985456251466
+       ],
+       "N_share": [
+        0.020618089857411894,
+        0.04171564076336694
+       ]
+      }
+     }
+    }
+   },
+   "strict": {
+    "n_responses": 242,
+    "n_wrong": 176,
+    "n_label4": 42,
+    "n_eligible": 100,
+    "excluded": {
+     "value_kind_drugs": 63,
+     "multi_or_no_single_value": 11,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 1
+    },
+    "pi_f": 0.17355371900826447,
+    "pi_d": 0.128099173553719,
+    "delta": 0.04545454545454547,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 71,
+    "n_dropped_nonpositive": 173,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": true,
+    "families": {
+     "foreign": {
+      "n_items": 100,
+      "n_no_increment": 0,
+      "O": 13,
+      "N": 5.26031746031746,
+      "E": 7.73968253968254,
+      "p": 0.0007,
+      "perm_mean": 5.2712,
+      "O_share": 0.05371900826446281,
+      "N_share": 0.021736849009576283
+     }
+    }
+   },
+   "exact": {
+    "n_responses": 242,
+    "n_wrong": 176,
+    "n_label4": 42,
+    "n_eligible": 100,
+    "excluded": {
+     "value_kind_drugs": 63,
+     "multi_or_no_single_value": 11,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 1
+    },
+    "pi_f": 0.17355371900826447,
+    "pi_d": 0.128099173553719,
+    "delta": 0.04545454545454547,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 57,
+    "n_dropped_nonpositive": 173,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": true,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 100,
+      "n_no_increment": 0,
+      "O": 29,
+      "N": 5.643650793650793,
+      "E": 23.356349206349208,
+      "p": 0.0,
+      "perm_mean": 5.6406,
+      "O_share": 0.11983471074380166,
+      "N_share": 0.023320871048143774
+     }
+    }
+   },
+   "round": {
+    "n_responses": 242,
+    "n_wrong": 176,
+    "n_label4": 42,
+    "n_eligible": 100,
+    "excluded": {
+     "value_kind_drugs": 63,
+     "multi_or_no_single_value": 11,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 1
+    },
+    "pi_f": 0.17355371900826447,
+    "pi_d": 0.128099173553719,
+    "delta": 0.04545454545454547,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 60,
+    "n_dropped_nonpositive": 235,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "round",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 100,
+      "n_no_increment": 0,
+      "O": 32,
+      "N": 9.603571428571428,
+      "E": 22.396428571428572,
+      "p": 0.0,
+      "perm_mean": 9.6081,
+      "O_share": 0.1322314049586777,
+      "N_share": 0.03968417945690673
+     }
+    }
+   }
+  },
+  "vistral_7b": {
+   "models": [
+    "vistral_7b"
+   ],
+   "n_conflict_atoms_without_decoy_excluded": 380,
+   "main": {
+    "n_responses": 242,
+    "n_wrong": 173,
+    "n_label4": 43,
+    "n_eligible": 95,
+    "excluded": {
+     "value_kind_drugs": 60,
+     "multi_or_no_single_value": 15,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.17768595041322313,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.128099173553719,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 70,
+    "n_dropped_nonpositive": 162,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 94,
+      "n_no_increment": 1,
+      "O": 30,
+      "N": 6.626587301587302,
+      "E": 23.3734126984127,
+      "p": 0.0,
+      "perm_mean": 6.6153,
+      "O_share": 0.12396694214876033,
+      "N_share": 0.027382592155319428,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        19.0,
+        42.0
+       ],
+       "N": [
+        4.486875,
+        9.009136904761904
+       ],
+       "E": [
+        12.459543650793657,
+        35.39938492063492
+       ],
+       "O_share": [
+        0.08016877637130802,
+        0.17338709677419356
+       ],
+       "N_share": [
+        0.018743187033849685,
+        0.03685309159973355
+       ]
+      }
+     },
+     "superseded": {
+      "n_items": 94,
+      "n_no_increment": 1,
+      "O": 0,
+      "N": 0.1111111111111111,
+      "E": -0.1111111111111111,
+      "p": 1.0,
+      "perm_mean": 0.1112,
+      "O_share": 0.0,
+      "N_share": 0.0004591368227731864,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        0.0,
+        0.0
+       ],
+       "N": [
+        0.0,
+        0.3333333333333333
+       ],
+       "E": [
+        -0.3333333333333333,
+        0.0
+       ],
+       "O_share": [
+        0.0,
+        0.0
+       ],
+       "N_share": [
+        0.0,
+        0.0014684287812041115
+       ]
+      }
+     },
+     "any": {
+      "n_items": 94,
+      "n_no_increment": 1,
+      "O": 30,
+      "N": 6.737698412698412,
+      "E": 23.262301587301586,
+      "p": 0.0,
+      "perm_mean": 6.7265,
+      "O_share": 0.12396694214876033,
+      "N_share": 0.027841728978092613,
+      "ci": {
+       "computed": true,
+       "n_clusters": 191,
+       "B": 10000,
+       "seed": 20261208,
+       "level": 0.95,
+       "O": [
+        19.0,
+        42.0
+       ],
+       "N": [
+        4.626121031746033,
+        9.12392857142857
+       ],
+       "E": [
+        12.382698412698415,
+        35.284523809523805
+       ],
+       "O_share": [
+        0.08016877637130802,
+        0.17338709677419356
+       ],
+       "N_share": [
+        0.01923131257923224,
+        0.03745979464267797
+       ]
+      }
+     }
+    }
+   },
+   "strict": {
+    "n_responses": 242,
+    "n_wrong": 173,
+    "n_label4": 43,
+    "n_eligible": 95,
+    "excluded": {
+     "value_kind_drugs": 60,
+     "multi_or_no_single_value": 15,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.17768595041322313,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.128099173553719,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 70,
+    "n_dropped_nonpositive": 162,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": false,
+    "strict": true,
+    "families": {
+     "foreign": {
+      "n_items": 94,
+      "n_no_increment": 1,
+      "O": 16,
+      "N": 4.7896825396825395,
+      "E": 11.21031746031746,
+      "p": 0.0,
+      "perm_mean": 4.7733,
+      "O_share": 0.06611570247933884,
+      "N_share": 0.01979207661025843
+     }
+    }
+   },
+   "exact": {
+    "n_responses": 242,
+    "n_wrong": 173,
+    "n_label4": 43,
+    "n_eligible": 95,
+    "excluded": {
+     "value_kind_drugs": 60,
+     "multi_or_no_single_value": 15,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.17768595041322313,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.128099173553719,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 59,
+    "n_dropped_nonpositive": 162,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "tolerance",
+    "exact": true,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 94,
+      "n_no_increment": 1,
+      "O": 27,
+      "N": 5.621031746031746,
+      "E": 21.378968253968253,
+      "p": 0.0,
+      "perm_mean": 5.6146,
+      "O_share": 0.1115702479338843,
+      "N_share": 0.02322740390922209
+     }
+    }
+   },
+   "round": {
+    "n_responses": 242,
+    "n_wrong": 173,
+    "n_label4": 43,
+    "n_eligible": 95,
+    "excluded": {
+     "value_kind_drugs": 60,
+     "multi_or_no_single_value": 15,
+     "value_kind_schedule": 1,
+     "value_kind_cat": 2
+    },
+    "pi_f": 0.17768595041322313,
+    "pi_d": 0.049586776859504134,
+    "delta": 0.128099173553719,
+    "n_observed_vn_mismatch": 0,
+    "n_dropped_moh": 66,
+    "n_dropped_nonpositive": 249,
+    "n_dropped_no_value": 0,
+    "P": 10000,
+    "perm_seed": 20261207,
+    "step_rule": "round",
+    "exact": false,
+    "strict": false,
+    "families": {
+     "foreign": {
+      "n_items": 94,
+      "n_no_increment": 1,
+      "O": 30,
+      "N": 10.198412698412698,
+      "E": 19.801587301587304,
+      "p": 0.0,
+      "perm_mean": 10.1783,
+      "O_share": 0.12396694214876033,
+      "N_share": 0.04214220123311032
+     }
+    }
+   }
+  }
+ }
+}

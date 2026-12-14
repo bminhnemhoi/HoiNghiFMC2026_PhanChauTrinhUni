@@ -645,3 +645,12 @@ Kết quả và việc đã sửa:
   5. Tiếp §23 bước 2 trở đi.
 - Trích LLM bằng agent cần người dùng đồng ý chạy workflow nhiều agent (khoảng 116 lô + 3 lượt kiểm).
 
+**Cập nhật 15/12/2026** (D89–D91, PR #10–#12 và PR này):
+- Bước 1–4 ở trên đã xong: bộ chấm 1.4.0 (`src/vnsoc/grade_dr9.py`, D90), trích LLM 4.602 + 139 câu (`review/extraction_main/extracted*.jsonl`), kiểm bộ tách 27/500 lỗi, kiểm nhãn 765 câu (`review/label_audit/reference.csv`).
+- Kết quả ghi registry: `results/main_dr9/` (1.4.0, chính) và `results/main/` (1.3.5, khóa `g135.`); GT-FENG, Addendum 5, đối chứng dương trên khung 1.3.5 (D91).
+- Hình dựng lại: `figures_main.py --results results/main_dr9/results.json --out results/figures`, `figure_two_baselines.py --results results/main_dr9/results.json --gtfeng results/gtfeng_dry_run/results.json --out results/figures/fig2c_two_baselines`, `figure1_composite.py`.
+- Thời gian đo (laptop): chấm 5m47s; đến kiểm nhãn 3m39s; chạy thử dr9 đầy đủ 14m02s; ghi dr9 13m38s; ghi frozen 12m52s.
+- Bài học: không đổi nhánh git khi một lượt phân tích dài đang chạy (file mã có thể biến mất khỏi đĩa giữa chừng).
+- Còn lại: kiểm đồng nhất 1.3.5 trên dữ liệu chính (`grader_identity.py --main --put`); viết Results trong `manuscript/main.md` theo `manuscript/interpretation_rules_addendum5.md` và quy tắc H1 (A′); `make verify` (hiện chỉ còn khóa `coauthor.*` chờ HG4.13); paper-review; /review-panel M3/M4.
+
+

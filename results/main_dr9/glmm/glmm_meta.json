@@ -1,0 +1,73 @@
+{
+  "input": "D:\\phan chau trinh _ y khoa\\data\\processed\\analysis_main_dr9\\glmm_input.parquet",
+  "ref_slot_type": "threshold",
+  "n_rows": 10968,
+  "outcomes": {
+    "W": {
+      "step": "glmmTMB_no_slope",
+      "n": 10968,
+      "events": 4562,
+      "dropped_factors": [],
+      "failures": {
+        "glmer": "singular",
+        "glmmTMB": "convergence/pdHess",
+        "glmer_no_slope": "singular",
+        "glmmTMB_no_slope": []
+      },
+      "rhs": "model * language + model * condition + slot_type",
+      "robust_disagreements": "modelsailor2_8b:languageen"
+    },
+    "E": {
+      "step": "glmmTMB_no_slope",
+      "n": 10712,
+      "events": 4306,
+      "dropped_factors": [],
+      "failures": {
+        "glmer": "singular",
+        "glmmTMB": "convergence/pdHess",
+        "glmer_no_slope": "singular",
+        "glmmTMB_no_slope": []
+      },
+      "rhs": "model * language + model * condition + slot_type",
+      "robust_disagreements": ["modelsailor2_8b:languageen", "modelvistral_7b:languageen"]
+    },
+    "label3": {
+      "step": "none",
+      "n": 36,
+      "events": 3,
+      "dropped_factors": "slot_type",
+      "failures": {
+        "glmer": "singular",
+        "glmmTMB": "convergence/pdHess",
+        "glmer_no_slope": ["unable to evaluate scaled gradient", " Hessian is numerically singular: parameters are not uniquely determined"],
+        "glmmTMB_no_slope": "convergence/pdHess"
+      },
+      "rhs": "model * language + model * condition"
+    },
+    "label4": {
+      "step": "glmer",
+      "n": 10968,
+      "events": 1387,
+      "dropped_factors": [],
+      "failures": {
+        "glmer": []
+      },
+      "rhs": "model * language + model * condition + slot_type",
+      "robust_disagreements": []
+    },
+    "label5": {
+      "step": "glmmTMB_no_slope",
+      "n": 10968,
+      "events": 2916,
+      "dropped_factors": [],
+      "failures": {
+        "glmer": "singular",
+        "glmmTMB": "convergence/pdHess",
+        "glmer_no_slope": "singular",
+        "glmmTMB_no_slope": []
+      },
+      "rhs": "model * language + model * condition + slot_type",
+      "robust_disagreements": []
+    }
+  }
+}
