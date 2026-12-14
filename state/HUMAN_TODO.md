@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-12-10T01:55:29+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-12-15T00:25:40+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG4.5 — Công bố Zenodo v1 và tải addendum lên OSF (HẠN 2026-11-13)
 
@@ -10,6 +10,13 @@ Cập nhật: 2026-12-10T01:55:29+07:00. Làm xong việc nào thì gửi trong 
 Gõ: XONG HG4.5 <DOI Zenodo 10.5281/...>.
 
 Xong khi: Có DOI Zenodo
+
+## HG6.2 — Kiểm tay bộ tách đáp án (HẠN 2026-12-06)
+
+Mở review/parser_check/sample.csv (500 dòng, 8–12 giờ): mỗi dòng có đầu ra gốc của mô hình và giá trị bộ tách đọc được. Cột correct = 1/0 (bộ tách đọc đúng giá trị mô hình đã trả lời hay không — KHÔNG chấm đúng/sai y khoa). Lưu thành review/parser_check/sample_checked.csv.
+Gõ: XONG HG6.2.
+
+Xong khi: Mẫu đã kiểm đủ
 
 ## HG7.3 — Trình bày tại FMC (12/12/2026) (HẠN 2026-12-12)
 
@@ -24,6 +31,3 @@ Xong khi: Đã trình bày
 
 Xong khi: Người dùng gõ XONG HG4.13 <đường dẫn 2 tệp ketqua_*.csv đã lưu trong review/coauthor_check/returned/>; Claude chạy scripts/coauthor_check.py import và scripts/analysis/coauthor_agreement.py
 
-## Việc Claude bị chặn, cần bạn gỡ
-
-- **T5.2** Mô hình mở — A0, A1 (mọi mẩu × VI/EN) + trắc nghiệm A1: Chờ: (1) sailor2_8b chạy chính đang chạy nền trên Modal (15.000/26.120 lúc 22:52, còn ~4–5 giờ, rồi PC 242); (2) lệnh kiểm 'vnsoc.check runs data/runs/open' cần RunRecord do results_main collect tạo, chỉ chạy được SAU sự kiện mở khóa (cần CSV đồng tác giả HG4.13, hạn 10/12, hoặc từ 11/12). Người dùng: giữ laptop mở tới khi sailor2 xong (HG4.12), nhắc Thống/Hương gửi kết quả. Claude: khi sailor2 xong ghi LOG + stats.json; sau mở khóa chạy collect rồi 'vs unblock T5.2' và 'vs done T5.2'.

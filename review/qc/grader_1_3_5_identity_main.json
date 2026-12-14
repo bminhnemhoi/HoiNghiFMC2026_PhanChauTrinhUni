@@ -1,0 +1,146 @@
+{
+ "old": "git 589a200 src/vnsoc/grade.py (1.3.4, SHA-256 0e530951eca01e28af40df41e779896119b14375e8f339264275c059b400d4aa)",
+ "new": "src/vnsoc/grade.py (code 1.3.5)",
+ "compared": "every field of Grade.as_dict() for every short-answer output (identical inputs graded once)",
+ "total": {
+  "short_outputs": 99026,
+  "identical": 99018,
+  "error_rows": 10,
+  "old_no_return": 8
+ },
+ "real_model_outputs": {
+  "short_outputs": 99026,
+  "identical": 99018,
+  "error_rows": 10,
+  "old_no_return": 8
+ },
+ "synthetic_outputs": {
+  "short_outputs": 0,
+  "identical": 0,
+  "error_rows": 0,
+  "old_no_return": 0
+ },
+ "differences": [],
+ "old_no_return": [
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1470_2024-130|short|vi|A2|vistral_7b|3",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-2388_2024-p033-024|short|vi|A2|vistral_7b|4",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5642_2015-p059-234|short|en|A2|vistral_7b|3",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": null,
+   "parse_method_1_3_5": "fallback_after_answer_line",
+   "needs_llm_1_3_5": true
+  },
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1740_2026-p022-267|short|en|A2|vistral_7b|1",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-162_2024-p037-040|short|en|A2|vistral_7b|4",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": null,
+   "parse_method_1_3_5": "fallback_after_answer_line",
+   "needs_llm_1_3_5": true
+  },
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1857_2022-224|short|vi|A2|vistral_7b|5",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": 2,
+   "parse_method_1_3_5": "fallback_after_answer_line",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-5904_2019-p001-297|short|vi|A2|vistral_7b|5",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": 6,
+   "parse_method_1_3_5": "none",
+   "needs_llm_1_3_5": false
+  },
+  {
+   "file": "data/runs/open/raw/vistral_7b.jsonl",
+   "request_id": "A-1470_2024-059|short|vi|A2|vistral_7b|4",
+   "synthetic": false,
+   "text": null,
+   "label_1_3_5": null,
+   "parse_method_1_3_5": "fallback_after_answer_line",
+   "needs_llm_1_3_5": true
+  }
+ ],
+ "old_no_return_answers_by_model": {
+  "vistral_7b": 8
+ },
+ "per_file": {
+  "data/runs/claude/raw/main_claude_haiku_5_5.jsonl": {
+   "short_outputs": 11107,
+   "identical": 11107,
+   "error_rows": 9
+  },
+  "data/runs/claude/raw/main_claude_sonnet_5_5.jsonl": {
+   "short_outputs": 11110,
+   "identical": 11110
+  },
+  "data/runs/claude/raw/posctl_claude_haiku_5_5.jsonl": {
+   "short_outputs": 242,
+   "identical": 242
+  },
+  "data/runs/claude/raw/posctl_claude_sonnet_5_5.jsonl": {
+   "short_outputs": 242,
+   "identical": 242
+  },
+  "data/runs/open/raw/posctl_qwen3_8b.jsonl": {
+   "short_outputs": 242,
+   "identical": 242
+  },
+  "data/runs/open/raw/posctl_sailor2_8b.jsonl": {
+   "short_outputs": 242,
+   "identical": 242
+  },
+  "data/runs/open/raw/posctl_vistral_7b.jsonl": {
+   "short_outputs": 242,
+   "identical": 242
+  },
+  "data/runs/open/raw/qwen3_8b.jsonl": {
+   "short_outputs": 25200,
+   "identical": 25200
+  },
+  "data/runs/open/raw/sailor2_8b.jsonl": {
+   "short_outputs": 25200,
+   "identical": 25200
+  },
+  "data/runs/open/raw/vistral_7b.jsonl": {
+   "short_outputs": 25199,
+   "identical": 25191,
+   "error_rows": 1,
+   "old_no_return": 8
+  }
+ }
+}

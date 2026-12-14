@@ -154,7 +154,10 @@ def main(argv=None) -> int:
                 if r.get("error"):
                     errors += 1
                     continue
-                k = f"{r['model']}|{r['condition']}|{r['language']}|{r['format']}"
+                # run_plan keys sampled A2 replicas as 'short_sampled' (vnsoc.run.plan: sample_idx k > 0); the records
+                # themselves carry format 'short' with sample_idx > 0
+                fmt = "short_sampled" if r["format"] == "short" and int(r.get("sample_idx") or 0) > 0 else r["format"]
+                k = f"{r['model']}|{r['condition']}|{r['language']}|{fmt}"
                 got[k] = got.get(k, 0) + 1
         short, selected = [], 0
         for k, exp in plan.items():
