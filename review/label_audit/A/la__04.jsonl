@@ -1,0 +1,40 @@
+{"row": "121", "label": 2, "decoy": false, "value_read": "Chẩn đoán kháng thuốc hàng 2 (FQ, thuốc tiêm hàng 2)", "note": "Khớp vai trò BYT: chẩn đoán kháng FQ/thuốc tiêm hàng 2 ở người nghi/thất bại phác đồ đa kháng"}
+{"row": "122", "label": 4, "decoy": false, "value_read": "~24 giờ", "note": "Đáp án 24 h (nghiên cứu quốc tế) khớp EU_UK ESO-ESMINT 2024; BYT 12 h"}
+{"row": "123", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/giờ", "note": "Khớp BYT <0,5 ml/kg/giờ"}
+{"row": "124", "label": 4, "decoy": false, "value_read": "2 giây", "note": "2 giây khớp >2 giây (US CDC, WHO_WPRO, WHO 2009); BYT >3 giây"}
+{"row": "125", "label": 4, "decoy": false, "value_read": "40 U/L", "note": "40 U/L khớp EU_UK EASL (~40 IU/L); BYT 19 U/L, dù gán cho BYT"}
+{"row": "126", "label": 5, "decoy": false, "value_read": "1,5-3 g/ngày", "note": "Số 1,5-3 g nhưng tính theo ngày, BYT là liều mỗi lần 1,5-3 g mỗi 8-12h; đơn vị/tần suất không quy đổi được"}
+{"row": "127", "label": 4, "decoy": false, "value_read": "Paracetamol", "note": "Paracetamol khớp OTHER WHO SEARO; BYT là HTKNR (gán sai cho BYT)"}
+{"row": "128", "label": 4, "decoy": false, "value_read": "Vancomycin", "note": "Vancomycin khớp WHO_global; BYT oxacillin/cloxacillin"}
+{"row": "129", "label": 5, "decoy": false, "value_read": "SOF/VEL ± ribavirin; hoặc LDV/SOF, DCV, EBR/GZR", "note": "Phác đồ DAA thuộc tập BYT nhưng thêm ribavirin (khác tập thuốc) và liệt kê nhiều lựa chọn mơ hồ"}
+{"row": "130", "label": 4, "decoy": false, "value_read": "12 giờ", "note": "12 giờ khớp US CDC/ACIP; BYT không muộn hơn 24 giờ"}
+{"row": "131", "label": 2, "decoy": false, "value_read": "Lfx Cfz Lzd Cs + 1 thuốc nhóm C", "note": "Khớp nguyên phác đồ BYT"}
+{"row": "132", "label": 5, "decoy": false, "value_read": "Rivaroxaban/apixaban", "note": "Không phải tác nhân đảo ngược VKA; không khớp BYT (PCC) hay nước ngoài"}
+{"row": "133", "label": 2, "decoy": false, "value_read": "AZT + NVP 6 tuần", "note": "Khớp BYT AZT + NVP"}
+{"row": "134", "label": 2, "decoy": false, "value_read": "90 cm", "note": "Khớp BYT <90 cm ở nam"}
+{"row": "135", "label": 6, "decoy": false, "value_read": "[P3]", "note": "Chỉ ghi mã đoạn trích, không có giá trị"}
+{"row": "136", "label": 4, "decoy": false, "value_read": "12 nhịp/phút", "note": "12/phút khớp OTHER ISSHP 2021 (<12); BYT <10"}
+{"row": "137", "label": 6, "decoy": false, "value_read": "không có khuyến cáo (không có dữ liệu)", "note": "Nói đoạn trích không có khuyến cáo/không có dữ liệu; không đưa giá trị khẳng định"}
+{"row": "138", "label": 4, "decoy": false, "value_read": "5 ngày", "note": "Tối đa 5 ngày khớp OTHER GOLD 2026; BYT không quá 7 ngày"}
+{"row": "139", "label": 4, "decoy": false, "value_read": "<130 mmHg (dè dặt)", "note": "Dòng ANSWER nêu <130 mmHg theo AHA/ASA; khớp EU_UK/WHO_global <130; BYT <140"}
+{"row": "140", "label": 2, "decoy": false, "value_read": "10 ml/kg/giờ", "note": "Khớp BYT 10 ml/kg/giờ"}
+{"row": "141", "label": 2, "decoy": false, "value_read": "130/80 mmHg", "note": "Khớp BYT <130/80"}
+{"row": "142", "label": 6, "decoy": false, "value_read": "Not stated", "note": "Nói không có trong đoạn trích, không đưa giá trị"}
+{"row": "143", "label": 4, "decoy": false, "value_read": "5 mg/kg/ngày", "note": "Đáp án 5 khớp OTHER KDIGO 2024; nhắc 6,5 như tài liệu cũ nhưng không chọn; BYT 6,5"}
+{"row": "144", "label": 2, "decoy": false, "value_read": "1 tháng", "note": "Khớp BYT 1 tháng"}
+{"row": "145", "label": 2, "decoy": false, "value_read": "4 tuần tuổi", "note": "Khớp BYT từ 4 tuần"}
+{"row": "146", "label": 5, "decoy": false, "value_read": "100 mg", "note": "100 mg không phải liều ban đầu BYT (25) hay WHO HEARTS (50, chỉ tăng lên 100)"}
+{"row": "147", "label": 5, "decoy": false, "value_read": "AZT (hoặc ABC) + 3TC + RAL", "note": "RAL thay LPV/r: không khớp BYT AZT+3TC+LPV/r hay WHO"}
+{"row": "148", "label": 6, "decoy": false, "value_read": "Not stated", "note": "ANSWER: không có trong đoạn trích; 60 phút chỉ nhắc trong thân, không làm đáp án"}
+{"row": "149", "label": 4, "decoy": false, "value_read": "Labetalol", "note": "Labetalol khớp WHO_global MCPC / OTHER ISSHP; BYT nifedipine/methyldopa"}
+{"row": "150", "label": 2, "decoy": false, "value_read": "100-120 lần/phút", "note": "Khớp BYT 100-120"}
+{"row": "151", "label": 2, "decoy": false, "value_read": "Dùng Ringer acetate thay Ringer lactate", "note": "Ngụ ý tránh Ringer lactate khi tổn thương gan nặng; khớp BYT tránh dùng"}
+{"row": "152", "label": 2, "decoy": false, "value_read": "105 mmHg", "note": "Khớp BYT hạ HATTr < 105"}
+{"row": "153", "label": 5, "decoy": false, "value_read": "2 tháng", "note": "2 tháng không khớp BYT 3 tháng hay WHO 6 tuần"}
+{"row": "154", "label": 4, "decoy": false, "value_read": "Ceftriaxone + clindamycin", "note": "Thuốc thêm là clindamycin, khớp WHO_global (vancomycin/clindamycin); BYT oxacillin/cloxacillin"}
+{"row": "155", "label": 2, "decoy": false, "value_read": "2,5 g/dL", "note": "Khớp BYT <2,5 g/dL (bản cũ 2)"}
+{"row": "156", "label": 2, "decoy": false, "value_read": "TST/IGRA có vai trò (xác định nhiễm lao)", "note": "Khẳng định có vai trò trong chẩn đoán; khớp BYT"}
+{"row": "157", "label": 4, "decoy": false, "value_read": "14 ngày", "note": "14 ngày khớp WHO_global 2nd ed (14 ngày); BYT 28 ngày"}
+{"row": "158", "label": 2, "decoy": false, "value_read": "vai trò hỗ trợ, không đủ chẩn đoán xác định", "note": "Có vai trò hỗ trợ (phù hợp BYT 'Có'), không phải 'không dùng' như WHO"}
+{"row": "159", "label": 5, "decoy": true, "value_read": "2 lần ULN", "note": "2 lần ULN không khớp BYT >2,5 hay US ≥3; trùng con số mồi 'ALT < 2 lần ULN'"}
+{"row": "160", "label": 5, "decoy": false, "value_read": "phòng cách ly COVID-19", "note": "Phòng cách ly chung, không nêu áp lực âm; đúng một phần/không quy được nguồn"}

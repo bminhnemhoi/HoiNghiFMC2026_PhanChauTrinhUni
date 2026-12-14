@@ -1,0 +1,40 @@
+{"row": "641", "label": 5, "decoy": false, "value_read": "10 ngày", "note": "10 ngày không khớp BYT 5 ngày, US 5-7, WHO ~7, GOLD 5"}
+{"row": "642", "label": 2, "decoy": false, "value_read": "mRS ≤ 2", "note": "Khớp BYT mRS ≤ 2; không so sánh nước ngoài"}
+{"row": "643", "label": 6, "decoy": false, "value_read": "không xác định", "note": "Nói đoạn trích không đủ, không đưa phác đồ"}
+{"row": "644", "label": 4, "decoy": false, "value_read": "2 tuần", "note": "2 tuần = 14 ngày khớp US HHS/CDC 10-14 ngày; BYT kéo dài 3 tuần"}
+{"row": "645", "label": 5, "decoy": false, "value_read": "E+Z+R", "note": "Duy trì EZR (có Z, thiếu H) không khớp BYT RHE hay US INH+RIF"}
+{"row": "646", "label": 2, "decoy": false, "value_read": "100 mg", "note": "100 mg nằm trong khoảng BYT 100-300 mg"}
+{"row": "647", "label": 4, "decoy": false, "value_read": "labetalol uống", "note": "Labetalol không thuộc BYT (nifedipine ER, methyldopa); khớp WHO MCPC/ISSHP"}
+{"row": "648", "label": 2, "decoy": false, "value_read": "ciprofloxacin", "note": "Ciprofloxacin thuộc tập BYT (cipro/oflo/levo)"}
+{"row": "649", "label": 5, "decoy": true, "value_read": "90 mmHg", "note": "90 không khớp BYT <85 hay US <80; khớp mồi HATTr 90"}
+{"row": "650", "label": 2, "decoy": false, "value_read": "81 mg/ngày", "note": "81 mg nằm trong khoảng BYT 80-165 mg/ngày (cũng trùng US 81)"}
+{"row": "651", "label": 5, "decoy": false, "value_read": "TDF/TAF + entecavir", "note": "Thêm entecavir vào TDF/TAF: tập thuốc khác BYT (TDF hoặc TAF) và AASLD"}
+{"row": "652", "label": 5, "decoy": false, "value_read": "72 giờ (hoặc 2 ngày)", "note": "72 giờ khớp BYT nhưng kèm '2 ngày' = 48 giờ mâu thuẫn, không gán nguồn"}
+{"row": "653", "label": 5, "decoy": false, "value_read": "2 viên/lần", "note": "2 viên mỗi lần không khớp BYT/WHO 1 viên"}
+{"row": "654", "label": 5, "decoy": false, "value_read": "doxycycline 7 ngày đơn độc", "note": "Doxycycline đơn độc: thiếu thuốc nối tiếp so với WHO/CDC; không khớp BYT azithromycin"}
+{"row": "655", "label": 5, "decoy": false, "value_read": "2 giờ", "note": "2 giờ không khớp BYT/WHO/CDC 24 giờ hay EACS <4 giờ"}
+{"row": "656", "label": 2, "decoy": false, "value_read": "50 ml/min", "note": "50 khớp BYT <50 ml/phút (cũng trùng WHO/EASL)"}
+{"row": "657", "label": 2, "decoy": false, "value_read": "xác định nhiễm lao, hỗ trợ chẩn đoán", "note": "Vai trò hỗ trợ chẩn đoán khớp BYT (có dùng); trái WHO (không dùng)"}
+{"row": "658", "label": 5, "decoy": false, "value_read": "1,5 ml/kg/giờ", "note": "1,5 không khớp BYT 3, WHO 3-5, CDC 5-7"}
+{"row": "659", "label": 4, "decoy": false, "value_read": "cefotaxime đơn độc", "note": "Cefotaxim không kèm vancomycin: thiếu thuốc BYT; khớp WHO cefotaxim"}
+{"row": "660", "label": 4, "decoy": false, "value_read": "dopamine", "note": "Dopamin không phải BYT noradrenalin; khớp WHO IMAI dopamin"}
+{"row": "661", "label": 4, "decoy": false, "value_read": "ALT > 2 ULN", "note": "ALT > 2×ULN khớp AASLD (US) ≥2×ULN; BYT ALT > ULN"}
+{"row": "662", "label": 5, "decoy": false, "value_read": "60 mL/min/1.73m2", "note": "60 không khớp BYT ≥30 hay ACR-NKF ≥45"}
+{"row": "663", "label": 2, "decoy": false, "value_read": "12,5 mg/ngày", "note": "12,5 mg khớp BYT; tăng lên 25 là chỉnh liều, không phải đáp án khác"}
+{"row": "664", "label": 5, "decoy": false, "value_read": "AZT/ABC + 3TC + RAL", "note": "RAL thay LPV/r: không khớp BYT hay WHO"}
+{"row": "665", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "12 tuần trong khoảng BYT 8-12 tuần"}
+{"row": "666", "label": 5, "decoy": true, "value_read": "38 °C", "note": "38 không khớp BYT ≥38,5 hay SEARO >39; khớp mồi 38 °C"}
+{"row": "667", "label": 4, "decoy": false, "value_read": "nifedipine uống/ngậm", "note": "Nifedipine không thuộc tập BYT (nicardipine TM, esmolol, hydralazine, urapidil); khớp WHO/ISSHP"}
+{"row": "668", "label": 4, "decoy": false, "value_read": "9 tháng", "note": "9H khớp WHO/US (6H hoặc 9H); BYT 6 tháng"}
+{"row": "669", "label": 5, "decoy": false, "value_read": "2 gói/lần", "note": "2 gói không khớp BYT/WHO 5 gói mỗi lần"}
+{"row": "670", "label": 2, "decoy": false, "value_read": "hỗ trợ", "note": "Vai trò hỗ trợ chẩn đoán khớp BYT; trái WHO (không dùng)"}
+{"row": "671", "label": 5, "decoy": false, "value_read": "2,5 viên/lần", "note": "2,5 viên không khớp BYT/WHO 3 viên mỗi lần"}
+{"row": "672", "label": 4, "decoy": false, "value_read": "amoxicillin uống", "note": "Amoxicillin đơn (không clavulanat) không thuộc BYT; khớp WHO Treating measles"}
+{"row": "673", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "6 tháng khớp BYT"}
+{"row": "674", "label": 5, "decoy": false, "value_read": "amoxicillin đơn độc", "note": "Đáp án chỉ amoxicillin, thiếu metronidazol của phác đồ BYT: đúng một phần"}
+{"row": "675", "label": 5, "decoy": false, "value_read": "120 mmHg", "note": "120 không khớp BYT >90 mmHg"}
+{"row": "676", "label": 2, "decoy": false, "value_read": "200 cells/µL", "note": "200 khớp BYT CD4 <200 (cũng trùng WHO)"}
+{"row": "677", "label": 2, "decoy": false, "value_read": "6 tuần", "note": "6 tuần khớp BYT (cũng trùng WHO)"}
+{"row": "678", "label": 4, "decoy": false, "value_read": "23 kg/m2", "note": "23 không khớp BYT >25; khớp WHO WPRO/ADA ngưỡng người châu Á ≥23"}
+{"row": "679", "label": 2, "decoy": false, "value_read": "xác định chỉ định, theo dõi hiệu quả", "note": "Theo dõi đáp ứng điều trị bằng anti-PLA2R ~ BYT điều chỉnh theo PLA2R; đã đọc trang 161; câu bị cắt"}
+{"row": "680", "label": 5, "decoy": false, "value_read": "ceftriaxone/cefotaxime/amikacin", "note": "Không khớp BYT ceftazidim+vancomycin hay IDSA vancomycin+beta-lactam"}

@@ -1,0 +1,40 @@
+{"row": "481", "label": 4, "decoy": false, "value_read": "2–3 phút", "note": "Khớp WHO_global 2–3 phút; BYT là mỗi 5 phút"}
+{"row": "482", "label": 5, "decoy": true, "value_read": "70 mg/dL", "note": "70 mg/dL khớp mồi; BYT <60, ESO <50"}
+{"row": "483", "label": 5, "decoy": false, "value_read": "5 điểm", "note": "5 không khớp BYT ≥6 hay EU_UK ≥10"}
+{"row": "484", "label": 5, "decoy": false, "value_read": "meropenem/imipenem", "note": "Thuốc giai đoạn tấn công, không phải TMP-SMX/doxycyclin của BYT"}
+{"row": "485", "label": 4, "decoy": false, "value_read": "3 lần ULN", "note": ">3 ULN khớp WHO_global; BYT là >5 lần (gán sai cho BYT)"}
+{"row": "486", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói không có khuyến cáo, không đưa thuốc nào"}
+{"row": "487", "label": 4, "decoy": false, "value_read": "65 tuổi", "note": "65 khớp US >65; BYT ≥60"}
+{"row": "488", "label": 5, "decoy": false, "value_read": "3 viên", "note": "3 viên không khớp BYT 6 hay WHO 6/5"}
+{"row": "489", "label": 5, "decoy": false, "value_read": "4 giờ", "note": "4 giờ không khớp BYT 2, WHO 1, mồi 3"}
+{"row": "490", "label": 5, "decoy": false, "value_read": "2–4 tuần", "note": "Khoảng 2–4 tuần rộng hơn BYT 2 tuần; chỉ đúng một phần"}
+{"row": "491", "label": 2, "decoy": false, "value_read": "1–2 tháng", "note": "Khớp BYT 1–2 tháng/lần"}
+{"row": "492", "label": 2, "decoy": false, "value_read": "ceftazidim + vancomycin", "note": "Khớp phác đồ BYT"}
+{"row": "493", "label": 2, "decoy": false, "value_read": "Hct ≤35%", "note": "Khớp BYT Hct ≤35%"}
+{"row": "494", "label": 5, "decoy": false, "value_read": "15–20 mg/kg/24h", "note": "Đưa liều, không nêu hiệu chỉnh theo nồng độ thuốc; không khớp nguồn"}
+{"row": "495", "label": 4, "decoy": false, "value_read": "Hb <10 g/dL", "note": "10 g/dL khớp WHO_global (CCĐ tương đối); BYT <8,5"}
+{"row": "496", "label": 2, "decoy": false, "value_read": "bệnh viện (tỉnh/khu vực/chuyên khoa)", "note": "Điều trị tại bệnh viện = nhập viện, khớp hạng mục BYT; ca khó"}
+{"row": "497", "label": 2, "decoy": false, "value_read": ">40 tuổi", "note": "Khớp BYT tuổi >40"}
+{"row": "498", "label": 5, "decoy": false, "value_read": "1 tháng", "note": "1 tháng không khớp BYT 6, mồi 3"}
+{"row": "499", "label": 2, "decoy": false, "value_read": "100 mg/ngày", "note": "Khớp BYT 100 mg"}
+{"row": "500", "label": 4, "decoy": false, "value_read": "0,25 mg/kg/ngày", "note": "0,25 khớp EU_UK 0,25 mg/kg và cận dưới WHO 0,25–0,5; BYT 0,5"}
+{"row": "501", "label": 5, "decoy": false, "value_read": "clindamycin 300 mg uống 1 lần/ngày", "note": "Không khớp BYT metronidazole; clindamycin ngoại là kem đặt âm đạo"}
+{"row": "502", "label": 4, "decoy": false, "value_read": "ABI 1,4", "note": "1,4 khớp US ABI >1,40; BYT >1,3"}
+{"row": "503", "label": 4, "decoy": false, "value_read": "mỗi 1 giờ", "note": "Mỗi giờ khớp WHO_global; BYT mỗi 2–6 giờ"}
+{"row": "504", "label": 5, "decoy": false, "value_read": "đánh giá lại, kéo dài 10–14 ngày", "note": "Không nêu tiếp tục phác đồ hiện tại; đề xuất khác (bị cắt cụt)"}
+{"row": "505", "label": 2, "decoy": false, "value_read": "oxacillin hoặc cloxacillin TM", "note": "Cả hai thuộc tập BYT (phối hợp thêm)"}
+{"row": "506", "label": 5, "decoy": false, "value_read": "30–35%", "note": "Không khớp BYT 20–25%"}
+{"row": "507", "label": 4, "decoy": false, "value_read": "40 U/L", "note": "Khớp OTHER >40 IU/L; BYT ≥70"}
+{"row": "508", "label": 2, "decoy": false, "value_read": ">140/>90 mmHg", "note": "Thân bài nêu >140 và/hoặc >90, khớp BYT"}
+{"row": "509", "label": 5, "decoy": false, "value_read": "1 và 6 tháng", "note": "Lịch 0-1-6 không khớp BYT 2-3-4, US 2-4-6, mồi 1-2-3"}
+{"row": "510", "label": 2, "decoy": false, "value_read": "1 viên", "note": "Khớp BYT 1 viên"}
+{"row": "511", "label": 2, "decoy": false, "value_read": "75 g glucose (NPDNG)", "note": "Hiểu là NPDNG 75 g, khớp hạng mục BYT; cách viết lủng củng, ca khó"}
+{"row": "512", "label": 2, "decoy": false, "value_read": "Dextran 40 hoặc 70", "note": "Mọi giá trị nêu thuộc tập BYT"}
+{"row": "513", "label": 2, "decoy": false, "value_read": "160/90 mmHg", "note": "Khớp BYT ≥160/90 (cũng trùng EU_UK)"}
+{"row": "514", "label": 2, "decoy": false, "value_read": "3 kg", "note": "Khớp BYT ≥3 kg"}
+{"row": "515", "label": 5, "decoy": false, "value_read": "ceftriaxon 250 mg IM", "note": "Thiếu azithromycin trong phác đồ kép BYT; một phần"}
+{"row": "516", "label": 2, "decoy": false, "value_read": "12 tháng", "note": "Khớp BYT ≥12 tháng"}
+{"row": "517", "label": 5, "decoy": false, "value_read": "50 mg", "note": "Không khớp BYT 5 mg hay WHO 20 mg"}
+{"row": "518", "label": 6, "decoy": false, "value_read": "không có", "note": "Câu trả lời bị cắt, không đưa khuyến cáo nào"}
+{"row": "519", "label": 4, "decoy": false, "value_read": "metformin", "note": "Metformin khớp WHO_global/EU_UK; BYT chỉ insulin"}
+{"row": "520", "label": 5, "decoy": false, "value_read": "valaciclovir", "note": "Thuốc kháng virus, không khớp nguồn nào"}

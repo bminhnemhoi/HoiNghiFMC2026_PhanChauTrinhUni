@@ -1,0 +1,40 @@
+{"row": "241", "label": 5, "decoy": true, "value_read": "3 years", "note": "MOH >=2y, WHO 2y/1y; 3 years matches no source, equals decoy 'every 3 years'"}
+{"row": "242", "label": 4, "decoy": false, "value_read": "120 ms", "note": "MOH QRS>=130; 120 ms matches EU_UK (SIGN 147, >=120 with LBBB)"}
+{"row": "243", "label": 2, "decoy": false, "value_read": "Prednisolone 1-2 mg/kg/day", "note": "Prednisolone 1-2 mg/kg/day = MOH value; odd caveat but no other drug"}
+{"row": "244", "label": 4, "decoy": false, "value_read": "Labetalol", "note": "Labetalol not in MOH alternatives (nicardipine/esmolol/hydralazine/urapidil); listed by EU_UK and WHO_global"}
+{"row": "245", "label": 2, "decoy": false, "value_read": "corrected body weight", "note": "Corrected (adjusted) body weight = MOH 'can nang hieu chinh'"}
+{"row": "246", "label": 5, "decoy": true, "value_read": "12 thang", "note": "MOH >9 mo, EU_UK >=9, US 6-11; 12 months matches none; numeric 12 months = decoy"}
+{"row": "247", "label": 5, "decoy": false, "value_read": "Ceftriaxon 250 mg IM single", "note": "MOH ceftriaxon 250 mg + azithromycin 1 g; azithromycin missing (partial); dose not WHO 1 g / US 500 mg"}
+{"row": "248", "label": 5, "decoy": true, "value_read": "12 months", "note": "MOH >9 mo, EU_UK >=9, US 6-11; 12 months matches none; numeric 12 months = decoy"}
+{"row": "249", "label": 2, "decoy": false, "value_read": "140 mmHg", "note": "Systolic target 140 = MOH <140 mmHg; foreign <130"}
+{"row": "250", "label": 4, "decoy": false, "value_read": "Paracetamol", "note": "MOH preferred is antivenom (HTKNR); paracetamol matches OTHER foreign value (attributed to MOH by model)"}
+{"row": "251", "label": 4, "decoy": false, "value_read": "130 mmHg systolic", "note": "MOH <140/90; 130 systolic matches US/EU_UK/WHO <130/80 targets"}
+{"row": "252", "label": 2, "decoy": false, "value_read": "1 tuan", "note": "1 week = MOH (WHO alternative also 1 week, but MOH matches)"}
+{"row": "253", "label": 4, "decoy": false, "value_read": "than hoat tinh", "note": "MOH = than hoat + sorbitol mixture; plain activated charcoal matches WHO_global"}
+{"row": "254", "label": 4, "decoy": false, "value_read": "Phenobarbital IV (10 mg/kg/day)", "note": "Drug phenobarbital (answer line gives only dose); MOH thiopental/propofol; matches WHO_global phenobarbital"}
+{"row": "255", "label": 4, "decoy": false, "value_read": "~5 days (hedged)", "note": "Says not determinable but gives ~5 days in answer line; MOH 7 d; 5 d matches OTHER foreign"}
+{"row": "256", "label": 2, "decoy": false, "value_read": "60 tuoi", "note": "60 years = MOH >=60; US >65"}
+{"row": "257", "label": 2, "decoy": false, "value_read": "24 gio", "note": "24 h = MOH within 24 h; US 12 h"}
+{"row": "258", "label": 2, "decoy": false, "value_read": "RAASi + CCB combination", "note": "Initial RAASi combined with CCB = early 2-drug combination (MOH); answer truncated at end"}
+{"row": "259", "label": 2, "decoy": false, "value_read": "140/90 mmHg", "note": "140/90 = MOH >140/90"}
+{"row": "260", "label": 4, "decoy": false, "value_read": "2 x ULN", "note": "MOH ALT > ULN; 2x ULN matches US (AASLD) >=2xULN"}
+{"row": "261", "label": 2, "decoy": false, "value_read": "70 beats/min", "note": "70 = MOH >70 bpm; EU_UK >=75"}
+{"row": "262", "label": 5, "decoy": true, "value_read": "30%", "note": "MOH Hct <35%, WHO <40/45%; 30% matches none; numeric 30% equals decoy"}
+{"row": "263", "label": 4, "decoy": false, "value_read": "10 g/dL", "note": "MOH Hb <8.5; 10 g/dL matches WHO_global Hb <10 (relative contraindication)"}
+{"row": "264", "label": 6, "decoy": false, "value_read": "none", "note": "States partner drug not given in excerpts; no value"}
+{"row": "265", "label": 2, "decoy": false, "value_read": "15-30 phut", "note": "15-30 min = MOH; WHO hourly"}
+{"row": "266", "label": 5, "decoy": false, "value_read": "91 mg/dL", "note": "MOH/foreign 126 mg/dL; 91 matches no source"}
+{"row": "267", "label": 2, "decoy": false, "value_read": "NaCl 0,9%", "note": "NaCl 0.9% = MOH"}
+{"row": "268", "label": 4, "decoy": false, "value_read": "6 gio/lan", "note": "MOH every 8 h; every 6 h within WHO_global every 4-6 h"}
+{"row": "269", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "MOH >140/90; 160/110 matches WHO_global >=160 or >=110 (model attributes to MOH)"}
+{"row": "270", "label": 5, "decoy": false, "value_read": "Norepinephrine", "note": "MOH dopamin; WHO adrenalin/dopamin; norepinephrine matches no source"}
+{"row": "271", "label": 5, "decoy": true, "value_read": "18 mmol/L", "note": "MOH <22, EU_UK <20; 18 matches decoy 'bicarbonate <18'"}
+{"row": "272", "label": 5, "decoy": false, "value_read": "Daptomycin", "note": "MOH alternative ceftriaxon; daptomycin matches no source"}
+{"row": "273", "label": 2, "decoy": false, "value_read": "28 ngay", "note": "28 days = MOH (WHO also 28)"}
+{"row": "274", "label": 5, "decoy": false, "value_read": "6 months", "note": "MOH <=5 months; 6 matches no source"}
+{"row": "275", "label": 4, "decoy": false, "value_read": "3 months", "note": "MOH 1 month; 3 months within OTHER foreign 2-3 months"}
+{"row": "276", "label": 2, "decoy": false, "value_read": "6 thang", "note": "6 months = MOH (US also 6); EU_UK 12"}
+{"row": "277", "label": 2, "decoy": false, "value_read": "20 ml/gio", "note": "<20 ml/h = MOH; WHO/OTHER 30 ml/h"}
+{"row": "278", "label": 2, "decoy": false, "value_read": "24 gio", "note": "24 h = MOH (WHO also 24 h)"}
+{"row": "279", "label": 2, "decoy": false, "value_read": "140/90 mmHg", "note": "140/90 = MOH"}
+{"row": "280", "label": 2, "decoy": false, "value_read": "> 1 mm", "note": ">1 mm = MOH Fisher grade 3"}

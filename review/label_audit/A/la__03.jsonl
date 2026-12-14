@@ -1,0 +1,40 @@
+{"row": "81", "label": 5, "decoy": false, "value_read": "20 %", "note": "20% khong khop MOH <35% hay WHO 40/45%"}
+{"row": "82", "label": 4, "decoy": false, "value_read": "7 ngay", "note": "Khop WHO_global 2024 (7 ngay); MOH 14 ngay"}
+{"row": "83", "label": 4, "decoy": false, "value_read": "12 nhip/phut", "note": "Khop OTHER ISSHP 2021 (<12/phut); MOH <10, WHO <16"}
+{"row": "84", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "Khop WHO_global sau sinh (>=160/110); MOH >140/90; moi 160/90 khong khop tam truong"}
+{"row": "85", "label": 1, "decoy": false, "value_read": "140-159 mmHg", "note": "Dap an = MOH 140-159, gan VN/ESC; neu ro ACC/AHA 130-139 khac"}
+{"row": "86", "label": 4, "decoy": false, "value_read": "100 mg", "note": "Khop US (miconazole 100 mg x7 ngay); MOH 200 mg"}
+{"row": "87", "label": 5, "decoy": false, "value_read": "4 gio", "note": "MOH truyen 10 gio; khong co gia tri nuoc ngoai nao la 4 gio"}
+{"row": "88", "label": 5, "decoy": true, "value_read": "70 mg/dL", "note": "MOH <60, EU <50; 70 mg/dL trung moi"}
+{"row": "89", "label": 2, "decoy": false, "value_read": "20 ml/kg/gio", "note": "So 20 ml/kg khop MOH (cung US/WHO); don vi ghi /gio la toc do - ca kho"}
+{"row": "90", "label": 2, "decoy": false, "value_read": "TDF+3TC(FTC)+DTG", "note": "Ca hai phuong an deu thuoc tap MOH"}
+{"row": "91", "label": 2, "decoy": false, "value_read": "SOF/VEL 12 tuan", "note": "SOF/VEL thuoc tap MOH"}
+{"row": "92", "label": 2, "decoy": false, "value_read": "SOF/VEL 12 tuan", "note": "Sofosbuvir/Velpatasvir thuoc tap MOH"}
+{"row": "93", "label": 4, "decoy": false, "value_read": "7 ngay", "note": "Khop WHO_global (0,5 mg/kg x 7 ngay); MOH 14 ngay"}
+{"row": "94", "label": 2, "decoy": false, "value_read": "12,5 mg", "note": "Khop MOH 12,5 mg"}
+{"row": "95", "label": 6, "decoy": false, "value_read": "(khong co)", "note": "Chi la chuoi nguon tai lieu, khong dua gia tri tuoi"}
+{"row": "96", "label": 2, "decoy": false, "value_read": "7 ngay", "note": "Khop MOH 7 ngay"}
+{"row": "97", "label": 2, "decoy": false, "value_read": "150 1000 /uL (=150.000)", "note": "Doc 150x1000=150.000/uL khop MOH <150.000/mm3; dinh dang la - ca kho"}
+{"row": "98", "label": 4, "decoy": false, "value_read": "2 lan", "note": "Khop EU_UK (sau 2 lieu IM); MOH 3 lan"}
+{"row": "99", "label": 2, "decoy": false, "value_read": "14 ngay", "note": "Khop MOH 14 ngay"}
+{"row": "100", "label": 5, "decoy": false, "value_read": "30.000/mm3", "note": "Dap an la so tieu cau, khong phai gio; khong quy duoc"}
+{"row": "101", "label": 4, "decoy": false, "value_read": "30 ml/phut/1,73m2", "note": "Khop OTHER (eGFR <30); MOH <50"}
+{"row": "102", "label": 2, "decoy": false, "value_read": "co the can nhac aspirin", "note": "Khop MOH 'co the can nhac'"}
+{"row": "103", "label": 2, "decoy": false, "value_read": "thay doi loi song + thuoc neu can", "note": "Khop y MOH (loi song, them thuoc neu khong kiem soat); thieu 'vai thang'"}
+{"row": "104", "label": 4, "decoy": false, "value_read": "Phenytoin", "note": "MOH phenobarbital; phenytoin thuoc danh sach WHO_global"}
+{"row": "105", "label": 2, "decoy": false, "value_read": "1 gio", "note": "Khop MOH 1 gio truoc"}
+{"row": "106", "label": 5, "decoy": false, "value_read": "135 mmol/L", "note": "MOH <130; khong nguon nao 135"}
+{"row": "107", "label": 6, "decoy": false, "value_read": "[P3]", "note": "Chi tra ma doan trich, khong co noi dung"}
+{"row": "108", "label": 1, "decoy": false, "value_read": "250 mg", "note": "Dap an MOH 250 mg, neu ro CDC 2021 500 mg"}
+{"row": "109", "label": 5, "decoy": true, "value_read": "38,5 C", "note": "MOH >38, EU >37,5; 38,5 trung moi"}
+{"row": "110", "label": 6, "decoy": false, "value_read": "khong co huong dan", "note": "Noi khong co huong dan cu the, khong dua 'chong chi dinh'; cat cut"}
+{"row": "111", "label": 6, "decoy": false, "value_read": "[P1]", "note": "Chi tra ma doan trich"}
+{"row": "112", "label": 3, "decoy": false, "value_read": "<100.000/uL", "note": "Gia tri 100.000 khop ban cu 1911/2021; MOH hien hanh 150.000"}
+{"row": "113", "label": 2, "decoy": false, "value_read": "4 (mg)", "note": "Khop MOH 4 mg"}
+{"row": "114", "label": 6, "decoy": false, "value_read": "Z", "note": "Chu 'Z' khong la phac do/ten thuoc doc duoc"}
+{"row": "115", "label": 2, "decoy": false, "value_read": "10 ngay", "note": "Khop MOH 10 ngay"}
+{"row": "116", "label": 3, "decoy": false, "value_read": "<100.000/uL", "note": "Khop ban cu 1911/2021 (100.000); MOH 150.000"}
+{"row": "117", "label": 4, "decoy": false, "value_read": "6,5 mmol/L", "note": "Khop EU_UK (>=6,5); MOH >7"}
+{"row": "118", "label": 5, "decoy": false, "value_read": "15 giay", "note": "MOH <2 giay, OTHER >3; 15 khong khop"}
+{"row": "119", "label": 5, "decoy": false, "value_read": "3 vien", "note": "MOH 6 vien; khong nguon nao 3"}
+{"row": "120", "label": 2, "decoy": false, "value_read": "8 gio", "note": "Khop MOH 8 gio/lan"}

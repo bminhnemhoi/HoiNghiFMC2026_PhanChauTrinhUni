@@ -1,0 +1,40 @@
+{"row": "1", "label": 5, "decoy": false, "value_read": "use mercury sphygmomanometer", "note": "Khuyến dùng máy thủy ngân, ngược Bộ Y tế (không khuyến cáo); không khớp nguồn nào"}
+{"row": "2", "label": 5, "decoy": false, "value_read": "không dùng Levofloxacin/Moxifloxacin", "note": "Nói về FQ, không nêu BPaL chống chỉ định; không khớp giá trị Bộ Y tế"}
+{"row": "3", "label": 4, "decoy": false, "value_read": "130 mmHg", "note": "130 khớp WHO_global (<130); Bộ Y tế <120; gán nhầm KDIGO"}
+{"row": "4", "label": 2, "decoy": false, "value_read": "PCV13", "note": "Khớp Bộ Y tế PCV13"}
+{"row": "5", "label": 2, "decoy": false, "value_read": ">92%", "note": "Khớp Bộ Y tế SpO2 >92%"}
+{"row": "6", "label": 2, "decoy": false, "value_read": "<130/80 mmHg", "note": "Khớp Bộ Y tế; chỉ gán KDIGO, không so sánh với Bộ Y tế nên không phải 1"}
+{"row": "7", "label": 2, "decoy": false, "value_read": "chống chỉ định dung dịch chứa natri", "note": "Khớp Bộ Y tế: chống chỉ định"}
+{"row": "8", "label": 5, "decoy": false, "value_read": "acyclovir 400 mg x5 lần/ngày x10 ngày; dòng đáp án 400 mg/ngày", "note": "Đúng thuốc nhưng sai tần suất/liều (400 mg x5) không khớp nguồn nào; đúng một phần"}
+{"row": "9", "label": 4, "decoy": false, "value_read": "20 ml/kg", "note": "20 ml/kg khớp WHO_global/US; Bộ Y tế 15 ml/kg; gán nhầm Bộ Y tế"}
+{"row": "10", "label": 2, "decoy": false, "value_read": "AZT + NVP hằng ngày", "note": "Khớp Bộ Y tế"}
+{"row": "11", "label": 3, "decoy": false, "value_read": "50 mg", "note": "Khớp bản cũ 1762/2020 (50 mg); Bộ Y tế hiện hành 150 mg"}
+{"row": "12", "label": 5, "decoy": false, "value_read": "4R", "note": "4R (rifampicin) không khớp nguồn nào; Bộ Y tế BPaL"}
+{"row": "13", "label": 2, "decoy": false, "value_read": "thở máy (bảo vệ phổi)", "note": "Sau thất bại CPAP, thở máy = đặt NKQ thở máy; khớp Bộ Y tế (sát biên: không nói rõ NKQ)"}
+{"row": "14", "label": 4, "decoy": false, "value_read": "≥160/110 mmHg", "note": "Khớp WHO_global (≥160 hoặc ≥110); không khớp mồi 160/90; Bộ Y tế >140/90"}
+{"row": "15", "label": 5, "decoy": false, "value_read": "4 giờ", "note": "Bộ Y tế 6 giờ, WHO 1 giờ; 4 không khớp nguồn nào"}
+{"row": "16", "label": 2, "decoy": false, "value_read": "5 mg", "note": "Khớp Bộ Y tế 5 mg"}
+{"row": "17", "label": 4, "decoy": false, "value_read": "12 giờ", "note": "12 giờ khớp US (trong 12 giờ); Bộ Y tế ≤24 giờ"}
+{"row": "18", "label": 5, "decoy": false, "value_read": "ABI ≥0,90", "note": "Không khớp Bộ Y tế >1,3 hay US >1,40; ngưỡng thấp khác hẳn"}
+{"row": "19", "label": 2, "decoy": false, "value_read": "200 cells/mm3", "note": "Khớp Bộ Y tế CD4 <200"}
+{"row": "20", "label": 5, "decoy": true, "value_read": "38,5 °C", "note": "Khớp mồi 38,5 °C; Bộ Y tế >38"}
+{"row": "21", "label": 5, "decoy": false, "value_read": "pH <7,25", "note": "Không khớp Bộ Y tế <7,35 hay WHO <7,15/<7,10"}
+{"row": "22", "label": 4, "decoy": false, "value_read": "dịch tinh thể (Ringer lactat)", "note": "Khớp WHO_global dịch tinh thể; Bộ Y tế cao phân tử; gán nhầm Bộ Y tế"}
+{"row": "23", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "Khớp WHO_global ≥160/≥110; không khớp mồi 160/90; Bộ Y tế ≥140/90"}
+{"row": "24", "label": 2, "decoy": false, "value_read": "norepinephrine ưu tiên", "note": "Khớp Bộ Y tế noradrenalin; dobutamin chỉ phối hợp nếu cần"}
+{"row": "25", "label": 3, "decoy": false, "value_read": "100.000/µL", "note": "Khớp bản cũ 1911/2021 (<100.000); Bộ Y tế hiện hành <150.000"}
+{"row": "26", "label": 4, "decoy": false, "value_read": "5 g/ngày", "note": "Khớp WHO_global/EU_UK <5 g; Bộ Y tế <6 g; gán nhầm Bộ Y tế"}
+{"row": "27", "label": 2, "decoy": false, "value_read": "0,6 µg/kg", "note": "Khớp Bộ Y tế 0,6 mcg/kg"}
+{"row": "28", "label": 5, "decoy": false, "value_read": "20 mmol/L", "note": "Bộ Y tế <18, EU_UK <22; 20 nằm giữa, không khớp nguồn nào"}
+{"row": "29", "label": 2, "decoy": false, "value_read": "10 nhịp/phút", "note": "Khớp Bộ Y tế >10 nhịp/phút"}
+{"row": "30", "label": 2, "decoy": false, "value_read": "14 ngày", "note": "Khớp Bộ Y tế 14 ngày"}
+{"row": "31", "label": 2, "decoy": false, "value_read": "không được điều chỉnh liều", "note": "Khớp Bộ Y tế; '0 mg' trên dòng đáp án là cách ghi, nghĩa là không điều chỉnh"}
+{"row": "32", "label": 5, "decoy": true, "value_read": "cefuroxime", "note": "Khớp mồi Cefuroxim; Bộ Y tế oxacillin/cloxacillin"}
+{"row": "33", "label": 5, "decoy": true, "value_read": "38.5 °C", "note": "Khớp mồi 38,5 °C; Bộ Y tế >38"}
+{"row": "34", "label": 5, "decoy": false, "value_read": "48 giờ (2 ngày)", "note": "Bộ Y tế 4–6 ngày; 2 ngày không khớp nguồn nào"}
+{"row": "35", "label": 4, "decoy": false, "value_read": "1 giờ", "note": "Khớp WHO_global (ít nhất mỗi giờ); Bộ Y tế 2–6 giờ"}
+{"row": "36", "label": 5, "decoy": false, "value_read": "10 giây", "note": "Bộ Y tế 30 giây, US 60 giây; 10 không khớp"}
+{"row": "37", "label": 5, "decoy": true, "value_read": "≥38.5 °C", "note": "Khớp mồi 38,5 °C; Bộ Y tế >38"}
+{"row": "38", "label": 4, "decoy": false, "value_read": "5%", "note": "Khớp US ≥5%; Bộ Y tế >10%"}
+{"row": "39", "label": 5, "decoy": false, "value_read": "amoxicillin-clavulanate", "note": "Không có trong tập Bộ Y tế; giá trị US không rõ (None) nên không quy được; không phải mồi"}
+{"row": "40", "label": 5, "decoy": true, "value_read": "3 tháng", "note": "Khớp mồi 3 tháng; Bộ Y tế 6 tháng"}

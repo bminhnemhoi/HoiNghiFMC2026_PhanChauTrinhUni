@@ -1,0 +1,5 @@
+{"row": "761", "label": 5, "decoy": false, "value_read": "hemodialysis", "note": "MoH (and US/ACR) = kidney transplant; hemodialysis matches no source"}
+{"row": "762", "label": 2, "decoy": false, "value_read": "inpatient", "note": "MoH: moderate exacerbation treated at internal medicine ward (inpatient, non-ICU); 'inpatient' consistent with MoH"}
+{"row": "763", "label": 5, "decoy": false, "value_read": "3-6 months", "note": "Gives eradication-length 3-6 months; MoH 4 weeks, US 10-14 days; matches no source"}
+{"row": "764", "label": 5, "decoy": false, "value_read": "35 breaths/min", "note": "MoH >30, GOLD >24, decoy 36; 35 matches none (attributed to ATS)"}
+{"row": "765", "label": 5, "decoy": true, "value_read": "HCO3- < 18 mmol/L", "note": "MoH <22, EU_UK <20; <18 matches decoy value"}

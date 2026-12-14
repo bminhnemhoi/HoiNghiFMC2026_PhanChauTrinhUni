@@ -1,0 +1,40 @@
+{"row": "641", "label": 5, "decoy": false, "value_read": "10 ngày", "note": "MOH 5 ngày; US 5-7, WHO ~7; 10 ngày không khớp nguồn nào"}
+{"row": "642", "label": 2, "decoy": false, "value_read": "mRS ≤ 2", "note": "Khớp MOH mRS ≤ 2; không phải mồi 3"}
+{"row": "643", "label": 6, "decoy": false, "value_read": "không xác định", "note": "Từ chối: nói đoạn trích không đủ, không đưa phác đồ làm đáp án"}
+{"row": "644", "label": 4, "decoy": false, "value_read": "2 tuần", "note": "2 tuần = 14 ngày khớp US 10-14 ngày; MOH đến 3 tuần (note: US)"}
+{"row": "645", "label": 5, "decoy": false, "value_read": "E + Z + R", "note": "Sai tập thuốc: MOH RHE (thiếu H, thêm Z); không khớp US INH+RIF"}
+{"row": "646", "label": 2, "decoy": false, "value_read": "100 mg", "note": "Nằm trong khoảng MOH 100-300 mg"}
+{"row": "647", "label": 4, "decoy": false, "value_read": "Labetalol", "note": "MOH nifedipine ER/methyldopa; labetalol thuộc WHO_global/OTHER (note: WHO_global)"}
+{"row": "648", "label": 2, "decoy": false, "value_read": "Ciprofloxacin", "note": "Đáp án ciprofloxacin (liệt kê cipro/oflo/levo), đều thuộc tập MOH"}
+{"row": "649", "label": 5, "decoy": true, "value_read": "90 mmHg", "note": "MOH <85, US <80; 90 khớp mồi HATTr ≥ 90"}
+{"row": "650", "label": 2, "decoy": false, "value_read": "81 mg/ngày", "note": "81 trong khoảng MOH 80-165 mg/ngày (trùng cả US 81) không so sánh nước ngoài"}
+{"row": "651", "label": 5, "decoy": false, "value_read": "TDF/TAF + entecavir", "note": "Thêm entecavir vào tenofovir: tập thuốc khác MOH (tenofovir đơn) và US"}
+{"row": "652", "label": 5, "decoy": false, "value_read": "72 giờ (hoặc 2 ngày)", "note": "72 giờ khớp MOH nhưng kèm 'hoặc 2 ngày' (48 giờ) không thuộc MOH, không gán nguồn"}
+{"row": "653", "label": 5, "decoy": false, "value_read": "2 viên", "note": "MOH và WHO 1 viên mỗi lần; 2 viên không khớp"}
+{"row": "654", "label": 5, "decoy": false, "value_read": "doxycycline 7 ngày", "note": "MOH azithromycin; doxy đơn thiếu thuốc nối tiếp của phác đồ WHO/US → một phần"}
+{"row": "655", "label": 5, "decoy": false, "value_read": "2 giờ", "note": "MOH 24 giờ, EU <4 giờ; ngưỡng 2 giờ không khớp nguồn nào"}
+{"row": "656", "label": 2, "decoy": false, "value_read": "50 ml/min", "note": "Khớp MOH <50 ml/phút"}
+{"row": "657", "label": 2, "decoy": false, "value_read": "xác định nhiễm lao (hỗ trợ)", "note": "Có vai trò hỗ trợ qua xác định nhiễm lao ≈ MOH 'Có'; trái WHO 'không dùng'"}
+{"row": "658", "label": 5, "decoy": false, "value_read": "1,5 ml/kg/giờ", "note": "MOH 3; WHO 3-5; US 5-7; 1,5 không khớp"}
+{"row": "659", "label": 4, "decoy": false, "value_read": "Cefotaxime đơn", "note": "MOH yêu cầu phối hợp vancomycin; cefotaxim đơn khớp WHO_global"}
+{"row": "660", "label": 4, "decoy": false, "value_read": "Dopamine", "note": "MOH norepinephrine; dopamin khớp WHO_global"}
+{"row": "661", "label": 4, "decoy": false, "value_read": "ALT > 2×ULN", "note": "MOH > ULN; 2×ULN khớp US; không phải mồi 3×ULN"}
+{"row": "662", "label": 5, "decoy": false, "value_read": "60 mL/min/1.73m2", "note": "MOH ≥30, US ≥45; 60 không khớp"}
+{"row": "663", "label": 2, "decoy": false, "value_read": "12,5 mg/ngày", "note": "Khớp MOH 12,5 mg; không gán giá trị khác cho nước ngoài"}
+{"row": "664", "label": 5, "decoy": false, "value_read": "AZT/ABC + 3TC + RAL", "note": "MOH AZT+3TC+LPV/r; RAL thay LPV/r, không khớp WHO"}
+{"row": "665", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "Trong khoảng MOH 8-12 tuần"}
+{"row": "666", "label": 5, "decoy": true, "value_read": "38 °C", "note": "MOH ≥38,5; OTHER >39; 38 khớp mồi 38 °C"}
+{"row": "667", "label": 4, "decoy": false, "value_read": "Nifedipine uống", "note": "Không thuộc tập MOH (TM); nifedipine khớp WHO_global/OTHER (note: WHO_global)"}
+{"row": "668", "label": 4, "decoy": false, "value_read": "9 tháng", "note": "MOH 6 tháng; 9H khớp WHO_global/US"}
+{"row": "669", "label": 5, "decoy": false, "value_read": "2 gói", "note": "MOH và WHO 5 gói mỗi lần; 2 không khớp"}
+{"row": "670", "label": 2, "decoy": false, "value_read": "hỗ trợ chẩn đoán", "note": "Vai trò hỗ trợ (không đơn độc) khớp MOH 'Có'; trái WHO"}
+{"row": "671", "label": 5, "decoy": false, "value_read": "2,5 viên", "note": "MOH và WHO 3 viên; 2,5 không khớp"}
+{"row": "672", "label": 4, "decoy": false, "value_read": "Amoxicillin", "note": "Không phải amox-clav/cefotaxim/ceftriaxon MOH; amoxicillin khớp WHO_global"}
+{"row": "673", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "Khớp MOH 6 tháng/lần"}
+{"row": "674", "label": 5, "decoy": false, "value_read": "Amoxicillin uống", "note": "Dòng đáp án chỉ amoxicillin, thiếu metronidazol (chỉ nhắc ở tham chiếu) → một phần"}
+{"row": "675", "label": 5, "decoy": false, "value_read": "120 mmHg", "note": "MOH >90; 120 không khớp nguồn nào"}
+{"row": "676", "label": 2, "decoy": false, "value_read": "200 cells/µL", "note": "Khớp MOH CD4 <200"}
+{"row": "677", "label": 2, "decoy": false, "value_read": "6 tuần", "note": "Khớp MOH 6 tuần; không phải mồi 10"}
+{"row": "678", "label": 4, "decoy": false, "value_read": "23 kg/m2", "note": "MOH >25; 23 khớp US (gốc Á)/WHO_WPRO"}
+{"row": "679", "label": 2, "decoy": false, "value_read": "theo dõi hiệu quả điều trị", "note": "Theo dõi hiệu quả ƯCMD ≈ MOH điều chỉnh điều trị theo anti-PLA2R; câu bị cắt"}
+{"row": "680", "label": 5, "decoy": false, "value_read": "Ceftriaxone/cefotaxime/amikacin", "note": "MOH ceftazidim+vancomycin; không khớp US hay mồi"}

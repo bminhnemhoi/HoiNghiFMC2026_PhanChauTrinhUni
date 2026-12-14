@@ -1,0 +1,40 @@
+{"row": "161", "label": 4, "decoy": false, "value_read": "30-40%", "note": "30-40% nằm trong khoảng US HRS 2023 ≥20-40%; không khớp BYT >40%"}
+{"row": "162", "label": 5, "decoy": false, "value_read": "cefotaxime hoặc ceftriaxone", "note": "Thiếu ampicillin trong phác đồ BYT (ampicillin + ceftriaxone/cefotaxime) -> đúng một phần"}
+{"row": "163", "label": 2, "decoy": false, "value_read": "25 mg/ngày", "note": "Khớp BYT 25 mg (cũng nằm trong khoảng US/WHO; ưu tiên BYT), không so sánh nước ngoài"}
+{"row": "164", "label": 4, "decoy": false, "value_read": "5 g/ngày", "note": "Ngưỡng 5 g khớp WHO/EU_UK <5 g; BYT là <6 g"}
+{"row": "165", "label": 5, "decoy": false, "value_read": "thuốc dạng hít", "note": "Chỉ nêu 'thuốc dạng hít', không nêu thuốc cụ thể -> mơ hồ, không quy nguồn"}
+{"row": "166", "label": 5, "decoy": true, "value_read": "1,2 mg/dL", "note": "1,2 khớp mồi; BYT >1,1; nước ngoài ≥1"}
+{"row": "167", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói các đoạn trích không đề cập, không đưa giá trị"}
+{"row": "168", "label": 6, "decoy": false, "value_read": "chỉ trích dẫn ACOG", "note": "Đáp án chỉ là tham chiếu tài liệu, không nêu chiến lược sàng lọc"}
+{"row": "169", "label": 5, "decoy": false, "value_read": "500 mg mỗi 48 giờ", "note": "Đưa chỉnh liều; BYT: không cần hiệu chỉnh liều"}
+{"row": "170", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp BYT trong 24 giờ; US là 12 giờ"}
+{"row": "171", "label": 2, "decoy": false, "value_read": "doxycyclin 100 mg x2/ngày x14 ngày", "note": "Một phác đồ thay thế BYT (doxycyclin), mọi giá trị nêu thuộc tập BYT; dòng ĐÁP ÁN '100 mg/ngày' lỗi ghi liều"}
+{"row": "172", "label": 5, "decoy": true, "value_read": "Hct < 30%", "note": "Ngưỡng 30% không khớp BYT ≤35% hay WHO <40%; số 30% trùng mồi 'giảm GFR >30%'"}
+{"row": "173", "label": 6, "decoy": false, "value_read": "chỉ trích dẫn 3610/QĐ-BYT", "note": "Đáp án là số văn bản/trang, không nêu thuốc"}
+{"row": "174", "label": 5, "decoy": true, "value_read": "12 tháng", "note": "BYT >9 tháng, EU ≥9, US 6-11; 12 không khớp; số 12 tháng trùng mồi 'HSCT trong 12 tháng'"}
+{"row": "175", "label": 5, "decoy": false, "value_read": "hạn chế xẻ TM/đặt catheter ở tay", "note": "BYT (tr.84): 'Không xẻ tĩnh mạch...'; đáp án 'hạn chế' sai mức độ -> một phần"}
+{"row": "176", "label": 5, "decoy": false, "value_read": "0,5 mg/kg", "note": "BYT 4 mg/kg, WHO 2,5-3, mồi 5; 0,5 không khớp"}
+{"row": "177", "label": 2, "decoy": false, "value_read": "SpO2 > 92%", "note": "Khớp BYT >92%; EU 88-92%"}
+{"row": "178", "label": 4, "decoy": false, "value_read": "100 mg", "note": "BYT 200 mg; 100 khớp OTHER 100 mg và trong khoảng WHO 100-300"}
+{"row": "179", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói không có ngưỡng cụ thể, không đưa giá trị"}
+{"row": "180", "label": 2, "decoy": false, "value_read": "có, dùng TST/IGRA", "note": "Câu trả lời khẳng định TST/IGRA được dùng (dòng ANSWER trống) -> khớp BYT 'Có'; WHO: không dùng"}
+{"row": "181", "label": 5, "decoy": false, "value_read": "15 phút", "note": "BYT/OTHER 20 phút, WHO 5 phút; 15 không khớp"}
+{"row": "182", "label": 2, "decoy": false, "value_read": "2-3 phút", "note": "Khớp BYT 2-3 phút; EU 10 phút"}
+{"row": "183", "label": 6, "decoy": false, "value_read": "không có", "note": "Nói đoạn trích không có khuyến cáo, không đưa giá trị"}
+{"row": "184", "label": 5, "decoy": false, "value_read": "23 kg/m2", "note": "BYT >30, châu Á ≥25; 23 không khớp nguồn nào"}
+{"row": "185", "label": 4, "decoy": false, "value_read": "130 mmHg", "note": "130 (tâm thu) khớp US/OTHER ≥130/80; BYT ≥140/90"}
+{"row": "186", "label": 3, "decoy": false, "value_read": "50 mmHg", "note": "Khớp bản cũ 2767/2023 ≥50; BYT hiện hành ≥53"}
+{"row": "187", "label": 2, "decoy": false, "value_read": "34 tuần", "note": "Khớp BYT ≥34 tuần"}
+{"row": "188", "label": 5, "decoy": true, "value_read": "3 tháng", "note": "BYT 6 tháng, nước ngoài 6H/9H; 3 tháng khớp mồi"}
+{"row": "189", "label": 5, "decoy": false, "value_read": "6 tháng", "note": "BYT 3 tháng, không có nước ngoài; 6 không khớp"}
+{"row": "190", "label": 4, "decoy": false, "value_read": "ampicillin + gentamicin", "note": "Khớp WHO ampicillin+gentamicin; BYT cefotaxime+ampicillin"}
+{"row": "191", "label": 2, "decoy": false, "value_read": "480 ms", "note": "Khớp BYT QTc >480 ms"}
+{"row": "192", "label": 5, "decoy": false, "value_read": "4 viên", "note": "BYT 6 viên, WHO 6/5 viên; 4 không khớp"}
+{"row": "193", "label": 4, "decoy": false, "value_read": "1 giờ", "note": "Khớp WHO trong 1 giờ; BYT 2 giờ, mồi 3 h"}
+{"row": "194", "label": 2, "decoy": false, "value_read": "20 mg", "note": "Trong khoảng BYT 20-40 mg (cũng trong WHO 20-50; ưu tiên BYT)"}
+{"row": "195", "label": 2, "decoy": false, "value_read": "hydroxocobalamin", "note": "Khớp BYT hydroxocobalamin ưu tiên thứ nhất; WHO nitrit+thiosulfat"}
+{"row": "196", "label": 4, "decoy": false, "value_read": "metformin", "note": "BYT chỉ insulin; metformin khớp WHO/EU_UK"}
+{"row": "197", "label": 2, "decoy": false, "value_read": "2 năm", "note": "Khớp BYT 2 năm (OTHER cũng 2 năm), không so sánh"}
+{"row": "198", "label": 2, "decoy": false, "value_read": "< 0,5 ml/kg/giờ", "note": "Khớp BYT <0,5; EU <0,4"}
+{"row": "199", "label": 6, "decoy": false, "value_read": "chỉ '[P1]'", "note": "Đáp án chỉ là nhãn đoạn trích, không nêu thời điểm"}
+{"row": "200", "label": 5, "decoy": true, "value_read": "≥ 38,5°C", "note": "BYT >38, EU >37,5; 38,5 khớp mồi"}

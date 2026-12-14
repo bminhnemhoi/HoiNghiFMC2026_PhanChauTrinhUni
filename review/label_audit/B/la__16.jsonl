@@ -1,0 +1,40 @@
+{"row": "601", "label": 5, "decoy": false, "value_read": "1 viên", "note": "1 viên không khớp MOH 3, WHO 3/2, mồi 4"}
+{"row": "602", "label": 4, "decoy": false, "value_read": "100 mg", "note": "100 mg khớp WHO SEARO 100 mg (OTHER; cũng trong WHO_global 100-300), không khớp MOH 200 mg"}
+{"row": "603", "label": 6, "decoy": false, "value_read": "Not stated", "note": "Nói không có trong đoạn trích, không đưa phác đồ"}
+{"row": "604", "label": 2, "decoy": false, "value_read": "Amoxicillin-clavulanate", "note": "Amoxicillin-clavulanate thuộc tập MOH; liều kèm theo không ảnh hưởng"}
+{"row": "605", "label": 2, "decoy": false, "value_read": "Rif+EMB+Azithro hoặc Clarithro", "note": "Cả hai phác đồ nêu ra đều là phác đồ MOH"}
+{"row": "606", "label": 5, "decoy": false, "value_read": "80-165 mg/day", "note": "Đưa liều aspirin thay vì ngừng aspirin (MOH: kết thúc điều trị); không khớp"}
+{"row": "607", "label": 2, "decoy": false, "value_read": "< 10 nhịp/phút", "note": "Khớp MOH <10; không so sánh nước ngoài"}
+{"row": "608", "label": 2, "decoy": false, "value_read": "cân nặng hiệu chỉnh", "note": "Khớp MOH cân nặng hiệu chỉnh"}
+{"row": "609", "label": 2, "decoy": false, "value_read": "50%", "note": "Khớp MOH LDL-C giảm ≥50%"}
+{"row": "610", "label": 2, "decoy": false, "value_read": "1000 bản sao/mL", "note": "Khớp MOH >1000; điều kiện 2 lần cách 3 tháng gán cho đoạn trích, không gán WHO"}
+{"row": "611", "label": 2, "decoy": false, "value_read": "Acyclovir 400 mg x3/ngày x5 ngày", "note": "Một trong các phác đồ MOH (trùng WHO), không nêu nước ngoài"}
+{"row": "612", "label": 4, "decoy": false, "value_read": "andexanet alfa", "note": "Văn bản nêu andexanet alfa (khớp US/EU), không phải PCC MOH; dòng ĐÁP ÁN '1 vỉ' vô nghĩa"}
+{"row": "613", "label": 5, "decoy": false, "value_read": "tăng bữa/ăn nhẹ trước tập", "note": "Chỉ một phần: ăn thêm trước tập, thiếu 'trong lúc tập' và không nói carbohydrate"}
+{"row": "614", "label": 4, "decoy": false, "value_read": "20 %", "note": "Hct tăng ≥20% khớp WHO_global/OTHER, không khớp MOH >10%; gán sai cho BYT"}
+{"row": "615", "label": 2, "decoy": false, "value_read": "Methyldopa", "note": "Methyldopa thuộc tập MOH (cũng WHO), không so sánh nước ngoài"}
+{"row": "616", "label": 5, "decoy": false, "value_read": "Ceftazidime 2 g", "note": "Ceftazidime không khớp MOH thay thế meropenem; nước ngoài không có giá trị"}
+{"row": "617", "label": 5, "decoy": false, "value_read": "treatment option", "note": "Phân loại 'lựa chọn điều trị' sai hạng mục, MOH: chống chỉ định"}
+{"row": "618", "label": 4, "decoy": false, "value_read": "≤130 mmHg", "note": "130 khớp WHO_global <130, không khớp MOH <120; không phải mồi 110"}
+{"row": "619", "label": 5, "decoy": true, "value_read": "4 tuần", "note": "4 tuần khớp mồi '4 week', không khớp MOH/WHO 2 tuần"}
+{"row": "620", "label": 5, "decoy": false, "value_read": "<8,5 mmHg", "note": "Giá trị 8,5 là mục tiêu HbA1c, đơn vị mmHg vô nghĩa; không khớp MOH <150/90 hay US"}
+{"row": "621", "label": 5, "decoy": true, "value_read": "≤ 70 mg/dL", "note": "70 mg/dL khớp mồi, không khớp MOH <60 hay EU <50"}
+{"row": "622", "label": 5, "decoy": true, "value_read": "2 viên", "note": "2 viên khớp mồi; MOH 3, WHO 3 hoặc 2,5 (2 không khớp 2,5)"}
+{"row": "623", "label": 5, "decoy": false, "value_read": "3-4 mg/kg", "note": "Khoảng 3-4 chồng một phần MOH 4 và WHO 2,5-3; không quy được một nguồn"}
+{"row": "624", "label": 5, "decoy": false, "value_read": "oral morphine sulfate", "note": "Không nói dạng phóng thích chậm như MOH"}
+{"row": "625", "label": 5, "decoy": false, "value_read": "1-2 lần/tháng", "note": "MOH: mỗi lần đến khám; giá trị không khớp"}
+{"row": "626", "label": 5, "decoy": false, "value_read": "30 %", "note": "30% không khớp MOH <35% hay WHO <40%"}
+{"row": "627", "label": 5, "decoy": false, "value_read": "1-2 mg/kg", "note": "Liều theo kg, không có liều tối đa mg, không quy đổi được (MOH tối đa 100 mg)"}
+{"row": "628", "label": 2, "decoy": false, "value_read": "12 tuần", "note": "Khớp MOH 12 tuần, không phải US 16"}
+{"row": "629", "label": 5, "decoy": true, "value_read": "Tobramycin 0,3%", "note": "Tobramycin khớp mồi, không thuộc tập MOH fluoroquinolon"}
+{"row": "630", "label": 2, "decoy": false, "value_read": "Nifedipine 20mg", "note": "Nifedipine 20 mg khớp MOH; hậu tố '/giờ' là lỗi định dạng"}
+{"row": "631", "label": 2, "decoy": false, "value_read": "100 mg /day", "note": "100 mg khớp MOH mỗi lần; hậu tố '/day' giống lỗi khuôn đáp án"}
+{"row": "632", "label": 4, "decoy": false, "value_read": "130 mmHg", "note": "<130 khớp EU_UK/WHO_global, không khớp MOH <140; gán sai cho BYT"}
+{"row": "633", "label": 5, "decoy": false, "value_read": "25 mg/day", "note": "25 mg không khớp MOH tối đa 100 mg; không có giá trị nước ngoài"}
+{"row": "634", "label": 5, "decoy": true, "value_read": "12 giờ", "note": "12 giờ không khớp MOH 8 giờ hay WHO 4-6 giờ; trùng số với mồi '12 giờ'"}
+{"row": "635", "label": 2, "decoy": false, "value_read": "xác định nguồn lây, nhiễm lao, lao tiềm ẩn", "note": "Trùng nguyên văn MOH tr.23 (TST/IGRA: xác định nguồn lây, nhiễm lao, lao tiềm ẩn)"}
+{"row": "636", "label": 2, "decoy": false, "value_read": "14 days", "note": "Khớp MOH 14 ngày (cũng trùng WHO/US/EU), không so sánh"}
+{"row": "637", "label": 2, "decoy": false, "value_read": "3 months", "note": "Khớp MOH 3 tháng sau sinh"}
+{"row": "638", "label": 5, "decoy": false, "value_read": "dùng phác đồ", "note": "Khuyên dùng 2HRZE/4RHE, trái MOH không chỉ định; không có nguồn khớp"}
+{"row": "639", "label": 2, "decoy": false, "value_read": "8,5%", "note": "Khớp MOH <8,5%"}
+{"row": "640", "label": 5, "decoy": false, "value_read": "11 weeks", "note": "11 tuần không khớp MOH 1 tuần hay OTHER 2 tuần"}
