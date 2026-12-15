@@ -662,7 +662,7 @@ Kết quả và việc đã sửa:
 **Thứ tự bắt buộc** (bộ chạy và mã phân tích tự từ chối nếu sai):
 1. Tác giả nộp `prereg/addenda/2026-12-16_addendum_6_extension.md` lên https://osf.io/s9exr/files. Sau lúc nộp, không sửa tệp này: bản ghi giữ SHA-256 của nó.
 2. `$PY scripts/analysis/extension.py file --url <địa chỉ OSF> --filed-at <giờ OSF>` → commit `prereg/addenda/addendum_6_filed.json` → push.
-3. Báo Hiếu trong issue; Hiếu chạy 7 mô hình lớn trên Kaggle (HG5.10, `extension/README.md`).
+3. Báo Hiếu trong issue #20 (đăng 16/12; bước 1 là đo tốc độ, hạn 18/12, không cần chờ OSF); Hiếu chạy 7 mô hình lớn trên Kaggle (HG5.10, `extension/README.md`).
 4. Laptop (T5.9), từng mô hình một: `$PY extension/run_extension.py --model gemma3_4b --out data/runs/extension/raw --url http://127.0.0.1:11435 --pull`. Đo 16/12: 52 token/giây cho gemma3_4b và qwen35_4b, khoảng 0,6 giờ mỗi mô hình nếu câu trả lời dài 100 token. Ổ D còn khoảng 4,3 GB: xóa thẻ Ollama đã chạy xong trước khi tải thẻ kế tiếp.
 5. Ô MD của Claude: `$PY scripts/analysis/extension_claude.py send --model claude_haiku_5_5`, rồi `claude_sonnet_5_5` (ô PC cùng cỡ đã tốn 0,52 USD).
 6. Khi đủ chín mô hình (hoặc sau 10/1/2027) — T6.10: `extension.py grade` → tách đáp án cho các câu trong `needs_llm_worklist.jsonl` (mã dòng ẩn danh) → `grade --extracted …` → lặp lại với `--grader frozen` → `extension.py results` (chạy một lần) → `extension_claude.py results` → `figure_extension.py` → điền `manuscript/jamia/main.md` theo `interpretation_rules_addendum6.md`.
@@ -670,3 +670,5 @@ Kết quả và việc đã sửa:
 **Khi sửa một tệp đã ghim** trước lúc nộp OSF: tính lại SHA-256 ở cả mục 7 của addendum và `configs/registered_inputs.yaml`.
 
 **Bài báo.** Hai bản: `manuscript/main.md` (đầy đủ, khuôn JMIR) và `manuscript/jamia/main.md` (bản ngắn; kiểm giới hạn: `$PY scripts/build_jamia.py --check`). D95: H1 không bền với lỗi trích xuất và ghép cặp theo B.20 (19 so với 70); câu này phải có trong mọi bản. Còn 81 ô `ext.*` chờ kết quả mở rộng và 32 ô `coauthor.*` chờ HG4.13.
+
+**Cùng ngày, sau kiểm toán lần hai** (PR #19, #21; D96–D98): năm phương án so sánh của RQ3 đã tính (`rq3cmp.*`); tỉ lệ lỗi truy hồi tách theo ngôn ngữ (`rq2.*_vi`, `rq2.*_en`), không dùng số gộp 56,8% cho kết luận về tiếng Việt; Phụ lục 1, 5, 6 đã điền, bảng A6.4–A6.14 dựng lại bằng `scripts/analysis/appendix6_tables.py`. Chưa chạy: kiểm lượng tử Q8_0 (T5.4, 300 câu, cần khoảng 10 GB trống). Chưa nhìn bằng mắt các bảng Phụ lục 6 trong Word.
