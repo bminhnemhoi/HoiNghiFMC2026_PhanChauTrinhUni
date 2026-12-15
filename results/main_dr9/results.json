@@ -6,7 +6,7 @@
   "n_boot": 10000,
   "rq3_splits": 500,
   "rerandomisations": 500,
-  "generated": "2026-12-14T23:43:44"
+  "generated": "2026-12-15T18:45:28"
  },
  "collect": {
   "seconds_open": 0.0,
@@ -57,7 +57,7 @@
   "n_grader_recursion": 0,
   "grader_recursion_run_ids": [],
   "n_graded": 102420,
-  "grading_per_s": 496.2
+  "grading_per_s": 292.7
  },
  "needs_llm_worklist": {
   "n": 0,
@@ -7942,8 +7942,8 @@
  },
  "api": {
   "n_records": 24060,
-  "cost_usd": 0,
-  "cost_basis": "state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm",
+  "cost_usd": 31.1799,
+  "cost_basis": "state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm (task T5.6C)",
   "models": {
    "claude_haiku_5_5": {
     "h1": {
@@ -8331,12 +8331,13 @@
      "rhs": "model * language + model * condition"
     },
     "label4": {
-     "step": "glmer",
+     "step": "glmmTMB",
      "n": 10968,
      "events": 1387,
      "dropped_factors": [],
      "failures": {
-      "glmer": []
+      "glmer": "singular",
+      "glmmTMB": []
      },
      "rhs": "model * language + model * condition + slot_type",
      "robust_disagreements": []
@@ -8394,16 +8395,16 @@
   "text": "dependent on an analysis choice: the registered rule rejected, but the symmetric strict L4 had a lower limit of Δ at or below zero"
  },
  "timings": {
-  "collect": 1.7,
-  "load_frozen": 2.4,
-  "frame": 206.4,
-  "save_frame": 1.5,
-  "audit_draw": 2.4,
-  "registered": 17.8,
-  "sensitivity": 44.7,
-  "label_audit": 2.1,
-  "describe": 18.1,
-  "glmm": 504.5,
+  "collect": 2.0,
+  "load_frozen": 6.8,
+  "frame": 349.9,
+  "save_frame": 2.0,
+  "audit_draw": 3.8,
+  "registered": 53.8,
+  "sensitivity": 93.6,
+  "label_audit": 5.8,
+  "describe": 11.2,
+  "glmm": 733.2,
   "keys": 0.0
  }
 }

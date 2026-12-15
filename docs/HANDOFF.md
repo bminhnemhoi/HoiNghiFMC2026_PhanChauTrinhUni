@@ -653,4 +653,4 @@ Kết quả và việc đã sửa:
 - Bài học: không đổi nhánh git khi một lượt phân tích dài đang chạy (file mã có thể biến mất khỏi đĩa giữa chừng).
 - Còn lại: kiểm đồng nhất 1.3.5 trên dữ liệu chính (`grader_identity.py --main --put`); viết Results trong `manuscript/main.md` theo `manuscript/interpretation_rules_addendum5.md` và quy tắc H1 (A′); `make verify` (hiện chỉ còn khóa `coauthor.*` chờ HG4.13); paper-review; /review-panel M3/M4.
 
-
+**Cập nhật 15/12/2026, tối** (D92, D93, PR #16 và PR kế tiếp): Abstract, Results, Discussion, Conclusions của `manuscript/main.md` đã viết theo phương án A′ (phân tích trượt đầu tiên: L4 nghiêm đối xứng). Thứ tự chạy lại khóa: `results_main.py --write` (dr9 rồi frozen) → `label_audit_keys.py --put`. Giao việc cho Hiếu ở issue #17. Còn lại: đoạn kiểm mẫu đồng tác giả (HG4.13), TODO ở phần cuối bài, các ô `[...]` còn trống trong Phụ lục 1, 5, 6 và Bảng A6.2, paper-review, /review-panel M3 và M4, HG6.2.

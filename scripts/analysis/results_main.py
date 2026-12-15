@@ -616,16 +616,24 @@ def runs_summary(records, b, conf, info, real: bool) -> dict:
             "dr10_text": "none" if not missing else f"models without records: {', '.join(missing)}"}
 
 
+def claude_arm_cost(ledger: list[dict]) -> float:
+    """Settled USD of the main Claude-arm chunks (task T5.6C) in the budget ledger. Smoke batches and the
+    positive-control chunk (task T5.6P) are excluded, matching the records counted in api.n_records. Notes are
+    compared with forward slashes, because chunks reserved on Windows were logged with backslash paths (D92)."""
+    ids = {r["job_id"] for r in ledger
+           if r.get("kind") == "reserve" and r.get("task") == "T5.6C"
+           and "claude/chunks/batches" in (r.get("note") or "").replace("\\", "/")}
+    return sum(float(r.get("actual_usd") or 0) for r in ledger if r.get("kind") == "settle" and r["job_id"] in ids)
+
+
 def api_summary(records, frame, conf, a, real: bool) -> dict:
     from vnsoc.run import api_batch
 
     ex = bf.exploratory_frame(frame)
     cl = [r for r in records if r["model"] in CLAUDE]
     if real:
-        led = _csv(ROOT / "state" / "budget_ledger.csv")
-        ids = {r["job_id"] for r in led if r["kind"] == "reserve" and "claude/chunks/batches" in (r["note"] or "")}
-        cost = sum(float(r["actual_usd"] or 0) for r in led if r["kind"] == "settle" and r["job_id"] in ids)
-        basis = "state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm"
+        cost = claude_arm_cost(_csv(ROOT / "state" / "budget_ledger.csv"))
+        basis = "state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm (task T5.6C)"
     else:
         cost = 0.0
         for m in CLAUDE:
