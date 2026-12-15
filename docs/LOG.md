@@ -307,3 +307,4 @@
 - 2026-12-15T00:24:20+07:00 · T5.8 XONG · Kiểm tra chất lượng lượt chạy + ghi phiên bản mô hình · results/tables/run_qa.csv (56 ô), results/model_versions.json; mô hình mở 100% ô đủ, lỗi 4/102.420; thiếu dòng đáp án cao nhất vistral A2 EN mẫu 37,4%, sailor2 bị cắt ở max_tokens đến 28,2% (A2 EN mẫu); GPU 19,63 giờ A10G (thời gian tường), Modal 29,16 USD, API 31,81 USD; mã vnsoc.run.qa
 - 2026-12-15T00:25:21+07:00 · T6.1 bắt đầu · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách
 - 2026-12-15T00:25:40+07:00 · T6.1 XONG · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách · 1.4.0 chính (D90), 1.3.5 kèm (g135.grade.*); 60.150 câu greedy, 4 lỗi; 85,4% câu ngắn tách bằng dòng đáp án, 1,6% bằng LLM; mẫu kiểm bộ tách 500 câu (Addendum 4 §14, bản sao ở review/parser_check): 27 lỗi (5,4%), DR9
+- 2026-12-15T01:31:58+07:00 · nén ngữ cảnh (auto); đang làm: không
