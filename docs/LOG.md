@@ -308,3 +308,12 @@
 - 2026-12-15T00:25:21+07:00 · T6.1 bắt đầu · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách
 - 2026-12-15T00:25:40+07:00 · T6.1 XONG · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách · 1.4.0 chính (D90), 1.3.5 kèm (g135.grade.*); 60.150 câu greedy, 4 lỗi; 85,4% câu ngắn tách bằng dòng đáp án, 1,6% bằng LLM; mẫu kiểm bộ tách 500 câu (Addendum 4 §14, bản sao ở review/parser_check): 27 lỗi (5,4%), DR9
 - 2026-12-15T01:31:58+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-16T02:46:56+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-16T03:55:42+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-16T04:18:53+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-16T04:45:48+07:00 · thêm task HG4.19 · Nộp Addendum 6 (nghiên cứu mở rộng, 11 mô hình) lên OSF — hạn đề xuất 18/12/2026
+- 2026-12-16T04:45:49+07:00 · thêm task T5.9 · Addendum 6: chạy 4 mô hình nhỏ trên laptop và ô MD của Claude
+- 2026-12-16T04:46:05+07:00 · thêm task HG5.10 · Hiếu chạy 7 mô hình lớn trên Kaggle và gửi tệp kết quả — hạn 31/12/2026
+- 2026-12-16T04:46:05+07:00 · thêm task T6.10 · Addendum 6: chấm một lần và phân tích E1–E4
+- 2026-12-16T04:53:59+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-16T04:54:50+07:00 · nén ngữ cảnh (auto); đang làm: không

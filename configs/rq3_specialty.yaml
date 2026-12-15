@@ -1,0 +1,22 @@
+# RQ3, comparator 5 (prereg §5.1.7): grouping by guideline specialty.
+# DEVIATION (docs/DECISIONS.md D96): the registration says the specialty category is "assigned from the catalogue
+# before any output"; it was never assigned. This map was written on 2026-12-16, AFTER the model outputs were graded,
+# from the frozen `disease` field of data/frozen/manifest_v1.jsonl only (no answer, label or rate was used to draw it).
+# Results that use it are labelled post hoc. One guideline belongs to one group; 25 guidelines, 6 groups.
+assigned_on: 2026-12-16
+assigned_before_outputs: false
+groups:
+  infectious_disease: ["1019/2025", "162/2024", "1740/2026", "1840/2025", "2760/2023", "2855/2024", "292/2024",
+                       "3377/2023", "5642/2015", "5968/2021", "6101/2019", "678/2025"]
+  cardiometabolic: ["1857/2022", "3192/2010", "3312/2024", "5481/2020", "2892/2022", "5904/2019"]
+  respiratory: ["2131/2026", "2147/2026"]
+  obstetric: ["1154/2024", "1470/2024"]
+  renal: ["2388/2024"]
+  emergency_toxicology: ["3610/2015", "TT51/2017"]
+labels:
+  infectious_disease: Infectious disease
+  cardiometabolic: Cardiometabolic disease and stroke
+  respiratory: Respiratory disease
+  obstetric: Obstetrics
+  renal: Kidney disease
+  emergency_toxicology: Emergency care and toxicology

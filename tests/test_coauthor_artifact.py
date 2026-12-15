@@ -235,7 +235,7 @@ def test_csv_round_trip_through_registered_importers(built, tmp_path):
 @pytest.mark.skipif(shutil.which("node") is None, reason="cần node")
 def test_incomplete_answers_rejected_like_the_importers(built, tmp_path):
     asg, asg_d = cc.read_csv(OD / "assignment.csv"), cc.read_csv(OD / "assignment_D.csv")
-    rv, d = "huong", built["huong"]
+    d = built["huong"]
     items, page = _load(d)
     by_part = {k: [p["item_id"] for p in items if p["part"] == k] for k in "ABCD"}
     skip = {by_part["A"][0], by_part["B"][3], by_part["D"][5]}

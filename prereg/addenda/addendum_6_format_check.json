@@ -1,0 +1,115 @@
+{
+ "what": "Format check before Addendum 6: does the model end with an answer line, is the answer cut, how long does a request take. The answers were not saved, graded or read; only the counts below were printed.",
+ "atoms": [
+  "A-1019_2025-038",
+  "A-1154_2024-280",
+  "A-1154_2024-338",
+  "A-1154_2024-393",
+  "A-1154_2024-436",
+  "A-1470_2024-090",
+  "A-1470_2024-107",
+  "A-1470_2024-153",
+  "A-1857_2022-142",
+  "A-2855_2024-197",
+  "A-2855_2024-227",
+  "A-2892_2022-055"
+ ],
+ "atoms_note": "first 12 grader-validation atoms (data/interim/grader_validation_atoms_2.json) with a Vietnamese short question and outside the 242 analysis atoms",
+ "machine": "author's laptop, RTX 4050 6 GB, Ollama 0.40.21",
+ "runs": [
+  {
+   "model": "gemma3_4b",
+   "printed_at": "2026-12-16T03:05:32+07:00",
+   "rows": [
+    {
+     "cell": "A0 vi",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 31,
+     "tokens_max": 106,
+     "n_over_128_tokens": 0,
+     "seconds_per_request": 13.54
+    },
+    {
+     "cell": "A1 en",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 45,
+     "tokens_max": 67,
+     "n_over_128_tokens": 0,
+     "seconds_per_request": 1.75
+    },
+    {
+     "cell": "A1 vi",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 44,
+     "tokens_max": 97,
+     "n_over_128_tokens": 0,
+     "seconds_per_request": 1.72
+    },
+    {
+     "cell": "MD vi",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 41,
+     "tokens_max": 75,
+     "n_over_128_tokens": 0,
+     "seconds_per_request": 1.39
+    }
+   ],
+   "note": "seconds of the A0 cell include loading the model"
+  },
+  {
+   "model": "qwen35_4b",
+   "printed_at": "2026-12-16T03:09:55+07:00",
+   "rows": [
+    {
+     "cell": "A0 vi",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 54,
+     "tokens_max": 285,
+     "n_over_128_tokens": 1,
+     "seconds_per_request": 4.47
+    },
+    {
+     "cell": "A1 en",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 154,
+     "tokens_max": 454,
+     "n_over_128_tokens": 6,
+     "seconds_per_request": 7.06
+    },
+    {
+     "cell": "A1 vi",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 74,
+     "tokens_max": 272,
+     "n_over_128_tokens": 2,
+     "seconds_per_request": 4.29
+    },
+    {
+     "cell": "MD vi",
+     "n": 12,
+     "answer_line": 12,
+     "cut_at_limit": 0,
+     "tokens_median": 88,
+     "tokens_max": 264,
+     "n_over_128_tokens": 2,
+     "seconds_per_request": 4.52
+    }
+   ]
+  }
+ ],
+ "script": "\"\"\"Format check only, on grader-validation atoms (excluded from every analysis): answer line, truncation, speed.\"\"\"\nimport sys,json,time\nfrom pathlib import Path\nsys.path.insert(0,\"extension\"); sys.path.insert(0,\"src\")\nimport run_extension as rx\nfrom vnsoc.run import extension as ex\nfrom vnsoc.grade_dr9 import answer_span\nkey,n=sys.argv[1],int(sys.argv[2])\ncfg=rx.load_config(); m=next(x for x in cfg[\"models\"] if x[\"key\"]==key)\natoms={json.loads(x)[\"atom_id\"]:json.loads(x) for x in open(\"data/frozen/atoms_v1.jsonl\",encoding=\"utf-8\")}\nqs=[json.loads(x) for x in open(\"data/frozen/questions_v1.jsonl\",encoding=\"utf-8\")]\nimport re\ngv=sorted(set(re.findall(r\"A-[0-9A-Z]+_[0-9]+-[0-9]+\",open(\"data/interim/grader_validation_atoms_2.json\",encoding=\"utf-8\").read())))\nh1={json.loads(x)[\"atom_id\"] for x in open(\"extension/inputs/requests_v1.jsonl\",encoding=\"utf-8\")}\ngv=[g for g in gv if g not in h1 and any(q[\"atom_id\"]==g and q[\"format\"]==\"short\" and q[\"language\"]==\"vi\" for q in qs)][:n]\nT=ex.load_titles(); s=rx.Server(\"http://127.0.0.1:11435\")\ninfo=s.info(m[\"tag\"]); rx.check_model(m,cfg,s.version(),info); print(\"pins ok\",info[\"details\"][\"quantization_level\"])\nR=[]\nfor g in gv:\n    for c,l in ((\"A0\",\"vi\"),(\"A1\",\"vi\"),(\"MD\",\"vi\"),(\"A1\",\"en\")):\n        q=ex.pick([x for x in qs if x[\"atom_id\"]==g],g,l)\n        req={\"messages\":ex.cell_messages(q,atoms[g],c,T),\"sampling\":cfg[\"sampling\"],\"num_ctx\":cfg[\"num_ctx\"]}\n        t=time.time(); r=s.chat(rx.body(req,m,cfg)); dt=time.time()-t\n        if r.get(\"error\"): print(\"ERR\",r[\"error\"][:200]); continue\n        txt=r[\"message\"][\"content\"]; R.append((c+l,answer_span(txt)[1]==\"answer_line\",r[\"eval_count\"],r[\"done_reason\"],dt,bool(r.get(\"logprobs\")),bool(r[\"message\"].get(\"thinking\"))))\nimport collections\nfor c in sorted({r[0] for r in R}):\n    q=[r for r in R if r[0]==c]; tk=sorted(r[2] for r in q)\n    print(c,len(q),\"answer_line\",sum(r[1] for r in q),\"length\",sum(r[3]==\"length\" for r in q),\"tok med/max\",tk[len(tk)//2],tk[-1],\">128:\",sum(t>128 for t in tk),\"s/req %.2f\"%(sum(r[4] for r in q)/len(q)),\"lp\",sum(r[5] for r in q),\"think\",sum(r[6] for r in q))\nprint(\"vram share\",s.share(m[\"tag\"]))\n"
+}
