@@ -6,7 +6,7 @@
   "n_boot": 10000,
   "rq3_splits": 500,
   "rerandomisations": 500,
-  "generated": "2026-12-14T23:57:16"
+  "generated": "2026-12-15T19:06:40"
  },
  "collect": {
   "seconds_open": 0.0,
@@ -57,7 +57,7 @@
   "n_grader_recursion": 0,
   "grader_recursion_run_ids": [],
   "n_graded": 102420,
-  "grading_per_s": 511.1
+  "grading_per_s": 512.6
  },
  "needs_llm_worklist": {
   "n": 0,
@@ -7942,8 +7942,8 @@
  },
  "api": {
   "n_records": 24060,
-  "cost_usd": 0,
-  "cost_basis": "state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm",
+  "cost_usd": 31.1799,
+  "cost_basis": "state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm (task T5.6C)",
   "models": {
    "claude_haiku_5_5": {
     "h1": {
@@ -8394,16 +8394,16 @@
   "text": "dependent on an analysis choice: the registered rule rejected, but the symmetric strict L4 had a lower limit of Δ at or below zero"
  },
  "timings": {
-  "collect": 1.6,
-  "load_frozen": 2.0,
-  "frame": 200.4,
+  "collect": 2.1,
+  "load_frozen": 2.5,
+  "frame": 199.8,
   "save_frame": 0.9,
   "audit_draw": 0.7,
-  "registered": 16.7,
-  "sensitivity": 43.3,
+  "registered": 17.0,
+  "sensitivity": 42.8,
   "label_audit": 1.9,
-  "describe": 3.8,
-  "glmm": 484.8,
-  "keys": 0.2
+  "describe": 3.9,
+  "glmm": 480.6,
+  "keys": 0.0
  }
 }

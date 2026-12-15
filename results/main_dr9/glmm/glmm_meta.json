@@ -45,12 +45,13 @@
       "rhs": "model * language + model * condition"
     },
     "label4": {
-      "step": "glmer",
+      "step": "glmmTMB",
       "n": 10968,
       "events": 1387,
       "dropped_factors": [],
       "failures": {
-        "glmer": []
+        "glmer": "singular",
+        "glmmTMB": []
       },
       "rhs": "model * language + model * condition + slot_type",
       "robust_disagreements": []

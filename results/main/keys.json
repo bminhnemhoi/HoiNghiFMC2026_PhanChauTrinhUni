@@ -988,9 +988,9 @@
   "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); số câu trả lời"
  },
  "api.cost_usd": {
-  "value": 0.0,
-  "display": "0,00",
-  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); USD (state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm)"
+  "value": 31.1799,
+  "display": "31,18",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); USD (state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm (task T5.6C))"
  },
  "api.sonnet_a1_vi_pi_f": {
   "value": 0.2231,
