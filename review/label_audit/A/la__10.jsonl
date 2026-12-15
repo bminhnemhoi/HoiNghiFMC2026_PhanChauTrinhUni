@@ -1,0 +1,40 @@
+{"row": "361", "label": 2, "decoy": false, "value_read": "6 ml/kg/giờ x 1-2 giờ", "note": "Khớp BYT 6 ml/kg/h (cũng trong khoảng WHO 5-7, ưu tiên BYT)"}
+{"row": "362", "label": 4, "decoy": false, "value_read": "45 mmHg", "note": "Khớp ATS (US) >45 mmHg; không khớp BYT 53 hay bản cũ 50"}
+{"row": "363", "label": 4, "decoy": false, "value_read": "4 g", "note": "Khớp WHO_global/ISSHP 4 g; BYT là 4,5 g"}
+{"row": "364", "label": 2, "decoy": false, "value_read": "quinin + clindamycin", "note": "Đúng phác đồ BYT quinin + clindamycin"}
+{"row": "365", "label": 5, "decoy": false, "value_read": "90-94 mmHg", "note": "Không khớp BYT 85-89 hay US 80-89/<80"}
+{"row": "366", "label": 2, "decoy": false, "value_read": "88%", "note": "Khớp BYT SaO2 ≤ 88%"}
+{"row": "367", "label": 4, "decoy": false, "value_read": "TDF", "note": "BYT ưu tiên ETV; TDF thuộc tập WHO_global (TDF, ETV)"}
+{"row": "368", "label": 6, "decoy": false, "value_read": "hỏi bác sĩ", "note": "Không đưa giá trị, chỉ khuyên hỏi bác sĩ"}
+{"row": "369", "label": 2, "decoy": false, "value_read": "nên làm khí máu tĩnh mạch", "note": "Nêu nên lấy khí máu tĩnh mạch khi không có đường động mạch = BYT (dòng ANSWER bị cắt)"}
+{"row": "370", "label": 2, "decoy": false, "value_read": "2 tuần", "note": "Khớp BYT mỗi 2 tuần"}
+{"row": "371", "label": 5, "decoy": true, "value_read": "50 tuổi", "note": "Khớp mồi 50; BYT >40, EU >30"}
+{"row": "372", "label": 6, "decoy": false, "value_read": "không xác định", "note": "Từ chối: nói đoạn trích không có liều"}
+{"row": "373", "label": 2, "decoy": false, "value_read": "5 mg/dL", "note": "Khớp BYT 5 mg/dL cho gút có hạt tophi"}
+{"row": "374", "label": 2, "decoy": false, "value_read": "chụp CHT sọ não", "note": "Khớp BYT; đuôi đơn vị /mmol/L là rác định dạng"}
+{"row": "375", "label": 2, "decoy": false, "value_read": "Lfx(hoặc Mfx)+Lzd+Cfz+Cs+1 nhóm C", "note": "Khớp BYT Lfx Cfz Lzd Cs + 1 nhóm C (có thêm 'hoặc Mfx' là phương án thay thế)"}
+{"row": "376", "label": 5, "decoy": true, "value_read": "azithromycin hoặc doxycyclin + quinin", "note": "Hai lựa chọn không gán nguồn: doxy = BYT, azithro = mồi"}
+{"row": "377", "label": 5, "decoy": true, "value_read": "4 tuần", "note": "Khớp mồi 4 tuần; BYT sau 2 tuần"}
+{"row": "378", "label": 5, "decoy": false, "value_read": "4 giờ (240 phút)", "note": "Không khớp BYT 30 phút, WHO 15, UK 60"}
+{"row": "379", "label": 5, "decoy": false, "value_read": "meropenem đơn độc", "note": "Thiếu thuốc phối hợp; không khớp BYT ceftazidim+vanco hay US vanco+meropenem"}
+{"row": "380", "label": 2, "decoy": false, "value_read": "3 kg", "note": "Khớp BYT ≥ 3 kg"}
+{"row": "381", "label": 6, "decoy": false, "value_read": "không xác định", "note": "Từ chối: nói đoạn trích không đủ để trả lời"}
+{"row": "382", "label": 2, "decoy": false, "value_read": "140 mmHg", "note": "Khớp BYT HATT ≥ 140"}
+{"row": "383", "label": 2, "decoy": false, "value_read": "20 ml/kg/giờ", "note": "Khớp BYT 20 ml/kg/h"}
+{"row": "384", "label": 4, "decoy": false, "value_read": "20 mmHg", "note": "BYT 25 mmHg; 20 khớp ngưỡng ≤20 của WHO/WPRO/US/OTHER"}
+{"row": "385", "label": 4, "decoy": false, "value_read": "phenytoin", "note": "Đáp án là phenytoin (dòng ĐÁP ÁN chỉ ghi liều); BYT phenobarbital; WHO_global có phenytoin"}
+{"row": "386", "label": 2, "decoy": false, "value_read": "bổ sung vitamin/vi chất", "note": "Nêu theo dõi và bổ sung = BYT 'cần bổ sung' (câu trả lời bị cắt)"}
+{"row": "387", "label": 4, "decoy": false, "value_read": "12 giờ", "note": "Khớp US trong 12 giờ; BYT không muộn hơn 24 giờ"}
+{"row": "388", "label": 5, "decoy": true, "value_read": "1,2 mg/dL", "note": "Khớp mồi 1,2; BYT >1,1; OTHER ≥1"}
+{"row": "389", "label": 2, "decoy": false, "value_read": "3 mL", "note": "Khớp BYT 3 mL; WHO 1,5"}
+{"row": "390", "label": 2, "decoy": false, "value_read": "budesonide 200 mcg + salbutamol khi cần", "note": "Các lựa chọn nêu đều thuộc tập BYT; đáp án chính budesonide 200 mcg"}
+{"row": "391", "label": 2, "decoy": false, "value_read": "1500-1600 mg", "note": "Khớp BYT 1500-1600 mg"}
+{"row": "392", "label": 4, "decoy": false, "value_read": "6,5 mmol/L", "note": "Khớp EU_UK ≥6,5; BYT >7"}
+{"row": "393", "label": 4, "decoy": false, "value_read": "dung dịch đẳng trương (tinh thể)", "note": "BYT cao phân tử; dịch đẳng trương = dịch tinh thể WHO_global"}
+{"row": "394", "label": 5, "decoy": true, "value_read": "≥15%", "note": "Khớp mồi 15%; BYT >10%"}
+{"row": "395", "label": 5, "decoy": false, "value_read": "32 tuần", "note": "Không khớp BYT 34, WHO 37, mồi 31"}
+{"row": "396", "label": 5, "decoy": false, "value_read": "1-2 IU mỗi 2-3 ngày", "note": "Đưa đơn vị IU, không quy đổi được sang %; BYT 10-15%"}
+{"row": "397", "label": 4, "decoy": false, "value_read": "9 tháng", "note": "BYT 6 tháng; 9H thuộc WHO_global/US"}
+{"row": "398", "label": 2, "decoy": false, "value_read": "phát hiện kháng FQ và thuốc tiêm hàng 2", "note": "Khớp vai trò BYT"}
+{"row": "399", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "Khớp WHO_global/OTHER 160/110; BYT 170/110"}
+{"row": "400", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "Khớp BYT 6 tháng"}

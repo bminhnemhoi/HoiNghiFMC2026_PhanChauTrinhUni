@@ -520,3 +520,19 @@ def test_glmm_stage_reports_missing_r(drv, monkeypatch, tmp_path):
                          "run_id": ["a|short|vi|A1|qwen3_8b|0#0"]})
     r = drv.glmm(conf, FZ(), tmp_path / "out", tmp_path / "work")
     assert r["computed"] is False and r["n_rows"] == 1 and r["ref_slot"] == "dose"
+
+
+def test_claude_arm_cost_counts_windows_paths_and_only_main_chunks():
+    """D92: reserve notes written on Windows use backslashes; smoke and positive-control chunks are excluded."""
+    drv = _load("scripts/analysis/results_main.py", "results_main_driver_cost")
+    led = [
+        {"job_id": "a", "task": "T5.6C", "kind": "reserve", "note": r"D:\x\data\runs\claude\chunks\batches\c000.jsonl", "actual_usd": ""},
+        {"job_id": "a", "task": "", "kind": "settle", "note": "", "actual_usd": "1.25"},
+        {"job_id": "b", "task": "T5.6C", "kind": "reserve", "note": "data/runs/claude/chunks/batches/c001.jsonl", "actual_usd": ""},
+        {"job_id": "b", "task": "", "kind": "settle", "note": "", "actual_usd": "0.75"},
+        {"job_id": "s", "task": "T5.6C", "kind": "reserve", "note": "data/runs/claude/smoke/batches/x.jsonl", "actual_usd": ""},
+        {"job_id": "s", "task": "", "kind": "settle", "note": "", "actual_usd": "9"},
+        {"job_id": "p", "task": "T5.6P", "kind": "reserve", "note": r"data\runs\claude\chunks\batches\c007.jsonl", "actual_usd": ""},
+        {"job_id": "p", "task": "", "kind": "settle", "note": "", "actual_usd": "5"},
+    ]
+    assert drv.claude_arm_cost(led) == pytest.approx(2.0)

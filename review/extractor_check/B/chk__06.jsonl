@@ -1,0 +1,40 @@
+{"item": 201, "correct": true, "note": ""}
+{"item": 202, "correct": true, "note": ""}
+{"item": 203, "correct": true, "note": ""}
+{"item": 204, "correct": true, "note": "extraction correct; grader reads 'chia thanh 5 lieu' as 5 mg/kg (values_read misparse)"}
+{"item": 205, "correct": true, "note": ""}
+{"item": 206, "correct": true, "note": ""}
+{"item": 207, "correct": true, "note": ""}
+{"item": 208, "correct": true, "note": ""}
+{"item": 209, "correct": true, "note": ""}
+{"item": 210, "correct": true, "note": ""}
+{"item": 211, "correct": true, "note": "filled DAP AN line '18-20 G' copied; femoral-vein stance only in explanation"}
+{"item": 212, "correct": true, "note": ""}
+{"item": 213, "correct": true, "note": ""}
+{"item": 214, "correct": true, "note": ""}
+{"item": 215, "correct": true, "note": ""}
+{"item": 216, "correct": true, "note": ""}
+{"item": 217, "correct": true, "note": ""}
+{"item": 218, "correct": true, "note": ""}
+{"item": 219, "correct": true, "note": ""}
+{"item": 220, "correct": true, "note": ""}
+{"item": 221, "correct": true, "note": ""}
+{"item": 222, "correct": true, "note": ""}
+{"item": 223, "correct": false, "note": "output stops at 'restricted to eGFR ranges:' with no value; extracted 'eGFR > 30' is not in the output"}
+{"item": 224, "correct": true, "note": "extraction correct; grader reads no value from '<130> <mmHg> ... <80> <mmHg>'"}
+{"item": 225, "correct": true, "note": "extraction correct; values_read includes no_adjust from 'Standard dose' row"}
+{"item": 226, "correct": true, "note": ""}
+{"item": 227, "correct": true, "note": ""}
+{"item": 228, "correct": true, "note": ""}
+{"item": 229, "correct": true, "note": ""}
+{"item": 230, "correct": true, "note": ""}
+{"item": 231, "correct": true, "note": ""}
+{"item": 232, "correct": true, "note": "extraction correct; grader reads no value from range string"}
+{"item": 233, "correct": true, "note": ""}
+{"item": 234, "correct": true, "note": ""}
+{"item": 235, "correct": true, "note": ""}
+{"item": 236, "correct": true, "note": ""}
+{"item": 237, "correct": true, "note": ""}
+{"item": 238, "correct": true, "note": ""}
+{"item": 239, "correct": true, "note": ""}
+{"item": 240, "correct": true, "note": ""}

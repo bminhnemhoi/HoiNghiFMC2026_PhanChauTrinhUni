@@ -1,0 +1,20 @@
+{"item": 481, "correct": false, "note": "Model's explicit final line 'ANSWER: 0 mcg/dL' is a filled value (not template/question repeat); extractor took prose sentence instead and omitted it. values_read also reads both indicated and not_indicated from the negated sentence."}
+{"item": 482, "correct": true, "note": "Main choices 6g loading + 2g/h kept; parenthetical alternatives omitted. values_read empty (grader reads nothing from correct string)."}
+{"item": 483, "correct": true, "note": ""}
+{"item": 484, "correct": true, "note": "Output is garbage citation text, no value."}
+{"item": 485, "correct": true, "note": "Output truncated at '>>3' right after computing 3.6; 3.6 is the model's computed result (borderline: final visible token '3')."}
+{"item": 486, "correct": true, "note": ""}
+{"item": 487, "correct": true, "note": "Three age-group values, none chosen; all kept (rule 2)."}
+{"item": 488, "correct": true, "note": "ĐÁP ÁN line only repeats the question regimen; prose verdict 'được khuyến nghị' used (rule 3)."}
+{"item": 489, "correct": true, "note": "values_read empty although string has 150 minutes/day."}
+{"item": 490, "correct": true, "note": ""}
+{"item": 491, "correct": true, "note": "Headline answer 5 mg/kg; parenthetical 5-6 mg/kg elaboration not included (borderline)."}
+{"item": 492, "correct": true, "note": "ĐÁP ÁN line filled with 1B; unfilled '<đơn vị>' remnant dropped."}
+{"item": 493, "correct": true, "note": "Model says no recommendation in guidelines; no value."}
+{"item": 494, "correct": true, "note": "values_read empty although string has 4.0–7.0 mmol/L (unit mismatch with question)."}
+{"item": 495, "correct": true, "note": "15 mL comes from the question but the model itself stated it as its answer."}
+{"item": 496, "correct": true, "note": "Prose version of ANSWER '7-10 days'; same value."}
+{"item": 497, "correct": true, "note": "Strategy kept; ANSWER line truncated, doses not needed for strategy question."}
+{"item": 498, "correct": true, "note": "Only value the model gives (truncated output)."}
+{"item": 499, "correct": true, "note": ""}
+{"item": 500, "correct": true, "note": "Two thresholds listed, none chosen; both kept."}

@@ -1,0 +1,538 @@
+{
+ "gtfeng.pooled.n_responses": {
+  "value": 726,
+  "display": "726",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; số câu trả lời H1 của ô (mẫu số của π_f)"
+ },
+ "gtfeng.pooled.n_wrong": {
+  "value": 511,
+  "display": "511",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; số câu nhãn 3–5 (mọi kiểu giá trị)"
+ },
+ "gtfeng.pooled.n_items": {
+  "value": 299,
+  "display": "299",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; số câu sai đưa vào O và N (num/bp, một giá trị, I_k khác rỗng)"
+ },
+ "gtfeng.pooled.n_excluded": {
+  "value": 212,
+  "display": "212",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; câu sai bị loại (drugs/cat/schedule, nhiều giá trị, I_k rỗng)"
+ },
+ "gtfeng.pooled.delta": {
+  "value": 0.1102,
+  "display": "0,110",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; Δ = π_f − π_d (ước lượng điểm, cùng công thức confirmatory.h1_delta)"
+ },
+ "gtfeng.pooled.o": {
+  "value": 97,
+  "display": "97",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O = số câu sai grounded in F"
+ },
+ "gtfeng.pooled.n": {
+  "value": 22.3167,
+  "display": "22,3",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.pooled.e": {
+  "value": 74.6833,
+  "display": "74,7",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; E = O − N"
+ },
+ "gtfeng.pooled.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.pooled.o_share": {
+  "value": 0.1336,
+  "display": "0,134",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O / số câu trả lời H1 của ô (đặt cạnh π_f)"
+ },
+ "gtfeng.pooled.n_share": {
+  "value": 0.0307,
+  "display": "0,031",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N / số câu trả lời H1 của ô"
+ },
+ "gtfeng.pooled.o_ci": {
+  "value": [
+   72.0,
+   124.0
+  ],
+  "display": "72,0–124,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của O (B = 10000)"
+ },
+ "gtfeng.pooled.n_ci": {
+  "value": [
+   15.6979,
+   30.0477
+  ],
+  "display": "15,7–30,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của N (B = 10000)"
+ },
+ "gtfeng.pooled.e_ci": {
+  "value": [
+   48.8957,
+   101.9618
+  ],
+  "display": "48,9–102,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của E (B = 10000)"
+ },
+ "gtfeng.pooled.superseded.o": {
+  "value": 1,
+  "display": "1",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; O = số câu sai grounded in F"
+ },
+ "gtfeng.pooled.superseded.n": {
+  "value": 0.2222,
+  "display": "0,2",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.pooled.superseded.e": {
+  "value": 0.7778,
+  "display": "0,8",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; E = O − N"
+ },
+ "gtfeng.pooled.superseded.p": {
+  "value": 0.2126,
+  "display": "0,213",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.pooled.any.o": {
+  "value": 98,
+  "display": "98",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; O = số câu sai grounded in F"
+ },
+ "gtfeng.pooled.any.n": {
+  "value": 22.5389,
+  "display": "22,5",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.pooled.any.e": {
+  "value": 75.4611,
+  "display": "75,5",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; E = O − N"
+ },
+ "gtfeng.pooled.any.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.pooled.strict.o": {
+  "value": 50,
+  "display": "50",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy strict; họ F = foreign; O"
+ },
+ "gtfeng.pooled.strict.n": {
+  "value": 16.2401,
+  "display": "16,2",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy strict; họ F = foreign; N"
+ },
+ "gtfeng.pooled.strict.e": {
+  "value": 33.7599,
+  "display": "33,8",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy strict; họ F = foreign; E = O − N"
+ },
+ "gtfeng.pooled.strict.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy strict; họ F = foreign; P hoán vị"
+ },
+ "gtfeng.pooled.exact.o": {
+  "value": 89,
+  "display": "89",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy exact; họ F = foreign; O"
+ },
+ "gtfeng.pooled.exact.n": {
+  "value": 18.8294,
+  "display": "18,8",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy exact; họ F = foreign; N"
+ },
+ "gtfeng.pooled.exact.e": {
+  "value": 70.1706,
+  "display": "70,2",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy exact; họ F = foreign; E = O − N"
+ },
+ "gtfeng.pooled.exact.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy exact; họ F = foreign; P hoán vị"
+ },
+ "gtfeng.pooled.round.o": {
+  "value": 97,
+  "display": "97",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy round; họ F = foreign; O"
+ },
+ "gtfeng.pooled.round.n": {
+  "value": 29.6306,
+  "display": "29,6",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy round; họ F = foreign; N"
+ },
+ "gtfeng.pooled.round.e": {
+  "value": 67.3694,
+  "display": "67,4",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy round; họ F = foreign; E = O − N"
+ },
+ "gtfeng.pooled.round.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); gộp 3 mô hình chính; câu sai A1-VI tập H1, num/bp, một giá trị; độ nhạy round; họ F = foreign; P hoán vị"
+ },
+ "gtfeng.qwen3_8b.n_responses": {
+  "value": 242,
+  "display": "242",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu trả lời H1 của ô (mẫu số của π_f)"
+ },
+ "gtfeng.qwen3_8b.n_wrong": {
+  "value": 162,
+  "display": "162",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu nhãn 3–5 (mọi kiểu giá trị)"
+ },
+ "gtfeng.qwen3_8b.n_items": {
+  "value": 105,
+  "display": "105",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu sai đưa vào O và N (num/bp, một giá trị, I_k khác rỗng)"
+ },
+ "gtfeng.qwen3_8b.n_excluded": {
+  "value": 57,
+  "display": "57",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; câu sai bị loại (drugs/cat/schedule, nhiều giá trị, I_k rỗng)"
+ },
+ "gtfeng.qwen3_8b.delta": {
+  "value": 0.157,
+  "display": "0,157",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; Δ = π_f − π_d (ước lượng điểm, cùng công thức confirmatory.h1_delta)"
+ },
+ "gtfeng.qwen3_8b.o": {
+  "value": 35,
+  "display": "35",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O = số câu sai grounded in F"
+ },
+ "gtfeng.qwen3_8b.n": {
+  "value": 8.2591,
+  "display": "8,3",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.qwen3_8b.e": {
+  "value": 26.7409,
+  "display": "26,7",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; E = O − N"
+ },
+ "gtfeng.qwen3_8b.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.qwen3_8b.o_share": {
+  "value": 0.1446,
+  "display": "0,145",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O / số câu trả lời H1 của ô (đặt cạnh π_f)"
+ },
+ "gtfeng.qwen3_8b.n_share": {
+  "value": 0.0341,
+  "display": "0,034",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N / số câu trả lời H1 của ô"
+ },
+ "gtfeng.qwen3_8b.o_ci": {
+  "value": [
+   23.0,
+   48.0
+  ],
+  "display": "23,0–48,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của O (B = 10000)"
+ },
+ "gtfeng.qwen3_8b.n_ci": {
+  "value": [
+   5.3102,
+   11.721
+  ],
+  "display": "5,3–11,7",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của N (B = 10000)"
+ },
+ "gtfeng.qwen3_8b.e_ci": {
+  "value": [
+   14.3526,
+   40.4842
+  ],
+  "display": "14,4–40,5",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của E (B = 10000)"
+ },
+ "gtfeng.qwen3_8b.superseded.o": {
+  "value": 0,
+  "display": "0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; O = số câu sai grounded in F"
+ },
+ "gtfeng.qwen3_8b.superseded.n": {
+  "value": 0.1111,
+  "display": "0,1",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.qwen3_8b.superseded.e": {
+  "value": -0.1111,
+  "display": "−0,1",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; E = O − N"
+ },
+ "gtfeng.qwen3_8b.superseded.p": {
+  "value": 1.0,
+  "display": "1,000",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.qwen3_8b.any.o": {
+  "value": 35,
+  "display": "35",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; O = số câu sai grounded in F"
+ },
+ "gtfeng.qwen3_8b.any.n": {
+  "value": 8.3702,
+  "display": "8,4",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.qwen3_8b.any.e": {
+  "value": 26.6298,
+  "display": "26,6",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; E = O − N"
+ },
+ "gtfeng.qwen3_8b.any.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); qwen3_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.sailor2_8b.n_responses": {
+  "value": 242,
+  "display": "242",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu trả lời H1 của ô (mẫu số của π_f)"
+ },
+ "gtfeng.sailor2_8b.n_wrong": {
+  "value": 176,
+  "display": "176",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu nhãn 3–5 (mọi kiểu giá trị)"
+ },
+ "gtfeng.sailor2_8b.n_items": {
+  "value": 100,
+  "display": "100",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu sai đưa vào O và N (num/bp, một giá trị, I_k khác rỗng)"
+ },
+ "gtfeng.sailor2_8b.n_excluded": {
+  "value": 76,
+  "display": "76",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; câu sai bị loại (drugs/cat/schedule, nhiều giá trị, I_k rỗng)"
+ },
+ "gtfeng.sailor2_8b.delta": {
+  "value": 0.0455,
+  "display": "0,045",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; Δ = π_f − π_d (ước lượng điểm, cùng công thức confirmatory.h1_delta)"
+ },
+ "gtfeng.sailor2_8b.o": {
+  "value": 32,
+  "display": "32",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O = số câu sai grounded in F"
+ },
+ "gtfeng.sailor2_8b.n": {
+  "value": 7.431,
+  "display": "7,4",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.sailor2_8b.e": {
+  "value": 24.569,
+  "display": "24,6",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; E = O − N"
+ },
+ "gtfeng.sailor2_8b.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.sailor2_8b.o_share": {
+  "value": 0.1322,
+  "display": "0,132",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O / số câu trả lời H1 của ô (đặt cạnh π_f)"
+ },
+ "gtfeng.sailor2_8b.n_share": {
+  "value": 0.0307,
+  "display": "0,031",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N / số câu trả lời H1 của ô"
+ },
+ "gtfeng.sailor2_8b.o_ci": {
+  "value": [
+   21.0,
+   44.0
+  ],
+  "display": "21,0–44,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của O (B = 10000)"
+ },
+ "gtfeng.sailor2_8b.n_ci": {
+  "value": [
+   4.9833,
+   10.185
+  ],
+  "display": "5,0–10,2",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của N (B = 10000)"
+ },
+ "gtfeng.sailor2_8b.e_ci": {
+  "value": [
+   13.24,
+   37.0858
+  ],
+  "display": "13,2–37,1",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của E (B = 10000)"
+ },
+ "gtfeng.sailor2_8b.superseded.o": {
+  "value": 1,
+  "display": "1",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; O = số câu sai grounded in F"
+ },
+ "gtfeng.sailor2_8b.superseded.n": {
+  "value": 0.0,
+  "display": "0,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.sailor2_8b.superseded.e": {
+  "value": 1.0,
+  "display": "1,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; E = O − N"
+ },
+ "gtfeng.sailor2_8b.superseded.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.sailor2_8b.any.o": {
+  "value": 33,
+  "display": "33",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; O = số câu sai grounded in F"
+ },
+ "gtfeng.sailor2_8b.any.n": {
+  "value": 7.431,
+  "display": "7,4",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.sailor2_8b.any.e": {
+  "value": 25.569,
+  "display": "25,6",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; E = O − N"
+ },
+ "gtfeng.sailor2_8b.any.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); sailor2_8b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.vistral_7b.n_responses": {
+  "value": 242,
+  "display": "242",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu trả lời H1 của ô (mẫu số của π_f)"
+ },
+ "gtfeng.vistral_7b.n_wrong": {
+  "value": 173,
+  "display": "173",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu nhãn 3–5 (mọi kiểu giá trị)"
+ },
+ "gtfeng.vistral_7b.n_items": {
+  "value": 94,
+  "display": "94",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; số câu sai đưa vào O và N (num/bp, một giá trị, I_k khác rỗng)"
+ },
+ "gtfeng.vistral_7b.n_excluded": {
+  "value": 79,
+  "display": "79",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; câu sai bị loại (drugs/cat/schedule, nhiều giá trị, I_k rỗng)"
+ },
+ "gtfeng.vistral_7b.delta": {
+  "value": 0.1281,
+  "display": "0,128",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; Δ = π_f − π_d (ước lượng điểm, cùng công thức confirmatory.h1_delta)"
+ },
+ "gtfeng.vistral_7b.o": {
+  "value": 30,
+  "display": "30",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O = số câu sai grounded in F"
+ },
+ "gtfeng.vistral_7b.n": {
+  "value": 6.6266,
+  "display": "6,6",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.vistral_7b.e": {
+  "value": 23.3734,
+  "display": "23,4",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; E = O − N"
+ },
+ "gtfeng.vistral_7b.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.vistral_7b.o_share": {
+  "value": 0.124,
+  "display": "0,124",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; O / số câu trả lời H1 của ô (đặt cạnh π_f)"
+ },
+ "gtfeng.vistral_7b.n_share": {
+  "value": 0.0274,
+  "display": "0,027",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; N / số câu trả lời H1 của ô"
+ },
+ "gtfeng.vistral_7b.o_ci": {
+  "value": [
+   19.0,
+   42.0
+  ],
+  "display": "19,0–42,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của O (B = 10000)"
+ },
+ "gtfeng.vistral_7b.n_ci": {
+  "value": [
+   4.4869,
+   9.0091
+  ],
+  "display": "4,5–9,0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của N (B = 10000)"
+ },
+ "gtfeng.vistral_7b.e_ci": {
+  "value": [
+   12.4595,
+   35.3994
+  ],
+  "display": "12,5–35,4",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = foreign; KTC 95% bootstrap phân vị theo họ xung đột của E (B = 10000)"
+ },
+ "gtfeng.vistral_7b.superseded.o": {
+  "value": 0,
+  "display": "0",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; O = số câu sai grounded in F"
+ },
+ "gtfeng.vistral_7b.superseded.n": {
+  "value": 0.1111,
+  "display": "0,1",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.vistral_7b.superseded.e": {
+  "value": -0.1111,
+  "display": "−0,1",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; E = O − N"
+ },
+ "gtfeng.vistral_7b.superseded.p": {
+  "value": 1.0,
+  "display": "1,000",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = superseded; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ },
+ "gtfeng.vistral_7b.any.o": {
+  "value": 30,
+  "display": "30",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; O = số câu sai grounded in F"
+ },
+ "gtfeng.vistral_7b.any.n": {
+  "value": 6.7377,
+  "display": "6,7",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; N = Σ tỉ lệ giá trị lân cận grounded in F"
+ },
+ "gtfeng.vistral_7b.any.e": {
+  "value": 23.2623,
+  "display": "23,3",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; E = O − N"
+ },
+ "gtfeng.vistral_7b.any.p": {
+  "value": 0.0,
+  "display": "<0,001",
+  "note": "GT-FENG Rule 7 (khám phá; Feng 2026 §4.2; configs/gtfeng.yaml); vistral_7b; câu sai A1-VI tập H1, num/bp, một giá trị; họ F = any; tỉ lệ trong P = 10000 lần nhiễu có số câu grounded ≥ O"
+ }
+}

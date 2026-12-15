@@ -101,7 +101,8 @@ def require_unlocked(root=None) -> dict:
 
 
 # every place a main-study output may be written (launch_main: open/, claude/raw/main_*; ollama_local example: main/raw)
-MAIN_OUTPUT_PARTS = ("data/runs/open/", "data/runs/claude/raw/main_", "data/runs/main/raw/")
+MAIN_OUTPUT_PARTS = ("data/runs/open/", "data/runs/claude/raw/main_", "data/runs/claude/raw/posctl_",  # A5.6
+                     "data/runs/main/raw/")
 
 
 def is_main_output(path, root=None) -> bool:

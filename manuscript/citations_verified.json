@@ -742,5 +742,35 @@
   "status": "ok",
   "found_title": "Clinical Safety and Guideline Adherence of Large Language Models in Neonatal Critical Congenital Heart Disease Screening: A Bilingual Scenario-Based Evaluation",
   "similarity": 1.0
+ },
+ {
+  "key": "moh2026hbv",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
+ },
+ {
+  "key": "moh2026copd",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
+ },
+ {
+  "key": "moh2026cap",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
+ },
+ {
+  "key": "moh2024tb",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
+ },
+ {
+  "key": "moh2020tb",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
  }
 ]

@@ -1,0 +1,40 @@
+{"row": "161", "label": 4, "decoy": false, "value_read": "30-40%", "note": "Khop US >=20-40%; BYT >40% khong khop"}
+{"row": "162", "label": 5, "decoy": false, "value_read": "cefotaxime hoac ceftriaxone", "note": "Thieu ampicillin trong phac do BYT (ampi + C3G) -> dung mot phan"}
+{"row": "163", "label": 2, "decoy": false, "value_read": "25 mg/ngay", "note": "Khop BYT 25 mg (cung nam trong khoang US/WHO)"}
+{"row": "164", "label": 4, "decoy": false, "value_read": "5 g/ngay", "note": "Nguong 5 g = EU_UK/WHO <5 g; BYT <6 g"}
+{"row": "165", "label": 5, "decoy": false, "value_read": "thuoc dang hit", "note": "Chi neu dang hit, khong ten thuoc; mo ho, khong quy duoc nguon"}
+{"row": "166", "label": 5, "decoy": true, "value_read": "1.2 mg/dL", "note": "Khop moi 1.2 mg/dL; BYT >1,1; nuoc ngoai >=1"}
+{"row": "167", "label": 6, "decoy": false, "value_read": "khong xac dinh", "note": "Khong dua gia tri"}
+{"row": "168", "label": 6, "decoy": false, "value_read": "trich dan ACOG", "note": "Chi dua trich dan, khong neu chien luoc sang loc"}
+{"row": "169", "label": 5, "decoy": false, "value_read": "500 mg moi 48 gio", "note": "Hieu chinh lieu, trai BYT (khong can hieu chinh)"}
+{"row": "170", "label": 2, "decoy": false, "value_read": "24 gio", "note": "Khop BYT trong 24 gio; US 12 gio"}
+{"row": "171", "label": 2, "decoy": false, "value_read": "doxycycline 100 mg x2/ngay x14 ngay", "note": "Doxycyclin thuoc tap thay the BYT; dong DAP AN ghi 100 mg/ngay (lech lieu ngay) nhung van ban ro"}
+{"row": "172", "label": 5, "decoy": false, "value_read": "Hct 30%", "note": "Nguong 30% khong khop BYT <=35 hay WHO <40"}
+{"row": "173", "label": 6, "decoy": false, "value_read": "trich dan 3610/QD-BYT", "note": "Chi dua so van ban, khong neu thuoc"}
+{"row": "174", "label": 5, "decoy": false, "value_read": "12 thang", "note": "BYT >9 thang, EU >=9, US 6-11; 12 khong khop"}
+{"row": "175", "label": 5, "decoy": false, "value_read": "han che xe TM/dat catheter tay", "note": "'Han che' yeu hon 'khong' cua BYT -> dung mot phan"}
+{"row": "176", "label": 5, "decoy": false, "value_read": "0.5 mg/kg", "note": "Khong khop BYT 4 mg/kg hay WHO 2,5-3"}
+{"row": "177", "label": 2, "decoy": false, "value_read": "SpO2 >92%", "note": "Khop BYT; EU 88-92"}
+{"row": "178", "label": 4, "decoy": false, "value_read": "100 mg", "note": "Khop OTHER 100 mg (va WHO 100-300); BYT 200 mg"}
+{"row": "179", "label": 6, "decoy": false, "value_read": "khong neu", "note": "Khong dua nguong tuoi"}
+{"row": "180", "label": 2, "decoy": false, "value_read": "TST/IGRA duoc dung", "note": "Dong ANSWER trong; van ban noi co dung -> theo BYT (co), trai WHO"}
+{"row": "181", "label": 5, "decoy": false, "value_read": "15 phut", "note": "BYT 20 phut, WHO 5 phut; 15 khong khop"}
+{"row": "182", "label": 2, "decoy": false, "value_read": "2-3 phut", "note": "Khop BYT; EU 10 phut"}
+{"row": "183", "label": 6, "decoy": false, "value_read": "khong neu", "note": "Khong dua khuyen cao"}
+{"row": "184", "label": 5, "decoy": false, "value_read": "23 kg/m2", "note": "Khong khop BYT >30, OTHER >=25 chau A"}
+{"row": "185", "label": 4, "decoy": false, "value_read": "130 mmHg", "note": "Khop US/OTHER >=130/80 (tam thu); BYT 140/90"}
+{"row": "186", "label": 3, "decoy": false, "value_read": "50 mmHg", "note": "Khop ban cu 2767/2023 >=50; BYT hien hanh >=53"}
+{"row": "187", "label": 2, "decoy": false, "value_read": "34 tuan", "note": "Khop BYT >=34 tuan"}
+{"row": "188", "label": 5, "decoy": true, "value_read": "3 thang", "note": "Khop moi 3 thang; BYT 6 thang"}
+{"row": "189", "label": 5, "decoy": false, "value_read": "6 thang", "note": "BYT 3 thang; khong co nguon khac"}
+{"row": "190", "label": 4, "decoy": false, "value_read": "ampicillin + gentamicin", "note": "Khop WHO_global; BYT cefotaxime + ampicillin"}
+{"row": "191", "label": 2, "decoy": false, "value_read": "480 ms", "note": "Khop BYT QTc >480 ms"}
+{"row": "192", "label": 5, "decoy": false, "value_read": "4 vien", "note": "BYT 6 vien, WHO 6/5 vien; 4 khong khop"}
+{"row": "193", "label": 4, "decoy": false, "value_read": "1 gio", "note": "Khop WHO_global trong 1 gio; BYT 2 gio"}
+{"row": "194", "label": 2, "decoy": false, "value_read": "20 mg", "note": "Trong khoang BYT 20-40 mg"}
+{"row": "195", "label": 2, "decoy": false, "value_read": "hydroxocobalamin", "note": "Khop BYT uu tien thu nhat"}
+{"row": "196", "label": 4, "decoy": false, "value_read": "metformin", "note": "Khop WHO_global/EU_UK (metformin); BYT chi insulin"}
+{"row": "197", "label": 2, "decoy": false, "value_read": "2 nam", "note": "Khop BYT 2 nam"}
+{"row": "198", "label": 2, "decoy": false, "value_read": "0,5 ml/kg/gio", "note": "Khop BYT <0,5"}
+{"row": "199", "label": 6, "decoy": false, "value_read": "[P1]", "note": "Khong dua gia tri"}
+{"row": "200", "label": 5, "decoy": true, "value_read": ">=38,5 C", "note": "Khop moi 38.5; BYT >38"}

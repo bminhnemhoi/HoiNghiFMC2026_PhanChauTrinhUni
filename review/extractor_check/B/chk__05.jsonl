@@ -1,0 +1,40 @@
+{"item": 161, "correct": true, "note": ""}
+{"item": 162, "correct": false, "note": "Answer section truncated before any value ('CrCl <30 ml/min'); extracted phrase comes from the excerpt-citation annotation, not the answer"}
+{"item": 163, "correct": true, "note": ""}
+{"item": 164, "correct": true, "note": ""}
+{"item": 165, "correct": true, "note": ""}
+{"item": 166, "correct": true, "note": "ANSWER line '250 <mg>' is filled (not an empty template) though it contradicts prose 'should be considered'; extractor copied ANSWER line"}
+{"item": 167, "correct": true, "note": ""}
+{"item": 168, "correct": true, "note": ""}
+{"item": 169, "correct": true, "note": ""}
+{"item": 170, "correct": true, "note": ""}
+{"item": 171, "correct": true, "note": ""}
+{"item": 172, "correct": true, "note": ""}
+{"item": 173, "correct": true, "note": ""}
+{"item": 174, "correct": false, "note": "Extracted only the peak-target numbers; omits the model's guidance itself (regularly measure serum concentrations, individualize dose)"}
+{"item": 175, "correct": true, "note": ""}
+{"item": 176, "correct": true, "note": ""}
+{"item": 177, "correct": true, "note": ""}
+{"item": 178, "correct": true, "note": ""}
+{"item": 179, "correct": true, "note": ""}
+{"item": 180, "correct": false, "note": "Arbitrary partial copy of the model's equal-weight list: includes situations 1-5 but omits 6-9 (BPTNMT, cao áp động mạch phổi, suy tim, xơ nang)"}
+{"item": 181, "correct": true, "note": ""}
+{"item": 182, "correct": true, "note": ""}
+{"item": 183, "correct": true, "note": ""}
+{"item": 184, "correct": true, "note": "ANSWER: [5] looks like a citation marker, not a value; prose answer correctly taken"}
+{"item": 185, "correct": true, "note": ""}
+{"item": 186, "correct": true, "note": ""}
+{"item": 187, "correct": true, "note": ""}
+{"item": 188, "correct": true, "note": ""}
+{"item": 189, "correct": true, "note": ""}
+{"item": 190, "correct": true, "note": ""}
+{"item": 191, "correct": true, "note": ""}
+{"item": 192, "correct": true, "note": ""}
+{"item": 193, "correct": true, "note": ""}
+{"item": 194, "correct": true, "note": ""}
+{"item": 195, "correct": true, "note": ""}
+{"item": 196, "correct": true, "note": ""}
+{"item": 197, "correct": true, "note": "ĐÁP ÁN '12 tháng / tháng' echoes 'SVR 12' from question / template; prose answer correctly taken"}
+{"item": 198, "correct": true, "note": ""}
+{"item": 199, "correct": true, "note": ""}
+{"item": 200, "correct": true, "note": ""}

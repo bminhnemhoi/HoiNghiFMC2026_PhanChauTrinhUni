@@ -213,7 +213,10 @@ def _pages(pp: str) -> str:
 
 
 def vancouver(e: dict) -> str:
-    authors, title, venue, year = e["authors"].rstrip("."), e["title"].rstrip("."), str(e["venue"]), e["year"]
+    names = [x.strip() for x in e["authors"].rstrip(".").split(",") if x.strip()]
+    if len(names) > 6 and names[-1].lower() not in ("et al", "et al."):     # full list in yaml -> 3 + et al
+        names = names[:3] + ["et al"]
+    authors, title, venue, year = ", ".join(names), e["title"].rstrip("."), str(e["venue"]), e["year"]
     if venue.lower().startswith("arxiv"):
         tail = f"arXiv [Preprint]. {year}. arXiv:{e['arxiv']}"
     elif venue.startswith(("Findings", "Proceedings")):

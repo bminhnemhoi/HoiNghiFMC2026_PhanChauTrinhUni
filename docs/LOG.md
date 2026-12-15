@@ -285,3 +285,26 @@
 - 2026-12-08T22:55:31+07:00 · nén ngữ cảnh (auto); đang làm: T5.2
 - 2026-12-08T22:58:23+07:00 · T5.2 BỊ CHẶN · Chờ: (1) sailor2_8b chạy chính đang chạy nền trên Modal (15.000/26.120 lúc 22:52, còn ~4–5 giờ, rồi PC 242); (2) lệnh kiểm 'vnsoc.check runs data/runs/open' cần RunRecord do results_main collect tạo, chỉ chạy được SAU sự kiện mở khóa (cần CSV đồng tác giả HG4.13, hạn 10/12, hoặc từ 11/12). Người dùng: giữ laptop mở tới khi sailor2 xong (HG4.12), nhắc Thống/Hương gửi kết quả. Claude: khi sailor2 xong ghi LOG + stats.json; sau mở khóa chạy collect rồi 'vs unblock T5.2' và 'vs done T5.2'.
 - 2026-12-09T21:12+07:00 · T5.2 sailor2_8b chạy chính XONG 21:0x: 26.120/26.120 dòng duy nhất, 0 dòng lỗi (bị ngắt lần hai 01:53 09/12 ở 22.000 do laptop ngủ; chạy tiếp 19:28, gửi 4.120 câu còn thiếu). Tổng giờ A10G của sailor2 chính (cộng thời gian các khúc): 10,01 giờ, 14,87 USD (trần con 16,4). PC sailor2 XONG 242/242, 0 lỗi, 0,12 USD (+0,10 USD thời gian chờ tắt). Cả ba mô hình mở đã đủ phần chính 3×26.120 và PC 3×242. Sổ Modal 31,90/38 USD. Chỉ đếm dòng và trường error; không đọc nội dung. T5.2 vẫn chặn đến khi mở khóa (collect → vnsoc.check runs).
+- 2026-12-09T23:25:58+07:00 · HG3.13 bỏ theo quyết định người dùng (HG3.13) · Từ chế độ làm một mình, mọi bước kiểm mẩu xung đột do AI (hai lượt mù + AI phân xử) hoặc mã làm; bài báo ghi 'not by a person'; không báo độ tin cậy nội bộ của một người kiểm.
+- 2026-12-09T23:25:58+07:00 · HG4.12 (người dùng) XONG · Người dùng xác nhận 09/12/2026 trong chat
+- 2026-12-09T23:25:58+07:00 · HG1.13 (người dùng) XONG · Người dùng xác nhận 09/12/2026 trong chat
+- 2026-12-09T23:25:59+07:00 · HG7.2P (người dùng) XONG · Người dùng xác nhận 09/12/2026 trong chat
+- 2026-12-09T23:26:04+07:00 · HG5.9 (người dùng) XONG · Người dùng xác nhận 09/12/2026: đã đăng ký tham dự FMC
+- 2026-12-09T23:27:28+07:00 · thêm task T5.6P · Đối chứng dương cho nhánh Claude (Addendum 5 A5.8): 242 prompt PC × Haiku 5.5, Sonnet 5.5 qua Message Batches
+- 2026-12-09T23:27:28+07:00 · T5.6P bắt đầu · Đối chứng dương cho nhánh Claude (Addendum 5 A5.8): 242 prompt PC × Haiku 5.5, Sonnet 5.5 qua Message Batches
+- 2026-12-09T23:55+07:00 · T5.6P đối chứng dương nhánh Claude (Addendum 5 A5.6) XONG: Haiku 5.5 242/242 (0,0205 USD), Sonnet 5.5 242/242 (0,4947 USD), 0 dòng lỗi, 0 từ chối; prompt trùng từng byte với PC của mô hình mở (băm 360da56a); tệp yêu cầu ghim trong registered_inputs [runs]. Sổ API 31,81/40 USD. Chỉ đếm dòng và trường error; đầu ra khóa đến sự kiện mở khóa (unlock.MAIN_OUTPUT_PARTS thêm data/runs/claude/raw/posctl_).
+- 2026-12-09T23:32:28+07:00 · T5.6P XONG · Đối chứng dương cho nhánh Claude (Addendum 5 A5.8): 242 prompt PC × Haiku 5.5, Sonnet 5.5 qua Message Batches
+- 2026-12-10T00:19:40+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-10T01:55:29+07:00 · HG4.18 (người dùng) XONG · Người dùng duyệt Addendum 5 A5.1–A5.8 (10/12/2026); 6 băm đăng ký trong registered_inputs [analysis]; commit công khai 5f381e5; tải OSF chờ token mới (HTTP 401), xem D85 và state/gates/HG4.18.txt
+- 2026-12-10T03:33:38+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-15T00:17:24+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-15T00:20:50+07:00 · T5.2 gỡ chặn
+- 2026-12-15T00:20:52+07:00 · T5.2 XONG · Mô hình mở — A0, A1 (mọi mẩu × VI/EN) + trắc nghiệm A1 · 102.420 bản ghi, 0 không hợp lệ, 4 lỗi (0,0%); chạy chính xong trước mở khóa 13/12 (D87)
+- 2026-12-15T00:22:22+07:00 · T5.3 bắt đầu · Mô hình mở — A2 (+5 mẫu tín hiệu), A3, A4 tập con 300
+- 2026-12-15T00:22:25+07:00 · T5.3 XONG · Mô hình mở — A2 (+5 mẫu tín hiệu), A3, A4 tập con 300 · A2 greedy + 5 mẫu T=0,7 (42.270), A3 1.328×2×3; A4 không có trong run_plan (chế độ laptop/Modal). Sửa vnsoc.check runs: mẫu A2 (format short, sample_idx>0) đếm vào khóa short_sampled như vnsoc.run.plan
+- 2026-12-15T00:22:49+07:00 · T5.4 bỏ qua · DR6: trễ hơn 1 tuần so với lịch (tuần 9 là 26/11–2/12) và chạy fp16 cần thêm giờ GPU trả phí; mọi mô hình mở chạy cùng một mức lượng tử 4-bit GGUF (thiết kế laptop/Modal, configs/models.yaml), nên so sánh giữa mô hình không bị lệch bởi lượng tử nhưng ảnh hưởng của lượng tử lên tỉ lệ nhãn chưa đo: ghi là hạn chế trong bài. Có thể chạy lại sau nếu người dùng muốn (1 mô hình, 500 câu).
+- 2026-12-15T00:24:20+07:00 · T5.8 bắt đầu · Kiểm tra chất lượng lượt chạy + ghi phiên bản mô hình
+- 2026-12-15T00:24:20+07:00 · T5.8 XONG · Kiểm tra chất lượng lượt chạy + ghi phiên bản mô hình · results/tables/run_qa.csv (56 ô), results/model_versions.json; mô hình mở 100% ô đủ, lỗi 4/102.420; thiếu dòng đáp án cao nhất vistral A2 EN mẫu 37,4%, sailor2 bị cắt ở max_tokens đến 28,2% (A2 EN mẫu); GPU 19,63 giờ A10G (thời gian tường), Modal 29,16 USD, API 31,81 USD; mã vnsoc.run.qa
+- 2026-12-15T00:25:21+07:00 · T6.1 bắt đầu · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách
+- 2026-12-15T00:25:40+07:00 · T6.1 XONG · Chấm toàn bộ lượt chạy (grader_version đóng băng) + mẫu kiểm bộ tách · 1.4.0 chính (D90), 1.3.5 kèm (g135.grade.*); 60.150 câu greedy, 4 lỗi; 85,4% câu ngắn tách bằng dòng đáp án, 1,6% bằng LLM; mẫu kiểm bộ tách 500 câu (Addendum 4 §14, bản sao ở review/parser_check): 27 lỗi (5,4%), DR9
+- 2026-12-15T01:31:58+07:00 · nén ngữ cảnh (auto); đang làm: không

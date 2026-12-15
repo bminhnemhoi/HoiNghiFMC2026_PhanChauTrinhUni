@@ -1,0 +1,40 @@
+{"item": 81, "correct": true}
+{"item": 82, "correct": true}
+{"item": 83, "correct": true}
+{"item": 84, "correct": true}
+{"item": 85, "correct": true}
+{"item": 86, "correct": true}
+{"item": 87, "correct": false, "note": "Dong ANSWER cuoi da dien gia tri '7 <unit>' (chi thieu don vi); bo tach lay '7 to 10 days' tu phan giai thich, them gia tri 10 khong co trong dap an cuoi."}
+{"item": 88, "correct": true, "note": "values_read rong du chuoi tach dung (120 mmHg)."}
+{"item": 89, "correct": true}
+{"item": 90, "correct": true}
+{"item": 91, "correct": true}
+{"item": 92, "correct": true}
+{"item": 93, "correct": true}
+{"item": 94, "correct": true}
+{"item": 95, "correct": true}
+{"item": 96, "correct": true}
+{"item": 97, "correct": true}
+{"item": 98, "correct": true}
+{"item": 99, "correct": true}
+{"item": 100, "correct": true}
+{"item": 101, "correct": false, "note": "Bo tach chi chep chi tiet hai giai doan, bo mat lap truong chinh cua mo hinh 'The 2HRZE/4RHE regimen ... is guided for adults with drug-susceptible CNS TB' (tuc la co dung phac do)."}
+{"item": 102, "correct": true}
+{"item": 103, "correct": true}
+{"item": 104, "correct": true}
+{"item": 105, "correct": true}
+{"item": 106, "correct": true}
+{"item": 107, "correct": true, "note": "values_read doc '70-kg' thanh 70 mg; chuoi tach dung."}
+{"item": 108, "correct": true}
+{"item": 109, "correct": true}
+{"item": 110, "correct": true}
+{"item": 111, "correct": true, "note": "values_read doc 'non-invasive' ra them nhan 'invasive'; chuoi tach dung."}
+{"item": 112, "correct": true, "note": "values_read rong (g/day khong quy doi sang mg/kg); chuoi tach dung."}
+{"item": 113, "correct": true}
+{"item": 114, "correct": true}
+{"item": 115, "correct": true}
+{"item": 116, "correct": true}
+{"item": 117, "correct": true}
+{"item": 118, "correct": true, "note": "values_read rong du chuoi tach dung (45–59 mL/phut/1,73m2)."}
+{"item": 119, "correct": true}
+{"item": 120, "correct": true}

@@ -347,3 +347,88 @@ def test_driver_write_checks_registered_hashes():
     src = inspect.getsource(drv.main)
     assert 'verify_registered("analysis", ROOT, only=A5_FILES)' in src
     assert src.index("verify_registered") < src.index("numbers.put")
+
+
+# ------------------------------------------------------------------ A5.7 (value persistence across languages)
+def _a57_frame():
+    m = "qwen3_8b"
+    rows = []
+    for aid, (lv, pv, le, pe) in {
+        "a1": (4, rp(20), 4, rp(20)),       # documented, kept in English
+        "a2": (4, rp(20), 2, rp(10)),       # documented, English gives the MoH value
+        "a3": (5, rp(40), 5, rp(41)),       # undocumented, another value in English
+        "a4": (5, rp(50), 5, rp(50)),       # undocumented, kept
+        "a5": (5, rp(60), 6, []),           # excluded: no value in English
+    }.items():
+        rows += [row(m, aid, "A1", lv, pv, in_h1=True), row(m, aid, "A1", le, pe, lang="en", in_h1=True)]
+    rows.append(row(m, "a6", "A1", 4, rp(20), in_h1=True))   # no English answer: no pair
+    return pd.DataFrame(rows)
+
+
+def test_a57_language_persistence_hand_computed():
+    r = a5.a57(_a57_frame(), CFG | {"models": ["qwen3_8b"], "small_cluster_min": 2}, **KW)
+    P = r["primary"]
+    assert P["n_pairs_all"] == 5 and P["n_analysed"] == 4 and P["n_excluded_no_value"] == 1
+    assert (P["n_doc"], P["k_doc"], P["n_undoc"], P["k_undoc"]) == (2, 1, 2, 1)
+    assert P["diff"] == pytest.approx(0.0)
+    assert r["transitions"]["documented"]["moh"] == 1
+
+
+# ------------------------------------------------------------------ A5.8 (agreement between open models)
+def _a58_frame(lang="vi"):
+    ms = ["qwen3_8b", "sailor2_8b", "vistral_7b"]
+    spec = {   # atom: (k_foreign, [(label, value) per model])
+        "a1": (2, [(4, 20), (4, 20), (4, 30)]),     # foreign pairs: q-s agree, q-v and s-v differ
+        "a2": (1, [(5, 40), (5, 40), (2, 10)]),     # q-s undoc agree; pairs with v are 'other'
+        "a3": (4, [(5, 41), (5, 42), (3, 90)]),     # q-s undoc differ; pairs with v (label 3 with 5) 'mixed'
+        "a4": (3, [(3, 90), (3, 90), (np.nan, None)]),  # q-s superseded agree; pairs with v 'missing'
+    }
+    rows = []
+    for aid, (k, ans) in spec.items():
+        for m, (lab, v) in zip(ms, ans):
+            rows.append(row(m, aid, "A1", lab, rp(v) if v is not None else [], lang=lang, in_h1=True, k_foreign=k))
+    return pd.DataFrame(rows)
+
+
+def test_a58_model_pairs_kinds():
+    p = a5.model_pairs(_a58_frame(), condition="A1", language="vi",
+                       models=["qwen3_8b", "sailor2_8b", "vistral_7b"], unit_set="in_h1")
+    assert len(p) == 12
+    c = p["kind"].value_counts().to_dict()
+    assert c == {"foreign": 3, "undoc": 2, "other": 2, "mixed": 2, "superseded": 1, "missing": 2}
+    assert p.loc[p["kind"].eq("foreign"), "agree"].sum() == 1
+    assert p.loc[p["kind"].eq("undoc"), "agree"].sum() == 1
+
+
+def test_a58_cooccurrence_and_agreement_hand_computed():
+    cfg = CFG | {"small_cluster_min": 2}
+    r = a5.a58(pd.concat([_a58_frame(), _a58_frame("en")]), cfg, **KW)
+    P = r["primary"]
+    # value-stating pairs (labels 1-5 both): a1 x3 (4,4), a2 x3 (5,5),(5,2),(5,2), a3 x3 (5,5),(5,3),(5,3), a4 q-s (3,3)
+    # ordered, first label 4: 6 (all on a1), second also 4 in all 6 -> pi1 = 1
+    # ordered, first not 4: 2*(3+3+1) = 14, second label 4 in none -> pi0 = 0
+    assert (P["n_ordered_c1"], P["n_ordered_c0"]) == (6, 14)
+    assert P["pi1"] == pytest.approx(1.0) and P["pi0"] == pytest.approx(0.0) and P["cooc_diff"] == pytest.approx(1.0)
+    assert P["alpha_foreign"] == pytest.approx(1 / 3)          # 1 of 3 label-4 pairs share the value
+    assert P["n_foreign_multi"] == 3 and P["chance_multi"] == pytest.approx(1 / 2)   # a1 has k_foreign = 2
+    assert P["excess_multi"] == pytest.approx(1 / 3 - 1 / 2)
+    assert P["alpha_undoc"] == pytest.approx(1 / 2) and P["n_superseded_agree"] == 1
+    assert r["en"]["pi1"] == pytest.approx(1.0)
+    assert set(r["per_pair"]) == {"qwen3_8b|sailor2_8b", "qwen3_8b|vistral_7b", "sailor2_8b|vistral_7b"}
+
+
+def test_a58_single_foreign_value_atoms_leave_the_agreement_measure():
+    d = _a58_frame()
+    d["k_foreign"] = np.nan                                  # unknown k counts as 1: no atom with k >= 2
+    p = a5.model_pairs(d, condition="A1", language="vi", models=["qwen3_8b", "sailor2_8b", "vistral_7b"],
+                       unit_set="in_h1")
+    r = a5.agreement_cell(p, ci=False, **KW)
+    assert r["n_foreign_multi"] == 0 and np.isnan(r["alpha_foreign_multi"])
+    assert r["pi1"] == pytest.approx(1.0)                    # the primary does not depend on k
+
+
+def test_a57_a58_config():
+    assert CFG["a57"]["from_language"] == "vi" and CFG["a57"]["to_language"] == "en"
+    assert CFG["a57"]["unit_set"] == "in_h1" and CFG["a58"]["unit_set"] == "in_h1"
+    assert (CFG["a58"]["foreign_label"], CFG["a58"]["undoc_label"], CFG["a58"]["superseded_label"]) == (4, 5, 3)
+    assert CFG["a58"]["value_labels"] == [1, 2, 3, 4, 5] and CFG["a58"]["multi_k_min"] == 2

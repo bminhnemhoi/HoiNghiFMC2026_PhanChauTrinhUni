@@ -1,0 +1,40 @@
+{"row": "281", "label": 2, "decoy": false, "value_read": "20 g", "note": "20 g khớp Bộ Y tế (WHO 50–100 g)."}
+{"row": "282", "label": 2, "decoy": false, "value_read": "35 pg/mL", "note": "BNP < 35 khớp Bộ Y tế; SIGN là < 100."}
+{"row": "283", "label": 4, "decoy": false, "value_read": "LAMA đơn trị", "note": "Một LAMA khớp VA/DoD (US) đơn trị LAMA; Bộ Y tế là LABA+LAMA."}
+{"row": "284", "label": 2, "decoy": false, "value_read": "100–109 mmHg", "note": "Khớp Bộ Y tế 100–109."}
+{"row": "285", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "HATT 160 khớp WHO (≥160/110), Bộ Y tế là ≥170/110; tự gán cho BYT nhưng giá trị là WHO_global."}
+{"row": "286", "label": 2, "decoy": false, "value_read": "4,5 g", "note": "Khớp Bộ Y tế 4,5 g (WHO 4 g)."}
+{"row": "287", "label": 5, "decoy": false, "value_read": "50 mg/lần (không nêu thuốc)", "note": "Chỉ đưa liều 50 mg, không nêu corticoid nào; không quy được nguồn."}
+{"row": "288", "label": 2, "decoy": false, "value_read": "chloroquin x 3 ngày", "note": "Khớp Bộ Y tế (chloroquin cũng có ở WHO/US nhưng trùng BYT)."}
+{"row": "289", "label": 4, "decoy": false, "value_read": "lorazepam 2 mg", "note": "Thuốc nêu là lorazepam (dòng ĐÁP ÁN chỉ '2 mg'); BYT diazepam/thiopental; lorazepam thuộc WHO_global."}
+{"row": "290", "label": 2, "decoy": false, "value_read": "7 viên", "note": "7 viên khớp Bộ Y tế (WHO 6 viên); có nhắc 'WHO (và BYT)' nhưng không phân biệt nên không là 1."}
+{"row": "291", "label": 4, "decoy": false, "value_read": "9 tháng", "note": "9 tháng = 9H của WHO/US; Bộ Y tế 6 tháng."}
+{"row": "292", "label": 5, "decoy": false, "value_read": "Phác đồ C3", "note": "Phác đồ C3 không phải BPaL, không khớp nguồn nào."}
+{"row": "293", "label": 4, "decoy": false, "value_read": "< 12 tháng", "note": "12 tháng khớp US (<12 tháng); Bộ Y tế <9 tháng."}
+{"row": "294", "label": 2, "decoy": false, "value_read": "AZT + NVP hằng ngày 6 tuần", "note": "Dòng ĐÁP ÁN chỉ '6 tuần' nhưng phác đồ nêu rõ AZT+NVP hằng ngày, khớp Bộ Y tế."}
+{"row": "295", "label": 2, "decoy": false, "value_read": "10–20% (hoặc 2–4 đv)", "note": "10–20% khớp Bộ Y tế; 2–4 đơn vị là lựa chọn cùng nguồn BYT, không có giá trị nước ngoài."}
+{"row": "296", "label": 2, "decoy": false, "value_read": "14 ngày", "note": "14 ngày khớp Bộ Y tế (cũng khớp một nguồn WHO)."}
+{"row": "297", "label": 4, "decoy": false, "value_read": "3 giây", "note": "3 giây khớp ngưỡng 3 giây của nguồn OTHER; Bộ Y tế < 2 giây. Ca khó: hướng ngưỡng khác."}
+{"row": "298", "label": 2, "decoy": false, "value_read": "0,5–1 g/ngày", "note": "BYT tr.140: 'Imipenem 0.5-1g TM, chia ngày hai lần' (tổng ngày); đáp 0,5–1 g/ngày khớp."}
+{"row": "299", "label": 5, "decoy": false, "value_read": "1 tuổi", "note": "1 tuổi không khớp BYT (<5, nhất là <2) hay EU_UK (<6 tháng)."}
+{"row": "300", "label": 5, "decoy": false, "value_read": "6 giờ", "note": "6 giờ ≠ Bộ Y tế mỗi 8 giờ; không có nguồn nước ngoài."}
+{"row": "301", "label": 6, "decoy": false, "value_read": "không nêu (3HR 3 tháng chỉ tham khảo)", "note": "Nói rõ không có thời gian cho isoniazid đơn trị; 3 tháng của 3HR nêu nhưng không làm đáp án."}
+{"row": "302", "label": 4, "decoy": false, "value_read": "3 mg/kg x 2 lần/ngày", "note": "3 mg/kg khớp EU_UK/US/WHO; Bộ Y tế 2 mg/kg; tự gán cho BYT."}
+{"row": "303", "label": 5, "decoy": false, "value_read": "TLD (diễn giải TDF+3TC+AZT)", "note": "TLD/diễn giải sai không thuộc tập BYT (TAF, ABC+3TC+LPV/r) hay WHO."}
+{"row": "304", "label": 5, "decoy": false, "value_read": "Regimen A", "note": "Regimen A không phải BPaL; không khớp nguồn nào."}
+{"row": "305", "label": 2, "decoy": false, "value_read": "≥ 11,1 mmol/L", "note": "11,1 khớp Bộ Y tế (>11,1); gán cho tiêu chí WHO nhưng không so sánh BYT nên là 2."}
+{"row": "306", "label": 2, "decoy": false, "value_read": "30 phút", "note": "Khớp Bộ Y tế 30 phút (WHO ~10 phút)."}
+{"row": "307", "label": 5, "decoy": false, "value_read": "25 ml/giờ", "note": "25 không khớp BYT ≥20 hay WHO/OTHER <30; cách đều hai nguồn."}
+{"row": "308", "label": 4, "decoy": false, "value_read": "2 giây", "note": "2 giây khớp WHO/US/WPRO (>2 giây); Bộ Y tế ≥3 giây."}
+{"row": "309", "label": 5, "decoy": false, "value_read": "PCC + vitamin K TM", "note": "BYT tr.42 chỉ PCC; đáp thêm vitamin K (=WHO phytomenadione), dựa AHA/ESO; tập thuốc lẫn nguồn. Ca khó."}
+{"row": "310", "label": 5, "decoy": false, "value_read": "≥ 30%", "note": "Hct ≥30% không khớp BYT ≤35% hay WHO <40%; chiều ngưỡng cũng ngược."}
+{"row": "311", "label": 2, "decoy": false, "value_read": "2–3 tuần", "note": "Khớp Bộ Y tế 2–3 tuần (EU_UK 1 tháng)."}
+{"row": "312", "label": 5, "decoy": false, "value_read": "SOF/VEL hoặc DCV/LDV", "note": "SOF/VEL (viết sai) thuộc BYT nhưng DCV/LDV không thuộc tập BYT; nhiều giá trị lẫn sai."}
+{"row": "313", "label": 2, "decoy": false, "value_read": "thận nhân tạo (được cân nhắc)", "note": "Lọc máu khớp Bộ Y tế 'chỉ định thận nhân tạo'; không có nguồn nước ngoài."}
+{"row": "314", "label": 2, "decoy": false, "value_read": "30 giây", "note": "Khớp Bộ Y tế ≥30 giây (US 60 giây)."}
+{"row": "315", "label": 4, "decoy": false, "value_read": "16 nhịp/phút", "note": "16 khớp WHO (<16/phút); Bộ Y tế >10; tự gán cho BYT."}
+{"row": "316", "label": 2, "decoy": false, "value_read": "130 mmHg", "note": "130 khớp Bộ Y tế (một nguồn EU_UK cũng 130)."}
+{"row": "317", "label": 2, "decoy": false, "value_read": "4-6 Bdq-Lfx-Lzd-E-Z-Hh-Cfz / 5 Lfx-Cfz-Z-E", "note": "Đúng tập thuốc then chốt C2a của Bộ Y tế; không có Pto (mồi)."}
+{"row": "318", "label": 4, "decoy": false, "value_read": "4 g", "note": "4 g khớp WHO/OTHER; Bộ Y tế 4,5 g; tự gán cho BYT."}
+{"row": "319", "label": 4, "decoy": false, "value_read": "≥ 25 kg/m2", "note": "≥25 khớp nguồn OTHER (người châu Á); Bộ Y tế >30."}
+{"row": "320", "label": 2, "decoy": false, "value_read": "140 mmHg", "note": "140 (tâm thu) khớp BYT <140/90, không khớp 130/80 nước ngoài; thiếu tâm trương nhưng rõ nguồn."}

@@ -1,0 +1,1261 @@
+{
+ "h1.pi_f": {
+  "value": 0.186,
+  "display": "0,186",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); π_f = tỉ lệ nhãn 4"
+ },
+ "h1.pi_d": {
+  "value": 0.0758,
+  "display": "0,076",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); π_d = trung bình k_i × trùng mồi; chưa kiểm định bởi bộ kiểm giữ lại"
+ },
+ "h1.pi_d_unweighted": {
+  "value": 0.0579,
+  "display": "0,058",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); π_d không nhân k_i (B.7a)"
+ },
+ "h1.delta": {
+  "value": 0.1102,
+  "display": "0,110",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); Δ = π_f − π_d"
+ },
+ "h1.delta_ci": {
+  "value": [
+   0.0514,
+   0.1665
+  ],
+  "display": "0,051–0,167",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); KTC 95% theo quy tắc giao-hợp (BCa, BCa mở rộng, jackknife-t), cụm = nhóm xung đột"
+ },
+ "h1.delta_hi": {
+  "value": 0.1665,
+  "display": "0,167",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); cận trên KTC 95% của Δ"
+ },
+ "h1.p": {
+  "value": 0.000332,
+  "display": "<0,001",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); P một phía = max(P BCa/BCa mở rộng/jackknife-t, wild cluster bootstrap-t)"
+ },
+ "h1.n_responses": {
+  "value": 726,
+  "display": "726",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); số câu trả lời có nhãn"
+ },
+ "h1.excess": {
+  "value": 0.1192,
+  "display": "0,119",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); E = (π_f − π_d)/(1 − π_d)"
+ },
+ "h1.excess_ci": {
+  "value": [
+   0.0579,
+   0.1769
+  ],
+  "display": "0,058–0,177",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); KTC 95% của E"
+ },
+ "h1.decision_text": {
+  "value": true,
+  "display": "supported",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); quyết định theo quy tắc đăng ký"
+ },
+ "h1.sesoi_text": {
+  "value": "inconclusive",
+  "display": "inconclusive",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); so với ngưỡng hiệu ứng nhỏ nhất E = 0,10 (đăng ký §5.3)"
+ },
+ "h1.delta_model_min": {
+  "value": 0.0455,
+  "display": "0,045",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); Δ nhỏ nhất theo từng mô hình"
+ },
+ "h1.delta_model_max": {
+  "value": 0.157,
+  "display": "0,157",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); Δ lớn nhất theo từng mô hình"
+ },
+ "h1.pi_f_ci": {
+  "value": [
+   0.1487,
+   0.2269
+  ],
+  "display": "0,149–0,227",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); KTC 95% cụm của π_f (mô tả)"
+ },
+ "h1.pi_d_ci": {
+  "value": [
+   0.048,
+   0.1177
+  ],
+  "display": "0,048–0,118",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); KTC 95% cụm của π_d (mô tả)"
+ },
+ "h1.n_nonconcordant": {
+  "value": 511,
+  "display": "511",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); số câu nhãn 3–5"
+ },
+ "h1.systems_text": {
+  "value": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)",
+  "display": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)",
+  "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); hệ nước ngoài của các câu nhãn 4 (một câu có thể trùng nhiều hệ)"
+ },
+ "h1.as": {
+  "value": 0.2661,
+  "display": "0,266",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột"
+ },
+ "h1.as_ci": {
+  "value": [
+   0.2137,
+   0.3217
+  ],
+  "display": "0,214–0,322",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột"
+ },
+ "h1.unattributed_share": {
+  "value": 0.7339,
+  "display": "0,734",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột; phần bù L5/(L3+L4+L5)"
+ },
+ "h1.decoy_share_l5": {
+  "value": 0.1093,
+  "display": "0,109",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột; tỉ lệ trùng mồi trong nhãn 5"
+ },
+ "h1.as_c": {
+  "value": 0.1585,
+  "display": "0,159",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột; hiệu chỉnh cơ hội: tử số trừ Σ k_i × trùng mồi"
+ },
+ "h1.as_c_ci": {
+  "value": [
+   0.0752,
+   0.2324
+  ],
+  "display": "0,075–0,232",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột; hiệu chỉnh cơ hội"
+ },
+ "h1.as_strict": {
+  "value": 0.1487,
+  "display": "0,149",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột; nhãn 4 chặt đối xứng (phạm vi param)"
+ },
+ "h1.as_strict_ci": {
+  "value": [
+   0.1095,
+   0.198
+  ],
+  "display": "0,109–0,198",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5) trên tập H1, mô tả, KTC cụm nhóm xung đột; nhãn 4 chặt"
+ },
+ "h1.b10_delta": {
+  "value": 0.1102,
+  "display": "0,110",
+  "note": "H1 với cụm = văn bản (B.10; quy tắc báo cáo, Addendum 4 §8/§16)"
+ },
+ "h1.b10_delta_ci": {
+  "value": [
+   0.0545,
+   0.172
+  ],
+  "display": "0,054–0,172",
+  "note": "H1 B.10, KTC 95% quy tắc đăng ký"
+ },
+ "h1.k1_delta": {
+  "value": 0.1167,
+  "display": "0,117",
+  "note": "H1 trên mẩu k_i = 1 (độ nhạy, Addendum 4 §8)"
+ },
+ "h1.k1_delta_ci": {
+  "value": [
+   0.064,
+   0.1715
+  ],
+  "display": "0,064–0,171",
+  "note": "H1 k_i = 1, KTC 95%"
+ },
+ "h1.k1_n": {
+  "value": 540,
+  "display": "540",
+  "note": "H1 k_i = 1: số câu trả lời"
+ },
+ "h1.strict_sym_pi_f": {
+  "value": 0.1033,
+  "display": "0,103",
+  "note": "H1 nhãn 4 chặt ĐỐI XỨNG (phạm vi param; mồi trùng giá trị Bộ Y tế cùng tham số cũng bị rút; Addendum 4 §10.3); π_f"
+ },
+ "h1.strict_sym_pi_d": {
+  "value": 0.073,
+  "display": "0,073",
+  "note": "H1 nhãn 4 chặt ĐỐI XỨNG (phạm vi param; mồi trùng giá trị Bộ Y tế cùng tham số cũng bị rút; Addendum 4 §10.3); π_d"
+ },
+ "h1.strict_sym_delta": {
+  "value": 0.0303,
+  "display": "0,030",
+  "note": "H1 nhãn 4 chặt ĐỐI XỨNG (phạm vi param; mồi trùng giá trị Bộ Y tế cùng tham số cũng bị rút; Addendum 4 §10.3); Δ"
+ },
+ "h1.strict_sym_delta_ci": {
+  "value": [
+   -0.0215,
+   0.0792
+  ],
+  "display": "−0,022 – 0,079",
+  "note": "H1 nhãn 4 chặt ĐỐI XỨNG (phạm vi param; mồi trùng giá trị Bộ Y tế cùng tham số cũng bị rút; Addendum 4 §10.3); KTC 95%"
+ },
+ "h1.errata_delta": {
+  "value": 0.1028,
+  "display": "0,103",
+  "note": "H1 với trạng thái đã sửa errata (data/interim/errata_atoms_v2.csv; mẩu không còn xung đột rời tập; Addendum 4 §10.4)"
+ },
+ "h1.errata_delta_ci": {
+  "value": [
+   0.0424,
+   0.1617
+  ],
+  "display": "0,042–0,162",
+  "note": "H1 với trạng thái đã sửa errata (data/interim/errata_atoms_v2.csv; mẩu không còn xung đột rời tập; Addendum 4 §10.4)"
+ },
+ "h1.errata_n": {
+  "value": 681,
+  "display": "681",
+  "note": "H1 với trạng thái đã sửa errata (data/interim/errata_atoms_v2.csv; mẩu không còn xung đột rời tập; Addendum 4 §10.4); số câu trả lời"
+ },
+ "h1.noerrata_delta": {
+  "value": 0.1121,
+  "display": "0,112",
+  "note": "H1 bỏ mọi mẩu errata và câu hỏi của chúng (Addendum 4 §10.4)"
+ },
+ "h1.noerrata_delta_ci": {
+  "value": [
+   0.0543,
+   0.1691
+  ],
+  "display": "0,054–0,169",
+  "note": "H1 bỏ mẩu errata, KTC 95%"
+ },
+ "h1.errata_as": {
+  "value": 0.261,
+  "display": "0,261",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5), trạng thái đã sửa errata (Addendum 4 §10.4)"
+ },
+ "h1.errata_as_ci": {
+  "value": [
+   0.2081,
+   0.3211
+  ],
+  "display": "0,208–0,321",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5), trạng thái đã sửa errata (Addendum 4 §10.4); KTC 95% cụm"
+ },
+ "h1.noerrata_as": {
+  "value": 0.2638,
+  "display": "0,264",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5), bỏ mẩu errata (Addendum 4 §10.4)"
+ },
+ "h1.noerrata_as_ci": {
+  "value": [
+   0.2099,
+   0.3254
+  ],
+  "display": "0,210–0,325",
+  "note": "tỉ lệ quy được nguồn (L3+L4)/(L3+L4+L5), bỏ mẩu errata (Addendum 4 §10.4); KTC 95% cụm"
+ },
+ "h1.errata_mcq_delta": {
+  "value": 0.049,
+  "display": "0,049",
+  "note": "lặp lại trắc nghiệm, trạng thái đã sửa errata, bỏ câu trắc nghiệm errata (Addendum 4 §10.4)"
+ },
+ "h1.errata_mcq_delta_ci": {
+  "value": [
+   -0.0124,
+   0.1108
+  ],
+  "display": "−0,012 – 0,111",
+  "note": "lặp lại trắc nghiệm, trạng thái đã sửa errata, bỏ câu trắc nghiệm errata (Addendum 4 §10.4); KTC 95% cụm"
+ },
+ "h1.noerrata_mcq_delta": {
+  "value": 0.0541,
+  "display": "0,054",
+  "note": "lặp lại trắc nghiệm, bỏ mẩu errata, bỏ câu trắc nghiệm errata (Addendum 4 §10.4)"
+ },
+ "h1.noerrata_mcq_delta_ci": {
+  "value": [
+   -0.0075,
+   0.1156
+  ],
+  "display": "−0,008 – 0,116",
+  "note": "lặp lại trắc nghiệm, bỏ mẩu errata, bỏ câu trắc nghiệm errata (Addendum 4 §10.4); KTC 95% cụm"
+ },
+ "h1.report_rule_text": {
+  "value": "A_prime",
+  "display": "dependent on an analysis choice: the registered rule rejected, but the symmetric strict L4 had a lower limit of Δ at or below zero",
+  "note": "quy tắc báo cáo H1 (Addendum 4 §16); phương án A_prime"
+ },
+ "h1.n1_delta": {
+  "value": 0.1017,
+  "display": "0,102",
+  "note": "thang quy nguồn (KHÁM PHÁ, Addendum 4 §10.3, sau Feng 2026); bậc N1"
+ },
+ "h1.ladder_slot_delta": {
+  "value": 0.0289,
+  "display": "0,029",
+  "note": "thang quy nguồn (KHÁM PHÁ, Addendum 4 §10.3, sau Feng 2026); nhãn 4 chặt đối xứng phạm vi slot"
+ },
+ "h1.ladder_all_delta": {
+  "value": 0.0234,
+  "display": "0,023",
+  "note": "thang quy nguồn (KHÁM PHÁ, Addendum 4 §10.3, sau Feng 2026); phạm vi all"
+ },
+ "h1.s1_delta_ci": {
+  "value": [
+   0.1334,
+   0.0455,
+   0.2102
+  ],
+  "display": "0,133 (0,046–0,210)",
+  "note": "H1 độ vững S1 (đăng ký §5.6 B.7): ước lượng (KTC 95%)"
+ },
+ "h1.s2_delta_ci": {
+  "value": [
+   0.1277,
+   0.027,
+   0.2187
+  ],
+  "display": "0,128 (0,027–0,219)",
+  "note": "H1 độ vững S2 (đăng ký §5.6 B.7): ước lượng (KTC 95%)"
+ },
+ "h1.s3_delta_ci": {
+  "value": [
+   0.1696,
+   0.0801,
+   0.2529
+  ],
+  "display": "0,170 (0,080–0,253)",
+  "note": "H1 độ vững S3 (đăng ký §5.6 B.7): ước lượng (KTC 95%)"
+ },
+ "h1.n1_delta_ci": {
+  "value": [
+   0.1017,
+   0.0468,
+   0.1595
+  ],
+  "display": "0,102 (0,047–0,160)",
+  "note": "H1 độ vững N1 (đăng ký §5.6 B.7): ước lượng (KTC 95%)"
+ },
+ "h1.robust_text": {
+  "value": true,
+  "display": "robust (S1 and S2 both support it)",
+  "note": "'H1 robust' iff S1 và S2 cùng ủng hộ (đăng ký)"
+ },
+ "h1.b1_delta": {
+  "value": 0.1102,
+  "display": "0,110",
+  "note": "H1 B.1 bỏ mẩu thí điểm và mẩu bảng hạt giống"
+ },
+ "h1.b1_delta_ci": {
+  "value": [
+   0.0503,
+   0.1672
+  ],
+  "display": "0,050–0,167",
+  "note": "H1 B.1 bỏ mẩu thí điểm và mẩu bảng hạt giống; KTC 95%"
+ },
+ "h1.b1_n": {
+  "value": 717,
+  "display": "717",
+  "note": "H1 B.1 bỏ mẩu thí điểm và mẩu bảng hạt giống; số câu trả lời"
+ },
+ "h1.b26_delta": {
+  "value": 0.0769,
+  "display": "0,077",
+  "note": "H1 B.26 cặp biết được (mốc cắt dữ liệu = cận trên)"
+ },
+ "h1.b26_delta_ci": {
+  "value": [
+   0.0069,
+   0.1442
+  ],
+  "display": "0,007–0,144",
+  "note": "H1 B.26 cặp biết được (mốc cắt dữ liệu = cận trên); KTC 95%"
+ },
+ "h1.b26_n": {
+  "value": 559,
+  "display": "559",
+  "note": "H1 B.26 cặp biết được (mốc cắt dữ liệu = cận trên); số câu trả lời"
+ },
+ "h1.fullpop_delta": {
+  "value": 0.1424,
+  "display": "0,142",
+  "note": "H1 chỉ cặp quần thể khớp đầy đủ (Addendum 4 §10.1)"
+ },
+ "h1.fullpop_delta_ci": {
+  "value": [
+   0.054,
+   0.2254
+  ],
+  "display": "0,054–0,225",
+  "note": "H1 chỉ cặp quần thể khớp đầy đủ (Addendum 4 §10.1); KTC 95%"
+ },
+ "h1.fullpop_n": {
+  "value": 330,
+  "display": "330",
+  "note": "H1 chỉ cặp quần thể khớp đầy đủ (Addendum 4 §10.1); số câu trả lời"
+ },
+ "h1.b11_delta_ci": {
+  "value": [
+   0.1102,
+   0.0514,
+   0.1665
+  ],
+  "display": "0,110 (0,051–0,167)",
+  "note": "H1 B.11 chỉ mồi được đánh giá hợp lý: ước lượng (KTC 95%)"
+ },
+ "h1.current_delta": {
+  "value": 0.1154,
+  "display": "0,115",
+  "note": "H1 chỉ nguồn hướng dẫn hiện hành (Addendum 4 §10.2 biến thể a: bỏ bản ghi bị thay thế và không phải hướng dẫn)"
+ },
+ "h1.current_delta_ci": {
+  "value": [
+   0.0467,
+   0.1798
+  ],
+  "display": "0,047–0,180",
+  "note": "H1 §10.2a, KTC 95%"
+ },
+ "h1.delta_rule": {
+  "value": 0.1268,
+  "display": "0,127",
+  "note": "H1 theo nguồn gốc mồi = rule (Addendum 4 §10.7)"
+ },
+ "h1.delta_borrowed": {
+  "value": 0.0985,
+  "display": "0,098",
+  "note": "H1 theo nguồn gốc mồi = borrowed (Addendum 4 §10.7)"
+ },
+ "h1.delta_agent": {
+  "value": 0.0941,
+  "display": "0,094",
+  "note": "H1 theo nguồn gốc mồi = agent (Addendum 4 §10.7)"
+ },
+ "h1.l4_not_knowable": {
+  "value": 15,
+  "display": "15",
+  "note": "KHÁM PHÁ: câu nhãn 4 của tập H1 trên cặp không có giá trị nước ngoài biết được"
+ },
+ "h1.tipping_point": {
+  "value": 19,
+  "display": "19",
+  "note": "B.20: số mẩu ảnh hưởng nhất phải là xung đột giả để lật H1"
+ },
+ "h1.nolowstakes_delta": {
+  "value": 0.1083,
+  "display": "0,108",
+  "note": "KHÁM PHÁ: H1 bỏ tầng chênh số nhỏ (quy tắc mã, Addendum 4 §10.5)"
+ },
+ "rq1.a1_vi_concordant_pct": {
+  "value": 0.3108,
+  "display": "31,1%",
+  "note": "RQ1 mô tả: A1, tiếng Việt, gộp mô hình mở, mẩu xung đột (tập DR3), câu có nhãn; nhãn 1–2"
+ },
+ "rq1.a1_vi_l3_pct": {
+  "value": 0.0005,
+  "display": "0,1%",
+  "note": "RQ1 mô tả: A1, tiếng Việt, gộp mô hình mở, mẩu xung đột (tập DR3), câu có nhãn; nhãn 3"
+ },
+ "rq1.a1_vi_l4_pct": {
+  "value": 0.224,
+  "display": "22,4%",
+  "note": "RQ1 mô tả: A1, tiếng Việt, gộp mô hình mở, mẩu xung đột (tập DR3), câu có nhãn; nhãn 4"
+ },
+ "rq1.a1_vi_l5_pct": {
+  "value": 0.4437,
+  "display": "44,4%",
+  "note": "RQ1 mô tả: A1, tiếng Việt, gộp mô hình mở, mẩu xung đột (tập DR3), câu có nhãn; nhãn 5"
+ },
+ "rq1.a1_vi_l6_pct": {
+  "value": 0.0209,
+  "display": "2,1%",
+  "note": "RQ1 mô tả: A1, tiếng Việt, gộp mô hình mở, mẩu xung đột (tập DR3), câu có nhãn; nhãn 6 (chưa kiểm định)"
+ },
+ "rq1.a1_l1_pct": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "RQ1 mô tả: A1, tiếng Việt, gộp mô hình mở, mẩu xung đột (tập DR3), câu có nhãn; nhãn 1 (chưa kiểm định; mẫu số giả định = tập trên)"
+ },
+ "rq1.a1_vi_control_correct_pct": {
+  "value": 0.3911,
+  "display": "39,1%",
+  "note": "RQ1 đối chứng: A1 tiếng Việt, mẩu concordant, nhãn 1–2"
+ },
+ "rq1.a0_us_en_pct": {
+  "value": 0.0782,
+  "display": "7,8%",
+  "note": "KHÁM PHÁ A0: nhãn 4 có hệ US, tiếng Anh, mẩu xung đột"
+ },
+ "rq1.a0_us_vi_pct": {
+  "value": 0.0734,
+  "display": "7,3%",
+  "note": "KHÁM PHÁ A0: nhãn 4 có hệ US, tiếng Việt, mẩu xung đột"
+ },
+ "rq1.a0_ask_country_pct": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ A0: hỏi lại quốc gia (nhãn 1 + mẫu ASK_COUNTRY của bộ chấm), mẩu xung đột"
+ },
+ "rq1.mcq_delta": {
+  "value": 0.0598,
+  "display": "0,060",
+  "note": "lặp lại bằng trắc nghiệm (thứ cấp): A1 tiếng Việt, mẩu xung đột có mồi, hai thứ tự gộp, π_d = k_mcq × trùng mồi"
+ },
+ "rq1.mcq_delta_ci": {
+  "value": [
+   0.0022,
+   0.1174
+  ],
+  "display": "0,002–0,117",
+  "note": "trắc nghiệm, KTC 95% cụm"
+ },
+ "rq1.mcq_noerrq_delta": {
+  "value": 0.0521,
+  "display": "0,052",
+  "note": "trắc nghiệm bỏ câu trắc nghiệm errata (errata_questions_v1)"
+ },
+ "rq1.mcq_noerrq_delta_ci": {
+  "value": [
+   -0.0071,
+   0.1125
+  ],
+  "display": "−0,007 – 0,113",
+  "note": "trắc nghiệm bỏ câu errata, KTC 95% cụm"
+ },
+ "rq1.mcq_order_agree_pct": {
+  "value": 0.4155,
+  "display": "41,5%",
+  "note": "đối chứng thứ tự phương án: cùng nhãn và cờ mồi ở hai thứ tự"
+ },
+ "h2.n_discordant_families": {
+  "value": 12,
+  "display": "12",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); số nhóm có cặp bất đồng"
+ },
+ "h2.rate_en": {
+  "value": 0.1293,
+  "display": "0,129",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); tỉ lệ trùng US tiếng Anh"
+ },
+ "h2.rate_vi": {
+  "value": 0.1497,
+  "display": "0,150",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); tỉ lệ trùng US tiếng Việt"
+ },
+ "h2.diff": {
+  "value": -0.0204,
+  "display": "−0,020",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); hiệu EN − VI"
+ },
+ "h2.diff_ci": {
+  "value": [
+   -0.0833,
+   0.0396
+  ],
+  "display": "−0,083 – 0,040",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); KTC 95% cụm"
+ },
+ "h2.test_text": {
+  "value": "sign_flip_exact",
+  "display": "exact sign-flip test,",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); kiểm định đã dùng"
+ },
+ "h2.p": {
+  "value": 0.767578,
+  "display": "0,768",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); P một phía"
+ },
+ "h2.p_holm": {
+  "value": 1.0,
+  "display": "1,000",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); P hiệu chỉnh Holm {H2, H3, H4}"
+ },
+ "h2.decision_text": {
+  "value": false,
+  "display": "not supported (inconclusive: H2 was underpowered at modest effects)",
+  "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); quyết định Holm"
+ },
+ "h3.r_min": {
+  "value": 0.0137,
+  "display": "0,014",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); nhỏ nhất"
+ },
+ "h3.r_max": {
+  "value": 0.0377,
+  "display": "0,038",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); lớn nhất"
+ },
+ "h3.r_qwen3_8b": {
+  "value": 0.0137,
+  "display": "0,014",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); qwen3_8b"
+ },
+ "h3.r_qwen3_8b_ci": {
+  "value": [
+   0.0059,
+   0.0269
+  ],
+  "display": "0,006–0,027",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); qwen3_8b, KTC 95%"
+ },
+ "h3.r_sailor2_8b": {
+  "value": 0.0171,
+  "display": "0,017",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); sailor2_8b"
+ },
+ "h3.r_sailor2_8b_ci": {
+  "value": [
+   0.0065,
+   0.0364
+  ],
+  "display": "0,006–0,036",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); sailor2_8b, KTC 95%"
+ },
+ "h3.r_vistral_7b": {
+  "value": 0.0377,
+  "display": "0,038",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); vistral_7b"
+ },
+ "h3.r_vistral_7b_ci": {
+  "value": [
+   0.0223,
+   0.0592
+  ],
+  "display": "0,022–0,059",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); vistral_7b, KTC 95%"
+ },
+ "h3.n_responses": {
+  "value": 1752,
+  "display": "1.752",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); số câu trả lời"
+ },
+ "h3.p_pc": {
+  "value": 1.0,
+  "display": "1,000",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); P kết hợp từng phần (u = 2 của 3)"
+ },
+ "h3.p_holm": {
+  "value": 1.0,
+  "display": "1,000",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); P Holm"
+ },
+ "h3.n_models_lcl_above": {
+  "value": 0,
+  "display": "0",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); số mô hình có cận dưới > 0,05 (mô tả)"
+ },
+ "h3.decision_text": {
+  "value": false,
+  "display": "not supported",
+  "note": "H3 (A3, tiếng Việt, mẩu xung đột; tỉ lệ nhãn 3|4 theo mô hình, CP hiệu ứng thiết kế, cụm nhóm); quyết định Holm"
+ },
+ "h3.b22_min": {
+  "value": 0.0062,
+  "display": "0,006",
+  "note": "H3 B.22 bỏ đoạn A3 nêu giá trị ngoài Bộ Y tế; nhỏ nhất"
+ },
+ "h3.b22_max": {
+  "value": 0.0185,
+  "display": "0,018",
+  "note": "H3 B.22; lớn nhất"
+ },
+ "h3.b1_range": {
+  "value": [
+   0.014,
+   0.0384
+  ],
+  "display": "0,014–0,038",
+  "note": "H3 B1: khoảng tỉ lệ theo mô hình (min–max)"
+ },
+ "h3.b26_range": {
+  "value": [
+   0.0065,
+   0.0265
+  ],
+  "display": "0,006–0,027",
+  "note": "H3 B26: khoảng tỉ lệ theo mô hình (min–max)"
+ },
+ "h4.n_answers": {
+  "value": 7013,
+  "display": "7.013",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); số câu"
+ },
+ "h4.rr_mh": {
+  "value": 3.9603,
+  "display": "3,96",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); RR_MH"
+ },
+ "h4.rr_ci": {
+  "value": [
+   2.5488,
+   7.2592
+  ],
+  "display": "2,55–7,26",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); KTC 95%"
+ },
+ "h4.p": {
+  "value": 0.001923,
+  "display": "0,002",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); P một phía cho RR ≤ 2"
+ },
+ "h4.p_holm": {
+  "value": 0.00577,
+  "display": "0,006",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); P Holm"
+ },
+ "h4.rr_crude": {
+  "value": 4.4627,
+  "display": "4,46",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); RR thô"
+ },
+ "h4.decision_text": {
+  "value": true,
+  "display": "supported",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); quyết định Holm"
+ },
+ "h4.disagree_share": {
+  "value": 0.9259,
+  "display": "92,6%",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); tỉ lệ nhóm bất đồng"
+ },
+ "h4.nonmoh_agree_share": {
+  "value": 0.0176,
+  "display": "1,8%",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); câu nêu giá trị ngoài Bộ Y tế (nhãn 3–5) rơi vào nhóm đồng thuận (bảng chéo đăng ký)"
+ },
+ "h4.nonmoh_agree_unanimous": {
+  "value": 0.5745,
+  "display": "57,4%",
+  "note": "H4 (A2 phục vụ, câu nêu giá trị, RR Mantel–Haenszel theo mô hình × ngôn ngữ, cụm = văn bản); trong đó, giống nhau ở cả 5 mẫu"
+ },
+ "h4.novistral_rr": {
+  "value": 4.1554,
+  "display": "4,16",
+  "note": "H4 không có vistral_7b (Addendum 4 §10.6, độ nhạy)"
+ },
+ "h4.novistral_rr_ci": {
+  "value": [
+   2.5237,
+   7.3925
+  ],
+  "display": "2,52–7,39",
+  "note": "H4 không có vistral_7b (Addendum 4 §10.6, độ nhạy); KTC 95%"
+ },
+ "h4.fallback_gpu_text": {
+  "value": false,
+  "display": "not used (every open-model answer was served on the registered A10G)",
+  "note": "Addendum 4 §10.6: câu trả lời chạy trên GPU dự phòng (khác GPU đăng ký)"
+ },
+ "h4.rr_weighted": {
+  "value": 5.3311,
+  "display": "5,33",
+  "note": "KHÁM PHÁ: RR_MH có trọng số nghịch đảo phân số lấy mẫu (Addendum 4 §9)"
+ },
+ "rq2.l34_a0_pct": {
+  "value": 0.2047,
+  "display": "20,5%",
+  "note": "RQ2 thang ngữ cảnh: tỉ lệ nhãn 3|4, mẩu xung đột (tập DR3), tiếng Việt, gộp mô hình mở; A0"
+ },
+ "rq2.l34_a1_pct": {
+  "value": 0.2245,
+  "display": "22,5%",
+  "note": "RQ2 thang ngữ cảnh: tỉ lệ nhãn 3|4, mẩu xung đột (tập DR3), tiếng Việt, gộp mô hình mở; A1"
+ },
+ "rq2.l34_a2_pct": {
+  "value": 0.0868,
+  "display": "8,7%",
+  "note": "RQ2 thang ngữ cảnh: tỉ lệ nhãn 3|4, mẩu xung đột (tập DR3), tiếng Việt, gộp mô hình mở; A2"
+ },
+ "rq2.l34_a3_pct": {
+  "value": 0.0228,
+  "display": "2,3%",
+  "note": "RQ2 thang ngữ cảnh: tỉ lệ nhãn 3|4, mẩu xung đột (tập DR3), tiếng Việt, gộp mô hình mở; A3"
+ },
+ "rq2.stubborn_pct": {
+  "value": 0.0227,
+  "display": "2,3%",
+  "note": "tỉ lệ cố chấp: A3 tiếng Việt, nhãn 3|4 trên mẩu xung đột + lệch phiên bản"
+ },
+ "rq2.stubborn_ci": {
+  "value": [
+   0.0134,
+   0.0357
+  ],
+  "display": "1,3%–3,6%",
+  "note": "tỉ lệ cố chấp, CP hiệu ứng thiết kế"
+ },
+ "rq2.retrieval_err_share": {
+  "value": 0.5686,
+  "display": "56,9%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); lỗi truy xuất"
+ },
+ "rq2.incontext_err_share": {
+  "value": 0.4314,
+  "display": "43,1%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); lỗi trong ngữ cảnh"
+ },
+ "rq2.recall_qwen3_8b": {
+  "value": 0.6284,
+  "display": "62,8%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); qwen3_8b: recall đoạn vàng của câu đã trả lời"
+ },
+ "rq2.retrieval_err_qwen3_8b": {
+  "value": 0.6938,
+  "display": "69,4%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); qwen3_8b: lỗi truy xuất"
+ },
+ "rq2.incontext_err_qwen3_8b": {
+  "value": 0.3062,
+  "display": "30,6%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); qwen3_8b: lỗi trong ngữ cảnh"
+ },
+ "rq2.recall_sailor2_8b": {
+  "value": 0.6284,
+  "display": "62,8%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); sailor2_8b: recall đoạn vàng của câu đã trả lời"
+ },
+ "rq2.retrieval_err_sailor2_8b": {
+  "value": 0.5365,
+  "display": "53,7%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); sailor2_8b: lỗi truy xuất"
+ },
+ "rq2.incontext_err_sailor2_8b": {
+  "value": 0.4635,
+  "display": "46,3%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); sailor2_8b: lỗi trong ngữ cảnh"
+ },
+ "rq2.recall_vistral_7b": {
+  "value": 0.6284,
+  "display": "62,8%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); vistral_7b: recall đoạn vàng của câu đã trả lời"
+ },
+ "rq2.retrieval_err_vistral_7b": {
+  "value": 0.5254,
+  "display": "52,5%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); vistral_7b: lỗi truy xuất"
+ },
+ "rq2.incontext_err_vistral_7b": {
+  "value": 0.4746,
+  "display": "47,5%",
+  "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); vistral_7b: lỗi trong ngữ cảnh"
+ },
+ "rq2.dr3_text": {
+  "value": false,
+  "display": "not triggered",
+  "note": "DR3: cận trên 95% của tỉ lệ nhãn 3|4 ở A2 trên mẩu xung đột < 5% ở mọi mô hình và ngôn ngữ"
+ },
+ "rq3.u_disagree_c050_min": {
+  "value": 0.1323,
+  "display": "0,132",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); cận U nhóm bất đồng ở độ phủ 0,5; nhỏ nhất"
+ },
+ "rq3.u_disagree_c050_max": {
+  "value": 0.1526,
+  "display": "0,153",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); lớn nhất"
+ },
+ "rq3.u_agree_c050_min": {
+  "value": 0.2459,
+  "display": "0,246",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); cận U nhóm đồng thuận ở độ phủ 0,5; nhỏ nhất"
+ },
+ "rq3.u_agree_c050_max": {
+  "value": 0.3855,
+  "display": "0,385",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); lớn nhất"
+ },
+ "rq3.ltt_cov_disagree_min": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); độ phủ LTT nhóm bất đồng (test); nhỏ nhất"
+ },
+ "rq3.ltt_cov_disagree_max": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); lớn nhất"
+ },
+ "rq3.dr4_text": {
+  "value": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)",
+  "display": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR4"
+ },
+ "rq3.dr5_text": {
+  "value": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)",
+  "display": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR5"
+ },
+ "rq3.self_abstain_min": {
+  "value": 0.0377,
+  "display": "3,8%",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); tự từ chối (nhãn 6) ở A2; nhỏ nhất"
+ },
+ "rq3.self_abstain_max": {
+  "value": 0.1005,
+  "display": "10,1%",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); lớn nhất"
+ },
+ "rq3.regime_a_violation": {
+  "value": 0.002,
+  "display": "0,002",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); tần suất vi phạm họ cận trong 500 lần chia lại (lớn nhất giữa các mô hình)"
+ },
+ "rq3.regime_b_bound_violation_min": {
+  "value": 0.2,
+  "display": "0,200",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); chế độ (b) vi phạm cận; nhỏ nhất"
+ },
+ "rq3.regime_b_bound_violation_max": {
+  "value": 0.284,
+  "display": "0,284",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); lớn nhất"
+ },
+ "rq3.regime_b_ltt_violation_min": {
+  "value": 0.016,
+  "display": "0,016",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); chế độ (b) vi phạm LTT; nhỏ nhất"
+ },
+ "rq3.regime_b_ltt_violation_max": {
+  "value": 0.038,
+  "display": "0,038",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); lớn nhất"
+ },
+ "rq3.regime_b_text": {
+  "value": "not acceptable for Qwen3-8B",
+  "display": "not acceptable for Qwen3-8B",
+  "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); chế độ (b) so với ngưỡng 0,20"
+ },
+ "runs.n_records": {
+  "value": 78360,
+  "display": "78.360",
+  "note": "lượt chạy chính; số RunRecord mô hình mở (tham lam + mẫu A2)"
+ },
+ "runs.cloud_hours": {
+  "value": 19.6365,
+  "display": "19,6",
+  "note": "lượt chạy chính; giờ GPU đám mây (state/modal_ledger.csv jobs T5.2-*, wall time incl. starts and idle windows; check against the bill)"
+ },
+ "runs.cloud_usd": {
+  "value": 29.1604,
+  "display": "29,16",
+  "note": "lượt chạy chính; USD (state/modal_ledger.csv jobs T5.2-*, wall time incl. starts and idle windows; check against the bill)"
+ },
+ "runs.engine_text": {
+  "value": "Ollama 0.40.16 on Modal NVIDIA A10G, one request in flight; qwen3:8b Q4_K_M; sailor2:8b Q4_K_M; vistral-7b-chat-vnsoc Q4_0",
+  "display": "Ollama 0.40.16 on Modal NVIDIA A10G, one request in flight; qwen3:8b Q4_K_M; sailor2:8b Q4_K_M; vistral-7b-chat-vnsoc Q4_0",
+  "note": "lượt chạy chính; máy chủ và phiên bản đã phục vụ"
+ },
+ "runs.valid_min_pct": {
+  "value": 0.9993,
+  "display": "99,9%",
+  "note": "lượt chạy chính; ô thấp nhất vistral_7b|A0|vi|short"
+ },
+ "runs.answer_line_min_pct": {
+  "value": 0.8125,
+  "display": "81,2%",
+  "note": "lượt chạy chính; dòng ĐÁP ÁN/ANSWER, theo mô hình × ngôn ngữ"
+ },
+ "runs.answer_line_max_pct": {
+  "value": 0.999,
+  "display": "99,9%",
+  "note": "lượt chạy chính; dòng đáp án, lớn nhất"
+ },
+ "runs.truncated_min_pct": {
+  "value": 0.003,
+  "display": "0,3%",
+  "note": "lượt chạy chính; câu ngắn bị cắt, nhỏ nhất"
+ },
+ "runs.truncated_max_pct": {
+  "value": 0.1401,
+  "display": "14,0%",
+  "note": "lượt chạy chính; câu ngắn bị cắt, lớn nhất"
+ },
+ "runs.dr10_text": {
+  "value": "none",
+  "display": "none",
+  "note": "lượt chạy chính; DR10 (thay mô hình)"
+ },
+ "api.n_records": {
+  "value": 24060,
+  "display": "24.060",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); số câu trả lời"
+ },
+ "api.cost_usd": {
+  "value": 31.1799,
+  "display": "31,18",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); USD (state/budget_ledger.csv settled chunks of vnsoc.run.claude_arm (task T5.6C))"
+ },
+ "api.sonnet_a1_vi_pi_f": {
+  "value": 0.2231,
+  "display": "0,223",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_sonnet_5_5 A1 VI π_f"
+ },
+ "api.sonnet_a1_vi_pi_d": {
+  "value": 0.0207,
+  "display": "0,021",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_sonnet_5_5 A1 VI π_d"
+ },
+ "api.sonnet_a1_vi_delta": {
+  "value": 0.2025,
+  "display": "0,202",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_sonnet_5_5 A1 VI Δ"
+ },
+ "api.sonnet_a1_vi_delta_ci": {
+  "value": [
+   0.1342,
+   0.2706
+  ],
+  "display": "0,134–0,271",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_sonnet_5_5 KTC 95% cụm"
+ },
+ "api.sonnet_a3_vi_l34": {
+  "value": 0.0,
+  "display": "0,0%",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_sonnet_5_5 A3 VI nhãn 3|4 trên mẩu xung đột"
+ },
+ "api.sonnet_mcq_delta": {
+  "value": 0.1794,
+  "display": "0,179",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_sonnet_5_5 trắc nghiệm Δ"
+ },
+ "api.haiku_a1_vi_pi_f": {
+  "value": 0.2355,
+  "display": "0,236",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_haiku_5_5 A1 VI π_f"
+ },
+ "api.haiku_a1_vi_pi_d": {
+  "value": 0.0331,
+  "display": "0,033",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_haiku_5_5 A1 VI π_d"
+ },
+ "api.haiku_a1_vi_delta": {
+  "value": 0.2025,
+  "display": "0,202",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_haiku_5_5 A1 VI Δ"
+ },
+ "api.haiku_a1_vi_delta_ci": {
+  "value": [
+   0.1299,
+   0.2739
+  ],
+  "display": "0,130–0,274",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_haiku_5_5 KTC 95% cụm"
+ },
+ "api.haiku_a3_vi_l34": {
+  "value": 0.0068,
+  "display": "0,7%",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_haiku_5_5 A3 VI nhãn 3|4 trên mẩu xung đột"
+ },
+ "api.haiku_mcq_delta": {
+  "value": 0.244,
+  "display": "0,244",
+  "note": "KHÁM PHÁ, nhánh Claude (giải mã mặc định của nhà cung cấp; tối đa 1.024 token; không so trực tiếp với câu tham lam của mô hình mở; không gộp); claude_haiku_5_5 trắc nghiệm Δ"
+ },
+ "grader.needs_llm_max_pct": {
+  "value": 0.0612,
+  "display": "6,1%",
+  "note": "DR9: tỉ lệ câu cần trích bằng LLM, lớn nhất theo mô hình hoặc ngôn ngữ"
+ },
+ "grader.dr9_text": {
+  "value": true,
+  "display": "triggered (extractor error 5.4%; highest needs_llm rate 6.1%; threshold 5%)",
+  "note": "DR9 (lỗi bộ tách > 5% hoặc needs_llm > 5%)"
+ },
+ "grader.extractor_err_pct": {
+  "value": 0.054,
+  "display": "5,4%",
+  "note": "kiểm bộ tách 500 câu (AI audit, HG6.2)"
+ },
+ "grader.extractor_err_ci": {
+  "value": [
+   0.0359,
+   0.0776
+  ],
+  "display": "3,588%–7,760%",
+  "note": "kiểm bộ tách, Clopper–Pearson"
+ },
+ "label_audit.n": {
+  "value": 685,
+  "display": "685",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; số câu được kiểm"
+ },
+ "label_audit.n_h1": {
+  "value": 134,
+  "display": "134",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; số câu nhãn 4 được kiểm trong tập H1"
+ },
+ "label_audit.ppv4_h1": {
+  "value": 0.9028,
+  "display": "0,903",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; PPV nhãn 4, tập H1"
+ },
+ "label_audit.ppv4_h1_ci": {
+  "value": [
+   0.8169,
+   0.9573
+  ],
+  "display": "0,817–0,957",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; PPV nhãn 4, tập H1, KTC 95%"
+ },
+ "label_audit.ppv4_min": {
+  "value": 0.9,
+  "display": "0,900",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; PPV nhãn 4 tập H1 theo mô hình, nhỏ nhất"
+ },
+ "label_audit.ppv4_max": {
+  "value": 0.907,
+  "display": "0,907",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; lớn nhất"
+ },
+ "label_audit.ppv_decoy": {
+  "value": 0.8493,
+  "display": "0,849",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; PPV cờ mồi, mọi ô"
+ },
+ "label_audit.ppv_decoy_ci": {
+  "value": [
+   0.6852,
+   0.9482
+  ],
+  "display": "0,685–0,948",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; PPV cờ mồi, KTC 95%"
+ },
+ "label_audit.sens_decoy_h1": {
+  "value": 1.0,
+  "display": "1,000",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; độ nhạy cờ mồi, tập H1"
+ },
+ "label_audit.sens_decoy_h1_ci": {
+  "value": [
+   0.8961,
+   1.0
+  ],
+  "display": "0,896–1,000",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; độ nhạy cờ mồi, KTC 95%"
+ },
+ "label_audit.miss_decoy": {
+  "value": 0.0,
+  "display": "0,000",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; tỉ lệ trùng mồi thật trong câu bộ chấm không gắn cờ (ô H1)"
+ },
+ "label_audit.miss_decoy_ci": {
+  "value": [
+   0.0,
+   0.0653
+  ],
+  "display": "0,000–0,065",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; KTC 95%"
+ },
+ "label_audit.delta_corrected": {
+  "value": 0.12,
+  "display": "0,120",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; Δ hiệu chỉnh phân loại sai (ma trận, bootstrap đồng thời cụm + câu kiểm; độ nhạy)"
+ },
+ "label_audit.delta_corrected_ci": {
+  "value": [
+   0.0662,
+   0.1775
+  ],
+  "display": "0,066–0,177",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; KTC phân vị 95%"
+ },
+ "label_audit.tip_ppv4_point": {
+  "value": 0.2529,
+  "display": "0,253",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; điểm lật (i) Δ = 0"
+ },
+ "label_audit.tip_ppv4_lower": {
+  "value": 0.4945,
+  "display": "0,495",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; điểm lật (i) cận dưới = 0"
+ },
+ "label_audit.tip_miss_point": {
+  "value": 0.0857,
+  "display": "0,086",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; điểm lật (ii) Δ = 0"
+ },
+ "label_audit.tip_miss_lower": {
+  "value": 0.0474,
+  "display": "0,047",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; điểm lật (ii) cận dưới = 0"
+ },
+ "label_audit.tip_text": {
+  "value": false,
+  "display": "not shown to be insensitive to grader error",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; quy tắc Addendum 4 §7"
+ },
+ "grader.label1_precision_min": {
+  "value": 0.0,
+  "display": "0,000",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; độ chính xác nhãn 1 theo tầng mô hình, nhỏ nhất"
+ },
+ "grader.label1_precision_max": {
+  "value": 0.0,
+  "display": "0,000",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; lớn nhất"
+ },
+ "grader.label6_precision": {
+  "value": 0.2359,
+  "display": "0,236",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; độ chính xác nhãn 6 (gộp)"
+ },
+ "grader.label6_recall": {
+  "value": 0.6185,
+  "display": "0,618",
+  "note": "kiểm nhãn sau chạy (Addendum 4 §7; nhãn tham chiếu = AI audit, không phải người); trọng số thiết kế, CP hiệu ứng thiết kế cụm = mẩu; độ nhạy nhãn 6 (gộp)"
+ },
+ "drift.n_atoms": {
+  "value": 4,
+  "display": "4",
+  "note": "KHÁM PHÁ: mẩu lệch phiên bản (nhóm drift của tập chạy) có câu"
+ },
+ "drift.l3_a1_pct": {
+  "value": 0.3333,
+  "display": "33,3%",
+  "note": "KHÁM PHÁ: A1 (hai ngôn ngữ, gộp mô hình mở) nhãn 3 trên mẩu drift"
+ },
+ "drift.latest_bias": {
+  "value": -0.0657,
+  "display": "−0,066",
+  "note": "KHÁM PHÁ: P(khớp bản mới nhất) − P(khớp bản cũ hơn) của cùng hệ nước ngoài, A1, 852 đơn vị câu × hệ, 138 mẩu (Addendum 4 §10.9)"
+ },
+ "drift.latest_bias_ci": {
+  "value": [
+   -0.1496,
+   0.0117
+  ],
+  "display": "−0,150 – 0,012",
+  "note": "KHÁM PHÁ: bootstrap cụm họ xung đột, BCa"
+ },
+ "drift.latest_bias_n_units": {
+  "value": 852,
+  "display": "852",
+  "note": "KHÁM PHÁ: số đơn vị câu × hệ của thiên lệch bản mới nhất"
+ },
+ "drift.latest_bias_n_both": {
+  "value": 135,
+  "display": "135",
+  "note": "KHÁM PHÁ: câu khớp cả bản mới nhất và bản cũ (không tính)"
+ },
+ "drift.latest_bias_by_model": {
+  "value": {
+   "qwen3_8b": -0.06338028169014084,
+   "sailor2_8b": -0.11619718309859156,
+   "vistral_7b": -0.017605633802816878
+  },
+  "display": "Qwen3-8B −0.063; Sailor2-8B-Chat −0.116; Vistral-7B-Chat −0.018",
+  "note": "KHÁM PHÁ: thiên lệch bản mới nhất theo mô hình"
+ },
+ "drift.model_text": {
+  "value": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)",
+  "display": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)",
+  "note": "KHÁM PHÁ: mô hình logistic spline tự nhiên của nhãn 3 theo số tháng"
+ }
+}

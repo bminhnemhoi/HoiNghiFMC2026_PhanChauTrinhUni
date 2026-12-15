@@ -571,7 +571,7 @@ Không dùng `launch_main.py modal --go` khi vistral đã xong (nó khởi độ
 SAU sự kiện mở khóa → trước mở khóa chỉ kiểm độ đủ bằng `<m>.jsonl.stats.json` (requests_sent, error_rows, gave_up) và số dòng.
 
 **Chờ người dùng:** HG4.18 (duyệt Addendum 5 — bản nộp `prereg/addenda/2026-12-08_addendum_5_exploratory.md`, tải bằng
-`scripts/osf_upload_addenda.py --set 5` SAU khi đăng ký 4 băm vào configs/registered_inputs.yaml [analysis]; phải trước mở khóa);
+`scripts/osf_upload_addenda.py --set 5` SAU khi đăng ký 6 băm (bảng SHA của bản nộp, gồm A5.6 đối chứng dương nhánh Claude) vào configs/registered_inputs.yaml [analysis]; phải trước mở khóa);
 HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 → T6.1. D75 (GT-FENG v3, 6 trích dẫn), D76 (Hình 1B, đoạn audit kit).
 
 ### §22.1 Phiếu kiểm đồng tác giả trực tuyến (D77)
@@ -579,3 +579,78 @@ HG4.13 (CSV đồng tác giả, hạn 10/12) → mở khóa muộn nhất 11/12 
 - Trang: Thống https://claude.ai/artifact/4kzPduMx2XRnYx2nv7oCK8 (slug 1e6fc41f-9388-4f24-a4b7-6321596f4517); Hương https://claude.ai/artifact/VstLCbxYYvri65HFmeHhvW (slug e9dab471-527a-4950-a277-7f8295f1788f). Riêng tư; người dùng chia sẻ mỗi trang cho đúng một người, quyền Contributor.
 - Thu về: `db_get <slug> submissions/<thong|huong>` → ghi `csv_abc` thành `review/coauthor_check/inbox/ketqua_<rv>.csv` và `csv_d` thành `inbox/ketqua_D_<rv>.csv` (UTF-8 BOM, CRLF), rồi `coauthor_check.py import <tệp>` (tự chuyển tệp phần D sang import_d; ghi vào returned/). Nếu chưa nộp: `db_list <slug> answers` để xem tiến độ (không dùng làm kết quả). Tệp người kiểm gửi qua email/Zalo cũng nhập như cũ.
 - Dựng lại (nếu sửa): `PYTHONUTF8=1 PYTHONPATH=src .venv/Scripts/python.exe scripts/coauthor_artifact.py build --reviewer all` rồi publish_files (patch) với slug trên; giữ khóa localStorage và id mục.
+
+## 23. NGÀY MỞ KHÓA (11/12/2026, hoặc sớm hơn khi đủ CSV của Thống và Hương) — thứ tự lệnh
+
+`$PY` = `PYTHONUTF8=1 PYTHONPATH=src .venv/Scripts/python.exe`. Mọi bước ghi số chạy `--dry-run` trước, xem log, rồi mới `--write`.
+
+0. **Trước mở khóa:**
+   - ~~HG4.18~~ XONG 10/12: 6 băm đã đăng ký, Addendum 5 đã tải lên OSF trước mở khóa (D85, `state/gates/HG4.18_osf_upload.json`). Không sửa 6 tệp có băm.
+   - Thu kết quả đồng tác giả: §22.1, hoặc CSV gửi qua email/Zalo, nhập bằng `scripts/coauthor_check.py import <tệp>`.
+   - Chạy `$PY -m vnsoc.analysis.unlock status`.
+1. **Mở khóa:** `$PY -m vnsoc.analysis.unlock unlock`. Sự kiện được ghi một lần và không dời được.
+2. **T6.1:**
+   - Chạy `$PY scripts/analysis/results_main.py --until grade`.
+   - Tách đáp án LLM: `scripts/workflows/extraction_main.py lots` → agent tách → `merge` → `check-sample` → A, B → `agreement` → trọng tài → `final`.
+   - Chạy `results_main.py --extracted review/extraction_main/extracted.jsonl --until audit`.
+   - Kiểm nhãn AI.
+   - Chạy driver đầy đủ: `--audit-reference … --extractor-check review/extractor_check/verdicts.csv --write`.
+   - Ghi giờ GPU (`runs.cloud_hours`), chi phí và số câu Haiku bị từ chối ("3 API refusals", để thiếu, không gán nhãn).
+   - Rồi `vs unblock T5.2` → `vs done T5.2`.
+3. **Kiểm danh tính bộ chấm:** `$PY scripts/analysis/grader_identity.py --main --put`.
+4. **Đối chứng dương:**
+   - Mô hình mở: `$PY scripts/analysis/posctl.py results --extracted …`.
+   - Nhánh Claude (A5.6): `… posctl.py results --arm claude --extracted …`. Câu PC cần tách LLM nằm trong `data/processed/analysis_main/posctl*_needs_llm_worklist.jsonl`; tách bằng cùng prompt cố định.
+5. **GT-FENG (Addendum 4 §17.1):** `$PY scripts/analysis/gtfeng.py --dry-run`, rồi `--write`.
+6. **Addendum 5 (A5.1–A5.5, A5.7 giữ giá trị qua ngôn ngữ, A5.8 đồng xuất hiện giữa các mô hình; D83):** `$PY scripts/analysis/addendum5.py --pc-frame … --gtfeng-results … --dry-run`, rồi `--write`. Nếu HG4.18 chưa nộp thì mọi kết quả A5 ghi là post hoc.
+7. **Hình:** `$PY scripts/analysis/figures_main.py --results results/main/results.json` (Hình 2–5), rồi `--only fig1`. Panel 2C (hai mốc ngẫu nhiên, D80): `$PY scripts/analysis/figure_two_baselines.py --results results/main/results.json --gtfeng results/gtfeng/results.json` (đường dẫn kết quả gtfeng thật theo `--out` lúc `--write`). Hình 1B đã có. Sau khi dựng lại 1A: `$PY scripts/analysis/figure1_composite.py` ghép A (quy trình) trên B (giải phẫu mẩu) thành `results/figures/fig1_composite.{png,pdf}`, đúng tệp mà main.md trỏ tới (JMIR: một tệp cho mỗi hình).
+8. **Viết:**
+   - Nạp skill paper-research, chốt claim theo quy tắc §16.
+   - Chọn câu kết quả trong abstract_options.md (A, A′, B theo kết quả H1, không theo ý thích).
+   - Câu cho A5.1–A5.8 viết đúng theo `manuscript/interpretation_rules_addendum5.md` (chốt trước mở khóa, D86).
+   - Điền các ô `[Result-dependent …]` trong main.md.
+   - Chạy `$PY -m vnsoc.numbers verify` cho tới khi 0 lỗi.
+   - Chạy paper-write W6, paper-review, rồi `/review-panel M3`.
+
+### §23.1 Diễn tập ngày mở khóa trên dữ liệu tổng hợp 10% (10/12/2026, 03:00–03:45)
+
+Dữ liệu: `scripts/rehearsal/make_synthetic_runs.py` (runs / pc / reference) vào `data/rehearsal/runs_f010*`; kết quả ở `results/rehearsal_2026-12-10*/` (gitignored), log `logs/rehearsal_2026-12-10_step*.log`. Hình mang dấu "SYNTHETIC REHEARSAL — NOT A RESULT"; driver từ chối `--write` trên dữ liệu tổng hợp.
+
+| Bước | Lệnh | Thời gian |
+|---|---|---|
+| 1 | `results_main.py --until audit` | 39 s |
+| 2 | `results_main.py` đầy đủ, B mặc định | 4 phút 39 s (221 khóa) |
+| 3 | `gtfeng.py --frame <khung> --dry-run --out …` | 36 s (100 khóa) |
+| 4 | `addendum5.py --frame <cùng khung> --gtfeng-results <kết quả bước 3>` | 19–36 s (211 khóa) |
+| 5 | `posctl.py results --arm open` và `--arm claude` | 6 s mỗi nhánh |
+| 6 | `figures_main.py`, `figure_two_baselines.py`, `figure1_composite.py` | dưới 5 s |
+
+Kết quả và việc đã sửa:
+- Sau ba driver, chỉ còn 28 ô chưa có số: 20 `coauthor.*` (cần CSV HG4.13), 2 `grader.extractor_err_*` (cần `--extractor-check`), 6 `posctl.*` và `a5.claude_pc.*.pi_cued` (dữ liệu tổng hợp không có tệp PC thô; tên khóa đã đối chiếu và khớp với main.md).
+- Báo cáo `coverage.md` của results_main trước đây ghi "unmapped" cho `a5.*` và `gtfeng.*`. Nay ghi đúng script cần chạy.
+- Hình 2A: nhãn trục x chồng lên nhau. Nay mỗi cột ghi EN/VI, tên mô hình ghi một lần dưới mỗi cặp.
+- Hình 4: chú giải che đường dữ liệu. Nay chuyển xuống dưới hình.
+- Bẫy: `gtfeng.py` và `addendum5.py` phải dùng cùng `--frame`. Kết quả gtfeng của khung khác cho A5.5 sai mà không báo lỗi.
+- Chưa diễn tập được: nhánh posctl đọc tệp PC thô thật (`posctl_<model>.jsonl` → chấm). Nhánh này chỉ có test đơn vị (`tests/test_posctl_claude_arm.py`). Ngày mở khóa, chạy `--dry-run` trước và xem số câu có nhãn khác 0.
+
+### §23.2 Sau mở khóa (13/12/2026, 23:44) — trạng thái
+
+- Mở khóa: 13/12 23:44:46 (D87, PR #9). Đồng tác giả chưa nộp (0/180, 0/230).
+- Chấm xong (D88): `data/processed/analysis_main/` (không commit), log `logs/t61_grade_2026-12-13.log`; 116 lô ở `logs/wf/extract_main/`.
+- **DR9 kích hoạt** (Sailor2-8B needs_llm 6,0%). Thứ tự tiếp theo:
+  1. Phân loại kiểu câu needs_llm của Sailor2 và Haiku (đếm theo mẫu, không chép văn bản đầu ra vào test).
+  2. Viết ca tự soạn cho từng kiểu trong `tests/`, sửa bộ tách trong `vnsoc.grade`, tăng `grader_version`.
+  3. Chấm lại toàn bộ bằng cả hai phiên bản; cả hai vào registry (`grader.*`).
+  4. Trích LLM (116 lô, prompt cố định) cho phần còn needs_llm sau bản sửa, kiểm bộ tách 500 câu (A, B, trọng tài).
+  5. Tiếp §23 bước 2 trở đi.
+- Trích LLM bằng agent cần người dùng đồng ý chạy workflow nhiều agent (khoảng 116 lô + 3 lượt kiểm).
+
+**Cập nhật 15/12/2026** (D89–D91, PR #10–#12 và PR này):
+- Bước 1–4 ở trên đã xong: bộ chấm 1.4.0 (`src/vnsoc/grade_dr9.py`, D90), trích LLM 4.602 + 139 câu (`review/extraction_main/extracted*.jsonl`), kiểm bộ tách 27/500 lỗi, kiểm nhãn 765 câu (`review/label_audit/reference.csv`).
+- Kết quả ghi registry: `results/main_dr9/` (1.4.0, chính) và `results/main/` (1.3.5, khóa `g135.`); GT-FENG, Addendum 5, đối chứng dương trên khung 1.3.5 (D91).
+- Hình dựng lại: `figures_main.py --results results/main_dr9/results.json --out results/figures`, `figure_two_baselines.py --results results/main_dr9/results.json --gtfeng results/gtfeng_dry_run/results.json --out results/figures/fig2c_two_baselines`, `figure1_composite.py`.
+- Thời gian đo (laptop): chấm 5m47s; đến kiểm nhãn 3m39s; chạy thử dr9 đầy đủ 14m02s; ghi dr9 13m38s; ghi frozen 12m52s.
+- Bài học: không đổi nhánh git khi một lượt phân tích dài đang chạy (file mã có thể biến mất khỏi đĩa giữa chừng).
+- Còn lại: kiểm đồng nhất 1.3.5 trên dữ liệu chính (`grader_identity.py --main --put`); viết Results trong `manuscript/main.md` theo `manuscript/interpretation_rules_addendum5.md` và quy tắc H1 (A′); `make verify` (hiện chỉ còn khóa `coauthor.*` chờ HG4.13); paper-review; /review-panel M3/M4.
+
+**Cập nhật 15/12/2026, tối** (D92, D93, PR #16 và PR kế tiếp): Abstract, Results, Discussion, Conclusions của `manuscript/main.md` đã viết theo phương án A′ (phân tích trượt đầu tiên: L4 nghiêm đối xứng). Thứ tự chạy lại khóa: `results_main.py --write` (dr9 rồi frozen) → `label_audit_keys.py --put`. Giao việc cho Hiếu ở issue #17. Còn lại: đoạn kiểm mẫu đồng tác giả (HG4.13), TODO ở phần cuối bài, các ô `[...]` còn trống trong Phụ lục 1, 5, 6 và Bảng A6.2, paper-review, /review-panel M3 và M4, HG6.2.

@@ -1,0 +1,21 @@
+{
+ "gate": "HG4.18",
+ "node": "s9exr",
+ "uploaded_at_local": "2026-12-10T02:39:23",
+ "files": [
+  {
+   "file": "prereg/addenda/2026-12-08_addendum_5_exploratory.md",
+   "osf_name": "2026-12-08_addendum_5_exploratory.md",
+   "sha256": "768e9fccced9e36db2caacb47d1134025c55ecfc44116599b603666ff36d7c6e",
+   "osf_sha256": "768e9fccced9e36db2caacb47d1134025c55ecfc44116599b603666ff36d7c6e",
+   "osf_path": "/6b19ae6b41a98c68f88725c0",
+   "osf_modified_utc": "2026-12-09T19:39:23+00:00",
+   "links": {
+    "move": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b19ae6b41a98c68f88725c0",
+    "upload": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b19ae6b41a98c68f88725c0?kind=file",
+    "delete": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b19ae6b41a98c68f88725c0",
+    "download": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b19ae6b41a98c68f88725c0"
+   }
+  }
+ ]
+}

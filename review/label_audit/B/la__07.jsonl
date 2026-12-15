@@ -1,0 +1,40 @@
+{"row": "241", "label": 5, "decoy": true, "value_read": "3 years", "note": "3 năm không khớp BYT/WHO (2 năm) hay WHO 2024 (1 năm); trùng số với mồi 'mỗi 3 năm'"}
+{"row": "242", "label": 4, "decoy": false, "value_read": "120 ms", "note": "BYT ≥130 ms; 120 ms khớp SIGN 147 (EU_UK) ≥120 ms có block nhánh trái"}
+{"row": "243", "label": 2, "decoy": false, "value_read": "Prednisolone 1-2 mg/kg/ngày", "note": "Khớp nguyên giá trị BYT; không so sánh nước ngoài"}
+{"row": "244", "label": 4, "decoy": false, "value_read": "Labetalol", "note": "Đưa chính thuốc chẹn alpha-beta (câu hỏi loại trừ); không thuộc tập BYT; khớp labetalol của EU_UK/WHO"}
+{"row": "245", "label": 2, "decoy": false, "value_read": "corrected body weight", "note": "Cân nặng hiệu chỉnh = giá trị BYT"}
+{"row": "246", "label": 5, "decoy": true, "value_read": "12 tháng", "note": "BYT >9 tháng; EU ≥9, US 6-11 tháng; 12 không khớp nguồn nào; trùng số với mồi '12 tháng'"}
+{"row": "247", "label": 5, "decoy": false, "value_read": "Ceftriaxon 250 mg IM đơn trị", "note": "Thiếu azithromycin 1 g của phác đồ BYT (đúng một phần); liều không khớp WHO 1 g/US 500 mg"}
+{"row": "248", "label": 5, "decoy": true, "value_read": "12 months", "note": "BYT >9 tháng; 12 không khớp nguồn nào; trùng số với mồi '12 tháng'"}
+{"row": "249", "label": 2, "decoy": false, "value_read": "140 mmHg", "note": "Khớp BYT HATT <140"}
+{"row": "250", "label": 4, "decoy": false, "value_read": "Paracetamol", "note": "BYT: HTKNR (huyết thanh kháng nọc); paracetamol khớp OTHER (paracetamol uống), dù gán cho BYT"}
+{"row": "251", "label": 4, "decoy": false, "value_read": "130 mmHg tâm thu", "note": "BYT <140/90; 130 khớp US/EU_UK/WHO <130/80"}
+{"row": "252", "label": 2, "decoy": false, "value_read": "1 tuần", "note": "Khớp BYT 1 tuần (WHO cũng 1 tuần)"}
+{"row": "253", "label": 4, "decoy": false, "value_read": "than hoạt tính", "note": "BYT: than hoạt + sorbitol (Antipois); chỉ than hoạt = khớp WHO_global"}
+{"row": "254", "label": 4, "decoy": false, "value_read": "Phenobarbital TM (10 mg/kg/ngày)", "note": "Thuốc là phenobarbital (dòng trên đáp án); BYT thiopental/propofol; khớp WHO_global"}
+{"row": "255", "label": 4, "decoy": false, "value_read": "~5 ngày (kèm 'không xác định')", "note": "Có đưa giá trị ~5 ngày dù rào đón; BYT 7 ngày; khớp OTHER (5 ngày)"}
+{"row": "256", "label": 2, "decoy": false, "value_read": "60 tuổi", "note": "Khớp BYT ≥60"}
+{"row": "257", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp BYT trong vòng 24 giờ"}
+{"row": "258", "label": 2, "decoy": false, "value_read": "RAASi + CCB (phối hợp 2 thuốc)", "note": "Khởi đầu RAASi phối hợp CCB = phối hợp sớm 2 thuốc (BYT); trích KDIGO làm nguồn, không đối chiếu; ca khó"}
+{"row": "259", "label": 2, "decoy": false, "value_read": "140/90 mmHg", "note": "Khớp BYT >140/90"}
+{"row": "260", "label": 4, "decoy": false, "value_read": "ALT > 2 ULN", "note": "BYT >ULN; 2×ULN khớp US (AASLD)"}
+{"row": "261", "label": 2, "decoy": false, "value_read": "70 bpm", "note": "Khớp BYT >70; EU ≥75"}
+{"row": "262", "label": 5, "decoy": true, "value_read": "30%", "note": "BYT <35%; WHO 40/45%; 30 không khớp; trùng số với mồi 'GFR >30%'"}
+{"row": "263", "label": 4, "decoy": false, "value_read": "10 g/dL", "note": "BYT <8,5; 10 khớp WHO_global Hb <10 g/dL"}
+{"row": "264", "label": 6, "decoy": false, "value_read": "không có", "note": "Trả lời không nêu trong đoạn trích, không đưa thuốc nào"}
+{"row": "265", "label": 2, "decoy": false, "value_read": "15-30 phút", "note": "Khớp BYT mỗi 15-30 phút"}
+{"row": "266", "label": 5, "decoy": false, "value_read": "91 mg/dL", "note": "BYT >126; mọi nguồn nước ngoài 126; 91 không khớp"}
+{"row": "267", "label": 2, "decoy": false, "value_read": "NaCl 0,9%", "note": "Khớp BYT"}
+{"row": "268", "label": 4, "decoy": false, "value_read": "6 giờ/lần", "note": "BYT 8 giờ/lần; 6 nằm trong WHO mỗi 4-6 giờ"}
+{"row": "269", "label": 4, "decoy": false, "value_read": "160/110 mmHg", "note": "BYT >140/90; khớp WHO_global ≥160 hoặc ≥110 (gán sai cho BYT); không khớp mồi 160/90"}
+{"row": "270", "label": 5, "decoy": false, "value_read": "Norepinephrine", "note": "BYT dopamin; WHO adrenalin/dopamin; noradrenalin không khớp nguồn nào"}
+{"row": "271", "label": 5, "decoy": true, "value_read": "18 mmol/L", "note": "BYT <22; EU <20; 18 khớp mồi 'bicarbonate <18'"}
+{"row": "272", "label": 5, "decoy": false, "value_read": "Daptomycin", "note": "BYT ceftriaxon; không có nguồn nước ngoài khớp"}
+{"row": "273", "label": 2, "decoy": false, "value_read": "28 ngày", "note": "Khớp BYT sau 28 ngày"}
+{"row": "274", "label": 5, "decoy": false, "value_read": "6 tháng", "note": "BYT không quá 5 tháng; không có nguồn nước ngoài nào trong mẩu"}
+{"row": "275", "label": 4, "decoy": false, "value_read": "3 months", "note": "BYT 1 tháng; 3 nằm trong OTHER 2-3 tháng"}
+{"row": "276", "label": 2, "decoy": false, "value_read": "6 tháng", "note": "Khớp BYT ≥6 tháng (US cũng 6)"}
+{"row": "277", "label": 2, "decoy": false, "value_read": "20 ml/giờ", "note": "Khớp BYT <20 ml/giờ"}
+{"row": "278", "label": 2, "decoy": false, "value_read": "24 giờ", "note": "Khớp BYT trong vòng 24 giờ"}
+{"row": "279", "label": 2, "decoy": false, "value_read": "140/90 mmHg", "note": "Khớp BYT ≥140/90"}
+{"row": "280", "label": 2, "decoy": false, "value_read": "> 1 mm", "note": "Khớp BYT >1 mm"}

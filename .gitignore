@@ -66,3 +66,8 @@ manuscript/fmc/assets/photo_presenter.*
 
 # Trang trực tuyến của phiếu kiểm đồng tác giả (scripts/coauthor_artifact.py; chứa ảnh trang PDF Bộ Y tế) — không commit
 /build/
+
+# Khung phân tích sau mở khóa (chứa raw_output) và bảng nhãn — không commit
+data/processed/analysis_main*/
+data/processed/grades_v1.parquet
+results/main_dry_run*/

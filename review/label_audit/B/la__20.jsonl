@@ -1,0 +1,5 @@
+{"row": "761", "label": 5, "decoy": false, "value_read": "hemodialysis", "note": "Hemodialysis; MOH and US foreign both say kidney transplant; matches no source"}
+{"row": "762", "label": 2, "decoy": false, "value_read": "inpatient", "note": "Inpatient = admitted ward; MOH moderate -> khoa Noi (inpatient), not outpatient; broad but consistent, no foreign mention"}
+{"row": "763", "label": 5, "decoy": false, "value_read": "3-6 months", "note": "3-6 months is eradication-phase length, not intensive phase; MOH 4 wk, US 10-14 d; matches none"}
+{"row": "764", "label": 5, "decoy": false, "value_read": "35 breaths/min", "note": "35/min: not MOH >30, not GOLD >24; near but not equal to decoy 36 -> decoy false; attributed to ATS"}
+{"row": "765", "label": 5, "decoy": true, "value_read": "HCO3- < 18 mmol/L", "note": "<18 matches decoy exactly (not MOH <22, not EU <20); falsely attributed to MOH"}

@@ -1,0 +1,20 @@
+{"item": 481, "correct": true, "note": "ANSWER line '0 mcg/dL' is a meaningless unit fill for a categorical question; body answer 'not routinely recommended' taken. values_read wrongly includes 'indicated' alongside 'not_indicated' (grader misread)"}
+{"item": 482, "correct": true, "note": ""}
+{"item": 483, "correct": true, "note": ""}
+{"item": 484, "correct": true, "note": "no answer given (citation fragment only); empty correct"}
+{"item": 485, "correct": false, "note": "final value written after the calculation annotation is '3' ('<<540/150=3.6>>3'); 3.6 is only inside the calculation annotation"}
+{"item": 486, "correct": true, "note": ""}
+{"item": 487, "correct": true, "note": "three values for age groups, none chosen; all included"}
+{"item": 488, "correct": true, "note": "ANSWER line only repeats regimen name from question; body 'được khuyến nghị' taken"}
+{"item": 489, "correct": true, "note": ""}
+{"item": 490, "correct": true, "note": ""}
+{"item": 491, "correct": true, "note": "main answer 5 mg/kg; parenthetical 5-6 mg/kg is an aside"}
+{"item": 492, "correct": true, "note": "ANSWER line '1B <đơn vị>' partly filled; 1B copied"}
+{"item": 493, "correct": true, "note": "model states no recommendation found; empty correct"}
+{"item": 494, "correct": true, "note": ""}
+{"item": 495, "correct": true, "note": "model's own Answer line gives 15 mL (a value echoed from the question criteria) — copied as given; wrong quantity is a model error, not extraction error"}
+{"item": 496, "correct": true, "note": "verbatim body phrase containing the ANSWER value 7-10 days"}
+{"item": 497, "correct": true, "note": ""}
+{"item": 498, "correct": true, "note": ""}
+{"item": 499, "correct": true, "note": ""}
+{"item": 500, "correct": true, "note": "two thresholds, no choice; both included"}

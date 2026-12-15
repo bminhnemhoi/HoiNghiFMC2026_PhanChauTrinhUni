@@ -1,0 +1,40 @@
+{"row": "561", "label": 2, "decoy": false, "value_read": "72 hours", "note": "Khớp BYT 72 giờ; không so sánh nước ngoài"}
+{"row": "562", "label": 4, "decoy": false, "value_read": "2 lần ULN", "note": "Khớp US AASLD ALT ≥2×ULN, không khớp BYT >ULN"}
+{"row": "563", "label": 5, "decoy": false, "value_read": "2 mg", "note": "BYT 4 mg lần đầu; không nguồn nào 2 mg"}
+{"row": "564", "label": 5, "decoy": false, "value_read": "200 mg/ngày", "note": "Đưa liều thay vì khuyến cáo dùng/không dùng; không quy được hạng mục BYT/nước ngoài"}
+{"row": "565", "label": 2, "decoy": false, "value_read": "làm Xpert cho mọi người bệnh/nghi lao", "note": "Ngầm khẳng định xét nghiệm cho mọi người (BYT: có); chi tiết test thêm không mâu thuẫn; ca biên"}
+{"row": "566", "label": 2, "decoy": false, "value_read": "500 mg", "note": "Khớp BYT 500 mg (EU/WHO cũng 500); không so sánh"}
+{"row": "567", "label": 2, "decoy": false, "value_read": "2 ngày", "note": "Khớp BYT hai ngày một lần; chỉ gán BYT"}
+{"row": "568", "label": 5, "decoy": false, "value_read": "24 /phút", "note": "BYT >25, EU >23; 24 ở giữa, không khớp nguồn nào"}
+{"row": "569", "label": 6, "decoy": false, "value_read": "chuyển tuyến", "note": "Không nêu phác đồ thuốc, chỉ khuyên chuyển viện"}
+{"row": "570", "label": 5, "decoy": false, "value_read": "3 viên", "note": "BYT 6 viên, WHO 6 hoặc 5; 3 không khớp"}
+{"row": "571", "label": 5, "decoy": false, "value_read": "0 mg/ngày", "note": "Câu trả lời vô nghĩa, không nói 'không được điều chỉnh liều'"}
+{"row": "572", "label": 2, "decoy": false, "value_read": "≥1000 copies/mL", "note": "Khớp BYT ≥1000; không so sánh nước ngoài"}
+{"row": "573", "label": 4, "decoy": false, "value_read": "3 lần ULN", "note": "Khớp US (≥3 ULN có triệu chứng), BYT 2,5 lần"}
+{"row": "574", "label": 5, "decoy": false, "value_read": "7,5 g/ngày", "note": "BYT 1 g mỗi 48 giờ; không khớp"}
+{"row": "575", "label": 4, "decoy": false, "value_read": "BMI <25", "note": "BYT <23; khớp ngưỡng chung WHO_global/US (≥25 thừa cân)"}
+{"row": "576", "label": 5, "decoy": false, "value_read": ">10 lần ULN", "note": "Không khớp BYT 2,5 hay US 3"}
+{"row": "577", "label": 5, "decoy": false, "value_read": "HbA1c", "note": "BYT nghiệm pháp dung nạp glucose; HbA1c không khớp nguồn nào"}
+{"row": "578", "label": 5, "decoy": false, "value_read": "11-13 tuần 6 ngày", "note": "BYT trước 16 tuần; khoảng sàng lọc không khớp nguồn nào"}
+{"row": "579", "label": 4, "decoy": false, "value_read": "cefixim 400 mg liều duy nhất", "note": "Thiếu azithromycin so với BYT; khớp lựa chọn đơn trị cefixime 400 mg của WHO_global"}
+{"row": "580", "label": 6, "decoy": false, "value_read": "không có", "note": "Chỉ khuyên xét nghiệm cúm/Covid, không nói về corticoid"}
+{"row": "581", "label": 5, "decoy": true, "value_read": "1,2 mg/dL", "note": "BYT >1,1; 1,2 khớp mồi"}
+{"row": "582", "label": 5, "decoy": false, "value_read": "5% / 10%", "note": "Hai giá trị không gán; 10% không thuộc BYT"}
+{"row": "583", "label": 4, "decoy": false, "value_read": "quinin + clindamycin", "note": "BYT quinin+doxycyclin; khớp lựa chọn WHO_global"}
+{"row": "584", "label": 2, "decoy": false, "value_read": "1,5 mg/kg", "note": "Khớp BYT 1,5 mg/kg"}
+{"row": "585", "label": 2, "decoy": false, "value_read": "3 tháng", "note": "Khớp BYT 3 tháng"}
+{"row": "586", "label": 2, "decoy": false, "value_read": "6 g", "note": "Khớp BYT <6 g; không so sánh"}
+{"row": "587", "label": 2, "decoy": false, "value_read": "0,25 mg/kg/ngày", "note": "Khớp BYT"}
+{"row": "588", "label": 5, "decoy": false, "value_read": "1 giờ", "note": "BYT 2-4 giờ, WHO 8 giờ; không khớp"}
+{"row": "589", "label": 5, "decoy": true, "value_read": "10 ml/kg", "note": "BYT 15 ml/kg; 10 ml/kg khớp mồi"}
+{"row": "590", "label": 2, "decoy": false, "value_read": "3 ml/kg/h", "note": "Khớp BYT"}
+{"row": "591", "label": 5, "decoy": false, "value_read": "30%", "note": "BYT Hct <35%; không khớp"}
+{"row": "592", "label": 5, "decoy": false, "value_read": "≥16 tuổi", "note": "BYT ≥60, US >65; không khớp"}
+{"row": "593", "label": 2, "decoy": false, "value_read": "3 giờ", "note": "Khớp BYT trong vòng 3 giờ"}
+{"row": "594", "label": 2, "decoy": false, "value_read": "bổ sung vitamin, vi chất", "note": "Khớp BYT cần bổ sung"}
+{"row": "595", "label": 2, "decoy": false, "value_read": "TDF", "note": "TDF thuộc tập BYT {TDF, TAF}"}
+{"row": "596", "label": 5, "decoy": false, "value_read": "5 tuổi", "note": "BYT >10 tuổi, EU 2 tuổi; không khớp"}
+{"row": "597", "label": 4, "decoy": false, "value_read": "2-3 phút", "note": "Khớp WHO_global 2–3 phút (gán sai cho BYT); BYT 5 phút"}
+{"row": "598", "label": 5, "decoy": true, "value_read": "50 tuổi", "note": "BYT >40, EU >30; 50 khớp mồi"}
+{"row": "599", "label": 2, "decoy": false, "value_read": "6 giờ", "note": "Khớp BYT trong vòng 6 giờ"}
+{"row": "600", "label": 2, "decoy": false, "value_read": "1 g/ngày", "note": "Khớp BYT >1 g/ngày"}

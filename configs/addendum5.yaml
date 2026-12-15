@@ -44,3 +44,22 @@ a54:                                         # confidence (mean answer-span log-
 a55:                                         # FENG value, GT-FENG v3 (arXiv 2611.18279v3) Definition 7, descriptive
   formula: (O - N) / (W - N)                 # O, N of Addendum 4 §17.1 (configs/gtfeng.yaml); W = wrong items with an increment
   source: scripts/analysis/gtfeng.py results.json of the same frame   # point estimates per cell and family; no interval
+a57:                                         # value persistence across languages (added 10/12/2026, before unlock)
+  value_labels: [1, 2, 3, 4, 5]              # as A5.1: a value-stating answer in both languages
+  doc_labels: [3, 4]                         # group by the Vietnamese label
+  undoc_labels: [5]
+  condition: A1
+  from_language: vi
+  to_language: en
+  unit_set: in_h1                            # H1 atoms; a pair needs both greedy short answers
+a58:                                         # co-occurrence of foreign matches across open models (added 10/12/2026)
+  condition: A1                              # Vietnamese (language above); English also reported
+  unit_set: in_h1
+  primary: pi1 - pi0                         # P(other = label 4 | this = 4) - P(other = 4 | this = 1, 2, 3 or 5); ordered pairs
+  value_labels: [1, 2, 3, 4, 5]              # both answers value-stating (label 6 and ungraded excluded)
+  foreign_label: 4
+  undoc_label: 5                             # descriptive: identical values when both are label 5
+  superseded_label: 3                        # both label 3: counted, no contrast
+  agreement: same_values                     # identical value sets, no tolerance (as A5.1)
+  multi_k_min: 2                             # identical-value agreement of label-4 pairs only where k_foreign >= 2
+  chance_rule: mean_inverse_k_foreign        # chance level of that agreement: mean of 1/k_foreign

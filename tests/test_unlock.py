@@ -52,5 +52,6 @@ def test_main_output_paths(fake_root):
     root, _ = fake_root
     assert unlock.is_main_output(root / "data" / "runs" / "open" / "qwen3_8b.jsonl.gz")
     assert unlock.is_main_output(root / "data" / "runs" / "claude" / "raw" / "main_claude_haiku_5_5.jsonl")
+    assert unlock.is_main_output(root / "data" / "runs" / "claude" / "raw" / "posctl_claude_sonnet_5_5.jsonl")
     assert not unlock.is_main_output(root / "data" / "runs" / "bench_modal_2026-11-18" / "raw" / "x.jsonl")
     assert not unlock.is_main_output(root / "data" / "runs" / "claude" / "raw" / "smoke2_x.jsonl")

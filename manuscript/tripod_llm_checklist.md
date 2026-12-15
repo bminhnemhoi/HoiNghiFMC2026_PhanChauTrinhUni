@@ -87,7 +87,7 @@
 
 ### 5b. Description of the data points
 - **Item:** quantitative and qualitative description of the data (source, languages, countries of origin).
-- **Where:** Results, Corpus, Atoms and Questions; Table 2; Figure 1A; Multimedia Appendix 3 (§1.4 document catalogue, §2.1 atom content, §3.1 foreign value store).
+- **Where:** Results, Corpus, Atoms and Questions; Table 2; Figure 1 (panel A, workflow; panel B, one conflict atom); Multimedia Appendix 3 (§1.4 document catalogue, §2.1 atom content, §3.1 foreign value store).
 - **Status:** Reported (pre-run counts from the registry; Table 2 and the catalogue generated at build).
 
 ### 5c. Dates of the oldest and newest text items
@@ -186,7 +186,7 @@
 - **Where:** Methods, Study Design and Reporting; Preregistration and Deviations; Multimedia Appendix 8; Data Availability (registration, addenda and decision log on OSF). **Status:** Reported (item scoped to healthcare-setting evaluations; reported anyway).
 
 ### 14d. Registration
-- **Where:** Abstract (Preregistration); Methods, Study Design and Reporting (OSF, doi:10.17605/OSF.IO/JCWKD; date of registration); Preregistration and Deviations (four addenda; every deviation in one line); Multimedia Appendix 8 (timeline, changes C1–C12 with provenance, deviations in full). **Status:** Reported. TODO: date of the OSF upload of the second to fourth addenda.
+- **Where:** Abstract (Preregistration); Methods, Study Design and Reporting (OSF, doi:10.17605/OSF.IO/JCWKD; date of registration); Preregistration and Deviations (five addenda, the fifth uploaded before the unlock event; every deviation in one line); Multimedia Appendix 8 (timeline, changes C1–C12 with provenance, deviations in full). **Status:** Reported. TODO: date of the OSF upload of the second to fourth addenda.
 
 ### 14e. Data availability
 - **Where:** Data Availability. **Status:** Reported (TODO: repository URL and archived DOI).

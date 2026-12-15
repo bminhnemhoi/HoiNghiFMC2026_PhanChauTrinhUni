@@ -711,11 +711,20 @@ def _pages(p: str) -> str:
     return f"{pre}{a}-{b}"
 
 
+def short_authors(s: str) -> str:
+    """references.yaml keeps full author lists (from Crossref/DataCite); print all when there are 6 or fewer, otherwise
+    the first 3 followed by "et al" (lists already ending in "et al" are kept as they are)."""
+    names = [x.strip() for x in str(s or "").strip().rstrip(".").split(",") if x.strip()]
+    if not names or names[-1].lower() in ("et al", "et al.") or len(names) <= 6:
+        return ", ".join(names)
+    return ", ".join(names[:3] + ["et al"])
+
+
 def vancouver(r: dict) -> str:
     """One references.yaml entry -> a Vancouver (NLM) reference string."""
     import html
 
-    authors = html.unescape(r.get("authors") or "").strip().rstrip(".")
+    authors = short_authors(html.unescape(r.get("authors") or ""))
     title = sentence_case(" ".join(html.unescape(r.get("title") or "").split()))
     title += "" if title.endswith(("?", "!", ".")) else "."
     venue, year = html.unescape(r.get("venue") or "").strip(), r.get("year")
