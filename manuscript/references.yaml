@@ -1499,6 +1499,16 @@
   checked_by_human: false
   source: 'data/frozen/manifest_v1.jsonl, doc_key 2147/2026 (number, date, title and URL from the frozen corpus manifest; downloaded 2026-09-26)'
   note: 'Văn bản Bộ Y tế, nguồn: kcb.vn. Tên tiếng Anh trong ngoặc vuông do tác giả dịch; người dùng kiểm số hiệu, ngày, tên và URL ở HG7.3 (D84).'
+- key: who2024tpt
+  title: 'WHO operational handbook on tuberculosis. Module 1: prevention - tuberculosis preventive treatment, 2nd ed'
+  authors: World Health Organization
+  year: 2024
+  venue: World Health Organization
+  url: https://iris.who.int/handle/10665/378535
+  checked_by_human: false
+  source: 'data/interim/foreign_sources/tb.jsonl (title, edition, date and IRIS handle recorded when the file was fetched)'
+  group: foreign_guideline
+  note: 'Hướng dẫn nước ngoài của mẩu minh họa ở Hình 1B; chỉ dùng giá trị + trích dẫn; người dùng kiểm tên và URL'
 - key: moh2024tb
   title: 'Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao [Guidelines for the diagnosis, treatment and prevention of tuberculosis]'
   authors: Ministry of Health of Vietnam
@@ -1521,3 +1531,63 @@
   checked_by_human: false
   source: 'data/frozen/manifest_v1.jsonl, doc_key 1314/2020 (number, date, title and URL from the frozen corpus manifest; downloaded 2026-09-26)'
   note: 'Văn bản Bộ Y tế, nguồn: official repost on the website of the Hospital for Tropical Diseases (bvbnd.vn). Tên tiếng Anh trong ngoặc vuông do tác giả dịch; người dùng kiểm số hiệu, ngày, tên và URL ở HG7.3 (D84).'
+- key: morlan2026locqa
+  title: 'Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs'
+  authors: Mor-Lan G, Goldman O, Eyal M, et al.
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2604.19292
+  arxiv: '2604.19292'
+  checked_by_human: false
+  source: lit-scout 2026-12-16 (review/novelty_steerability_2026-12-16.md)
+  group: addendum_6
+  overlap: cao
+  note: '32 mô hình, nêu rõ địa phương: tỉ lệ câu sai mang đáp án Mỹ tăng theo độ chính xác (r = 0,49); ngoài y khoa; cùng hướng với E4 của Addendum 6'
+- key: arora2026disco
+  title: 'DiSCo: A Distribution-First Steering and Cultural Prior Evaluation Framework for Measuring Cultural Preference Bias in LLMs'
+  authors: Arora B, Saraogi D, Varada S, Kumar D
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2609.10253
+  arxiv: '2609.10253'
+  checked_by_human: false
+  source: lit-scout 2026-12-16 (review/novelty_steerability_2026-12-16.md)
+  group: addendum_6
+  overlap: trung_binh
+  note: '6 mô hình, 12 nền văn hóa: gợi ý làm rộng thêm khoảng cách giữa văn hóa nhiều và ít tài nguyên'
+- key: arif2026culture
+  title: 'The Culture Within: Towards Mechanistic Understanding of Cultural Reasoning in LLMs'
+  authors: Arif S, Danisman F, Borah A, et al.
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2610.27202
+  arxiv: '2610.27202'
+  checked_by_human: false
+  source: lit-scout 2026-12-16 (review/novelty_steerability_2026-12-16.md)
+  group: addendum_6
+  overlap: trung_binh
+  note: 'CultureLens, 75 nước: nêu tên nước tăng 15,6–24,4 điểm (ngoài khối Anh ngữ); ngược chiều với E3'
+- key: bergamaschi2026scalable
+  title: 'Scalable Evaluation of Medical AI using Evidence-based Practice Recommendations'
+  authors: Bergamaschi T, Rajput B, Goel A, et al.
+  year: 2026
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2611.27007
+  arxiv: '2611.27007'
+  checked_by_human: false
+  source: lit-scout 2026-12-16 (review/novelty_steerability_2026-12-16.md)
+  group: addendum_6
+  overlap: trung_binh
+  note: '731 cặp ca Mỹ/Quốc tế, prompt nêu vùng: bản Mỹ cao hơn 11,1 điểm; không quy nguồn câu sai'
+- key: kim2025correlated
+  title: 'Correlated Errors in Large Language Models'
+  authors: Kim E, Garg A, Peng K, Garg N
+  year: 2025
+  venue: arXiv preprint
+  doi: 10.48550/arXiv.2506.07962
+  arxiv: '2506.07962'
+  checked_by_human: false
+  source: lit-scout 2026-12-16 (review/novelty_steerability_2026-12-16.md)
+  group: addendum_6
+  overlap: trung_binh
+  note: 'mô hình mạnh hơn có lỗi giống nhau hơn; không nói lỗi hội tụ về đâu'

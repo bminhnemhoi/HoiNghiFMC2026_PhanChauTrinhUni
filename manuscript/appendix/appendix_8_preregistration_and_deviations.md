@@ -14,7 +14,7 @@ Changes not informed by pilot outputs were the move to a single laptop with loca
 
 ## 3. Later Deviations
 
-Later deviations, all declared before any main-study output existed, were these.
+The deviations in this list were all declared before any main-study output existed; those that came after are listed separately below.
 
 - **Extraction quality (DR1).** Extraction precision missed its threshold twice, and the first author decided as DR1 provides (second addendum; Multimedia Appendix 3, §2.4).
 - **Grader validation.** The grader failed its held-out validation twice, and the study proceeds with the last version as registered (third addendum; Multimedia Appendix 5, §2).
@@ -29,6 +29,12 @@ Later deviations, all declared before any main-study output existed, were these.
 - **Grader termination guard.** A rehearsal of the analysis on synthetic outputs found inputs on which the frozen grader never returned a grade; a termination guard added to the grading code grades them as the registered rule states, outside DR9, and gives the same grade as the frozen grader on every output on which that grader returns ({{grader135.n_returned|en}} answers checked, {{grader135.n_real|en}} of them model outputs); both versions are reported for the main outputs (fourth addendum; Multimedia Appendix 5, §1.4).
 - **Human sample checks.** The sample checks by the co-authors, planned in the registration metadata and reported as not done in the second and third addenda, were scheduled (fourth addendum; Multimedia Appendix 5, §6).
 - **Additions of the fourth addendum.** The fourth addendum also adds the post-run label audit, the sensitivity analyses listed in Multimedia Appendix 6 (§4) and the reporting rules, and fixes the errata procedure (Multimedia Appendix 3, §6).
+
+Three changes came after the main outputs had been opened.
+
+- **Grader correction (DR9).** DR9, a registered rule, was triggered by the extractor check; the grader was corrected, every answer was regraded, and both versions are reported (main text, Data Quality).
+- **RQ3 comparators.** Three of the five registered descriptive comparators of RQ3 (single-group Learn-then-Test, conformal risk control and specialty grouping) were missing from the first analysis and were computed later with the registered scores, split and re-randomizations. The registration states that each guideline's specialty is assigned from the catalogue before any output; this had not been done. The specialty groups were therefore assigned after the outputs had been graded, from the disease field of the frozen catalogue only, and the results of this comparator are post hoc (Multimedia Appendix 6, §13).
+- **Quantization check.** The registered exploratory comparison of four-bit and eight-bit weights of Qwen3-8B had not been run when the main results were analyzed.
 
 No hypothesis, decision rule, α, δ or coverage level changed. Analyses not in the registration or its addenda are labeled exploratory.
 
@@ -61,6 +67,7 @@ No hypothesis, decision rule, α, δ or coverage level changed. Analyses not in 
 | Grader termination guard (grader code {{=1.3.5}}), outside DR9 | Fourth | No model output read; basis: rehearsal on synthetic outputs | Same grade as the frozen grader wherever it returns; both versions reported |
 | Sample checks by the two student co-authors scheduled (Annex A) | Fourth | Not stated; basis: author's decision | Reported separately from every AI check; exploratory exclusion of atoms marked wrong |
 | Post-run label audit, sensitivity analyses (a)–(h), reporting rules and errata procedure | Fourth | Not stated; basis: pre-run review | Sensitivity analyses and wording rules; no decision change |
+| RQ3 comparators computed after the first analysis; specialty groups assigned after the outputs were graded | None (decision log) | No pilot output used; main outputs were open | None: descriptive; specialty grouping is post hoc |
 | Operationalizations: back-translation by code comparison, A2 excerpt format, sample seeds and queue order | Third and fourth | Not stated | Implementation of registered steps |
 
 ## 4. Operationalizations
