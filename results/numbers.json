@@ -12326,6 +12326,20 @@
   "source": "scripts/analysis/results_main.py",
   "value": 0.4316
  },
+ "rq2.incontext_err_share_en": {
+  "display": "28,1%",
+  "generated": "2026-12-16T05:06:10+07:00",
+  "note": "RQ2, A2, en: incontext_err_share; n = 1624 câu không khớp BYT; bộ chấm 1.4.0; results_main.retrieval_decomposition theo ngôn ngữ",
+  "source": "scripts/analysis/rq2_language_keys.py",
+  "value": 0.2814039408866995
+ },
+ "rq2.incontext_err_share_vi": {
+  "display": "67,2%",
+  "generated": "2026-12-16T05:06:10+07:00",
+  "note": "RQ2, A2, vi: incontext_err_share; n = 1013 câu không khớp BYT; bộ chấm 1.4.0; results_main.retrieval_decomposition theo ngôn ngữ",
+  "source": "scripts/analysis/rq2_language_keys.py",
+  "value": 0.6722606120434353
+ },
  "rq2.incontext_err_vistral_7b": {
   "display": "47,5%",
   "generated": "2026-12-15T19:06:35+07:00",
@@ -12402,6 +12416,20 @@
   "note": "A2: câu không phù hợp (nhãn 3–5) chia theo đoạn vàng có/không trong top 5 (mọi ngôn ngữ); lỗi truy xuất",
   "source": "scripts/analysis/results_main.py",
   "value": 0.5684
+ },
+ "rq2.retrieval_err_share_en": {
+  "display": "71,9%",
+  "generated": "2026-12-16T05:06:10+07:00",
+  "note": "RQ2, A2, en: retrieval_err_share; n = 1624 câu không khớp BYT; bộ chấm 1.4.0; results_main.retrieval_decomposition theo ngôn ngữ",
+  "source": "scripts/analysis/rq2_language_keys.py",
+  "value": 0.7185960591133005
+ },
+ "rq2.retrieval_err_share_vi": {
+  "display": "32,8%",
+  "generated": "2026-12-16T05:06:10+07:00",
+  "note": "RQ2, A2, vi: retrieval_err_share; n = 1013 câu không khớp BYT; bộ chấm 1.4.0; results_main.retrieval_decomposition theo ngôn ngữ",
+  "source": "scripts/analysis/rq2_language_keys.py",
+  "value": 0.32773938795656465
  },
  "rq2.retrieval_err_vistral_7b": {
   "display": "52,5%",
@@ -12617,6 +12645,155 @@
   "note": "RQ3: U = mẩu có câu ngắn trừ thí điểm và kiểm bộ chấm (split đóng băng); phân tích chính bỏ indistinguishable",
   "source": "scripts/analysis/addendum4_numbers.py",
   "value": 511
+ },
+ "rq3cmp.crc_coverage_max": {
+  "display": "81,2%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 4: tỉ lệ trả lời, phần kiểm tra (lớn nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.8120950323974082
+ },
+ "rq3cmp.crc_coverage_min": {
+  "display": "43,7%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 4: tỉ lệ trả lời, phần kiểm tra (nhỏ nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.43736263736263736
+ },
+ "rq3cmp.crc_joint_max": {
+  "display": "10,0%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 4: tổn thất kết hợp trung bình qua các lần chia lại (lớn nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.10005664488017431
+ },
+ "rq3cmp.crc_joint_min": {
+  "display": "9,6%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 4: tổn thất kết hợp trung bình qua các lần chia lại (nhỏ nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.09605263157894738
+ },
+ "rq3cmp.crc_risk_max": {
+  "display": "24,1%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 4: tỉ lệ giá trị ngoài BYT trong câu được trả lời (lớn nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.24120603015075376
+ },
+ "rq3cmp.crc_risk_min": {
+  "display": "12,2%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 4: tỉ lệ giá trị ngoài BYT trong câu được trả lời (nhỏ nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.12234042553191489
+ },
+ "rq3cmp.ltt1_certified_n": {
+  "display": "1",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 3 (một nhóm): số cặp chứng nhận được; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 1
+ },
+ "rq3cmp.ltt1_certified_which": {
+  "display": "Sailor2-8B-Chat (Vietnamese)",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 3: cặp chứng nhận được; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": [
+   "sailor2_8b/vi"
+  ]
+ },
+ "rq3cmp.ltt1_coverage": {
+  "display": "38,9%",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 3, sailor2_8b/vi, phần kiểm tra: coverage; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.38923395445134573
+ },
+ "rq3cmp.ltt1_redraw_certified": {
+  "display": "60,0%",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 3, sailor2_8b/vi: tỉ lệ lần chia lại chứng nhận được; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.6
+ },
+ "rq3cmp.ltt1_redraw_certified_max": {
+  "display": "60,0%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 3: tỉ lệ lần chia lại chứng nhận được (lớn nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.6
+ },
+ "rq3cmp.ltt1_redraw_certified_min": {
+  "display": "1,4%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 3: tỉ lệ lần chia lại chứng nhận được (nhỏ nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.014
+ },
+ "rq3cmp.ltt1_risk": {
+  "display": "6,9%",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 3, sailor2_8b/vi, phần kiểm tra: risk; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.06914893617021277
+ },
+ "rq3cmp.ltt1_risk_disagree": {
+  "display": "6,7%",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 3, sailor2_8b/vi, phần kiểm tra: risk_disagree; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.06666666666666667
+ },
+ "rq3cmp.ltt1_violation_disagree_max": {
+  "display": "3,6%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 3: tần suất vượt alpha trong nhóm bất đồng (lớn nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.036
+ },
+ "rq3cmp.ltt1_violation_disagree_min": {
+  "display": "0,0%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 3: tần suất vượt alpha trong nhóm bất đồng (nhỏ nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.0
+ },
+ "rq3cmp.n_cells": {
+  "display": "6",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "RQ3, so sánh: số cặp mô hình × ngôn ngữ; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 6
+ },
+ "rq3cmp.specialty_bound_violation_max": {
+  "display": "0,4%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 5 (hậu kỳ): tần suất một cận bị vượt (lớn nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.004
+ },
+ "rq3cmp.specialty_bound_violation_min": {
+  "display": "0,0%",
+  "generated": "2026-12-16T05:06:34+07:00",
+  "note": "so sánh 5 (hậu kỳ): tần suất một cận bị vượt (nhỏ nhất); results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0.0
+ },
+ "rq3cmp.specialty_certified_n": {
+  "display": "0",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 5 (hậu kỳ): số nhóm chuyên khoa chứng nhận được; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 0
+ },
+ "rq3cmp.specialty_n": {
+  "display": "36",
+  "generated": "2026-12-16T05:06:33+07:00",
+  "note": "so sánh 5 (hậu kỳ): tổng số nhóm chuyên khoa × cặp; results/main_dr9/rq3_comparators.json",
+  "source": "scripts/analysis/rq3_comparators.py",
+  "value": 36
  },
  "runplan.claude_n_models": {
   "display": "2",

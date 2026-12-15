@@ -1,7 +1,7 @@
 {
  "plan_sha256": "a62c451abcebfb0aff1d9af6a4988b96fb1bc1969468e863c5dc8f512604acbc",
  "created": "2026-09-26T03:13:15+07:00",
- "updated": "2026-12-15T00:25:40+07:00",
+ "updated": "2026-12-16T04:46:05+07:00",
  "order": [
   "T0.1",
   "T0.2",
@@ -135,7 +135,11 @@
   "HGM2",
   "T5.6R",
   "HG4.18",
-  "T5.6P"
+  "T5.6P",
+  "HG4.19",
+  "T5.9",
+  "HG5.10",
+  "T6.10"
  ],
  "tasks": {
   "T0.1": {
@@ -5375,6 +5379,141 @@
     {
      "t": "2026-12-09T23:32:28+07:00",
      "event": "done",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG4.19": {
+   "id": "HG4.19",
+   "title": "Nộp Addendum 6 (nghiên cứu mở rộng, 11 mô hình) lên OSF — hạn đề xuất 18/12/2026",
+   "phase": "P6",
+   "owner": "human",
+   "week": null,
+   "depends_on": [],
+   "outputs": [
+    "prereg/addenda/addendum_6_filed.json"
+   ],
+   "acceptance": "Người dùng đọc Addendum 6 và đồng ý nộp; tệp có trên https://osf.io/s9exr/files với thời điểm của OSF; Claude ghi prereg/addenda/addendum_6_filed.json bằng scripts/analysis/extension.py file rồi commit. Trước đó không gửi câu hỏi chính nào.",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "1) Đọc prereg/addenda/2026-12-16_addendum_6_extension.md (khoảng 10 phút), muốn sửa gì thì nói trước khi nộp. 2) Chọn một cách: (a) tự kéo thả tệp đó vào https://osf.io/s9exr/files rồi dán địa chỉ tệp và giờ OSF ghi; hoặc (b) tạo mã truy cập OSF mới (thu hồi mã cũ), lưu vào .env dòng OSF_TOKEN=..., rồi chạy .venv/Scripts/python.exe scripts/osf_upload_addenda.py --set 6. 3) Gõ: XONG HG4.19 <địa chỉ OSF> <giờ>.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-12-16T04:45:48+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T5.9": {
+   "id": "T5.9",
+   "title": "Addendum 6: chạy 4 mô hình nhỏ trên laptop và ô MD của Claude",
+   "phase": "P6",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "HG4.19"
+   ],
+   "outputs": [
+    "data/runs/extension/raw"
+   ],
+   "acceptance": "gemma3_4b, qwen35_4b, medgemma_4b, llama31_8b đủ 1.210 câu kèm .sha256; 242 câu MD cho mỗi mô hình Claude; giờ GPU và chi phí ghi LOG",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-12-16T04:45:48+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "HG5.10": {
+   "id": "HG5.10",
+   "title": "Hiếu chạy 7 mô hình lớn trên Kaggle và gửi tệp kết quả — hạn 31/12/2026",
+   "phase": "P6",
+   "owner": "human",
+   "week": null,
+   "depends_on": [
+    "HG4.19"
+   ],
+   "outputs": [
+    "data/runs/extension/raw"
+   ],
+   "acceptance": "6 mô hình xác nhận còn lại (gemma3_12b, gemma3_27b, qwen35_9b, qwen35_27b, ministral3_14b, phi4_14b) và medgemma_27b có .jsonl, .stats.json, .sha256",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": "Theo issue GitHub giao cho Hiếu và extension/README.md. Tệp .jsonl gửi riêng, không công khai, không ai mở đọc.",
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-12-16T04:46:05+07:00",
+     "event": "add",
+     "note": ""
+    }
+   ],
+   "note": "",
+   "source": "dynamic",
+   "extra_depends": []
+  },
+  "T6.10": {
+   "id": "T6.10",
+   "title": "Addendum 6: chấm một lần và phân tích E1–E4",
+   "phase": "P6",
+   "owner": "claude",
+   "week": null,
+   "depends_on": [
+    "T5.9",
+    "HG5.10"
+   ],
+   "outputs": [
+    "results/extension/summary.json"
+   ],
+   "acceptance": "chín mô hình xác nhận đủ (hoặc sau 10/1/2027 với các mô hình đã xong); extension.py grade rồi results; hình 4; điền bản JAMIA theo quy tắc câu chữ đã cố định",
+   "check": null,
+   "skill": null,
+   "agent": null,
+   "instructions": null,
+   "not_before": null,
+   "deadline": null,
+   "skippable": null,
+   "timeout_s": null,
+   "gate": null,
+   "status": "pending",
+   "history": [
+    {
+     "t": "2026-12-16T04:46:05+07:00",
+     "event": "add",
      "note": ""
     }
    ],

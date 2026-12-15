@@ -1,6 +1,6 @@
 # BÀN GIAO — trạng thái dự án và cách làm tiếp
 
-Cập nhật gần nhất: 15/10/2026 00:30 (+07) — ĐỌC MỤC 14 TRƯỚC. Bản đầu: 2/10/2026 (+07). Phiên trước dừng theo yêu cầu người dùng ("đang có việc; lưu đầy đủ để phiên sau
+Cập nhật gần nhất: 16/12/2026 — ĐỌC MỤC 24 (cuối tài liệu) TRƯỚC. Bản đầu: 2/10/2026 (+07). Phiên trước dừng theo yêu cầu người dùng ("đang có việc; lưu đầy đủ để phiên sau
 triển khai tiếp"). Autopilot đang **tạm dừng** (`state/PAUSE`). Tài liệu này là điểm vào của phiên sau; số liệu đo
 bằng mã lúc bàn giao, không ước lượng.
 
@@ -654,3 +654,19 @@ Kết quả và việc đã sửa:
 - Còn lại: kiểm đồng nhất 1.3.5 trên dữ liệu chính (`grader_identity.py --main --put`); viết Results trong `manuscript/main.md` theo `manuscript/interpretation_rules_addendum5.md` và quy tắc H1 (A′); `make verify` (hiện chỉ còn khóa `coauthor.*` chờ HG4.13); paper-review; /review-panel M3/M4.
 
 **Cập nhật 15/12/2026, tối** (D92, D93, PR #16 và PR kế tiếp): Abstract, Results, Discussion, Conclusions của `manuscript/main.md` đã viết theo phương án A′ (phân tích trượt đầu tiên: L4 nghiêm đối xứng). Thứ tự chạy lại khóa: `results_main.py --write` (dr9 rồi frozen) → `label_audit_keys.py --put`. Giao việc cho Hiếu ở issue #17. Còn lại: đoạn kiểm mẫu đồng tác giả (HG4.13), TODO ở phần cuối bài, các ô `[...]` còn trống trong Phụ lục 1, 5, 6 và Bảng A6.2, paper-review, /review-panel M3 và M4, HG6.2.
+
+## 24. Phiên 16/12/2026 — nghiên cứu mở rộng (Addendum 6) và bản JAMIA (ĐỌC MỤC NÀY TRƯỚC)
+
+**Đang ở đâu.** Mã, bộ câu hỏi, đề cương và test của Addendum 6 đã xong và đã qua kiểm toán độc lập (`review/audit_2026-12-16.md`). Chưa gửi câu hỏi chính nào. Việc chặn duy nhất: **HG4.19** (nộp Addendum 6 lên OSF).
+
+**Thứ tự bắt buộc** (bộ chạy và mã phân tích tự từ chối nếu sai):
+1. Tác giả nộp `prereg/addenda/2026-12-16_addendum_6_extension.md` lên https://osf.io/s9exr/files. Sau lúc nộp, không sửa tệp này: bản ghi giữ SHA-256 của nó.
+2. `$PY scripts/analysis/extension.py file --url <địa chỉ OSF> --filed-at <giờ OSF>` → commit `prereg/addenda/addendum_6_filed.json` → push.
+3. Báo Hiếu trong issue; Hiếu chạy 7 mô hình lớn trên Kaggle (HG5.10, `extension/README.md`).
+4. Laptop (T5.9), từng mô hình một: `$PY extension/run_extension.py --model gemma3_4b --out data/runs/extension/raw --url http://127.0.0.1:11435 --pull`. Đo 16/12: 52 token/giây cho gemma3_4b và qwen35_4b, khoảng 0,6 giờ mỗi mô hình nếu câu trả lời dài 100 token. Ổ D còn khoảng 4,3 GB: xóa thẻ Ollama đã chạy xong trước khi tải thẻ kế tiếp.
+5. Ô MD của Claude: `$PY scripts/analysis/extension_claude.py send --model claude_haiku_5_5`, rồi `claude_sonnet_5_5` (ô PC cùng cỡ đã tốn 0,52 USD).
+6. Khi đủ chín mô hình (hoặc sau 10/1/2027) — T6.10: `extension.py grade` → tách đáp án cho các câu trong `needs_llm_worklist.jsonl` (mã dòng ẩn danh) → `grade --extracted …` → lặp lại với `--grader frozen` → `extension.py results` (chạy một lần) → `extension_claude.py results` → `figure_extension.py` → điền `manuscript/jamia/main.md` theo `interpretation_rules_addendum6.md`.
+
+**Khi sửa một tệp đã ghim** trước lúc nộp OSF: tính lại SHA-256 ở cả mục 7 của addendum và `configs/registered_inputs.yaml`.
+
+**Bài báo.** Hai bản: `manuscript/main.md` (đầy đủ, khuôn JMIR) và `manuscript/jamia/main.md` (bản ngắn; kiểm giới hạn: `$PY scripts/build_jamia.py --check`). D95: H1 không bền với lỗi trích xuất và ghép cặp theo B.20 (19 so với 70); câu này phải có trong mọi bản. Còn 81 ô `ext.*` chờ kết quả mở rộng và 32 ô `coauthor.*` chờ HG4.13.
