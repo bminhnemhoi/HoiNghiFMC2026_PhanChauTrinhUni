@@ -657,7 +657,7 @@ Kết quả và việc đã sửa:
 
 ## 24. Phiên 16/12/2026 — nghiên cứu mở rộng (Addendum 6) và bản JAMIA (ĐỌC MỤC NÀY TRƯỚC)
 
-**Đang ở đâu.** Mã, bộ câu hỏi, đề cương và test của Addendum 6 đã xong và đã qua kiểm toán độc lập (`review/audit_2026-12-16.md`). Chưa gửi câu hỏi chính nào. Việc chặn duy nhất: **HG4.19** (nộp Addendum 6 lên OSF).
+**Đang ở đâu.** Mã, bộ câu hỏi, đề cương và test của Addendum 6 đã xong và đã qua kiểm toán độc lập (`review/audit_2026-12-16.md`). **Addendum 6 đã nộp OSF** lúc 2026-12-16T08:09:13Z (D99): bước 1 và 2 dưới đây đã xong, đang ở bước 3–5. Không sửa addendum và 13 tệp ghim ở mục 7 của nó; mọi thay đổi là sai khác phải ghi. Việc của tác giả: gõ dòng `XONG HG4.19 …`; mở công khai dự án OSF s9exr trước khi nộp bài (hiện là riêng tư).
 
 **Thứ tự bắt buộc** (bộ chạy và mã phân tích tự từ chối nếu sai):
 1. Tác giả nộp `prereg/addenda/2026-12-16_addendum_6_extension.md` lên https://osf.io/s9exr/files. Sau lúc nộp, không sửa tệp này: bản ghi giữ SHA-256 của nó.
@@ -667,7 +667,7 @@ Kết quả và việc đã sửa:
 5. Ô MD của Claude: `$PY scripts/analysis/extension_claude.py send --model claude_haiku_5_5`, rồi `claude_sonnet_5_5` (ô PC cùng cỡ đã tốn 0,52 USD).
 6. Khi đủ chín mô hình (hoặc sau 10/1/2027) — T6.10: `extension.py grade` → tách đáp án cho các câu trong `needs_llm_worklist.jsonl` (mã dòng ẩn danh) → `grade --extracted …` → lặp lại với `--grader frozen` → `extension.py results` (chạy một lần) → `extension_claude.py results` → `figure_extension.py` → điền `manuscript/jamia/main.md` theo `interpretation_rules_addendum6.md`.
 
-**Khi sửa một tệp đã ghim** trước lúc nộp OSF: tính lại SHA-256 ở cả mục 7 của addendum và `configs/registered_inputs.yaml`.
+**Tệp đã ghim:** không sửa nữa (đã nộp OSF).
 
 **Bài báo.** Hai bản: `manuscript/main.md` (đầy đủ, khuôn JMIR) và `manuscript/jamia/main.md` (bản ngắn; kiểm giới hạn: `$PY scripts/build_jamia.py --check`). D95: H1 không bền với lỗi trích xuất và ghép cặp theo B.20 (19 so với 70); câu này phải có trong mọi bản. Còn 81 ô `ext.*` chờ kết quả mở rộng và 32 ô `coauthor.*` chờ HG4.13.
 
