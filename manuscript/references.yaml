@@ -544,7 +544,7 @@
   title: Healthy LLMs? Benchmarking LLM Knowledge of UK Government Public Health Information
   authors: Harris J, Grayson F, Feldman F, Laurence T, Nonnenmacher T, Higgins O, Loman L, Patel S, Finnie T, Collins S, Borowitz M
   year: 2025
-  venue: arXiv preprint
+  venue: arXiv preprint (v4, 9 March 2026)
   doi: 10.48550/arXiv.2505.06046
   arxiv: '2505.06046'
   checked_by_human: false
@@ -1185,7 +1185,7 @@
   title: 'Right Number, Wrong State? Measuring Cross-Jurisdiction Substitution in LLM Recall of State Policy'
   authors: Feng J
   year: 2026
-  venue: arXiv preprint
+  venue: arXiv preprint (v3, 1 December 2026)
   doi: 10.48550/arXiv.2610.09458
   arxiv: '2610.09458'
   checked_by_human: false
@@ -1535,9 +1535,8 @@
   title: 'Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs'
   authors: Mor-Lan G, Goldman O, Eyal M, et al.
   year: 2026
-  venue: arXiv preprint
-  doi: 10.48550/arXiv.2604.19292
-  arxiv: '2604.19292'
+  venue: 'Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers):29130-29150'
+  doi: 10.18653/v1/2026.acl-long.1344
   checked_by_human: false
   source: lit-scout 2026-12-16 (review/novelty_steerability_2026-12-16.md)
   group: addendum_6

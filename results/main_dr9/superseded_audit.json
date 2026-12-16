@@ -1,0 +1,25 @@
+{
+ "n": 66,
+ "n_ok": 47,
+ "n_not_ok": 19,
+ "n_misread": 2,
+ "n_population": 9,
+ "n_same": 7,
+ "n_unclear": 1,
+ "n_asked": 50,
+ "n_asked_not_ok": 10,
+ "n_conflict_not_ok": 1,
+ "n_l3_conflict_not_ok": 0,
+ "drift_all": 0.3333333333333333,
+ "drift_n_ok": 3,
+ "drift_ok": 0.4444444444444444,
+ "n_flip": 8,
+ "n_flip_not_asked": 7,
+ "n_flip_not_asked_decoy": 6,
+ "h4_n_changed": 2,
+ "h4_rr": 3.984170063547615,
+ "h4_rr_ci": [
+  2.575567671339119,
+  7.295538674195438
+ ]
+}

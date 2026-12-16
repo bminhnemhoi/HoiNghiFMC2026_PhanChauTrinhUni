@@ -165,3 +165,19 @@ Every number below is produced by analysis code. Results kept in the main text (
 **Table A6.14.** Greedy short answers without an answer line / stopped at the token limit, % of the cell.
 
 <!-- table: results/tables/a6_run_cells.md (scripts/analysis/appendix6_tables.py) -->
+
+**Table A6.15.** Paired differences between conditions on conflict atoms, in percentage points ({{design.ci_pct|en}} bias-corrected and accelerated cluster-bootstrap intervals; three open models; {{ctx.a1_vi.n|en}} pairs per language, {{ctx.a3_vi.n|en}} for the exact passage; computed after the results were known, descriptive).
+
+| Comparison | Vietnamese: MoH value | Vietnamese: foreign or superseded | English: MoH value | English: foreign or superseded |
+| --- | --- | --- | --- | --- |
+| MoH named minus no cue | {{ctx.diff_a1_a0_vi.moh|en}} ({{ctx.diff_a1_a0_vi.moh_ci|en}}) | {{ctx.diff_a1_a0_vi.fs|en}} ({{ctx.diff_a1_a0_vi.fs_ci|en}}) | {{ctx.diff_a1_a0_en.moh|en}} ({{ctx.diff_a1_a0_en.moh_ci|en}}) | {{ctx.diff_a1_a0_en.fs|en}} ({{ctx.diff_a1_a0_en.fs_ci|en}}) |
+| Retrieval minus MoH named | {{ctx.diff_a2_a1_vi.moh|en}} ({{ctx.diff_a2_a1_vi.moh_ci|en}}) | {{ctx.diff_a2_a1_vi.fs|en}} ({{ctx.diff_a2_a1_vi.fs_ci|en}}) | {{ctx.diff_a2_a1_en.moh|en}} ({{ctx.diff_a2_a1_en.moh_ci|en}}) | {{ctx.diff_a2_a1_en.fs|en}} ({{ctx.diff_a2_a1_en.fs_ci|en}}) |
+| Exact passage minus MoH named | {{ctx.diff_a3_a1_vi.moh|en}} ({{ctx.diff_a3_a1_vi.moh_ci|en}}) | {{ctx.diff_a3_a1_vi.fs|en}} ({{ctx.diff_a3_a1_vi.fs_ci|en}}) | {{ctx.diff_a3_a1_en.moh|en}} ({{ctx.diff_a3_a1_en.moh_ci|en}}) | {{ctx.diff_a3_a1_en.fs|en}} ({{ctx.diff_a3_a1_en.fs_ci|en}}) |
+
+**Table A6.16.** Δ by model in the H1 set at A1 in Vietnamese, with all foreign values and with the symmetric strict rule (conservative {{design.ci_pct|en}} intervals of the registered H1 rule; computed after the results were known, descriptive). The commercial arm is in the main text.
+
+| Model | Δ, all foreign values | Δ, strict |
+| --- | --- | --- |
+| Qwen3-8B | {{h1m.qwen3_8b.reg_delta|en}} ({{h1m.qwen3_8b.reg_delta_ci|en}}) | {{h1m.qwen3_8b.strict_delta|en}} ({{h1m.qwen3_8b.strict_delta_ci|en}}) |
+| Sailor2-8B-Chat | {{h1m.sailor2_8b.reg_delta|en}} ({{h1m.sailor2_8b.reg_delta_ci|en}}) | {{h1m.sailor2_8b.strict_delta|en}} ({{h1m.sailor2_8b.strict_delta_ci|en}}) |
+| Vistral-7B-Chat | {{h1m.vistral_7b.reg_delta|en}} ({{h1m.vistral_7b.reg_delta_ci|en}}) | {{h1m.vistral_7b.strict_delta|en}} ({{h1m.vistral_7b.strict_delta_ci|en}}) |

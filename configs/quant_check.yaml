@@ -1,0 +1,13 @@
+# Kiểm lượng tử 8 bit (T5.4; đăng ký §5.6 mục 6; Addendum 4 mục T5.4). Khám phá. Ghim trước khi chạy (D100).
+# Câu hỏi: 300 yêu cầu trả lời ngắn của qwen3_8b (A1, A3; 150 mỗi điều kiện; xen kẽ VI, EN), bỏ mẩu kiểm bộ chấm.
+# q8 và q4 chạy trên cùng laptop, cùng bản Ollama: hiệu q8 − q4 chỉ do lượng tử. Đầu ra đã đăng ký (A10G, 0.40.16) là mốc thứ hai.
+model_key: qwen3_8b
+conditions: [A1, A3]
+per_condition: 150
+seed: 20261001
+ollama_version: "0.40.21"
+arms:
+  q8: {tag: "qwen3:8b-q8_0", quantization: Q8_0, manifest: e56358ca25dd14db6853a9f68a92d717aaa6f0a94250a72d1a0f3d86a9f30130,
+       weights: d87f4a5a2f1a6051d9fac010c12f76f3ba2137b137d413ba8f4d3a3d06b3a25b}
+  q4: {tag: "qwen3:8b", quantization: Q4_K_M, manifest: 500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41,
+       weights: a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f}
