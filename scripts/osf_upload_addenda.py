@@ -33,6 +33,8 @@ SETS = {
     "4": ("HG4.14", ["prereg/addenda/2026-11-18_addendum_4_pre_run.md",
                      "review/coauthor_check/addendum4_procedure.md"]),
     "5": ("HG4.18", ["prereg/addenda/2026-12-08_addendum_5_exploratory.md"]),
+    "6": ("HG4.19", ["prereg/addenda/2026-12-16_addendum_6_extension.md",
+                     "prereg/addenda/addendum_6_format_check.json"]),
 }
 UPLOAD_NAMES = {"review/coauthor_check/addendum4_procedure.md": "2026-11-18_addendum_4_annex_A_coauthor_check.md"}
 

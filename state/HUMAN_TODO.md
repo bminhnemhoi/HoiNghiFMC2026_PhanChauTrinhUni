@@ -1,6 +1,6 @@
 # Việc cần BẠN làm (tự sinh — đừng sửa tay)
 
-Cập nhật: 2026-12-15T00:25:40+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
+Cập nhật: 2026-12-16T04:46:05+07:00. Làm xong việc nào thì gửi trong Claude Code một tin nhắn có dòng BẮT ĐẦU bằng `XONG <mã>` (ví dụ `XONG HG0.3 Llama: đang chờ`) kèm thông tin được yêu cầu.
 
 ## HG4.5 — Công bố Zenodo v1 và tải addendum lên OSF (HẠN 2026-11-13)
 
@@ -30,4 +30,10 @@ Xong khi: Đã trình bày
 1) Mở review/coauthor_check/HUONG_DAN.md, ghi hạn gửi lại (đề xuất 17h00 04/12/2026) — hoặc ghi hạn trong tin nhắn. 2) Gửi review/coauthor_check/thong.zip cho Ngô Bình Thống (~4,8 giờ: 80 mẩu + 60 câu + 40 mồi) và review/coauthor_check/huong.zip cho Trần Đoàn Mai Hương (~4,9 giờ: 40 mẩu + 180 câu + 10 mồi) qua email/Zalo, kèm lời nhắn: giải nén, mở phieu.html bằng Chrome, làm theo HUONG_DAN.md, không dùng AI, không bàn nhau, gửi lại tệp ketqua_*.csv mới nhất. 3) Khi nhận được, lưu 2 tệp CSV vào review/coauthor_check/returned/ và gõ: XONG HG4.13 <tên 2 tệp>.
 
 Xong khi: Người dùng gõ XONG HG4.13 <đường dẫn 2 tệp ketqua_*.csv đã lưu trong review/coauthor_check/returned/>; Claude chạy scripts/coauthor_check.py import và scripts/analysis/coauthor_agreement.py
+
+## HG4.19 — Nộp Addendum 6 (nghiên cứu mở rộng, 11 mô hình) lên OSF — hạn đề xuất 18/12/2026
+
+1) Đọc prereg/addenda/2026-12-16_addendum_6_extension.md (khoảng 10 phút), muốn sửa gì thì nói trước khi nộp. 2) Chọn một cách: (a) tự kéo thả tệp đó vào https://osf.io/s9exr/files rồi dán địa chỉ tệp và giờ OSF ghi; hoặc (b) tạo mã truy cập OSF mới (thu hồi mã cũ), lưu vào .env dòng OSF_TOKEN=..., rồi chạy .venv/Scripts/python.exe scripts/osf_upload_addenda.py --set 6. 3) Gõ: XONG HG4.19 <địa chỉ OSF> <giờ>.
+
+Xong khi: Người dùng đọc Addendum 6 và đồng ý nộp; tệp có trên https://osf.io/s9exr/files với thời điểm của OSF; Claude ghi prereg/addenda/addendum_6_filed.json bằng scripts/analysis/extension.py file rồi commit. Trước đó không gửi câu hỏi chính nào.
 

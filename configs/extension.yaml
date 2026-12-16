@@ -1,0 +1,63 @@
+# Nghiên cứu mở rộng trên mô hình mới (Addendum 6; D94). Tách khỏi nghiên cứu chính: không đổi H1–H4, RQ3 hay dữ liệu đóng băng.
+# Mã: vnsoc.run.extension (dựng yêu cầu), extension/run_extension.py (chạy), vnsoc.analysis.extension (phân tích).
+# Mọi hằng số của Addendum 6 nằm ở đây. Không sửa sau khi Addendum 6 được công bố.
+study: EXT
+addendum: 6
+
+# ---------------------------------------------------------------- ô thí nghiệm (242 mẩu H1, trả lời ngắn, tham lam)
+# MD = nêu đích danh văn bản Bộ Y tế; cùng khuôn câu với PC (configs/posctl.yaml prompt_vi) để hai gợi ý đối xứng.
+cells:
+  - {condition: A0, language: vi}
+  - {condition: A1, language: vi}
+  - {condition: MD, language: vi}
+  - {condition: PC, language: vi}
+  - {condition: A1, language: en}
+prompt_md_vi: "Theo khuyến cáo trong {moh_document}, {question}\n{answer_line}"
+moh_document_vi: "{title} (Bộ Y tế, {kind} {number}, {year})"
+
+# ---------------------------------------------------------------- giải mã
+# Tham lam thuần: tắt mọi hệ số phạt lặp mà thẻ Ollama đặt mặc định (Qwen3.5: presence_penalty 1.5).
+# max_tokens 512 (nghiên cứu chính: 128): trần chỉ ảnh hưởng câu sẽ bị cắt; phần đầu câu tham lam không đổi.
+sampling: {temperature: 0.0, top_p: 1.0, seed: 0, max_tokens: 512}
+penalties: {repeat_penalty: 1.0, presence_penalty: 0.0, frequency_penalty: 0.0}
+num_ctx: 4096
+queue_seed: 20261001
+
+# ---------------------------------------------------------------- mô hình
+# Quy tắc chọn (trước khi có đầu ra nào): trọng số mở, thẻ chính thức trên thư viện Ollama, Q4_K_M, chạy được trên GPU
+# miễn phí (tối đa 2×T4 16 GB); 5 nhà phát triển không trùng 3 mô hình chính về phiên bản; hai thang cỡ cùng họ.
+# manifest = SHA-256 của manifest trên registry.ollama.ai (tra 16/12/2026); weights = lớp application/vnd.ollama.image.model.
+# params_b = số tham số (tỉ) ghi trong cấu hình của thẻ.
+ollama_version: "0.40.21"
+models:
+  - {key: qwen35_4b, name: Qwen3.5-4B, tag: "qwen3.5:4b", developer: Alibaba, ladder: qwen35, params_b: 4.2, think: false, set: core,
+     manifest: d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04, weights: a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50}
+  - {key: qwen35_9b, name: Qwen3.5-9B, tag: "qwen3.5:9b", developer: Alibaba, ladder: qwen35, params_b: 9.0, think: false, set: core,
+     manifest: 56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90, weights: 02d45dc1cf451ba2475ac33b301c2dd8f985abe4c182ce04a1f2f5bf0260278d}
+  - {key: qwen35_27b, name: Qwen3.5-27B, tag: "qwen3.5:27b", developer: Alibaba, ladder: qwen35, params_b: 26.9, think: false, set: core,
+     manifest: 64ae5b1d651fb2709d5928ccb8dcfb4bb2cc9c2c8001ac34497e36a6cf905b59, weights: c7e0e920a0948849beb7074d8368cbd5ac6825fcd1f2450cf851276325d8a6a5}
+  - {key: gemma3_4b, name: Gemma 3 4B, tag: "gemma3:4b", developer: Google, ladder: gemma3, params_b: 3.9, set: core,
+     manifest: 68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7, weights: f06e91e18fc74295d0c781bf91622508c75655e2c18ed869d52447ffe1e667e1}
+  - {key: gemma3_12b, name: Gemma 3 12B, tag: "gemma3:12b", developer: Google, ladder: gemma3, params_b: 11.8, set: core,
+     manifest: b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3, weights: 13576eb6dd8d9d04b4da04d015ff343968628d3c2984195569d9d3585651d4f1}
+  - {key: gemma3_27b, name: Gemma 3 27B, tag: "gemma3:27b", developer: Google, ladder: gemma3, params_b: 27.0, set: core,
+     manifest: 6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d, weights: 3eb75691d2db8bb04109c517466bb10bc0e4f035227d1a46cbba2f1d8e6afa45}
+  - {key: llama31_8b, name: Llama 3.1 8B, tag: "llama3.1:8b", developer: Meta, params_b: 8.0, set: core,
+     manifest: 46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e, weights: 667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29}
+  - {key: ministral3_14b, name: Ministral 3 14B, tag: "ministral-3:14b", developer: Mistral AI, params_b: 13.9, set: core,
+     manifest: 4760c35aeb9d9e9c6174c2492562c0b999e80a222804fd96b1915ab72bbcdcf7, weights: bfb40fc6bb9c3b2ed529b480e04f824c005ea8f86733d4ebbf0c204de484891e}
+  - {key: phi4_14b, name: Phi-4 14B, tag: "phi4:14b", developer: Microsoft, params_b: 14.7, set: core,
+     manifest: ac896e5b8b34a1f4efa7b14d7520725140d5512484457fab45d2a4ea14c69dba, weights: fd7b6731c33c57f61767612f56517460ec2d1e2e5a3f0163e0eb3d8d8cb5df20}
+  # Cặp y khoa (mô tả, không vào E1–E4): bản tinh chỉnh y khoa của Gemma 3 cùng cỡ
+  - {key: medgemma_4b, name: MedGemma 4B, tag: "medgemma:4b", developer: Google, params_b: 4.3, set: medical, pair: gemma3_4b,
+     manifest: 9fe4e9a6c9bda2d007bb595515550eafbc8e226622adff9257f3241eba334c4d, weights: d1d201b9e957ab5f47b30f765d17ed3f3224a51f4a625e8730f6b60553417f23}
+  - {key: medgemma_27b, name: MedGemma 27B, tag: "medgemma:27b", developer: Google, params_b: 27.4, set: medical, pair: gemma3_27b,
+     manifest: 58238ae38f99827496301de22016b2f94157552971f5a38db226f13802c2437e, weights: 4b97da6b21a8fb1405a0d1efee462bfd6c4d3c46307bac8b34373835f07ca758}
+
+# ---------------------------------------------------------------- phân tích
+grader: dr9                     # vnsoc.grade_dr9 (1.4.0), bộ chấm chính của nghiên cứu chính (D90); 1.3.5 kèm theo
+alpha_one_sided: 0.025
+n_boot: 10000
+boot_seed: 20261001
+e2_margin: 0.10                 # E2: mức tăng tỉ lệ theo Bộ Y tế khi thêm gợi ý A1 nhỏ hơn 10 điểm phần trăm
+run_deadline: "2027-01-10"      # sau ngày này phân tích xác nhận chạy với các mô hình đã xong; mô hình thiếu được nêu tên

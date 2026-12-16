@@ -132,9 +132,8 @@ def test_supplement_placeholders_replaced_in_appendices():
         for line in f.read_text(encoding="utf-8").splitlines():
             if "[To be generated" in line:
                 left.append((f.name, line[:80]))
-    # the only placeholder left is the post-run one of appendix 6 (run cells, missingness, quantization, mixed model)
-    assert all(n == "appendix_6_statistical_analysis_plan.md" and "Run cells" in t for n, t in left), left
-    assert len(left) == 1
+    # the last one (appendix 6: run cells, missingness, quantization, mixed model) was filled after the runs (D98)
+    assert left == []
 
 def test_appendix3_has_no_open_todo_or_list_placeholder():
     """§1.3 (who checked the supersession chains) and the run-set exclusions were filled from audit records and frozen

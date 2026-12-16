@@ -31,6 +31,17 @@ analysis:
   configs/addendum5.yaml: 376459c29b78b1e80a41b49c2b6246537d2c2933dc0b412770fd399b5c5b0762
   scripts/analysis/posctl.py: 76f9a6a6bffeb7815098dde5d99f22e3d45ec28ce9fbfdb8b5b1210cf79564ba
   tests/test_posctl_claude_arm.py: 06568444b22f9cae5b06725762ba3c43ad228ea4d9c46f28f136b5daf698b8d6
+  # Addendum 6 (extension to new models; D94): fixed on 16 December 2026, before the first main request. Gemma 3 4B and Qwen3.5 4B
+  # had answered a format check on 12 atoms outside the analysis set (prereg/addenda/addendum_6_format_check.json)
+  configs/extension.yaml: 1680e0c71e782eae2f44eaf214f3e3cfce4996727d23383a05c9460bf85423fe
+  extension/inputs/requests_v1.jsonl: 8b2a949b70b5277bd9da3cf53fe89ccd674006671d99ea4597a8fe32d53b3c5a
+  extension/run_extension.py: 1f576948a1060396b6090e71fe681374d487f703e350a922123f7ab059c96191
+  src/vnsoc/run/extension.py: bdeddcf34e4059f6df35d4cda60b7314bdf926c49b520310cc4045554deed25d
+  src/vnsoc/run/filing.py: 7b4c43fecaa4fa8b38753ca7280e31100ff6d534e110340a3cb3186104dddcfa
+  src/vnsoc/analysis/extension.py: 86d53ea213e4bddb07a27a09c0982845bd704ee565b4609ea76cd57b0d2076d7
+  scripts/analysis/extension.py: 6df2ae661c56d5ae44632a44a0dad49d21950f285056f0ea615ef525e307a164
+  scripts/analysis/extension_claude.py: 1fa54fb165d4b563a3d8c78ae3e2cedd2a770b2680b7c847388afec09241ac23
+  tests/test_extension.py: 1ffbfa7f1d7260ba59bd91fe3629af1180663ecd3b5e930e5e394c91d041f086
 runs:
   data/processed/rag/retrieved_v1.jsonl: e38e8f9c27d5e9aef72e2555c12ee8953cc73da60be5e4f328a377bedafc70c9
   data/runs/main/requests/requests.jsonl: e3d2075df46ad0927dc1c7f6536c664043e468171f359d98fae3e0866178a8db
@@ -50,6 +61,11 @@ runs:
   data/runs/claude/posctl/prompts.jsonl: 360da56a10cf22143e2ad9119dac2c91b071509915cecffeaf2caf6ac18966e2
   data/runs/claude/posctl/index.jsonl: 75bc0c97c368e97062719dfb65ed24fe0fca78a099eb4742f45ef5a39f880391
   data/runs/claude/posctl/plan.json: a2abfea23530c4881a7255cc7ce169f6c254929926446f29c93ffe0c2ddcd474
+  # named-MoH-document cell of the Claude arm (Addendum 6 §5.6): the 242 MD prompts of extension/inputs/requests_v1.jsonl
+  data/runs/claude/md/requests.jsonl: 0a405bff8fc76f079557e584427b365f32162568eba5c15cc1bf6a414c8da2c0
+  data/runs/claude/md/prompts.jsonl: bd56e1c3dfce5a90be0cc4ff8f5b27bd23fc3a8cef630d2aa1944b97d32f4729
+  data/runs/claude/md/index.jsonl: 1e9b2d283945f69b787882b96e8906fa67e1d773a38ff75a5cc375da5f39f88a
+  data/runs/claude/md/plan.json: d7ecbd2f6d4f12f96f0a46b4d9c422daadc73866812962576aa1f65dad14c502
 # data/frozen/SHA256SUMS line 'raw/5904_2019.pdf' carries the hash of data/raw/5904_2019__9e6bbe13.pdf, the copy every
 # 5904/2019 atom was extracted from (label error of the freeze commit 6e49b85; no data changed; Addendum 4 §14).
 frozen_sums_errata:

@@ -762,6 +762,12 @@
   "similarity": null
  },
  {
+  "key": "who2024tpt",
+  "status": "needs_human_check",
+  "found_title": null,
+  "similarity": null
+ },
+ {
   "key": "moh2024tb",
   "status": "needs_human_check",
   "found_title": null,
@@ -772,5 +778,35 @@
   "status": "needs_human_check",
   "found_title": null,
   "similarity": null
+ },
+ {
+  "key": "morlan2026locqa",
+  "status": "ok",
+  "found_title": "Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs",
+  "similarity": 1.0
+ },
+ {
+  "key": "arora2026disco",
+  "status": "ok",
+  "found_title": "DiSCo: A Distribution-First Steering and Cultural Prior Evaluation Framework for Measuring Cultural Preference Bias in LLMs",
+  "similarity": 1.0
+ },
+ {
+  "key": "arif2026culture",
+  "status": "ok",
+  "found_title": "The Culture Within: Towards Mechanistic Understanding of Cultural Reasoning in LLMs",
+  "similarity": 1.0
+ },
+ {
+  "key": "bergamaschi2026scalable",
+  "status": "ok",
+  "found_title": "Scalable Evaluation of Medical AI using Evidence-based Practice Recommendations",
+  "similarity": 1.0
+ },
+ {
+  "key": "kim2025correlated",
+  "status": "ok",
+  "found_title": "Correlated Errors in Large Language Models",
+  "similarity": 1.0
  }
 ]
