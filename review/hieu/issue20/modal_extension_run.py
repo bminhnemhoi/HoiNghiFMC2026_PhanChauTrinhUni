@@ -5,7 +5,8 @@
   modal run review/hieu/issue20/modal_extension_run.py --models gemma3_4b --plumbing-test   # --check only, any time
 
 What it does: for each model, one container (2 x Tesla T4, Ollama at the registered version) runs
-`extension/run_extension.py --model <key> --out /out --pull --max-minutes N`, i.e. the repository's own runner with all
+`extension/run_extension.py --model <key> --out /out --pull --max-minutes N` (and, once the model is complete,
+`extension/resend_incomplete.py`, D104), i.e. the repository's own runner with all
 its guards (registered request file, Ollama version, manifest and weights; no answer is ever printed). Outputs
 (<model>.jsonl, .stats.json, and when complete .sha256) live on a Modal Volume that is committed every 2 minutes, so a
 stopped or pre-empted run continues where it ended (re-run the same command). After each model the three files are
@@ -99,6 +100,13 @@ def run_model(model: str, max_minutes: float, check_only: bool = False, limit: i
         if ln.startswith(f"[{model}]") or ln.startswith("STOP") or ln.startswith("SHA-256"):
             print(ln.rstrip(), flush=True)
     rc = p.wait()
+    if rc == 0 and not check_only:        # D104 (as in the Kaggle notebook): resend answers cut off without an error
+        q = subprocess.Popen(["python", "-u", "/repo/extension/resend_incomplete.py", "--model", model, "--out", "/out"],
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        for ln in q.stdout:
+            lines.append(ln.rstrip())
+            print(ln.rstrip()[:300], flush=True)
+        q.wait()
     stop.set()
     vol.commit()
     srv.terminate()
