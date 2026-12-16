@@ -24,10 +24,12 @@ def test_sample_is_balanced_fixed_and_excludes():
 
 def test_compare_pairs_by_question_and_drops_missing():
     a = pd.DataFrame({"run_id": [f"q{i}" for i in range(60)], "label": [4.0] * 30 + [1.0] * 29 + [None],
-                      "conflict": [True] * 50 + [False] * 10, "conflict_family": [f"f{i % 30}" for i in range(60)]})
+                      "conflict": [True] * 50 + [False] * 10, "conflict_family": [f"f{i % 30}" if i < 50 else None for i in range(60)],
+                      "guideline": [f"g{i % 4}" for i in range(60)]})
     b = a.assign(label=[1.0] * 10 + [4.0] * 20 + [1.0] * 30).sample(frac=1, random_state=0)
     r = qc.compare(a, b, n_boot=200)
     assert (r["n"], r["n_lost"], r["n_conflict"]) == (59, 1, 50)
     assert r["agree"]["estimate"] == pytest.approx(49 / 59)
+    assert (r["agree"]["n"], r["n_same"]) == (59, 49)          # atoms without a conflict family are kept
     assert r["diff"]["estimate"] == pytest.approx(10 / 50)
     assert r["diff"]["lo"] <= 0.2 <= r["diff"]["hi"]

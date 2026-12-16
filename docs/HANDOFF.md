@@ -661,8 +661,9 @@ Kết quả và việc đã sửa:
 - **Nơi nộp:** bản ngắn `manuscript/jamia/main.md` nhắm IJMI, không nhắm JAMIA (DR12 đã đăng ký; D103). Tên thư mục giữ nguyên. Giới hạn từ trong `configs/venue_jamia.yaml` là tạm, chờ tác giả chép hướng dẫn của IJMI.
 - **Bản ngắn đã viết lại** theo ba phản biện AI (`review/jamia_2026-12-16/`), hình 1–3 mới từ `scripts/analysis/figures_jamia.py`. Vòng soát hai ở `review/jamia_2026-12-16/round2/`.
 - **Đính chính D102:** 19 trong 66 giá trị của bản Bộ Y tế cũ không xác nhận được; kho đóng băng không sửa; quyết định H1–H4 không đổi, nhưng 7 mẩu đáng lẽ là xung đột đã không được hỏi (`supaudit.*`). Không dùng lại ví dụ “2020: trên 12 tuổi”.
-- **Laptop:** ô MD của Claude đã xong (242/242 cho mỗi mô hình); `gemma3_4b` đã xong. Các mô hình còn lại: `qwen35_4b`, `medgemma_4b`, `llama31_8b`; xem `logs/extension_*.log`. Xóa thẻ Ollama đã chạy xong trước khi tải thẻ kế tiếp (ổ D còn khoảng 4 GB).
-- **T5.4 (8 bit):** mã, cấu hình và 300 câu đã cố định (D100); chạy sau các mô hình trên: `quant_check.py run --arm q8 --pull`, rồi `--arm q4`, rồi `grade`.
+- **Laptop (T5.9), xong 16/12 lúc 20:52:** `gemma3_4b`, `qwen35_4b`, `medgemma_4b`, `llama31_8b` đủ 1.210/1.210, SHA-256 khớp, không còn câu bị cắt. Chỉ còn chờ 7 mô hình của Hiếu (HG5.10). Các thẻ Ollama đã xóa khỏi ổ D.
+- **T5.4 (8 bit):** mã, cấu hình và 300 câu đã cố định (D100); **đã xong 16/12**: q8 và q4 cùng nhãn 87,7% (83,9–90,9), hiệu π_f 0,020 (−0,014 đến 0,072); khóa `quant.*`, Bảng A6.17. Chấm lại: `quant_check.py grade --extracted review/extraction_main/extracted_quant.jsonl --put`.
+- **Câu bị cắt dở (D104):** nhận tệp thô của mô hình mở rộng nào cũng chạy `$PY extension/resend_incomplete.py --check --out data/runs/extension/raw` trước; có câu bị cắt thì gửi lại (Hiếu chạy trên Kaggle), rồi `$PY scripts/analysis/cutoff_answers.py --put`. Bốn mô hình của laptop đã sạch (3 câu đã gửi lại); bản gốc ở `data/runs/backup_D104/`.
 - **Ổ C gần đầy:** đặt `TMPDIR`, `TEMP`, `TMP` sang ổ D và gọi pytest với `--basetemp` trên ổ D; nếu không, test báo lỗi giả “No space left on device”.
 - `extension_claude.py send --dry-run` vẫn gửi thật (D100): không dùng cờ này.
 

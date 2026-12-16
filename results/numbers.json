@@ -3153,6 +3153,41 @@
   "source": "scripts/analysis/condition_shares.py",
   "value": 2
  },
+ "cutoff.ext_files": {
+  "display": "4",
+  "generated": "2026-12-16T20:54:17+07:00",
+  "note": "câu bị máy chủ cắt dở mà không báo lỗi (thiếu done_reason; D104): số mô hình mở rộng đã đếm",
+  "source": "scripts/analysis/cutoff_answers.py",
+  "value": 4
+ },
+ "cutoff.ext_left": {
+  "display": "0",
+  "generated": "2026-12-16T20:54:17+07:00",
+  "note": "câu bị máy chủ cắt dở mà không báo lỗi (thiếu done_reason; D104): nghiên cứu mở rộng, sau khi gửi lại",
+  "source": "scripts/analysis/cutoff_answers.py",
+  "value": 0
+ },
+ "cutoff.ext_n": {
+  "display": "3",
+  "generated": "2026-12-16T20:54:17+07:00",
+  "note": "câu bị máy chủ cắt dở mà không báo lỗi (thiếu done_reason; D104): nghiên cứu mở rộng, 4 mô hình đã chạy",
+  "source": "scripts/analysis/cutoff_answers.py",
+  "value": 3
+ },
+ "cutoff.main_n": {
+  "display": "0",
+  "generated": "2026-12-16T20:54:16+07:00",
+  "note": "câu bị máy chủ cắt dở mà không báo lỗi (thiếu done_reason; D104): nghiên cứu chính",
+  "source": "scripts/analysis/cutoff_answers.py",
+  "value": 0
+ },
+ "cutoff.quant_n": {
+  "display": "9",
+  "generated": "2026-12-16T20:54:17+07:00",
+  "note": "câu bị máy chủ cắt dở mà không báo lỗi (thiếu done_reason; D104): kiểm 8 bit (q8 và q4)",
+  "source": "scripts/analysis/cutoff_answers.py",
+  "value": 9
+ },
  "decoy.all_agent_n": {
   "display": "102",
   "generated": "2026-12-07T23:26:21+07:00",
@@ -13047,6 +13082,213 @@
   "note": "tình huống A6 tiếng Việt đóng băng",
   "source": "scripts/analysis/question_errata_counts.py",
   "value": 650
+ },
+ "quant.q4_registered.agree": {
+  "display": "98,7%",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: tỉ lệ cùng nhãn",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.9867
+ },
+ "quant.q4_registered.agree_ci": {
+  "display": "97,2%–99,6%",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: tỉ lệ cùng nhãn, BCa 95%",
+  "source": "scripts/analysis/quant_check.py",
+  "value": [
+   0.9725,
+   0.9961
+  ]
+ },
+ "quant.q4_registered.diff": {
+  "display": "0,000",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: hiệu π_f",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.0
+ },
+ "quant.q4_registered.diff_ci": {
+  "display": "0,000–0,000",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: hiệu π_f, BCa 95%",
+  "source": "scripts/analysis/quant_check.py",
+  "value": [
+   0.0,
+   0.0
+  ]
+ },
+ "quant.q4_registered.n": {
+  "display": "300",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: số câu có nhãn ở cả hai",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 300
+ },
+ "quant.q4_registered.n_conflict": {
+  "display": "151",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: trong đó trên mẩu xung đột",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 151
+ },
+ "quant.q4_registered.n_differ": {
+  "display": "4",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: số câu khác nhãn",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 4
+ },
+ "quant.q4_registered.pi_f_a": {
+  "display": "0,185",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: π_f của vế thứ nhất",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.1854
+ },
+ "quant.q4_registered.pi_f_b": {
+  "display": "0,185",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q4_registered: π_f của vế thứ hai",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.1854
+ },
+ "quant.q8_q4.agree": {
+  "display": "87,7%",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: tỉ lệ cùng nhãn",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.8767
+ },
+ "quant.q8_q4.agree_ci": {
+  "display": "83,9%–90,9%",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: tỉ lệ cùng nhãn, BCa 95%",
+  "source": "scripts/analysis/quant_check.py",
+  "value": [
+   0.8387,
+   0.9091
+  ]
+ },
+ "quant.q8_q4.diff": {
+  "display": "0,020",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: hiệu π_f",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.0199
+ },
+ "quant.q8_q4.diff_ci": {
+  "display": "−0,014 – 0,072",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: hiệu π_f, BCa 95%",
+  "source": "scripts/analysis/quant_check.py",
+  "value": [
+   -0.0145,
+   0.0719
+  ]
+ },
+ "quant.q8_q4.n": {
+  "display": "300",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: số câu có nhãn ở cả hai",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 300
+ },
+ "quant.q8_q4.n_conflict": {
+  "display": "151",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: trong đó trên mẩu xung đột",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 151
+ },
+ "quant.q8_q4.n_differ": {
+  "display": "37",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: số câu khác nhãn",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 37
+ },
+ "quant.q8_q4.pi_f_a": {
+  "display": "0,205",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: π_f của vế thứ nhất",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.2053
+ },
+ "quant.q8_q4.pi_f_b": {
+  "display": "0,185",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_q4: π_f của vế thứ hai",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.1854
+ },
+ "quant.q8_registered.agree": {
+  "display": "88,3%",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: tỉ lệ cùng nhãn",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.8833
+ },
+ "quant.q8_registered.agree_ci": {
+  "display": "84,7%–91,4%",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: tỉ lệ cùng nhãn, BCa 95%",
+  "source": "scripts/analysis/quant_check.py",
+  "value": [
+   0.8467,
+   0.9138
+  ]
+ },
+ "quant.q8_registered.diff": {
+  "display": "0,020",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: hiệu π_f",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.0199
+ },
+ "quant.q8_registered.diff_ci": {
+  "display": "−0,014 – 0,072",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: hiệu π_f, BCa 95%",
+  "source": "scripts/analysis/quant_check.py",
+  "value": [
+   -0.0145,
+   0.0719
+  ]
+ },
+ "quant.q8_registered.n": {
+  "display": "300",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: số câu có nhãn ở cả hai",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 300
+ },
+ "quant.q8_registered.n_conflict": {
+  "display": "151",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: trong đó trên mẩu xung đột",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 151
+ },
+ "quant.q8_registered.n_differ": {
+  "display": "35",
+  "generated": "2026-12-16T20:53:16+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: số câu khác nhãn",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 35
+ },
+ "quant.q8_registered.pi_f_a": {
+  "display": "0,205",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: π_f của vế thứ nhất",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.2053
+ },
+ "quant.q8_registered.pi_f_b": {
+  "display": "0,185",
+  "generated": "2026-12-16T20:53:17+07:00",
+  "note": "KHÁM PHÁ (kiểm lượng tử 8 bit T5.4; qwen3_8b, 300 câu A1 và A3); q8_registered: π_f của vế thứ hai",
+  "source": "scripts/analysis/quant_check.py",
+  "value": 0.1854
  },
  "questions.n_removed": {
   "display": "180",
