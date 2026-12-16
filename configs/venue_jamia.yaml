@@ -7,3 +7,4 @@ abstract_words_max: 250
 tables_max: 4
 figures_max: 6
 abstract_headings: [Objective, Materials and Methods, Results, Discussion, Conclusion]
+addendum6_deposit: {year: 2026, month: 12, day: 16}   # ngày OSF ghi (prereg/addenda/addendum_6_filed.json)
