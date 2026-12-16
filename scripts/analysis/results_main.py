@@ -515,7 +515,6 @@ def drift(conf: pd.DataFrame, fz) -> dict:
     d["months"] = [(pd.Timestamp(cuts[m][:10] if len(cuts[m]) >= 10 else cuts[m] + "-01") - pd.Timestamp(i)).days
                    / 30.4375 for m, i in zip(d["model"], iss[iss.notna()])]
     d["y"] = d["label"].eq(3).astype(float)
-    texts = []
     for m, g in d.groupby("model", sort=True):
         r = {"n": int(len(g)), "events": int(g["y"].sum())}
         if g["y"].sum() >= 5 and g["months"].nunique() >= 4:
@@ -530,15 +529,11 @@ def drift(conf: pd.DataFrame, fz) -> dict:
                 grid = pd.DataFrame({"months": np.linspace(g["months"].min(), g["months"].max(), 40)})
                 Xg = patsy.build_design_matrices([X.design_info], grid, return_type="dataframe")[0]
                 r["curve"] = {"months": grid["months"].tolist(), "p": fit.predict(Xg).tolist()}
-                texts.append(f"{rm.MODEL_NAMES.get(m, m)} likelihood-ratio P = {rm.en_num(r['lr_p'], 2)}")
             except Exception as e:  # noqa: BLE001  (exploratory; a failed fit is reported, not hidden)
                 r["error"] = str(e)[:200]
-                texts.append(f"{rm.MODEL_NAMES.get(m, m)} not estimable")
-        else:
-            texts.append(f"{rm.MODEL_NAMES.get(m, m)} too few L3 answers to fit ({r['events']})")
         r["points"] = {"months": g["months"].round(2).tolist(), "y": g["y"].tolist()}
         out["models"][m] = r
-    out["model_text"] = "natural-spline logistic regression (3 df) of L3 on months, per model; " + "; ".join(texts)
+    out["model_text"] = rm.drift_model_text(out["models"])
     return out
 
 

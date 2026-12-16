@@ -5,6 +5,8 @@ from __future__ import annotations
 import importlib.util
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("table3_models", ROOT / "scripts" / "analysis" / "table3_models.py")
 T3 = importlib.util.module_from_spec(spec)
@@ -33,6 +35,8 @@ def test_conditions_text():
     assert T3.conditions_text(["m|A0|vi|short", "m|A2|vi|short"], "m") == "A0, A2; no A2 samples; vi"
 
 
+@pytest.mark.skipif(not (ROOT / "data/runs/main/requests/plan.json").exists(),
+                    reason="the request plans in data/runs are not part of the public repository")
 def test_table_from_configs_and_plans():
     rows = T3.build()
     T3.check(rows)

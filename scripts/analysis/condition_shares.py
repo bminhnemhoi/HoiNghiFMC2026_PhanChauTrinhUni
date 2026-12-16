@@ -104,6 +104,8 @@ def recorded_keys(K: Keys, R: dict, fz, a1: pd.DataFrame, sf: pd.DataFrame) -> N
     K.count("h1.strict_wd_foreign", int((f & ~hs["label"].eq(4)).sum()), NOTE + "số câu bị rút ở phân tích chặt")
     K.count("h1.strict_wd_decoy", int((d & ~hs["decoy_match"].fillna(False).astype(bool)).sum()),
             NOTE + "số câu khớp mồi bị rút ở phân tích chặt")
+    K.count("rag.n_gold_each", json_number("rag.n_gold_vi"), "rag.n_gold_vi viết với dấu phân cách hàng nghìn (cùng số "
+            "câu ở hai ngôn ngữ)")
     K.count("b20.false_h1_n", round(json_number("b20.false_h1")), NOTE + "b20.false_h1 làm tròn về số nguyên")
     for r in R["ladder"]:
         if r["rung"] in ("slot", "all"):
