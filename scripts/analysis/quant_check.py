@@ -56,9 +56,10 @@ def build() -> dict:
 
 
 def run(arm: str, url: str, pull: bool) -> dict:
+    from resend_incomplete import Strict, cut_off
     from run_extension import Server
 
-    a, srv = CFG["arms"][arm], Server(url)
+    a, srv = CFG["arms"][arm], Strict(Server(url))                  # a reply cut off by the server counts as an error (D104)
     if pull:
         srv.pull(a["tag"])
     info = srv.info(a["tag"]) | {"version": srv.version()}
@@ -68,7 +69,10 @@ def run(arm: str, url: str, pull: bool) -> dict:
     out = RAW / f"{arm}.jsonl"
     engine.repair_tail(out)
     reqs = _jsonl(RAW / "requests.jsonl")
-    todo, _ = engine.pending(reqs, engine.read_rows(out)[0])
+    def rows() -> list[dict]:
+        return [r for r in engine.read_rows(out)[0] if not cut_off(r)]
+
+    todo, _ = engine.pending(reqs, rows())
     t0 = time.time()
     with out.open("a", encoding="utf-8", newline="\n") as f:
         for i, r in enumerate(todo, 1):
@@ -87,7 +91,7 @@ def run(arm: str, url: str, pull: bool) -> dict:
             f.flush()
             if i % 25 == 0:
                 print(f"[{arm}] {i}/{len(todo)} · {(time.time() - t0) / i:.2f} s/câu", flush=True)
-    left, st = engine.pending(reqs, engine.read_rows(out)[0])
+    left, st = engine.pending(reqs, rows())
     stats = {"arm": arm, "done": st["done"], "left": len(left), "seconds": round(time.time() - t0, 1),
              "vram_share": srv.share(a["tag"]), **info}
     (RAW / f"{arm}.stats.json").write_text(json.dumps(stats, indent=1), encoding="utf-8")
@@ -103,6 +107,7 @@ def grade(files: list[str], put: bool) -> None:
 
     import pandas as pd
 
+    from resend_incomplete import cut_off
     from vnsoc.analysis import build_frame as bf
     from vnsoc.grade import THINK
     from vnsoc.run.collect import records
@@ -114,7 +119,8 @@ def grade(files: list[str], put: bool) -> None:
     got = {r["run_id"]: r.get("extracted") or "" for p in files for r in _jsonl(Path(p))}
     frames, todo = {}, []
     for arm, a in CFG["arms"].items():
-        recs = records(index, engine.read_rows(RAW / f"{arm}.jsonl")[0], f"{a['tag']}@{a['manifest'][:12]}", "ollama",
+        raw = [r for r in engine.read_rows(RAW / f"{arm}.jsonl")[0] if not cut_off(r)]
+        recs = records(index, raw, f"{a['tag']}@{a['manifest'][:12]}", "ollama",
                        dt.date.fromtimestamp((RAW / f"{arm}.jsonl").stat().st_mtime).isoformat())
         if len(recs) != len(reqs) or any(r["error"] for r in recs):
             raise SystemExit(f"{arm}: chưa đủ {len(reqs)} câu")
@@ -146,8 +152,9 @@ def grade(files: list[str], put: bool) -> None:
         n = NOTE + name + ": "
         K.count(f"quant.{name}.n", r["n"], n + "số câu có nhãn ở cả hai")
         K.count(f"quant.{name}.n_conflict", r["n_conflict"], n + "trong đó trên mẩu xung đột")
+        K.count(f"quant.{name}.n_differ", r["n"] - r["n_same"], n + "số câu khác nhãn")
         K.pct(f"quant.{name}.agree", r["agree"]["estimate"], n + "tỉ lệ cùng nhãn")
-        K.ci(f"quant.{name}.agree_ci", r["agree"]["lo"], r["agree"]["hi"], n + "tỉ lệ cùng nhãn, BCa 95%", pct=True)
+        K.ci(f"quant.{name}.agree_ci", r["agree"]["lo"], r["agree"]["hi"], n + "tỉ lệ cùng nhãn, BCa 95%", nd=1, pct=True)
         K.rate(f"quant.{name}.pi_f_a", r["pi_f_a"], n + "π_f của vế thứ nhất")
         K.rate(f"quant.{name}.pi_f_b", r["pi_f_b"], n + "π_f của vế thứ hai")
         K.rate(f"quant.{name}.diff", r["diff"]["estimate"], n + "hiệu π_f")

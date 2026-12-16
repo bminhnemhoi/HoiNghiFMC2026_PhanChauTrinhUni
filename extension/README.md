@@ -35,11 +35,14 @@ Cần Ollama đúng bản 0.40.21, Python 3.10 trở lên, `pip install requests
 python extension/run_extension.py --list
 python extension/run_extension.py --model gemma3_12b --pull --check
 python extension/run_extension.py --model gemma3_12b --out out
+python extension/resend_incomplete.py --model gemma3_12b --out out
 ```
+
+Lệnh cuối tìm các câu bị máy chủ cắt dở mà không báo lỗi (thiếu `done_reason`) rồi gửi lại, tối đa ba lần tính cả lần đầu (D104). Chạy lệnh này trước khi xóa mô hình; không có câu nào bị cắt thì lệnh không gửi gì. Kiểm mọi tệp: `python extension/resend_incomplete.py --check --out out`.
 
 ## Gửi kết quả
 
-- Gửi **riêng** cho Minh (Drive hoặc Zalo) cả ba tệp của mỗi mô hình: `.jsonl`, `.stats.json`, `.sha256`. Không đưa tệp `.jsonl` lên GitHub hay Kaggle công khai.
+- Gửi **riêng** cho Minh (Drive hoặc Zalo) cả ba tệp của mỗi mô hình: `.jsonl`, `.stats.json`, `.sha256` (và `.resend.json` nếu có). Không đưa tệp `.jsonl` lên GitHub hay Kaggle công khai.
 - Dán nội dung tệp `.sha256` vào issue để có dấu vết thời gian.
 - **Không mở tệp `.jsonl` để đọc câu trả lời và không tự chấm.** Câu trả lời chỉ được chấm một lần, khi đủ chín mô hình.
 
