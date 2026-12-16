@@ -7,6 +7,21 @@
 - **Mức:** **Nên sửa** = lỗi ngữ pháp, định dạng hay chỗ người đọc dễ hiểu sai; **Tùy chọn** = dễ đọc hơn; **Hỏi tác giả** = cần người viết xác nhận ý, hoặc chạm vào mã, chuỗi registry hay nội dung.
 - **Không đo được bằng bản đọc này:** độ đúng của các con số (do mã phân tích và `make verify` bảo đảm; `numbers verify` còn 32 placeholder chưa có khóa, xem `reproduction_report_2.md`), và độ đúng khoa học của diễn giải (xem `reviewer2_results.md`).
 
+## Cập nhật ngày 16/12/2026 (sau khi `main` đi tới `8db7265`)
+
+`main` nhận thêm PR #19, #21 và #22 (Addendum 6, phụ lục, "Abstract within the 450-word limit"). Đối chiếu lại từng mục với `main.md` ở `8db7265`:
+
+| Mục | Tình trạng mới |
+| --- | --- |
+| R8 | **Đã được sửa ở `main`.** Dòng 296 nay viết "By the registered checks on the decoys, H1 was robust. By the registered rule for extraction and pairing error (B.20), it was not robust: H1 would no longer be supported if the … most influential conflicts were false, and up to … of the … conflicts could be false". Còn lại hai điểm nhỏ: chuỗi `h1.robust_text` vẫn render "robust (S1 and S2 both support it)" và `b20.false_h1` vẫn có thể hiện "70.0" (kiểm lại bản render). |
+| D4 | Khóa trong câu gốc đổi từ `rq1.a1_vi_conflict_pct` thành `rq1.a1_vi_concordant_pct` (dòng 393). Đề xuất vẫn đúng khi thay khóa. Ngoài ra dòng 387 (Comparison With Prior Work) nay nói rõ "consistent with missing knowledge as well as with foreign defaults", nên lưu ý trong "Lý do" của D4 đã được giải quyết một phần. |
+| R10 | Câu gốc không đổi (vẫn "questions each"); Results dòng 327 thêm câu tách retrieval theo ngôn ngữ ("The split differed by language…"). Đề xuất định dạng "1,409" vẫn áp dụng. |
+| Số dòng | Mọi mục từ R13 trở xuống lệch +2 dòng (R13→361, R14 và R15→365, R16→369, D1→381, D2 và D3→383). Nội dung "Gốc" không đổi. |
+| A5 | **Vẫn còn.** Abstract Objective vẫn nêu certified abstention; Results và Conclusions của Abstract vẫn không báo kết quả của nó. Abstract nay có 431 từ (đếm bản render, Background đến Conclusions, thay ô bằng "x"), phù hợp với commit "within the 450-word limit". |
+| R1–R7, R9, R11–R12, R17–R18, A1–A4, D1–D3 | Câu gốc không đổi; vẫn áp dụng. |
+
+Mô tả "Cách kiểm" ở cuối tệp (27/27 câu gốc) đúng với `b21d4ca`; ở `8db7265` là **25/27** (R8 và D4 cần cập nhật như bảng trên).
+
 ## Tóm tắt
 
 | Phần | Số mục | Nổi bật |

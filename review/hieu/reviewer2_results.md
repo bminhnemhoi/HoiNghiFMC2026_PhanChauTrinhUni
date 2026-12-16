@@ -5,6 +5,13 @@
 - **Phạm vi:** chỉ phần *diễn giải* H1–H4 (điều bài nói về ý nghĩa của kết quả). Không phản biện thiết kế đã đăng ký; những chỗ thiết kế bị đụng tới chỉ nêu để tác giả biết người đọc sẽ hỏi gì.
 - **Mức:** theo issue #17, mọi mục đổi nội dung đều là **Hỏi tác giả**. Cột "Có thể làm bằng chữ" là cách giảm rủi ro mà không đổi số hay phân tích; cột "Cần phân tích thêm" chỉ để tham khảo (phân tích thêm phải ghi "khám phá", theo CLAUDE.md).
 
+## Cập nhật ngày 16/12/2026 (sau `8db7265`)
+
+- **Mục 6 (tipping point 19 so với 70): đã được xử lý ở `main`.** Results dòng 296 và Abstract nay nói thẳng "H1 was not robust to plausible extraction and pairing errors" (quy tắc B.20). Phản biện này chỉ còn là nhận xét: hai chuỗi cạnh nhau ("robust" ở các kiểm tra mồi, "not robust" ở B.20) nên được giữ tách bạch.
+- **Mục 3 (lỗi nền): giảm nhẹ một phần.** Discussion dòng 387 nay viết "consistent with missing knowledge as well as with foreign defaults in models of this size". Reviewer vẫn có thể đòi đặt tỷ lệ đối chứng (39.1%) ngay ở Results.
+- **Mục 1, 2, 4, 5, 7, 8, 9, 10:** không đổi. Table 4 vẫn ghi "supported" cho H1; Abstract Conclusions vẫn không nhắc kết quả của lớp chứng nhận.
+- **Mới từ PR #19 (Addendum 6):** thêm 9 mô hình ở `extension/` nhằm kiểm H1 trên mô hình khác (issue #20). Nếu có kết quả, mục 2 và 4 (Δ và đối chứng dương) sẽ có dữ liệu mới để trả lời; chưa có kết quả nên chưa đánh giá.
+
 ## Nhận xét tổng
 
 Bài này trung thực hơn mức thường gặp: nêu kết quả âm tính (H2, H3), gọi H1 là "phụ thuộc lựa chọn phân tích", ghi rõ AI chấm chứ không phải bác sĩ. Reviewer 2 vẫn sẽ tấn công ở ba chỗ: (i) từ "supported" của H1 và H4 mạnh hơn bằng chứng, (ii) phần lớn độ lệch không truy được nguồn, nên tiêu đề "Chuẩn điều trị của ai?" hứa nhiều hơn dữ liệu cho phép, (iii) lớp "certified abstention" gần như không đóng góp. Mười mục sau theo thứ tự rủi ro bị từ chối từ cao xuống thấp.
