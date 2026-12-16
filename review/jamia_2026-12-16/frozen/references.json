@@ -1,0 +1,797 @@
+[
+ {
+  "id": "angelopoulos2025learnthentest",
+  "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+  "author": [
+   {
+    "family": "Angelopoulos",
+    "given": "A N"
+   },
+   {
+    "family": "Bates",
+    "given": "S"
+   },
+   {
+    "family": "Candès",
+    "given": "E J"
+   },
+   {
+    "family": "Jordan",
+    "given": "M I"
+   },
+   {
+    "family": "Lei",
+    "given": "L"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.1214/24-aoas1998",
+  "type": "article-journal",
+  "container-title": "The Annals of Applied Statistics",
+  "volume": "19",
+  "issue": "2",
+  "page": "1641-1662",
+  "container-title-short": "Ann. Appl. Stat."
+ },
+ {
+  "id": "arif2026culture",
+  "title": "The Culture Within: Towards Mechanistic Understanding of Cultural Reasoning in LLMs",
+  "author": [
+   {
+    "family": "Arif",
+    "given": "S"
+   },
+   {
+    "family": "Danisman",
+    "given": "F"
+   },
+   {
+    "family": "Borah",
+    "given": "A"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2610.27202",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2610.27202"
+ },
+ {
+  "id": "arora2026disco",
+  "title": "DiSCo: A Distribution-First Steering and Cultural Prior Evaluation Framework for Measuring Cultural Preference Bias in LLMs",
+  "author": [
+   {
+    "family": "Arora",
+    "given": "B"
+   },
+   {
+    "family": "Saraogi",
+    "given": "D"
+   },
+   {
+    "family": "Varada",
+    "given": "S"
+   },
+   {
+    "family": "Kumar",
+    "given": "D"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2609.10253",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2609.10253"
+ },
+ {
+  "id": "bazerbachi2026cultural",
+  "title": "Cultural bias in large language models’ ability to follow neuroradiology guidelines",
+  "author": [
+   {
+    "family": "Bazerbachi",
+    "given": "N"
+   },
+   {
+    "family": "Bentegeac",
+    "given": "R"
+   },
+   {
+    "family": "Pistilli",
+    "given": "G"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1007/s00330-026-12634-0",
+  "type": "article-journal",
+  "container-title": "European Radiology",
+  "volume": "36",
+  "issue": "10",
+  "page": "7444-7453",
+  "container-title-short": "Eur Radiol"
+ },
+ {
+  "id": "bergamaschi2026scalable",
+  "title": "Scalable Evaluation of Medical AI using Evidence-based Practice Recommendations",
+  "author": [
+   {
+    "family": "Bergamaschi",
+    "given": "T"
+   },
+   {
+    "family": "Rajput",
+    "given": "B"
+   },
+   {
+    "family": "Goel",
+    "given": "A"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2611.27007",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2611.27007"
+ },
+ {
+  "id": "bui2026kap",
+  "title": "Knowledge, Attitudes, and Practices Related to AI in Learning and Research Among Medical Students in Vietnam: Cross-Sectional Study",
+  "author": [
+   {
+    "family": "Bui",
+    "given": "M T"
+   },
+   {
+    "family": "Le",
+    "given": "H M"
+   },
+   {
+    "family": "Luong",
+    "given": "T K H"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.2196/95867",
+  "type": "article-journal",
+  "container-title": "JMIR Formative Research",
+  "volume": "10",
+  "page": "e95867",
+  "container-title-short": "JMIR Form Res"
+ },
+ {
+  "id": "dou2025sailor2",
+  "title": "Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs",
+  "author": [
+   {
+    "family": "Dou",
+    "given": "L"
+   },
+   {
+    "family": "Liu",
+    "given": "Q"
+   },
+   {
+    "family": "Zhou",
+    "given": "F"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2502.12982",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2502.12982"
+ },
+ {
+  "id": "epstein2026ausclinbench",
+  "title": "AusClinBench: a deterministically scored benchmark of large language models against current Australian clinical policy",
+  "author": [
+   {
+    "family": "Epstein",
+    "given": "D S"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2610.31993",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2610.31993"
+ },
+ {
+  "id": "feng2026gtfeng",
+  "title": "GT-FENG: General Theory of Factual Evaluation and Normative Grounding in Language Models",
+  "author": [
+   {
+    "family": "Feng",
+    "given": "J"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2611.18279",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2611.18279"
+ },
+ {
+  "id": "feng2026rightnumber",
+  "title": "Right Number, Wrong State? Measuring Cross-Jurisdiction Substitution in LLM Recall of State Policy",
+  "author": [
+   {
+    "family": "Feng",
+    "given": "J"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2610.09458",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2610.09458"
+ },
+ {
+  "id": "gallifant2025tripodllm",
+  "title": "The TRIPOD-LLM reporting guideline for studies using large language models",
+  "author": [
+   {
+    "family": "Gallifant",
+    "given": "J"
+   },
+   {
+    "family": "Afshar",
+    "given": "M"
+   },
+   {
+    "family": "Ameen",
+    "given": "S"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.1038/s41591-024-03425-5",
+  "type": "article-journal",
+  "container-title": "Nature Medicine",
+  "volume": "31",
+  "issue": "1",
+  "page": "60-69",
+  "container-title-short": "Nat Med"
+ },
+ {
+  "id": "guan2026temporal",
+  "title": "Large Language Models Lack Temporal Awareness of Medical Knowledge",
+  "author": [
+   {
+    "family": "Guan",
+    "given": "Z"
+   },
+   {
+    "family": "Jin",
+    "given": "Q"
+   },
+   {
+    "family": "Xiong",
+    "given": "G"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2605.13045",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2605.13045"
+ },
+ {
+  "id": "harris2025pubhealthbench",
+  "title": "Healthy LLMs? Benchmarking LLM Knowledge of UK Government Public Health Information",
+  "author": [
+   {
+    "family": "Harris",
+    "given": "J"
+   },
+   {
+    "family": "Grayson",
+    "given": "F"
+   },
+   {
+    "family": "Feldman",
+    "given": "F"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2505.06046",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2505.06046"
+ },
+ {
+  "id": "moh2020tb",
+  "title": "Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao [Guidelines for the diagnosis, treatment and prevention of tuberculosis]",
+  "author": [
+   {
+    "literal": "Ministry of Health of Vietnam"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "type": "webpage",
+  "container-title": "Decision 1314/QĐ-BYT, issued 24 March 2020 (superseded by Decision 162/QĐ-BYT, 2024)",
+  "URL": "https://www.bvbnd.vn/wp-content/uploads/2022/09/Phac-do-Lao_2020.pdf",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     26
+    ]
+   ]
+  }
+ },
+ {
+  "id": "moh2024tb",
+  "title": "Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao [Guidelines for the diagnosis, treatment and prevention of tuberculosis]",
+  "author": [
+   {
+    "literal": "Ministry of Health of Vietnam"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "webpage",
+  "container-title": "Decision 162/QĐ-BYT, 2024",
+  "URL": "https://bvtn.org.vn/wp-content/uploads/2024/10/Tai-lieu-lao-ban-cuoi-V10-_-Final.signed.pdf",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     26
+    ]
+   ]
+  }
+ },
+ {
+  "id": "morlan2026locqa",
+  "title": "Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs",
+  "author": [
+   {
+    "family": "Mor-Lan",
+    "given": "G"
+   },
+   {
+    "family": "Goldman",
+    "given": "O"
+   },
+   {
+    "family": "Eyal",
+    "given": "M"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2604.19292",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2604.19292"
+ },
+ {
+  "id": "mutisya2025alama",
+  "title": "Retrieval-Augmented Clinical Benchmarking for Contextual Model Testing in Kenyan Primary Care: A Methodology Paper",
+  "author": [
+   {
+    "family": "Mutisya",
+    "given": "F"
+   },
+   {
+    "family": "Gitau",
+    "given": "S"
+   },
+   {
+    "family": "Syovata",
+    "given": "C"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2507.14615",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2507.14615"
+ },
+ {
+  "id": "nguyen2023vistral",
+  "title": "Vistral-7B-Chat - Towards a State-of-the-Art Large Language Model for Vietnamese",
+  "author": [
+   {
+    "family": "Nguyen",
+    "given": "C V"
+   },
+   {
+    "family": "Nguyen",
+    "given": "T"
+   },
+   {
+    "family": "Nguyen",
+    "given": "Q"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "webpage",
+  "container-title": "Hugging Face model card, Viet-Mistral/Vistral-7B-Chat",
+  "URL": "https://huggingface.co/Viet-Mistral/Vistral-7B-Chat",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     27
+    ]
+   ]
+  }
+ },
+ {
+  "id": "tan2026cpgbench",
+  "title": "A Decade-Scale Benchmark Evaluating LLMs' Clinical Practice Guidelines Detection and Adherence in Multi-turn Conversations",
+  "author": [
+   {
+    "family": "Tan",
+    "given": "A"
+   },
+   {
+    "family": "Dai",
+    "given": "S"
+   },
+   {
+    "family": "Wang",
+    "given": "J"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2603.25196",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2603.25196"
+ },
+ {
+  "id": "turksayar2026cirse",
+  "title": "Large Language Models and a Recently Revised Radiology Classification: Modified CIRSE Grading With and Without Current Criteria",
+  "author": [
+   {
+    "family": "Türksayar",
+    "given": "O"
+   },
+   {
+    "family": "Özgül",
+    "given": "H"
+   },
+   {
+    "family": "Dablan",
+    "given": "A"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.acra.2026.11.014",
+  "type": "article-journal",
+  "container-title": "Academic Radiology"
+ },
+ {
+  "id": "vladika2025factsfade",
+  "title": "Facts Fade Fast: Evaluating Memorization of Outdated Medical Knowledge in Large Language Models",
+  "author": [
+   {
+    "family": "Vladika",
+    "given": "J"
+   },
+   {
+    "family": "Dhaini",
+    "given": "M"
+   },
+   {
+    "family": "Matthes",
+    "given": "F"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.18653/v1/2025.findings-emnlp.487",
+  "type": "paper-conference",
+  "container-title": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "page": "9161-9174"
+ },
+ {
+  "id": "wang2026jurisdictional",
+  "title": "Which Institutional Frameworks Do Chatbots Assume? Auditing Jurisdictional Defaults in Multilingual LLMs",
+  "author": [
+   {
+    "family": "Wang",
+    "given": "Z"
+   },
+   {
+    "family": "Suresh",
+    "given": "H"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2606.00333",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2606.00333"
+ },
+ {
+  "id": "who2024tpt",
+  "title": "WHO operational handbook on tuberculosis. Module 1: prevention - tuberculosis preventive treatment, 2nd ed",
+  "author": [
+   {
+    "literal": "World Health Organization"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "webpage",
+  "container-title": "World Health Organization [access date needed]",
+  "URL": "https://iris.who.int/handle/10665/378535"
+ },
+ {
+  "id": "wu2025driftmedqa",
+  "title": "Assessing and Mitigating Medical Knowledge Drift and Conflicts in Large Language Models",
+  "author": [
+   {
+    "family": "Wu",
+    "given": "W"
+   },
+   {
+    "family": "Xu",
+    "given": "X"
+   },
+   {
+    "family": "Gao",
+    "given": "C"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.18653/v1/2025.findings-emnlp.38",
+  "type": "paper-conference",
+  "container-title": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "page": "707-730"
+ },
+ {
+  "id": "yang2025qwen3",
+  "title": "Qwen3 Technical Report",
+  "author": [
+   {
+    "family": "Yang",
+    "given": "A"
+   },
+   {
+    "family": "Li",
+    "given": "A"
+   },
+   {
+    "family": "Yang",
+    "given": "B"
+   },
+   {
+    "literal": "et al"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.48550/arXiv.2505.09388",
+  "type": "article",
+  "publisher": "arXiv",
+  "number": "arXiv:2505.09388"
+ },
+ {
+  "id": "zhou2026localization",
+  "title": "Knowledge localization is associated with higher performance of domestic large language models in a Chinese radiation oncology examination",
+  "author": [
+   {
+    "family": "Zhou",
+    "given": "Y"
+   },
+   {
+    "family": "Lin",
+    "given": "S"
+   },
+   {
+    "family": "Wang",
+    "given": "X"
+   },
+   {
+    "family": "Hu",
+    "given": "K"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.3389/fonc.2026.1808714",
+  "type": "article-journal",
+  "container-title": "Frontiers in Oncology",
+  "volume": "16",
+  "page": "1808714",
+  "container-title-short": "Front. Oncol."
+ }
+]

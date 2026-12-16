@@ -109,7 +109,7 @@ def test_display_helpers():
     assert rm.vnum(float("nan")) == "—" and rm.vnum(None) == "—"
     from vnsoc.numbers import en_format
 
-    assert en_format(rm.vci(-0.01, 0.2)) == "−0.010 – 0.200"
+    assert en_format(rm.vci(-0.01, 0.2)) == "−0.010 to 0.200"
 
 
 def test_keys_refuse_duplicates():

@@ -30,11 +30,13 @@ The deviations in this list were all declared before any main-study output exist
 - **Human sample checks.** The sample checks by the co-authors, planned in the registration metadata and reported as not done in the second and third addenda, were scheduled (fourth addendum; Multimedia Appendix 5, §6).
 - **Additions of the fourth addendum.** The fourth addendum also adds the post-run label audit, the sensitivity analyses listed in Multimedia Appendix 6 (§4) and the reporting rules, and fixes the errata procedure (Multimedia Appendix 3, §6).
 
-Three changes came after the main outputs had been opened.
+Five changes came after the main outputs had been opened.
 
 - **Grader correction (DR9).** DR9, a registered rule, was triggered by the extractor check; the grader was corrected, every answer was regraded, and both versions are reported (main text, Data Quality).
 - **RQ3 comparators.** Three of the five registered descriptive comparators of RQ3 (single-group Learn-then-Test, conformal risk control and specialty grouping) were missing from the first analysis and were computed later with the registered scores, split and re-randomizations. The registration states that each guideline's specialty is assigned from the catalogue before any output; this had not been done. The specialty groups were therefore assigned after the outputs had been graded, from the disease field of the frozen catalogue only, and the results of this comparator are post hoc (Multimedia Appendix 6, §13).
 - **Quantization check.** The registered exploratory comparison of four-bit and eight-bit weights of Qwen3-8B had not been run when the main results were analyzed.
+- **Further descriptive analyses.** Shares of answers by condition with their paired differences, and Δ by model with and without the values that the MoH uses elsewhere, were computed after the results were known, during the checking of the manuscript (Multimedia Appendix 6, Tables A6.15 and A6.16). They carry no P values and change no decision.
+- **Errata of superseded values.** A check of all recorded superseded MoH values against the older decisions did not confirm {{supaudit.n_not_ok|en}} of {{supaudit.n|en}}. The frozen data were not changed. No decision changed when the affected answers were regraded, but some atoms that should have been conflict atoms were never asked, and their effect on H1 is unknown (Multimedia Appendix 3, §6).
 
 No hypothesis, decision rule, α, δ or coverage level changed. Analyses not in the registration or its addenda are labeled exploratory.
 
@@ -67,6 +69,7 @@ No hypothesis, decision rule, α, δ or coverage level changed. Analyses not in 
 | Grader termination guard (grader code {{=1.3.5}}), outside DR9 | Fourth | No model output read; basis: rehearsal on synthetic outputs | Same grade as the frozen grader wherever it returns; both versions reported |
 | Sample checks by the two student co-authors scheduled (Annex A) | Fourth | Not stated; basis: author's decision | Reported separately from every AI check; exploratory exclusion of atoms marked wrong |
 | Post-run label audit, sensitivity analyses (a)–(h), reporting rules and errata procedure | Fourth | Not stated; basis: pre-run review | Sensitivity analyses and wording rules; no decision change |
+| Answer shares by condition and Δ by model with the strict rule; errata of superseded values | None (decision log) | No pilot output used; main outputs were open | None on decisions; frozen data unchanged; effect of {{supaudit.n_flip_not_asked|en}} atoms not asked is unknown |
 | RQ3 comparators computed after the first analysis; specialty groups assigned after the outputs were graded | None (decision log) | No pilot output used; main outputs were open | None: descriptive; specialty grouping is post hoc |
 | Operationalizations: back-translation by code comparison, A2 excerpt format, sample seeds and queue order | Third and fourth | Not stated | Implementation of registered steps |
 

@@ -25,8 +25,10 @@ EN = "|en"          # {{key|en}}: the registry display in English number format 
 
 
 def en_format(display: str) -> str:
-    """'91,5%' -> '91.5%', '15,4%–59,2%' -> '15.4%–59.2%', '1.000' -> '1,000' (Vietnamese -> English separators)."""
-    return re.sub(r"(?<=\d)[.,](?=\d)", lambda m: "." if m.group(0) == "," else ",", display)
+    """'91,5%' -> '91.5%', '15,4%–59,2%' -> '15.4%–59.2%', '1.000' -> '1,000' (Vietnamese -> English separators).
+    A range with a negative limit is joined by 'to': '−0,022 – 0,079' -> '−0.022 to 0.079'."""
+    s = re.sub(r"(?<=\d)[.,](?=\d)", lambda m: "." if m.group(0) == "," else ",", display)
+    return re.sub(r"^(−?[\d.,]+%?)\s*–\s*(−?[\d.,]+%?)$", r"\1 to \2" if "−" in s else r"\1–\2", s)
 ALLOW = [
     r"\b(?:19|20)\d{2}[a-z]?\b",                   # years
     r"\b(?:H[1-5]|RQ[1-4]|A[0-6]|DR\d{1,2}|S\d{1,2}|T\d|M[1-4])\b",  # design labels

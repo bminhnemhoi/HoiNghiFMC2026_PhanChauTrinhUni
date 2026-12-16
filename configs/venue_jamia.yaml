@@ -1,7 +1,8 @@
-# Giới hạn của JAMIA cho bài "Research and Applications" (tra 16/12/2026; kiểm lại trên trang hướng dẫn tác giả trong
-# tuần nộp). scripts/build_jamia.py đọc tệp này để đếm bản thảo manuscript/jamia/main.md.
-journal: Journal of the American Medical Informatics Association
-article_type: Research and Applications
+# Giới hạn làm việc của bản ngắn manuscript/jamia/main.md (D103: nhắm IJMI; DR12 loại JAMIA khi không có bác sĩ).
+# Chưa đọc được hướng dẫn tác giả của IJMI (trang nhà xuất bản chặn truy cập tự động): các số dưới đây lấy theo bài
+# Research and Applications của JAMIA (tra 16/12/2026) và phải sửa khi tác giả chép hướng dẫn của IJMI.
+journal: International Journal of Medical Informatics
+article_type: Research paper   # kiểm lại tên loại bài trên trang tạp chí
 body_words_max: 4000        # từ BACKGROUND AND SIGNIFICANCE đến CONCLUSION; không tính bảng, chú thích hình, tài liệu tham khảo
 abstract_words_max: 250
 tables_max: 4
