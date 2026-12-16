@@ -1,0 +1,35 @@
+{
+ "gate": "HG4.19",
+ "node": "s9exr",
+ "uploaded_at_local": "2026-12-16T15:09:17",
+ "files": [
+  {
+   "file": "prereg/addenda/2026-12-16_addendum_6_extension.md",
+   "osf_name": "2026-12-16_addendum_6_extension.md",
+   "sha256": "bfeee249d8585b11e4136598945474e57019a44d97421d767e5170da176a4383",
+   "osf_sha256": "bfeee249d8585b11e4136598945474e57019a44d97421d767e5170da176a4383",
+   "osf_path": "/6b224729f2271d86c9294bd1",
+   "osf_modified_utc": "2026-12-16T08:09:13+00:00",
+   "links": {
+    "move": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b224729f2271d86c9294bd1",
+    "upload": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b224729f2271d86c9294bd1?kind=file",
+    "delete": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b224729f2271d86c9294bd1",
+    "download": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b224729f2271d86c9294bd1"
+   }
+  },
+  {
+   "file": "prereg/addenda/addendum_6_format_check.json",
+   "osf_name": "addendum_6_format_check.json",
+   "sha256": "07107f6627897a59b7e0d7e3bce7bdb7ed6c619f43bd132fa14c7c6f919543f8",
+   "osf_sha256": "07107f6627897a59b7e0d7e3bce7bdb7ed6c619f43bd132fa14c7c6f919543f8",
+   "osf_path": "/6b22472da9db4d40572b9508",
+   "osf_modified_utc": "2026-12-16T08:09:17+00:00",
+   "links": {
+    "move": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b22472da9db4d40572b9508",
+    "upload": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b22472da9db4d40572b9508?kind=file",
+    "delete": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b22472da9db4d40572b9508",
+    "download": "https://files.us.osf.io/v1/resources/s9exr/providers/osfstorage/6b22472da9db4d40572b9508"
+   }
+  }
+ ]
+}

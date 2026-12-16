@@ -1,4 +1,4 @@
-"""Short manuscript for JAMIA (manuscript/jamia/main.md) as DOCX, with a check of the journal's limits.
+"""Short manuscript (manuscript/jamia/main.md; target IJMI, D103) as DOCX, with a check of the working limits.
 
   $PY scripts/build_jamia.py            # -> manuscript/build/jamia/{main.docx, references.json, limits.txt}
   $PY scripts/build_jamia.py --check    # limits only (no pandoc); exit 1 if one is exceeded

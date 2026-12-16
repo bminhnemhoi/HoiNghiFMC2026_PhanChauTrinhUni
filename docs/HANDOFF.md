@@ -655,9 +655,19 @@ Kết quả và việc đã sửa:
 
 **Cập nhật 15/12/2026, tối** (D92, D93, PR #16 và PR kế tiếp): Abstract, Results, Discussion, Conclusions của `manuscript/main.md` đã viết theo phương án A′ (phân tích trượt đầu tiên: L4 nghiêm đối xứng). Thứ tự chạy lại khóa: `results_main.py --write` (dr9 rồi frozen) → `label_audit_keys.py --put`. Giao việc cho Hiếu ở issue #17. Còn lại: đoạn kiểm mẫu đồng tác giả (HG4.13), TODO ở phần cuối bài, các ô `[...]` còn trống trong Phụ lục 1, 5, 6 và Bảng A6.2, paper-review, /review-panel M3 và M4, HG6.2.
 
-## 24. Phiên 16/12/2026 — nghiên cứu mở rộng (Addendum 6) và bản JAMIA (ĐỌC MỤC NÀY TRƯỚC)
+## 24. Phiên 16/12/2026 — nghiên cứu mở rộng (Addendum 6) và bản ngắn (ĐỌC MỤC NÀY TRƯỚC)
 
-**Đang ở đâu.** Mã, bộ câu hỏi, đề cương và test của Addendum 6 đã xong và đã qua kiểm toán độc lập (`review/audit_2026-12-16.md`). Chưa gửi câu hỏi chính nào. Việc chặn duy nhất: **HG4.19** (nộp Addendum 6 lên OSF).
+**Cập nhật chiều 16/12 (D100–D103).**
+- **Nơi nộp:** bản ngắn `manuscript/jamia/main.md` nhắm IJMI, không nhắm JAMIA (DR12 đã đăng ký; D103). Tên thư mục giữ nguyên. Giới hạn từ trong `configs/venue_jamia.yaml` là tạm, chờ tác giả chép hướng dẫn của IJMI.
+- **Bản ngắn đã viết lại** theo ba phản biện AI (`review/jamia_2026-12-16/`), hình 1–3 mới từ `scripts/analysis/figures_jamia.py`. Vòng soát hai ở `review/jamia_2026-12-16/round2/`.
+- **Đính chính D102:** 19 trong 66 giá trị của bản Bộ Y tế cũ không xác nhận được; kho đóng băng không sửa; quyết định H1–H4 không đổi, nhưng 7 mẩu đáng lẽ là xung đột đã không được hỏi (`supaudit.*`). Không dùng lại ví dụ “2020: trên 12 tuổi”.
+- **Laptop (T5.9), xong 16/12 lúc 20:52:** `gemma3_4b`, `qwen35_4b`, `medgemma_4b`, `llama31_8b` đủ 1.210/1.210, SHA-256 khớp, không còn câu bị cắt. Chỉ còn chờ 7 mô hình của Hiếu (HG5.10). Các thẻ Ollama đã xóa khỏi ổ D.
+- **T5.4 (8 bit):** mã, cấu hình và 300 câu đã cố định (D100); **đã xong 16/12**: q8 và q4 cùng nhãn 87,7% (83,9–90,9), hiệu π_f 0,020 (−0,014 đến 0,072); khóa `quant.*`, Bảng A6.17. Chấm lại: `quant_check.py grade --extracted review/extraction_main/extracted_quant.jsonl --put`.
+- **Câu bị cắt dở (D104):** nhận tệp thô của mô hình mở rộng nào cũng chạy `$PY extension/resend_incomplete.py --check --out data/runs/extension/raw` trước; có câu bị cắt thì gửi lại (Hiếu chạy trên Kaggle), rồi `$PY scripts/analysis/cutoff_answers.py --put`. Bốn mô hình của laptop đã sạch (3 câu đã gửi lại); bản gốc ở `data/runs/backup_D104/`.
+- **Ổ C gần đầy:** đặt `TMPDIR`, `TEMP`, `TMP` sang ổ D và gọi pytest với `--basetemp` trên ổ D; nếu không, test báo lỗi giả “No space left on device”.
+- `extension_claude.py send --dry-run` vẫn gửi thật (D100): không dùng cờ này.
+
+**Đang ở đâu.** Mã, bộ câu hỏi, đề cương và test của Addendum 6 đã xong và đã qua kiểm toán độc lập (`review/audit_2026-12-16.md`). **Addendum 6 đã nộp OSF** lúc 2026-12-16T08:09:13Z (D99): bước 1 và 2 dưới đây đã xong, đang ở bước 3–5. Không sửa addendum và 13 tệp ghim ở mục 7 của nó; mọi thay đổi là sai khác phải ghi. Việc của tác giả: gõ dòng `XONG HG4.19 …`; mở công khai dự án OSF s9exr trước khi nộp bài (hiện là riêng tư).
 
 **Thứ tự bắt buộc** (bộ chạy và mã phân tích tự từ chối nếu sai):
 1. Tác giả nộp `prereg/addenda/2026-12-16_addendum_6_extension.md` lên https://osf.io/s9exr/files. Sau lúc nộp, không sửa tệp này: bản ghi giữ SHA-256 của nó.
@@ -667,8 +677,8 @@ Kết quả và việc đã sửa:
 5. Ô MD của Claude: `$PY scripts/analysis/extension_claude.py send --model claude_haiku_5_5`, rồi `claude_sonnet_5_5` (ô PC cùng cỡ đã tốn 0,52 USD).
 6. Khi đủ chín mô hình (hoặc sau 10/1/2027) — T6.10: `extension.py grade` → tách đáp án cho các câu trong `needs_llm_worklist.jsonl` (mã dòng ẩn danh) → `grade --extracted …` → lặp lại với `--grader frozen` → `extension.py results` (chạy một lần) → `extension_claude.py results` → `figure_extension.py` → điền `manuscript/jamia/main.md` theo `interpretation_rules_addendum6.md`.
 
-**Khi sửa một tệp đã ghim** trước lúc nộp OSF: tính lại SHA-256 ở cả mục 7 của addendum và `configs/registered_inputs.yaml`.
+**Tệp đã ghim:** không sửa nữa (đã nộp OSF).
 
-**Bài báo.** Hai bản: `manuscript/main.md` (đầy đủ, khuôn JMIR) và `manuscript/jamia/main.md` (bản ngắn; kiểm giới hạn: `$PY scripts/build_jamia.py --check`). D95: H1 không bền với lỗi trích xuất và ghép cặp theo B.20 (19 so với 70); câu này phải có trong mọi bản. Còn 81 ô `ext.*` chờ kết quả mở rộng và 32 ô `coauthor.*` chờ HG4.13.
+**Bài báo.** Hai bản: `manuscript/main.md` (đầy đủ, khuôn JMIR) và `manuscript/jamia/main.md` (bản ngắn, nhắm IJMI; kiểm giới hạn: `$PY scripts/build_jamia.py --check`). D95: H1 không bền với lỗi trích xuất và ghép cặp theo B.20 (19 so với 70); câu này phải có trong mọi bản. Còn 81 ô `ext.*` chờ kết quả mở rộng và 32 ô `coauthor.*` chờ HG4.13.
 
 **Cùng ngày, sau kiểm toán lần hai** (PR #19, #21; D96–D98): năm phương án so sánh của RQ3 đã tính (`rq3cmp.*`); tỉ lệ lỗi truy hồi tách theo ngôn ngữ (`rq2.*_vi`, `rq2.*_en`), không dùng số gộp 56,8% cho kết luận về tiếng Việt; Phụ lục 1, 5, 6 đã điền, bảng A6.4–A6.14 dựng lại bằng `scripts/analysis/appendix6_tables.py`. Chưa chạy: kiểm lượng tử Q8_0 (T5.4, 300 câu, cần khoảng 10 GB trống). Chưa nhìn bằng mắt các bảng Phụ lục 6 trong Word.

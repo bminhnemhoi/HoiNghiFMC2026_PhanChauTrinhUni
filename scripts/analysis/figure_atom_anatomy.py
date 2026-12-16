@@ -82,7 +82,7 @@ def draw(a: dict, out_dir: Path) -> list[str]:
     grade = {"moh": "→ L2 (MoH value)", "superseded": "→ L3 (superseded MoH)",
              "foreign_conflict": "→ L4 (foreign match)", "foreign_same": "same as MoH: not a conflict",
              "decoy": "→ decoy match (chance comparator)"}
-    R = rows(a)
+    R = [r for r in rows(a) if r["role"] != "superseded"]        # recorded superseded value misread (D102)
     vn = a["vn"][0]["lo"]
     tol = float(a.get("tolerance") or 0)
     xs = [r["value"] for r in R]
