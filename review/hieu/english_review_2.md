@@ -231,3 +231,35 @@ Chạy ngày 10/12/2026 trên `228fe4f`:
 - So với lượt 09/12 trên `fe5db69` (30/30 và 28/28): các mục đã đổi là G2, F1, F2, L1 và F6 (mới); phần còn lại chỉ đổi số dòng.
 - Câu tiếng Anh viện dẫn trong "Lý do": đã đối chiếu lại 14 câu (Introduction, Methods, Results, Discussion). 11 câu còn nguyên văn ở `228fe4f`. 3 câu cũ về Methods (đối chứng dương và đường cơ sở GT-FENG) đã được viết lại ở `3e1362e`, nên lý do của G2 và R5 nay trích câu mới.
 - Khóa số: `anatomy.tol` = 1, `cosample.d_n` = 30 và `questions.n_translation_edited` = 0 trong `results/numbers.json` ở `228fe4f`, giống ở `fe5db69`.
+
+---
+
+## Trạng thái sau PR #16 (cập nhật 16/12/2026, Hiếu và Claude Code AI)
+
+**Cách kiểm:** AI tìm chuỗi **Đề xuất** của từng mục trong `manuscript/main.md` ở `main` (`b21d4ca`, đã merge vào nhánh này) bằng script đếm chuỗi, rồi đọc lại các mục mà chuỗi không còn nguyên văn. Đối chiếu với `review/hieu/english_review_applied.md` (đợt 10/12) và thông báo commit `e866026` (PR #16).
+
+**Kết quả: 26/33 mục đã có chữ đề xuất trong bài; 7 mục còn mở hoặc chỉ là ghi chú.** (Số 25 trong issue #17 không tính L1, vốn đã được tác giả sửa trước ở `3e1362e`.)
+
+### Đã áp dụng (26)
+
+G1, G2, G3, G4; F1, F3, F4, F6; R1, R2, R3, R4, R6, R7; L1, L2, L3, L4, L5, L8, L9, L10, L11, L13.
+
+Hai mục được áp **bằng chữ khác đề xuất** (nên Hiếu đọc lại xem ý còn đúng):
+
+- **R5:** bài nay viết "On the model–atom pairs where the models stated a foreign value when its guideline was named, Δ under A1 was {{posctl.h1r.delta|en}}, so the design detects foreign values that the models state when cued." Câu đã nói kết quả đối chứng dương thay vì "keep … only if posctl.pi_cued supports it". Ý đề xuất (nói "the design", không nói "the grader") được giữ.
+- **L7:** bài nay viết "biasing Δ toward support for H1 [@feng2026rightnumber]; this is one of the two biases for which the symmetric strict L4 and errata analyses enter the reporting rule." Đã tách thành hai vế bằng dấu chấm phẩy thay vì hai câu; "support for" và "strict L4" (không gạch nối) giữ đúng đề xuất.
+
+Hai mâu thuẫn nội dung **L3 và L9 đã được xử lý** (L3: Limitations tách vai trò mồi và đối chứng dương; L9: nay ghi "Conditions A4–A6 were not run (DR6), and the exploratory RQ4 was not evaluated").
+
+### Còn mở hoặc chỉ ghi chú (7)
+
+| Mục | Mức | Trạng thái | Việc tiếp theo |
+| --- | --- | --- | --- |
+| **F2** | Tùy chọn | Chưa áp: chú thích vẫn viết "Decision 162/QĐ-BYT (2024)" trong khi Introduction viết "Decision 1740/QĐ-BYT of 2026" | Hỏi tác giả: chọn một kiểu cho cả bài |
+| **F5** | Hỏi tác giả | Chưa áp: "The US guidance and the first edition of the WHO handbook (both 2020)" | Đã tra nguồn: xem `f5_fig1b_sources.md` (NTCA và CDC 2020; WHO 2020 và 2024; có một điểm lệch trong chính văn bản Mỹ) |
+| **L6** | Hỏi tác giả | Chưa áp: "hallucinated about a quarter to nearly a third of them" | Chưa trả lời được: toàn văn bị chặn, tóm tắt không nêu mẫu số. Xem `l6_yang.md`; Hiếu cần tự đọc |
+| **L12** | Hỏi tác giả | Chưa áp: Limitations còn lẫn thì hiện tại ("uses", "check") và quá khứ | Hoãn đến bản cuối, khi kết quả đã có; thống nhất thì quá khứ cho việc đã làm |
+| **X1** | Hỏi tác giả | Chưa quyết | Xem `x1_jmir_serial_comma.md`: hướng dẫn JMIR chỉ yêu cầu theo AMA Manual of Style; quy tắc dấu phẩy chưa kiểm nguyên văn |
+| **X2** | Tùy chọn | Chưa áp: câu Results vẫn là "{{questions.n_translation_edited|en}} English questions were edited by hand". Khóa này bằng 0 trong `results/numbers.json` ở `b21d4ca` | Hỏi tác giả: đổi thành "no English question was edited by hand" (lưu ý câu nằm trong khung Results sinh từ registry) |
+| **L14** | Ghi chú | Không cần sửa | Giữ nguyên |
+
