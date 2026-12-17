@@ -209,4 +209,4 @@ Theo mức: Nên sửa **13**, Tùy chọn **10**, Hỏi tác giả **4** (tổn
 
 ## Xác nhận của người
 
-- [ ] Hiếu đã đọc lại từng mục trên bản `main.md` hiện hành và đồng ý gửi. Chữ ký: ____________________ Ngày: ____________
+- [x] Hiếu đã đọc lại từng mục trên bản `main.md` hiện hành và đồng ý gửi. Chữ ký: hieu Ngày: 18/12

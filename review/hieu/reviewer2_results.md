@@ -101,4 +101,4 @@ Bài này trung thực hơn mức thường gặp: nêu kết quả âm tính (H
 
 ## Xác nhận của người
 
-- [ ] Hiếu đã đọc lại từng mục trên bản `main.md` hiện hành, kiểm các số bằng cách mở `results/numbers.json` và `manuscript/main.md`, và đồng ý gửi. Chữ ký: ____________________ Ngày: ____________
+- [x] Hiếu đã đọc lại từng mục trên bản `main.md` hiện hành, kiểm các số bằng cách mở `results/numbers.json` và `manuscript/main.md`, và đồng ý gửi. Chữ ký: hieu Ngày: 18/12/2026

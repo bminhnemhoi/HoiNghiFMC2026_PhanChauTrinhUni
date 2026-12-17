@@ -70,6 +70,6 @@ Test thất bại vẫn là `test_table_from_configs_and_plans` (thiếu `data/r
 
 - **hiếu phụ trách.** Log gốc ngoài kho xác nhận hai commit `21dedb8` và `b21d4ca`. Lượt `b21d4ca` có **2.059 test qua, 1 thất bại, 8 bỏ qua, 153 bị loại theo marker**. Cả hai log pytest đều ghi lỗi thiếu `data/runs/main/requests/plan.json` và không có `InputChanged`. Hai log kiểm số đều báo 32 placeholder. Báo cáo khớp log ở các điểm này và có thể chấp nhận trong phạm vi clone sạch Windows.
 - [x] Đã đối chiếu log gốc với báo cáo. Lượt `b21d4ca` khớp số test, lỗi thiếu `plan.json` và số placeholder. Kết quả được ghi nhận trong phạm vi clone sạch Windows.
-- [ ] Hiếu xác nhận đã tự xem log và chấp nhận báo cáo là kết quả tái lập trên máy mình.
+- [x] Hiếu xác nhận đã tự xem log và chấp nhận báo cáo là kết quả tái lập trên máy mình.
 
 **Điểm cần báo Minh.** Trên clone cũ, cả năm tệp bị lệch SHA-256 đều có CRLF ở bản làm việc. Khi chuẩn hóa CRLF về LF để đối chiếu, cả năm hash khớp hash đăng ký và blob Git. Ví dụ `scripts/workflows/prompts/answer_extraction.md` có tiền tố hash trên đĩa `879d82dfea6c` và tiền tố đăng ký `82dcfdefef82`. [Đối chiếu chi tiết](audit_2026-12-18.md#4a-pytest-inputchanged-for-scriptsworkflowspromptsanswer_extractionmd-confirmed-environment-line-endings)
