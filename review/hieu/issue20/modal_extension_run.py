@@ -158,7 +158,7 @@ def main(models: str, cap_usd: float = 15.0, max_minutes: float = 540.0, out_dir
         if spent + est[m] > cap_usd:
             print(f"STOP before {m}: spent {spent:.2f} + estimate {est[m]:.2f} would pass the cap {cap_usd:.2f}")
             break
-        mm = min(max_minutes, EST_H[m] * 60 * 1.6 + 30)
+        mm = max_minutes                    # the cost cap, not a guess of the run time, limits the spending (phi4_14b took 2x its estimate)
         t0 = time.time()
         r = run_model.with_options(timeout=int((mm + SETUP_MIN) * 60)).remote(m, mm, plumbing_test, limit)
         usd = (time.time() - t0) / 3600 * USD_PER_H
