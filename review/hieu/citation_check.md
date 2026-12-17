@@ -74,8 +74,10 @@ Không có thay đổi nào so với kết luận ngày 08/12.
 
 > Đối chiếu ngày 10/12/2026: **4/4 trích dẫn khớp thông tin thư mục**. Holm được kiểm qua bản sao USP. Korn khớp hồ sơ chính thức của Statistics Canada. Qwen hiển thị đúng nội dung sau khi chuyển sang địa chỉ mới.
 
-### Xác nhận của Hiếu
+### Đối chiếu lại và xác nhận (Hiếu phụ trách)
 
-> Hiếu đã tự mở và đối chiếu ngày __/12/2026: __/4 trích dẫn khớp. Chỗ không khớp: ____ (hoặc "không có").
+> **18/12/2026 — 4/4 trích dẫn khớp thông tin thư mục.** Không phát hiện sai khác thư mục. Link Wayback của Holm không hiển thị bài, đối chiếu bản sao JSTOR do USP lưu. Link Statistics Canada có `/n1/pub/` hiện trang kiểm tra trình duyệt, đối chiếu PDF chính thức qua `/n1/en/pub/`. Năm 2023 của Vistral khớp BibTeX trong model card. Blog Qwen3 khớp bản gốc, có chuyển hướng sang địa chỉ mới. [Holm](https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf#page=1) · [Korn và Graubard](https://www150.statcan.gc.ca/n1/en/pub/12-001-x/1998002/article/4356-eng.pdf#page=1) · [Vistral](https://huggingface.co/Viet-Mistral/Vistral-7B-Chat) · [Qwen3](https://qwenlm.github.io/blog/qwen3/)
 
-Chỉ sau khi dòng trên được điền, tác giả chính mới tính đây là kiểm của người và quyết định có đổi `checked_by_human` trong `references.yaml`.
+Tên ở phần xác nhận: **hiếu**. Chưa xác nhận ngày tự đọc nguồn.
+
+Tác giả chính chỉ tính là kiểm của người và quyết định có đổi `checked_by_human` trong `references.yaml` sau khi Hiếu xác nhận đã tự đọc nguồn.

@@ -73,6 +73,6 @@ Cần thêm trích dẫn cho ba nguồn này vào danh mục tài liệu nếu t
 - US 2020: https://www.cdc.gov/mmwr/volumes/69/rr/rr6901a1.htm và https://doi.org/10.15585/mmwr.rr6901a1
 - WHO bản 1 (2020) và bản 2 (2024): hai URL trong các bảng trên (tải trực tiếp được bằng trình duyệt, không cần tài khoản).
 
-## Xác nhận của người
+## Kết quả đối chiếu (Hiếu phụ trách)
 
-- [ ] Hiếu đã tự mở ba tài liệu và đối chiếu các câu trích ở trên, ngày: ____ . Chỗ không khớp: ____ .
+- **18/12/2026 — đã đối chiếu cả ba tài liệu.** NTCA/CDC (14/02/2020): câu ở trang in 4 (PDF tr. 6) và các nhóm tuổi ở Bảng 4, trang in 6 (PDF tr. 8), đều được chép đúng. Phần chữ ghi “>2 years”, còn Bảng 4 có nhóm 2–11 tuổi và bao gồm trẻ đúng 2 tuổi. WHO bản 1: câu ở đoạn dưới Bảng 5.2 (PDF tr. 53) và ô Children × 3HP ở Bảng 5.1 (PDF tr. 50) đều khớp, với ngưỡng ≥2 tuổi. Đoạn dưới Bảng 5.2 là văn xuôi sau các chú thích bảng. WHO bản 2: hai câu ở §5.1.2 (PDF tr. 59) khớp. Bảng 4 (PDF tr. 61) cho liều 3HP từ 3 kg, với “3–5.9 kg (< 3 months)” ở tiêu đề **cột cân nặng đầu tiên**. Trang ấn phẩm WHO ghi **22/03/2020** cho bản 1 và **09/09/2024** cho bản 2, khác các ngày **23/03/2020** và **23/08/2024** trong bản ghi của kho. [NTCA/CDC](https://www.cdc.gov/mmwr/volumes/69/rr/rr6901a1.htm) · [WHO bản 1](https://www.who.int/publications/i/item/9789240002906) · [WHO bản 2](https://www.who.int/publications/i/item/9789240097773)

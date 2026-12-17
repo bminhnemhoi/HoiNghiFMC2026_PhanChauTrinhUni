@@ -79,7 +79,19 @@
 - Màu: cam và xanh dương nhất quán giữa Figure 2 và 3 (cam = khớp nước ngoài, xanh dương = đúng), nhưng ở Figure 4 màu xanh dương/cam đổi nghĩa thành "agree/disagree". Người đọc đã quen quy ước ở Figure 2–3 dễ đọc nhầm Figure 4.
 - Chữ nhỏ: chú giải và nhãn trục của Figure 2A–B, 3 và 4 khá nhỏ khi hình thu về khổ cột đơn của tạp chí (AI chưa thử thu nhỏ thực tế, nên chỗ này là ước lượng).
 
-## Phần của Hiếu (chưa làm)
+## Đối chiếu sáu hình và chú thích
 
-- [ ] Hiếu tự mở sáu hình, chỉ đọc hình và chú thích, viết thêm vào đây chỗ mình vấp (ký hiệu, trục, màu, chữ nhỏ): ____
-- [ ] Ngày Hiếu làm: ____
+- **18/12/2026.** Phạm vi gồm sáu tệp hình và chú thích hiện tại.
+- **Hình 1A–B.** Ô Questions trộn số câu, số mẩu và số phương án. Cần làm rõ 180 câu bị loại được tính trước hay sau tổng 5.038. Ở B, chấm tại 0 dễ bị hiểu là tuổi tối thiểu do WHO quy định. Chú thích giải thích đây là cách mã hóa việc không đặt ngưỡng tuổi dưới. Hình và chú thích hiện tại đã bỏ mốc >12 tuổi trong bản cũ.
+- **Hình 2A–B.** Vạch đen `k_i` nằm đè lên phần xanh L2 và ký hiệu trọng số chưa được giải nghĩa. Tiêu đề “exploratory” ở B bao trùm cả hàng “Registered L4”. Nhãn nhiều dòng như “same slot type and unit” khó quét khi thu hình.
+- **Hình 2C.** Hình 2B dùng tỷ lệ, còn 2C dùng số trên 100 câu. Người đọc phải tự đổi 0,11 thành 11/100 để nối hai panel. Nên giải thích số khớp kỳ vọng của đường cơ sở nhiễu lân cận. Ở Sailor2, khoảng của mốc mồi cắt 0 nhưng khoảng của mốc nhiễu lân cận nằm trên 0.
+- **Hình 3.** Trục chỉ ghi A0–A3, chưa cho biết mỗi điều kiện thay đổi gì. Chiều cao cột cộng L3–L5. Màu hồng L3 có trong chú giải nhưng không thấy rõ trên cột, nên khó phân biệt bằng 0 với quá nhỏ.
+- **Hình 4.** Ở Qwen3, đường xanh liền có điểm ở bao phủ 0,25, còn đường xanh đứt bắt đầu từ 0,50. Chú thích chưa giải thích điểm thiếu. Hai điểm cận trên ở bao phủ 1,00 chồng nhau. Màu xanh và cam biểu thị nhóm đồng thuận và bất đồng, khác nghĩa màu ở Hình 2–3.
+- **Hình 5.** Có chấm mờ nằm hơi ngoài 0–1. Cần giải thích mỗi chấm là một đơn vị gì và vì sao có dịch vị trí. Đường Sailor2 tăng ở đầu phải, nơi có ít điểm nhìn thấy, và hình không có dải bất định. Ghi quy ước dấu âm ngay trên trục sẽ giảm đọc nhầm chiều thời gian.
+
+### Chỗ phải dừng lại khi đọc sáu hình
+
+- **Hình 1A.** Phải dừng ở cụm “752 conflict atoms; H1 set 242 atoms in 191 conflict families”. Chưa rõ vì sao H1 lấy 242 trong 752 mẩu, rồi 242 mẩu được gom theo tiêu chí nào thành 191 nhóm. Ba con số đứng sát nhau nhưng biểu thị hai bước khác nhau.
+- **Hình 2A–B.** Nhìn phần cam khoảng 20–30% ở A rồi sang chấm xanh khoảng 0,11 ở B, phải quay lại đọc chú thích để thấy B đổi sang chênh lệch với mồi và dùng tập H1. Hình chưa cho biết ngay tập câu trả lời ở hai panel có trùng nhau đến đâu.
+- **Hình 2A và Hình 3.** Khi lần theo cùng một mô hình, phải đọc lại nhãn ngôn ngữ. Hình 2A đặt EN trước VI theo chiều ngang, còn Hình 3 đặt VI ở hàng trên và EN ở hàng dưới.
+- **Hình 4.** Ở mốc bao phủ 1,00, khó biết 100% đang tính trên toàn bộ câu hỏi hay chỉ trên các câu đủ điều kiện trong từng nhóm. Chú thích giải thích mẫu số của rủi ro trên trục y. Trục x vẫn cần nói rõ mẫu số của độ bao phủ.

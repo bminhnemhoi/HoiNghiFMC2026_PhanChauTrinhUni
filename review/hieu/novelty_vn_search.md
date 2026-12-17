@@ -161,6 +161,14 @@ Bình Minh cần một bác sĩ hoặc giảng viên y dành 2–3 giờ kiểm 
 
 ---
 
+## Việc 8 · Tài liệu đã xem và phần còn thiếu
+
+- **Mousa & Mahmoud-Katheer.** Đoạn mở đầu công khai bàn về ảnh hưởng của chuẩn tham chiếu, nội dung mô hình nhận được, mẫu số và cách xử lý sai khác đến điểm tuân thủ. Điểm trùng là cách diễn giải phép đo. Mục đạo đức ghi “The scoring example is hypothetical.” Đây là bình luận phương pháp với ví dụ giả định. Bản thảo của nhóm truy giá trị trả lời về nguồn có tên và dùng mồi đặt trước để so tỷ lệ khớp. Toàn văn Mousa cần quyền truy cập nên phần đối chiếu chỉ bao quát nội dung công khai. [Đoạn mở đầu](https://www.springermedizin.de/what-does-a-guideline-adherence-score-measure-interpreting-clini/54046514) · [Springer](https://link.springer.com/article/10.1007/s10916-026-02495-x)
+- **VPHQA.** Tóm tắt xác nhận đây là bộ hỏi đáp sinh câu trả lời tiếng Việt về sức khỏe thai kỳ. Điểm trùng là ngôn ngữ và miền y tế. Chú thích 1 dẫn trang hướng dẫn bệnh hô hấp trên cổng Cục Quản lý Khám, chữa bệnh. Toàn văn chương tr. 159–173 cần quyền truy cập, nên chưa xác định được vai trò của liên kết trong xây dữ liệu hoặc chấm điểm. Phần công khai chưa cho thấy phép đối chiếu giá trị với hướng dẫn nước ngoài, bản cũ hoặc mồi. [Tóm tắt và chú thích](https://link.springer.com/chapter/10.1007/978-3-032-02362-9_13)
+- **FMC 2026.** Chương trình chính thức ghi P5 là bài của nhóm (PDF tr. 5). A5 về AI hỗ trợ chọn kháng sinh kinh nghiệm (tr. 3) gần về bối cảnh quyết định lâm sàng. P34 khảo sát việc dùng GenAI của sinh viên, còn P35 giới thiệu MediNote cho ghi hồ sơ và giáo dục sức khỏe (tr. 6). Chưa tìm được kỷ yếu toàn văn công khai để xác định các báo cáo này dùng chuẩn chấm, truy nguồn từng giá trị hoặc có đối chứng mồi hay không. [Chương trình FMC](https://conference.pctu.edu.vn/wp-content/uploads/2026/11/FMC2026-Detailed-Program-Updated-17.11.pdf) · [Tổng kết của trường](https://pctu.edu.vn/vn/gan-300-dai-bieu-tham-du-hoi-nghi-khoa-hoc-quoc-te-fmc-2026.html)
+
+**Tình trạng:** đã gửi yêu cầu xin đường dẫn toàn văn hai tài liệu Springer và kỷ yếu hoặc tập tóm tắt FMC 2026. Việc 8 vẫn mở. Cần toàn văn để kiểm phương pháp của VPHQA, ví dụ chấm điểm của Mousa và nội dung các mục A5, P34, P35.
+
 ## Nguồn đã mở (09/12/2026)
 
 - Crossref REST API: `api.crossref.org/prefixes/{10.51298, 10.52852, 10.34071, 10.32895, 10.58490, 10.52163, 10.56535}/works` (truy vấn ở §1.1) và `api.crossref.org/works/<DOI>` cho từng bài ở §1.2 và §2.

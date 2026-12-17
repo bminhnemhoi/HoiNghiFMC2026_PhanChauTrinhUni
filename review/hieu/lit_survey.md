@@ -117,8 +117,10 @@ Cả 20 định danh và tiêu đề khớp với nguồn đối chiếu. Năm h
 
 > Đối chiếu ngày 10/12/2026: **20/20 định danh và tiêu đề khớp**. Bảng §6 có năm mục bổ sung hoặc sửa chi tiết (5, 6, 13, 16 và 19). Bài 20 được đối chiếu trên trang JMIR sau khi đường dẫn DOI tải quá thời gian.
 
-### Xác nhận của Hiếu
+### Đối chiếu lại và xác nhận (Hiếu phụ trách)
 
-> Hiếu đã tự mở và đối chiếu ngày __/12/2026: __/20 bài khớp. Chỗ không khớp: ____ (hoặc "không có").
+> **18/12/2026 — 20/20 định danh và tiêu đề khớp.** Không phát hiện sai khác ở hai trường này. Một số trang đích chặn hoặc không hiển thị nội dung trong trình duyệt. Mục 1 đối chiếu qua DataCite, mục 13 qua Crossref. Các nguồn còn lại đối chiếu trên trang bài, bản lưu công khai hoặc bản ghi thư mục. Mục 13 mới xác nhận thông tin thư mục trong lượt này. [PR #8](https://github.com/bminhnemhoi/HoiNghiFMC2026_PhanChauTrinhUni/pull/8) · [DataCite, mục 1](https://api.datacite.org/dois/10.17605/osf.io/5ak4r) · [Crossref, mục 13](https://api.crossref.org/works/10.1145/3805862.3805898)
 
-Bài báo chỉ được gọi lượt này là "kiểm của người" sau khi dòng trên được điền (yêu cầu trong issue #7).
+Tên ở phần xác nhận: **hiếu**. Chưa xác nhận ngày tự đọc nguồn.
+
+Bài báo chỉ ghi nhận "kiểm của người" sau khi Hiếu xác nhận đã tự đọc nguồn theo issue #7.

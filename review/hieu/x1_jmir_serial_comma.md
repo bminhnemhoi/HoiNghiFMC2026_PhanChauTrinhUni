@@ -1,7 +1,7 @@
 # X1: JMIR Medical Informatics có yêu cầu dấu phẩy trước "and" (serial comma) không?
 
 - **Ngày làm:** 16/12/2026. **Hỗ trợ AI:** có. Claude Code (AI) đọc hai trang hướng dẫn tác giả bằng công cụ lấy trang web.
-- **Kết quả:** trên hai trang hướng dẫn mà AI đọc được **không có câu nào nói về dấu phẩy nối tiếp**. Tạp chí chỉ yêu cầu viết theo AMA Manual of Style. Quy tắc dấu phẩy thuộc về sổ tay AMA, mà AI **chưa mở nguyên văn**.
+- **Kết quả đối chiếu:** *JMIR House Style and Editorial Guidelines*, mục 2.1, yêu cầu dùng serial comma.
 
 ## Trang đã đọc
 
@@ -9,7 +9,8 @@
 | --- | --- |
 | https://medinform.jmir.org/author-information/instructions-for-authors | HTTP 200 |
 | https://www.jmir.org/content/author-instructions | HTTP 200, cùng nội dung |
-| https://support.jmir.org/hc/en-us/articles/115001333067 | HTTP 403, **chưa đọc được** |
+| https://support.jmir.org/hc/en-us/articles/115001333067 | Lượt đầu trả HTTP 403. Lượt đối chiếu sau đã mở được hướng dẫn định dạng tài liệu tham khảo. |
+| https://support.jmir.org/hc/en-us/articles/360019504191 | Đã mở *JMIR House Style and Editorial Guidelines*, mục 1 và 2.1. |
 
 ## Chữ có trên trang (trích ngắn, từ hai trang đọc được)
 
@@ -17,14 +18,11 @@
 - Cùng trang, ở đoạn về chính sách công bố trùng lặp, có dẫn "(AMA Manual of Style, 10th edition, p. 148)": trang tự dẫn bản 10 ở chỗ này và bản 11 ở chỗ trên. Không ảnh hưởng quy tắc viết, chỉ là ghi chú.
 - Hai trang **không nêu** quy cách danh mục tài liệu và cách trích trong bài, và **không có** chữ "serial comma" hay "Oxford comma". (Chữ "Oxford" chỉ xuất hiện trong tên nhà xuất bản.)
 
-Một lượt tìm web cũng cho thấy trang hỗ trợ của JMIR nói bản thảo phải theo JMIR House Style và AMA Manual of Style (bản 11). Đó là đoạn tóm tắt của công cụ tìm, **AI chưa tự mở được trang**; Hiếu cần mở trang https://support.jmir.org/hc/en-us/articles/115001333067 để chép nguyên văn nếu muốn dùng.
+## Quyết định của tác giả
 
-## Việc còn lại (Hiếu)
+- **Hỏi Minh:** bản thảo hiện thiếu dấu phẩy trước *and* cuối chuỗi liệt kê. Khi áp dụng House Style của JMIR, cần rà các chuỗi từ ba mục trở lên, nhất là ở Limitations và Reuse.
+- Đối chiếu nguyên văn *AMA Manual of Style*, bản 11, chỉ khi có quyền thư viện. Quy tắc áp dụng cho JMIR đã có ở mục 2.1 của House Style.
 
-1. Mở trang hỗ trợ ở trên bằng trình duyệt, chép câu nói về AMA và "house style": `____`
-2. Nếu có quyền thư viện, mở phần về dấu phẩy trong chuỗi liệt kê của AMA Manual of Style, 11th edition, và chép nguyên văn quy tắc: `____`. AI không ghi số mục vì chưa mở sách.
-3. Kết luận cho tác giả: bài hiện không dùng dấu phẩy trước "and" cuối chuỗi. Nếu AMA yêu cầu thì cần sửa một lượt đồng loạt khi hoàn thiện bản nộp (các chuỗi dài ở Limitations và Reuse dễ đọc nhầm khi thiếu dấu phẩy). Mức xử lý: **Hỏi tác giả**; không đụng ô `{{…}}` và trích dẫn khi sửa.
+## Kết quả đối chiếu (Hiếu phụ trách)
 
-## Xác nhận của người
-
-- [ ] Hiếu đã tự mở trang hỗ trợ của JMIR và/hoặc AMA Manual, ngày: ____ . Quy tắc là: ____ .
+- **18/12/2026 —** trang hỗ trợ JMIR số 115001333067, mục *Reference formatting › General information*, ghi “We recommend formatting references according to the AMA Manual of Style (11th edition; see examples below).” Quy tắc dấu phẩy nằm ở trang *JMIR House Style and Editorial Guidelines*. Mục 1 ghi “Questions of style and grammar follow the AMA Manual of Style (11th edition) and our house guidelines.” Mục 2.1 ghi “Use the serial comma.” [Hướng dẫn định dạng tài liệu tham khảo](https://support.jmir.org/hc/en-us/articles/115001333067) · [JMIR House Style](https://support.jmir.org/hc/en-us/articles/360019504191)
