@@ -1,0 +1,35 @@
+# Step 1 (--check only), Modal 2xT4, Ollama 0.40.21, 16/12/2026. Two runs: gemma3_12b, then the other six.
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB
+ollama {'version': '0.40.21'}
+=== gemma3_12b (t=0s)
+[gemma3_12b] OK: Ollama 0.40.21, manifest and weights as registered
+[gemma3_12b] {"model_key": "gemma3_12b", "tokens_per_s": 21.9, "vram_share": 1.0, "load_s": 69.3, "gpu": "Tesla T4, 620.70.10, 15360 MiB; Tesla T4, 620.70.10, 15360 MiB", "hours_at_100_tokens": 1.5}
+exit=0
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB
+ollama {'version': '0.40.21'}
+=== ministral3_14b (t=0s)
+[ministral3_14b] OK: Ollama 0.40.21, manifest and weights as registered
+[ministral3_14b] {"model_key": "ministral3_14b", "tokens_per_s": 24.8, "vram_share": 1.0, "load_s": 63.9, "gpu": "Tesla T4, 620.70.10, 15360 MiB; Tesla T4, 620.70.10, 15360 MiB", "hours_at_100_tokens": 1.4}
+exit=0
+=== phi4_14b (t=198s)
+[phi4_14b] OK: Ollama 0.40.21, manifest and weights as registered
+[phi4_14b] {"model_key": "phi4_14b", "tokens_per_s": 21.4, "vram_share": 1.0, "load_s": 8.5, "gpu": "Tesla T4, 620.70.10, 15360 MiB; Tesla T4, 620.70.10, 15360 MiB", "hours_at_100_tokens": 1.6}
+exit=0
+=== gemma3_27b (t=302s)
+[gemma3_27b] OK: Ollama 0.40.21, manifest and weights as registered
+[gemma3_27b] {"model_key": "gemma3_27b", "tokens_per_s": 12.9, "vram_share": 1.0, "load_s": 28.5, "gpu": "Tesla T4, 620.70.10, 15360 MiB; Tesla T4, 620.70.10, 15360 MiB", "hours_at_100_tokens": 2.6}
+exit=0
+=== qwen35_9b (t=483s)
+[qwen35_9b] OK: Ollama 0.40.21, manifest and weights as registered
+[qwen35_9b] {"model_key": "qwen35_9b", "tokens_per_s": 35.8, "vram_share": 1.0, "load_s": 27.3, "gpu": "Tesla T4, 620.70.10, 15360 MiB; Tesla T4, 620.70.10, 15360 MiB", "hours_at_100_tokens": 0.9}
+exit=0
+=== qwen35_27b (t=581s)
+[qwen35_27b] OK: Ollama 0.40.21, manifest and weights as registered
+[qwen35_27b] {"model_key": "qwen35_27b", "tokens_per_s": 4.2, "vram_share": 1.0, "load_s": 31.4, "gpu": "Tesla T4, 620.70.10, 15360 MiB; Tesla T4, 620.70.10, 15360 MiB", "hours_at_100_tokens": 8.0}
+exit=0
+=== medgemma_27b (t=791s)
+[medgemma_27b] OK: Ollama 0.40.21, manifest and weights as registered
+[medgemma_27b] {"model_key": "medgemma_27b", "tokens_per_s": 13.0, "vram_share": 1.0, "load_s": 16.6, "gpu": "Tesla T4, 620.70.10, 15360 MiB; Tesla T4, 620.70.10, 15360 MiB", "hours_at_100_tokens": 2.6}
+exit=0

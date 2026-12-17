@@ -134,7 +134,7 @@ export PYTHONUTF8=1
 scripts/vs list                                   # task tracker
 ```
 
-**Windows.** Keep `-c core.autocrlf=false` in the clone command. Git for Windows converts line endings by default, which changes the SHA-256 of hash-pinned inputs (`configs/registered_inputs.yaml`); the code then stops with `InputChanged` although no file was edited. If you already cloned without it, clone again with it. In PowerShell the commands above become:
+**Windows.** Since commit `c47c066`, `.gitattributes` (`* -text`) stops Git from converting line endings, so a plain clone of the current branch checks out the hash-pinned inputs (`configs/registered_inputs.yaml`, `data/frozen/SHA256SUMS`) byte for byte. Keep `-c core.autocrlf=false` anyway: commits before `c47c066`, such as the code registered on OSF, have no `.gitattributes`, and Git for Windows converts their line endings on checkout, which changes the SHA-256 of those inputs; the code then stops with `InputChanged` although no file was edited. Pulling `.gitattributes` does not repair a working copy cloned before `c47c066` (its converted files stay converted): clone again. In PowerShell the commands above become:
 
 ```powershell
 python -m venv .venv; .venv\Scripts\python -m pip install -e ".[dev]"

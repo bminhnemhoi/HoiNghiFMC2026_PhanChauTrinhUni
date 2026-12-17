@@ -131,7 +131,7 @@ export PYTHONUTF8=1
 scripts/vs list                                   # theo dõi việc
 ```
 
-**Windows.** Giữ `-c core.autocrlf=false` trong lệnh clone. Git for Windows mặc định đổi kiểu xuống dòng, làm SHA-256 của các tệp đã ghim mã băm (`configs/registered_inputs.yaml`) thay đổi; khi đó mã dừng với lỗi `InputChanged` dù không tệp nào bị sửa. Nếu đã clone mà không có tùy chọn này, hãy clone lại kèm tùy chọn đó. Trong PowerShell, các lệnh trên thành:
+**Windows.** Từ commit `c47c066`, tệp `.gitattributes` (`* -text`) ngăn Git đổi kiểu xuống dòng, nên clone bình thường nhánh hiện tại vẫn lấy đúng từng byte các tệp đã ghim mã băm (`configs/registered_inputs.yaml`, `data/frozen/SHA256SUMS`). Vẫn nên giữ `-c core.autocrlf=false`: các commit trước `c47c066`, ví dụ bản mã đã đăng ký trên OSF, không có `.gitattributes`, và Git for Windows sẽ đổi kiểu xuống dòng của chúng khi checkout, làm SHA-256 của các tệp đó thay đổi; khi đó mã dừng với lỗi `InputChanged` dù không tệp nào bị sửa. Kéo `.gitattributes` về không sửa được bản làm việc đã clone trước `c47c066` (các tệp đã bị đổi vẫn giữ nguyên): hãy clone lại. Trong PowerShell, các lệnh trên thành:
 
 ```powershell
 python -m venv .venv; .venv\Scripts\python -m pip install -e ".[dev]"
