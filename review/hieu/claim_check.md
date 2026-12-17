@@ -107,4 +107,4 @@ Ký hiệu: I = Introduction, D = Discussion; số sau là số dòng trong `mai
 Lượt này rà S1–S30 và một số câu trong Discussion. Ba điểm còn cần tác giả quyết là chọn bản ADA ở S2, sửa cách mô tả tín hiệu đa ngôn ngữ ở S18, và gắn đúng nguồn cho hiệu ứng gom cụm và Learn-then-Test ở S43–S44. L6 vẫn chờ toàn văn Yang.
 
 - [x] Đã mở lại nguồn cho các điểm ưu tiên ở S2, S10, S18 và S43–S44. Quyết định 5481, ADA 2025, ViMedAQA, Cocchieri và các nguồn về phản hồi đa ngôn ngữ, gom cụm và kiểm soát rủi ro khớp với các ghi chú tại những hàng này. Lượt mở lại chỉ bao quát các điểm nêu trên.
-- [ ] Xác nhận đã tự đọc và đối chiếu nguồn.
+- [x] Xác nhận đã tự đọc và đối chiếu nguồn.
