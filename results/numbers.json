@@ -3622,6 +3622,48 @@
   "source": "scripts/analysis/results_main.py",
   "value": 4
  },
+ "errata.f5.check_date": {
+  "display": "December 18, 2026",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "date of the person's check; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "December 18, 2026"
+ },
+ "errata.f5.tol_years": {
+  "display": "1",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "tolerance of A-162_2024-p109-063 (years), frozen",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": 1.0
+ },
+ "errata.f5.who1_page": {
+  "display": "March 22, 2020",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-179: WHO publication page; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "March 22, 2020"
+ },
+ "errata.f5.who1_store": {
+  "display": "March 23, 2020",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-179: version_date in the frozen store; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "March 23, 2020"
+ },
+ "errata.f5.who2_page": {
+  "display": "September 9, 2024",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-083: WHO publication page; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "September 9, 2024"
+ },
+ "errata.f5.who2_store": {
+  "display": "August 23, 2024",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-083: version_date in the frozen store; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "August 23, 2024"
+ },
  "errata.n_atoms": {
   "display": "65",
   "generated": "2026-11-27T04:15:02+07:00",
