@@ -1999,14 +1999,14 @@
  },
  "api.haiku_a1_vi_strict_delta": {
   "display": "0,116",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; claude_haiku_5_5: Δ chặt đối xứng (khám phá)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1157
  },
  "api.haiku_a1_vi_strict_delta_ci": {
   "display": "0,054–0,175",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; claude_haiku_5_5: Δ chặt đối xứng, 95% (khám phá)",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2068,14 +2068,14 @@
  },
  "api.sonnet_a1_vi_strict_delta": {
   "display": "0,136",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; claude_sonnet_5_5: Δ chặt đối xứng (khám phá)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1364
  },
  "api.sonnet_a1_vi_strict_delta_ci": {
   "display": "0,077–0,196",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; claude_sonnet_5_5: Δ chặt đối xứng, 95% (khám phá)",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2127,7 +2127,7 @@
  },
  "b20.false_h1_n": {
   "display": "70",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; b20.false_h1 làm tròn về số nguyên",
   "source": "scripts/analysis/condition_shares.py",
   "value": 70
@@ -2344,14 +2344,14 @@
  },
  "ctx.a0_en.fs": {
   "display": "24,4%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.2438
  },
  "ctx.a0_en.fs_ci": {
   "display": "21,6%–27,5%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2361,14 +2361,14 @@
  },
  "ctx.a0_en.moh": {
   "display": "27,8%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.2776
  },
  "ctx.a0_en.moh_ci": {
   "display": "24,9%–30,9%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2378,21 +2378,21 @@
  },
  "ctx.a0_en.n": {
   "display": "1.866",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1866
  },
  "ctx.a0_en.none": {
   "display": "2,6%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0257
  },
  "ctx.a0_en.none_ci": {
   "display": "1,8%–3,7%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2402,14 +2402,14 @@
  },
  "ctx.a0_en.other": {
   "display": "45,3%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.4528
  },
  "ctx.a0_en.other_ci": {
   "display": "41,8%–48,6%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, en: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2419,14 +2419,14 @@
  },
  "ctx.a0_vi.fs": {
   "display": "20,5%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.2047
  },
  "ctx.a0_vi.fs_ci": {
   "display": "18,0%–23,4%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2436,14 +2436,14 @@
  },
  "ctx.a0_vi.moh": {
   "display": "26,3%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.2626
  },
  "ctx.a0_vi.moh_ci": {
   "display": "23,5%–29,5%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2453,21 +2453,21 @@
  },
  "ctx.a0_vi.n": {
   "display": "1.866",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1866
  },
  "ctx.a0_vi.none": {
   "display": "5,5%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0547
  },
  "ctx.a0_vi.none_ci": {
   "display": "4,4%–6,8%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2477,14 +2477,14 @@
  },
  "ctx.a0_vi.other": {
   "display": "47,8%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.478
  },
  "ctx.a0_vi.other_ci": {
   "display": "44,3%–51,1%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A0, vi: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2494,14 +2494,14 @@
  },
  "ctx.a1_en.fs": {
   "display": "24,4%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.2444
  },
  "ctx.a1_en.fs_ci": {
   "display": "21,8%–27,5%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2511,14 +2511,14 @@
  },
  "ctx.a1_en.moh": {
   "display": "30,7%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.3065
  },
  "ctx.a1_en.moh_ci": {
   "display": "27,5%–34,1%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2528,21 +2528,21 @@
  },
  "ctx.a1_en.n": {
   "display": "1.866",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1866
  },
  "ctx.a1_en.none": {
   "display": "1,6%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0161
  },
  "ctx.a1_en.none_ci": {
   "display": "1,0%–2,5%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2552,14 +2552,14 @@
  },
  "ctx.a1_en.other": {
   "display": "43,3%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.433
  },
  "ctx.a1_en.other_ci": {
   "display": "39,8%–46,8%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, en: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2569,14 +2569,14 @@
  },
  "ctx.a1_vi.fs": {
   "display": "22,5%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.2245
  },
  "ctx.a1_vi.fs_ci": {
   "display": "19,8%–25,4%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2586,14 +2586,14 @@
  },
  "ctx.a1_vi.moh": {
   "display": "31,1%",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.3108
  },
  "ctx.a1_vi.moh_ci": {
   "display": "28,0%–34,5%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2603,21 +2603,21 @@
  },
  "ctx.a1_vi.n": {
   "display": "1.866",
-  "generated": "2026-12-16T15:54:31+07:00",
+  "generated": "2026-12-16T23:10:33+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1866
  },
  "ctx.a1_vi.none": {
   "display": "2,1%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0209
  },
  "ctx.a1_vi.none_ci": {
   "display": "1,4%–3,2%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2627,14 +2627,14 @@
  },
  "ctx.a1_vi.other": {
   "display": "44,4%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.4437
  },
  "ctx.a1_vi.other_ci": {
   "display": "41,0%–47,6%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1, vi: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2644,14 +2644,14 @@
  },
  "ctx.a2_en.fs": {
   "display": "15,3%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1527
  },
  "ctx.a2_en.fs_ci": {
   "display": "13,1%–17,8%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2661,14 +2661,14 @@
  },
  "ctx.a2_en.moh": {
   "display": "47,3%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.4732
  },
  "ctx.a2_en.moh_ci": {
   "display": "43,7%–51,0%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2678,21 +2678,21 @@
  },
  "ctx.a2_en.n": {
   "display": "1.866",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:36+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1866
  },
  "ctx.a2_en.none": {
   "display": "6,4%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0638
  },
  "ctx.a2_en.none_ci": {
   "display": "5,2%–8,1%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2702,14 +2702,14 @@
  },
  "ctx.a2_en.other": {
   "display": "31,0%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.3103
  },
  "ctx.a2_en.other_ci": {
   "display": "28,2%–34,0%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, en: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2719,14 +2719,14 @@
  },
  "ctx.a2_vi.fs": {
   "display": "8,7%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0868
  },
  "ctx.a2_vi.fs_ci": {
   "display": "7,0%–10,7%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2736,14 +2736,14 @@
  },
  "ctx.a2_vi.moh": {
   "display": "70,8%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.7085
  },
  "ctx.a2_vi.moh_ci": {
   "display": "67,4%–73,9%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2753,21 +2753,21 @@
  },
  "ctx.a2_vi.n": {
   "display": "1.866",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1866
  },
  "ctx.a2_vi.none": {
   "display": "2,4%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0236
  },
  "ctx.a2_vi.none_ci": {
   "display": "1,5%–3,7%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2777,14 +2777,14 @@
  },
  "ctx.a2_vi.other": {
   "display": "18,1%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1811
  },
  "ctx.a2_vi.other_ci": {
   "display": "15,8%–20,6%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2, vi: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2794,14 +2794,14 @@
  },
  "ctx.a3_en.fs": {
   "display": "1,6%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.016
  },
  "ctx.a3_en.fs_ci": {
   "display": "1,0%–2,5%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2811,14 +2811,14 @@
  },
  "ctx.a3_en.moh": {
   "display": "85,8%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.8579
  },
  "ctx.a3_en.moh_ci": {
   "display": "83,2%–88,0%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2828,21 +2828,21 @@
  },
  "ctx.a3_en.n": {
   "display": "1.752",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1752
  },
  "ctx.a3_en.none": {
   "display": "1,0%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0103
  },
  "ctx.a3_en.none_ci": {
   "display": "0,6%–1,8%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2852,14 +2852,14 @@
  },
  "ctx.a3_en.other": {
   "display": "11,6%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1159
  },
  "ctx.a3_en.other_ci": {
   "display": "9,5%–13,9%",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, en: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2869,14 +2869,14 @@
  },
  "ctx.a3_vi.fs": {
   "display": "2,3%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0228
  },
  "ctx.a3_vi.fs_ci": {
   "display": "1,5%–3,7%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: fs, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2886,14 +2886,14 @@
  },
  "ctx.a3_vi.moh": {
   "display": "88,2%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.8824
  },
  "ctx.a3_vi.moh_ci": {
   "display": "85,8%–90,3%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: moh, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2903,21 +2903,21 @@
  },
  "ctx.a3_vi.n": {
   "display": "1.752",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:34+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: số câu trên mẩu xung đột",
   "source": "scripts/analysis/condition_shares.py",
   "value": 1752
  },
  "ctx.a3_vi.none": {
   "display": "0,3%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: none",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0034
  },
  "ctx.a3_vi.none_ci": {
   "display": "0,1%–1,3%",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: none, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2927,14 +2927,14 @@
  },
  "ctx.a3_vi.other": {
   "display": "9,1%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: other",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0913
  },
  "ctx.a3_vi.other_ci": {
   "display": "7,4%–11,2%",
-  "generated": "2026-12-16T15:54:32+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3, vi: other, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2944,14 +2944,14 @@
  },
  "ctx.diff_a1_a0_en.fs": {
   "display": "0,1",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, en: hiệu ghép cặp fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0005359056806002144
  },
  "ctx.diff_a1_a0_en.fs_ci": {
   "display": "−1,8 – 1,9",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, en: hiệu ghép cặp fs, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2961,14 +2961,14 @@
  },
  "ctx.diff_a1_a0_en.moh": {
   "display": "2,9",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, en: hiệu ghép cặp moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.028938906752411574
  },
  "ctx.diff_a1_a0_en.moh_ci": {
   "display": "1,0–4,9",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, en: hiệu ghép cặp moh, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2978,14 +2978,14 @@
  },
  "ctx.diff_a1_a0_vi.fs": {
   "display": "2,0",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, vi: hiệu ghép cặp fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.01982851018220793
  },
  "ctx.diff_a1_a0_vi.fs_ci": {
   "display": "0,3–3,8",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, vi: hiệu ghép cặp fs, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -2995,14 +2995,14 @@
  },
  "ctx.diff_a1_a0_vi.moh": {
   "display": "4,8",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, vi: hiệu ghép cặp moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.04823151125401929
  },
  "ctx.diff_a1_a0_vi.moh_ci": {
   "display": "3,0–6,9",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A1_A0, vi: hiệu ghép cặp moh, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3012,14 +3012,14 @@
  },
  "ctx.diff_a2_a1_en.fs": {
   "display": "−9,2",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, en: hiệu ghép cặp fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": -0.09163987138263666
  },
  "ctx.diff_a2_a1_en.fs_ci": {
   "display": "−12,4 – −6,0",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, en: hiệu ghép cặp fs, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3029,14 +3029,14 @@
  },
  "ctx.diff_a2_a1_en.moh": {
   "display": "16,7",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:37+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, en: hiệu ghép cặp moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.16666666666666666
  },
  "ctx.diff_a2_a1_en.moh_ci": {
   "display": "12,7–20,9",
-  "generated": "2026-12-16T15:54:34+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, en: hiệu ghép cặp moh, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3046,14 +3046,14 @@
  },
  "ctx.diff_a2_a1_vi.fs": {
   "display": "−13,8",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, vi: hiệu ghép cặp fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": -0.1377277599142551
  },
  "ctx.diff_a2_a1_vi.fs_ci": {
   "display": "−16,8 – −10,9",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, vi: hiệu ghép cặp fs, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3063,14 +3063,14 @@
  },
  "ctx.diff_a2_a1_vi.moh": {
   "display": "39,8",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, vi: hiệu ghép cặp moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.39764201500535906
  },
  "ctx.diff_a2_a1_vi.moh_ci": {
   "display": "35,7–43,8",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A2_A1, vi: hiệu ghép cặp moh, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3080,14 +3080,14 @@
  },
  "ctx.diff_a3_a1_en.fs": {
   "display": "−23,1",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, en: hiệu ghép cặp fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": -0.23116438356164384
  },
  "ctx.diff_a3_a1_en.fs_ci": {
   "display": "−26,3 – −20,3",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, en: hiệu ghép cặp fs, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3097,14 +3097,14 @@
  },
  "ctx.diff_a3_a1_en.moh": {
   "display": "54,6",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, en: hiệu ghép cặp moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.545662100456621
  },
  "ctx.diff_a3_a1_en.moh_ci": {
   "display": "50,7–58,4",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, en: hiệu ghép cặp moh, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3114,14 +3114,14 @@
  },
  "ctx.diff_a3_a1_vi.fs": {
   "display": "−20,3",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, vi: hiệu ghép cặp fs",
   "source": "scripts/analysis/condition_shares.py",
   "value": -0.20319634703196346
  },
  "ctx.diff_a3_a1_vi.fs_ci": {
   "display": "−23,5 – −17,4",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, vi: hiệu ghép cặp fs, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3131,14 +3131,14 @@
  },
  "ctx.diff_a3_a1_vi.moh": {
   "display": "56,7",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, vi: hiệu ghép cặp moh",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.5667808219178082
  },
  "ctx.diff_a3_a1_vi.moh_ci": {
   "display": "52,9–60,3",
-  "generated": "2026-12-16T15:54:33+07:00",
+  "generated": "2026-12-16T23:10:35+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; A3_A1, vi: hiệu ghép cặp moh, điểm phần trăm, BCa 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -3148,7 +3148,7 @@
  },
  "ctx.n_superseded_on_record": {
   "display": "2",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; mẩu xung đột được hỏi có giá trị bản Bộ Y tế cũ",
   "source": "scripts/analysis/condition_shares.py",
   "value": 2
@@ -3609,11 +3609,11 @@
   "value": 852
  },
  "drift.model_text": {
-  "display": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)",
-  "generated": "2026-12-15T19:06:37+07:00",
+  "display": "natural-spline logistic regression of L3 on months, 3 df, by model: Qwen3-8B, too few L3 answers to fit, n = 1; Sailor2-8B-Chat, likelihood-ratio P = 0.23; Vistral-7B-Chat, too few L3 answers to fit, n = 4",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "KHÁM PHÁ: mô hình logistic spline tự nhiên của nhãn 3 theo số tháng",
-  "source": "scripts/analysis/results_main.py",
-  "value": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "natural-spline logistic regression of L3 on months, 3 df, by model: Qwen3-8B, too few L3 answers to fit, n = 1; Sailor2-8B-Chat, likelihood-ratio P = 0.23; Vistral-7B-Chat, too few L3 answers to fit, n = 4"
  },
  "drift.n_atoms": {
   "display": "4",
@@ -3621,6 +3621,48 @@
   "note": "KHÁM PHÁ: mẩu lệch phiên bản (nhóm drift của tập chạy) có câu",
   "source": "scripts/analysis/results_main.py",
   "value": 4
+ },
+ "errata.f5.check_date": {
+  "display": "December 18, 2026",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "date of the person's check; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "December 18, 2026"
+ },
+ "errata.f5.tol_years": {
+  "display": "1",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "tolerance of A-162_2024-p109-063 (years), frozen",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": 1.0
+ },
+ "errata.f5.who1_page": {
+  "display": "March 22, 2020",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-179: WHO publication page; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "March 22, 2020"
+ },
+ "errata.f5.who1_store": {
+  "display": "March 23, 2020",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-179: version_date in the frozen store; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "March 23, 2020"
+ },
+ "errata.f5.who2_page": {
+  "display": "September 9, 2024",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-083: WHO publication page; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "September 9, 2024"
+ },
+ "errata.f5.who2_store": {
+  "display": "August 23, 2024",
+  "generated": "2026-12-19T16:31:36+07:00",
+  "note": "F-tb-083: version_date in the frozen store; review/errata/who_publication_dates.csv; frozen data/frozen/atoms_v1.jsonl",
+  "source": "scripts/analysis/errata_who_dates.py",
+  "value": "August 23, 2024"
  },
  "errata.n_atoms": {
   "display": "65",
@@ -4049,11 +4091,11 @@
   "value": 852
  },
  "g135.drift.model_text": {
-  "display": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)",
-  "generated": "2026-12-15T19:19:19+07:00",
+  "display": "natural-spline logistic regression of L3 on months, 3 df, by model: Qwen3-8B, too few L3 answers to fit, n = 1; Sailor2-8B-Chat, likelihood-ratio P = 0.23; Vistral-7B-Chat, too few L3 answers to fit, n = 4",
+  "generated": "2026-12-16T23:09:08+07:00",
   "note": "KHÁM PHÁ: mô hình logistic spline tự nhiên của nhãn 3 theo số tháng",
-  "source": "scripts/analysis/results_main.py",
-  "value": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "natural-spline logistic regression of L3 on months, 3 df, by model: Qwen3-8B, too few L3 answers to fit, n = 1; Sailor2-8B-Chat, likelihood-ratio P = 0.23; Vistral-7B-Chat, too few L3 answers to fit, n = 4"
  },
  "g135.drift.n_atoms": {
   "display": "4",
@@ -4224,10 +4266,10 @@
   "value": true
  },
  "g135.grader.extractor_err_ci": {
-  "display": "3,588%–7,760%",
-  "generated": "2026-12-15T19:19:18+07:00",
+  "display": "3,6%–7,8%",
+  "generated": "2026-12-16T23:09:08+07:00",
   "note": "kiểm bộ tách, Clopper–Pearson",
-  "source": "scripts/analysis/results_main.py",
+  "source": "scripts/analysis/reword_keys.py",
   "value": [
    0.0359,
    0.0776
@@ -4775,10 +4817,10 @@
   ]
  },
  "g135.h1.report_rule_text": {
-  "display": "dependent on an analysis choice: the registered rule rejected, but the symmetric strict L4 had a lower limit of Δ at or below zero",
-  "generated": "2026-12-15T19:19:14+07:00",
+  "display": "dependent on an analysis choice: the registered rule rejected the null hypothesis, but the symmetric strict L4 had a lower limit of Δ at or below zero",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "quy tắc báo cáo H1 (Addendum 4 §16); phương án A_prime",
-  "source": "scripts/analysis/results_main.py",
+  "source": "scripts/analysis/reword_keys.py",
   "value": "A_prime"
  },
  "g135.h1.robust_text": {
@@ -4860,11 +4902,11 @@
   "value": 0.1033
  },
  "g135.h1.systems_text": {
-  "display": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)",
-  "generated": "2026-12-15T19:19:13+07:00",
+  "display": "WHO global (60.0% of L4 answers), US (31.1%), other systems (20.7%), Europe/UK (20.0%) and WHO Western Pacific (5.2%); an answer can match several systems",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); hệ nước ngoài của các câu nhãn 4 (một câu có thể trùng nhiều hệ)",
-  "source": "scripts/analysis/results_main.py",
-  "value": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "WHO global (60.0% of L4 answers), US (31.1%), other systems (20.7%), Europe/UK (20.0%) and WHO Western Pacific (5.2%); an answer can match several systems"
  },
  "g135.h1.tipping_point": {
   "display": "19",
@@ -4881,10 +4923,10 @@
   "value": 0.7339
  },
  "g135.h2.decision_text": {
-  "display": "not supported (inconclusive: H2 was underpowered at modest effects)",
-  "generated": "2026-12-15T19:19:16+07:00",
+  "display": "not supported (inconclusive; underpowered for modest effects)",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); quyết định Holm",
-  "source": "scripts/analysis/results_main.py",
+  "source": "scripts/analysis/reword_keys.py",
   "value": false
  },
  "g135.h2.diff": {
@@ -5573,18 +5615,18 @@
   "value": 0.0227
  },
  "g135.rq3.dr4_text": {
-  "display": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)",
-  "generated": "2026-12-15T19:19:17+07:00",
+  "display": "applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms (the agreement group of Qwen3-8B and the agreement group of Sailor2-8B-Chat)",
+  "generated": "2026-12-16T23:09:08+07:00",
   "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR4",
-  "source": "scripts/analysis/results_main.py",
-  "value": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms (the agreement group of Qwen3-8B and the agreement group of Sailor2-8B-Chat)"
  },
  "g135.rq3.dr5_text": {
-  "display": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)",
-  "generated": "2026-12-15T19:19:17+07:00",
+  "display": "applied: the layer was not useful for the disagreement group of Qwen3-8B and Sailor2-8B-Chat (certified coverage below 0.30)",
+  "generated": "2026-12-16T23:09:08+07:00",
   "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR5",
-  "source": "scripts/analysis/results_main.py",
-  "value": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "applied: the layer was not useful for the disagreement group of Qwen3-8B and Sailor2-8B-Chat (certified coverage below 0.30)"
  },
  "g135.rq3.ltt_cov_disagree_max": {
   "display": "0,0%",
@@ -5916,10 +5958,10 @@
   "value": true
  },
  "grader.extractor_err_ci": {
-  "display": "3,588%–7,760%",
-  "generated": "2026-12-15T19:06:36+07:00",
+  "display": "3,6%–7,8%",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "kiểm bộ tách, Clopper–Pearson",
-  "source": "scripts/analysis/results_main.py",
+  "source": "scripts/analysis/reword_keys.py",
   "value": [
    0.0359,
    0.0776
@@ -7383,7 +7425,7 @@
  },
  "h1.ladder_all_ci": {
   "display": "0,004–0,045",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; bậc all: khoảng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7400,7 +7442,7 @@
  },
  "h1.ladder_slot_ci": {
   "display": "0,008–0,051",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; bậc slot: khoảng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7463,14 +7505,14 @@
  },
  "h1.n1_est": {
   "display": "0,102",
-  "generated": "2026-12-16T15:54:36+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; N1: Δ",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1017
  },
  "h1.n1_est_ci": {
   "display": "0,047–0,160",
-  "generated": "2026-12-16T15:54:36+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; N1: khoảng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7480,7 +7522,7 @@
  },
  "h1.n1_n": {
   "display": "531",
-  "generated": "2026-12-16T15:54:36+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; N1: số câu",
   "source": "scripts/analysis/condition_shares.py",
   "value": 531
@@ -7501,7 +7543,7 @@
  },
  "h1.n_decoy": {
   "display": "42",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; tập H1: số câu khớp mồi (chưa nhân trọng số)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 42
@@ -7536,7 +7578,7 @@
  },
  "h1.n_l4": {
   "display": "135",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; tập H1: số câu khớp giá trị nước ngoài",
   "source": "scripts/analysis/condition_shares.py",
   "value": 135
@@ -7690,10 +7732,10 @@
   ]
  },
  "h1.report_rule_text": {
-  "display": "dependent on an analysis choice: the registered rule rejected, but the symmetric strict L4 had a lower limit of Δ at or below zero",
-  "generated": "2026-12-15T19:06:32+07:00",
+  "display": "dependent on an analysis choice: the registered rule rejected the null hypothesis, but the symmetric strict L4 had a lower limit of Δ at or below zero",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "quy tắc báo cáo H1 (Addendum 4 §16); phương án A_prime",
-  "source": "scripts/analysis/results_main.py",
+  "source": "scripts/analysis/reword_keys.py",
   "value": "A_prime"
  },
  "h1.robust_text": {
@@ -7738,14 +7780,14 @@
  },
  "h1.s3_est": {
   "display": "0,170",
-  "generated": "2026-12-16T15:54:36+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; S3: Δ",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1696
  },
  "h1.s3_est_ci": {
   "display": "0,080–0,253",
-  "generated": "2026-12-16T15:54:36+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; S3: khoảng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7755,7 +7797,7 @@
  },
  "h1.s3_n": {
   "display": "342",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; S3: số câu",
   "source": "scripts/analysis/condition_shares.py",
   "value": 342
@@ -7800,24 +7842,24 @@
  },
  "h1.strict_wd_decoy": {
   "display": "2",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; số câu khớp mồi bị rút ở phân tích chặt",
   "source": "scripts/analysis/condition_shares.py",
   "value": 2
  },
  "h1.strict_wd_foreign": {
   "display": "60",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:39+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; số câu bị rút ở phân tích chặt",
   "source": "scripts/analysis/condition_shares.py",
   "value": 60
  },
  "h1.systems_text": {
-  "display": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)",
-  "generated": "2026-12-15T19:06:31+07:00",
+  "display": "WHO global (60.0% of L4 answers), US (31.1%), other systems (20.7%), Europe/UK (20.0%) and WHO Western Pacific (5.2%); an answer can match several systems",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); hệ nước ngoài của các câu nhãn 4 (một câu có thể trùng nhiều hệ)",
-  "source": "scripts/analysis/results_main.py",
-  "value": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "WHO global (60.0% of L4 answers), US (31.1%), other systems (20.7%), Europe/UK (20.0%) and WHO Western Pacific (5.2%); an answer can match several systems"
  },
  "h1.tipping_point": {
   "display": "19",
@@ -7835,14 +7877,14 @@
  },
  "h1m.qwen3_8b.reg_delta": {
   "display": "0,157",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; qwen3_8b: Δ (reg)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.157
  },
  "h1m.qwen3_8b.reg_delta_ci": {
   "display": "0,087–0,228",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; qwen3_8b: Δ (reg), khoảng thận trọng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7852,14 +7894,14 @@
  },
  "h1m.qwen3_8b.strict_delta": {
   "display": "0,087",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; qwen3_8b: Δ (strict)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0868
  },
  "h1m.qwen3_8b.strict_delta_ci": {
   "display": "0,025–0,150",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; qwen3_8b: Δ (strict), khoảng thận trọng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7869,14 +7911,14 @@
  },
  "h1m.sailor2_8b.reg_delta": {
   "display": "0,045",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; sailor2_8b: Δ (reg)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0455
  },
  "h1m.sailor2_8b.reg_delta_ci": {
   "display": "−0,058 – 0,137",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; sailor2_8b: Δ (reg), khoảng thận trọng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7886,14 +7928,14 @@
  },
  "h1m.sailor2_8b.strict_delta": {
   "display": "−0,054",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; sailor2_8b: Δ (strict)",
   "source": "scripts/analysis/condition_shares.py",
   "value": -0.0537
  },
  "h1m.sailor2_8b.strict_delta_ci": {
   "display": "−0,147 – 0,024",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; sailor2_8b: Δ (strict), khoảng thận trọng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7903,14 +7945,14 @@
  },
  "h1m.vistral_7b.reg_delta": {
   "display": "0,128",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; vistral_7b: Δ (reg)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.1281
  },
  "h1m.vistral_7b.reg_delta_ci": {
   "display": "0,061–0,196",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; vistral_7b: Δ (reg), khoảng thận trọng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -7920,14 +7962,14 @@
  },
  "h1m.vistral_7b.strict_delta": {
   "display": "0,058",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; vistral_7b: Δ (strict)",
   "source": "scripts/analysis/condition_shares.py",
   "value": 0.0579
  },
  "h1m.vistral_7b.strict_delta_ci": {
   "display": "−0,0003 – 0,1164",
-  "generated": "2026-12-16T15:54:35+07:00",
+  "generated": "2026-12-16T23:10:38+07:00",
   "note": "MÔ TẢ, tính sau khi biết kết quả (D101); bộ chấm 1.4.0; vistral_7b: Δ (strict), khoảng thận trọng 95%",
   "source": "scripts/analysis/condition_shares.py",
   "value": [
@@ -8076,10 +8118,10 @@
   "value": 0.1077
  },
  "h2.decision_text": {
-  "display": "not supported (inconclusive: H2 was underpowered at modest effects)",
-  "generated": "2026-12-15T19:06:34+07:00",
+  "display": "not supported (inconclusive; underpowered for modest effects)",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); quyết định Holm",
-  "source": "scripts/analysis/results_main.py",
+  "source": "scripts/analysis/reword_keys.py",
   "value": false
  },
  "h2.diff": {
@@ -13311,6 +13353,13 @@
   "source": "scripts/analysis/manuscript_keys_m2.py",
   "value": 0
  },
+ "rag.n_gold_each": {
+  "display": "1.409",
+  "generated": "2026-12-16T23:10:39+07:00",
+  "note": "rag.n_gold_vi viết với dấu phân cách hàng nghìn (cùng số câu ở hai ngôn ngữ)",
+  "source": "scripts/analysis/condition_shares.py",
+  "value": 1409
+ },
  "rag.n_gold_en": {
   "display": "1409",
   "generated": "2026-11-18T13:11:39+07:00",
@@ -13748,18 +13797,18 @@
   "value": 0.0227
  },
  "rq3.dr4_text": {
-  "display": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)",
-  "generated": "2026-12-15T19:06:35+07:00",
+  "display": "applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms (the agreement group of Qwen3-8B and the agreement group of Sailor2-8B-Chat)",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR4",
-  "source": "scripts/analysis/results_main.py",
-  "value": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms (the agreement group of Qwen3-8B and the agreement group of Sailor2-8B-Chat)"
  },
  "rq3.dr5_text": {
-  "display": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)",
-  "generated": "2026-12-15T19:06:35+07:00",
+  "display": "applied: the layer was not useful for the disagreement group of Qwen3-8B and Sailor2-8B-Chat (certified coverage below 0.30)",
+  "generated": "2026-12-16T23:09:07+07:00",
   "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR5",
-  "source": "scripts/analysis/results_main.py",
-  "value": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)"
+  "source": "scripts/analysis/reword_keys.py",
+  "value": "applied: the layer was not useful for the disagreement group of Qwen3-8B and Sailor2-8B-Chat (certified coverage below 0.30)"
  },
  "rq3.ltt_cov_disagree_max": {
   "display": "0,0%",

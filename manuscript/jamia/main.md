@@ -88,7 +88,7 @@ Deterministic code compared the value on each answer line with the item's record
 
 ### Verification without clinicians
 
-No physician reviewed the items, foreign values, decoys, questions or grades. Two blinded passes of Claude agents and an AI adjudicator replaced checks that the protocol had assigned to people. These agents belong to the model family that built the items, so their errors may be correlated with the errors they were meant to find. [Co-author sample checks by two students, not physicians: one sentence when the files are returned, or the fallback statement of Addendum {{=4}} Annex A.]
+No physician reviewed the items, foreign values, decoys, questions or grades. Two blinded passes of Claude agents and an AI adjudicator replaced checks that the protocol had assigned to people. These agents belong to the model family that built the items, so their errors may be correlated with the errors they were meant to find. Planned sample checks by two student co-authors, not physicians, were not completed before the analysis was unlocked, so no person checked the reference standard before analysis (S5).
 
 ### Statistical analysis
 

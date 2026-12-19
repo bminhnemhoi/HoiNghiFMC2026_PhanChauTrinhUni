@@ -159,8 +159,34 @@ def test_attributable_share_strict_counts_non_strict_l4_as_l5(sim):
 
 def test_systems_text_orders_by_count():
     t = rm.systems_text({"US": {"n": 5, "share_of_l4": 0.5}, "WHO_global": {"n": 2, "share_of_l4": 0.2}})
-    assert t == "US (50.0% of L4 answers), WHO (global) (20.0%)"
+    assert t == "US (50.0% of L4 answers) and WHO global (20.0%)"
+    t = rm.systems_text({"US": {"n": 8, "share_of_l4": 0.8}, "WHO_global": {"n": 5, "share_of_l4": 0.5},
+                         "OTHER": {"n": 2, "share_of_l4": 0.2}})
+    assert t == ("US (80.0% of L4 answers), WHO global (50.0%) and other systems (20.0%); an answer can match several "
+                 "systems")
     assert rm.systems_text({}).startswith("no foreign system")
+
+
+def test_drift_model_text():
+    t = rm.drift_model_text({"vistral_7b": {"n": 18, "events": 4}, "qwen3_8b": {"n": 18, "events": 6, "lr_p": 0.226},
+                             "sailor2_8b": {"n": 18, "events": 5, "error": "x"}})
+    assert t.endswith("by model: Qwen3-8B, likelihood-ratio P = 0.23; Sailor2-8B-Chat, not estimable; "
+                      "Vistral-7B-Chat, too few L3 answers to fit, n = 4")
+
+
+def test_reword_keys_refuses_a_changed_value():
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("reword_keys", ROOT / "scripts" / "analysis" / "reword_keys.py")
+    rw = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rw)
+    old = {"a": {"value": 0.1, "display": "0,100"}, "t": {"value": "x (1, 1)", "display": "x (1, 1)"},
+           "u": {"value": "P = 0.23", "display": "P = 0.23"},
+           "b": {"value": True, "display": "supported"}}
+    new = {"a": {"value": 0.1, "display": "0,1"}, "t": {"value": "y: 1", "display": "y: 1"},
+           "u": {"value": "P = 0.24", "display": "P = 0.24"},
+           "b": {"value": False, "display": "not supported"}}
+    assert rw.changes(old, new) == (["a", "t"], ["u", "b"])
 
 
 def _mcq_frame():
@@ -242,7 +268,7 @@ def test_rq3_summary_ranges_and_decision_texts():
     s = rm.rq3_summary(rq3)
     assert s["u_agree_c050"] == (0.1, 0.2) and s["u_disagree_c050"] == (0.3, 0.4)
     assert s["ltt_cov_disagree"] == (0.2, 0.5) and s["regime_b_bound"] == (0.1, 0.3)
-    assert "Vistral-7B-Chat (disagree group" in s["dr4_text"] and "Vistral-7B-Chat" in s["dr5_text"]
+    assert "(the disagreement group of Vistral-7B-Chat)" in s["dr4_text"] and "Vistral-7B-Chat" in s["dr5_text"]
     assert s["regime_b_text"] == "not acceptable for Vistral-7B-Chat"
 
 

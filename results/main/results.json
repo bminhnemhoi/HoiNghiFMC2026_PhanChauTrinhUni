@@ -7591,8 +7591,8 @@
    0.038
   ],
   "n_models": 2,
-  "dr4_text": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)",
-  "dr5_text": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)",
+  "dr4_text": "applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms (the agreement group of Qwen3-8B and the agreement group of Sailor2-8B-Chat)",
+  "dr5_text": "applied: the layer was not useful for the disagreement group of Qwen3-8B and Sailor2-8B-Chat (certified coverage below 0.30)",
   "regime_b_text": "not acceptable for Qwen3-8B"
  },
  "drift": {
@@ -7825,7 +7825,7 @@
     }
    }
   },
-  "model_text": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)",
+  "model_text": "natural-spline logistic regression of L3 on months, 3 df, by model: Qwen3-8B, too few L3 answers to fit, n = 1; Sailor2-8B-Chat, likelihood-ratio P = 0.23; Vistral-7B-Chat, too few L3 answers to fit, n = 4",
   "latest_bias": {
    "n_atoms_eligible": 322,
    "n_atoms": 138,
@@ -8391,7 +8391,7 @@
     "above_zero": true
    }
   ],
-  "text": "dependent on an analysis choice: the registered rule rejected, but the symmetric strict L4 had a lower limit of Δ at or below zero"
+  "text": "dependent on an analysis choice: the registered rule rejected the null hypothesis, but the symmetric strict L4 had a lower limit of Δ at or below zero"
  },
  "timings": {
   "collect": 2.1,

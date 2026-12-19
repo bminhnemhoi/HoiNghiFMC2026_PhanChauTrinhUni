@@ -6,7 +6,7 @@
 
 **Research design and task (TRIPOD-LLM categories).** Research design: LLM evaluation, with a new evaluation method (value-level attribution of non-concordant answers with a decoy control). The study is not an evaluation in a healthcare setting, does not develop or fine-tune a model, and uses no patient data. LLM tasks: short-answer question answering, multiple-choice question answering (classification) and question answering with retrieved passages.
 
-**Status codes.** *Reported*: written in the manuscript now. *After main runs*: the design is reported; the values are registry placeholders that analysis code fills after the main runs. *After co-author check*: values come from the sample checks pre-specified in Addendum {{=4}}. *Not applicable*: the item does not apply to this design (reason given). *TODO*: still to be written.
+**Status codes.** *Reported*: written in the manuscript now. *After main runs*: the design is reported; the values are registry placeholders that analysis code fills after the main runs. *After co-author check*: the sample checks pre-specified in Addendum {{=4}} were not completed before unlocking; the fallback statement of Annex A is reported instead. *Not applicable*: the item does not apply to this design (reason given). *TODO*: still to be written.
 
 ---
 
@@ -95,8 +95,8 @@
 - **Status:** TODO: state the issue dates of the oldest and newest corpus documents and the range of version dates of the foreign records, generated from the frozen manifest and the counterpart store, in Table 2 or Multimedia Appendix 3, §1.4 (placeholder there).
 
 ### 5d. Pre-processing and quality checking
-- **Where:** Methods, Recommendation Atoms and Verbatim Verification (span verification by code, context check, extraction quality and DR1); Decoys (plausibility rating and regeneration); Question Sets (code checks, AI ambiguity audit, errata after the freezes); Verification Protocol (AI audits, checks by code, student co-author sample checks); Results, Data Quality. In full: Multimedia Appendix 3, §2.2 to §2.4, §4.2, §5 and §6; Multimedia Appendix 5, §4 to §7.
-- **Status:** Reported for the pre-run checks; the post-run label audit after main runs; the co-author results after co-author check.
+- **Where:** Methods, Recommendation Atoms and Verbatim Verification (span verification by code, context check, extraction quality and DR1); Decoys (plausibility rating and regeneration); Question Sets (code checks, AI ambiguity audit, errata after the freezes); Verification Protocol (AI audits, checks by code, planned student co-author sample checks (not completed)); Results, Data Quality. In full: Multimedia Appendix 3, §2.2 to §2.4, §4.2, §5 and §6; Multimedia Appendix 5, §4 to §7.
+- **Status:** Reported for the pre-run checks; the post-run label audit after main runs; the co-author check not completed (fallback statement).
 
 ### 5e. Missing and imbalanced data; reasons for omitting data
 - **Where:** Methods, Other Analyses and Multimedia Appendix 6, §10 (missing data); Methods, Decoys (atoms without an acceptable decoy excluded from H1 and H2); Results, Corpus, Atoms and Questions (removed questions) and Multimedia Appendix 3, §5.1; Methods, H1 (Primary) and Certified Abstention (RQ3) (grader-validation, indistinguishable and pilot exclusions); Methods, Preregistration and Deviations (DR6 cuts); Methods, H2, H3 and H4 (the run set over-represents conflict atoms) and Multimedia Appendix 6, §5.3 (weighted analyses exploratory).
@@ -127,16 +127,16 @@
 - **Status:** Reported for the design; values after main runs.
 
 ### 7b. Relevance of the metrics to the downstream task; correlation with human evaluation
-- **Where:** Introduction and Discussion (what a non-concordant value means for a learner); Methods, Verification Protocol (student co-author labels compared with the grader and with the AI reference labels; Multimedia Appendix 5, §6); Results, Data Quality and Multimedia Appendix 5, §7.
-- **Status:** Reported for the design; agreement values after co-author check.
+- **Where:** Introduction and Discussion (what a non-concordant value means for a learner); Methods, Verification Protocol (planned comparison of student co-author labels with the grader and the AI reference labels, not done because the check was not completed; Multimedia Appendix 5, §6); Results, Data Quality and Multimedia Appendix 5, §7.
+- **Status:** Reported for the design; no human agreement values (co-author check not completed; fallback statement).
 
 ### 7c. Outcome definition, how predictions were computed, date of inference for closed models
 - **Where:** Methods, H1 (Primary) (formulas for π_f, π_d, Δ and E; estimators) and Outcome Indicators; Rule-Based Grading (deterministic code); Exploratory Arm (Message Batches API, pinned model identifiers); Results, Model Runs; Multimedia Appendix 4, §5 and §7.
 - **Status:** Reported for the design. TODO after main runs: date of the commercial-model batches (Multimedia Appendix 4, §7).
 
 ### 7d. Subjective assessment: assessors, instructions, agreement
-- **Where:** Methods, Verification Protocol (AI audits with written checklists, two passes and an AI adjudicator; student co-authors of medicine and odonto-stomatology, not physicians, with a written guide); Results, Data Quality; in full in Multimedia Appendix 5, §4 and §6 (procedures) and §7 (results, including human–human agreement on shared items).
-- **Status:** Reported for the AI audits; human results after co-author check.
+- **Where:** Methods, Verification Protocol (AI audits with written checklists, two passes and an AI adjudicator; planned checks by student co-authors of medicine and odonto-stomatology, not physicians, with a written guide; not completed); Results, Data Quality; in full in Multimedia Appendix 5, §4 and §6 (procedures) and §7 (results, including human–human agreement on shared items).
+- **Status:** Reported for the AI audits; no human results (co-author check not completed; fallback statement).
 
 ### 7e. Comparison with other LLMs, humans and benchmarks
 - **Where:** Methods, Statistical Analysis (per-model estimates; decoy baseline); Exploratory Arm (descriptive comparison with two commercial models, no test); Discussion, Comparison With Prior Work; Table 1; Multimedia Appendix 1, §2; Multimedia Appendix 6, §13 (commercial-arm results on shared atoms). No comparison with human answers was made.
@@ -147,8 +147,8 @@
 - **Status:** Reported (grading rules, test cases and audit prompts to be generated into Multimedia Appendix 5).
 
 ### 8b. Number of annotators, share labeled more than once, agreement
-- **Where:** Methods, Verification Protocol (every audited item checked by two AI passes and adjudicated); Multimedia Appendix 5, §6 ({{cosample.a_both|en}} atoms and {{cosample.b_both|en}} responses checked by both student co-authors) and §7 (agreement of the AI passes before adjudication); Results, Data Quality.
-- **Status:** Reported for the AI audits; human agreement after co-author check.
+- **Where:** Methods, Verification Protocol (every audited item checked by two AI passes and adjudicated); Multimedia Appendix 5, §6 ({{cosample.a_both|en}} atoms and {{cosample.b_both|en}} responses planned for both student co-authors; not completed) and §7 (agreement of the AI passes before adjudication); Results, Data Quality.
+- **Status:** Reported for the AI audits; no human agreement (co-author check not completed; fallback statement).
 
 ### 8c. Background of annotators; models used in labeling
 - **Where:** Methods, Verification Protocol (Claude agents of the same model family as the extraction agents, with correlated errors; student co-authors, not physicians); Rule-Based Grading (Claude extraction for responses with several candidate values; Claude reference labels); AI Use Disclosure; Multimedia Appendix 5, §1.3, §4 and §6.
@@ -173,7 +173,7 @@
 - **Status:** Reported for the design; hours and costs after main runs.
 
 ### 13. Ethical approval
-- **Where:** Methods, Ethical Considerations (no human participants or patient data; the sample checks are done by authors).
+- **Where:** Methods, Ethical Considerations (no human participants or patient data).
 - **Status:** Reported in part. TODO: authors confirm whether their institutions require a formal exemption statement.
 
 ### 14a. Funding

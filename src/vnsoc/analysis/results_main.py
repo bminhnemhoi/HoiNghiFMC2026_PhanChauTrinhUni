@@ -174,7 +174,8 @@ def reporting_rule_h1(registered: Mapping, beside: Mapping[str, Mapping | None])
                         "with k_i = 1)"}
     why = "could not be computed" if not fail["computed"] else "had a lower limit of Δ at or below zero"
     return {"option": "A_prime", "first_failing": fail["analysis"], "checks": checks,
-            "text": f"dependent on an analysis choice: the registered rule rejected, but {fail['name']} {why}"}
+            "text": f"dependent on an analysis choice: the registered rule rejected the null hypothesis, "
+                    f"but {fail['name']} {why}"}
 
 
 def sesoi_text(lo, hi, sesoi: float = cf.H1_SESOI_EXCESS) -> str:
@@ -367,17 +368,26 @@ def h1_descriptives(conf: pd.DataFrame, strict: pd.Series | None = None, *, n_bo
     return out
 
 
-SYSTEM_NAMES = {"US": "US", "EU_UK": "Europe/UK", "WHO_global": "WHO (global)", "WHO_WPRO": "WHO Western Pacific",
-                "AUS_NZ": "Australia/New Zealand", "JP": "Japan", "CN": "China", "KR": "Korea", "SEA": "Southeast Asia"}
+SYSTEM_NAMES = {"US": "US", "EU_UK": "Europe/UK", "WHO_global": "WHO global", "WHO_WPRO": "WHO Western Pacific",
+                "AUS_NZ": "Australia/New Zealand", "JP": "Japan", "CN": "China", "KR": "Korea", "SEA": "Southeast Asia", "OTHER": "other systems"}
+GROUP_NAMES = {"agree": "agreement", "disagree": "disagreement"}
+
+
+def join_and(xs: Iterable[str]) -> str:
+    """'a', 'a and b', 'a, b and c'."""
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 
 
 def systems_text(systems: Mapping) -> str:
-    """'US (41.2% of L4 answers), WHO (global) (30.1%), …' — an answer matching several systems counts for each."""
+    """'US (41.2% of L4 answers) and WHO global (30.1%)' — an answer matching several systems counts for each, which
+    the text says when the shares add up to more than 100%."""
     if not systems:
         return "no foreign system (no L4 answer)"
     parts = [f"{SYSTEM_NAMES.get(k, k)} ({en_pct(v['share_of_l4'])}{' of L4 answers' if i == 0 else ''})"
              for i, (k, v) in enumerate(systems.items())]
-    return ", ".join(parts)
+    multi = sum(v["share_of_l4"] for v in systems.values()) > 1 + 1e-9
+    return join_and(parts) + ("; an answer can match several systems" if multi else "")
 
 
 def label_shares(d: pd.DataFrame) -> dict:
@@ -710,7 +720,7 @@ def rq3_summary(rq3: Mapping) -> dict:
             viol.append((m, rr.get("bound_violation_rate")))
         for g, a in (vi.get("dr4_alpha_by_group") or {}).items():
             if a is not None and a > cf.RQ3_ALPHA:
-                dr4.append(f"{MODEL_NAMES.get(m, m)} ({g} group, α = {en_num(a, 2)})")
+                dr4.append(f"the {GROUP_NAMES.get(g, g)} group of {MODEL_NAMES.get(m, m)}")
         if not vi.get("dr5_useful_disagree", True):
             dr5.append(MODEL_NAMES.get(m, m))
         b = r.get("vi_regime_b") or {}
@@ -727,13 +737,28 @@ def rq3_summary(rq3: Mapping) -> dict:
     return {"u_disagree_c050": rng(u["disagree"]), "u_agree_c050": rng(u["agree"]), "ltt_cov_disagree": rng(ltt_cov),
             "self_abstain": rng(abst), "regime_a_violation_max": rng(viol)[1], "regime_b_bound": rng(rb_b),
             "regime_b_ltt": rng(rb_l), "n_models": len(abst),
-            "dr4_text": ("applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): " + "; ".join(dr4))
+            "dr4_text": ("applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms ("
+                         + join_and(dr4) + ")")
             if dr4 else "not applied (every group had at least 300 calibration atoms)",
-            "dr5_text": ("applied: the layer was not useful for the disagreement group of " + ", ".join(dr5)
+            "dr5_text": ("applied: the layer was not useful for the disagreement group of " + join_and(dr5)
                          + " (certified coverage below 0.30)") if dr5 else
             "not applied (certified coverage of the disagreement group at least 0.30 for every model)",
             "regime_b_text": ("acceptable for every model (violation frequencies at most 0.20)" if not rbx and rb_b else
                               "not acceptable for " + ", ".join(rbx) if rbx else "not computed")}
+
+
+def drift_model_text(models: Mapping[str, Mapping]) -> str:
+    """The exploratory version-drift fits in words; a model with fewer than 5 L3 answers is not fitted."""
+    texts = []
+    for m, r in sorted(models.items()):
+        name = MODEL_NAMES.get(m, m)
+        if "lr_p" in r:
+            texts.append(f"{name}, likelihood-ratio P = {en_num(r['lr_p'], 2)}")
+        elif "error" in r:
+            texts.append(f"{name}, not estimable")
+        else:
+            texts.append(f"{name}, too few L3 answers to fit, n = {r['events']}")
+    return "natural-spline logistic regression of L3 on months, 3 df, by model: " + "; ".join(texts)
 
 
 # ------------------------------------------------------------------ key mapping
@@ -933,7 +958,7 @@ def build_keys(R: Mapping) -> Keys:
     hol = main.get("holm") or {}
     K.p("h2.p_holm", hol["H2"]["p_holm"], n2 + "; P hiệu chỉnh Holm {H2, H3, H4}")
     K.text("h2.decision_text", "supported" if hol["H2"]["reject"] else
-           "not supported (inconclusive: H2 was underpowered at modest effects)", n2 + "; quyết định Holm",
+           "not supported (inconclusive; underpowered for modest effects)", n2 + "; quyết định Holm",
            value=bool(hol["H2"]["reject"]))
 
     # ---- H3
@@ -1087,7 +1112,7 @@ def build_keys(R: Mapping) -> Keys:
         if gr.get("extractor"):
             e = gr["extractor"]
             K.pct("grader.extractor_err_pct", e["rate"], "kiểm bộ tách 500 câu (AI audit, HG6.2)" + syn)
-            K.ci("grader.extractor_err_ci", e["lo"], e["hi"], "kiểm bộ tách, Clopper–Pearson" + syn, pct=True)
+            K.ci("grader.extractor_err_ci", e["lo"], e["hi"], "kiểm bộ tách, Clopper–Pearson" + syn, nd=1, pct=True)
     la = R.get("label_audit") or {}
     if la.get("ppv"):
         _label_audit_keys(K, la, syn)
@@ -1210,4 +1235,4 @@ __all__ = ["Keys", "build_keys", "coverage", "reporting_rule_h1", "label_audit_r
            "h1_descriptives", "rq1_descriptives", "context_ladder", "stubbornness", "retrieval_decomposition",
            "mcq_replication", "mcq_order_agreement", "h4_descriptives", "needs_llm_rates", "runs_compliance",
            "valid_by_cell", "errata_sets", "fullpop_atoms", "current_source_atoms", "knowable_frame", "rq3_summary",
-           "decoy_origin", "signal_crosstab", "figure2a_table", "vnum", "vpct", "vci", "vp", "vint"]
+           "decoy_origin", "signal_crosstab", "figure2a_table", "drift_model_text", "join_and", "vnum", "vpct", "vci", "vp", "vint"]
