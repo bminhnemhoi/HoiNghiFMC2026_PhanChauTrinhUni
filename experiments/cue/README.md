@@ -72,7 +72,18 @@ Items in ascending `atom_id` order, one `random.Random(20261223)`. A donor share
 the item. The build stops if an item has no eligible donor or if the assignment digest differs from the check value in
 `configs/cuespec.yaml` (`px.check_sha256`).
 
+## Runner (added 24 December 2026; tested with a fake server only, never run on a GPU)
+
+| File | Content |
+| --- | --- |
+| `run_cue.py` | Runs one model on a local Ollama server. Refuses a study request until the sentences are approved, the plan record exists and is valid, and inputs, engine, model and GPU are the fixed ones |
+| `RUNBOOK.md` | The commands for the author, in order |
+| `plan_filed.json` | The plan record. **It does not exist. Only the author writes it**, after the plan is on record |
+| `src/vnsoc/run/cuegate.py` | Reader of the plan record (standard library only) |
+| `kaggle/cue_kernel.py` | Kaggle T4 x2 kernel template; `scripts/kaggle_t4.py render-cue` fills it (mode `check` or `run`) |
+| `tests/test_cue_runner.py` | Tests of the four files above |
+
 ## Not in this folder
 
-The Kaggle runner, the kernel script, the plan-filed gate, the hash list of the session and the analysis code are
-separate files. `configs/registered_inputs.yaml` gets no line for this experiment.
+The hash list of the session and the analysis code are separate files. `configs/registered_inputs.yaml` gets no
+line for this experiment.

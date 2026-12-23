@@ -1,5 +1,7 @@
 # Cue session: fixed design (experiment id `cue`)
 
+> **Sections 7 to 9 are behind the code (24 December 2026).** `configs/cuespec.yaml` now carries two AI recommendations that wait for the author: the guideline-interval condition and the 98.75% level of the A/A control. The text below still describes the earlier rule. Update it before the plan is filed (D113).
+
 AI-written, 23 December 2026. Design only; nothing was run. D1 to D9 are taken as given. "Measured" = computed today from frozen and registered files; no model output was read.
 
 ## 1. Purpose and limits

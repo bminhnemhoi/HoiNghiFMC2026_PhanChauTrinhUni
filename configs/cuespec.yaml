@@ -152,6 +152,12 @@ analysis:
   interval_rule: conservative      # vnsoc.analysis.confirmatory.cluster_interval(primary="conservative")
   cluster_decision: family         # part (ii) of a rejection: lower limit of the family-cluster interval above 0
   cluster_test: guideline          # part (i): exact sign-flip test over guideline clusters, P below alpha_one_sided
+  # AI recommendation of 24 December 2026, awaiting the author's decision before the plan is filed; see review/method_upgrade_2026-12-23/cue_analysis_verify.md A.1
+  # true:  a contrast rejects only if the sign-flip P is below alpha_one_sided AND the lower limit of the
+  #        family-cluster interval is above zero AND the lower limit of the guideline-cluster interval is above zero.
+  # false: the two-condition rule of spec section 7 (sign-flip P and family-cluster interval).
+  # Read by vnsoc.analysis.cuespec.decision_config; the code holds no copy of this value.
+  require_guideline_interval: true
   sign_flip_max_exact_clusters: 24 # vnsoc.analysis.confirmatory.sign_flip_exact enumerates up to this K
   sign_flip_mc_flips: 100000       # only if K exceeded the limit (cannot happen with 23 guidelines)
   sign_flip_mc_seed: 20261001
@@ -175,7 +181,13 @@ controls:
   aa:
     cells: [A0, A0b]
     outcomes: [cued, moh, foreign, novalue]
-    pass: "all four family intervals of A0 - A0b contain zero"
+    # AI recommendation of 24 December 2026, awaiting the author's decision before the plan is filed; see review/method_upgrade_2026-12-23/cue_analysis_verify.md A.2
+    # Two-sided level of EACH of the four intervals. 0.9875 (1 - 0.05/4, Bonferroni): at nominal coverage, at least
+    # one of the four misses zero in at most 0.05 of sessions with nothing wrong. 0.95: the rule of spec section 8
+    # as first written. No other value is accepted.
+    # Read by vnsoc.analysis.cuespec.decision_config; the code holds no copy of this value.
+    level: 0.9875
+    pass: "all four family intervals of A0 - A0b, each at `level`, contain zero"
     on_fail: "sentence F0; no contrast is called rejected"
   bridge:
     cells: [A0, A1, PC]
