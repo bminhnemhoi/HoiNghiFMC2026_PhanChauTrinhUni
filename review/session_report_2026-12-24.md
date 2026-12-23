@@ -18,7 +18,7 @@ Người lập: trợ lý AI (Claude Opus 5.6), lúc 04:50 ngày 24/12/2026, sau
 
 ## 2. Kiểm tra lúc lưu
 
-- **Test:** 2.600 trên 2.601 test qua, không test nào lỗi hay bị bỏ qua (chạy thành các phần song song, 04:27–04:48). Test cuối cùng, `test_driver_under_a_plan_filed_before_the_session`, còn đang chạy khi lưu bản này.
+- **Test:** 2.601 trên 2.601 test qua, không test nào lỗi hay bị bỏ qua (toàn bộ bộ test, chia năm phần, 04:27–04:54).
 - **Sổ số liệu:** 1.997 số; `numbers verify` báo đúng 34 chỗ trống, đều là `ext.*` chờ chấm phần mở rộng; không có số gõ tay.
 - **Tệp đăng ký:** băm của hai nhóm "analysis" và "runs" không đổi; `data/frozen/`, `prereg/` không bị sửa.
 - **Mã:** ruff qua. **Kế hoạch:** hợp lệ, 88 task.
@@ -50,4 +50,8 @@ Người lập: trợ lý AI (Claude Opus 5.6), lúc 04:50 ngày 24/12/2026, sau
 ## 5. Bản sao an toàn
 
 - Git: nhánh `t8/gpu-cue-session` (PR #28).
-- Bản chép các tệp chưa commit lúc 04:25: `C:\Users\Admin\vnsoc_backup\2026-12-24_0425`.
+- Ổ C, thư mục `C:\Users\Admin\vnsoc_backup\2026-12-24_0425`:
+  - `repo_all_branches.bundle`: toàn bộ lịch sử git (khôi phục: `git clone repo_all_branches.bundle <thư mục>`);
+  - `data_runs/`: đầu ra mô hình, 239 tệp, 417 MB, khớp số tệp và số byte với bản gốc; phần làm mù khớp SHA-256. Quy tắc làm mù áp dụng cho cả bản sao: không mở `data_runs/extension/` và `data_runs/backup_D104/`;
+  - các tệp chưa commit lúc 04:25.
+- Chưa sao lưu: `data/raw`, `data/interim`, `data/processed`, `data/cache` (không nằm trong git, chỉ có trên ổ D).
