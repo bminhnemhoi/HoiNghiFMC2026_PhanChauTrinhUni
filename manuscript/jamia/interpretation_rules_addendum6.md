@@ -32,7 +32,7 @@
 - **E1 not supported:** the method (a decoy and a strict rule fixed in advance) and the effect of the exact passage become the main messages, and the Discussion states that simpler counting would have reported a foreign default.
 - **E2 not supported because the gain is large:** the sentence "the prompt is the weaker safeguard" is limited to the three models of the main study.
 
-<!-- Additions of 24 December 2026 (docs/DECISIONS.md, D108), written after a review by Trong Hieu Ngo (issue #27, 23 December 2026; AI-assisted, checked against the analysis code at commit 01b4dbf with synthetic data only). At that time the raw outputs of the extension models existed ungraded; code had read their request ids, prompt hashes and done_reason fields (receipt check, re-send of cut-off answers); no answer text had been read, parsed or graded. The sentences of the sections above stay as written unless a point below says "replaces". -->
+<!-- Additions of 24 December 2026 (docs/DECISIONS.md, D108), written after a review by Trong Hieu Ngo (issue #27, 23 December 2026; AI-assisted, checked against the analysis code at commit 01b4dbf with synthetic data only). At that time the raw outputs of the extension models existed ungraded; for the four models run on the laptop, code had decoded every row and used its request id, its error and done_reason fields and whether an answer was present (re-send of cut-off answers, D104); no answer text had been displayed, parsed or graded, and the receipt check of prompt hashes had not been run (corrected in D113). The sentences of the sections above stay as written unless a point below says "replaces". -->
 
 ## Additions Made Before Grading (Decision D108)
 

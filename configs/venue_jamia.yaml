@@ -1,11 +1,19 @@
-# Giới hạn làm việc của bản ngắn manuscript/jamia/main.md (D103: nhắm IJMI; DR12 loại JAMIA khi không có bác sĩ).
-# Chưa đọc được hướng dẫn tác giả của IJMI (trang nhà xuất bản chặn truy cập tự động): các số dưới đây lấy theo bài
-# Research and Applications của JAMIA (tra 16/12/2026) và phải sửa khi tác giả chép hướng dẫn của IJMI.
+# Giới hạn của bản ngắn manuscript/jamia/main.md (D103: nhắm IJMI; DR12 loại JAMIA khi không có bác sĩ).
+# Nguồn của bốn số dưới đây: Hiếu (Trong Hieu Ngo) đọc hướng dẫn tác giả chính thức của IJMI ngày 23/12/2026
+# và báo ở GitHub issue #27: tóm tắt 300 từ, thân bài 3.000 từ, 4 hình, 5 bảng, kèm một bảng tóm tắt
+# 2–4 gạch đầu dòng cho mỗi cột ("what was already known on the topic" / "what this study added to our knowledge").
+# Ghi chú có chữ ký của Hiếu sẽ nằm ở review/hieu/journal_fees.md (ngày 24/12/2026 chưa có trong repo).
+# Người viết bản ngắn là AI và không tự đọc hướng dẫn: các số này theo lời Hiếu cho đến khi có ghi chú đó.
+# CÒN PHẢI XÁC NHẬN từ hướng dẫn: (1) các tiêu đề của tóm tắt, abstract_headings dưới đây vẫn theo bài
+# Research and Applications của JAMIA (tra 16/12/2026); (2) kiểu trình bày tài liệu tham khảo; (3) tên loại bài;
+# (4) bảng tóm tắt có tính vào 5 bảng và vào 3.000 từ hay không (scripts/build_jamia.py không đếm nó vì nó nằm sau body:end).
+# Bản ngắn giữ thân bài không quá 2.850 từ để dành 150 từ cho các câu trong ngoặc vuông của nghiên cứu mở rộng
+# (điền sau khi chấm). Nhật ký cắt: review/ijmi_2026-12-24/cut_log.md.
 journal: International Journal of Medical Informatics
 article_type: Research paper   # kiểm lại tên loại bài trên trang tạp chí
-body_words_max: 4000        # từ BACKGROUND AND SIGNIFICANCE đến CONCLUSION; không tính bảng, chú thích hình, tài liệu tham khảo
-abstract_words_max: 250
-tables_max: 4
-figures_max: 6
+body_words_max: 3000        # từ BACKGROUND AND SIGNIFICANCE đến CONCLUSION; không tính bảng, chú thích hình, tài liệu tham khảo
+abstract_words_max: 300
+tables_max: 5
+figures_max: 4
 abstract_headings: [Objective, Materials and Methods, Results, Discussion, Conclusion]
 addendum6_deposit: {year: 2026, month: 12, day: 16}   # ngày OSF ghi (prereg/addenda/addendum_6_filed.json)
