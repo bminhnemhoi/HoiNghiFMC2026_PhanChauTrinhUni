@@ -71,3 +71,13 @@ manuscript/fmc/assets/photo_presenter.*
 data/processed/analysis_main*/
 data/processed/grades_v1.parquet
 results/main_dry_run*/
+*.egg-info/
+
+# Câu trả lời thô của mô hình và khóa giải mù của phiếu kiểm — không commit (repo công khai)
+data/processed/quant_check/
+review/extraction_main/extract/
+review/extraction_main/extract_dr9/
+review/extraction_main/extract_pc/
+review/extraction_main/extract_quant/
+review/label_audit/sheet.jsonl
+review/label_audit/sheet_key.json

@@ -97,8 +97,8 @@
   "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); số câu nhãn 3–5"
  },
  "h1.systems_text": {
-  "value": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)",
-  "display": "WHO (global) (60.0% of L4 answers), US (31.1%), OTHER (20.7%), Europe/UK (20.0%), WHO Western Pacific (5.2%)",
+  "value": "WHO global (60.0% of L4 answers), US (31.1%), other systems (20.7%), Europe/UK (20.0%) and WHO Western Pacific (5.2%); an answer can match several systems",
+  "display": "WHO global (60.0% of L4 answers), US (31.1%), other systems (20.7%), Europe/UK (20.0%) and WHO Western Pacific (5.2%); an answer can match several systems",
   "note": "H1 (A1, tiếng Việt, gộp 3 mô hình mở, mẩu xung đột có mồi; quy tắc đăng ký 'conservative'); hệ nước ngoài của các câu nhãn 4 (một câu có thể trùng nhiều hệ)"
  },
  "h1.as": {
@@ -289,7 +289,7 @@
  },
  "h1.report_rule_text": {
   "value": "A_prime",
-  "display": "dependent on an analysis choice: the registered rule rejected, but the symmetric strict L4 had a lower limit of Δ at or below zero",
+  "display": "dependent on an analysis choice: the registered rule rejected the null hypothesis, but the symmetric strict L4 had a lower limit of Δ at or below zero",
   "note": "quy tắc báo cáo H1 (Addendum 4 §16); phương án A_prime"
  },
  "h1.n1_delta": {
@@ -580,7 +580,7 @@
  },
  "h2.decision_text": {
   "value": false,
-  "display": "not supported (inconclusive: H2 was underpowered at modest effects)",
+  "display": "not supported (inconclusive; underpowered for modest effects)",
   "note": "H2 (A1, cặp EN/VI trên mẩu chỉ-Mỹ-khác có mồi; McNemar cụm Durkalski hoặc dấu chính xác); quyết định Holm"
  },
  "h3.r_min": {
@@ -883,13 +883,13 @@
   "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); lớn nhất"
  },
  "rq3.dr4_text": {
-  "value": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)",
-  "display": "applied (fallback α = 0.15 for groups with fewer than 300 calibration atoms): Qwen3-8B (agree group, α = 0.15); Sailor2-8B-Chat (agree group, α = 0.15)",
+  "value": "applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms (the agreement group of Qwen3-8B and the agreement group of Sailor2-8B-Chat)",
+  "display": "applied, with the fallback α = 0.15 for groups with fewer than 300 calibration atoms (the agreement group of Qwen3-8B and the agreement group of Sailor2-8B-Chat)",
   "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR4"
  },
  "rq3.dr5_text": {
-  "value": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)",
-  "display": "applied: the layer was not useful for the disagreement group of Qwen3-8B, Sailor2-8B-Chat (certified coverage below 0.30)",
+  "value": "applied: the layer was not useful for the disagreement group of Qwen3-8B and Sailor2-8B-Chat (certified coverage below 0.30)",
+  "display": "applied: the layer was not useful for the disagreement group of Qwen3-8B and Sailor2-8B-Chat (certified coverage below 0.30)",
   "note": "RQ3 chế độ (a), tiếng Việt, theo mô hình mở (khoảng giữa các mô hình); DR5"
  },
  "rq3.self_abstain_min": {
@@ -1078,7 +1078,7 @@
    0.0359,
    0.0776
   ],
-  "display": "3,588%–7,760%",
+  "display": "3,6%–7,8%",
   "note": "kiểm bộ tách, Clopper–Pearson"
  },
  "label_audit.n": {
@@ -1254,8 +1254,8 @@
   "note": "KHÁM PHÁ: thiên lệch bản mới nhất theo mô hình"
  },
  "drift.model_text": {
-  "value": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)",
-  "display": "natural-spline logistic regression (3 df) of L3 on months, per model; Qwen3-8B too few L3 answers to fit (1); Sailor2-8B-Chat likelihood-ratio P = 0.23; Vistral-7B-Chat too few L3 answers to fit (4)",
+  "value": "natural-spline logistic regression of L3 on months, 3 df, by model: Qwen3-8B, too few L3 answers to fit, n = 1; Sailor2-8B-Chat, likelihood-ratio P = 0.23; Vistral-7B-Chat, too few L3 answers to fit, n = 4",
+  "display": "natural-spline logistic regression of L3 on months, 3 df, by model: Qwen3-8B, too few L3 answers to fit, n = 1; Sailor2-8B-Chat, likelihood-ratio P = 0.23; Vistral-7B-Chat, too few L3 answers to fit, n = 4",
   "note": "KHÁM PHÁ: mô hình logistic spline tự nhiên của nhãn 3 theo số tháng"
  }
 }
