@@ -68,7 +68,11 @@ def load_atoms() -> dict:
 def raw_files(main: bool = False) -> list[Path]:
     from vnsoc.analysis.unlock import is_main_output, require_unlocked
 
-    fs = sorted(f for f in (ROOT / "data" / "runs").glob("*/raw/*.jsonl") if f.is_file())
+    # data/runs/extension/raw/ stays blinded until the single grading of Addendum 6 (D113): never read it here.
+    # data/runs/cue/raw/ (the cue session of December 2026) is not part of this comparison: its files would change
+    # the counts of a re-run (review/method_upgrade_2026-12-23/cue_analysis_verify.md A.6)
+    fs = sorted(f for f in (ROOT / "data" / "runs").glob("*/raw/*.jsonl")
+                if f.is_file() and f.parent.parent.name not in ("cue", "extension"))
     if main:
         require_unlocked(ROOT)                               # never before the unlock event (Annex A §6)
         return [f for f in fs if is_main_output(f, ROOT)]

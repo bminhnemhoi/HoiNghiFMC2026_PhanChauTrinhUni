@@ -334,3 +334,15 @@
 - 2026-12-23T21:27:31+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-23T21:39:29+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T00:20:00+07:00 · Kaggle GPU: kernel riêng tư `vnsoc-smoke-t4` (T4×2, chỉ câu hỏi ngoài nghiên cứu: 20 câu smoke, 30 câu CAL, 10 câu viết dài; gói mã riêng tư `vnsoc-bundle` dựng từ commit `1eb89fb`), đẩy 21:55 ngày 23/12 với `-t 3600`, chờ hàng đợi khoảng 30 phút, chạy 11,3 phút, trạng thái `COMPLETE`, không bước nào lỗi. **Giờ GPU: 0,19 giờ** (quota trước 0,00/30,00; sau 0,19/30,00; làm mới 2026-12-26). Chi phí 0 USD. Đo được: Ollama 0.40.16 cài 27 giây; cả ba mô hình khớp pin (phiên bản, manifest hoặc manifest_alt, trọng số, template), nạp trọn VRAM một T4; tốc độ ra 36,6–48,2 token/giây; lặp lại ngay giống hệt 13/15 câu, đổi thứ tự giống hệt 58/60 câu; quy tắc tiền tố 128/256 token chỉ đúng 7/30 câu; `_debug_render_only` trả prompt đã dựng 60/60. llama-cpp-python 0.3.37 (wheel cu132) chạy GPU: số token khớp 60/60 câu, log-xác suất ép theo đáp án lệch Ollama trung vị 1,4e-7 đến 1,7e-3, đáp số đúng xếp hạng nhất 89/90 câu CAL. Bản ghi đầy đủ: `data/runs/kaggle/vnsoc-smoke-t4/` (không commit); tóm tắt: `review/method_upgrade_2026-12-23/smoke_t4_result.md`.
+- 2026-12-24T00:41:57+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:01:37+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:13:00+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:13:36+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:18:03+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:19:31+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:34:37+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T02:47:16+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T03:04:23+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T03:17:20+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T03:29:20+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T04:50:00+07:00 · Lưu kết quả phiên 23–24/12 (Claude Fable 5.2 dừng vì hết hạn mức; Claude Opus 5.6 kiểm và lưu): biên bản `review/session_report_2026-12-24.md`, bàn giao `docs/HANDOFF.md` §25, quyết định D110–D113. Không thêm giờ GPU, không thêm chi phí API.
