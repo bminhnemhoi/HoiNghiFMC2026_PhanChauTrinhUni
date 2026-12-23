@@ -324,3 +324,12 @@
 - 2026-12-16T16:00:05+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-16T22:48:56+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-19T03:37:33+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T18:55:44+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T20:27:51+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T20:30:12+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T20:54:00+07:00 · Kaggle: kernel CPU riêng tư `vnsoc-timeout-probe` (không GPU, không dữ liệu, 0 giờ quota GPU), đẩy với `-t 120`. Đo được: phiên bị cắt ở 120 giây có trạng thái `CANCEL_ACKNOWLEDGED`; tệp đã ghi vào `/kaggle/working/out/` trước giới hạn (heartbeat tới giây 120) và log vẫn lấy về được bằng `kaggle kernels output`. Quota GPU trước đó: 0,00/30,00 giờ, làm mới 2026-12-26.
+- 2026-12-23T21:00:55+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:15:01+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:20:10+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:27:31+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:39:29+07:00 · nén ngữ cảnh (auto); đang làm: không
