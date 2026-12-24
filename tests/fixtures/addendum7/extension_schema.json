@@ -1,0 +1,748 @@
+{
+ "_note": "Column names and types of the two graded extension tables. The tables did NOT exist on 24 December 2026 (the extension answers were ungraded), so nothing was read: an AI agent (Claude) derived the columns by running the registered code on synthetic answers to eight H1 items (tests/addendum7_frames.derive_extension_schema: extension.grade, extension.outcomes and the write call frame.to_parquet(path) of scripts/analysis/extension.py l.116 and l.117) and reading the schema of the result. 'arrow' and 'pandas' hold when some answer has no label (a failed request or an answer waiting for extraction); 'arrow_complete' and 'pandas_complete', where given, hold when every answer has a label. 'depends_on_rows' says why a type can differ on the real tables; code that reads them must not rely on such a type (use pd.to_numeric on label, notna() on error). 'main_file' is the type of the same column in the main-study file where it differs. The real tables are compared with this file by a test once they exist. No person has checked this file.",
+ "derived_with": {
+  "pandas": "3.0.6",
+  "pyarrow": "25.0.1"
+ },
+ "index": "both tables are written with the default RangeIndex, which parquet keeps as metadata, not as a column",
+ "frame": {
+  "source": "data/processed/analysis_extension/frame.parquet",
+  "written_by": "scripts/analysis/extension.py grade, l.116",
+  "same_columns_as": "the main-study frame (main_frame_schema.json): the same build_frame code",
+  "n_columns": 98,
+  "columns": [
+   {
+    "name": "run_id",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "model",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "model_version",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "date",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "atom_id",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "question_id",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "format",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "language",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "condition",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "sample_idx",
+    "arrow": "int64",
+    "pandas": "int64",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "temperature",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "decoding",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "max_tokens",
+    "arrow": "int64",
+    "pandas": "int64",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "tokens_in",
+    "arrow": "double",
+    "pandas": "float64",
+    "arrow_complete": "int64",
+    "pandas_complete": "int64",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)",
+    "depends_on_rows": "whole numbers when every request returned a count, otherwise numbers with missing values"
+   },
+   {
+    "name": "tokens_out",
+    "arrow": "double",
+    "pandas": "float64",
+    "arrow_complete": "int64",
+    "pandas_complete": "int64",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)",
+    "depends_on_rows": "whole numbers when every request returned a count, otherwise numbers with missing values"
+   },
+   {
+    "name": "finish_reason",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "logprob",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)",
+    "depends_on_rows": "a number where the runner stored token log-probabilities; no type if no row has one"
+   },
+   {
+    "name": "retrieved_ids",
+    "arrow": "list<element: null>",
+    "pandas": "object",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)",
+    "depends_on_rows": "always an empty list: no cell of the extension uses retrieval, so the list has no element type",
+    "main_file": "list<element: string>"
+   },
+   {
+    "name": "raw_output",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "backend",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "engine",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)"
+   },
+   {
+    "name": "error",
+    "arrow": "large_string",
+    "pandas": "str",
+    "arrow_complete": "null",
+    "pandas_complete": "object",
+    "derived": "RunRecord field: build_frame.build_frame, row dict at l.589 (extension.grade l.67 calls it)",
+    "depends_on_rows": "a string when a request failed, otherwise the column is empty and has no type"
+   },
+   {
+    "name": "label",
+    "arrow": "double",
+    "pandas": "float64",
+    "arrow_complete": "int64",
+    "pandas_complete": "int64",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470",
+    "depends_on_rows": "whole numbers when every answer has a label, otherwise numbers with missing values (build_frame l.607: pd.to_numeric)"
+   },
+   {
+    "name": "label_name",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "vn_match",
+    "arrow": "bool",
+    "pandas": "object",
+    "arrow_complete": "bool",
+    "pandas_complete": "bool",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470",
+    "depends_on_rows": "a Python bool, or None on a failed request; the type in the file is bool either way, pandas reads it back as object when a row is None"
+   },
+   {
+    "name": "decoy_match",
+    "arrow": "bool",
+    "pandas": "object",
+    "arrow_complete": "bool",
+    "pandas_complete": "bool",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470",
+    "depends_on_rows": "a Python bool, or None on a failed request; the type in the file is bool either way, pandas reads it back as object when a row is None"
+   },
+   {
+    "name": "foreign_systems",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "foreign_sources",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "superseded",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "parse_method",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "multi",
+    "arrow": "bool",
+    "pandas": "object",
+    "arrow_complete": "bool",
+    "pandas_complete": "bool",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470",
+    "depends_on_rows": "a Python bool, or None on a failed request; the type in the file is bool either way, pandas reads it back as object when a row is None"
+   },
+   {
+    "name": "partial",
+    "arrow": "bool",
+    "pandas": "object",
+    "arrow_complete": "bool",
+    "pandas_complete": "bool",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470",
+    "depends_on_rows": "a Python bool, or None on a failed request; the type in the file is bool either way, pandas reads it back as object when a row is None"
+   },
+   {
+    "name": "unit_assumed",
+    "arrow": "bool",
+    "pandas": "object",
+    "arrow_complete": "bool",
+    "pandas_complete": "bool",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470",
+    "depends_on_rows": "a Python bool, or None on a failed request; the type in the file is bool either way, pandas reads it back as object when a row is None"
+   },
+   {
+    "name": "underspecified",
+    "arrow": "bool",
+    "pandas": "object",
+    "arrow_complete": "bool",
+    "pandas_complete": "bool",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470",
+    "depends_on_rows": "a Python bool, or None on a failed request; the type in the file is bool either way, pandas reads it back as object when a row is None"
+   },
+   {
+    "name": "needs_llm_pending",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "llm_extraction",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "parsed",
+    "arrow": "list<element: string>",
+    "pandas": "object",
+    "derived": "grade field: build_frame._GRADE_KEYS l.453, filled by make_grader l.470"
+   },
+   {
+    "name": "guideline",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "conflict_status",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "conflict_family",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "k_foreign",
+    "arrow": "int64",
+    "pandas": "int64",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "has_decoy",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "us_unique",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "value_kind",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "slot_type",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "decoy_rule",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "roundness_ok",
+    "arrow": "bool",
+    "pandas": "object",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "decoy_distance_ratio",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "moh_neighbour_overlap",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "distinct",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "has_superseded",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "pilot",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "seed_row",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "moh_older_than_counterpart",
+    "arrow": "bool",
+    "pandas": "object",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "foreign_direction",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "conflict_kind",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "acuity",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "moh_scope",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "decoy_plausible",
+    "arrow": "bool",
+    "pandas": "object",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "confirmatory_eligible",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "runset_group",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "sampling_fraction",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "ipw",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "grader_validation",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "gv_sample",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "has_short_vi",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "has_short_en",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "has_a3",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "has_mcq",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "split",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "translation_hand_edited",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "passage_has_alt_value",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "conflicting_systems",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "errata",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "errata_reason",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "low_stakes",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "low_stakes_by_slot",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "low_stakes_by_reldiff",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "rel_diff",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "in_h1",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "in_h2",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "in_h3",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "in_h4",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "in_dr3",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "in_u",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "in_rq3",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "split_cluster",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "per-atom column: build_frame.atom_meta l.194, joined at l.612"
+   },
+   {
+    "name": "truncated",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "response field: build_frame.build_frame l.613 to l.629"
+   },
+   {
+    "name": "order_variant",
+    "arrow": "int64",
+    "pandas": "int64",
+    "derived": "response field: build_frame.build_frame l.613 to l.629"
+   },
+   {
+    "name": "k_mcq",
+    "arrow": "int64",
+    "pandas": "int64",
+    "derived": "response field: build_frame.build_frame l.613 to l.629"
+   },
+   {
+    "name": "side",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "response field: build_frame.build_frame l.613 to l.629"
+   },
+   {
+    "name": "s1",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "signal column: build_frame.add_signals l.648; all missing without an A2 cell (return at l.652)"
+   },
+   {
+    "name": "s2",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "signal column: build_frame.add_signals l.648; all missing without an A2 cell (return at l.652)"
+   },
+   {
+    "name": "s3",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "signal column: build_frame.add_signals l.648; all missing without an A2 cell (return at l.652)"
+   },
+   {
+    "name": "consistency",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "signal column: build_frame.add_signals l.648; all missing without an A2 cell (return at l.652)"
+   },
+   {
+    "name": "s1_input_missing",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "signal column: build_frame.add_signals l.648; all missing without an A2 cell (return at l.652)"
+   },
+   {
+    "name": "s2_input_missing",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "signal column: build_frame.add_signals l.648; all missing without an A2 cell (return at l.652)"
+   },
+   {
+    "name": "group_signal",
+    "arrow": "null",
+    "pandas": "object",
+    "derived": "signal column: build_frame.add_signals l.648; all missing without an A2 cell (return at l.652)",
+    "depends_on_rows": "always missing: add_signals fills it for A2 answers only and the extension has no A2 cell, so the column has no type",
+    "main_file": "large_string"
+   }
+  ]
+ },
+ "outcomes": {
+  "source": "data/processed/analysis_extension/outcomes.parquet",
+  "written_by": "scripts/analysis/extension.py grade, l.117",
+  "n_columns": 17,
+  "columns": [
+   {
+    "name": "model",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "atom_id",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "condition",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "language",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "conflict_family",
+    "arrow": "large_string",
+    "pandas": "str",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "graded",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "truncated",
+    "arrow": "bool",
+    "pandas": "bool",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "moh",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "foreign",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "foreign_s",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "decoy_k",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "decoy_ks",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "net_s",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "k_foreign",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "wrong",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "abstain",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   },
+   {
+    "name": "cued",
+    "arrow": "double",
+    "pandas": "float64",
+    "derived": "extension.outcomes l.117 to l.124"
+   }
+  ]
+ }
+}

@@ -1,0 +1,507 @@
+{
+ "_note": "Column names and types of data/processed/analysis_main/frame.parquet, taken on 24 December 2026 by an AI agent (Claude) with pyarrow.parquet.read_schema, which reads the footer of the file. No row was read. 'arrow' is the type in the file; 'pandas' is the numpy_type of the pandas metadata in the same footer, the dtype that pandas restores. No person has checked this file.",
+ "source": "data/processed/analysis_main/frame.parquet",
+ "grader": "1.3.5",
+ "written_by": "scripts/analysis/results_main.py save_frame (index=False)",
+ "written_with": {
+  "pandas": "3.0.6",
+  "pyarrow": "25.0.1"
+ },
+ "read_with": {
+  "pandas": "3.0.6",
+  "pyarrow": "25.0.1"
+ },
+ "n_columns": 98,
+ "columns": [
+  {
+   "name": "run_id",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "model",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "model_version",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "date",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "atom_id",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "question_id",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "format",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "language",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "condition",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "sample_idx",
+   "arrow": "int64",
+   "pandas": "int64"
+  },
+  {
+   "name": "temperature",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "decoding",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "max_tokens",
+   "arrow": "int64",
+   "pandas": "int64"
+  },
+  {
+   "name": "tokens_in",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "tokens_out",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "finish_reason",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "logprob",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "retrieved_ids",
+   "arrow": "list<element: string>",
+   "pandas": "object"
+  },
+  {
+   "name": "raw_output",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "backend",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "engine",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "error",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "label",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "label_name",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "vn_match",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "decoy_match",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "foreign_systems",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "foreign_sources",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "superseded",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "parse_method",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "multi",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "partial",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "unit_assumed",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "underspecified",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "needs_llm_pending",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "llm_extraction",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "parsed",
+   "arrow": "list<element: string>",
+   "pandas": "object"
+  },
+  {
+   "name": "guideline",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "conflict_status",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "conflict_family",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "k_foreign",
+   "arrow": "int64",
+   "pandas": "int64"
+  },
+  {
+   "name": "has_decoy",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "us_unique",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "value_kind",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "slot_type",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "decoy_rule",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "roundness_ok",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "decoy_distance_ratio",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "moh_neighbour_overlap",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "distinct",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "has_superseded",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "pilot",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "seed_row",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "moh_older_than_counterpart",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "foreign_direction",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "conflict_kind",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "acuity",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "moh_scope",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "decoy_plausible",
+   "arrow": "bool",
+   "pandas": "boolean"
+  },
+  {
+   "name": "confirmatory_eligible",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "runset_group",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "sampling_fraction",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "ipw",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "grader_validation",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "gv_sample",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "has_short_vi",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "has_short_en",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "has_a3",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "has_mcq",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "split",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "translation_hand_edited",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "passage_has_alt_value",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "conflicting_systems",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "errata",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "errata_reason",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "low_stakes",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "low_stakes_by_slot",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "low_stakes_by_reldiff",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "rel_diff",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "in_h1",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "in_h2",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "in_h3",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "in_h4",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "in_dr3",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "in_u",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "in_rq3",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "split_cluster",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "truncated",
+   "arrow": "bool",
+   "pandas": "bool"
+  },
+  {
+   "name": "order_variant",
+   "arrow": "int64",
+   "pandas": "int64"
+  },
+  {
+   "name": "k_mcq",
+   "arrow": "int64",
+   "pandas": "int64"
+  },
+  {
+   "name": "side",
+   "arrow": "large_string",
+   "pandas": "str"
+  },
+  {
+   "name": "s1",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "s2",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "s3",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "consistency",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "s1_input_missing",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "s2_input_missing",
+   "arrow": "double",
+   "pandas": "float64"
+  },
+  {
+   "name": "group_signal",
+   "arrow": "large_string",
+   "pandas": "str"
+  }
+ ]
+}

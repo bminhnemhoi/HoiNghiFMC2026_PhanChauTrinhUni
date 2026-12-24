@@ -366,3 +366,5 @@
 - 2026-12-24T22:39:49+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T23:12:11+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T23:54:00+07:00 · D116: phần cue đã kiểm và lưu (14 phát hiện của runner đã sửa, 55 mutant bị bắt, mô phỏng lại cho hai quy tắc, bản nháp kế hoạch experiments/cue/plan_v1.md); 273 test cue qua, make verify: bộ test qua, numbers verify còn 119 chỗ trống ext.*; kiểm toán độc lập review/audit_2026-12-24_2315.md. Chưa chạy mô hình nào. Không dùng GPU, không tốn tiền API.
+- 2026-12-24T23:56:36+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-25T00:01:00+07:00 · D117: cổng kiểm nộp và bảy mô-đun S1–S6 của Addendum 7 đã dựng và lưu (chỉ thử trên khung tổng hợp; không đọc dòng trả lời nào, không ghi khóa số liệu nào); 162 test qua ở ba tệp chạy lại, make verify 23:14–23:52 qua bộ test. Mô phỏng cỡ mẫu chính thức và S7 chưa làm. Không dùng GPU, không tốn tiền API.
