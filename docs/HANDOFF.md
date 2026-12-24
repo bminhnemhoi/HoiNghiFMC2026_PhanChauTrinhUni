@@ -684,3 +684,18 @@ Kết quả và việc đã sửa:
 **Cùng ngày, sau kiểm toán lần hai** (PR #19, #21; D96–D98): năm phương án so sánh của RQ3 đã tính (`rq3cmp.*`); tỉ lệ lỗi truy hồi tách theo ngôn ngữ (`rq2.*_vi`, `rq2.*_en`), không dùng số gộp 56,8% cho kết luận về tiếng Việt; Phụ lục 1, 5, 6 đã điền, bảng A6.4–A6.14 dựng lại bằng `scripts/analysis/appendix6_tables.py`. Chưa chạy: kiểm lượng tử Q8_0 (T5.4, 300 câu, cần khoảng 10 GB trống). Chưa nhìn bằng mắt các bảng Phụ lục 6 trong Word.
 
 **Cập nhật 16/12/2026, đêm (D105):** bản dài đã sửa theo phần soát của Hiếu. KHÔNG viết lại câu nào của Abstract (cam kết trong `manuscript/abstract_options.md`). Hình 2: dựng lại A+B và C rồi ghép theo lệnh ghi ở đầu `scripts/analysis/figure1_composite.py`. Muốn đổi câu chữ hoặc định dạng của khóa kết quả: sửa `build_keys` rồi chạy `scripts/analysis/reword_keys.py --put` (không chấm lại). `results_main.py --jobs 6` cần nhiều RAM; khi máy đang chạy việc khác thì các tiến trình con chết và lệnh treo, nên dùng `--jobs 2`.
+
+## 25. Phiên 23–24/12/2026 — nâng cấp phương pháp, bản ngắn IJMI, phiên cue (ĐỌC MỤC NÀY TRƯỚC)
+
+Biên bản đầy đủ (việc đã làm, chất lượng, việc còn dở, việc của tác giả): `review/session_report_2026-12-24.md`. Quyết định: D108–D113.
+
+**Không được làm trước khi đủ điều kiện:**
+- Không chấm phần mở rộng (T6.10) trước khi Addendum 7 có trên OSF và đủ 7 tệp của Hiếu. Không mở `data/runs/extension/`, `data/runs/backup_D104/`.
+- Không đẩy `render-cue --mode run`: lượt kiểm runner kết luận "fail" (`review/method_upgrade_2026-12-23/cue_runner_review.md`), ba câu GI/EX/EN chưa duyệt, chưa có bản ghi kế hoạch.
+- Không trích `cue_design_sim.md`: đã cũ.
+
+**Làm tiếp theo thứ tự:** mục 3 của biên bản, bắt đầu từ việc sửa runner.
+
+**Môi trường:** ổ D gần đầy, ổ C còn khoảng 18 GB: mọi `--basetemp` và tệp nháp đặt trên C (ngược với ghi chú ở §24). Đặt `PYTHONDONTWRITEBYTECODE=1`. Chia bộ test thành các phần chạy song song.
+
+**Khi có 7 tệp của Hiếu:** `$PY scripts/check_extension_received.py` → `$PY extension/resend_incomplete.py --check --out data/runs/extension/raw` → chờ Addendum 7 → T6.10.

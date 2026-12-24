@@ -744,6 +744,66 @@
   "similarity": 1.0
  },
  {
+  "key": "ansari2026numberchoice",
+  "status": "ok",
+  "found_title": "3, 7, 14, 17, 42: Instruction Tuning Installs and Sharpens Number-Choice Heuristics in Language Models",
+  "similarity": 1.0
+ },
+ {
+  "key": "wang2024firsttoken",
+  "status": "ok",
+  "found_title": "“My Answer is C”: First-Token Probabilities Do Not Match Text Answers in Instruction-Tuned Language Models",
+  "similarity": 1.0
+ },
+ {
+  "key": "ravikiran2026defer",
+  "status": "ok",
+  "found_title": "When Models Defer to Wrong Answers: A Robustness Audit of Source-Attributed Cues in Multiple-Choice QA",
+  "similarity": 1.0
+ },
+ {
+  "key": "joswin2026authority",
+  "status": "ok",
+  "found_title": "A Mechanistic View of Authority Hierarchy in LLM Sycophancy",
+  "similarity": 1.0
+ },
+ {
+  "key": "mann2025whitebear",
+  "status": "ok",
+  "found_title": "Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load",
+  "similarity": 1.0
+ },
+ {
+  "key": "gallifant2024drugnames",
+  "status": "ok",
+  "found_title": "Language Models are Surprisingly Fragile to Drug Names in Biomedical Benchmarks",
+  "similarity": 1.0
+ },
+ {
+  "key": "tan2025selfconsistent",
+  "status": "ok",
+  "found_title": "Too Consistent to Detect: A Study of Self-Consistent Errors in LLMs",
+  "similarity": 1.0
+ },
+ {
+  "key": "wu2026localdefinitions",
+  "status": "ok",
+  "found_title": "When Local Definitions Are Missing: Stable Errors in Language Models",
+  "similarity": 1.0
+ },
+ {
+  "key": "dash2026formatcompliance",
+  "status": "ok",
+  "found_title": "Prompt-Robustness Tests Mostly Measure Format Compliance: Evidence from 48,000 Responses in a Question-Paired Design of Twelve Language Models",
+  "similarity": 1.0
+ },
+ {
+  "key": "li2026abpa",
+  "status": "ok",
+  "found_title": "Evaluating the performance of six general-purpose large language models on diagnosis and treatment questions in allergic bronchopulmonary aspergillosis: cross-sectional comparative study",
+  "similarity": 1.0
+ },
+ {
   "key": "moh2026hbv",
   "status": "needs_human_check",
   "found_title": null,

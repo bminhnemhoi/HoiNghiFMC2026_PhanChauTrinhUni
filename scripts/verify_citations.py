@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-UA = {"User-Agent": "vn-soc-audit-citation-check/0.1"}
+UA = {"User-Agent": "citation-check/0.1"}  # generic client name: no project or personal identifier leaves the machine
 
 
 def norm(s: str) -> list[str]:

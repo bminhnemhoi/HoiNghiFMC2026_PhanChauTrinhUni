@@ -1466,6 +1466,128 @@
   group: moi
   overlap: vua
   note: 'Đăng ký trước, chưa có kết quả: ChatGPT, Claude, Gemini; 200 tình huống tổng hợp tiếng Thổ Nhĩ Kỳ và tiếng Anh; chuẩn tham chiếu từ thuật toán AAP 2025, đối chiếu hướng dẫn sàng lọc quốc gia Thổ Nhĩ Kỳ; xét lỗi theo thuật toán cũ. Không mồi, không truy nguồn từng giá trị. Mô tả lấy từ bản ghi DataCite.'
+# --- Đợt nâng cấp phương pháp 23/12/2026 (lit-scout 2026-12-24, tác nhân AI): xem review/method_upgrade_2026-12-23/refs_added.md ---
+# Metadata lấy từ arXiv API, DataCite (10.48550/arXiv.<id>), Crossref /works/<doi> và PubMed esummary ngày 2026-12-24; không từ trí nhớ, không từ ghi chú của vòng thiết kế.
+# Ghi chú (note) chỉ nêu điều mà tóm tắt trong bản ghi nêu; chưa ai đọc toàn văn; chưa mục nào được người kiểm (checked_by_human: false).
+- key: ansari2026numberchoice
+  title: '3, 7, 14, 17, 42: Instruction Tuning Installs and Sharpens Number-Choice Heuristics in Language Models'
+  authors: Ansari S
+  year: 2026
+  venue: arXiv preprint (v1, 26 October 2026)
+  doi: 10.48550/arXiv.2610.36178
+  arxiv: '2610.36178'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: thấp
+  note: 'arXiv abstract: for 18 open-weight model lines the probability of each integer from 1 to N under a random-number prompt is computed exactly by summing over each integer''s scored spellings; instruction tuning made the distribution less uniform in all 15 matched base/tuned pairs, installing round-number avoidance and sharpening endpoint avoidance.'
+- key: wang2024firsttoken
+  title: '“My Answer is C”: First-Token Probabilities Do Not Match Text Answers in Instruction-Tuned Language Models'
+  authors: Wang X, Ma B, Hu C, Weber-Genzel L, Röttger P, Kreuter F, Hovy D, Plank B
+  year: 2024
+  venue: 'Findings of the Association for Computational Linguistics: ACL 2024:7407-7416'
+  doi: 10.18653/v1/2024.findings-acl.441
+  arxiv: '2402.14499'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: thấp
+  note: 'arXiv abstract (v2; the Crossref record of the published version carries no abstract): evaluating multiple-choice answers by first-token log probability was severely misaligned with the text output on final option choice, refusal rate, choice distribution and robustness under prompt perturbation (mismatch rates over 60%), and stayed misaligned when prompts forced the answer to start with an option letter or example template.'
+- key: ravikiran2026defer
+  title: 'When Models Defer to Wrong Answers: A Robustness Audit of Source-Attributed Cues in Multiple-Choice QA'
+  authors: Ravikiran M, Vohra S
+  year: 2026
+  venue: 'Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026):954-965'
+  doi: 10.18653/2026.groundlm-1.69
+  arxiv: '2609.08934'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: trung bình
+  note: 'arXiv abstract (v1; the Crossref record of the published version carries no abstract): one wrong option is held fixed per item and the cue template attached to it is varied; across 220,000 outputs of four instruction-following models on MMLU-Pro and IndicMMLU-Pro (English, Hindi, Bengali, Tamil, Telugu), the aggregate neutral-conditioned misleading cue adoption rate was 41.1% for the expert template, compared with 12.5% for the majority template.'
+- key: joswin2026authority
+  title: A Mechanistic View of Authority Hierarchy in LLM Sycophancy
+  authors: Joswin E, Medicherla S, Mammen PM
+  year: 2026
+  venue: arXiv preprint (v1, 1 July 2026)
+  doi: 10.48550/arXiv.2607.00415
+  arxiv: '2607.00415'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: trung bình
+  note: 'arXiv abstract: in a controlled medical QA setting where hints suggesting incorrect answers are attributed to personas of varying expertise, Llama-3.1-8B, Qwen3-8B and Gemma-2-9B responded in a graded manner proportional to perceived authority; probing localized the effect to a late layer where correct-answer representations are erased, only partially reversible through chain-of-thought reasoning.'
+- key: mann2025whitebear
+  title: "Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load"
+  authors: Mann L, Saxena N, Tandon S, Sun C, Toteja S, Zhu K
+  year: 2025
+  venue: arXiv preprint (v1, 15 November 2025)
+  doi: 10.48550/arXiv.2511.12381
+  arxiv: '2511.12381'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: thấp
+  note: 'arXiv abstract: after a negation instruction such as "do not mention X", rebound of the forbidden concept arose immediately after the negation and intensified with longer or semantic distractor text, while repetition supported suppression; the authors release ReboundBench (5,000 negation prompts).'
+- key: gallifant2024drugnames
+  title: Language Models are Surprisingly Fragile to Drug Names in Biomedical Benchmarks
+  authors: Gallifant J, Chen S, Moreira PJF, Munch N, Gao M, Pond J, Celi LA, Aerts H, Hartvigsen T, Bitterman D
+  year: 2024
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP 2024:12448-12465'
+  doi: 10.18653/v1/2024.findings-emnlp.726
+  arxiv: '2406.12066'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: thấp
+  note: 'arXiv abstract (v2; the Crossref record of the published version carries no abstract): swapping brand and generic drug names in MedQA and MedMCQA (RABBITS dataset, physician expert annotations) gave a consistent performance drop of 1-10% in open-source and API-based LLMs; the authors point to contamination of test data in pre-training datasets as a potential source.'
+- key: tan2025selfconsistent
+  title: 'Too Consistent to Detect: A Study of Self-Consistent Errors in LLMs'
+  authors: Tan H, Sun F, Liu S, Su D, Cao Q, Chen X, Wang J, Cai X, Wang Y, Shen H, Cheng X
+  year: 2025
+  venue: 'Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing:4755-4765'
+  doi: 10.18653/v1/2025.emnlp-main.238
+  arxiv: '2505.17656'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: trung bình
+  note: 'arXiv abstract (v3; the Crossref record of the published version carries no abstract): defines self-consistent errors (the same incorrect response repeated across stochastic samples); their frequency stays stable or increases with LLM scale, and all four types of detection methods significantly struggle to detect them; proposes a cross-model probe that uses hidden states of an external verifier LLM.'
+- key: wu2026localdefinitions
+  title: 'When Local Definitions Are Missing: Stable Errors in Language Models'
+  authors: Wu Z, Xiao C
+  year: 2026
+  venue: arXiv preprint (v1, 11 November 2026)
+  doi: 10.48550/arXiv.2611.15597
+  arxiv: '2611.15597'
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: trung bình
+  note: 'arXiv abstract: on multiple-choice questions whose answer depends on a local definition (synthetic vocabulary, commercial contracts, Reddit glossaries, exchange documentation), three models often repeated the same wrong answer, neither repeated answers nor stated confidence reliably flagged it, and in real contracts the source definition fixed only about half of the errors.'
+- key: dash2026formatcompliance
+  title: 'Prompt-Robustness Tests Mostly Measure Format Compliance: Evidence from 48,000 Responses in a Question-Paired Design of Twelve Language Models'
+  authors: Dash M
+  year: 2026
+  venue: Preprints.org (preprint, posted 4 November 2026)
+  doi: 10.20944/preprints202611.0378.v1
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: thấp
+  note: 'Crossref abstract: twelve models answered 800 ARC-Challenge and GSM8K questions under five prompt conditions; the seven strongest barely moved, the five weaker swung by up to 33 percentage points, almost all from format compliance, and under a pre-specified lenient re-reading of unparsed answers eight of the eleven significant condition effects disappeared and one reversed sign; pilot-scale, two benchmarks; single author, not peer reviewed (Crossref type posted-content, subtype preprint).'
+- key: li2026abpa
+  title: 'Evaluating the performance of six general-purpose large language models on diagnosis and treatment questions in allergic bronchopulmonary aspergillosis: cross-sectional comparative study'
+  authors: Li N, Liao L, Deng L, Wu J, Lu C
+  year: 2026
+  venue: Frontiers in Medicine 13:2007768 (25 November 2026); PMID 43163185; PMC13848421
+  doi: 10.3389/fmed.2026.2007768
+  checked_by_human: false
+  source: lit-scout 2026-12-24
+  group: method_upgrade_2026_12
+  overlap: trung bình
+  note: 'Crossref abstract: five Chinese LLMs and GPT-5.6 answered 50 clinician-developed questions on allergic bronchopulmonary aspergillosis, rated by blinded clinical experts; of 29 diagnostic responses stating a total-IgE threshold, 14 gave 500 IU/mL and 15 cited only the superseded 1,000 IU/mL.'
+  journal_abbrev: Front. Med.
 - key: moh2026hbv
   title: 'Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B [Guidelines for the diagnosis and treatment of viral hepatitis B]'
   authors: Ministry of Health of Vietnam

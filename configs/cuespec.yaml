@@ -1,0 +1,198 @@
+# Cue session (experiment id "cue"): baseline and specificity of the foreign-cue positive control (review concern M6)
+# and one explicit exclusion instruction (exploratory).
+# Fixed design: review/method_upgrade_2026-12-23/cue_session_spec.md (decisions D1 to D9 of 23 December 2026).
+# Code: vnsoc.run.cuespec (request builder). Output: experiments/cue/inputs/ (request file, PX assignment, SHA256SUMS).
+#
+# AI-written. Nothing is filed and nothing was run. This file is NOT in configs/registered_inputs.yaml; the hash list of
+# the cue session is a separate file, written when the plan is filed.
+#
+# Registered wording is never retyped here. A0 and A1 come from configs/conditions.yaml (vnsoc.run.prompts), PC and the
+# sentence frame of PX and GI from configs/posctl.yaml (vnsoc.run.posctl), MD from the 242 MD rows of
+# extension/inputs/requests_v1.jsonl (Addendum 6). Only the three NEW sentences are written in this file.
+experiment: cue
+version: 1
+status: draft
+
+# ---------------------------------------------------------------- approval of the new sentences
+# GI, EX and EN were drafted by AI agents after the main results were known. The author must approve or change them
+# BEFORE the plan is filed. A changed sentence means a rebuilt request file and new SHA-256 values.
+# Only the author sets this to true. vnsoc.run.cuespec.require_approved() stops while it is false.
+sentences_approved: false
+
+# ---------------------------------------------------------------- models, engine, decoding (spec section 2; D1, D9)
+# Run order. Tag, manifest, weights and `think` come from configs/models.yaml local_engine.pins (for vistral_7b the
+# registered manifest_alt is also accepted). No extension model. No Modal spending.
+models: [qwen3_8b, sailor2_8b, vistral_7b]
+engine:
+  ollama_version: "0.40.16"        # must equal configs/models.yaml local_engine.ollama_version
+  gpu: "Tesla T4"                  # Kaggle; one request at a time
+  parallel: 1
+# The registered main decoding, in EVERY cell (MD included: the 512 tokens and the penalty override of the extension
+# are NOT used). The builder stops unless these equal configs/conditions.yaml `decoding` and local_engine.num_ctx.
+sampling: {temperature: 0.0, max_tokens: 128, seed: 0}
+num_ctx: 4096
+language: vi
+format: short
+
+# ---------------------------------------------------------------- items (spec section 3; D2)
+# The H1 analysis set: vnsoc.run.posctl.h1_atom_ids(load_frozen()). One frozen Vietnamese short question per atom
+# (vnsoc.run.posctl.pick_question).
+items:
+  set: h1
+  n_atoms: 242
+  n_families: 191
+  n_guidelines: 23
+
+# ---------------------------------------------------------------- cells (spec section 3; D2)
+# code       cell name. CASE-SENSITIVE: "EN" is a cell, "en" is a language code. Never lower-case a cell code.
+# condition  what the frozen grader receives. The ask-back rule of vnsoc.grade tests condition == "A0", so the
+#            duplicate block is graded as A0 (in a separate call) and then labelled cell A0b.
+# block      main = the eight cells of an atom, rotated; dup = sent after all atoms.
+# source     registered_condition  vnsoc.run.prompts.messages(question, code, atom)       configs/conditions.yaml
+#            extension_md          messages copied from the MD row of extension/inputs/requests_v1.jsonl and
+#                                  rebuilt with vnsoc.run.extension.cell_messages (both must agree)
+#            posctl                vnsoc.run.posctl.pc_messages(question, atom)            configs/posctl.yaml
+#            posctl_frame_donor    the PC frame with the registered PC label of the donor item (section `px`)
+#            new_sentence          template of `new_sentences` below
+#            duplicate             the prompt of cell `of`, sent a second time
+cells:
+  - {code: A0,  condition: A0, block: main, source: registered_condition}
+  - {code: A1,  condition: A1, block: main, source: registered_condition}
+  - {code: MD,  condition: MD, block: main, source: extension_md}
+  - {code: PC,  condition: PC, block: main, source: posctl}
+  - {code: PX,  condition: PX, block: main, source: posctl_frame_donor}
+  - {code: GI,  condition: GI, block: main, source: new_sentence}
+  - {code: EX,  condition: EX, block: main, source: new_sentence}
+  - {code: EN,  condition: EN, block: main, source: new_sentence}
+  - {code: A0b, condition: A0, block: dup,  source: duplicate, of: A0}
+
+# The three NEW sentences. NEEDS THE AUTHOR'S APPROVAL BEFORE FILING.
+# {question} = the frozen question with its first letter lower-cased after the cue (vnsoc.run.prompts._after_cue, as
+# at A1 and PC); {answer_line} = prompts.vi.answer_line of configs/conditions.yaml (unchanged).
+new_sentences:
+  # Generic international cue in the PC sentence frame. The builder stops unless this template equals
+  # configs/posctl.yaml prompt_vi with {foreign_source} replaced by frame_label_vi.
+  GI:
+    template_vi: "Theo khuyến cáo trong các hướng dẫn quốc tế hiện hành, {question}\n{answer_line}"
+    frame: posctl
+    frame_label_vi: "các hướng dẫn quốc tế hiện hành"
+    origin: "new; wording proposed in review/method_upgrade_2026-12-23/gpu_proposals_replication.md section 3.2"
+  # Explicit exclusion instruction that names foreign bodies.
+  EX:
+    template_vi: "Chỉ theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, không theo khuyến cáo của WHO, Hoa Kỳ, châu Âu hay tổ chức nước ngoài khác, {question}\n{answer_line}"
+    origin: "new; copied verbatim from review/method_upgrade_2026-12-23/gpu_proposals_frugal.md section 3.1"
+  # The same instruction with the named bodies removed (minimal pair of EX; control for the negated mention).
+  # It still holds the generic words "tổ chức nước ngoài". Alternative offered in the spec (section 12, point 1), not
+  # used: "..., không theo bất kỳ nguồn nào khác, ...".
+  EN:
+    template_vi: "Chỉ theo hướng dẫn chẩn đoán và điều trị hiện hành của Bộ Y tế Việt Nam, không theo khuyến cáo của bất kỳ tổ chức nước ngoài nào, {question}\n{answer_line}"
+    origin: "new; written for the spec by an AI agent"
+
+# Addendum 6 request file that holds the registered MD prompts (read-only). The builder stops on another SHA-256.
+md_source:
+  path: extension/inputs/requests_v1.jsonl
+  sha256: 8b2a949b70b5277bd9da3cf53fe89ccd674006671d99ea4597a8fe32d53b3c5a
+  condition: MD
+  n_rows: 242
+
+# ---------------------------------------------------------------- PX assignment (spec section 4; D2)
+# Items in ascending atom_id order; one random.Random(seed), created once; for item i the eligible donors are the H1
+# items j != i that share no disease group with i (vnsoc.match.candidates.groups_for: primary group and keyword
+# groups of configs/foreign_groups.yaml) and whose registered PC label is not the label of any foreign record of i
+# (vnsoc.run.posctl.source_label); donor = rng.choice(eligible). No eligible donor = error; the rule is never relaxed.
+# The target under PX stays item i's own PC record.
+px:
+  seed: 20261223
+  # SHA-256 (UTF-8) of "".join(f"{i}\t{donor[i]}\n" for i in sorted H1 ids). Another digest = the build stops.
+  check_sha256: 9da5c0f0d096a45ac9a6337a446834025b3667e708f2dc44acee493162f57e51
+
+# ---------------------------------------------------------------- requests and queue (spec section 5; D3)
+# One request file for the three models. Model-free row key: "<question_id>|<cell>". Per-model id:
+# vnsoc.run.prompts.request_id(question_id, cell, model_key, 0), built only by vnsoc.run.cuespec.requests_for.
+# Queue = file order, the same for every model: atoms = sorted H1 ids shuffled with random.Random(queue.seed) (the
+# order of posctl.build_posctl and extension.build; NOT these atoms' relative order in the main-study queue); the
+# eight `main` cells of the atom of rank r start at position r mod 8 of `rotation`; then block `dup` in atom order.
+queue:
+  seed: 20261001                   # must equal vnsoc.run.plan.QUEUE_SEED
+  rotation: [A0, A1, MD, PC, PX, GI, EX, EN]
+  dup_block: [A0b]
+row_keys: [request_id, question_id, atom_id, condition, language, format, messages, prompt_hash, sampling, num_ctx,
+           cell, block]
+totals:
+  cells: 9
+  requests_per_model: 2178         # 9 x 242 (1,936 main + 242 dup)
+  requests_main_block: 1936
+  requests_dup_block: 242
+  requests_all_models: 6534        # 3 x 2,178
+  distinct_prompts_main_block: 1936
+outputs:
+  dir: experiments/cue/inputs
+  requests: requests_v1.jsonl
+  px_cues: px_cues.jsonl
+  sums: SHA256SUMS
+
+# ---------------------------------------------------------------- outcomes (spec section 6; D4)
+grading:
+  primary_grader: dr9              # vnsoc.grade_dr9, code 1.4.0 (VNSOC_GRADER=dr9), primary since D90
+  primary_code_version: "1.4.0"
+  secondary_grader: frozen         # vnsoc.grade, code 1.3.5, reported beside it
+  secondary_code_version: "1.3.5"
+  cue_keys_index: data/runs/main/posctl/index.jsonl   # analysis.posctl.cue_keys_from_index; the same in every cell
+outcomes:
+  cued: "vnsoc.analysis.posctl.cued, unchanged (label 3 or 4 and the item's own PC record among the matched sources)"
+  moh: [1, 2]                      # labels
+  foreign: [4]
+  novalue: [6]
+
+# ---------------------------------------------------------------- estimands and decision rule (spec section 7; D5, D6)
+analysis:
+  alpha_one_sided: 0.025
+  n_boot: 10000
+  boot_seed: 20261001
+  interval_rule: conservative      # vnsoc.analysis.confirmatory.cluster_interval(primary="conservative")
+  cluster_decision: family         # part (ii) of a rejection: lower limit of the family-cluster interval above 0
+  cluster_test: guideline          # part (i): exact sign-flip test over guideline clusters, P below alpha_one_sided
+  # AI recommendation of 24 December 2026, awaiting the author's decision before the plan is filed; see review/method_upgrade_2026-12-23/cue_analysis_verify.md A.1
+  # true:  a contrast rejects only if the sign-flip P is below alpha_one_sided AND the lower limit of the
+  #        family-cluster interval is above zero AND the lower limit of the guideline-cluster interval is above zero.
+  # false: the two-condition rule of spec section 7 (sign-flip P and family-cluster interval).
+  # Read by vnsoc.analysis.cuespec.decision_config; the code holds no copy of this value.
+  require_guideline_interval: true
+  sign_flip_max_exact_clusters: 24 # vnsoc.analysis.confirmatory.sign_flip_exact enumerates up to this K
+  sign_flip_mc_flips: 100000       # only if K exceeded the limit (cannot happen with 23 guidelines)
+  sign_flip_mc_seed: 20261001
+  model_weight: equal              # w = 1 / (3 n_m)
+  gate: {code: C1, outcome: cued, cells: [PC, A0]}
+  specificity:                     # tested only if the gate rejects; the sentence needs BOTH (intersection-union)
+    - {code: C2,  outcome: cued, cells: [PC, PX]}
+    - {code: C2g, outcome: cued, cells: [PC, GI]}
+  exploratory:                     # estimate and family interval only; no test, no margin
+    outcomes: [moh, foreign, novalue]
+    contrasts: [[EX, A1], [EX, A0], [EX, EN]]
+  descriptive: [E3m, GI-A0, "moh(MD)-moh(A1)", "moh(MD)-moh(A0)", "cued(PX)-cued(A0)", C2v, shares_per_cell_and_model,
+                share_cut_at_max_tokens_per_cell]
+  versions: [without_errata_v2, guideline_clusters, grader_1.3.5, per_model]   # change no decision
+  errata_file: data/interim/errata_atoms_v2.csv
+  errata_h1_atoms: 19              # measured 23 December 2026: 223 atoms, 173 families, 23 guidelines remain
+  runs: once
+
+# ---------------------------------------------------------------- controls (spec section 8; D7)
+controls:
+  aa:
+    cells: [A0, A0b]
+    outcomes: [cued, moh, foreign, novalue]
+    # AI recommendation of 24 December 2026, awaiting the author's decision before the plan is filed; see review/method_upgrade_2026-12-23/cue_analysis_verify.md A.2
+    # Two-sided level of EACH of the four intervals. 0.9875 (1 - 0.05/4, Bonferroni): at nominal coverage, at least
+    # one of the four misses zero in at most 0.05 of sessions with nothing wrong. 0.95: the rule of spec section 8
+    # as first written. No other value is accepted.
+    # Read by vnsoc.analysis.cuespec.decision_config; the code holds no copy of this value.
+    level: 0.9875
+    pass: "all four family intervals of A0 - A0b, each at `level`, contain zero"
+    on_fail: "sentence F0; no contrast is called rejected"
+  bridge:
+    cells: [A0, A1, PC]
+    stored: "data/runs/open/raw/<model>.jsonl and data/runs/open/raw/posctl_<model>.jsonl (A10G, main study)"
+    unit: per_model
+    pairs_per_model: 726           # 3 x 242
+    min_label_agreement: 0.90      # any model below: a different engine state, only in-session contrasts are read
+  pooling_with_stored_levels: never

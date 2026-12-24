@@ -324,3 +324,47 @@
 - 2026-12-16T16:00:05+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-16T22:48:56+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-19T03:37:33+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T18:55:44+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T20:27:51+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T20:30:12+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T20:54:00+07:00 · Kaggle: kernel CPU riêng tư `vnsoc-timeout-probe` (không GPU, không dữ liệu, 0 giờ quota GPU), đẩy với `-t 120`. Đo được: phiên bị cắt ở 120 giây có trạng thái `CANCEL_ACKNOWLEDGED`; tệp đã ghi vào `/kaggle/working/out/` trước giới hạn (heartbeat tới giây 120) và log vẫn lấy về được bằng `kaggle kernels output`. Quota GPU trước đó: 0,00/30,00 giờ, làm mới 2026-12-26.
+- 2026-12-23T21:00:55+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:15:01+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:20:10+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:27:31+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-23T21:39:29+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T00:20:00+07:00 · Kaggle GPU: kernel riêng tư `vnsoc-smoke-t4` (T4×2, chỉ câu hỏi ngoài nghiên cứu: 20 câu smoke, 30 câu CAL, 10 câu viết dài; gói mã riêng tư `vnsoc-bundle` dựng từ commit `1eb89fb`), đẩy 21:55 ngày 23/12 với `-t 3600`, chờ hàng đợi khoảng 30 phút, chạy 11,3 phút, trạng thái `COMPLETE`, không bước nào lỗi. **Giờ GPU: 0,19 giờ** (quota trước 0,00/30,00; sau 0,19/30,00; làm mới 2026-12-26). Chi phí 0 USD. Đo được: Ollama 0.40.16 cài 27 giây; cả ba mô hình khớp pin (phiên bản, manifest hoặc manifest_alt, trọng số, template), nạp trọn VRAM một T4; tốc độ ra 36,6–48,2 token/giây; lặp lại ngay giống hệt 13/15 câu, đổi thứ tự giống hệt 58/60 câu; quy tắc tiền tố 128/256 token chỉ đúng 7/30 câu; `_debug_render_only` trả prompt đã dựng 60/60. llama-cpp-python 0.3.37 (wheel cu132) chạy GPU: số token khớp 60/60 câu, log-xác suất ép theo đáp án lệch Ollama trung vị 1,4e-7 đến 1,7e-3, đáp số đúng xếp hạng nhất 89/90 câu CAL. Bản ghi đầy đủ: `data/runs/kaggle/vnsoc-smoke-t4/` (không commit); tóm tắt: `review/method_upgrade_2026-12-23/smoke_t4_result.md`.
+- 2026-12-24T00:41:57+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:01:37+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:13:00+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:13:36+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:18:03+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:19:31+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T01:34:37+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T02:47:16+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T03:04:23+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T03:17:20+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T03:29:20+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T04:50:00+07:00 · Lưu kết quả phiên 23–24/12 (Claude Fable 5.2 dừng vì hết hạn mức; Claude Opus 5.6 kiểm và lưu): biên bản `review/session_report_2026-12-24.md`, bàn giao `docs/HANDOFF.md` §25, quyết định D110–D113. Không thêm giờ GPU, không thêm chi phí API.
+- 2026-12-24T16:46:29+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:21:34+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:28:31+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:48:00+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:57:32+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:57:51+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:20+07:00 · Extension outputs of the collaborator received: 21 files (7 models: gemma3_12b, gemma3_27b, medgemma_27b, ministral3_14b, phi4_14b, qwen35_9b, qwen35_27b; 31,799,397 bytes of .jsonl) downloaded from the shared Drive folder into data/runs/extension/raw/ with the author's permission; SHA-256 of each .jsonl equals its .sha256 file and the value posted in issue #20; scripts/check_extension_received.py: all accepted; extension/resend_incomplete.py --check: 0 cut-off answers in all 11 models; no answer text opened; a second copy in the local backup folder (outside the repository); nothing graded. Reply posted on issue #27 (comment 8030850130).
+- 2026-12-24T18:43:46+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:44:14+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:47:22+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:49:11+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T19:10:04+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T20:51:27+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T21:16:00+07:00 · D115: so sánh nơi nộp xong (review/venue_2026-12-24/, 120 phát biểu được kiểm lại, 7 chỗ đã sửa); IJMI vẫn là đích mặc định; workflow gói nộp IJMI đang chạy. Không dùng GPU, không tốn tiền API.
+- 2026-12-24T22:11:14+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T22:19:38+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T22:38:39+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T22:39:49+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T23:12:11+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T23:54:00+07:00 · D116: phần cue đã kiểm và lưu (14 phát hiện của runner đã sửa, 55 mutant bị bắt, mô phỏng lại cho hai quy tắc, bản nháp kế hoạch experiments/cue/plan_v1.md); 273 test cue qua, make verify: bộ test qua, numbers verify còn 119 chỗ trống ext.*; kiểm toán độc lập review/audit_2026-12-24_2315.md. Chưa chạy mô hình nào. Không dùng GPU, không tốn tiền API.
+- 2026-12-24T23:56:36+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-25T00:01:00+07:00 · D117: cổng kiểm nộp và bảy mô-đun S1–S6 của Addendum 7 đã dựng và lưu (chỉ thử trên khung tổng hợp; không đọc dòng trả lời nào, không ghi khóa số liệu nào); 162 test qua ở ba tệp chạy lại, make verify 23:14–23:52 qua bộ test. Mô phỏng cỡ mẫu chính thức và S7 chưa làm. Không dùng GPU, không tốn tiền API.
