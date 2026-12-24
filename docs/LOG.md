@@ -353,3 +353,10 @@
 - 2026-12-24T17:57:32+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T17:57:51+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T18:20+07:00 · Extension outputs of the collaborator received: 21 files (7 models: gemma3_12b, gemma3_27b, medgemma_27b, ministral3_14b, phi4_14b, qwen35_9b, qwen35_27b; 31,799,397 bytes of .jsonl) downloaded from the shared Drive folder into data/runs/extension/raw/ with the author's permission; SHA-256 of each .jsonl equals its .sha256 file and the value posted in issue #20; scripts/check_extension_received.py: all accepted; extension/resend_incomplete.py --check: 0 cut-off answers in all 11 models; no answer text opened; a second copy in the local backup folder (outside the repository); nothing graded. Reply posted on issue #27 (comment 8030850130).
+- 2026-12-24T18:43:46+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:44:14+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:47:22+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:49:11+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T19:10:04+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T20:51:27+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T21:25:00+07:00 · D115: so sánh nơi nộp xong (review/venue_2026-12-24/, 120 phát biểu được kiểm lại, 7 chỗ đã sửa); IJMI vẫn là đích mặc định; workflow gói nộp IJMI đang chạy. Không dùng GPU, không tốn tiền API.
