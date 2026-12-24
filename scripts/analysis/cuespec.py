@@ -13,7 +13,10 @@ What one run does, in this order:
      earlier than that time; the label 'pre-specified' also needs an OSF record. A stats file without the time, or
      with `first_request_at_note`, means that the run cannot be dated: exploratory, estimates only.
      The record is tied to the files that are analysed: the input hashes and the config hash it lists, and the plan
-     record hash and input hashes that every stats file stored.
+     record hash and input hashes that every stats file stored (for the file and for each of its sessions).
+     In the real folders the record must pass the gate of the runner (vnsoc.run.cuegate.require_plan) and must carry
+     every binding, whatever its kind: the plan text under experiments/cue/ with its SHA-256, the SHA-256 of the
+     request file and of the PX assignment, the SHA-256 of configs/cuespec.yaml. A record that lacks one is refused.
   2. refuses a second run unless --rerun "reason" (the analysis runs once; the reason is kept in the results file).
   3. session outputs data/runs/cue/raw/<model>.jsonl: the SHA-256 of each file is checked against <model>.sha256
      (in the real folders that file must exist); every registered request must have an answer with its registered
@@ -119,7 +122,8 @@ def complete_rows(raw: list[dict], index: dict, model_key: str) -> None:
     """Every registered request of the model has an answer with its registered prompt; nothing else is in the file.
 
     Cut-off answers (D104: no error and no `done_reason`). The runner sends such a request again, at most three tries
-    in all; if the last try is still cut off, that row is the answer in use (engine.dedupe keeps the last row without
+    that got an HTTP reply (a try without a reply is stored as a row whose error starts with "no reply:" and is not
+    counted); if the last try is still cut off, that row is the answer in use (engine.dedupe keeps the last row without
     an error). It counts as an answer here (engine.is_ok) and is graded like every other answer. This is the
     treatment of the registered extension analysis: vnsoc.analysis.extension.outcomes keeps every answer that has a
     label, and its column `truncated` (build_frame.truncated: finish reason 'length', or no finish reason and the
@@ -187,24 +191,95 @@ def input_sums(inputs: Path, cfg: dict) -> dict[str, str]:
     return {name: h for h, name in (ln.split() for ln in p.read_text(encoding="utf-8").splitlines() if ln.strip())}
 
 
+def record_gaps(plan: dict, cfg: dict) -> list[str]:
+    """What a plan record lacks of the bindings that BOTH kinds of record carry (an OSF deposit as the sub-command
+    `file` writes it, and a commit record written by hand; the gate of the runner asks for the same before a study
+    request): the plan text with its SHA-256, the SHA-256 of the request file and of the PX assignment, the SHA-256
+    of configs/cuespec.yaml. An empty list: nothing lacks. Presence only; `check_binding` compares the values."""
+    o = cfg["outputs"]
+    listed = plan.get("inputs") if isinstance(plan.get("inputs"), dict) else {}
+    have = {o["requests"]: listed.get(o["requests"]) or plan.get("requests_sha256"),
+            o["px_cues"]: listed.get(o["px_cues"])}
+    gaps = [] if plan.get("plan") and plan.get("sha256") else ["the plan text with its SHA-256 (plan, sha256)"]
+    gaps += [f"the SHA-256 of {n} (inputs)" for n, h in have.items() if not h]
+    if not plan.get("config_sha256"):
+        gaps.append(f"the SHA-256 of {'/'.join(CONFIG)} (config_sha256)")
+    return gaps
+
+
+def check_plan_text(plan: dict, root: Path, strict: bool = False) -> str | None:
+    """The plan text that the record names has the recorded SHA-256 ('match'; None when the record names none).
+    `strict`: the text is one file under experiments/cue/ of the repository (the folder that travels with the run)."""
+    from vnsoc.run.engine import file_sha256
+
+    if not (plan.get("plan") and plan.get("sha256")):
+        return None
+    rel = Path(str(plan["plan"]))
+    text = Path(root) / rel
+    if strict and (rel.is_absolute() or ".." in rel.parts or rel.parts[:len(PLAN_FOLDER)] != PLAN_FOLDER
+                   or len(rel.parts) <= len(PLAN_FOLDER)):
+        raise cs.NotReady(f"plan record: `plan` must name one file under {'/'.join(PLAN_FOLDER)}/ of the repository")
+    if not text.is_file() or file_sha256(text) != plan["sha256"]:
+        raise cs.NotReady(f"plan record: the SHA-256 of {plan['plan']} in the repository is not the recorded one "
+                          "(sha256): the plan text was changed after the record was written")
+    return "match"
+
+
+def stats_bindings(st: dict) -> list[tuple[str, str | None, dict | None]]:
+    """(where, SHA-256 of the plan record, input hashes) as the runner stored them: for the stats file as a whole
+    and for every entry of `sessions` that carries one of the two (the runner keeps them per session, so that a
+    later session cannot hide the record of an earlier one)."""
+    def pair(d):
+        p, i = d.get("plan"), d.get("inputs")
+        return (p.get("record_sha256") if isinstance(p, dict) else None) or None, i if isinstance(i, dict) and i else None
+
+    out = [("", *pair(st))]
+    out += [(f" (session {k})", *pair(s)) for k, s in enumerate(st.get("sessions") or [], 1) if isinstance(s, dict)]
+    return [x for x in out if x[1] or x[2]]
+
+
+def same_inputs(listed: dict, inputs: Path, sums: dict) -> bool:
+    """Every file that a stats entry lists is a file of the input folder with the listed SHA-256."""
+    from vnsoc.run.engine import file_sha256
+
+    for name, h in listed.items():
+        ref = sums.get(name)
+        if ref is None:
+            p = Path(inputs) / str(name)
+            ref = file_sha256(p) if Path(str(name)).name == name and p.is_file() else None
+        if ref is None or ref != h:
+            return False
+    return True
+
+
 def check_binding(plan: dict | None, record_file: Path, stats: dict, inputs: Path, cfg: dict,
-                  strict: bool = False, config_file: Path | None = None) -> dict:
+                  strict: bool = False, config_file: Path | None = None, root: Path | None = None) -> dict:
     """What ties the analysed files to the plan record and to the session. Each failure is NotReady (no estimate):
+      - the plan text has the SHA-256 that the record lists (`plan`, `sha256`; `root`: the repository);
       - the input files have the SHA-256 values that the record lists (cuegate.check_inputs: `inputs`,
         `requests_sha256`);
       - configs/cuespec.yaml has the SHA-256 that the record lists (`config_sha256`, written by the sub-command
         `file`): the constants of the analysis are those of the filed plan;
       - every stats file of the runner names the plan record it read (`plan.record_sha256`), which must be the record
-        read now, and the input hashes it stored (`inputs`), which must be those of the files analysed.
-    `strict` (the real folders): a stats file without those two entries is refused, because run_cue.py always writes
-    them when it starts through its gates. Returns what was compared."""
+        read now, and the input hashes it stored (`inputs`), which must be those of the files analysed. Both are
+        read for the file as a whole and for each of its sessions (`stats_bindings`); every one must agree.
+    `strict` (the real folders): a record that lacks one of the bindings is refused (`record_gaps`: plan text with
+    SHA-256, SHA-256 of the request file and of the PX assignment, config_sha256; the plan text under
+    experiments/cue/), whatever its kind; and a stats file that names no plan record, or does not list the SHA-256
+    of the request file and of the PX assignment, is refused, because run_cue.py always writes them when it starts
+    through its gates. Returns what was compared."""
     from vnsoc.run.engine import file_sha256
 
-    out: dict = {"record_inputs": None, "record_config": None, "stats": {}}
-    rec_sha = None
+    out: dict = {"record_plan": None, "record_inputs": None, "record_config": None, "stats": {}}
+    rec_sha, o = None, cfg["outputs"]
     if plan is not None:
+        gaps = record_gaps(plan, cfg) if strict else []
+        if gaps:
+            raise cs.NotReady(f"plan record {record_file.name} lacks {'; '.join(gaps)}: without them the record does "
+                              "not tie the plan to the files that are analysed")
+        out["record_plan"] = check_plan_text(plan, ROOT if root is None else root, strict)
         try:
-            out["record_inputs"] = sorted(cuegate.check_inputs(plan, inputs, cfg["outputs"]["requests"]))
+            out["record_inputs"] = sorted(cuegate.check_inputs(plan, inputs, o["requests"]))
         except cuegate.PlanError as e:
             raise cs.NotReady(f"plan record: {e}") from e
         if plan.get("config_sha256"):
@@ -217,16 +292,22 @@ def check_binding(plan: dict | None, record_file: Path, stats: dict, inputs: Pat
     for m, st in stats.items():
         if st is None:
             continue
-        seen, listed = (st.get("plan") or {}).get("record_sha256"), st.get("inputs")
-        if strict and not (seen and listed):
+        found = stats_bindings(st)
+        seen, listed = [h for _, h, _ in found if h], [x for _, _, x in found if x]
+        if strict and not (seen and listed and all(x.get(n) for x in listed for n in (o["requests"], o["px_cues"]))):
             raise cs.NotReady(f"{m}.stats.json names no plan record or no input hashes: the session was not started "
                               "through the gates of experiments/cue/run_cue.py")
-        if seen and rec_sha is not None and seen != rec_sha:
-            raise cs.NotReady(f"{m}.stats.json: the runner read another plan record than {record_file.name} holds now")
-        if listed and dict(listed) != sums:
-            raise cs.NotReady(f"{m}.stats.json: the input files of the session are not those of {_rel(inputs)}")
+        for where, h, x in found:
+            if h and rec_sha is not None and h != rec_sha:
+                raise cs.NotReady(f"{m}.stats.json{where}: the runner read another plan record than "
+                                  f"{record_file.name} holds now")
+            if x and not same_inputs(x, inputs, sums):
+                raise cs.NotReady(f"{m}.stats.json{where}: the input files of the session are not those of "
+                                  f"{_rel(inputs)}")
         out["stats"][m] = {"plan_record": "match" if seen and rec_sha is not None else "not compared",
                            "inputs": "match" if listed else "not compared"}
+        if len(found) > 1 or (found and found[0][0]):
+            out["stats"][m]["sessions_compared"] = sum(1 for where, _, _ in found if where)
     return out
 
 
@@ -512,6 +593,8 @@ def run(a) -> int:
     if plan is None and not a.exploratory:
         raise SystemExit("no plan record of the cue session (experiments/cue/plan_filed.json): the analysis does not "
                          "run. With --exploratory it runs and every output is labelled exploratory.")
+    if real and plan is not None:
+        plan = cs.require_plan(ROOT, a.plan_record)       # the gate of the runner: a record it refuses is NOT READY
     stats = {m: read_stats(raw_dir, m) for m in models}
     if real and any(v is None for v in stats.values()):
         raise cs.NotReady("no stats file of the runner for " + ", ".join(m for m, v in stats.items() if v is None)
@@ -630,8 +713,8 @@ def file_plan(root, url: str, filed_at: str, plan: str = PLAN_TEXT, now: dt.date
     except rc.NotApproved as e:
         raise SystemExit(f"refused: {e}") from e
     url, filed_at = str(url).strip(), str(filed_at).strip()
-    if not url.startswith(cuegate.OSF) or len(url) <= len(cuegate.OSF):
-        raise SystemExit(f"refused: --url must be an address under {cuegate.OSF}")
+    if not url.startswith(cuegate.OSF) or not url[len(cuegate.OSF):].strip("/") or any(c.isspace() for c in url):
+        raise SystemExit(f"refused: --url must be an address under {cuegate.OSF} (with the path of the deposit)")
     t = cuegate.parse_time(filed_at)
     if t is None:
         raise SystemExit("refused: --filed-at must be an ISO-8601 time with a time zone "

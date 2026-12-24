@@ -26,6 +26,10 @@ SPEC = ROOT / "review" / "method_upgrade_2026-12-23" / "cue_session_spec.md"
 RECORD = ROOT / "experiments" / "cue" / "plan_filed.json"      # only the author writes it; no test may create it
 SIZES = (20, 12, 10, 8, 8, 6, 6, 5, 4, 3, 2, 1, 1, 1)          # items per guideline; a family holds two items
 P0 = {"A0": 0.05, "A1": 0.03, "MD": 0.03, "PC": 0.60, "PX": 0.10, "GI": 0.15, "EX": 0.02, "EN": 0.03}
+needs_inputs = pytest.mark.skipif(not (INPUTS / "requests_v1.jsonl").exists(), reason="needs the committed request files")
+URL = "https://osf.io/abcde"
+FILED = "2020-01-04T10:00:00+07:00"                     # a deposit time in the past (03:00 UTC)
+EARLIER, LATER = "2020-01-03T09:00:00+07:00", "2020-01-05T09:00:00+07:00"      # a first request before / after FILED
 frozen_data = pytest.mark.skipif(not (ROOT / "data/frozen/atoms_v1.jsonl").exists()
                                  or not (ROOT / "data/interim/runset_v1.json").exists()
                                  or not (INPUTS / "requests_v1.jsonl").exists(), reason="needs the frozen data")
@@ -195,73 +199,128 @@ def _plan(tmp_path, **rec):
     return p
 
 
+BOUND_FILES = {("experiments", "cue", "plan_v1.md"): b"the plan of the cue session\n",
+               ("experiments", "cue", "inputs", "requests_v1.jsonl"): b'{"a": 1}\n',
+               ("experiments", "cue", "inputs", "px_cues.jsonl"): b"{}\n",
+               ("configs", "cuespec.yaml"): b"x: 1\n"}
+
+
+def _bound(root: Path, kind: str = "osf", drop=(), **over) -> Path:
+    """A plan record with EVERY key of the contract of the plan record, in a temporary project root that holds the
+    files it names (written here when absent: the plan text under experiments/cue/, the two input files with their
+    SHA256SUMS, configs/cuespec.yaml). kind 'osf': the record of the sub-command `file`; 'commit': the record the
+    author writes by hand. `drop`: keys left out; `over`: keys replaced or added. Returns the record file."""
+    for parts, b in BOUND_FILES.items():
+        p = root.joinpath(*parts)
+        if not p.exists():
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(b)
+    sha = {parts[-1]: hashlib.sha256(root.joinpath(*parts).read_bytes()).hexdigest() for parts in BOUND_FILES}
+    two = {n: sha[n] for n in ("requests_v1.jsonl", "px_cues.jsonl")}
+    sums = root / "experiments" / "cue" / "inputs" / "SHA256SUMS"
+    if not sums.exists():
+        sums.write_bytes("".join(f"{h}  {n}\n" for n, h in two.items()).encode())
+    rec = {"url": URL, "filed_at": FILED} if kind == "osf" else {"commit": "0" * 40, "committed_at": FILED}
+    rec |= {"plan": "experiments/cue/plan_v1.md", "sha256": sha["plan_v1.md"], "inputs": two,
+            "requests_sha256": two["requests_v1.jsonl"], "config_sha256": sha["cuespec.yaml"],
+            "recorded_at": "2020-01-04T03:10:00+00:00"}
+    return _plan(root, **{k: v for k, v in (rec | over).items() if k not in drop})
+
+
 def test_plan_record_decides_the_wording(tmp_path):
     assert cs.plan_record(tmp_path) is None
     w = cs.wording(None, None, exploratory=True)
     assert w["status"] == "exploratory_no_plan" and w["exploratory"] and w["lead"] == cs.LEAD_NO_PLAN
-    _plan(tmp_path, url="https://osf.io/abcde", filed_at="2027-01-04T10:00:00+07:00")
+    _bound(tmp_path)                                                           # an OSF record, deposited at FILED
     plan = cs.plan_record(tmp_path)
     assert plan["kind"] == "osf"
-    before = cs.wording(plan, "2027-01-05T09:00:00+07:00")
+    before = cs.wording(plan, LATER)
     assert before["status"] == "prespecified" and not before["exploratory"] and before["lead"] == cs.LEAD
-    for first in ("2027-01-03T09:00:00+07:00", None, "2027-01-05 09:00"):      # after the request, unknown, no zone
+    for first in (EARLIER, None, "2020-01-05 09:00"):                          # after the request, unknown, no zone
         w = cs.wording(plan, first)
         assert w["status"] == "exploratory_late_plan" and w["lead"] == cs.LEAD_NO_PLAN and not w["decides"]
-    assert cs.wording(plan, "2027-01-05T09:00:00+07:00", exploratory=True)["status"] == "exploratory_plan"
-    _plan(tmp_path, commit="0" * 40, committed_at="2027-01-04T10:00:00+07:00")
+    assert cs.wording(plan, LATER, exploratory=True)["status"] == "exploratory_plan"
+    _bound(tmp_path, "commit")
     plan = cs.plan_record(tmp_path)
-    assert plan["kind"] == "commit" and cs.wording(plan, "2027-01-05T09:00:00+07:00")["status"] == "exploratory_plan"
+    assert plan["kind"] == "commit" and cs.wording(plan, LATER)["status"] == "exploratory_plan"
     _plan(tmp_path, note="nothing useful")
     with pytest.raises(cs.NotReady):
         cs.plan_record(tmp_path)
-    (tmp_path / "plan.md").write_text("the plan", encoding="utf-8")
-    _plan(tmp_path, url="https://osf.io/abcde", filed_at="t", plan="plan.md", sha256="0" * 64)
+    _bound(tmp_path, sha256="0" * 64)                                          # not the SHA-256 of the plan text
     with pytest.raises(cs.NotReady):
         cs.plan_record(tmp_path)
-    _plan(tmp_path, url="https://osf.io/abcde", filed_at="t", plan="plan.md",
-          sha256=hashlib.sha256(b"the plan").hexdigest())
+    _bound(tmp_path)
     assert cs.plan_record(tmp_path)["kind"] == "osf"
 
 
 def test_a_late_or_undated_plan_is_not_called_prespecified(tmp_path):
-    _plan(tmp_path, url="https://osf.io/abcde", filed_at="2027-01-04T10:00:00+07:00")
+    _bound(tmp_path)
     plan = cs.plan_record(tmp_path)
-    for first in ("2027-01-03T09:00:00+07:00", None, "2027-01-05 09:00"):      # after the request, unknown, no zone
+    for first in (EARLIER, None, "2020-01-05 09:00"):                          # after the request, unknown, no zone
         w = cs.wording(plan, first)
         assert w["status"] == "exploratory_late_plan" and w["lead"] == cs.LEAD_NO_PLAN and not w["decides"]
-    _plan(tmp_path, commit="0" * 40, committed_at="2027-01-04T10:00:00+07:00")
+    _bound(tmp_path, "commit")
     plan = cs.plan_record(tmp_path)
-    late = cs.wording(plan, "2027-01-03T09:00:00+07:00")                       # commit after the first request
+    late = cs.wording(plan, EARLIER)                                           # commit after the first request
     assert late["status"] == "exploratory_late_plan" and late["lead"] == cs.LEAD_NO_PLAN and not late["decides"]
-    ok = cs.wording(plan, "2027-01-05T09:00:00+07:00")
+    ok = cs.wording(plan, LATER)
     assert ok["status"] == "exploratory_plan" and ok["lead"] == cs.LEAD and ok["decides"]
     assert not cs.wording(None, None, exploratory=True)["decides"]
     # the same instant is not earlier; --exploratory does not turn a late record into a plan
-    _plan(tmp_path, url="https://osf.io/abcde", filed_at="2027-01-05T09:00:00+07:00")
+    _bound(tmp_path, filed_at="2020-01-05T09:00:00+07:00")
     plan = cs.plan_record(tmp_path)
-    assert cs.wording(plan, "2027-01-05T02:00:00+00:00")["status"] == "exploratory_late_plan"
-    assert cs.wording(plan, "2027-01-03T09:00:00+07:00", exploratory=True)["status"] == "exploratory_late_plan"
+    assert cs.wording(plan, "2020-01-05T02:00:00+00:00")["status"] == "exploratory_late_plan"
+    assert cs.wording(plan, EARLIER, exploratory=True)["status"] == "exploratory_late_plan"
     assert set(cs.DECIDES) == {"prespecified", "exploratory_plan"} and set(cs.STATUS_TEXT) == set(cs.DECIDES) | {
         "exploratory_no_plan", "exploratory_late_plan"}
 
 
 def test_the_plan_record_has_one_reader(tmp_path):
-    """vnsoc.run.cuegate.plan_record is the reader of the runner and of the analysis; what the gate refuses is
-    NotReady in the analysis."""
+    """vnsoc.run.cuegate is the ONE reader (plan_record) and the ONE gate (require_plan) of the runner and of the
+    analysis; what it refuses is NotReady in the analysis. The records are those of the contract of the plan record
+    (`_bound`), so the test holds whatever the reader checks of that contract."""
     from vnsoc.run import cuegate
 
     assert cs.PLAN_RECORD == cuegate.PLAN_RECORD and cs.OSF == cuegate.OSF
-    _plan(tmp_path, url="https://osf.io/abcde", filed_at="2027-01-04T10:00:00+07:00", inputs={"x": "0" * 64},
-          config_sha256="1" * 64)
-    assert cs.plan_record(tmp_path) == cuegate.plan_record(tmp_path)
+    with pytest.raises(cuegate.PlanError):                                # the gate: no record at all
+        cuegate.require_plan(tmp_path)
+    with pytest.raises(cs.NotReady):
+        cs.require_plan(tmp_path)
+    for kind in ("osf", "commit"):
+        _bound(tmp_path, kind)
+        got = cs.plan_record(tmp_path)
+        assert got == cuegate.plan_record(tmp_path) == cs.require_plan(tmp_path) == cuegate.require_plan(tmp_path)
+        assert got["kind"] == kind and got["record"] == "plan_filed.json"
+    # the gate takes the clock as an argument: a record that is not earlier than `now` is refused, in both modules
+    at = dt.datetime(2020, 1, 4, 3, 0, tzinfo=dt.timezone.utc)            # the instant of FILED
+    _bound(tmp_path)
+    with pytest.raises(cuegate.PlanError):
+        cuegate.require_plan(tmp_path, now=at)
+    with pytest.raises(cs.NotReady):
+        cs.require_plan(tmp_path, now=at)
+    assert cs.require_plan(tmp_path, now=at + dt.timedelta(seconds=1))["kind"] == "osf"
+    _bound(tmp_path, filed_at="2020-01-04T10:00:00")                      # a time without a zone
+    with pytest.raises(cs.NotReady):
+        cs.require_plan(tmp_path)
+    # the contract of the plan record: the gate refuses a record of either kind that lacks a binding
+    for kind in ("osf", "commit"):
+        for drop in (("plan", "sha256"), ("sha256",), ("config_sha256",), ("inputs", "requests_sha256")):
+            _bound(tmp_path, kind, drop=drop)
+            with pytest.raises(cs.NotReady):
+                cs.require_plan(tmp_path)
+        _bound(tmp_path, kind, inputs={"requests_v1.jsonl": hashlib.sha256(b'{"a": 1}\n').hexdigest()})
+        with pytest.raises(cs.NotReady):                                  # the PX assignment is not listed
+            cs.require_plan(tmp_path)
     assert cs._time("2027-01-04T10:00:00+07:00") == cuegate.parse_time("2027-01-04T10:00:00+07:00")
     assert cs._time(None) is None and cs._time("2027-01-04T10:00:00") is None and cs._time("soon") is None
-    for broken in ("{not json", "[1, 2]", json.dumps({"url": "https://example.org/x", "filed_at": "t"})):
+    for broken in ("{not json", "[1, 2]", json.dumps({"url": "https://example.org/x", "filed_at": FILED})):
         (tmp_path / "experiments" / "cue" / "plan_filed.json").write_text(broken, encoding="utf-8")
         with pytest.raises(cuegate.PlanError):
             cuegate.plan_record(tmp_path)
         with pytest.raises(cs.NotReady):
             cs.plan_record(tmp_path)
+        with pytest.raises(cs.NotReady):
+            cs.require_plan(tmp_path)
 
 
 # ------------------------------------------------------------------ the two values the author decides (config)
@@ -1061,116 +1120,223 @@ def test_absent_sha256_file_passes_only_outside_the_real_folders(tmp_path):
 
 
 def test_session_files_are_tied_to_the_plan_record(tmp_path):
-    """What the plan record lists (input hashes, config hash) and what the runner stored in its stats files (hash of
-    the record it read, input hashes) must be the files that are analysed."""
-    from vnsoc.run import cuegate
-
+    """What the plan record lists (plan text, input hashes, config hash) and what the runner stored in its stats
+    files (hash of the record it read, input hashes; for the file and for each session) must be the files that are
+    analysed. In the real folders (`strict`) a record of either kind that lacks one of the bindings is refused, and
+    so is a stats file that lacks one. The check gets the record as written: no reader stands between."""
     drv = _script("cuespec")
     cfg = {"outputs": {"requests": "requests_v1.jsonl", "px_cues": "px_cues.jsonl", "sums": "SHA256SUMS"}}
-    inputs = tmp_path / "in"
-    inputs.mkdir()
-    files = {"requests_v1.jsonl": b'{"a": 1}\n', "px_cues.jsonl": b"{}\n"}
-    for n, b in files.items():
-        (inputs / n).write_bytes(b)
-    sums = {n: hashlib.sha256(b).hexdigest() for n, b in files.items()}
-    (inputs / "SHA256SUMS").write_bytes("".join(f"{h}  {n}\n" for n, h in sums.items()).encode())
-    conf = tmp_path / "cuespec.yaml"
-    conf.write_bytes(b"x: 1\n")
+    rp = _bound(tmp_path)
+    full = json.loads(rp.read_text(encoding="utf-8"))
+    commit = {k: v for k, v in json.loads(_bound(tmp_path, "commit").read_text(encoding="utf-8")).items()
+              if k != "recorded_at"}                                     # the record the author writes by hand
+    inputs, conf, sums = tmp_path / "experiments" / "cue" / "inputs", tmp_path / "configs" / "cuespec.yaml", full["inputs"]
 
     def check(rec=None, stats=None, strict=False):
         plan = None
         if rec is not None:
             _plan(tmp_path, **rec)
-            plan = cs.plan_record(tmp_path)
-        return drv.check_binding(plan, cuegate.record_path(tmp_path), stats or {}, inputs, cfg, strict, conf)
+            plan = dict(rec, kind="osf" if "url" in rec else "commit", record=rp.name)
+        return drv.check_binding(plan, rp, stats or {}, inputs, cfg, strict, conf, tmp_path)
 
     def sha():
-        return hashlib.sha256(cuegate.record_path(tmp_path).read_bytes()).hexdigest()
+        return hashlib.sha256(rp.read_bytes()).hexdigest()
 
-    base = {"url": "https://osf.io/abcde", "filed_at": "2027-01-04T10:00:00+07:00"}
-    assert drv.input_sums(inputs, cfg) == sums
-    assert check() == {"record_inputs": None, "record_config": None, "stats": {}}
-    got = check(base | {"inputs": sums, "config_sha256": hashlib.sha256(b"x: 1\n").hexdigest()})
-    assert got["record_inputs"] == sorted(sums) and got["record_config"] == "match"
-    for bad in ({"inputs": sums | {"requests_v1.jsonl": "0" * 64}}, {"requests_sha256": "0" * 64},
-                {"config_sha256": "0" * 64}):
-        with pytest.raises(cs.NotReady):
-            check(base | bad)
+    assert drv.input_sums(inputs, cfg) == sums and set(full) - set(commit) == {"url", "filed_at", "recorded_at"}
+    assert check() == {"record_plan": None, "record_inputs": None, "record_config": None, "stats": {}}
+    for rec in (full, commit):
+        assert drv.record_gaps(rec, cfg) == []
+        for strict in (False, True):
+            assert check(rec, strict=strict) == {"record_plan": "match", "record_inputs": sorted(sums),
+                                                 "record_config": "match", "stats": {}}
+    # a listed value that is not the value of the file: refused everywhere
+    for bad in ({"inputs": sums | {"requests_v1.jsonl": "0" * 64}}, {"inputs": sums | {"px_cues.jsonl": "0" * 64}},
+                {"requests_sha256": "0" * 64}, {"config_sha256": "0" * 64}, {"sha256": "0" * 64}):
+        for strict in (False, True):
+            with pytest.raises(cs.NotReady):
+                check(full | bad, strict=strict)
+    # a record that lacks a binding: refused in the real folders, whatever its kind; elsewhere compared when listed
+    for rec in (full, commit):
+        for drop, why in ((("config_sha256",), "configs/cuespec.yaml (config_sha256)"),
+                          (("plan", "sha256"), "(plan, sha256)"), (("sha256",), "(plan, sha256)"),
+                          (("plan",), "(plan, sha256)"), (("inputs", "requests_sha256"), "px_cues.jsonl (inputs)"),
+                          (("inputs", "requests_sha256"), "requests_v1.jsonl (inputs)")):
+            lacking = {k: v for k, v in rec.items() if k not in drop}
+            assert drv.record_gaps(lacking, cfg)
+            with pytest.raises(cs.NotReady, match="lacks .*" + re.escape(why)):
+                check(lacking, strict=True)
+            assert check(lacking)["stats"] == {}
+        one = {"requests_v1.jsonl": sums["requests_v1.jsonl"]}
+        with pytest.raises(cs.NotReady, match=r"lacks the SHA-256 of px_cues\.jsonl \(inputs\):"):
+            check(rec | {"inputs": one}, strict=True)                    # the PX assignment is not listed
+        only_px = {k: v for k, v in rec.items() if k != "requests_sha256"} | {"inputs": {"px_cues.jsonl": sums["px_cues.jsonl"]}}
+        with pytest.raises(cs.NotReady, match=r"lacks the SHA-256 of requests_v1\.jsonl \(inputs\):"):
+            check(only_px, strict=True)
+        # the request file may be listed by `requests_sha256` alone (the key of the Addendum 6 record)
+        by_key = check(rec | {"inputs": {"px_cues.jsonl": sums["px_cues.jsonl"]}}, strict=True)
+        assert by_key["record_inputs"] == sorted(sums)
+    # the plan text: in the real folders one file under experiments/cue/
+    (tmp_path / "plan.md").write_bytes(b"a plan text at the root\n")
+    outside = full | {"plan": "plan.md", "sha256": hashlib.sha256(b"a plan text at the root\n").hexdigest()}
+    assert check(outside)["record_plan"] == "match"
+    for odd in (outside, full | {"plan": "experiments/cue"}, full | {"plan": "experiments/cue/../cue/plan_v1.md"},
+                full | {"plan": str(tmp_path / "experiments" / "cue" / "plan_v1.md")}):
+        with pytest.raises(cs.NotReady, match="one file under experiments/cue/"):
+            check(odd, strict=True)
     # the stats files of the runner
-    _plan(tmp_path, **base)
+    _plan(tmp_path, **full)
     good = {"plan": {"record_sha256": sha()}, "inputs": sums}
-    got = check(base, {"qwen3_8b": good, "sailor2_8b": None}, strict=False)
+    got = check(full, {"qwen3_8b": good, "sailor2_8b": None}, strict=False)
     assert got["stats"] == {"qwen3_8b": {"plan_record": "match", "inputs": "match"}}
     for bad, why in (({"plan": {"record_sha256": "0" * 64}, "inputs": sums}, "another plan record"),
-                     ({"plan": {"record_sha256": sha()}, "inputs": sums | {"px_cues.jsonl": "0" * 64}}, "input files")):
+                     ({"plan": {"record_sha256": sha()}, "inputs": sums | {"px_cues.jsonl": "0" * 64}}, "input files"),
+                     (good | {"inputs": sums | {"another.jsonl": "0" * 64}}, "input files")):
         with pytest.raises(cs.NotReady, match=why):
-            check(base, {"qwen3_8b": bad})
-    assert check(base, {"qwen3_8b": {}})["stats"]["qwen3_8b"] == {"plan_record": "not compared",
+            check(full, {"qwen3_8b": bad})
+    assert check(full, {"qwen3_8b": {}})["stats"]["qwen3_8b"] == {"plan_record": "not compared",
                                                                   "inputs": "not compared"}
-    for lacking in ({}, {"inputs": sums}, {"plan": {"record_sha256": sha()}}):          # the real folders
+    for lacking in ({}, {"inputs": sums}, {"plan": {"record_sha256": sha()}},
+                    good | {"inputs": {"requests_v1.jsonl": sums["requests_v1.jsonl"]}}):   # the real folders
         with pytest.raises(cs.NotReady, match="not started through the gates"):
-            check(base, {"qwen3_8b": lacking}, strict=True)
-    assert check(base, {"qwen3_8b": good}, strict=True)["stats"]["qwen3_8b"]["plan_record"] == "match"
+            check(full, {"qwen3_8b": lacking}, strict=True)
+    assert check(full, {"qwen3_8b": good}, strict=True)["stats"]["qwen3_8b"] == {"plan_record": "match",
+                                                                               "inputs": "match"}
+    listed3 = sums | {"SHA256SUMS": hashlib.sha256((inputs / "SHA256SUMS").read_bytes()).hexdigest()}
+    assert check(full, {"qwen3_8b": good | {"inputs": listed3}}, strict=True)["stats"]["qwen3_8b"]["inputs"] == "match"
+    # the runner keeps both per session: every session must name the record read now and the files analysed
+    per = {"sessions": [dict(good, started_at="2020-01-05T01:59:00+00:00"), dict(good), {"sent": 3}]}
+    assert check(full, {"qwen3_8b": per}, strict=True)["stats"]["qwen3_8b"] == {
+        "plan_record": "match", "inputs": "match", "sessions_compared": 2}
+    assert check(full, {"qwen3_8b": good | per}, strict=True)["stats"]["qwen3_8b"]["sessions_compared"] == 2
+    first_other = good | {"sessions": [good | {"plan": {"record_sha256": "0" * 64}}, good]}
+    with pytest.raises(cs.NotReady, match=r"\(session 1\): the runner read another plan record"):
+        check(full, {"qwen3_8b": first_other}, strict=True)              # a later session cannot hide an earlier one
+    second = {"sessions": [good, good | {"inputs": sums | {"requests_v1.jsonl": "0" * 64}}]}
+    for strict in (False, True):
+        with pytest.raises(cs.NotReady, match=r"\(session 2\): the input files"):
+            check(full, {"qwen3_8b": second}, strict=strict)
+    assert drv.stats_bindings({"plan": "x", "inputs": [], "sessions": [None, {"plan": {}}]}) == []
 
 
-def test_driver_gates_of_the_real_folders(tmp_path, monkeypatch, capsys):
-    """The branch of the default folders, with the four folder constants pointed at a temporary folder: approval,
-    fixed number of resamples, no hand-typed time, stats files, --put only under a plan dated before the first
-    request, a .sha256 file for every output. No answer is graded here and no registry key is written."""
+@needs_inputs
+def test_driver_gates_of_the_real_folders(tmp_path, monkeypatch, capsys, request):
+    """The branch of the default folders, run in a COPY of what it reads (configs/, experiments/cue/inputs/, a plan
+    text; the approval flag is set in the copy) with the record that the author's command `file` writes there:
+    approval, fixed number of resamples, no hand-typed time, the gate of the runner and a record with every binding,
+    stats files, --put only under a plan dated before the first request, a .sha256 file for every output. No answer
+    is graded here, no registry key is written and nothing of the repository is touched."""
     from vnsoc.run import cuespec as rc
 
     drv = _script("cuespec")
     monkeypatch.setattr(drv.numbers, "put", lambda *a, **k: pytest.fail("a registry key was written"))
-    for name in ("RAW", "OUT", "INPUTS", "STORED"):
-        monkeypatch.setattr(drv, name, tmp_path / name.lower())
-    raw, plan = tmp_path / "raw", tmp_path / "plan.json"
-    args = ["--raw-dir", str(raw), "--out-dir", str(tmp_path / "out"), "--inputs", str(tmp_path / "inputs"),
-            "--stored-dir", str(tmp_path / "stored"), "--plan-record", str(plan)]
+    existed = RECORD.exists()
     if rc.config(ROOT).get("sentences_approved") is not True:           # the state of the repository today
+        for name in ("RAW", "OUT", "INPUTS", "STORED"):
+            monkeypatch.setattr(drv, name, tmp_path / name.lower())
         with pytest.raises(SystemExit, match="sentences_approved is not true"):
-            drv.main(args + ["--exploratory"])
-    asked = []
-    monkeypatch.setattr(rc, "require_approved", lambda root=None: asked.append(root))
+            drv.main(["--exploratory"])
+    # the copy: the driver and vnsoc.paths both take it for the project root (rc.config is cached per root argument)
+    root = _file_root(tmp_path, "root")
+    request.addfinalizer(rc.config.cache_clear)
+    rc.config.cache_clear()
+    monkeypatch.setenv("VNSOC_ROOT", str(root))
+    monkeypatch.setattr(drv, "ROOT", root)
+    raw, folder, rec = root / "data" / "runs" / "cue" / "raw", root / "experiments" / "cue" / "inputs", \
+        root / "experiments" / "cue" / "plan_filed.json"
+    for name, p in (("RAW", raw), ("OUT", root / "results" / "cue"), ("INPUTS", folder),
+                    ("STORED", root / "data" / "runs" / "open" / "raw")):
+        monkeypatch.setattr(drv, name, p)
     with pytest.raises(SystemExit, match="fixed number of resamples"):
-        drv.main(args + ["--exploratory", "--n-boot", "200"])
+        drv.main(["--exploratory", "--n-boot", "200"])
     with pytest.raises(SystemExit, match="--first-request-at is refused in the real folders"):
-        drv.main(args + ["--exploratory", "--first-request-at", FIRST])
-    assert asked == [drv.ROOT, drv.ROOT]
-    assert drv.main(args + ["--exploratory"]) == 2                       # no stats file: the session cannot be dated
+        drv.main(["--exploratory", "--first-request-at", LATER])
+    with pytest.raises(SystemExit, match="no plan record"):
+        drv.main([])
+    assert drv.main(["--exploratory"]) == 2                              # no stats file: the session cannot be dated
     assert "no stats file of the runner for qwen3_8b, sailor2_8b, vistral_7b" in capsys.readouterr().out
     # --put: only under a plan record dated before the first study request
+    first = "2020-01-05T02:00:00+00:00"                                  # the day after FILED (09:00 at +07:00)
     for m in cs.MODELS:
-        _stats(raw, m)                                                   # first request 2027-01-05T02:00 UTC
+        _stats(raw, m, first)
     refusal = "--put needs a plan record dated before the first study request"
     with pytest.raises(SystemExit, match=refusal):
-        drv.main(args + ["--exploratory", "--put"])                      # no record
-    plan.write_text(json.dumps({"url": "https://osf.io/abcde", "filed_at": "2027-01-05T09:00:00+07:00"}), encoding="utf-8")
+        drv.main(["--exploratory", "--put"])                             # no record
+    drv.file_plan(root, URL, FILED)                                      # the record of the author's command
+    good = json.loads(rec.read_text(encoding="utf-8"))
+
+    def write(**change) -> str:
+        """The record with keys replaced (None: removed); returns the SHA-256 of the file."""
+        rec.write_text(json.dumps({k: v for k, v in (good | change).items() if v is not None}), encoding="utf-8")
+        return hashlib.sha256(rec.read_bytes()).hexdigest()
+
+    write(filed_at="2020-01-05T09:00:00+07:00")
     with pytest.raises(SystemExit, match=refusal):
-        drv.main(args + ["--put"])                                       # deposit at the instant of the first request
-    plan.write_text(json.dumps({"commit": "0" * 40, "committed_at": "2027-01-06T10:00:00+07:00"}), encoding="utf-8")
+        drv.main(["--put"])                                              # deposit at the instant of the first request
+    write(url=None, filed_at=None, commit="0" * 40, committed_at="2020-01-06T10:00:00+07:00")
     with pytest.raises(SystemExit, match=refusal):
-        drv.main(args + ["--put"])                                       # commit after the first request
-    plan.write_text(json.dumps({"url": "https://osf.io/abcde", "filed_at": "2027-01-04T10:00:00+07:00"}), encoding="utf-8")
+        drv.main(["--put"])                                              # commit after the first request
+    sha = write()
     _stats(raw, "sailor2_8b", None, first_request_at_note="unknown: the output file held rows before any time")
     with pytest.raises(SystemExit, match=refusal):
-        drv.main(args + ["--put"])                                       # one model cannot be dated
+        drv.main(["--put"])                                              # one model cannot be dated
     assert "exploratory_late_plan" in capsys.readouterr().out
-    _stats(raw, "sailor2_8b")
-    assert drv.main(args + ["--put"]) == 2                               # past the plan gate; no request file yet
-    out = capsys.readouterr().out
-    assert "status: prespecified" in out and "NOT READY: request files" in out
-    # the files of the session: stats that name the plan record and the inputs, then a .sha256 for every output
-    shutil.copytree(INPUTS, tmp_path / "inputs")
-    assert drv.main(args) == 2 and "not started through the gates" in capsys.readouterr().out
-    sums = drv.input_sums(tmp_path / "inputs", rc.config())
+    sums = drv.input_sums(folder, rc.config(root))
+    for m in cs.MODELS:                                                  # stats as the runner writes them
+        _stats(raw, m, first, plan={"record_sha256": sha}, inputs=sums)
+    # the record: it must pass the gate of the runner and carry every binding, whatever its kind. In each case the
+    # stats files name the record as it then is and the built inputs, so the refusal is the one of the record itself
+    # and never the one of a session started under another record. The last two records carry every binding and are
+    # refused by the gate of the runner alone (no deposit behind the address; no commit id)
+    as_commit = {"url": None, "filed_at": None, "commit": "0" * 40, "committed_at": FILED}
+    for change in ({"config_sha256": None}, {"plan": None, "sha256": None}, {"sha256": None},
+                   {"inputs": None, "requests_sha256": None}, {"inputs": {"requests_v1.jsonl": good["requests_sha256"]}},
+                   {"filed_at": "2020-01-04T10:00:00"}, as_commit | {"config_sha256": None},
+                   as_commit | {"plan": None, "sha256": None}, {"url": "https://osf.io/"},
+                   as_commit | {"commit": "abc"}):
+        changed = write(**change)
+        for m in cs.MODELS:
+            _stats(raw, m, first, plan={"record_sha256": changed}, inputs=sums)
+        assert drv.main([]) == 2, change
+        out = capsys.readouterr().out
+        assert "NOT READY: " in out and "plan_filed.json" in out and "No estimate was computed" in out, (change, out)
+        assert "another plan record" not in out and "no output file" not in out, (change, out)
+    # past the plan gates: the stats files must name this record, the inputs must be the built ones
     for m in cs.MODELS:
-        _stats(raw, m, plan={"record_sha256": hashlib.sha256(plan.read_bytes()).hexdigest()}, inputs=sums)
-    assert drv.main(args) == 2 and "qwen3_8b: no output file" in capsys.readouterr().out
+        _stats(raw, m, first)
+    write()
+    assert drv.main(["--put"]) == 2
+    out = capsys.readouterr().out
+    assert "status: prespecified" in out and "not started through the gates" in out
+    for m in cs.MODELS:
+        _stats(raw, m, first, plan={"record_sha256": sha}, inputs=sums)
+    listing = (folder / "SHA256SUMS").read_bytes()
+    (folder / "SHA256SUMS").write_bytes(listing + b"0  another.jsonl\n")
+    assert drv.main([]) == 2 and "NOT READY: request files" in capsys.readouterr().out
+    (folder / "SHA256SUMS").write_bytes(listing)
+    # then a .sha256 for every output
+    assert drv.main([]) == 2 and "qwen3_8b: no output file" in capsys.readouterr().out
     (raw / "qwen3_8b.jsonl").write_bytes(b"")
-    assert drv.main(args) == 2 and "qwen3_8b.jsonl: no qwen3_8b.sha256" in capsys.readouterr().out
+    assert drv.main([]) == 2 and "qwen3_8b.jsonl: no qwen3_8b.sha256" in capsys.readouterr().out
     (raw / "qwen3_8b.sha256").write_text(f"{hashlib.sha256(b'').hexdigest()}  qwen3_8b.jsonl\n", encoding="utf-8")
-    assert drv.main(args) == 2 and "requests have no answer" in capsys.readouterr().out
-    assert not (tmp_path / "out").exists() and not (tmp_path / "work").exists()
+    assert drv.main([]) == 2 and "requests have no answer" in capsys.readouterr().out
+    # a commit record with every binding passes the same gates (the run is then exploratory, with a plan)
+    sha_c = write(**as_commit)
+    for m in cs.MODELS:
+        _stats(raw, m, first, plan={"record_sha256": sha_c}, inputs=sums)
+    assert drv.main([]) == 2
+    out = capsys.readouterr().out
+    assert "status: exploratory_plan" in out and "requests have no answer" in out
+    # a record edited after the session; a constant changed after the filing
+    write(note="edited after the session")
+    for m in cs.MODELS:
+        _stats(raw, m, first, plan={"record_sha256": sha}, inputs=sums)
+    assert drv.main([]) == 2 and "the runner read another plan record" in capsys.readouterr().out
+    write()
+    conf = root / "configs" / "cuespec.yaml"
+    conf.write_bytes(conf.read_bytes() + b"# a line added after the filing\n")
+    assert drv.main([]) == 2 and "config_sha256" in capsys.readouterr().out
+    assert not (root / "results").exists() and not (raw.parent / "work").exists()
+    assert RECORD.exists() == existed                                    # the repository has no record from a test
 
 
 def _say(v):
@@ -1499,13 +1665,34 @@ def test_driver_under_a_plan_filed_before_the_session(tmp_path, monkeypatch, cap
     assert "cue.cutoff.qwen3_8b = 1" in out and "cue.cutoff.qwen3_8b.EN = 1" in out and "cue.cutoff.vistral_7b = 0" in out
     # the stats files: the date of the run, and what ties the session to the plan record
     assert all(info[m]["run_date"] == "2027-01-05" and info[m]["stats_file"] == "read" for m in cs.MODELS)
-    assert res["inputs"]["binding"] == {"record_inputs": sorted(record["inputs"]), "record_config": "match",
+    assert res["inputs"]["binding"] == {"record_plan": None, "record_inputs": sorted(record["inputs"]),
+                                        "record_config": "match",
                                         "stats": {m: {"plan_record": "match", "inputs": "match"} for m in cs.MODELS}}
     P = res["px_labels"]
     assert P["computed"] and P["n_rows"] == 8 and P["c2_single"]["n_pairs"] + P["c2_multi"]["n_pairs"] == 24
     assert res["bridge"] is None and res["bridge_skipped"] == "test without stored answers"
     assert set(f.name for f in (tmp_path / "work").iterdir()) == {"needs_llm_worklist.jsonl", "outcomes_dr9.parquet",
                                                                  "outcomes_frozen.parquet"}
+    # the two values the author decides reach the run from the config: the other option of each, in a second run
+    real_config = cs.decision_config
+    other = {"require_guideline_interval": not real_config()["require_guideline_interval"],
+             "aa_level": next(x for x in cs.AA_LEVELS if x != real_config()["aa_level"])}
+    assert R["rule"]["require_guideline_interval"] is real_config()["require_guideline_interval"]
+    assert R["rule"]["aa_level"] == R["aa"]["level"] == real_config()["aa_level"]
+    monkeypatch.setattr(cs, "decision_config", lambda root=None: dict(other))
+    assert drv.main(args + ["--rerun", "the other option of both values"]) == 0
+    out = capsys.readouterr().out
+    alt = json.loads((tmp_path / "out" / "results.json").read_text(encoding="utf-8"))["primary"]
+    assert alt["rule"]["require_guideline_interval"] is other["require_guideline_interval"]
+    assert alt["rule"]["aa_level"] == alt["aa"]["level"] == other["aa_level"]
+    assert len(alt["rule"]["conditions"]) == (3 if other["require_guideline_interval"] else 2)
+    assert all(alt["contrasts"][k]["require_guideline_interval"] is other["require_guideline_interval"]
+               and alt["versions"]["noerr"]["contrasts"][k]["require_guideline_interval"] is other["require_guideline_interval"]
+               for k in cs.SEQUENCE)
+    assert all(alt["contrasts"][f"aa.{o}"]["level"] == other["aa_level"] for o in cs.OUTCOMES)
+    assert f"A/A control: four {100 * other['aa_level']:g}% intervals" in out
+    assert ("guideline-cluster interval" in out.split("A/A control")[0]) is other["require_guideline_interval"]
+    monkeypatch.setattr(cs, "decision_config", real_config)
     # one stats file that cannot date its first request: exploratory, estimates only
     _stats(raw, "vistral_7b", None, first_request_at_note="unknown: the output file held rows before any time",
            plan={"record_sha256": hashlib.sha256(good).hexdigest()}, inputs=sums)
@@ -1564,9 +1751,6 @@ def test_px_label_counts_of_the_committed_request_files(fz):
 
 
 # ------------------------------------------------------------------ sub-command `file` (the author; temporary roots)
-needs_inputs = pytest.mark.skipif(not (INPUTS / "requests_v1.jsonl").exists(), reason="needs the committed request files")
-FILED = "2020-01-04T10:00:00+07:00"                     # a deposit time in the past (03:00 UTC)
-URL = "https://osf.io/abcde"
 
 
 def _file_root(tmp_path: Path, name: str, approved: bool = True, plan_text: str | None = "the plan of the cue session\n"
@@ -1587,7 +1771,9 @@ def _file_root(tmp_path: Path, name: str, approved: bool = True, plan_text: str 
 
 
 @needs_inputs
-def test_file_subcommand_refuses_and_writes_nothing(tmp_path):
+def test_file_subcommand_refuses_and_writes_nothing(tmp_path, monkeypatch):
+    from vnsoc.run import cuegate
+
     drv = _script("cuespec")
     existed = RECORD.exists()
     draft = _file_root(tmp_path, "draft", approved=False)
@@ -1604,6 +1790,8 @@ def test_file_subcommand_refuses_and_writes_nothing(tmp_path):
             (["--url", "https://example.org/abcde", "--filed-at", FILED], "address under https://osf.io/"),
             (["--url", "http://osf.io/abcde", "--filed-at", FILED], "address under https://osf.io/"),
             (["--url", "https://osf.io/", "--filed-at", FILED], "address under https://osf.io/"),
+            (["--url", "https://osf.io//", "--filed-at", FILED], "address under https://osf.io/"),
+            (["--url", "https://osf.io/ab cde", "--filed-at", FILED], "address under https://osf.io/"),
             (["--url", URL, "--filed-at", "2020-01-04T10:00:00"], "ISO-8601 time with a time zone"),
             (["--url", URL, "--filed-at", "2020-01-04"], "ISO-8601 time with a time zone"),
             (["--url", URL, "--filed-at", "the day after the review"], "ISO-8601 time with a time zone"),
@@ -1630,6 +1818,17 @@ def test_file_subcommand_refuses_and_writes_nothing(tmp_path):
     with pytest.raises(SystemExit, match="refused: request files"):
         drv.main(["file", "--url", URL, "--filed-at", FILED], root=changed)
     assert not (changed / "experiments" / "cue" / "plan_filed.json").exists()
+    # the record is written only after the ONE gate accepted its exact text: a gate that refuses leaves nothing behind
+    asked = []
+
+    def refuse(root_, path=None, now=None, *a, **k):
+        asked.append(Path(path).name if path else None)
+        raise cuegate.PlanError("refused by the gate of this test")
+
+    monkeypatch.setattr(cuegate, "require_plan", refuse)
+    with pytest.raises(SystemExit, match="the gate of the runner would not accept this record: refused by the gate"):
+        drv.file_plan(root, URL, FILED)
+    assert asked == ["plan_filed.json.tmp"] and not rec.exists() and not list(rec.parent.glob("*.tmp"))
     assert RECORD.exists() == existed                                    # the repository has no record from a test
 
 
@@ -1661,27 +1860,39 @@ def test_file_subcommand_writes_the_record_that_runner_and_analysis_accept(tmp_p
     assert b"\r" not in raw and raw.endswith(b"}\n") and not list(p.parent.glob("*.tmp"))
     assert "written: experiments/cue/plan_filed.json (osf record" in out and "labelled prespecified" in out
     assert all(f"  {k}: {rec[k]}" in out for k in ("url", "filed_at", "plan", "sha256", "config_sha256"))
-    # the gate of the runner accepts the record: cuegate, and the runner's own functions
+    # the ONE gate accepts the record: vnsoc.run.cuegate.require_plan, at the current time and one second after the
+    # deposit (not at its instant), directly and through the analysis module
     got = cuegate.require_plan(root)
-    assert got["kind"] == "osf" and cuegate.label_if_run(got) == "prespecified"
-    assert cuegate.check_inputs(got, folder) == rec["inputs"]
+    assert got["kind"] == "osf" and got["record"] == "plan_filed.json" and cs.require_plan(root) == got
+    at = cuegate.parse_time(FILED)
+    assert cuegate.require_plan(root, now=at + dt.timedelta(seconds=1)) == got
+    with pytest.raises(cuegate.PlanError):
+        cuegate.require_plan(root, now=at)
+    assert cuegate.check_inputs(got, folder) == rec["inputs"] and cuegate.label_if_run(got) == "prespecified"
+    # the contract: the record lacks nothing, and every binding is needed (the gate refuses the record without it)
+    cfg = rc.config(root)
+    assert drv.record_gaps(rec, cfg) == []
+    alt = tmp_path / "alt_record.json"
+    for k in ("url", "filed_at", "plan", "sha256", "inputs", "config_sha256"):
+        alt.write_text(json.dumps({x: v for x, v in rec.items() if x != k}), encoding="utf-8")
+        with pytest.raises(cs.NotReady):
+            cs.require_plan(root, alt)
+    # the runner's own gate (--gate of experiments/cue/run_cue.py) passes on this root
     spec = importlib.util.spec_from_file_location("run_cue_for_file_test", ROOT / "experiments" / "cue" / "run_cue.py")
     runner = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(runner)
     assert runner.gate(root) == 0
-    assert "gates passed: sentences approved; plan record plan_filed.json (osf" in capsys.readouterr().out
-    assert runner.gate_status(root) == {"approved": "ok", "plan": "ok", "plan_label_if_run_now": "prespecified",
-                                        "plan_inputs": "ok"}
-    assert runner.input_sums(root) == {n: h for n, h in rec["inputs"].items() if n != "SHA256SUMS"}
+    capsys.readouterr()
     # the analysis reads the same record: pre-specified only for a session whose first request comes after the deposit
     plan = cs.plan_record(root)
     assert plan == got
     assert cs.wording(plan, "2020-01-04T03:00:01+00:00")["status"] == "prespecified"
     assert cs.wording(plan, "2020-01-04T03:00:00+00:00")["status"] == "exploratory_late_plan"
-    cfg = rc.config(root)
-    stats = {m: {"plan": {"record_sha256": sha(p)}, "inputs": runner.input_sums(root)} for m in cs.MODELS}
-    b = drv.check_binding(plan, p, stats, folder, cfg, strict=True, config_file=conf)
-    assert b == {"record_inputs": sorted(rec["inputs"]), "record_config": "match",
+    sums = drv.input_sums(folder, cfg)
+    assert sums == {n: h for n, h in rec["inputs"].items() if n != "SHA256SUMS"}
+    stats = {m: {"plan": {"record_sha256": sha(p)}, "inputs": sums} for m in cs.MODELS}
+    b = drv.check_binding(plan, p, stats, folder, cfg, strict=True, config_file=conf, root=root)
+    assert b == {"record_plan": "match", "record_inputs": sorted(rec["inputs"]), "record_config": "match",
                  "stats": {m: {"plan_record": "match", "inputs": "match"} for m in cs.MODELS}}
     # after the filing: the other option of an author decision in the config is refused by the analysis
     other = not cs.decision_config(root)["require_guideline_interval"]
@@ -1689,7 +1900,7 @@ def test_file_subcommand_writes_the_record_that_runner_and_analysis_accept(tmp_p
     assert n == 1
     conf.write_bytes(text.encode("utf-8"))
     with pytest.raises(cs.NotReady, match="config_sha256"):
-        drv.check_binding(plan, p, stats, folder, cfg, strict=True, config_file=conf)
+        drv.check_binding(plan, p, stats, folder, cfg, strict=True, config_file=conf, root=root)
     # a record is never overwritten, and the plan text it names may not change
     with pytest.raises(SystemExit, match="a plan record is never overwritten"):
         drv.main(["file", "--url", "https://osf.io/zzzzz", "--filed-at", FILED], root=root)
@@ -1697,12 +1908,22 @@ def test_file_subcommand_writes_the_record_that_runner_and_analysis_accept(tmp_p
     (root / rec["plan"]).write_bytes(b"another plan\n")
     with pytest.raises(cs.NotReady):
         cs.plan_record(root)
-    with pytest.raises(SystemExit, match="STOP: .*SHA-256 of experiments/cue/plan_v1.md"):
+    with pytest.raises(cs.NotReady):
+        cs.require_plan(root)
+    with pytest.raises(cs.NotReady, match="plan text was changed"):
+        drv.check_binding(got, p, stats, folder, cfg, strict=True, config_file=conf, root=root)
+    with pytest.raises(SystemExit):
         runner.gate(root)
     assert RECORD.exists() == existed                                    # the repository has no record from a test
 
 
 # ------------------------------------------------------------------ design simulation script
+PLAN_TEXT_FILE = ROOT / "experiments" / "cue" / "plan_v1.md"
+SIM_JSON = ROOT / "results" / "cue" / "design_sim.json"
+SIM_MD = ROOT / "review" / "method_upgrade_2026-12-23" / "cue_design_sim.md"
+SIM_BLOCKS = {"run", "model", "size_summary", "size_table", "power_summary", "power_table", "aa_summary", "aa_table"}
+
+
 def test_design_simulation_grid_covers_the_request():
     sim = _script("cuespec_design_sim")
     sc = sim.scenarios()
@@ -1712,13 +1933,33 @@ def test_design_simulation_grid_covers_the_request():
     power = {(s["disc"], s["delta"]) for s in sc if s["kind"] == "power" and s["set"] == "plain" and s["share_gl"] == 0}
     assert power == {(d, e) for d in (0.10, 0.20) for e in (0.03, 0.05, 0.08, 0.10)}
     assert all(s["delta"] == 0 for s in sc if s["kind"] == "size")
-    assert sum(s["kind"] == "size" for s in sc) == 18 and sum(s["kind"] == "power" for s in sc) == 48
+    assert sum(s["kind"] == "size" for s in sc) == 24 and sum(s["kind"] == "power" for s in sc) == 48
+    # finding A.1: unequal guideline effects WITH guideline dependence, appended last, so that the 66 scenarios of the
+    # run of 23 December 2026 keep their index and with it their seeds
+    old, new = sc[:66], sc[66:]
+    assert [s["name"] for s in new] == [f"size.{h}.d20.gl{g:02d}" for h in ("het1", "het5") for g in (1, 2, 3)]
+    assert all(s["kind"] == "size" and s["het"] and s["share_gl"] > 0 and s["share_fam"] == s["share_item"] == 0
+               for s in new)
+    assert sum(s["kind"] == "size" for s in old) == 18 and sum(s["kind"] == "power" for s in old) == 48
+    assert [old[i]["name"] for i in (0, 16, 17, 18, 65)] == [
+        "size.plain.d10.gl00", "size.het1.d20.gl00", "size.het5.d20.gl00", "power.plain.d10.gl00.e03",
+        "power.nested.d20.gl01.e10"]
+    assert all(s["share_gl"] == 0 for s in old if "het" in s)
+    # both rules, named by the argument of the module's decision function; the A/A scenarios of finding A.2
+    assert sim.RULES == {"two": False, "three": True} and sim.RATES[:2] == ("rule_two", "rule_three")
+    assert [(s["name"], s["q"]) for s in sim.aa_scenarios()] == [("aa.q02", 0.02), ("aa.q05", 0.05), ("aa.q20", 0.20)]
+    assert sum(sim.AA_SHARES) == pytest.approx(1.0) and len(sim.AA_SHARES) == len(sim.AA_CLASSES)
+    assert set(sim.AA_IS) == set(cs.OUTCOMES) and {c for v in sim.AA_IS.values() for c in v} <= set(sim.AA_CLASSES)
+    assert sim.AA_SEED_OFFSET > len(sc)                                   # no A/A seed is the seed of a contrast
     with pytest.raises(SystemExit):                                       # a partial run never overwrites the report
         sim.main(["--only", "size.plain.d10.gl00", "--reps-size", "2"])
+    with pytest.raises(SystemExit):
+        sim.main(["--only", "aa.q05", "--reps-aa", "2"])
 
 
 def test_reused_bootstrap_weights_give_the_registered_interval():
-    """The simulation draws the weight matrix of cluster_interval once. The result must be the registered one."""
+    """The simulation draws the weight matrix of cluster_interval once, and gives the second call of one replicate
+    the stored interval of the first. Both results must be the registered ones."""
     sim = _script("cuespec_design_sim")
     rng = np.random.default_rng(4)
     M1 = np.column_stack([np.full(40, 1.0), rng.normal(0.1, 1, 40)])
@@ -1734,29 +1975,337 @@ def test_reused_bootstrap_weights_give_the_registered_interval():
     finally:
         np.random.default_rng = sim._REAL_RNG
     for g, r in zip(got, ref + ref[:1]):
-        assert (g["lo"], g["hi"], g["p_one_sided"], g["estimate"]) == (r["lo"], r["hi"], r["p_one_sided"], r["estimate"])
+        assert (g["lo"], g["hi"], g["p_one_sided"], g["estimate"]) == (r["lo"], r["hi"], r["p_one_sided"],
+                                                                       r["estimate"])
     assert len([k for k in sim._MemoRng.cache if k[1] == 40 and k[3] == 400]) == 1
     assert other == np.random.default_rng(5).normal() and mc == cs.sign_flip(np.arange(1.0, 27.0), flips=2000)
+    # the stored interval: the same matrix and arguments give the stored result, anything else is computed
+    assert cf.cluster_interval is sim._REAL_INTERVAL
+    wide = kw | {"level": 0.9875}
+    sim._patch(True)
+    try:
+        a = cf.cluster_interval(M1, cs._ratio, **kw)
+        b = cf.cluster_interval(M1.copy(), cs._ratio, **kw)
+        c = cf.cluster_interval(M1, cs._ratio, **wide)
+        d = cf.cluster_interval(M2, cs._ratio, **kw)
+    finally:
+        sim._patch(False)
+    assert cf.cluster_interval is sim._REAL_INTERVAL and np.random.default_rng is sim._REAL_RNG and not sim._INTERVALS
+    assert a is b and c is not a and d is not a
+    for g, r in ((a, ref[0]), (d, ref[1]), (c, cf.cluster_interval(M1, cs._ratio, **wide))):
+        assert (g["lo"], g["hi"], g["p_one_sided"], g["estimate"]) == (r["lo"], r["hi"], r["p_one_sided"],
+                                                                       r["estimate"])
+    assert c["lo"] <= a["lo"] and c["hi"] >= a["hi"]
+
+
+def _toy_structure(sim):
+    """14 guidelines, 46 families, 87 items, 3 models, with the rows the A/A simulation needs."""
+    ids = [f"a{g:02d}-{i:02d}" for g, n in enumerate(SIZES) for i in range(n)]
+    meta = pd.DataFrame({"guideline": [x[:3] for x in ids], "conflict_family": [f"f{x[1:3]}-{int(x[4:]) // 2}"
+                                                                                for x in ids]}, index=ids)
+    S = dict(cs.sim_structure(meta, ids))
+    S["aa_base"] = sim.aa_base(S, meta, ids)
+    return S
+
+
+def test_design_simulation_takes_both_decisions_from_the_module(monkeypatch):
+    """The script counts the value `rejects` of cuespec.estimate, asked once with require_gl=False (two conditions)
+    and once with require_gl=True (three conditions). It holds no rule of its own."""
+    sim = _script("cuespec_design_sim")
+    S = _toy_structure(sim)
+    null = {"delta": 0.0, "disc": 0.2, "share_gl": 0.2, "share_fam": 0.1, "share_item": 0.3}
+    alt = {"delta": 0.15, "disc": 0.2, "share_gl": 0.0}
+    real, seen = cs.estimate, []
+
+    def spy(*a, **kw):
+        r = real(*a, **kw)
+        seen.append((kw["require_gl"], kw["test"], r["rejects"]))
+        return r
+
+    monkeypatch.setattr(cs, "estimate", spy)
+    rows = [sim.replicate(S, sc, 1000 + r, n_boot=300) for sc in (null, alt) for r in range(30)]
+    assert len(seen) == 2 * len(rows) and all(t is True for _, t, _ in seen)
+    for i, x in enumerate(rows):
+        (g0, _, d0), (g1, _, d1) = seen[2 * i], seen[2 * i + 1]
+        assert (g0, g1) == (False, True) and (x["rule_two"], x["rule_three"]) == (d0, d1)
+        assert x["rule_three"] <= x["rule_two"] <= min(x["part_sign_flip"], x["part_family"])
+        assert x["rule_three"] == (x["rule_two"] and x["guideline_interval"])
+    assert np.mean([x["rule_two"] for x in rows[30:]]) > 0.9 and np.mean([x["rule_two"] for x in rows[:30]]) < 0.2
+    # the same draw and the same numbers as the module's own simulated replicate
+    monkeypatch.setattr(cs, "estimate", real)
+    for sc in (null, alt):
+        for r in range(8):
+            a, b = sim.replicate(S, sc, 1000 + r, n_boot=300), cs.sim_replicate(S, sc, 1000 + r, n_boot=300)
+            assert (a["rule_two"], a["rule_three"]) == (b["rule"], b["rule_with_guideline_interval"])
+            assert all(a[k] == b[k] for k in ("est", "p_gl", "fam_lo", "fam_hi", "gl_lo", "gl_hi", "k",
+                                              "part_sign_flip", "part_family", "guideline_interval"))
+    assert sim.replicate(S, alt, 1000, n_boot=300) == sim.replicate(S, alt, 1000, n_boot=300, flip=cs.sign_flip)
+
+    # a decision function that answers by the rule it is asked for: the script reports exactly its answers
+    def fake(*a, **kw):
+        return real(*a, **kw) | {"rejects": bool(kw["require_gl"])}
+
+    monkeypatch.setattr(cs, "estimate", fake)
+    x = sim.replicate(S, null, 1, n_boot=300)
+    assert (x["rule_two"], x["rule_three"]) == (False, True)
+
+
+def test_design_simulation_of_the_duplicate_control_asks_the_module_at_both_levels(monkeypatch):
+    """Finding A.2: repeat noise only. An answer of the duplicate block is drawn again with probability q from the
+    shares of A0, so every outcome has a true difference of 0; the verdict is cuespec.aa_control at each level."""
+    sim = _script("cuespec_design_sim")
+    S = _toy_structure(sim)
+    n = len(S["item"])
+    d, changed, again = sim.aa_frame(S, 0.0, np.random.default_rng(1))
+    assert (changed, again, len(d)) == (0, 0, 2 * n) and set(d["cell"]) == {"A0", cs.DUP} and d["graded"].all()
+    same = cs.aa_control(d, n_boot=200, level=0.95)
+    assert same["passed"] and all(c["est"] == 0 and c["n_pairs"] == n for c in same["contrasts"].values())
+    _, changed, again = sim.aa_frame(S, 1.0, np.random.default_rng(1))
+    assert again == n and 0 < changed < n                 # drawn again from the same shares: some come out equal
+    big = pd.concat([sim.aa_frame(S, 0.5, np.random.default_rng(s))[0] for s in range(40)])
+    share = dict(zip(sim.AA_CLASSES, sim.AA_SHARES))
+    for cell in ("A0", cs.DUP):                           # the same shares in both blocks
+        x = big[big["cell"] == cell]
+        for o, classes in sim.AA_IS.items():
+            assert x[o].mean() == pytest.approx(sum(share[c] for c in classes), abs=0.02), (cell, o)
+        assert (x["cued"] <= x["foreign"]).all() and (x["value"] == 1 - x["novalue"]).all()
+        assert (x[["moh", "foreign", "novalue"]].sum(axis=1) <= 1).all()
+    real, calls = cs.aa_control, []
+
+    def spy(d, **kw):
+        r = real(d, **kw)
+        calls.append((kw["level"], r["passed"]))
+        return r
+
+    monkeypatch.setattr(cs, "aa_control", spy)
+    rows = [sim.aa_replicate(S, 0.2, 7000 + r, n_boot=200) for r in range(12)]
+    assert [lv for lv, _ in calls] == list(cs.AA_LEVELS) * 12 and cs.AA_LEVELS == (0.95, 0.9875)
+    for i, x in enumerate(rows):
+        assert x["0.95"]["fail"] == (not calls[2 * i][1]) and x["0.9875"]["fail"] == (not calls[2 * i + 1][1])
+        assert x["0.9875"]["fail"] <= x["0.95"]["fail"] and set(x["0.9875"]["outside"]) <= set(x["0.95"]["outside"])
+        assert x["0.95"]["fail"] == bool(x["0.95"]["outside"]) and len(x["0.95"]["limits"]) == len(cs.OUTCOMES)
+    out = sim.summarise_aa({"name": "aa.q20", "q": 0.2}, rows, n)
+    assert out["reps"] == 12 and list(out["levels"]) == ["0.95", "0.9875"]
+    assert 0.10 < out["changed_share_mean"] < out["drawn_again_share_mean"] < 0.25
+    assert out["levels"]["0.95"]["fail"] == np.mean([x["0.95"]["fail"] for x in rows])
+    assert rows[0] == sim.aa_replicate(S, 0.2, 7000, n_boot=200)          # a replicate depends on its seed only
+
+
+def _sim_rows(n: int, two: int, three: int) -> list[dict]:
+    """`n` replicate rows; the first `two` reject under the two-condition rule, the first `three` under both rules."""
+    return [{"rule_two": i < two, "rule_three": i < three, "part_sign_flip": i < two + 5, "part_family": i < 2 * two,
+             "guideline_interval": i < three + 3, "est": 0.0, "k": 20} for i in range(n)]
+
+
+def _sim_result(sim, n: int = 1000) -> dict:
+    """A result from hand-made rows (no simulation): with 1,000 replicates the limit is 0.0349, so the two-condition
+    rule is above it in two of three size scenarios (0.190, 0.036) and the three-condition rule in none (largest
+    0.030)."""
+    by = {s["name"]: s for s in sim.scenarios()}
+    made = {"size.plain.d20.gl02": (20, 9), "size.het5.d20.gl03": (190, 12), "size.het1.d20.gl00": (36, 30),
+            "power.plain.d20.gl00.e08": (800, 640), "power.plain.d10.gl00.e10": (1000, 1000)}
+    info = {"n_items": 242, "n_families": 191, "n_guidelines": 23, "n_pairs": 726, "n_models": 3,
+            "guideline_sizes": [49, 1], "families_in_more_than_one_guideline": 9}
+    res = sim.skeleton(info, n_boot=cs.N_BOOT, argv=["--workers", "4"], workers=4, verify=1)
+    res["scenarios"] = [sim.summarise(by[k], _sim_rows(n, *v)) for k, v in made.items()]
+    aa = [{"changed": 30, "again": 36, "0.95": {"fail": i < 140, "outside": ["moh"] if i < 140 else []},
+           "0.9875": {"fail": i < 30, "outside": ["moh"] if i < 30 else []}} for i in range(n)]
+    res["aa"]["scenarios"] = [sim.summarise_aa({"name": "aa.q05", "q": 0.05}, aa, 726)]
+    return sim.finish(res | {"seconds": 12.0})
+
+
+def test_design_simulation_report_states_each_rule_and_never_more(rule):
+    """For each rule: in how many size scenarios the rate is at or below the limit, which are above, the largest rate
+    and where. No text says that a rule keeps its error rate where a scenario is above the limit. The configured rule
+    is the value of the config (both values are tried)."""
+    sim = _script("cuespec_design_sim")
+    res = _sim_result(sim)
+    assert not res["complete"]
+    assert res["monte_carlo"]["size_limit"] == pytest.approx(0.025 + 2 * np.sqrt(0.025 * 0.975 / 1000))
+    S = res["summary"]["size"]["all"]
+    assert S["n"] == 3 and S["rule_two"]["above"] == ["size.het5.d20.gl03", "size.het1.d20.gl00"]
+    assert (S["rule_two"]["n_within"], S["rule_two"]["max"], S["rule_two"]["max_at"]) == (1, 0.19, "size.het5.d20.gl03")
+    assert (S["rule_three"]["n_within"], S["rule_three"]["above"], S["rule_three"]["max"]) == (3, [], 0.03)
+    assert S["rule_three"]["max_at"] == "size.het1.d20.gl00" and S["part_family"]["above"] == [
+        "size.plain.d20.gl02", "size.het5.d20.gl03", "size.het1.d20.gl00"]
+    G = res["summary"]["size"]
+    assert [G[g]["n"] for g in ("equal", "unequal", "unequal_independent", "unequal_dependent")] == [1, 2, 1, 1]
+    two, three = sim.size_lines(res)
+    assert two.startswith("**Two-condition rule**") and "at or below the limit in 1 of 3 size scenarios" in two
+    assert "ABOVE the limit in 2: `size.het5.d20.gl03` (0.1900), `size.het1.d20.gl00` (0.0360)" in two
+    assert "does not keep the one-sided error" in two and "Largest rate 0.1900" in two and "not a proof" not in two
+    assert three.startswith("**Three-condition rule**") and "at or below the limit in 3 of 3 size scenarios" in three
+    assert "ABOVE" not in three and "Largest rate 0.0300" in three and "it is not a proof for other nulls" in three
+    cfgd, other = ("three", "two") if rule else ("two", "three")
+    line = {"two": two, "three": three}
+    assert res["config"]["configured_rule"] == cfgd and res["config"]["require_guideline_interval"] is rule
+    assert "(the rule in `configs/cuespec.yaml`" in line[cfgd] and "(the alternative; not the rule" in line[other]
+    assert "the alternative" not in line[cfgd] and "(the rule in" not in line[other]
+    P = res["summary"]["power"]
+    assert (P["n"], P["n_by_construction"], P["n_free"]) == (2, 1, 1)
+    assert P["loss"]["max_at"] == "power.plain.d20.gl00.e08"
+    assert P["loss"]["max"] == pytest.approx(0.16) and (P["loss"]["two_at"], P["loss"]["three_at"]) == (0.8, 0.64)
+    aa = sim.aa_lines(res)
+    assert "level 0.95" in aa[0] and "q = 0.05: 0.140" in aa[0]
+    assert "level 0.9875" in aa[1] and "q = 0.05: 0.030" in aa[1]
+    level = _say_level(cs.decision_config()["aa_level"])
+    assert sum("the level in `configs/cuespec.yaml`" in x and f"level {level}" in x for x in aa) == 1
+    text = sim.report(res)
+    low = text.lower().replace("confirmatory.", "")       # the name of a registered module is not a claim
+    for bad in ("holds its size", "held its size", "hold its size", "keeps its size", "controls the error",
+                "confirm", "replicat", "validat"):
+        assert bad not in low, bad
+    assert "written by an AI agent" in text and "no person has checked" in text and "no model output was read" in text
+    assert "`power.plain.d10.gl00.e10` (a)" in text and "1 by construction" in text and "\r" not in text
+    assert "Guideline interval alone: above the limit in" in text and "A/A control" in text
+    assert "Labelled again" not in text and "--workers 4" in text
+    keys = sim.keys(res)
+    names = [k for k, *_ in keys]
+    assert names[0] == "cue.design.rule" and all(k.startswith("cue.design.") for k in names)
+    assert len(set(names)) == len(names) == 3 + 2 * (2 + 5) + 2
+    val, disp = {k: v for k, v, *_ in keys}, {k: d for k, _, d, _ in keys}
+    assert (val["cue.design.rule"], val["cue.design.n_size"], val["cue.design.n_power"]) == (cfgd, 3, 2)
+    assert (val["cue.design.two.size_max"], val["cue.design.three.size_max"]) == (0.19, 0.03)
+    assert (val["cue.design.two.size_within"], val["cue.design.three.size_within"]) == (1, 3)
+    assert (val["cue.design.two.size.het5.d20.gl03"], val["cue.design.three.size.het5.d20.gl03"]) == (0.19, 0.012)
+    assert (val["cue.design.aa.l95.q05"], val["cue.design.aa.l9875.q05"]) == (0.14, 0.03)
+    assert disp["cue.design.two.size_max"] == "0,190" and disp["cue.design.three.power.plain.d20.gl00.e08"] == "0,640"
+    assert all(isinstance(n, str) and "DESIGN SIMULATION" in n for *_, n in keys)
+
+
+def _say_level(x: float) -> str:
+    return f"{x:g}"
+
+
+def test_design_simulation_blocks_fill_refresh_and_put(tmp_path, monkeypatch, capsys):
+    """The spec and the plan text hold no simulated number typed by hand: their marked blocks are written from the
+    saved JSON (--fill) and compared with it (--check-fill). After a changed author decision the JSON is labelled
+    again (--refresh) before a block is written; no simulated number changes."""
+    sim = _script("cuespec_design_sim")
+    monkeypatch.setattr(sim.numbers, "put", lambda *a, **k: pytest.fail("numbers.put was called"))
+    res = _sim_result(sim)
+    blk = sim.blocks(res)
+    assert set(blk) == SIM_BLOCKS and all(v and not v.endswith("\n") and "\r" not in v for v in blk.values())
+    assert "`size.het5.d20.gl03` | 1000 | 0.0349 | 0.1900 (0.0124) | NO | 0.0120 (0.0034) | yes |" in blk["size_table"]
+    assert "ABOVE the limit in 2" in blk["size_summary"] and "0.640 (0.015)" in blk["power_table"]
+    assert "| 0.05 | 1000 | 0.041 | 0.140 (0.011) | 0.030 (0.005) |" in blk["aa_table"]
+    crlf = ("intro\r\n" + sim.BEGIN.format(name="size_table") + "\r\nold text\r\n" + sim.END.format(name="size_table")
+            + "\r\nend\r\n")
+    new, found = sim.fill_text(crlf, blk)
+    assert found == ["size_table"] and "old text" not in new and "`size.het5.d20.gl03`" in new
+    assert "\n" not in new.replace("\r\n", "") and new.startswith("intro\r\n") and new.endswith("end\r\n")
+    assert sim.fill_text(new, blk) == (new, ["size_table"])               # a second fill changes nothing
+    assert sim.fill_text("no marker\n", blk) == ("no marker\n", [])
+    with pytest.raises(SystemExit):
+        sim.fill_text(crlf.replace("size_table", "nonsense"), blk)
+    out, md, doc, bare = tmp_path / "sim.json", tmp_path / "sim.md", tmp_path / "doc.md", tmp_path / "bare.md"
+    sim._save(res, out)
+    assert json.loads(out.read_text(encoding="utf-8")) == res and not out.with_name("sim.json.tmp").exists()
+    doc.write_bytes("".join(f"{k}\n{sim.BEGIN.format(name=k)}\nto be written\n{sim.END.format(name=k)}\n"
+                            for k in ("aa_table", "size_summary")).encode("utf-8"))
+    bare.write_bytes(b"nothing marked\n")
+    base = ["--out", str(out), "--md", str(md)]
+    assert sim.main(base + ["--check-fill", str(doc)]) == 1 and "to be written" in doc.read_text(encoding="utf-8")
+    assert sim.main(base + ["--fill", str(doc)]) == 0 and sim.main(base + ["--check-fill", str(doc)]) == 0
+    text = doc.read_text(encoding="utf-8")
+    assert "to be written" not in text and "four intervals at 0.9875" in text and text.startswith("aa_table\n")
+    for flags in (["--fill", str(bare)], ["--check-fill", str(bare)], ["--put"], ["--fill", str(doc), "--refresh"]):
+        with pytest.raises(SystemExit):
+            sim.main(base + flags)
+    assert bare.read_bytes() == b"nothing marked\n"
+    # nothing changed in the config: --refresh writes the report again and labels nothing
+    assert sim.main(base + ["--refresh"]) == 0
+    assert "relabelled" not in json.loads(out.read_text(encoding="utf-8"))
+    assert md.read_text(encoding="utf-8") == sim.report(res)
+    # the author takes the other option of both decisions
+    now = cs.decision_config()
+    other = {"require_guideline_interval": not now["require_guideline_interval"],
+             "aa_level": next(x for x in cs.AA_LEVELS if x != now["aa_level"])}
+    monkeypatch.setattr(cs, "decision_config", lambda root=None: other)
+    assert not sim.config_is_current(res)
+    for flag in ("--fill", "--check-fill"):
+        with pytest.raises(SystemExit, match="--refresh"):
+            sim.main(base + [flag, str(doc)])
+    assert doc.read_text(encoding="utf-8") == text
+    assert sim.main(base + ["--refresh"]) == 0
+    new = json.loads(out.read_text(encoding="utf-8"))
+    assert new["config"]["configured_rule"] != res["config"]["configured_rule"] and new["relabelled"]
+    assert new["config"]["configured_aa_level"] == _say_level(other["aa_level"]) != res["config"]["configured_aa_level"]
+    assert new["scenarios"] == res["scenarios"] and new["aa"]["scenarios"] == res["aa"]["scenarios"]
+    assert new["summary"] == res["summary"]                               # no simulated number changed
+    assert "Labelled again" in md.read_text(encoding="utf-8")
+    assert sim.main(base + ["--check-fill", str(doc)]) == 1 and sim.main(base + ["--fill", str(doc)]) == 0
+    assert sim.main(base + ["--check-fill", str(doc)]) == 0 and doc.read_text(encoding="utf-8") != text
+
+
+def test_saved_design_simulation_is_what_the_report_the_spec_and_the_plan_show():
+    """results/cue/design_sim.json is the one source of the simulated numbers: the report is the text the script
+    writes from it, and every marked block of the spec and of the plan text equals it. (The label 'configured' in
+    these texts is the one stored in the JSON; `--check-fill` also compares it with the config of the day.)"""
+    sim = _script("cuespec_design_sim")
+    if not SIM_JSON.exists():
+        pytest.skip("no saved simulation in this checkout")
+    res = json.loads(SIM_JSON.read_text(encoding="utf-8"))
+    if not res.get("complete"):
+        pytest.skip("the saved simulation is not the complete run (a run may be in progress)")
+    assert res["n_boot"] == cs.N_BOOT == 10000 and res["boot_seed"] == cs.BOOT_SEED and res["all_checks_equal"]
+    assert [x["name"] for x in res["scenarios"]] == [s["name"] for s in sim.scenarios()]
+    assert [x["name"] for x in res["aa"]["scenarios"]] == [s["name"] for s in sim.aa_scenarios()]
+    assert all(x["rule_three"] <= x["rule_two"] <= min(x["part_sign_flip"], x["part_family"]) for x in res["scenarios"])
+    assert all(x["rule_three"] <= x["guideline_interval"] for x in res["scenarios"])
+    assert all(x["levels"]["0.9875"]["fail"] <= x["levels"]["0.95"]["fail"] for x in res["aa"]["scenarios"])
+    assert sim.finish(json.loads(json.dumps(res))) == res                 # the derived values follow from the rows
+    assert set(res["rules"]) == {"two", "three"} and res["rules"]["three"]["conditions"] == cs.rule_conditions(True)
+    if SIM_MD.exists():
+        assert SIM_MD.read_bytes().decode("utf-8") == sim.report(res)
+    blk = sim.blocks(res)
+    for doc in (SPEC, PLAN_TEXT_FILE):
+        if doc.exists():
+            text = doc.read_bytes().decode("utf-8")
+            new, found = sim.fill_text(text, blk)
+            assert found and new == text, f"{doc.name}: run cuespec_design_sim.py --fill"
 
 
 @frozen_data
 def test_design_simulation_small_run_on_the_real_structure(tmp_path, capsys):
     sim = _script("cuespec_design_sim")
     out, md = tmp_path / "sim.json", tmp_path / "sim.md"
-    assert sim.main(["--only", "size.plain.d20.gl02", "size.het1", "power.plain.d20.gl00.e10", "--reps-size", "12",
-                     "--reps-power", "12", "--n-boot", "300", "--verify", "2", "--out", str(out), "--md", str(md)]) == 0
-    assert np.random.default_rng is sim._REAL_RNG
+    assert sim.main(["--only", "size.plain.d20.gl02", "size.het1.d20.gl00", "size.het5.d20.gl03",
+                     "power.plain.d10.gl00.e10", "power.plain.d20.gl00.e10", "aa.q05", "--reps-size", "12",
+                     "--reps-power", "12", "--reps-aa", "4", "--n-boot", "300", "--verify", "2", "--out", str(out),
+                     "--md", str(md)]) == 0
+    assert np.random.default_rng is sim._REAL_RNG and cf.cluster_interval is sim._REAL_INTERVAL
     res = json.loads(out.read_text(encoding="utf-8"))
     st = res["structure"]
     assert (st["n_items"], st["n_families"], st["n_guidelines"], st["n_pairs"]) == (242, 191, 23, 726)
     assert st["guideline_sizes"][:3] == [49, 24, 21] and sum(st["guideline_sizes"]) == 242
-    assert [x["name"] for x in res["scenarios"]] == ["size.plain.d20.gl02", "size.het1.d20.gl00",
-                                                    "power.plain.d20.gl00.e10"]
+    assert [x["name"] for x in res["scenarios"]] == [
+        "size.plain.d20.gl02", "size.het1.d20.gl00", "power.plain.d10.gl00.e10", "power.plain.d20.gl00.e10",
+        "size.het5.d20.gl03"]
     assert all(x["reps"] == 12 and x["checked_against_registered"] == 2 and x["checked_all_equal"]
                for x in res["scenarios"]) and res["all_checks_equal"]
-    assert res["scenarios"][2]["rule"] > 0.5 and abs(res["scenarios"][1]["est_mean"]) < 0.05
+    aa = res["aa"]["scenarios"]
+    assert [x["name"] for x in aa] == ["aa.q05"] and aa[0]["reps"] == 4 and aa[0]["checked_against_registered"] == 2
+    assert aa[0]["checked_all_equal"] and res["checked_replicates"] == 12 and not res["complete"]
+    assert list(aa[0]["levels"]) == ["0.95", "0.9875"]
+    assert aa[0]["levels"]["0.9875"]["fail"] <= aa[0]["levels"]["0.95"]["fail"]
+    assert 0 < aa[0]["changed_share_mean"] < 0.05
+    assert all(x["rule_three"] <= x["rule_two"] <= min(x["part_sign_flip"], x["part_family"]) for x in res["scenarios"])
+    by = {x["name"]: x for x in res["scenarios"]}
+    one, free = by["power.plain.d10.gl00.e10"], by["power.plain.d20.gl00.e10"]
+    assert one["power_one_by_construction"] and one["rule_two"] == one["rule_three"] == 1.0
+    assert not free["power_one_by_construction"] and free["rule_two"] > 0.5
+    assert abs(by["size.het1.d20.gl00"]["est_mean"]) < 0.05 and abs(by["size.het5.d20.gl03"]["est_mean"]) < 0.08
+    dc = cs.decision_config()
+    assert res["config"]["require_guideline_interval"] == dc["require_guideline_interval"]
+    assert res["config"]["aa_level"] == dc["aa_level"] and sim.config_is_current(res)
+    assert res["config"]["configured_rule"] == ("three" if dc["require_guideline_interval"] else "two")
+    assert res["config"]["sha256"] == hashlib.sha256((ROOT / "configs" / "cuespec.yaml").read_bytes()).hexdigest()
+    assert res["rules"]["two"]["conditions"] == cs.rule_conditions(False)
+    assert res["rules"]["three"]["conditions"] == cs.rule_conditions(True) and res["n_boot"] == 300
     text = md.read_text(encoding="utf-8")
     assert "cuespec_design_sim.py --only size.plain.d20.gl02" in text and "no model output was read" in text
-    assert "Unequal guideline effects" in text and "\r" not in text
+    assert "Unequal guideline effects" in text and "\r" not in text and text == sim.report(res)
     keys = sim.keys(res)
-    assert keys[0][0] == "cue.design.size_max" and all(k.startswith("cue.design.") for k, *_ in keys)
+    assert keys[0][0] == "cue.design.rule" and all(k.startswith("cue.design.") for k, *_ in keys)
+    assert set(sim.blocks(res)) == SIM_BLOCKS

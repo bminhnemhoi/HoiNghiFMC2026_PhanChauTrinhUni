@@ -8,8 +8,10 @@ file is read for writing).
 
 `bundle` packs a fixed list of paths AS THEY ARE IN A GIT COMMIT (never the working tree, never an ignored file) into
 one deterministic archive `vnsoc_bundle.tgz` with an inner SHA256SUMS, plus the `dataset-metadata.json` of a PRIVATE
-Kaggle dataset. `render-smoke` writes kaggle/jobs/vnsoc-smoke-t4/{run.py,kernel-metadata.json}; the kernel checks the
-bundle against the hashes fixed in run.py. `render-cue` does the same for the cue session (kaggle/cue_kernel.py ->
+Kaggle dataset. Of configs/ it packs only the files the runner and the smoke kernel read (CONFIG_FILES), and it
+refuses any file that holds an e-mail address. `render-smoke` writes
+kaggle/jobs/vnsoc-smoke-t4/{run.py,kernel-metadata.json}; the kernel checks the bundle against the hashes fixed in
+run.py. `render-cue` does the same for the cue session (kaggle/cue_kernel.py ->
 kaggle/jobs/vnsoc-cue-t4/). Its default mode `check` sends no study question. Mode `run` is refused unless, in the
 bundle, the author has approved the new sentences (configs/cuespec.yaml) and the plan record
 (experiments/cue/plan_filed.json) is present and passes the runner's own gate. Pushing is a separate, explicit step
@@ -31,9 +33,14 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BUNDLE_PATHS = ["src/vnsoc", "configs", "data/kaggle_requests/smoke.jsonl", "data/kaggle_requests/cal_v1.jsonl",
+# The config files that experiments/cue/run_cue.py and kaggle/smoke_t4.py read, and no other file of configs/:
+# configs/project.yaml holds the authors' e-mail addresses and must not travel (review of 24 December 2026).
+CONFIG_FILES = ["configs/cuespec.yaml", "configs/models.yaml", "configs/conditions.yaml", "configs/posctl.yaml",
+                "configs/ollama/vistral-7b-chat-vnsoc.json"]
+BUNDLE_PATHS = ["src/vnsoc", *CONFIG_FILES, "data/kaggle_requests/smoke.jsonl", "data/kaggle_requests/cal_v1.jsonl",
                 "data/kaggle_requests/long_v1.jsonl", "kaggle/smoke_partb.py",
                 "experiments/cue/inputs", "experiments/cue/run_cue.py"]        # the cue session: request files, runner
+CUE_FOLDER = "experiments/cue"                       # the plan text of the cue session is one file under it
 CUE_RECORD = "experiments/cue/plan_filed.json"       # written by the author only; packed when the commit has it
 CUE_RUNNER = "experiments/cue/run_cue.py"
 CUE_KERNEL = "kaggle/cue_kernel.py"
@@ -42,7 +49,8 @@ CUE_MAX_MIN = {"check": 40.0, "run": 330.0}          # default time budget of th
 MAX_JOB_MIN = 600.0                                  # one Kaggle job stays within 10 hours
 # Nothing under these prefixes may ever enter a bundle: model outputs, raw documents, passages, state, secrets.
 FORBIDDEN = ("data/runs/", "data/raw/", "data/interim/", "data/processed/", "data/frozen/", "state/", ".env",
-             "review/", "manuscript/", "results/")
+             "review/", "manuscript/", "results/", "docs/", "prereg/")
+EMAIL = re.compile(rb"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
 ARCHIVE = "vnsoc_bundle.tgz"
 
 
@@ -50,11 +58,16 @@ class BundleError(RuntimeError):
     pass
 
 
-def check_paths(names: list[str]) -> None:
+def check_paths(names: list[str], files: dict[str, bytes] | None = None) -> None:
+    """Refuse paths that may not leave the laptop and, when the contents are given (`files`), any file that holds
+    something shaped like an e-mail address. The message names the files, never the addresses."""
     bad = [n for n in names if n.startswith(FORBIDDEN) or n.endswith((".pdf", ".gz", ".parquet"))
            or any(part.startswith(".env") for part in n.split("/"))]
     if bad:
         raise BundleError(f"paths that may not leave the laptop: {bad[:5]}")
+    mail = sorted(n for n, data in (files or {}).items() if EMAIL.search(data))
+    if mail:
+        raise BundleError(f"files that hold an e-mail address may not leave the laptop: {mail[:5]}")
 
 
 def git(*args: str, root: Path = ROOT) -> bytes:
@@ -72,7 +85,7 @@ def commit_files(commit: str, paths: list[str], root: Path = ROOT) -> dict[str, 
         for m in t.getmembers():
             if m.isfile():
                 out[m.name] = t.extractfile(m).read()
-    check_paths(sorted(out))
+    check_paths(sorted(out), out)
     return out
 
 
@@ -80,8 +93,16 @@ def in_commit(commit: str, path: str, root: Path = ROOT) -> bool:
     return subprocess.run(["git", "-C", str(root), "cat-file", "-e", f"{commit}:{path}"], capture_output=True).returncode == 0
 
 
+def is_file_in_commit(commit: str, path: str, root: Path = ROOT) -> bool:
+    """`path` is one file (a blob) in `commit`: not a folder, not absent."""
+    r = subprocess.run(["git", "-C", str(root), "cat-file", "-t", f"{commit}:{path}"], capture_output=True)
+    return r.returncode == 0 and r.stdout.decode("utf-8", "replace").strip() == "blob"
+
+
 def default_paths(commit: str, root: Path = ROOT) -> list[str]:
-    """BUNDLE_PATHS plus, when the commit has it, the plan record of the cue session and the plan text it names."""
+    """BUNDLE_PATHS plus, when the commit has it, the plan record of the cue session and the plan text it names. The
+    plan text must be ONE FILE of the commit under experiments/cue/: a record cannot pull a folder, or a file from
+    elsewhere in the repository, into the dataset."""
     paths = list(BUNDLE_PATHS)
     if in_commit(commit, CUE_RECORD, root):
         paths.append(CUE_RECORD)
@@ -89,10 +110,17 @@ def default_paths(commit: str, root: Path = ROOT) -> list[str]:
             plan = json.loads(git("show", f"{commit}:{CUE_RECORD}", root=root).decode("utf-8")).get("plan")
         except (ValueError, AttributeError):
             plan = None                                  # an unreadable record is refused later, by the runner's gate
-        if plan and not any(plan == p or plan.startswith(p + "/") for p in paths):
-            if not in_commit(commit, str(plan), root):
-                raise BundleError(f"{CUE_RECORD} names the plan text {plan!r}, which is not in commit {commit[:10]}")
-            paths.append(str(plan))                      # check_paths refuses a text under review/, manuscript/, ...
+        if plan is not None:
+            parts = plan.split("/") if isinstance(plan, str) else []
+            if not (isinstance(plan, str) and plan.startswith(CUE_FOLDER + "/") and plan != CUE_RECORD
+                    and all(x and x not in (".", "..") and "\\" not in x and ":" not in x for x in parts)):
+                raise BundleError(f"{CUE_RECORD} names the plan text {str(plan)[:80]!r}: it must be one file under "
+                                  f"{CUE_FOLDER}/")
+            if not is_file_in_commit(commit, plan, root):
+                raise BundleError(f"{CUE_RECORD} names the plan text {plan!r}, which is not a file in commit "
+                                  f"{commit[:10]}")
+            if not any(plan == p or plan.startswith(p + "/") for p in paths):
+                paths.append(plan)
     return paths
 
 
@@ -137,7 +165,8 @@ def read_bundle(folder: Path) -> dict:
     with tarfile.open(fileobj=io.BytesIO(data)) as t:
         sums = t.extractfile("SHA256SUMS").read()
         names = [m.name for m in t.getmembers()]
-    check_paths(names)
+        held = {m.name: t.extractfile(m).read() for m in t.getmembers() if m.isfile()}
+    check_paths(names, held)
     meta = json.loads((folder / "dataset-metadata.json").read_text(encoding="utf-8"))
     return {"bundle_sha256": hashlib.sha256(data).hexdigest(), "sums_sha256": hashlib.sha256(sums).hexdigest(),
             "dataset": meta["id"], "files": len(names) - 1,
@@ -226,8 +255,7 @@ def render_cue(bundle_dir: Path, user: str, commit: str, mode: str = "check", ma
     if not 10 <= max_min <= MAX_JOB_MIN:
         raise BundleError(f"--max-min {max_min}: must be between 10 and {MAX_JOB_MIN:.0f} minutes")
     files = bundle_files(bundle_dir)
-    need = [CUE_RUNNER, "experiments/cue/inputs/SHA256SUMS", "configs/cuespec.yaml", "configs/models.yaml",
-            "src/vnsoc/run/cuegate.py"]
+    need = [CUE_RUNNER, "experiments/cue/inputs/SHA256SUMS", *CONFIG_FILES, "src/vnsoc/run/cuegate.py"]
     gone = [n for n in need if n not in files]
     if gone:
         raise BundleError(f"the bundle does not hold {gone}: build it again from a commit that has the cue runner")

@@ -1,6 +1,7 @@
 # Cue session (experiment id `cue`): request set
 
-AI-written, 23 December 2026. **Draft. Nothing is filed. Nothing was run. No model output exists.**
+AI-written, 23 December 2026; the runner section was revised on 24 December 2026 after the independent review.
+No person has checked this file. **Draft. Nothing is filed. Nothing was run. No model output exists.**
 
 Fixed design: [`review/method_upgrade_2026-12-23/cue_session_spec.md`](../../review/method_upgrade_2026-12-23/cue_session_spec.md).
 Constants: [`configs/cuespec.yaml`](../../configs/cuespec.yaml). Builder: `src/vnsoc/run/cuespec.py`. Tests: `tests/test_cuespec_build.py`.
@@ -10,7 +11,10 @@ Constants: [`configs/cuespec.yaml`](../../configs/cuespec.yaml). Builder: `src/v
 The cells GI, EX and EN use three NEW Vietnamese sentences. AI agents drafted them after the main results were known.
 The author must approve or change them before the plan is filed (`sentences_approved: false` in `configs/cuespec.yaml`).
 A changed sentence means a rebuilt request file and new SHA-256 values. `vnsoc.run.cuespec.require_approved()` stops
-while the flag is false; a runner or a filing step should call it.
+while the flag is false. The runner (`run_cue.py`) calls it before anything else, `scripts/kaggle_t4.py render-cue
+--mode run` reads the flag in the bundle, and the author's command that writes the plan record calls it too.
+The runner also checks that every GI, EX and EN prompt of the request file is built from the sentence in
+`configs/cuespec.yaml`, so a sentence that was edited without a rebuild stops the run.
 
 ## Files
 
@@ -72,16 +76,20 @@ Items in ascending `atom_id` order, one `random.Random(20261223)`. A donor share
 the item. The build stops if an item has no eligible donor or if the assignment digest differs from the check value in
 `configs/cuespec.yaml` (`px.check_sha256`).
 
-## Runner (added 24 December 2026; tested with a fake server only, never run on a GPU)
+## Runner (added 24 December 2026, revised the same day after the review; tested with fake servers only, never run on a GPU)
 
 | File | Content |
 | --- | --- |
-| `run_cue.py` | Runs one model on a local Ollama server. Refuses a study request until the sentences are approved, the plan record exists and is valid, and inputs, engine, model and GPU are the fixed ones |
-| `RUNBOOK.md` | The commands for the author, in order |
-| `plan_filed.json` | The plan record. **It does not exist. Only the author writes it**, after the plan is on record |
-| `src/vnsoc/run/cuegate.py` | Reader of the plan record (standard library only) |
-| `kaggle/cue_kernel.py` | Kaggle T4 x2 kernel template; `scripts/kaggle_t4.py render-cue` fills it (mode `check` or `run`) |
-| `tests/test_cue_runner.py` | Tests of the four files above |
+| `run_cue.py` | Runs one model on a local Ollama server. A study request is sent only behind the pass of the gate sequence: sentences approved; a valid and complete plan record; request files as built, built from the approved sentences and equal to the hashes in the record; engine, model and GPU as fixed; an output file whose rows are all rows of this session |
+| `RUNBOOK.md` | The commands in order. Who may run a step is marked at the step |
+| `plan_filed.json` | The plan record. **It does not exist. Only the author writes it**, with `scripts/analysis/cuespec.py file`, after the plan text is deposited |
+| `plan_v1.md` (default name) | The plan text: one file in this folder. A draft written by an AI agent exists since 24 December 2026; the author has not approved or deposited it. A plan text in another folder is refused by the gate and by the bundle |
+| `src/vnsoc/run/cuegate.py` | The one reader of the plan record, and its gate (standard library only). The runner and the analysis both use it |
+| `kaggle/cue_kernel.py` | Kaggle T4 x2 kernel template; `scripts/kaggle_t4.py render-cue` fills it (mode `check` or `run`). The bundle packs five named files of `configs/` and refuses any file that holds an e-mail address |
+| `tests/test_cue_runner.py`, `tests/test_kaggle_smoke.py` | Tests of the files above: fake server objects, and a small HTTP server on 127.0.0.1 |
+
+What the review found and what was changed: `review/method_upgrade_2026-12-23/cue_runner_review.md` and
+`review/method_upgrade_2026-12-23/cue_runner_fix.md`.
 
 ## Not in this folder
 

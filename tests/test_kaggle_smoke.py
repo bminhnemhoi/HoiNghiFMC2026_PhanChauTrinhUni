@@ -1,8 +1,11 @@
 """Kaggle T4 smoke test: bundle builder, kernel template and the pure helpers of the scoring check (no network)."""
+import glob
+import hashlib
 import importlib.util
 import io
 import json
 import math
+import os
 import subprocess
 import sys
 import tarfile
@@ -217,3 +220,99 @@ def test_render_refuses_a_kernel_that_is_not_the_committed_one(tmp_path):
     k.write_text(k.read_text(encoding="utf-8") + "E = 1\n", encoding="utf-8")
     with pytest.raises(kt.BundleError):
         kt.render_smoke(tmp_path / "b", "someone", sha, 40.0, root=repo)
+
+
+# ------------------------------------------------------------------ review of the cue runner (24 December 2026)
+def _commit_all(repo: Path, msg: str) -> str:
+    for cmd in (["add", "-A"], ["-c", "user.name=t", "-c", "user.email=t@example.org", "commit", "-q", "-m", msg]):
+        subprocess.run(["git", "-C", str(repo), *cmd], check=True, capture_output=True)
+    return kt.git("rev-parse", "HEAD", root=repo).decode().strip()
+
+
+def test_bundle_refuses_a_file_that_holds_an_email_address(tmp_path):
+    """Finding 5: configs/project.yaml holds the authors' addresses and was packed with the whole configs/ folder."""
+    repo = make_repo(tmp_path)
+    (repo / "configs").mkdir()
+    (repo / "configs" / "project.yaml").write_text("authors:\n  - email: someone@example.org\n", encoding="utf-8")
+    (repo / "configs" / "models.yaml").write_text("local_engine: {}\n", encoding="utf-8")
+    _commit_all(repo, "configs")
+    with pytest.raises(kt.BundleError) as e:
+        kt.bundle(tmp_path / "b", "HEAD", "someone", ["src/vnsoc", "configs"], root=repo)
+    assert "files that hold an e-mail address may not leave the laptop: ['configs/project.yaml']" in str(e.value)
+    assert "someone@example.org" not in str(e.value) and not (tmp_path / "b").exists()      # nothing was written
+    a = kt.bundle(tmp_path / "b", "HEAD", "someone", ["src/vnsoc", "configs/models.yaml"], root=repo)
+    assert a["files"] == 2 and sorted(kt.bundle_files(tmp_path / "b")) == ["SHA256SUMS", "configs/models.yaml",
+                                                                         "src/vnsoc/a.py"]
+    # an archive that holds such a file is refused when it is read, so no kernel can be rendered on it
+    old = tmp_path / "old"
+    old.mkdir()
+    (old / kt.ARCHIVE).write_bytes(kt.pack({"src/vnsoc/a.py": b"x = 1\n", "notes.md": b"write to someone@example.org\n"}))
+    (old / "dataset-metadata.json").write_text(json.dumps({"id": "someone/vnsoc-bundle", "description": "x"}), encoding="utf-8")
+    with pytest.raises(kt.BundleError, match=r"e-mail address may not leave the laptop: \['notes.md'\]"):
+        kt.read_bundle(old)
+
+
+def test_bundle_paths_name_the_config_files_that_are_read_and_never_the_folder():
+    import yaml
+
+    conf = [p for p in kt.BUNDLE_PATHS if p.split("/")[0] == "configs"]
+    assert conf == kt.CONFIG_FILES and "configs" not in conf and "configs/project.yaml" not in conf
+    assert all((ROOT / p).is_file() for p in conf)
+    # what the smoke kernel reads of configs/: models.yaml and the spec of every tag built with /api/create
+    pins = yaml.safe_load((ROOT / "configs" / "models.yaml").read_text(encoding="utf-8"))["local_engine"]["pins"]
+    assert {"configs/models.yaml"} | {p["create_from"] for p in pins.values() if p.get("create_from")} <= set(conf)
+    src = (ROOT / "kaggle" / "smoke_t4.py").read_text(encoding="utf-8")
+    assert src.count('BUNDLE / "configs"') == 1 and 'BUNDLE / "configs" / "models.yaml"' in src
+    assert "configs" not in (ROOT / "kaggle" / "smoke_partb.py").read_text(encoding="utf-8")
+    assert kt.FORBIDDEN[-2:] == ("docs/", "prereg/")
+    for p in ("docs/HANDOFF.md", "prereg/addenda/a.md"):
+        with pytest.raises(kt.BundleError, match="may not leave the laptop"):
+            kt.check_paths([p])
+
+
+def test_the_tracked_files_of_the_bundle_paths_hold_no_email_address():
+    """The bundle of the repository's own HEAD passes the rule (git archive of the tracked files; nothing is written)."""
+    files = kt.commit_files("HEAD", kt.BUNDLE_PATHS, ROOT)
+    assert len(files) > 50 and not any(kt.EMAIL.search(data) for data in files.values())
+    assert {n for n in files if n.startswith("configs/")} == set(kt.CONFIG_FILES)
+
+
+def test_smoke_kernel_report_names_no_kaggle_account(tmp_path, monkeypatch):
+    """Finding 10: files under /kaggle/input are named by their last two parts; the folders above them carry the name
+    of the Kaggle account."""
+    src = (ROOT / "kaggle" / "smoke_t4.py").read_text(encoding="utf-8")
+    for k, v in zip(("__SUMS_SHA256__", "__BUNDLE_SHA256__", "__GIT_COMMIT__", "__MAX_MIN__"),
+                    ("s" * 64, "b" * 64, "c" * 40, "40.0")):
+        src = src.replace(f'"{k}"', f'"{v}"')
+    (tmp_path / "smoke_t4.py").write_text(src, encoding="utf-8")
+    spec = importlib.util.spec_from_file_location("smoke_t4_under_test", tmp_path / "smoke_t4.py")
+    K = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(K)
+    assert K.short("/kaggle/input/datasets/account-of-the-author/vnsoc-bundle/vnsoc_bundle.tgz") == "vnsoc-bundle/vnsoc_bundle.tgz"
+    files = {"src/vnsoc/run/engine.py": b"x = 1\n", "configs/models.yaml": b"a: 1\n"}
+    home = tmp_path / "input" / "datasets" / "account-of-the-author" / "vnsoc-bundle"
+    for name, data in (files | {"SHA256SUMS": kt.sums_text(files).encode("utf-8"), "notes.txt": b"x\n"}).items():
+        (home / name).parent.mkdir(parents=True, exist_ok=True)
+        (home / name).write_bytes(data)
+    fake = str(tmp_path / "input").replace("\\", "/")
+
+    class Glob:
+        @staticmethod
+        def glob(pattern, recursive=False):
+            assert pattern.startswith("/kaggle/input")
+            return [p.replace("\\", "/") for p in glob.glob(fake + pattern[len("/kaggle/input"):], recursive=recursive)]
+
+    monkeypatch.setattr(K, "glob", Glob)
+    monkeypatch.setattr(K, "SUMS_SHA256", hashlib.sha256(kt.sums_text(files).encode("utf-8")).hexdigest())
+    monkeypatch.setattr(K, "BUNDLE", tmp_path / "bundle")
+    monkeypatch.setattr(sys, "path", list(sys.path))
+    monkeypatch.setenv("VNSOC_ROOT", os.environ.get("VNSOC_ROOT", ""))
+    with pytest.raises(RuntimeError) as e:                   # the extra file: Kaggle changed the bundle
+        K.find_bundle()
+    assert "extra=['notes.txt']" in str(e.value) and "vnsoc-bundle/notes.txt" in str(e.value)
+    assert "account-of-the-author" not in str(e.value)
+    (home / "notes.txt").unlink()
+    info = K.find_bundle()
+    assert info["form"] == "unpacked" and info["sums_ok"] and info["files"] == 2
+    assert info["inputs"] == ["configs/models.yaml", "run/engine.py", "vnsoc-bundle/SHA256SUMS"]
+    assert "account-of-the-author" not in json.dumps(info)

@@ -146,12 +146,18 @@ def env_info() -> dict:
     return d
 
 
+def short(path) -> str:
+    """The last two parts of the path of a FILE under /kaggle/input: the dataset or kernel folder and the file. The
+    folders above them carry the name of the Kaggle account, which is not written to the report."""
+    return "/".join(str(path).replace("\\", "/").rstrip("/").split("/")[-2:])
+
+
 def find_bundle() -> dict:
     """The private dataset holds vnsoc_bundle.tgz; Kaggle may keep the archive, re-pack it or unpack it. Every form is
     accepted, and in every form the inner SHA256SUMS must equal the value fixed in this script, every listed file must
-    have its listed hash, and no other file may be present."""
+    have its listed hash, and no other file may be present. Input files are named by `short` (no account name)."""
     root = "/kaggle/input"
-    listing = sorted(os.path.relpath(p, root).replace(os.sep, "/") for p in glob.glob(root + "/**", recursive=True)[1:])
+    listing = sorted(short(p) for p in glob.glob(root + "/**", recursive=True) if os.path.isfile(p))
     info = {"inputs": listing[:6], "n_inputs": len(listing)}
     if BUNDLE.exists():
         shutil.rmtree(BUNDLE)
@@ -166,7 +172,7 @@ def find_bundle() -> dict:
     else:
         hit = glob.glob(root + "/**/src/vnsoc/run/engine.py", recursive=True)
         if not hit:
-            raise RuntimeError(f"bundle not found under /kaggle/input ({len(listing)} entries): {listing[:30]}")
+            raise RuntimeError(f"bundle not found under /kaggle/input ({len(listing)} files): {listing[:30]}")
         info["form"] = "unpacked"
         shutil.copytree(Path(hit[0]).parents[3], BUNDLE)
     sums = BUNDLE / "SHA256SUMS"

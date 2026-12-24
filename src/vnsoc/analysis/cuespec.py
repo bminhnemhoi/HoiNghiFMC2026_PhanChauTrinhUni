@@ -186,6 +186,17 @@ def plan_record(root, path=None) -> dict | None:
         raise NotReady(str(e)) from e
 
 
+def require_plan(root, path=None, now: dt.datetime | None = None) -> dict:
+    """The plan record as the gate of the runner accepts it before a study request: vnsoc.run.cuegate.require_plan,
+    the ONE gate of the runner and of the analysis (the contract of the plan record is checked in one place). No
+    record, or a record that the gate refuses, is NotReady here. The driver calls it in the real folders, and before
+    the sub-command `file` writes a record."""
+    try:
+        return cuegate.require_plan(root, path, now=now)
+    except cuegate.PlanError as e:
+        raise NotReady(str(e)) from e
+
+
 def _time(s) -> dt.datetime | None:
     """An ISO-8601 time WITH a zone, else None (cuegate.parse_time: without a zone two times cannot be ordered)."""
     return None if s is None else cuegate.parse_time(s)

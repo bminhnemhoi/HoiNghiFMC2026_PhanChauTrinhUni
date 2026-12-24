@@ -359,4 +359,10 @@
 - 2026-12-24T18:49:11+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T19:10:04+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T20:51:27+07:00 · nén ngữ cảnh (auto); đang làm: không
-- 2026-12-24T21:25:00+07:00 · D115: so sánh nơi nộp xong (review/venue_2026-12-24/, 120 phát biểu được kiểm lại, 7 chỗ đã sửa); IJMI vẫn là đích mặc định; workflow gói nộp IJMI đang chạy. Không dùng GPU, không tốn tiền API.
+- 2026-12-24T21:16:00+07:00 · D115: so sánh nơi nộp xong (review/venue_2026-12-24/, 120 phát biểu được kiểm lại, 7 chỗ đã sửa); IJMI vẫn là đích mặc định; workflow gói nộp IJMI đang chạy. Không dùng GPU, không tốn tiền API.
+- 2026-12-24T22:11:14+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T22:19:38+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T22:38:39+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T22:39:49+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T23:12:11+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T23:54:00+07:00 · D116: phần cue đã kiểm và lưu (14 phát hiện của runner đã sửa, 55 mutant bị bắt, mô phỏng lại cho hai quy tắc, bản nháp kế hoạch experiments/cue/plan_v1.md); 273 test cue qua, make verify: bộ test qua, numbers verify còn 119 chỗ trống ext.*; kiểm toán độc lập review/audit_2026-12-24_2315.md. Chưa chạy mô hình nào. Không dùng GPU, không tốn tiền API.
