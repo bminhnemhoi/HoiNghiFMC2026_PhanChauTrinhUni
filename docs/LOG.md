@@ -346,3 +346,10 @@
 - 2026-12-24T03:17:20+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T03:29:20+07:00 · nén ngữ cảnh (auto); đang làm: không
 - 2026-12-24T04:50:00+07:00 · Lưu kết quả phiên 23–24/12 (Claude Fable 5.2 dừng vì hết hạn mức; Claude Opus 5.6 kiểm và lưu): biên bản `review/session_report_2026-12-24.md`, bàn giao `docs/HANDOFF.md` §25, quyết định D110–D113. Không thêm giờ GPU, không thêm chi phí API.
+- 2026-12-24T16:46:29+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:21:34+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:28:31+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:48:00+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:57:32+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T17:57:51+07:00 · nén ngữ cảnh (auto); đang làm: không
+- 2026-12-24T18:20+07:00 · Extension outputs of the collaborator received: 21 files (7 models: gemma3_12b, gemma3_27b, medgemma_27b, ministral3_14b, phi4_14b, qwen35_9b, qwen35_27b; 31,799,397 bytes of .jsonl) downloaded from the shared Drive folder into data/runs/extension/raw/ with the author's permission; SHA-256 of each .jsonl equals its .sha256 file and the value posted in issue #20; scripts/check_extension_received.py: all accepted; extension/resend_incomplete.py --check: 0 cut-off answers in all 11 models; no answer text opened; a second copy in the local backup folder (outside the repository); nothing graded. Reply posted on issue #27 (comment 8030850130).
